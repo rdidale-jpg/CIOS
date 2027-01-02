@@ -1,0 +1,56 @@
+{
+  "mission_id": "R130-UKG-OBR",
+  "allocation": "Wave 1, Government 14:00 slot; independent Aviation critical-path work separate",
+  "counts": {
+    "new_candidate_groups": 14,
+    "revalidation_candidate_groups": 0,
+    "typed_atoms": 72,
+    "context_items": 15,
+    "held_exception_items": 3,
+    "held_whole_factual_groups": 1,
+    "held_measure_positions": 9,
+    "exact_duplicate_groups_in_screen": 0,
+    "official_source_revision_pairs": 2,
+    "enterprise_profiles_full": 0,
+    "enterprise_profiles_partial": 0,
+    "enterprise_profiles_role_only": 0,
+    "industry_twin_role_only_enrichments": 1,
+    "independent_gap_closures_verified": 0,
+    "receipts_observed": 0,
+    "retained_eligible_rows_reused": 0,
+    "exact_source_position_locator_qa": 81
+  },
+  "sources": [
+    {
+      "title": "Office for Budget Responsibility Annual report and accounts 2025-26",
+      "url": "https://assets.publishing.service.gov.uk/media/6aff26d12c7ef31e8b2078c0/E03598728_OBR_ARA_25-26_Accessible.pdf",
+      "sha256": "88a888bb24d75edc63d4485488414778e4a340e50b0f57e7aa877a1dd7ba9fa6",
+      "bytes": 931643,
+      "document_date": "2026-06-25"
+    },
+    {
+      "title": "Office for Budget Responsibility Annual report and accounts 2024-25",
+      "url": "https://obr.uk/docs/dlm_uploads/E03341150_HC-954_OBR-ARA-24-25_Accessible.pdf",
+      "sha256": "1b27d3345a1d3480015080cfab8844d695c25a683ea84ac2bc33eeb2b249a7a5",
+      "bytes": 571122,
+      "document_date": "2025-06-26"
+    }
+  ],
+  "retained_research_screen": "72 historical Government source manifests and handovers at exact expected #809 head, no explicit Office for Budget Responsibility/string hit; 21 typed Government observations files from R88/94/100/106/112/118/124 including 116 UK Central Government groups and 710 atoms screened, no OBR scope; no actual canonical novelty claim or accepted retained row reuse. R124 exact matrix supplies all 24 requirement and seven field pointers; #829 proposed only.",
+  "research_progress": "New exact OBR source discovery, role, six-year outturn and three-year detailed accrual/cash and bounded two-year position candidates; three exception paths including FY2024-25 whole position-group equity contradiction, independent source operation and current authoritative scope/readback. No certification or independent closure asserted.",
+  "blockers": [
+    "Current authoritative scoped inventory, denominator, Source/semantic status, canonical/model/served readback and assessment unavailable; Source candidate only.",
+    "Entire FY2024-25 stock group intentionally withheld, all nine captured positions retained in context/detailed manifest due to unresolved equity contradiction.",
+    "Actual latest interim/current OBR leadership and technology assurance state not established."
+  ],
+  "next": "Verify independent review-compatible exact templates for OBR and resolve conflict before semantic intake; review current role population, inter-government overlap and material provenance/experience gaps; do not add repeated bookkeeping.",
+  "review_route": {
+    "status": "HOLD_FOR_INDEPENDENT_SEMANTIC_AND_SOURCE_DECISION",
+    "static_catalogue_ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+    "path": "tools/research/groe_public_review_catalogue.json",
+    "blob": "c28e14b7819be4fe68930761ee51360cd735bf5c",
+    "finding": "No literal OBR, Office for Budget Responsibility, exact current or prior OBR asset basename in current static catalogue reviewed. PDF originals and exact locators compatible at format level, not proof an independent whole-group semantic plan exists or live inventory accepted. No reviewer catalogue authoring by research writer."
+  },
+  "source_completeness": "Two direct official PDF references, both exact SHA verified with two independent GETs, explicitly OGL v3.0, exact page/row/column/decimal or integer/unit and bbox for 72 candidates and 9 held capture positions, distinct conflicting raw value selector; no independent admission or review.",
+  "elapsed_research_and_local_qa": "Local research started after 14:04 slot handoff; authoring and QA complete around 14:21 GMT; parent handles branch lease/persistence; no remote writes by Government strand."
+}

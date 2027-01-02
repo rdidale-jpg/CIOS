@@ -1,0 +1,692 @@
+{
+  "records": [
+    {
+      "id": "R128-UKA-G-IND-2019",
+      "enterprise": "UK Commercial Aviation",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "intermediate_consumption",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2019-01-01/2019-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Total intermediate use of SIC 51 industry at purchasers' prices",
+          "unit": "GBP million",
+          "value": "980.7"
+        },
+        {
+          "metric": "taxes_less_subsidies_on_production",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2019-01-01/2019-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Taxes less subsidies on production; primary inputs component",
+          "unit": "GBP million",
+          "value": "21.3"
+        },
+        {
+          "metric": "compensation_of_employees",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2019-01-01/2019-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Compensation of employees; primary inputs component",
+          "unit": "GBP million",
+          "value": "307.4"
+        },
+        {
+          "metric": "gross_operating_surplus",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2019-01-01/2019-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Gross operating surplus; primary inputs component; not accounting net profit",
+          "unit": "GBP million",
+          "value": "96.1"
+        },
+        {
+          "metric": "gross_value_added",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2019-01-01/2019-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Gross value added at basic prices; SIC 51 industry",
+          "unit": "GBP million",
+          "value": "424.8"
+        },
+        {
+          "metric": "industry_total_output",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2019-01-01/2019-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Total industry output at basic prices; SIC 51 industry",
+          "unit": "GBP million",
+          "value": "1405.5"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "location": "PDF p199 (0-based 198), printed Combined Use Table page 173, 2019, column 51 Air transport; All in £ millions; TIU 980.7; TlSPrdn 21.3; CoE 307.4; GOS 96.1; GVA 424.8; TOut 1,405.5"
+        }
+      ]
+    },
+    {
+      "id": "R128-UKA-G-PROD-2019",
+      "enterprise": "UK Commercial Aviation",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "air_transport_product_domestic_output",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2019-01-01/2019-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Domestic total output of air transport product at basic prices, all producing industries",
+          "unit": "GBP million",
+          "value": "1381.2"
+        },
+        {
+          "metric": "air_transport_product_imports_rest_of_uk",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2019-01-01/2019-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Air transport product imports from rest of UK",
+          "unit": "GBP million",
+          "value": "367.9"
+        },
+        {
+          "metric": "air_transport_product_imports_rest_of_world",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2019-01-01/2019-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Air transport product imports from rest of world",
+          "unit": "GBP million",
+          "value": "710.6"
+        },
+        {
+          "metric": "air_transport_product_taxes_less_subsidies",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2019-01-01/2019-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Taxes less subsidies on air transport product; valuation bridge; not taxes less subsidies on production",
+          "unit": "GBP million",
+          "value": "341.8"
+        },
+        {
+          "metric": "air_transport_product_total_supply",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2019-01-01/2019-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Total air transport product supply at purchasers' prices; cross-check equal total use",
+          "unit": "GBP million",
+          "value": "2801.5"
+        },
+        {
+          "metric": "air_transport_product_intermediate_use",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2019-01-01/2019-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Intermediate use of air transport services product by industries at purchasers' prices",
+          "unit": "GBP million",
+          "value": "858.3"
+        },
+        {
+          "metric": "air_transport_product_household_consumption",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2019-01-01/2019-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Household final consumption expenditure, Air transport product",
+          "unit": "GBP million",
+          "value": "1441.6"
+        },
+        {
+          "metric": "air_transport_product_exports_nonresident_households",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2019-01-01/2019-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Exports to non-resident households; reported exports component",
+          "unit": "GBP million",
+          "value": "55.1"
+        },
+        {
+          "metric": "air_transport_product_exports_rest_of_uk",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2019-01-01/2019-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Air transport product exports to rest of UK",
+          "unit": "GBP million",
+          "value": "436.9"
+        },
+        {
+          "metric": "air_transport_product_exports_rest_of_world",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2019-01-01/2019-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Air transport product exports to rest of world",
+          "unit": "GBP million",
+          "value": "9.6"
+        },
+        {
+          "metric": "air_transport_product_total_exports",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2019-01-01/2019-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Reported total exports including non-resident households and rest of UK/world; not UK balance of payments",
+          "unit": "GBP million",
+          "value": "501.6"
+        },
+        {
+          "metric": "air_transport_product_total_final_use",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2019-01-01/2019-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Total final use at purchasers' prices; final consumption and exports; capital dashes not converted to zero",
+          "unit": "GBP million",
+          "value": "1943.2"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "location": "PDF pp23/202 (0-based 22/201), printed Supply Table page 22 / Combined Use Table page 176, 2019, row 51 Air transport; £m / All in £ millions; supply domestic/imports/taxes/total, demand TIU/household/exports/final use exact column selectors in manifest."
+        }
+      ]
+    },
+    {
+      "id": "R128-UKA-G-IND-2020",
+      "enterprise": "UK Commercial Aviation",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "intermediate_consumption",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2020-01-01/2020-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Total intermediate use of SIC 51 industry at purchasers' prices",
+          "unit": "GBP million",
+          "value": "545.7"
+        },
+        {
+          "metric": "taxes_less_subsidies_on_production",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2020-01-01/2020-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Taxes less subsidies on production; primary inputs component",
+          "unit": "GBP million",
+          "value": "-12.8"
+        },
+        {
+          "metric": "compensation_of_employees",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2020-01-01/2020-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Compensation of employees; primary inputs component",
+          "unit": "GBP million",
+          "value": "212.0"
+        },
+        {
+          "metric": "gross_operating_surplus",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2020-01-01/2020-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Gross operating surplus; primary inputs component; not accounting net profit",
+          "unit": "GBP million",
+          "value": "40.8"
+        },
+        {
+          "metric": "gross_value_added",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2020-01-01/2020-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Gross value added at basic prices; SIC 51 industry",
+          "unit": "GBP million",
+          "value": "240.0"
+        },
+        {
+          "metric": "industry_total_output",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2020-01-01/2020-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Total industry output at basic prices; SIC 51 industry",
+          "unit": "GBP million",
+          "value": "785.7"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "location": "PDF p207 (0-based 206), printed Combined Use Table page 181, 2020, column 51 Air transport; All in £ millions; TIU 545.7; TlSPrdn -12.8; CoE 212.0; GOS 40.8; GVA 240.0; TOut 785.7"
+        }
+      ]
+    },
+    {
+      "id": "R128-UKA-G-PROD-2020",
+      "enterprise": "UK Commercial Aviation",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "air_transport_product_domestic_output",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2020-01-01/2020-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Domestic total output of air transport product at basic prices, all producing industries",
+          "unit": "GBP million",
+          "value": "770.2"
+        },
+        {
+          "metric": "air_transport_product_imports_rest_of_uk",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2020-01-01/2020-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Air transport product imports from rest of UK",
+          "unit": "GBP million",
+          "value": "66.0"
+        },
+        {
+          "metric": "air_transport_product_imports_rest_of_world",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2020-01-01/2020-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Air transport product imports from rest of world",
+          "unit": "GBP million",
+          "value": "249.5"
+        },
+        {
+          "metric": "air_transport_product_taxes_less_subsidies",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2020-01-01/2020-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Taxes less subsidies on air transport product; valuation bridge; not taxes less subsidies on production",
+          "unit": "GBP million",
+          "value": "82.9"
+        },
+        {
+          "metric": "air_transport_product_total_supply",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2020-01-01/2020-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Total air transport product supply at purchasers' prices; cross-check equal total use",
+          "unit": "GBP million",
+          "value": "1168.6"
+        },
+        {
+          "metric": "air_transport_product_intermediate_use",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2020-01-01/2020-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Intermediate use of air transport services product by industries at purchasers' prices",
+          "unit": "GBP million",
+          "value": "505.8"
+        },
+        {
+          "metric": "air_transport_product_household_consumption",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2020-01-01/2020-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Household final consumption expenditure, Air transport product",
+          "unit": "GBP million",
+          "value": "389.3"
+        },
+        {
+          "metric": "air_transport_product_exports_nonresident_households",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2020-01-01/2020-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Exports to non-resident households; reported exports component",
+          "unit": "GBP million",
+          "value": "11.1"
+        },
+        {
+          "metric": "air_transport_product_exports_rest_of_uk",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2020-01-01/2020-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Air transport product exports to rest of UK",
+          "unit": "GBP million",
+          "value": "254.7"
+        },
+        {
+          "metric": "air_transport_product_exports_rest_of_world",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2020-01-01/2020-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Air transport product exports to rest of world",
+          "unit": "GBP million",
+          "value": "7.7"
+        },
+        {
+          "metric": "air_transport_product_total_exports",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2020-01-01/2020-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Reported total exports including non-resident households and rest of UK/world; not UK balance of payments",
+          "unit": "GBP million",
+          "value": "273.5"
+        },
+        {
+          "metric": "air_transport_product_total_final_use",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2020-01-01/2020-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Total final use at purchasers' prices; final consumption and exports; capital dashes not converted to zero",
+          "unit": "GBP million",
+          "value": "662.8"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "location": "PDF pp24/210 (0-based 23/209), printed Supply Table page 23 / Combined Use Table page 184, 2020, row 51 Air transport; £m / All in £ millions; supply domestic/imports/taxes/total, demand TIU/household/exports/final use exact column selectors in manifest."
+        }
+      ]
+    },
+    {
+      "id": "R128-UKA-G-IND-2021",
+      "enterprise": "UK Commercial Aviation",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "intermediate_consumption",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Total intermediate use of SIC 51 industry at purchasers' prices",
+          "unit": "GBP million",
+          "value": "534.4"
+        },
+        {
+          "metric": "taxes_less_subsidies_on_production",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Taxes less subsidies on production; primary inputs component",
+          "unit": "GBP million",
+          "value": "-22.0"
+        },
+        {
+          "metric": "compensation_of_employees",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Compensation of employees; primary inputs component",
+          "unit": "GBP million",
+          "value": "217.6"
+        },
+        {
+          "metric": "gross_operating_surplus",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Gross operating surplus; primary inputs component; not accounting net profit",
+          "unit": "GBP million",
+          "value": "79.3"
+        },
+        {
+          "metric": "gross_value_added",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Gross value added at basic prices; SIC 51 industry",
+          "unit": "GBP million",
+          "value": "274.9"
+        },
+        {
+          "metric": "industry_total_output",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Total industry output at basic prices; SIC 51 industry",
+          "unit": "GBP million",
+          "value": "809.3"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "location": "PDF p215 (0-based 214), printed Combined Use Table page 189, 2021, column 51 Air transport; All in £ millions; TIU 534.4; TlSPrdn -22.0; CoE 217.6; GOS 79.3; GVA 274.9; TOut 809.3"
+        }
+      ]
+    },
+    {
+      "id": "R128-UKA-G-PROD-2021",
+      "enterprise": "UK Commercial Aviation",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "air_transport_product_domestic_output",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Domestic total output of air transport product at basic prices, all producing industries",
+          "unit": "GBP million",
+          "value": "794.6"
+        },
+        {
+          "metric": "air_transport_product_imports_rest_of_uk",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Air transport product imports from rest of UK",
+          "unit": "GBP million",
+          "value": "51.2"
+        },
+        {
+          "metric": "air_transport_product_imports_rest_of_world",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Air transport product imports from rest of world",
+          "unit": "GBP million",
+          "value": "260.0"
+        },
+        {
+          "metric": "air_transport_product_taxes_less_subsidies",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Taxes less subsidies on air transport product; valuation bridge; not taxes less subsidies on production",
+          "unit": "GBP million",
+          "value": "64.3"
+        },
+        {
+          "metric": "air_transport_product_total_supply",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Total air transport product supply at purchasers' prices; cross-check equal total use",
+          "unit": "GBP million",
+          "value": "1170.1"
+        },
+        {
+          "metric": "air_transport_product_intermediate_use",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Intermediate use of air transport services product by industries at purchasers' prices",
+          "unit": "GBP million",
+          "value": "438.5"
+        },
+        {
+          "metric": "air_transport_product_household_consumption",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Household final consumption expenditure, Air transport product",
+          "unit": "GBP million",
+          "value": "387.6"
+        },
+        {
+          "metric": "air_transport_product_exports_nonresident_households",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Exports to non-resident households; reported exports component",
+          "unit": "GBP million",
+          "value": "20.1"
+        },
+        {
+          "metric": "air_transport_product_exports_rest_of_uk",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Air transport product exports to rest of UK",
+          "unit": "GBP million",
+          "value": "311.0"
+        },
+        {
+          "metric": "air_transport_product_exports_rest_of_world",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Air transport product exports to rest of world",
+          "unit": "GBP million",
+          "value": "12.7"
+        },
+        {
+          "metric": "air_transport_product_total_exports",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Reported total exports including non-resident households and rest of UK/world; not UK balance of payments",
+          "unit": "GBP million",
+          "value": "343.9"
+        },
+        {
+          "metric": "air_transport_product_total_final_use",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply (2020/2021 higher pandemic-source uncertainty); Total final use at purchasers' prices; final consumption and exports; capital dashes not converted to zero",
+          "unit": "GBP million",
+          "value": "731.5"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "location": "PDF pp25/218 (0-based 24/217), printed Supply Table page 24 / Combined Use Table page 192, 2021, row 51 Air transport; £m / All in £ millions; supply domestic/imports/taxes/total, demand TIU/household/exports/final use exact column selectors in manifest."
+        }
+      ]
+    },
+    {
+      "id": "R128-UKA-G-IND-2022",
+      "enterprise": "UK Commercial Aviation",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "intermediate_consumption",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Total intermediate use of SIC 51 industry at purchasers' prices",
+          "unit": "GBP million",
+          "value": "955.1"
+        },
+        {
+          "metric": "taxes_less_subsidies_on_production",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Taxes less subsidies on production; primary inputs component",
+          "unit": "GBP million",
+          "value": "20.2"
+        },
+        {
+          "metric": "compensation_of_employees",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Compensation of employees; primary inputs component",
+          "unit": "GBP million",
+          "value": "285.9"
+        },
+        {
+          "metric": "gross_operating_surplus",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Gross operating surplus; primary inputs component; not accounting net profit",
+          "unit": "GBP million",
+          "value": "110.8"
+        },
+        {
+          "metric": "gross_value_added",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Gross value added at basic prices; SIC 51 industry",
+          "unit": "GBP million",
+          "value": "417.0"
+        },
+        {
+          "metric": "industry_total_output",
+          "scope": "Scottish onshore economy, SIC 2007 division 51 Air transport industry (all product outputs/industry inputs; not whole UK aviation ecosystem)",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Total industry output at basic prices; SIC 51 industry",
+          "unit": "GBP million",
+          "value": "1372.0"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "location": "PDF p223 (0-based 222), printed Combined Use Table page 197, 2022, column 51 Air transport; All in £ millions; TIU 955.1; TlSPrdn 20.2; CoE 285.9; GOS 110.8; GVA 417.0; TOut 1,372.0"
+        }
+      ]
+    },
+    {
+      "id": "R128-UKA-G-PROD-2022",
+      "enterprise": "UK Commercial Aviation",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "air_transport_product_domestic_output",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Domestic total output of air transport product at basic prices, all producing industries",
+          "unit": "GBP million",
+          "value": "1352.9"
+        },
+        {
+          "metric": "air_transport_product_imports_rest_of_uk",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Air transport product imports from rest of UK",
+          "unit": "GBP million",
+          "value": "164.5"
+        },
+        {
+          "metric": "air_transport_product_imports_rest_of_world",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Air transport product imports from rest of world",
+          "unit": "GBP million",
+          "value": "600.5"
+        },
+        {
+          "metric": "air_transport_product_taxes_less_subsidies",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Taxes less subsidies on air transport product; valuation bridge; not taxes less subsidies on production",
+          "unit": "GBP million",
+          "value": "265.8"
+        },
+        {
+          "metric": "air_transport_product_total_supply",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Total air transport product supply at purchasers' prices; cross-check equal total use",
+          "unit": "GBP million",
+          "value": "2383.7"
+        },
+        {
+          "metric": "air_transport_product_intermediate_use",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Intermediate use of air transport services product by industries at purchasers' prices",
+          "unit": "GBP million",
+          "value": "640.5"
+        },
+        {
+          "metric": "air_transport_product_household_consumption",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Household final consumption expenditure, Air transport product",
+          "unit": "GBP million",
+          "value": "1286.5"
+        },
+        {
+          "metric": "air_transport_product_exports_nonresident_households",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Exports to non-resident households; reported exports component",
+          "unit": "GBP million",
+          "value": "64.1"
+        },
+        {
+          "metric": "air_transport_product_exports_rest_of_uk",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Air transport product exports to rest of UK",
+          "unit": "GBP million",
+          "value": "382.8"
+        },
+        {
+          "metric": "air_transport_product_exports_rest_of_world",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Air transport product exports to rest of world",
+          "unit": "GBP million",
+          "value": "9.8"
+        },
+        {
+          "metric": "air_transport_product_total_exports",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Reported total exports including non-resident households and rest of UK/world; not UK balance of payments",
+          "unit": "GBP million",
+          "value": "456.7"
+        },
+        {
+          "metric": "air_transport_product_total_final_use",
+          "scope": "Scottish onshore economy, Scottish IO product group 51 Air transport services; product supply and product use, not SIC 51 industry turnover or UK BoP",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Scottish SUT, Dec 2025; reported annual current-price official statistics; uncertainty and revision apply; Total final use at purchasers' prices; final consumption and exports; capital dashes not converted to zero",
+          "unit": "GBP million",
+          "value": "1743.3"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "location": "PDF pp26/226 (0-based 25/225), printed Supply Table page 25 / Combined Use Table page 200, 2022, row 51 Air transport; £m / All in £ millions; supply domestic/imports/taxes/total, demand TIU/household/exports/final use exact column selectors in manifest."
+        }
+      ]
+    }
+  ]
+}

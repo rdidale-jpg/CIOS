@@ -1,0 +1,3391 @@
+{
+  "run_index": 126,
+  "wave": 7,
+  "slot_local": "2027-01-02T10:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "allocated_sector": "Technology",
+  "supplemental_critical_path_sector": "Commercial Aviation",
+  "research_start_main": "89006dcf2a2e302f10b9ba4165230b0d1343e1bb",
+  "main": "89006dcf2a2e302f10b9ba4165230b0d1343e1bb",
+  "exact_expected_parent": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+  "proposed_calibration_only": "32403dca7c0d6ba609fe9e8a954b52ca1c0bd197",
+  "late_calibration_planning_only": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only; no Source, canonical/model, served, certification, production, schedule, merge or deploy mutation. Temporary owner split: wave 1 allocated industry, wave 2 easyJet and UK Commercial Aviation critical path until both trusted current certifications; no additional scheduled opportunity or writer.",
+  "groups": [
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-G-J-FY2022",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "ODS RD6_2122, row 16 (J. Information & Communication); header row 6, monetary cells C16, E16, G16, I16, J16; fiscal year A1; £ million A5; exact original selectors in detailed manifest"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[0]"
+      },
+      "metrics": 5
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-G-J-FY2023",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "ODS RD6_2223, row 16 (J. Information & Communication); header row 6, monetary cells C16, E16, G16, I16, J16; fiscal year A1; £ million A5; exact original selectors in detailed manifest"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[1]"
+      },
+      "metrics": 5
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-G-J-FY2024",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "ODS RD6_2324, row 16 (J. Information & Communication); header row 6, monetary cells C16, E16, G16, I16, K16, L16; fiscal year A1; £ million A5; exact original selectors in detailed manifest"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[2]"
+      },
+      "metrics": 6
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-G-C26-FY2024",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "ODS RDS3_2324, row 28 (C: 26 - Manufacture of computer; electronic and optical products); header row 6, monetary cells C28, E28, G28, I28, K28, L28; fiscal year A1; £ million A5; exact original selectors in detailed manifest"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[3]"
+      },
+      "metrics": 6
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-G-J62-FY2024",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "ODS RDS3_2324, row 49 (J: 62 - Computer programming; consultancy and related activities); header row 6, monetary cells C49, E49, G49, I49, K49, L49; fiscal year A1; £ million A5; exact original selectors in detailed manifest"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[4]"
+      },
+      "metrics": 6
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-G-J63-FY2024",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "ODS RDS3_2324, row 50 (J: 63 - Information service activities); header row 6, monetary cells C50, E50, G50, I50, K50, L50; fiscal year A1; £ million A5; exact original selectors in detailed manifest"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[5]"
+      },
+      "metrics": 6
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-G-M72-FY2024",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "ODS RDS3_2324, row 55 (M: 72 - Scientific research and development); header row 6, monetary cells C55, E55, G55, I55, K55, L55; fiscal year A1; £ million A5; exact original selectors in detailed manifest"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[6]"
+      },
+      "metrics": 6
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-G-AESA-COMPLAINTS-2021",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA21",
+          "location": "Physical/printed PDF p29, Appendix II, Table 11, row EASYJET UK / EUROPE, column Nº RECLAMACIONES, displayed integer 325; footnotes *, **; p28 combined IATA code note; p3 edition date."
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[0]"
+      },
+      "metrics": 1
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-G-AESA-COMPLAINTS-2022",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA22",
+          "location": "Physical/printed PDF p33, Appendix II, Table 11, row EASYJET EUROPE Airlines GmbH, column Nº RECLAMACIONES, displayed integer 347; footnotes *, **; p31 2021 comparator grouping warning."
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[1]"
+      },
+      "metrics": 1
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-G-AESA-COMPLAINTS-2024",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA2324",
+          "location": "Physical/printed PDF p40, Appendix IV, Table 16 bis, row EASYJET EUROPE, column Nº RECLAMACIONES, displayed integer 211 (not passenger claimants 449); footnotes *, **; p3 edition correction, p5 ADR change; pp34–36 distinct 2024 operating-carrier ratios; p39 CY2023 omission under threshold."
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[2]"
+      },
+      "metrics": 1
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-G-FY24-ASSET-STOCK",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2324",
+          "location": "PDF p. 187, Note 6 Other Financial Assets, CIAL paragraph: 31 Mar 2024 £21.9m investment, £26.3m loan; separate £5.7m accrued interest. GBP million narrative."
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-observations.json",
+        "pointer": "$.records[0]"
+      },
+      "metrics": 3
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-G-FY24-EQUITY-CHANGE",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2324",
+          "location": "PDF p. 187, Note 6 Other Financial Assets, separate paragraph During 2023-24: £6.6m equity investment, valuation inclusive of further £2.5m impairment."
+        }
+      ],
+      "requirement_ids": [
+        "UKA-05",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-observations.json",
+        "pointer": "$.records[1]"
+      },
+      "metrics": 2
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-G-FY25-ASSET-STOCK",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2425",
+          "location": "PDF p. 201, Note 6 Other Financial Assets, CIAL paragraph: 31 Mar 2025 £21.9m investment and £36m loan inclusive of £8.8m capitalised interest. GBP million."
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-observations.json",
+        "pointer": "$.records[2]"
+      },
+      "metrics": 3
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-G-FY26-LOAN-STOCK",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2526",
+          "location": "PDF p. 199, Note 6 Other Financial Assets, CIAL loan paragraph: 31 Mar 2026 £39m loan inclusive of £11.8m capitalised interest. GBP million."
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-observations.json",
+        "pointer": "$.records[3]"
+      },
+      "metrics": 2
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-G-APR2025-SUBSIDY-PAYMENT",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2526",
+          "location": "PDF p. 24, narrative Central Government and Public Corporations hypothecated funding, £20m paid in April 2025; cross-confirm p. 199 exact first payment £20m."
+        }
+      ],
+      "requirement_ids": [
+        "UKA-05",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-observations.json",
+        "pointer": "$.records[4]"
+      },
+      "metrics": 1
+    }
+  ],
+  "typed_metric_positions": [
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J-FY2022",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "rd_tax_relief_cost_sme_scheme_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 section J Information and Communication (includes telecom/media); comparator, not UK Technology total",
+      "period": "2021-04-01/2022-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million",
+      "unit": "GBP million",
+      "value": "1270"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J-FY2022",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[1]"
+      },
+      "metric": "rd_tax_relief_cost_rdec_large_company_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 section J Information and Communication (includes telecom/media); comparator, not UK Technology total",
+      "period": "2021-04-01/2022-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million",
+      "unit": "GBP million",
+      "value": "335"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J-FY2022",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[2]"
+      },
+      "metric": "rd_tax_relief_cost_rdec_sme_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 section J Information and Communication (includes telecom/media); comparator, not UK Technology total",
+      "period": "2021-04-01/2022-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million",
+      "unit": "GBP million",
+      "value": "120"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J-FY2022",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[3]"
+      },
+      "metric": "total_rd_tax_relief_cost",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 section J Information and Communication (includes telecom/media); comparator, not UK Technology total",
+      "period": "2021-04-01/2022-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million",
+      "unit": "GBP million",
+      "value": "1725"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J-FY2022",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[4]"
+      },
+      "metric": "qualifying_rd_expenditure_for_tax_relief",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 section J Information and Communication (includes telecom/media); comparator, not UK Technology total",
+      "period": "2021-04-01/2022-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million",
+      "unit": "GBP million",
+      "value": "8895"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J-FY2023",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[0]"
+      },
+      "metric": "rd_tax_relief_cost_sme_scheme_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 section J Information and Communication (includes telecom/media); comparator, not UK Technology total",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; revised; RD1 annual national series status provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million",
+      "unit": "GBP million",
+      "value": "1305"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J-FY2023",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[1]"
+      },
+      "metric": "rd_tax_relief_cost_rdec_large_company_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 section J Information and Communication (includes telecom/media); comparator, not UK Technology total",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; revised; RD1 annual national series status provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million",
+      "unit": "GBP million",
+      "value": "375"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J-FY2023",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[2]"
+      },
+      "metric": "rd_tax_relief_cost_rdec_sme_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 section J Information and Communication (includes telecom/media); comparator, not UK Technology total",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; revised; RD1 annual national series status provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million",
+      "unit": "GBP million",
+      "value": "150"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J-FY2023",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[3]"
+      },
+      "metric": "total_rd_tax_relief_cost",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 section J Information and Communication (includes telecom/media); comparator, not UK Technology total",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; revised; RD1 annual national series status provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million",
+      "unit": "GBP million",
+      "value": "1830"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J-FY2023",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[4]"
+      },
+      "metric": "qualifying_rd_expenditure_for_tax_relief",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 section J Information and Communication (includes telecom/media); comparator, not UK Technology total",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; revised; RD1 annual national series status provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million",
+      "unit": "GBP million",
+      "value": "9570"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[0]"
+      },
+      "metric": "rd_tax_relief_cost_sme_scheme_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 section J Information and Communication (includes telecom/media); comparator, not UK Technology total",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million",
+      "unit": "GBP million",
+      "value": "725"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[1]"
+      },
+      "metric": "rd_tax_relief_cost_sme_intensive_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 section J Information and Communication (includes telecom/media); comparator, not UK Technology total",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million",
+      "unit": "GBP million",
+      "value": "190"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[2]"
+      },
+      "metric": "rd_tax_relief_cost_rdec_large_company_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 section J Information and Communication (includes telecom/media); comparator, not UK Technology total",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million",
+      "unit": "GBP million",
+      "value": "485"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[3]"
+      },
+      "metric": "rd_tax_relief_cost_rdec_sme_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 section J Information and Communication (includes telecom/media); comparator, not UK Technology total",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million",
+      "unit": "GBP million",
+      "value": "230"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[4]"
+      },
+      "metric": "total_rd_tax_relief_cost",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 section J Information and Communication (includes telecom/media); comparator, not UK Technology total",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million",
+      "unit": "GBP million",
+      "value": "1635"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[5]"
+      },
+      "metric": "qualifying_rd_expenditure_for_tax_relief",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 section J Information and Communication (includes telecom/media); comparator, not UK Technology total",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million",
+      "unit": "GBP million",
+      "value": "9490"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-C26-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[3].metrics[0]"
+      },
+      "metric": "rd_tax_relief_cost_sme_scheme_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division C26 Manufacture of computer, electronic and optical products; not semiconductor-only or UK Technology total",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "65"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-C26-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[3].metrics[1]"
+      },
+      "metric": "rd_tax_relief_cost_sme_intensive_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division C26 Manufacture of computer, electronic and optical products; not semiconductor-only or UK Technology total",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "15"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-C26-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[3].metrics[2]"
+      },
+      "metric": "rd_tax_relief_cost_rdec_large_company_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division C26 Manufacture of computer, electronic and optical products; not semiconductor-only or UK Technology total",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "125"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-C26-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[3].metrics[3]"
+      },
+      "metric": "rd_tax_relief_cost_rdec_sme_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division C26 Manufacture of computer, electronic and optical products; not semiconductor-only or UK Technology total",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "40"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-C26-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[3].metrics[4]"
+      },
+      "metric": "total_rd_tax_relief_cost",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division C26 Manufacture of computer, electronic and optical products; not semiconductor-only or UK Technology total",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "250"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-C26-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[3].metrics[5]"
+      },
+      "metric": "qualifying_rd_expenditure_for_tax_relief",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division C26 Manufacture of computer, electronic and optical products; not semiconductor-only or UK Technology total",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "1600"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J62-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[4].metrics[0]"
+      },
+      "metric": "rd_tax_relief_cost_sme_scheme_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division J62 Computer programming, consultancy and related activities; not full software ecosystem",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "570"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J62-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[4].metrics[1]"
+      },
+      "metric": "rd_tax_relief_cost_sme_intensive_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division J62 Computer programming, consultancy and related activities; not full software ecosystem",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "155"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J62-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[4].metrics[2]"
+      },
+      "metric": "rd_tax_relief_cost_rdec_large_company_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division J62 Computer programming, consultancy and related activities; not full software ecosystem",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "365"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J62-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[4].metrics[3]"
+      },
+      "metric": "rd_tax_relief_cost_rdec_sme_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division J62 Computer programming, consultancy and related activities; not full software ecosystem",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "175"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J62-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[4].metrics[4]"
+      },
+      "metric": "total_rd_tax_relief_cost",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division J62 Computer programming, consultancy and related activities; not full software ecosystem",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "1265"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J62-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[4].metrics[5]"
+      },
+      "metric": "qualifying_rd_expenditure_for_tax_relief",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division J62 Computer programming, consultancy and related activities; not full software ecosystem",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "7335"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J63-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[5].metrics[0]"
+      },
+      "metric": "rd_tax_relief_cost_sme_scheme_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division J63 Information service activities; not full cloud/technology ecosystem",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "60"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J63-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[5].metrics[1]"
+      },
+      "metric": "rd_tax_relief_cost_sme_intensive_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division J63 Information service activities; not full cloud/technology ecosystem",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "15"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J63-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[5].metrics[2]"
+      },
+      "metric": "rd_tax_relief_cost_rdec_large_company_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division J63 Information service activities; not full cloud/technology ecosystem",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "35"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J63-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[5].metrics[3]"
+      },
+      "metric": "rd_tax_relief_cost_rdec_sme_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division J63 Information service activities; not full cloud/technology ecosystem",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "15"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J63-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[5].metrics[4]"
+      },
+      "metric": "total_rd_tax_relief_cost",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division J63 Information service activities; not full cloud/technology ecosystem",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "120"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-J63-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[5].metrics[5]"
+      },
+      "metric": "qualifying_rd_expenditure_for_tax_relief",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division J63 Information service activities; not full cloud/technology ecosystem",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "665"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-M72-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[6].metrics[0]"
+      },
+      "metric": "rd_tax_relief_cost_sme_scheme_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division M72 Scientific research and development; broad cross-sector innovation enabling comparator",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "170"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-M72-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[6].metrics[1]"
+      },
+      "metric": "rd_tax_relief_cost_sme_intensive_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division M72 Scientific research and development; broad cross-sector innovation enabling comparator",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "340"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-M72-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[6].metrics[2]"
+      },
+      "metric": "rd_tax_relief_cost_rdec_large_company_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division M72 Scientific research and development; broad cross-sector innovation enabling comparator",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "300"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-M72-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[6].metrics[3]"
+      },
+      "metric": "rd_tax_relief_cost_rdec_sme_claims",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division M72 Scientific research and development; broad cross-sector innovation enabling comparator",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "115"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-M72-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[6].metrics[4]"
+      },
+      "metric": "total_rd_tax_relief_cost",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division M72 Scientific research and development; broad cross-sector innovation enabling comparator",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "930"
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "group_id": "R126-UKT-G-M72-FY2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "pointer": "$.records[6].metrics[5]"
+      },
+      "metric": "qualifying_rd_expenditure_for_tax_relief",
+      "scope": "UK companies claiming HMRC R&D tax relief; registered company primary SIC 2007 division M72 Scientific research and development; broad cross-sector innovation enabling comparator",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "HMRC September 2026 publication; company tax returns received by 31 May 2026; fiscal year containing accounting period end; provisional revised actual-return snapshot, no latest-year grossing; nominal GBP independently rounded to nearest 5 million; unknown two-level SIC excluded",
+      "unit": "GBP million",
+      "value": "4985"
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "group_id": "R126-EZY-G-AESA-COMPLAINTS-2021",
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "complaints_received",
+      "scope": "AESA Spain passenger-rights regulatory incoming complaints attributable jointly to EASYJET UK / EUROPE as displayed (same IATA commercial code grouping; excludes easyJet Switzerland); Regulation 261/2004 and 1107/2006 only, not Group internal complaints or unique passengers.",
+      "period": "2021-01-01/2021-12-31",
+      "basis": "Published AESA Table 11 incoming regulatory complaint count, original column Nº RECLAMACIONES and displayed integer 325; grouped UK/Europe common IATA carrier label; includes NEB transfers and multiple case statuses, outside Reg. 261/1107 excluded.",
+      "unit": "count",
+      "value": "325"
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "group_id": "R126-EZY-G-AESA-COMPLAINTS-2022",
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[1].metrics[0]"
+      },
+      "metric": "complaints_received",
+      "scope": "AESA Spain passenger-rights regulatory incoming complaints for literal EASYJET EUROPE Airlines GmbH legal operating carrier, Regulations 261/2004 and 1107/2006 only; not easyJet plc Group, easyJet UK or internal complaints.",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Published AESA Table 11 incoming regulatory complaint count, original column Nº RECLAMACIONES and displayed integer 347; single Europe carrier row; includes NEB transfers and multiple case statuses, outside Reg. 261/1107 excluded.",
+      "unit": "count",
+      "value": "347"
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "group_id": "R126-EZY-G-AESA-COMPLAINTS-2024",
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[2].metrics[0]"
+      },
+      "metric": "complaints_received",
+      "scope": "AESA Spain passenger-rights regulatory incoming complaints within AESA competence for literal EASYJET EUROPE operating-carrier row, Regulations 261/2004 and 1107/2006, Spain-origin or eligible EU-carrier third-country-arrival flights; not easyJet plc Group, easyJet UK or internal complaints.",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Published AESA Table 16 bis complaints received within regulator competence, original column Nº RECLAMACIONES and displayed integer 211; not adjacent 449 passenger claimants, not company internal complaint volume; statutory informational/ADR reporting changed for flights from 2023-06-02.",
+      "unit": "count",
+      "value": "211"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R126-UKA-G-FY24-ASSET-STOCK",
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "public_airport_equity_carrying_value",
+      "scope": "Welsh Government consolidated account Other Financial Assets related to Cardiff International Airport Limited (CIAL): equity investment via WGC Holdco Limited and direct government loan, not CIAL accounts",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Reported investment valuation at 31 March 2024, net of impairment, via WGC Holdco; creditor/investor account, not company own equity",
+      "unit": "GBP million",
+      "value": "21.9"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R126-UKA-G-FY24-ASSET-STOCK",
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[1]"
+      },
+      "metric": "public_airport_loan_principal",
+      "scope": "Welsh Government consolidated account Other Financial Assets related to Cardiff International Airport Limited (CIAL): equity investment via WGC Holdco Limited and direct government loan, not CIAL accounts",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Reported outstanding loan at 31 March 2024; separate accrued interest disclosed in addition, loan net of write-offs/impairments",
+      "unit": "GBP million",
+      "value": "26.3"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R126-UKA-G-FY24-ASSET-STOCK",
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[2]"
+      },
+      "metric": "public_airport_loan_accrued_interest",
+      "scope": "Welsh Government consolidated account Other Financial Assets related to Cardiff International Airport Limited (CIAL): equity investment via WGC Holdco Limited and direct government loan, not CIAL accounts",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Reported separately accrued loan interest at 31 March 2024, not yet due to Welsh Government; not additive to FY25 inclusive loan",
+      "unit": "GBP million",
+      "value": "5.7"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R126-UKA-G-FY24-EQUITY-CHANGE",
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[0]"
+      },
+      "metric": "public_airport_equity_investment",
+      "scope": "Welsh Government as sole investor via WGC Holdco Limited, CIAL equity financing and valuation decisions (2023-24 annual changes only)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Actual one-off commercial basis equity investment during 2023-24 to implement regulatory next-generation screening technology; not loan or grant",
+      "unit": "GBP million",
+      "value": "6.6"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R126-UKA-G-FY24-EQUITY-CHANGE",
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[1]"
+      },
+      "metric": "public_airport_equity_impairment",
+      "scope": "Welsh Government as sole investor via WGC Holdco Limited, CIAL equity financing and valuation decisions (2023-24 annual changes only)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Reported additional impairment included in 31 March 2024 investment valuation; amount as impairment magnitude, not cash payment",
+      "unit": "GBP million",
+      "value": "2.5"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R126-UKA-G-FY25-ASSET-STOCK",
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[0]"
+      },
+      "metric": "public_airport_equity_carrying_value",
+      "scope": "Welsh Government consolidated account Other Financial Assets related to Cardiff International Airport Limited (CIAL): equity investment via WGC Holdco Limited and direct government loan, not CIAL accounts",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Reported investment in CIAL via WGC Holdco at 31 March 2025, net value in Other Financial Assets, not company own equity",
+      "unit": "GBP million",
+      "value": "21.9"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R126-UKA-G-FY25-ASSET-STOCK",
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[1]"
+      },
+      "metric": "public_airport_loan_balance_including_capitalised_interest",
+      "scope": "Welsh Government consolidated account Other Financial Assets related to Cardiff International Airport Limited (CIAL): equity investment via WGC Holdco Limited and direct government loan, not CIAL accounts",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Reported loan at 31 March 2025 inclusive of capitalised interest; net of write-offs and impairments; not directly comparable with FY24 loan excluding separate accrued interest",
+      "unit": "GBP million",
+      "value": "36"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R126-UKA-G-FY25-ASSET-STOCK",
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[2]"
+      },
+      "metric": "public_airport_loan_capitalised_interest",
+      "scope": "Welsh Government consolidated account Other Financial Assets related to Cardiff International Airport Limited (CIAL): equity investment via WGC Holdco Limited and direct government loan, not CIAL accounts",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Reported capitalised interest embedded in outstanding loan at 31 March 2025, not yet due; component of £36m, not an extra asset",
+      "unit": "GBP million",
+      "value": "8.8"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R126-UKA-G-FY26-LOAN-STOCK",
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-observations.json",
+        "pointer": "$.records[3].metrics[0]"
+      },
+      "metric": "public_airport_loan_balance_including_capitalised_interest",
+      "scope": "Welsh Government direct loan to Cardiff International Airport Limited (CIAL), Other Financial Assets, loan stock only; not CIAL accounts or industry-wide debt",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported loan at 31 March 2026 inclusive of capitalised interest; net of write-offs; component is not additive",
+      "unit": "GBP million",
+      "value": "39"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R126-UKA-G-FY26-LOAN-STOCK",
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-observations.json",
+        "pointer": "$.records[3].metrics[1]"
+      },
+      "metric": "public_airport_loan_capitalised_interest",
+      "scope": "Welsh Government direct loan to Cardiff International Airport Limited (CIAL), Other Financial Assets, loan stock only; not CIAL accounts or industry-wide debt",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported capitalised interest embedded in outstanding loan at 31 March 2026, not yet due; component of £39m, not an extra asset",
+      "unit": "GBP million",
+      "value": "11.8"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R126-UKA-G-APR2025-SUBSIDY-PAYMENT",
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-observations.json",
+        "pointer": "$.records[4].metrics[0]"
+      },
+      "metric": "public_airport_subsidy_payment",
+      "scope": "Welsh Government first actual subsidy payment to Cardiff International Airport under March 2025 approved phased package; April 2025 only",
+      "period": "2025-04-01/2025-04-30",
+      "basis": "Reported first actual hypothecated subsidy payment in April 2025; not entire ten-year ceiling, annual grant total or airport company revenue",
+      "unit": "GBP million",
+      "value": "20"
+    }
+  ],
+  "context_index": [
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-J-COUNT-2022",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD6_2122 row 16 count columns, exact headers row 6; A3:A5; Cover A5:A6"
+        }
+      ],
+      "group_ids": [
+        "R126-UKT-G-J-FY2022"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[0]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-J-COUNT-2023",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD6_2223 row 16 count columns, exact headers row 6; A3:A5; Cover A5:A6"
+        }
+      ],
+      "group_ids": [
+        "R126-UKT-G-J-FY2023"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[1]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-J-COUNT-2024",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD6_2324 row 16 count columns, exact headers row 6; A3:A5; Cover A5:A6"
+        }
+      ],
+      "group_ids": [
+        "R126-UKT-G-J-FY2024"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[2]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-C26-COUNT-2024",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3_2324 row 28 columns B,D,F,H,J with headers row 6; Cover A17:A19"
+        }
+      ],
+      "group_ids": [
+        "R126-UKT-G-C26-FY2024"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[3]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-J62-COUNT-2024",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3_2324 row 49 columns B,D,F,H,J with headers row 6; Cover A17:A19"
+        }
+      ],
+      "group_ids": [
+        "R126-UKT-G-J62-FY2024"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[4]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-J63-COUNT-2024",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3_2324 row 50 columns B,D,F,H,J with headers row 6; Cover A17:A19"
+        }
+      ],
+      "group_ids": [
+        "R126-UKT-G-J63-FY2024"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[5]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-M72-COUNT-2024",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3_2324 row 55 columns B,D,F,H,J with headers row 6; Cover A17:A19"
+        }
+      ],
+      "group_ids": [
+        "R126-UKT-G-M72-FY2024"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[6]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-J-FY2025-HOLD",
+      "kind": "exception",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD6_2425 row 16, headers at row 6; A4 explicit uplift note; Cover rounding; Notes scheme break"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[7]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-C26-FY2025-HOLD",
+      "kind": "exception",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3_2425 row 28, headers at row 6; A4 explicit uplift note; Cover rounding; Notes scheme break"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[8]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-J62-FY2025-HOLD",
+      "kind": "exception",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3_2425 row 49, headers at row 6; A4 explicit uplift note; Cover rounding; Notes scheme break"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[9]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-J63-FY2025-HOLD",
+      "kind": "exception",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3_2425 row 50, headers at row 6; A4 explicit uplift note; Cover rounding; Notes scheme break"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[10]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-M72-FY2025-HOLD",
+      "kind": "exception",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3_2425 row 55, headers at row 6; A4 explicit uplift note; Cover rounding; Notes scheme break"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[11]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-REGISTERED-REGION",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-10",
+        "UKT-13",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS2_2324 J Information and Communication rows 18, 38, 58, 78, 98, 118, 138, 158, 178, 198, 218, 238; columns K,L,M; Cover A13:A16"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[12]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-SCOPE",
+      "kind": "context",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-13",
+        "UKT-16",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD6 A1:A5 and sector labels; Cover A1:A6; Notes"
+        },
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "Cover A13:A19; RDS3 title/headings and row labels"
+        }
+      ],
+      "group_ids": [
+        "R126-UKT-G-J-FY2022",
+        "R126-UKT-G-J-FY2023",
+        "R126-UKT-G-J-FY2024",
+        "R126-UKT-G-C26-FY2024",
+        "R126-UKT-G-J62-FY2024",
+        "R126-UKT-G-J63-FY2024",
+        "R126-UKT-G-M72-FY2024"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[13]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-MECHANISM",
+      "kind": "analysis",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "Notes A3:A5; RD6 J rows; Cover A5:A6"
+        },
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "Cover A5:A8; RDS3 current/historical rows"
+        }
+      ],
+      "group_ids": [
+        "R126-UKT-G-J-FY2022",
+        "R126-UKT-G-J-FY2023",
+        "R126-UKT-G-J-FY2024",
+        "R126-UKT-G-C26-FY2024",
+        "R126-UKT-G-J62-FY2024",
+        "R126-UKT-G-J63-FY2024",
+        "R126-UKT-G-M72-FY2024"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[14]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-CORROBORATION",
+      "kind": "context",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-06",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD6_2324 J16 J16:L16 and RD6_2425 J row N16:P16; Cover rounding"
+        },
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3_2324/RDS3_2425 J row J44:L44"
+        }
+      ],
+      "group_ids": [
+        "R126-UKT-G-J-FY2022",
+        "R126-UKT-G-J-FY2023",
+        "R126-UKT-G-J-FY2024"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[15]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-SOURCE-HOLD",
+      "kind": "exception",
+      "requirement_ids": [
+        "UKT-06",
+        "UKT-15",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "Stable original and Cover"
+        },
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "Stable original and Cover"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[16]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-PERIOD-HOLD",
+      "kind": "exception",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD1/RD2 annual status; Notes; RD6_2425 A4; Cover A7"
+        },
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "Cover A5:A8; RDS3 current-year A4"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[17]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-P61",
+      "kind": "industry_aggregation",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-08",
+        "UKT-09",
+        "UKT-16",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD6 sector rows; Cover notes"
+        },
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3 two-level, RDS2 geographic unit, Cover limitations"
+        }
+      ],
+      "group_ids": [
+        "R126-UKT-G-J-FY2022",
+        "R126-UKT-G-J-FY2023",
+        "R126-UKT-G-J-FY2024",
+        "R126-UKT-G-C26-FY2024",
+        "R126-UKT-G-J62-FY2024",
+        "R126-UKT-G-J63-FY2024",
+        "R126-UKT-G-M72-FY2024"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[18]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-VIEWS",
+      "kind": "presentation",
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD6 J historical rows"
+        },
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3 and RDS2 scoped rows"
+        }
+      ],
+      "group_ids": [
+        "R126-UKT-G-J-FY2022",
+        "R126-UKT-G-J-FY2023",
+        "R126-UKT-G-J-FY2024",
+        "R126-UKT-G-C26-FY2024",
+        "R126-UKT-G-J62-FY2024",
+        "R126-UKT-G-J63-FY2024",
+        "R126-UKT-G-M72-FY2024"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[19]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-LIVE-HOLD",
+      "kind": "exception",
+      "requirement_ids": [
+        "UKT-07",
+        "UKT-12",
+        "UKT-14",
+        "UKT-15",
+        "UKT-17",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "source_refs": [],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[20]"
+      }
+    },
+    {
+      "strand": "UKT",
+      "enterprise": "UK Technology",
+      "id": "R126-UKT-C-NEXT",
+      "kind": "recommendation",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-12",
+        "UKT-14",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKT-S-rd-main-ods",
+          "location": "RD6 and Cover"
+        },
+        {
+          "source_id": "R126-UKT-S-rd-supp-ods",
+          "location": "RDS3 and Cover"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-technology-certification-industry-context.json",
+        "pointer": "$.context_items[21]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-C-01",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-P01",
+        "R75-EZJ-P03",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA21",
+          "location": "Physical/printed PDF p29, Appendix II, Table 11, row EASYJET UK / EUROPE, column Nº RECLAMACIONES, displayed integer 325; footnotes *, **; p28 combined IATA code note; p3 edition date."
+        },
+        {
+          "source_id": "R126-EZY-S-AESA22",
+          "location": "Physical/printed PDF p33, Appendix II, Table 11, row EASYJET EUROPE Airlines GmbH, column Nº RECLAMACIONES, displayed integer 347; footnotes *, **; p31 2021 comparator grouping warning."
+        },
+        {
+          "source_id": "R126-EZY-S-AESA2324",
+          "location": "Physical/printed PDF p40, Appendix IV, Table 16 bis, row EASYJET EUROPE, column Nº RECLAMACIONES, displayed integer 211 (not passenger claimants 449); footnotes *, **; p3 edition correction, p5 ADR change; pp34–36 distinct 2024 operating-carrier ratios; p39 CY2023 omission under threshold."
+        }
+      ],
+      "group_ids": [
+        "R126-EZY-G-AESA-COMPLAINTS-2021",
+        "R126-EZY-G-AESA-COMPLAINTS-2022",
+        "R126-EZY-G-AESA-COMPLAINTS-2024"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[0]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-C-02",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F30",
+        "R75-EZJ-P03",
+        "R75-EZJ-P06",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA2324",
+          "location": "PDF p5 §1 introduction, procedure change"
+        },
+        {
+          "source_id": "R126-EZY-S-AESA25",
+          "location": "PDF p5 §1 introduction, coexistence through 2028-06-01"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[1]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-C-03",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P07",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA2324",
+          "location": "PDF pp29–30 and caption p31 (Table 14, 2023); pp34–36 and caption p36 (Table 14 repeated, 2024): operating carrier claimant ratios per 100,000"
+        },
+        {
+          "source_id": "R126-EZY-S-AESA25",
+          "location": "PDF pp30–31 Table 14, original displayed 4,30 / 3,37 / 2,37 per 100.000; p31 footnotes"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[2]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-C-04",
+      "kind": "exception",
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F04",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P03",
+        "R75-EZJ-P07",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA2324",
+          "location": "PDF p39 Appendix III Table 15 threshold/Other group"
+        },
+        {
+          "source_id": "R126-EZY-S-AESA25",
+          "location": "PDF p33 Appendix II Table 15 admitted RAL threshold/Other group"
+        }
+      ],
+      "group_ids": [
+        "R126-EZY-G-AESA-COMPLAINTS-2021",
+        "R126-EZY-G-AESA-COMPLAINTS-2022",
+        "R126-EZY-G-AESA-COMPLAINTS-2024"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[3]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-C-05",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F18",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-UKRI-EZY",
+          "location": "JSON $.awardListItem.{projectTitle,projectStatus,grantRefNumber,totalGrantValue,startDate,endDate,leadOrgName,fundingOrgLongName}; $.participantValues[1].{organisationName,projectCost,grantOffer}; $.awardAdditionalData.{hasOutcomes,hasPublications,call}; $.lastPublishedUpdateDate."
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[4]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-C-06",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-UKRI-EZY",
+          "location": "$.awardListItem.totalGrantValue and $.participantValues[1].projectCost, grantOffer; exact award participant and dates"
+        },
+        {
+          "source_id": "R126-EZY-S-UKRIDOC",
+          "location": "OpenAPI schema participantValues/projectCost and grantOffer; awardListItem/totalGrantValue"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[5]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-C-07",
+      "kind": "exception",
+      "requirement_ids": [
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F30",
+        "R75-EZJ-P04",
+        "R75-EZJ-P06",
+        "R75-EZJ-M05",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-UKRI-EZY",
+          "location": "JSON $.awardListItem.{projectTitle,projectStatus,grantRefNumber,totalGrantValue,startDate,endDate,leadOrgName,fundingOrgLongName}; $.participantValues[1].{organisationName,projectCost,grantOffer}; $.awardAdditionalData.{hasOutcomes,hasPublications,call}; $.lastPublishedUpdateDate."
+        },
+        {
+          "source_id": "R126-EZY-S-UKRIDOC",
+          "location": "OpenAPI schema participantValues projectCost, grantOffer descriptions; awardListItem totalGrantValue, startDate, endDate; defines grant offered to participant and entire grant value; no currency property."
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[6]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-C-08",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-F31",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-CH234",
+          "location": "Company 03034606; #mortgage-heading (0303 4606 0234); #mortgage-created-on; #mortgage-delivered-on; #mortgage-status; #persons-entitled-1; #mortgage-particulars asset type/mark; #mortgage-created-type MR01."
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[7]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-C-09",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-F31",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-CH235",
+          "location": "Company 03034606; #mortgage-heading (0303 4606 0235); #mortgage-created-on; #mortgage-delivered-on; #mortgage-status; #persons-entitled-1; #mortgage-particulars asset type/mark; #mortgage-created-type MR01."
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[8]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-C-10",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-F31",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-CH236",
+          "location": "Company 03034606; #mortgage-heading (0303 4606 0236); #mortgage-created-on; #mortgage-delivered-on; #mortgage-status; #persons-entitled-1; #mortgage-particulars asset type/mark; #mortgage-created-type MR01."
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[9]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-C-11",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-F31",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-CH237",
+          "location": "Company 03034606; #mortgage-heading (0303 4606 0237); #mortgage-created-on; #mortgage-delivered-on; #mortgage-status; #persons-entitled-1; #mortgage-particulars asset type/mark; #mortgage-created-type MR01."
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[10]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-C-12",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-F31",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-CH238",
+          "location": "Company 03034606; #mortgage-heading (0303 4606 0238); #mortgage-created-on; #mortgage-delivered-on; #mortgage-status; #persons-entitled-1; #mortgage-particulars asset type/mark; #mortgage-created-type MR01."
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[11]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-C-13",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-CHLIST",
+          "location": "h2 company identity; #company-mortgages 236 charges registered; adjacent filter summary 125 outstanding, 111 satisfied, 0 part satisfied; newest charge codes."
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[12]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-C-14",
+      "kind": "analysis",
+      "requirement_ids": [
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F10",
+        "R75-EZJ-F12",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA2324",
+          "location": "Physical/printed PDF p40, Appendix IV, Table 16 bis, row EASYJET EUROPE, column Nº RECLAMACIONES, displayed integer 211 (not passenger claimants 449); footnotes *, **; p3 edition correction, p5 ADR change; pp34–36 distinct 2024 operating-carrier ratios; p39 CY2023 omission under threshold."
+        },
+        {
+          "source_id": "R126-EZY-S-AESA25",
+          "location": "Physical PDF pp30–31 Table 14 separate carrier row ratios; p33 Table 15 only named rows above 200 admitted RAL complaints; p5 procedure coexistence."
+        },
+        {
+          "source_id": "R126-EZY-S-UKRI-EZY",
+          "location": "JSON $.awardListItem.{projectTitle,projectStatus,grantRefNumber,totalGrantValue,startDate,endDate,leadOrgName,fundingOrgLongName}; $.participantValues[1].{organisationName,projectCost,grantOffer}; $.awardAdditionalData.{hasOutcomes,hasPublications,call}; $.lastPublishedUpdateDate."
+        },
+        {
+          "source_id": "R126-EZY-S-CHLIST",
+          "location": "h2 company identity; #company-mortgages 236 charges registered; adjacent filter summary 125 outstanding, 111 satisfied, 0 part satisfied; newest charge codes."
+        }
+      ],
+      "group_ids": [
+        "R126-EZY-G-AESA-COMPLAINTS-2021",
+        "R126-EZY-G-AESA-COMPLAINTS-2022",
+        "R126-EZY-G-AESA-COMPLAINTS-2024"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[13]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-C-15",
+      "kind": "presentation",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA2324",
+          "location": "Physical/printed PDF p40, Appendix IV, Table 16 bis, row EASYJET EUROPE, column Nº RECLAMACIONES, displayed integer 211 (not passenger claimants 449); footnotes *, **; p3 edition correction, p5 ADR change; pp34–36 distinct 2024 operating-carrier ratios; p39 CY2023 omission under threshold."
+        },
+        {
+          "source_id": "R126-EZY-S-AESA25",
+          "location": "Physical PDF pp30–31 Table 14 separate carrier row ratios; p33 Table 15 only named rows above 200 admitted RAL complaints; p5 procedure coexistence."
+        },
+        {
+          "source_id": "R126-EZY-S-UKRI-EZY",
+          "location": "JSON $.awardListItem.{projectTitle,projectStatus,grantRefNumber,totalGrantValue,startDate,endDate,leadOrgName,fundingOrgLongName}; $.participantValues[1].{organisationName,projectCost,grantOffer}; $.awardAdditionalData.{hasOutcomes,hasPublications,call}; $.lastPublishedUpdateDate."
+        },
+        {
+          "source_id": "R126-EZY-S-CH238",
+          "location": "Company 03034606; #mortgage-heading (0303 4606 0238); #mortgage-created-on; #mortgage-delivered-on; #mortgage-status; #persons-entitled-1; #mortgage-particulars asset type/mark; #mortgage-created-type MR01."
+        }
+      ],
+      "group_ids": [
+        "R126-EZY-G-AESA-COMPLAINTS-2021",
+        "R126-EZY-G-AESA-COMPLAINTS-2022",
+        "R126-EZY-G-AESA-COMPLAINTS-2024"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[14]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-C-16",
+      "kind": "recommendation",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-F31",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA2324",
+          "location": "Physical/printed PDF p40, Appendix IV, Table 16 bis, row EASYJET EUROPE, column Nº RECLAMACIONES, displayed integer 211 (not passenger claimants 449); footnotes *, **; p3 edition correction, p5 ADR change; pp34–36 distinct 2024 operating-carrier ratios; p39 CY2023 omission under threshold."
+        },
+        {
+          "source_id": "R126-EZY-S-AESA25",
+          "location": "Physical PDF pp30–31 Table 14 separate carrier row ratios; p33 Table 15 only named rows above 200 admitted RAL complaints; p5 procedure coexistence."
+        },
+        {
+          "source_id": "R126-EZY-S-UKRI-EZY",
+          "location": "JSON $.awardListItem.{projectTitle,projectStatus,grantRefNumber,totalGrantValue,startDate,endDate,leadOrgName,fundingOrgLongName}; $.participantValues[1].{organisationName,projectCost,grantOffer}; $.awardAdditionalData.{hasOutcomes,hasPublications,call}; $.lastPublishedUpdateDate."
+        },
+        {
+          "source_id": "R126-EZY-S-CHLIST",
+          "location": "h2 company identity; #company-mortgages 236 charges registered; adjacent filter summary 125 outstanding, 111 satisfied, 0 part satisfied; newest charge codes."
+        }
+      ],
+      "group_ids": [
+        "R126-EZY-G-AESA-COMPLAINTS-2021",
+        "R126-EZY-G-AESA-COMPLAINTS-2022",
+        "R126-EZY-G-AESA-COMPLAINTS-2024"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[15]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-C-17",
+      "kind": "exception",
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F04",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-P03",
+        "R75-EZJ-P07",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13"
+      ],
+      "source_refs": [],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[16]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R126-EZY-C-18",
+      "kind": "industry_aggregation",
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F05",
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F12",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P05",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA2324",
+          "location": "Physical/printed PDF p40, Appendix IV, Table 16 bis, row EASYJET EUROPE, column Nº RECLAMACIONES, displayed integer 211 (not passenger claimants 449); footnotes *, **; p3 edition correction, p5 ADR change; pp34–36 distinct 2024 operating-carrier ratios; p39 CY2023 omission under threshold."
+        },
+        {
+          "source_id": "R126-EZY-S-UKRI-EZY",
+          "location": "JSON $.awardListItem.{projectTitle,projectStatus,grantRefNumber,totalGrantValue,startDate,endDate,leadOrgName,fundingOrgLongName}; $.participantValues[1].{organisationName,projectCost,grantOffer}; $.awardAdditionalData.{hasOutcomes,hasPublications,call}; $.lastPublishedUpdateDate."
+        },
+        {
+          "source_id": "R126-EZY-S-CHLIST",
+          "location": "h2 company identity; #company-mortgages 236 charges registered; adjacent filter summary 125 outstanding, 111 satisfied, 0 part satisfied; newest charge codes."
+        }
+      ],
+      "group_ids": [
+        "R126-EZY-G-AESA-COMPLAINTS-2021",
+        "R126-EZY-G-AESA-COMPLAINTS-2022",
+        "R126-EZY-G-AESA-COMPLAINTS-2024"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[17]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-C-ROLE-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-05",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-20",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2324",
+          "location": "PDF p. 187 CIAL investor/loan paragraphs; p. 212 events after reporting period"
+        },
+        {
+          "source_id": "R126-UKA-S-wg-2425",
+          "location": "PDF p. 226 CIAL subsidiary and subsidy paragraph"
+        },
+        {
+          "source_id": "R126-UKA-S-wg-2526",
+          "location": "PDF p. 199 direct loan and equity; p. 225 assurance letter"
+        }
+      ],
+      "group_ids": [
+        "R126-UKA-G-FY24-ASSET-STOCK",
+        "R126-UKA-G-FY24-EQUITY-CHANGE",
+        "R126-UKA-G-FY25-ASSET-STOCK",
+        "R126-UKA-G-FY26-LOAN-STOCK",
+        "R126-UKA-G-APR2025-SUBSIDY-PAYMENT"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[0]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-C-LOAN-RECONCILIATION",
+      "kind": "exception",
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-12",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2324",
+          "location": "PDF p. 187 CIAL 31 March 2024 and 2023 comparison and extra accrued interest"
+        },
+        {
+          "source_id": "R126-UKA-S-wg-2425",
+          "location": "PDF p. 201 CIAL FY25 inclusive loan and FY24 separate interest comparative"
+        },
+        {
+          "source_id": "R126-UKA-S-wg-2526",
+          "location": "PDF p. 199 CIAL FY26 inclusive loan and FY25 comparative"
+        }
+      ],
+      "group_ids": [
+        "R126-UKA-G-FY24-ASSET-STOCK",
+        "R126-UKA-G-FY25-ASSET-STOCK",
+        "R126-UKA-G-FY26-LOAN-STOCK"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[1]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-C-EQUITY-MECHANISM",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKA-05",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2324",
+          "location": "PDF p. 187 one-off commercial equity investment and valuation paragraph"
+        }
+      ],
+      "group_ids": [
+        "R126-UKA-G-FY24-ASSET-STOCK",
+        "R126-UKA-G-FY24-EQUITY-CHANGE"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[2]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-C-EQUITY-IMPAIRMENT",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2526",
+          "location": "PDF p. 199 Note 6 equity impairment narrative; p. 223 WGC Holdco footnote b"
+        }
+      ],
+      "group_ids": [
+        "R126-UKA-G-FY24-ASSET-STOCK",
+        "R126-UKA-G-FY25-ASSET-STOCK",
+        "R126-UKA-G-FY26-LOAN-STOCK"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[3]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-C-SUBSIDY-LIFECYCLE",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-05",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2425",
+          "location": "PDF pp. 201, 226 subsidy approval and post-period first payment"
+        },
+        {
+          "source_id": "R126-UKA-S-wg-2526",
+          "location": "PDF pp. 24, 119, 199, 225 subsidy, challenge and assurance"
+        }
+      ],
+      "group_ids": [
+        "R126-UKA-G-APR2025-SUBSIDY-PAYMENT"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[4]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-C-SURVEY-2023",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-security-2023",
+          "location": "HTML §§1, 2, 4–7: about release, overall 2023, survey question basis and rounded values"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[5]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-C-SURVEY-2024",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-security-2024",
+          "location": "HTML §§1,2,3,4,5,6,7,8: population, outcomes, comparative core and question basis"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[6]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-C-SURVEY-2025",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-security-2025",
+          "location": "HTML §§1,2,3,4,5,6,7,8: population, outcomes, core and acceptance exclusion"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[7]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-C-CORE-COMPARISON",
+      "kind": "industry_aggregation",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-security-2023",
+          "location": "HTML §§1–2 five airport scope and headline figures"
+        },
+        {
+          "source_id": "R126-UKA-S-security-2024",
+          "location": "HTML §3 2024 vs 2023 comparison, same five airports"
+        },
+        {
+          "source_id": "R126-UKA-S-security-2025",
+          "location": "HTML §3 Core airports, comparison 2024 vs 2025"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[8]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-C-SURVEY-BREAKS",
+      "kind": "exception",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-security-2024",
+          "location": "HTML §§6–8 most-satisfied introduction and base numbers/bias"
+        },
+        {
+          "source_id": "R126-UKA-S-security-2025",
+          "location": "HTML §§6–8 answer options, perceived times, base numbers, Luton exclusion; rounding and Manchester footnotes"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[9]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-C-TRANSFORM-OBS",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-security-2023",
+          "location": "HTML §1 resumption and implementation pre-rollout"
+        },
+        {
+          "source_id": "R126-UKA-S-security-2024",
+          "location": "HTML §1 NGSC implementation"
+        },
+        {
+          "source_id": "R126-UKA-S-security-2025",
+          "location": "HTML §1 NGSC implementation and completion"
+        },
+        {
+          "source_id": "R126-UKA-S-wg-2324",
+          "location": "PDF p. 187 actual technology-related equity investment"
+        }
+      ],
+      "group_ids": [
+        "R126-UKA-G-FY24-EQUITY-CHANGE"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[10]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-C-PUBLICATION-RISK",
+      "kind": "exception",
+      "requirement_ids": [
+        "UKA-06",
+        "UKA-16",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-security-2025",
+          "location": "HTML opening proposed discontinuation notice, update 24 September 2026"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[11]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-C-PRESENTATION",
+      "kind": "presentation",
+      "requirement_ids": [
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2324",
+          "location": "PDF p. 187 equity/loan descriptions"
+        },
+        {
+          "source_id": "R126-UKA-S-wg-2425",
+          "location": "PDF p. 201 comparable value and basis break"
+        },
+        {
+          "source_id": "R126-UKA-S-wg-2526",
+          "location": "PDF pp. 24, 119, 199, 223, 225 financing and legal events"
+        },
+        {
+          "source_id": "R126-UKA-S-security-2025",
+          "location": "HTML §§1–3 selected sample and core comparison"
+        }
+      ],
+      "group_ids": [
+        "R126-UKA-G-FY24-ASSET-STOCK",
+        "R126-UKA-G-FY24-EQUITY-CHANGE",
+        "R126-UKA-G-FY25-ASSET-STOCK",
+        "R126-UKA-G-FY26-LOAN-STOCK",
+        "R126-UKA-G-APR2025-SUBSIDY-PAYMENT"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[12]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-C-NEXT",
+      "kind": "recommendation",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2526",
+          "location": "PDF p. 199 public exposure, p. 225 post-period hearing"
+        },
+        {
+          "source_id": "R126-UKA-S-security-2025",
+          "location": "HTML §§1–3 core outcomes, §8 acceptance, proposed discontinuation"
+        }
+      ],
+      "group_ids": [
+        "R126-UKA-G-FY24-ASSET-STOCK",
+        "R126-UKA-G-FY24-EQUITY-CHANGE",
+        "R126-UKA-G-FY25-ASSET-STOCK",
+        "R126-UKA-G-FY26-LOAN-STOCK",
+        "R126-UKA-G-APR2025-SUBSIDY-PAYMENT"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[13]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R126-UKA-C-ASSESSMENT-HOLD",
+      "kind": "exception",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-126-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[14]"
+      }
+    }
+  ],
+  "gate": "candidate only; actual semantic novelty and whole-group acceptance independently required"
+}

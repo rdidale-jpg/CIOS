@@ -1,0 +1,2105 @@
+{
+  "run_index": 101,
+  "wave": 7,
+  "slot_local": "2027-01-01T09:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "4addf4a3b894dc3acf4937b3cde2a641826c1044",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only; no Source admission, eligible claim extension, canonical/model/served change, certification, integration, release or deployment.",
+  "sources": [
+    {
+      "source_id": "R101-NG-S-OVERVIEW",
+      "url": "https://www.nytransco.com/overview",
+      "sha256": "b07cdcbb0a88794545fc29329406a703de3833e07f1863040337acd121d6e8b8",
+      "publisher": "New York Transco LLC",
+      "title": "New York Transco Overview",
+      "document_date": null,
+      "document_date_basis": "Undated live operator page at retrieval; copyright footer 2026 not publication date",
+      "reporting_period": "Snapshot; current at retrieval, date of assertions not given",
+      "retrieval_date": "2027-01-01",
+      "retrieval_scope": "Official publisher/host original; HTTP 200 queryless complete bytes SHA-256; no protected raw publication",
+      "original_format": "HTML",
+      "original_byte_count": 217434,
+      "scope": "NY Transco legal/operating identity and parent-group affiliations",
+      "locator": "What Sets Us Apart; Our Priorities; opening remit",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research factual extraction and original-word synopsis only; no Source permission inferred. Independent rights, lawful use, operation, purpose, audience, active revision and withdrawal check remain open.",
+      "lifecycle": "Unverified; no created expiry/withdrawal; historical as reported not current endorsement",
+      "limitation": "Self-description; no stake % or legal chain to ultimate NG plc",
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "disposition": "No comparator exact hits; independent identity and semantic novelty still open."
+      },
+      "original_url": "https://www.nytransco.com/overview",
+      "original_sha256": "b07cdcbb0a88794545fc29329406a703de3833e07f1863040337acd121d6e8b8",
+      "strand": "NG",
+      "rights": "Exact use and rights remain independently unverified; candidate synopsis only, no new rights or permission inferred.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-NG-S-SERVICES",
+      "url": "https://www.nytransco.com/services",
+      "sha256": "ed15eb48732573669e7d2a203fea20ec3345e8397fcc75f1a14c78a6bce83756",
+      "publisher": "New York Transco LLC",
+      "title": "Services",
+      "document_date": null,
+      "document_date_basis": "Undated operator page at retrieval",
+      "reporting_period": "Snapshot; tariff mechanism not independently current",
+      "retrieval_date": "2027-01-01",
+      "retrieval_scope": "Official publisher/host original; HTTP 200 queryless complete bytes SHA-256; no protected raw publication",
+      "original_format": "HTML",
+      "original_byte_count": 176385,
+      "scope": "NY Transco service and regulatory billing mechanism",
+      "locator": "Transmission Services; Annual Informational Filing and Revenue Requirement Determination; Revenue Requirement Determination",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research factual extraction and original-word synopsis only; no Source permission inferred. Independent rights, lawful use, operation, purpose, audience, active revision and withdrawal check remain open.",
+      "lifecycle": "Unverified; no created expiry/withdrawal; historical as reported not current endorsement",
+      "limitation": "Explains rate process, not actual earnings, net costs or verified named load-serving counterparties",
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "disposition": "No comparator exact hits; independent identity and semantic novelty still open."
+      },
+      "original_url": "https://www.nytransco.com/services",
+      "original_sha256": "ed15eb48732573669e7d2a203fea20ec3345e8397fcc75f1a14c78a6bce83756",
+      "strand": "NG",
+      "rights": "Exact use and rights remain independently unverified; candidate synopsis only, no new rights or permission inferred.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-NG-S-FERC",
+      "url": "https://www.nytransco.com/ferc-information",
+      "sha256": "1c57241b102b0776c3c24b9634f4ae01c6aeab800a6b729984a71647e1892cd4",
+      "publisher": "New York Transco LLC",
+      "title": "FERC Information",
+      "document_date": null,
+      "document_date_basis": "Undated operator disclosure",
+      "reporting_period": "Snapshot; effective dates not given",
+      "retrieval_date": "2027-01-01",
+      "retrieval_scope": "Official publisher/host original; HTTP 200 queryless complete bytes SHA-256; no protected raw publication",
+      "original_format": "HTML",
+      "original_byte_count": 171692,
+      "scope": "NY Transco affiliate market functions and outsourced transmission/marketing functions",
+      "locator": "Affiliates With Market Function Employees; Transmission Function Employee Information; Transfer of Transmission/Marketing Employees",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research factual extraction and original-word synopsis only; no Source permission inferred. Independent rights, lawful use, operation, purpose, audience, active revision and withdrawal check remain open.",
+      "lifecycle": "Unverified; no created expiry/withdrawal; historical as reported not current endorsement",
+      "limitation": "No contract text/date/value, named customer, precise transmission vs marketing allocation or consent review",
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "disposition": "No comparator exact hits; independent identity and semantic novelty still open."
+      },
+      "original_url": "https://www.nytransco.com/ferc-information",
+      "original_sha256": "1c57241b102b0776c3c24b9634f4ae01c6aeab800a6b729984a71647e1892cd4",
+      "strand": "NG",
+      "rights": "Exact use and rights remain independently unverified; candidate synopsis only, no new rights or permission inferred.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-NG-S-TEAM",
+      "url": "https://www.nytransco.com/our-team",
+      "sha256": "f19678f52ec552e6da927ae5d723525471b372d1d57208a5617085dddbf20ed0",
+      "publisher": "New York Transco LLC",
+      "title": "Our Team",
+      "document_date": null,
+      "document_date_basis": "Undated operator leadership page; president/general counsel start dates disclosed",
+      "reporting_period": "Snapshot; as read 2027-01-01; specific start dates in context",
+      "retrieval_date": "2027-01-01",
+      "retrieval_scope": "Official publisher/host original; HTTP 200 queryless complete bytes SHA-256; no protected raw publication",
+      "original_format": "HTML",
+      "original_byte_count": 324987,
+      "scope": "NY Transco (not National Grid leadership)",
+      "locator": "Our Officers, Directors & Department Leads",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research factual extraction and original-word synopsis only; no Source permission inferred. Independent rights, lawful use, operation, purpose, audience, active revision and withdrawal check remain open.",
+      "lifecycle": "Unverified; no created expiry/withdrawal; historical as reported not current endorsement",
+      "limitation": "Page alignment for the two officers is inconsistent; bio prose only used, no personal information or decision rights assumed",
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "disposition": "No comparator exact hits; independent identity and semantic novelty still open."
+      },
+      "original_url": "https://www.nytransco.com/our-team",
+      "original_sha256": "f19678f52ec552e6da927ae5d723525471b372d1d57208a5617085dddbf20ed0",
+      "strand": "NG",
+      "rights": "Exact use and rights remain independently unverified; candidate synopsis only, no new rights or permission inferred.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-NG-S-FAQ",
+      "url": "https://www.propelnyenergy.com/faqs",
+      "sha256": "60cfc20eceae3c62498f774f3c4a8578ba90deee6b4e4891fe8681c9bd9232d8",
+      "publisher": "Propel NY Energy project sponsors",
+      "title": "FAQs",
+      "document_date": null,
+      "document_date_basis": "Undated project FAQ",
+      "reporting_period": "Snapshot; schedule described as estimate and may lag 2026-11-20 update",
+      "retrieval_date": "2027-01-01",
+      "retrieval_scope": "Official publisher/host original; HTTP 200 queryless complete bytes SHA-256; no protected raw publication",
+      "original_format": "HTML",
+      "original_byte_count": 199075,
+      "scope": "Whole US Propel NY transmission project, all sponsors",
+      "locator": "Process: anticipated construction; Benefits: project cost, who pays",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research factual extraction and original-word synopsis only; no Source permission inferred. Independent rights, lawful use, operation, purpose, audience, active revision and withdrawal check remain open.",
+      "lifecycle": "Unverified; no created expiry/withdrawal; historical as reported not current endorsement",
+      "limitation": "Earlier estimated 2026 construction start conflicts with later dated forecast; project budget not realised expenditure; route subject to approvals",
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "disposition": "No comparator exact hits; independent identity and semantic novelty still open."
+      },
+      "original_url": "https://www.propelnyenergy.com/faqs",
+      "original_sha256": "60cfc20eceae3c62498f774f3c4a8578ba90deee6b4e4891fe8681c9bd9232d8",
+      "strand": "NG",
+      "rights": "Exact use and rights remain independently unverified; candidate synopsis only, no new rights or permission inferred.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-NG-S-ENERGIZED",
+      "url": "https://www.nytransco.com/energized",
+      "sha256": "b820285f9fdf7d75eff0326326370525dd1170ebd43454f4762091d3e522a844",
+      "publisher": "New York Transco LLC",
+      "title": "Energized Projects",
+      "document_date": null,
+      "document_date_basis": "Undated operator catalogue; milestones dated only by month/season/year where given",
+      "reporting_period": "Operator snapshot; historical project outcomes through December 2025 as disclosed",
+      "retrieval_date": "2027-01-01",
+      "retrieval_scope": "Official publisher/host original; HTTP 200 queryless complete bytes SHA-256; no protected raw publication",
+      "original_format": "HTML",
+      "original_byte_count": 301713,
+      "scope": "NY Transco operated US transmission assets; project-specific",
+      "locator": "Dover Station; New York Energy Solution; Fraser to Coopers Corners; Rock Tavern to Sugarloaf; Ramapo to Rock Tavern; Staten Island Unbottling",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research factual extraction and original-word synopsis only; no Source permission inferred. Independent rights, lawful use, operation, purpose, audience, active revision and withdrawal check remain open.",
+      "lifecycle": "Unverified; no created expiry/withdrawal; historical as reported not current endorsement",
+      "limitation": "Operator claims; miles, dates, ratings and conditional power transfer not annual throughput or independently measured reliability",
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "disposition": "No comparator exact hits; independent identity and semantic novelty still open."
+      },
+      "original_url": "https://www.nytransco.com/energized",
+      "original_sha256": "b820285f9fdf7d75eff0326326370525dd1170ebd43454f4762091d3e522a844",
+      "strand": "NG",
+      "rights": "Exact use and rights remain independently unverified; candidate synopsis only, no new rights or permission inferred.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-NG-S-NYPA26",
+      "url": "https://www.nypa.gov/News/Press-Releases/2026/20261120-propel",
+      "sha256": "053dbceb3eff148dc14a6b598d822979bbf3374160420649a71f51f53c4404d9",
+      "publisher": "New York Power Authority / NY Transco",
+      "title": "Propel NY Energy advances towards construction following approval of phase 1 and 2 construction plans",
+      "document_date": "2026-11-20",
+      "document_date_basis": "Published date / release date printed",
+      "reporting_period": "As-of 2026-11-20; approval and procurement milestones dated, future schedule conditional",
+      "retrieval_date": "2027-01-01",
+      "retrieval_scope": "Official publisher/host original; HTTP 200 queryless complete bytes SHA-256; no protected raw publication",
+      "original_format": "HTML",
+      "original_byte_count": 250508,
+      "scope": "Whole Propel NY project; not NG direct procurement or owned assets",
+      "locator": "Opening; EM&CP Phase 1; EM&CP Phase 2; Transmission Cable; construction scheduling paragraph",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research factual extraction and original-word synopsis only; no Source permission inferred. Independent rights, lawful use, operation, purpose, audience, active revision and withdrawal check remain open.",
+      "lifecycle": "Unverified; no created expiry/withdrawal; historical as reported not current endorsement",
+      "limitation": "Sponsor announcement; no executed terms or all scope, prices, start/service proof, legal contract counterparties; forward economic benefit/jobs not actual",
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "disposition": "No comparator exact hits; independent identity and semantic novelty still open."
+      },
+      "original_url": "https://www.nypa.gov/News/Press-Releases/2026/20261120-propel",
+      "original_sha256": "053dbceb3eff148dc14a6b598d822979bbf3374160420649a71f51f53c4404d9",
+      "strand": "NG",
+      "rights": "Exact use and rights remain independently unverified; candidate synopsis only, no new rights or permission inferred.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-NG-S-CWIP23",
+      "url": "https://www.nyiso.com/documents/20142/45592150/NY-Transco-2023-CWIP-Report.pdf/538480e3-208e-9956-221b-9fc054c3e81b",
+      "sha256": "83ddf501734d731fffe1b67ad78dd3c8ddfb318559d15746353721a0b2c887b8",
+      "publisher": "New York Transco LLC; published by NYISO",
+      "title": "CWIP Report: CWIP and AFUDC Balances for the 2023 Rate Year",
+      "document_date": "2024-06-27",
+      "document_date_basis": "PDF creation/modification metadata; title references 2024-06-26 spreadsheet; no explicit issue date in document",
+      "reporting_period": "2023-01-01/2023-12-31",
+      "retrieval_date": "2027-01-01",
+      "retrieval_scope": "Official publisher/host original; HTTP 200 queryless complete bytes SHA-256; no protected raw publication",
+      "original_format": "PDF",
+      "original_byte_count": 51534,
+      "scope": "NY Transco LLC respective AC Transmission Projects and Propel NY Energy Solution Project regulatory schedules, not full project or ultimate NG share",
+      "locator": "PDF p1 lines 1–2, columns A–D, notes A–F",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research factual extraction and original-word synopsis only; no Source permission inferred. Independent rights, lawful use, operation, purpose, audience, active revision and withdrawal check remain open.",
+      "lifecycle": "Unverified; no created expiry/withdrawal; historical as reported not current endorsement",
+      "limitation": "Reported USD whole dollars converted exactly to USD million; CWIP closing position, AFUDC and pretax revenue requirement flow basis; not actual billed revenue, profit, UK value added, audited accounts or cash",
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "disposition": "No comparator exact hits; independent identity and semantic novelty still open."
+      },
+      "original_url": "https://www.nyiso.com/documents/20142/45592150/NY-Transco-2023-CWIP-Report.pdf/538480e3-208e-9956-221b-9fc054c3e81b",
+      "original_sha256": "83ddf501734d731fffe1b67ad78dd3c8ddfb318559d15746353721a0b2c887b8",
+      "strand": "NG",
+      "rights": "Exact use and rights remain independently unverified; candidate synopsis only, no new rights or permission inferred.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-NG-S-ROE25",
+      "url": "https://nyisoviewer.etariff.biz/ViewerDocLibrary/FercOrders/20251222-3017_ER25-885-001_38160.htm",
+      "sha256": "ee1ee933ac0b2446ce492aa3d7da71ea07fbf7fcbfb42751c311431c7fb0cc56",
+      "publisher": "Federal Energy Regulatory Commission; NYISO eTariff order publication",
+      "title": "193 FERC ¶ 61,230; ER25-885-001 and ER25-885-000",
+      "document_date": "2025-12-22",
+      "document_date_basis": "Order issue date",
+      "reporting_period": "Order as of 2025-12-22; original settlement filed 2025-10-02",
+      "retrieval_date": "2027-01-01",
+      "retrieval_scope": "Official publisher/host original; HTTP 200 queryless complete bytes SHA-256; no protected raw publication",
+      "original_format": "HTML",
+      "original_byte_count": 12567,
+      "scope": "NY Transco companywide base ROE settlement; scope excluding project-specific Propel mechanism per underlying agreement",
+      "locator": "Opening paragraphs; settlement approval and compliance filing direction",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research factual extraction and original-word synopsis only; no Source permission inferred. Independent rights, lawful use, operation, purpose, audience, active revision and withdrawal check remain open.",
+      "lifecycle": "Unverified; no created expiry/withdrawal; historical as reported not current endorsement",
+      "limitation": "Approval is not precedent; verify effective tariff record and later amendment separately; no realised ROE",
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "disposition": "No comparator exact hits; independent identity and semantic novelty still open."
+      },
+      "original_url": "https://nyisoviewer.etariff.biz/ViewerDocLibrary/FercOrders/20251222-3017_ER25-885-001_38160.htm",
+      "original_sha256": "ee1ee933ac0b2446ce492aa3d7da71ea07fbf7fcbfb42751c311431c7fb0cc56",
+      "strand": "NG",
+      "rights": "Exact use and rights remain independently unverified; candidate synopsis only, no new rights or permission inferred.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-NG-S-SETTLE25",
+      "url": "https://nyisoviewer.etariff.biz/viewerdoclibrary/Filing/Filing5356/Attachments/NY%20Transco%20Base%20ROE%20Settlement%20-%20Explanatory%20Statement.pdf",
+      "sha256": "0bac3a3baceebbc28bd9647bbed86e24d8dc9c5d5f788d831b898e0fc15f5291",
+      "publisher": "New York Transco LLC on behalf of settling parties; NYISO eTariff filing",
+      "title": "Explanatory Statement in Support of Uncontested Offer of Settlement, ER25-885-000 and -001",
+      "document_date": "2025-10-02",
+      "document_date_basis": "FERC order identifies filing date; PDF metadata matches",
+      "reporting_period": "Settlement period commencing 2025-03-12 through 2030-05-31; legal continuation unless amended",
+      "retrieval_date": "2027-01-01",
+      "retrieval_scope": "Official publisher/host original; HTTP 200 queryless complete bytes SHA-256; no protected raw publication",
+      "original_format": "PDF",
+      "original_byte_count": 44979,
+      "scope": "NY Transco transmission investment except Propel, which has separate regulated structure",
+      "locator": "PDF pp1–2 footnotes 2,3; p4 Arts 3.2–3.3; p5–6 Arts 3.5–6.1",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research factual extraction and original-word synopsis only; no Source permission inferred. Independent rights, lawful use, operation, purpose, audience, active revision and withdrawal check remain open.",
+      "lifecycle": "Unverified; no created expiry/withdrawal; historical as reported not current endorsement",
+      "limitation": "Settlement terms, subsequently approved R101-NG-S-ROE25; not realised ROI or balance-sheet financing mix",
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "disposition": "No comparator exact hits; independent identity and semantic novelty still open."
+      },
+      "original_url": "https://nyisoviewer.etariff.biz/viewerdoclibrary/Filing/Filing5356/Attachments/NY%20Transco%20Base%20ROE%20Settlement%20-%20Explanatory%20Statement.pdf",
+      "original_sha256": "0bac3a3baceebbc28bd9647bbed86e24d8dc9c5d5f788d831b898e0fc15f5291",
+      "strand": "NG",
+      "rights": "Exact use and rights remain independently unverified; candidate synopsis only, no new rights or permission inferred.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-NG-S-PROPEL24",
+      "url": "https://nyisoviewer.etariff.biz/viewerdoclibrary/Filing/Filing5268/Attachments/20250117_NY%20Transco%20Flng%20Ltr_Prpl%20Sttlmnt%20Cmplnc.pdf",
+      "sha256": "690e7258e0f09e4ad101f0c306ee02efca68e90e5c6f815c1c15825e2345076a",
+      "publisher": "New York Transco LLC via Day Pitney LLP; NYISO eTariff",
+      "title": "Compliance Filing under ER24-232-00_",
+      "document_date": "2025-01-17",
+      "document_date_basis": "Dated filing letter",
+      "reporting_period": "Settlement approved 2024-12-19, filing 2025-01-17",
+      "retrieval_date": "2027-01-01",
+      "retrieval_scope": "Official publisher/host original; HTTP 200 queryless complete bytes SHA-256; no protected raw publication",
+      "original_format": "PDF",
+      "original_byte_count": 176101,
+      "scope": "NY Transco share of Propel New York Energy Alternate Solution 5 project",
+      "locator": "PDF pp1–3; background and compliance sections",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research factual extraction and original-word synopsis only; no Source permission inferred. Independent rights, lawful use, operation, purpose, audience, active revision and withdrawal check remain open.",
+      "lifecycle": "Unverified; no created expiry/withdrawal; historical as reported not current endorsement",
+      "limitation": "Applicant recounts FERC order, not original order text; project-specific regulated incentives not realised returns or National Grid share",
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "disposition": "No comparator exact hits; independent identity and semantic novelty still open."
+      },
+      "original_url": "https://nyisoviewer.etariff.biz/viewerdoclibrary/Filing/Filing5268/Attachments/20250117_NY%20Transco%20Flng%20Ltr_Prpl%20Sttlmnt%20Cmplnc.pdf",
+      "original_sha256": "690e7258e0f09e4ad101f0c306ee02efca68e90e5c6f815c1c15825e2345076a",
+      "strand": "NG",
+      "rights": "Exact use and rights remain independently unverified; candidate synopsis only, no new rights or permission inferred.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-NG-S-DEP26",
+      "url": "https://nyisoviewer.etariff.biz/viewerdoclibrary/FercOrders/20260323-3084_ER26-893-000_38536.pdf",
+      "sha256": "2c08711f48b6eab6303e1cccc2a7c78074a3d2c124a7583b0ae97944267ff168",
+      "publisher": "Federal Energy Regulatory Commission; NYISO eTariff order publication",
+      "title": "194 FERC ¶ 61,226; ER26-893-000",
+      "document_date": "2026-03-23",
+      "document_date_basis": "Order issue date",
+      "reporting_period": "Order 2026-03-23; requested/effective 2026-06-01 subject to refund and settlement outcome",
+      "retrieval_date": "2027-01-01",
+      "retrieval_scope": "Official publisher/host original; HTTP 200 queryless complete bytes SHA-256; no protected raw publication",
+      "original_format": "PDF",
+      "original_byte_count": 119311,
+      "scope": "NY Transco depreciation formula and affiliate identity",
+      "locator": "PDF pp1–3 paragraphs 1–7, footnote 4; ordering paragraphs pp7–8",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research factual extraction and original-word synopsis only; no Source permission inferred. Independent rights, lawful use, operation, purpose, audience, active revision and withdrawal check remain open.",
+      "lifecycle": "Unverified; no created expiry/withdrawal; historical as reported not current endorsement",
+      "limitation": "Original order conditional; approximately USD1.442122m annual increase asserted by applicant, not actual expense; subsequent resolution not verified",
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "disposition": "No comparator exact hits; independent identity and semantic novelty still open."
+      },
+      "original_url": "https://nyisoviewer.etariff.biz/viewerdoclibrary/FercOrders/20260323-3084_ER26-893-000_38536.pdf",
+      "original_sha256": "2c08711f48b6eab6303e1cccc2a7c78074a3d2c124a7583b0ae97944267ff168",
+      "strand": "NG",
+      "rights": "Exact use and rights remain independently unverified; candidate synopsis only, no new rights or permission inferred.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-SSE-S-GI-2015",
+      "url": "https://www.ssethermal.com/news-and-views/2015/04/sses-great-island-ccgt-enters-commercial-operation/",
+      "sha256": "6725ce4c105ba2c70c4ee9e313da3e78320599f946e982d314f4eaf58833eef1",
+      "byte_length": 26422,
+      "requested_url": "https://www.ssethermal.com/news-and-views/2015/04/sses-great-island-ccgt-enters-commercial-operation/",
+      "effective_url": "https://www.ssethermal.com/news-and-views/2015/04/sses-great-island-ccgt-enters-commercial-operation/",
+      "publisher": "SSE Thermal (SSE plc)",
+      "document_title": "SSE’s Great Island CCGT enters commercial operation",
+      "document_date": "2015-04-21",
+      "reporting_period": "Historical 2015-04-17 commissioning; 2015-04-21 portfolio snapshot",
+      "retrieval_date": "2027-01-01",
+      "scope": "Great Island gross station and separate all-island SSE portfolio scopes",
+      "original_locator": "Opening two paragraphs; project acquisition/commissioning and concluding fleet/retirement paragraphs",
+      "status": "candidate_not_admitted",
+      "operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "rights": "No approved licence or use audience inferred; paraphrased facts and numbers only; no protected source expression/raw files included.",
+      "lifecycle": "Independent Source owner checks currentness, purpose, permission, rights and withdrawal; no invented validity/expiry.",
+      "limitations": "Historical issuer report only; nameplate is not actual generation. All-island portfolio is not Republic-only, present-day or UK. Claims about households and performance characterisation not counted.",
+      "prior_exact_pair": null,
+      "canonical_binding": "Existing /mundara/uk/energy/sse parent Twin; Republic-of-Ireland project/licensee/dependencies candidate only; no shell. Independent exact binding and material role review needed.",
+      "original_url": "https://www.ssethermal.com/news-and-views/2015/04/sses-great-island-ccgt-enters-commercial-operation/",
+      "original_sha256": "6725ce4c105ba2c70c4ee9e313da3e78320599f946e982d314f4eaf58833eef1",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-SSE-S-GI-SITE",
+      "url": "https://www.ssethermal.com/flexible-generation/operational/great-island/",
+      "sha256": "b01cfe0c386ac04fbc31774db4fab039b236f40b661dd1df43d8e5ed57f01edb",
+      "byte_length": 24316,
+      "requested_url": "https://www.ssethermal.com/flexible-generation/operational/great-island/",
+      "effective_url": "https://www.ssethermal.com/flexible-generation/operational/great-island/",
+      "publisher": "SSE Thermal (SSE plc)",
+      "document_title": "Great Island Power Station",
+      "document_date": "Undated issuer live page",
+      "reporting_period": "Retrieved 2027-01-01; date of underlying data unconfirmed",
+      "retrieval_date": "2027-01-01",
+      "scope": "Great Island gross station, Wexford, Republic of Ireland",
+      "original_locator": "Facility description and contact section",
+      "status": "candidate_not_admitted",
+      "operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "rights": "No approved licence or use audience inferred; paraphrased facts and numbers only; no protected source expression/raw files included.",
+      "lifecycle": "Independent Source owner checks currentness, purpose, permission, rights and withdrawal; no invented validity/expiry.",
+      "limitations": "Undated page corroborates historic rated capacity and operating start; no current output, availability or legal audit.",
+      "prior_exact_pair": null,
+      "canonical_binding": "Existing /mundara/uk/energy/sse parent Twin; Republic-of-Ireland project/licensee/dependencies candidate only; no shell. Independent exact binding and material role review needed.",
+      "original_url": "https://www.ssethermal.com/flexible-generation/operational/great-island/",
+      "original_sha256": "b01cfe0c386ac04fbc31774db4fab039b236f40b661dd1df43d8e5ed57f01edb",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-SSE-S-TEG-2023",
+      "url": "https://www.ssethermal.com/news-and-views/2023/02/temporary-emergency-generation-at-tarbert/",
+      "sha256": "4773beff2fb92f37a69ad58bdb246e4f45043748b4b68676fc586df5b6ea0378",
+      "byte_length": 27222,
+      "requested_url": "https://www.ssethermal.com/news-and-views/2023/02/temporary-emergency-generation-at-tarbert/",
+      "effective_url": "https://www.ssethermal.com/news-and-views/2023/02/temporary-emergency-generation-at-tarbert/",
+      "publisher": "SSE Thermal (SSE plc)",
+      "document_title": "Temporary emergency generation at Tarbert",
+      "document_date": "2023-02-17",
+      "reporting_period": "Proposal/authority selection at publication",
+      "retrieval_date": "2027-01-01",
+      "scope": "Tarbert temporary emergency generation proposal, County Kerry",
+      "original_locator": "Opening paragraphs; technology, market role, emergency cessation",
+      "status": "candidate_not_admitted",
+      "operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "rights": "No approved licence or use audience inferred; paraphrased facts and numbers only; no protected source expression/raw files included.",
+      "lifecycle": "Independent Source owner checks currentness, purpose, permission, rights and withdrawal; no invented validity/expiry.",
+      "limitations": "Proposal event before approval or commissioning; 500 hours/year cited as proposed, not actual operation; do not conflate new HVO project.",
+      "prior_exact_pair": null,
+      "canonical_binding": "Existing /mundara/uk/energy/sse parent Twin; Republic-of-Ireland project/licensee/dependencies candidate only; no shell. Independent exact binding and material role review needed.",
+      "original_url": "https://www.ssethermal.com/news-and-views/2023/02/temporary-emergency-generation-at-tarbert/",
+      "original_sha256": "4773beff2fb92f37a69ad58bdb246e4f45043748b4b68676fc586df5b6ea0378",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-SSE-S-TNG-FID",
+      "url": "https://www.ssethermal.com/news-and-views/2025/02/sse-commits-to-delivering-next-generation-of-power-at-historic-tarbert-site/",
+      "sha256": "e4b6c1e005fe0de4da361086dc61cd2717d7e96a6b44f4386eb06d9eb8e8581a",
+      "byte_length": 28225,
+      "requested_url": "https://www.ssethermal.com/news-and-views/2025/02/sse-commits-to-delivering-next-generation-of-power-at-historic-tarbert-site/",
+      "effective_url": "https://www.ssethermal.com/news-and-views/2025/02/sse-commits-to-delivering-next-generation-of-power-at-historic-tarbert-site/",
+      "publisher": "SSE Thermal (SSE plc)",
+      "document_title": "SSE commits to delivering next generation of power at historic Tarbert site",
+      "document_date": "2025-02-04",
+      "reporting_period": "FID and project status 2025-02-04; TEG commissioned January 2025",
+      "retrieval_date": "2027-01-01",
+      "scope": "Tarbert Next Generation development and separate emergency TEG project",
+      "original_locator": "Opening project, HVO, supplier, consent and emergency-unit paragraphs",
+      "status": "candidate_not_admitted",
+      "operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "rights": "No approved licence or use audience inferred; paraphrased facts and numbers only; no protected source expression/raw files included.",
+      "lifecycle": "Independent Source owner checks currentness, purpose, permission, rights and withdrawal; no invented validity/expiry.",
+      "limitations": "Forecast up-to capex, planned capacity and dates not actual financials or installed capacity; commissioning month only. Supplier selection does not provide signed terms.",
+      "prior_exact_pair": null,
+      "canonical_binding": "Existing /mundara/uk/energy/sse parent Twin; Republic-of-Ireland project/licensee/dependencies candidate only; no shell. Independent exact binding and material role review needed.",
+      "original_url": "https://www.ssethermal.com/news-and-views/2025/02/sse-commits-to-delivering-next-generation-of-power-at-historic-tarbert-site/",
+      "original_sha256": "e4b6c1e005fe0de4da361086dc61cd2717d7e96a6b44f4386eb06d9eb8e8581a",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-SSE-S-TNG-TURB",
+      "url": "https://www.ssethermal.com/news-and-views/2026/08/from-italy-to-ireland-sse-marks-arrival-of-tarbert-s-turbine/",
+      "sha256": "4dda1223f0c8a7b6d9631549ced21801ffecfff8e3f3c91ed0b4179e4a7e1f0c",
+      "byte_length": 28629,
+      "requested_url": "https://www.ssethermal.com/news-and-views/2026/08/from-italy-to-ireland-sse-marks-arrival-of-tarbert-s-turbine/",
+      "effective_url": "https://www.ssethermal.com/news-and-views/2026/08/from-italy-to-ireland-sse-marks-arrival-of-tarbert-s-turbine/",
+      "publisher": "SSE Thermal (SSE plc)",
+      "document_title": "From Italy to Ireland: SSE marks arrival of Tarbert’s turbine",
+      "document_date": "2026-08-20",
+      "reporting_period": "Construction milestone by dated publication; started December 2025",
+      "retrieval_date": "2027-01-01",
+      "scope": "Tarbert Next Generation HVO development",
+      "original_locator": "Opening four paragraphs and responsibility statements",
+      "status": "candidate_not_admitted",
+      "operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "rights": "No approved licence or use audience inferred; paraphrased facts and numbers only; no protected source expression/raw files included.",
+      "lifecycle": "Independent Source owner checks currentness, purpose, permission, rights and withdrawal; no invented validity/expiry.",
+      "limitations": "Arrival is not commissioning or commercial delivery. Approximate workforce and planned permanent roles excluded from closed rows; project cap upper bound not actual spend.",
+      "prior_exact_pair": null,
+      "canonical_binding": "Existing /mundara/uk/energy/sse parent Twin; Republic-of-Ireland project/licensee/dependencies candidate only; no shell. Independent exact binding and material role review needed.",
+      "original_url": "https://www.ssethermal.com/news-and-views/2026/08/from-italy-to-ireland-sse-marks-arrival-of-tarbert-s-turbine/",
+      "original_sha256": "4dda1223f0c8a7b6d9631549ced21801ffecfff8e3f3c91ed0b4179e4a7e1f0c",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-SSE-S-TNG-SITE",
+      "url": "https://www.ssethermal.com/flexible-generation/development/tarbert-next-generation-power-station/",
+      "sha256": "d107a88703d49f36058686fd2f470843439b234dda5b803cd0bfe8a15c4125bd",
+      "byte_length": 27513,
+      "requested_url": "https://www.ssethermal.com/flexible-generation/development/tarbert-next-generation-power-station/",
+      "effective_url": "https://www.ssethermal.com/flexible-generation/development/tarbert-next-generation-power-station/",
+      "publisher": "SSE Thermal (SSE plc)",
+      "document_title": "Tarbert Next Generation Power Station",
+      "document_date": "Undated issuer live page",
+      "reporting_period": "Retrieved 2027-01-01; narrative refers to prior FID",
+      "retrieval_date": "2027-01-01",
+      "scope": "Tarbert Next Generation development only",
+      "original_locator": "Project description and Construction Update Newsletter links",
+      "status": "candidate_not_admitted",
+      "operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "rights": "No approved licence or use audience inferred; paraphrased facts and numbers only; no protected source expression/raw files included.",
+      "lifecycle": "Independent Source owner checks currentness, purpose, permission, rights and withdrawal; no invented validity/expiry.",
+      "limitations": "Text still describes enabling works ahead of 2025 start; use dated newsletters and 2026 delivery release for chronology, not undated as current.",
+      "prior_exact_pair": null,
+      "canonical_binding": "Existing /mundara/uk/energy/sse parent Twin; Republic-of-Ireland project/licensee/dependencies candidate only; no shell. Independent exact binding and material role review needed.",
+      "original_url": "https://www.ssethermal.com/flexible-generation/development/tarbert-next-generation-power-station/",
+      "original_sha256": "d107a88703d49f36058686fd2f470843439b234dda5b803cd0bfe8a15c4125bd",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-SSE-S-OEM-ORDER",
+      "url": "https://www.ansaldoenergia.com/fileadmin/press_release/2025/p.r._Ansaldo_Energia_and_SSE_Thermal_to_realise_leading-edge_biofuel_power_plant_4-2-2025.pdf",
+      "sha256": "607125974059ad4d10b1045d2abd458d41a240cc5f55f0a08ab97f8c918bf0e6",
+      "byte_length": 351073,
+      "requested_url": "https://www.ansaldoenergia.com/fileadmin/press_release/2025/p.r._Ansaldo_Energia_and_SSE_Thermal_to_realise_leading-edge_biofuel_power_plant_4-2-2025.pdf",
+      "effective_url": "https://www.ansaldoenergia.com/fileadmin/press_release/2025/p.r._Ansaldo_Energia_and_SSE_Thermal_to_realise_leading-edge_biofuel_power_plant_4-2-2025.pdf",
+      "publisher": "Ansaldo Energia",
+      "document_title": "Ansaldo Energia and SSE Thermal to realise leading-edge biofuel power plant",
+      "document_date": "2025-02-04",
+      "reporting_period": "Vendor announcement of order",
+      "retrieval_date": "2027-01-01",
+      "scope": "Tarbert HVO turbine and generator supplier role",
+      "original_locator": "PDF p1 opening award/specification/role paragraphs",
+      "status": "candidate_not_admitted",
+      "operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "rights": "No approved licence or use audience inferred; paraphrased facts and numbers only; no protected source expression/raw files included.",
+      "lifecycle": "Independent Source owner checks currentness, purpose, permission, rights and withdrawal; no invented validity/expiry.",
+      "limitations": "Vendor reported order and engineering description, not installed output or contractual terms. Worldwide OEM figures are not Tarbert actuals.",
+      "prior_exact_pair": null,
+      "canonical_binding": "Existing /mundara/uk/energy/sse parent Twin; Republic-of-Ireland project/licensee/dependencies candidate only; no shell. Independent exact binding and material role review needed.",
+      "original_url": "https://www.ansaldoenergia.com/fileadmin/press_release/2025/p.r._Ansaldo_Energia_and_SSE_Thermal_to_realise_leading-edge_biofuel_power_plant_4-2-2025.pdf",
+      "original_sha256": "607125974059ad4d10b1045d2abd458d41a240cc5f55f0a08ab97f8c918bf0e6",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-SSE-S-TEG-MARKET",
+      "url": "https://www.eirgrid.ie/sites/default/files/publications/TEG-Information-Note-Ver-1_0-2025-03-26.pdf",
+      "sha256": "e9a75306f9573cf91ea4e9981fb6a24bf8a612a7b1640cf772d2442c72b1d742",
+      "byte_length": 395395,
+      "requested_url": "https://cms.eirgrid.ie/sites/default/files/publications/TEG-Information-Note-Ver-1_0-2025-03-26.pdf",
+      "effective_url": "https://www.eirgrid.ie/sites/default/files/publications/TEG-Information-Note-Ver-1_0-2025-03-26.pdf",
+      "publisher": "EirGrid",
+      "document_title": "Information Note Temporary Emergency Generation, version 1.0",
+      "document_date": "2025-03-26",
+      "reporting_period": "Market and operational treatment at publication",
+      "retrieval_date": "2027-01-01",
+      "scope": "Tarbert TEG2 and all four emergency facilities (not regular energy-market providers)",
+      "original_locator": "PDF p2 table/service periods; p3 market and operational treatment; p4 onwards transparency",
+      "status": "candidate_not_admitted",
+      "operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "rights": "No approved licence or use audience inferred; paraphrased facts and numbers only; no protected source expression/raw files included.",
+      "lifecycle": "Independent Source owner checks currentness, purpose, permission, rights and withdrawal; no invented validity/expiry.",
+      "limitations": "Historic informational note explicitly subject to change. Capacity procured/installed vs MEC not necessarily identical; no dispatch volumes, individual compensation, current extension or contract terms.",
+      "prior_exact_pair": null,
+      "canonical_binding": "Existing /mundara/uk/energy/sse parent Twin; Republic-of-Ireland project/licensee/dependencies candidate only; no shell. Independent exact binding and material role review needed.",
+      "original_url": "https://www.eirgrid.ie/sites/default/files/publications/TEG-Information-Note-Ver-1_0-2025-03-26.pdf",
+      "original_sha256": "e9a75306f9573cf91ea4e9981fb6a24bf8a612a7b1640cf772d2442c72b1d742",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-SSE-S-TEG-CONN",
+      "url": "https://www.eirgrid.ie/sites/default/files/publications/Contracted-TSO-Non-Wind-Generators-26-02-2025.pdf",
+      "sha256": "37139519cf40be7c9a3d86569c99f489c42fb3add2187915957596a22e2beed5",
+      "byte_length": 177075,
+      "requested_url": "https://cms.eirgrid.ie/sites/default/files/publications/Contracted-TSO-Non-Wind-Generators-26-02-2025.pdf",
+      "effective_url": "https://www.eirgrid.ie/sites/default/files/publications/Contracted-TSO-Non-Wind-Generators-26-02-2025.pdf",
+      "publisher": "EirGrid",
+      "document_title": "Contracted TSO Non-Wind Generators",
+      "document_date": "2025-02-26",
+      "reporting_period": "Snapshot of contracted connections correct at publication",
+      "retrieval_date": "2027-01-01",
+      "scope": "Tarbert TEG2 grid connection, reference TG558",
+      "original_locator": "PDF p6 row TG558; column Node, type, MEC, signed date",
+      "status": "candidate_not_admitted",
+      "operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "rights": "No approved licence or use audience inferred; paraphrased facts and numbers only; no protected source expression/raw files included.",
+      "lifecycle": "Independent Source owner checks currentness, purpose, permission, rights and withdrawal; no invented validity/expiry.",
+      "limitations": "MEC is contracted export measure (160MW), not facility operating capacity (150MW); signing month only; no actual flow.",
+      "prior_exact_pair": null,
+      "canonical_binding": "Existing /mundara/uk/energy/sse parent Twin; Republic-of-Ireland project/licensee/dependencies candidate only; no shell. Independent exact binding and material role review needed.",
+      "original_url": "https://www.eirgrid.ie/sites/default/files/publications/Contracted-TSO-Non-Wind-Generators-26-02-2025.pdf",
+      "original_sha256": "37139519cf40be7c9a3d86569c99f489c42fb3add2187915957596a22e2beed5",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-SSE-S-AUCTION-26",
+      "url": "https://www.sse.com/news-and-views/2023/04/sse-thermal-secures-10-year-contracts-for-two-new-low-carbon-power-stations-in-ireland/",
+      "sha256": "614a28624e57dbc3654aa94912c507b855d31ab5336ec2fe50d058e45b5c860b",
+      "byte_length": 40967,
+      "requested_url": "https://www.sse.com/news-and-views/2023/04/sse-thermal-secures-10-year-contracts-for-two-new-low-carbon-power-stations-in-ireland/",
+      "effective_url": "https://www.sse.com/news-and-views/2023/04/sse-thermal-secures-10-year-contracts-for-two-new-low-carbon-power-stations-in-ireland/",
+      "publisher": "SSE plc",
+      "document_title": "SSE Thermal secures 10-year contracts for two new low-carbon power stations in Ireland",
+      "document_date": "2023-04-05",
+      "reporting_period": "Provisional results for capacity year 2026-10-01/2027-09-30",
+      "retrieval_date": "2027-01-01",
+      "scope": "Tarbert new-build and Great Island operating-unit award basis; other separately scoped Irish units",
+      "original_locator": "Opening paragraphs and unit-specific provisional capacity/price rows",
+      "status": "candidate_not_admitted",
+      "operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "rights": "No approved licence or use audience inferred; paraphrased facts and numbers only; no protected source expression/raw files included.",
+      "lifecycle": "Independent Source owner checks currentness, purpose, permission, rights and withdrawal; no invented validity/expiry.",
+      "limitations": "Provisional auction, de-rated MW not installed capacity, €/MW not annual accounting; award/commencement and delivery changes require regulator evidence.",
+      "prior_exact_pair": null,
+      "canonical_binding": "Existing /mundara/uk/energy/sse parent Twin; Republic-of-Ireland project/licensee/dependencies candidate only; no shell. Independent exact binding and material role review needed.",
+      "original_url": "https://www.sse.com/news-and-views/2023/04/sse-thermal-secures-10-year-contracts-for-two-new-low-carbon-power-stations-in-ireland/",
+      "original_sha256": "614a28624e57dbc3654aa94912c507b855d31ab5336ec2fe50d058e45b5c860b",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-SSE-S-AUCTION-28",
+      "url": "https://www.ssethermal.com/news-and-views/2023/11/provisional-results-of-t-4-capacity-auction-in-ireland/",
+      "sha256": "860e289256f9ccf0458e15141e8dd1a101b6aced81ba6f07c46ed88517dfd90b",
+      "byte_length": 25086,
+      "requested_url": "https://www.ssethermal.com/news-and-views/2023/11/provisional-results-of-t-4-capacity-auction-in-ireland/",
+      "effective_url": "https://www.ssethermal.com/news-and-views/2023/11/provisional-results-of-t-4-capacity-auction-in-ireland/",
+      "publisher": "SSE Thermal (SSE plc)",
+      "document_title": "Provisional results of T-4 capacity auction in Ireland",
+      "document_date": "2023-11-09",
+      "reporting_period": "Provisional 2027/28 capacity delivery year 2027-09-30/2028-09-30 (issuer terminology)",
+      "retrieval_date": "2027-01-01",
+      "scope": "Great Island and other distinct SSE participating units",
+      "original_locator": "Opening paragraphs and de-rating footnote",
+      "status": "candidate_not_admitted",
+      "operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "rights": "No approved licence or use audience inferred; paraphrased facts and numbers only; no protected source expression/raw files included.",
+      "lifecycle": "Independent Source owner checks currentness, purpose, permission, rights and withdrawal; no invented validity/expiry.",
+      "limitations": "Provisional, not final award or revenue. Source uses delivery bounds that overlap prior year end; preserve wording/date semantics pending SEM original. Rounded 545MW total versus rounded unit numbers not forced to sum.",
+      "prior_exact_pair": null,
+      "canonical_binding": "Existing /mundara/uk/energy/sse parent Twin; Republic-of-Ireland project/licensee/dependencies candidate only; no shell. Independent exact binding and material role review needed.",
+      "original_url": "https://www.ssethermal.com/news-and-views/2023/11/provisional-results-of-t-4-capacity-auction-in-ireland/",
+      "original_sha256": "860e289256f9ccf0458e15141e8dd1a101b6aced81ba6f07c46ed88517dfd90b",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-SSE-S-AUCTION-30",
+      "url": "https://www.ssethermal.com/news-and-views/2026/04/sse-provisionally-secures-agreements-in-ireland-s-latest-t-4-capacity-auction/",
+      "sha256": "5898981e428221968d75ec5a61aa9b90bd4c0777aa7a52b611bf11c0616400a6",
+      "byte_length": 26148,
+      "requested_url": "https://www.ssethermal.com/news-and-views/2026/04/sse-provisionally-secures-agreements-in-ireland-s-latest-t-4-capacity-auction/",
+      "effective_url": "https://www.ssethermal.com/news-and-views/2026/04/sse-provisionally-secures-agreements-in-ireland-s-latest-t-4-capacity-auction/",
+      "publisher": "SSE Thermal (SSE plc)",
+      "document_title": "SSE provisionally secures agreements in Ireland’s latest T-4 capacity auction",
+      "document_date": "2026-04-15",
+      "reporting_period": "Provisional results, capacity year 2029/30 and multi-year awards",
+      "retrieval_date": "2027-01-01",
+      "scope": "Great Island existing generator; other separately scoped units",
+      "original_locator": "Opening results paragraphs, de-rating footnote and auction explanation",
+      "status": "candidate_not_admitted",
+      "operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "rights": "No approved licence or use audience inferred; paraphrased facts and numbers only; no protected source expression/raw files included.",
+      "lifecycle": "Independent Source owner checks currentness, purpose, permission, rights and withdrawal; no invented validity/expiry.",
+      "limitations": "Provisional pending regulator confirmation; five-year agreement announced at 342MW not realised payments. No final determination or actual capex.",
+      "prior_exact_pair": null,
+      "canonical_binding": "Existing /mundara/uk/energy/sse parent Twin; Republic-of-Ireland project/licensee/dependencies candidate only; no shell. Independent exact binding and material role review needed.",
+      "original_url": "https://www.ssethermal.com/news-and-views/2026/04/sse-provisionally-secures-agreements-in-ireland-s-latest-t-4-capacity-auction/",
+      "original_sha256": "5898981e428221968d75ec5a61aa9b90bd4c0777aa7a52b611bf11c0616400a6",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-SSE-S-SEM-EXT",
+      "url": "https://www.semcommittee.com/files/semcommittee/2024-11/SEMC%20207%20minutes%2029%20August%202024.pdf",
+      "sha256": "a6c81a5eb1c2ebbbfe1cfb870909d9a5ce83d576058d528146f5f4a19e96d46c",
+      "byte_length": 164204,
+      "requested_url": "https://www.semcommittee.com/files/semcommittee/2024-11/SEMC%20207%20minutes%2029%20August%202024.pdf",
+      "effective_url": "https://www.semcommittee.com/files/semcommittee/2024-11/SEMC%20207%20minutes%2029%20August%202024.pdf",
+      "publisher": "Single Electricity Market Committee",
+      "document_title": "SEM Committee Meeting 207 minutes, 29 August 2024",
+      "document_date": "2024-08-29",
+      "reporting_period": "Committee approved extension request at dated meeting",
+      "retrieval_date": "2027-01-01",
+      "scope": "SSE Tarbert OCGT T-4 2026/27 SFC/CQEDT request",
+      "original_locator": "PDF p3 item 7",
+      "status": "candidate_not_admitted",
+      "operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "rights": "No approved licence or use audience inferred; paraphrased facts and numbers only; no protected source expression/raw files included.",
+      "lifecycle": "Independent Source owner checks currentness, purpose, permission, rights and withdrawal; no invented validity/expiry.",
+      "limitations": "Approval of extension request, not full contract amendment, precise revised milestones or payment schedule.",
+      "prior_exact_pair": null,
+      "canonical_binding": "Existing /mundara/uk/energy/sse parent Twin; Republic-of-Ireland project/licensee/dependencies candidate only; no shell. Independent exact binding and material role review needed.",
+      "original_url": "https://www.semcommittee.com/files/semcommittee/2024-11/SEMC%20207%20minutes%2029%20August%202024.pdf",
+      "original_sha256": "a6c81a5eb1c2ebbbfe1cfb870909d9a5ce83d576058d528146f5f4a19e96d46c",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-SSE-S-TNG-WINTER",
+      "url": "https://www.ssethermal.com/media/302nn1o5/tarbert-next-generation-winter-25-26-newsletter.pdf",
+      "sha256": "d35844a427e128a9d043e93b3dcf2555c8313baf4595497118b109a1f65c105e",
+      "byte_length": 5047664,
+      "requested_url": "https://www.ssethermal.com/media/302nn1o5/tarbert-next-generation-winter-25-26-newsletter.pdf",
+      "effective_url": "https://www.ssethermal.com/media/302nn1o5/tarbert-next-generation-winter-25-26-newsletter.pdf",
+      "publisher": "SSE Thermal (SSE plc)",
+      "document_title": "Tarbert Next Generation Power Station Winter 25/26 newsletter",
+      "document_date": "Winter 2025/26 issue; day not stated",
+      "reporting_period": "Dated seasonal status; forecasts during 2026–28",
+      "retrieval_date": "2027-01-01",
+      "scope": "Tarbert Next Generation civil construction/project timeline",
+      "original_locator": "PDF p1 project manager and project operation; p2 progress, timeline and partners",
+      "status": "candidate_not_admitted",
+      "operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "rights": "No approved licence or use audience inferred; paraphrased facts and numbers only; no protected source expression/raw files included.",
+      "lifecycle": "Independent Source owner checks currentness, purpose, permission, rights and withdrawal; no invented validity/expiry.",
+      "limitations": "Seasonal publication, no invented exact day. Time targets, first power and handover not actual completion.",
+      "prior_exact_pair": null,
+      "canonical_binding": "Existing /mundara/uk/energy/sse parent Twin; Republic-of-Ireland project/licensee/dependencies candidate only; no shell. Independent exact binding and material role review needed.",
+      "original_url": "https://www.ssethermal.com/media/302nn1o5/tarbert-next-generation-winter-25-26-newsletter.pdf",
+      "original_sha256": "d35844a427e128a9d043e93b3dcf2555c8313baf4595497118b109a1f65c105e",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-SSE-S-TNG-AUTUMN",
+      "url": "https://www.ssethermal.com/media/lfnjvwnm/tarbert-next-generation-autumn-2026-newsletter.pdf",
+      "sha256": "80ce9668af5e70a80e38580d3e5f8dcc3f554752be9e08949dde64b1736fa970",
+      "byte_length": 1462787,
+      "requested_url": "https://www.ssethermal.com/media/lfnjvwnm/tarbert-next-generation-autumn-2026-newsletter.pdf",
+      "effective_url": "https://www.ssethermal.com/media/lfnjvwnm/tarbert-next-generation-autumn-2026-newsletter.pdf",
+      "publisher": "SSE Thermal (SSE plc)",
+      "document_title": "Tarbert Next Generation Power Station Autumn 2026 Newsletter",
+      "document_date": "Autumn 2026 issue; day not stated",
+      "reporting_period": "Dated seasonal construction status, August delivery and next steps",
+      "retrieval_date": "2027-01-01",
+      "scope": "Tarbert Next Generation mechanical/electrical build and community interface",
+      "original_locator": "PDF p1 major equipment, construction progress, upcoming milestones; p2 partners",
+      "status": "candidate_not_admitted",
+      "operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "rights": "No approved licence or use audience inferred; paraphrased facts and numbers only; no protected source expression/raw files included.",
+      "lifecycle": "Independent Source owner checks currentness, purpose, permission, rights and withdrawal; no invented validity/expiry.",
+      "limitations": "Dated seasonal document; precision on specific delivery event limited to August; installed turbine equipment not full station commercial operation.",
+      "prior_exact_pair": null,
+      "canonical_binding": "Existing /mundara/uk/energy/sse parent Twin; Republic-of-Ireland project/licensee/dependencies candidate only; no shell. Independent exact binding and material role review needed.",
+      "original_url": "https://www.ssethermal.com/media/lfnjvwnm/tarbert-next-generation-autumn-2026-newsletter.pdf",
+      "original_sha256": "80ce9668af5e70a80e38580d3e5f8dcc3f554752be9e08949dde64b1736fa970",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Direct clean public source GET; exact bytes captured read-only for private research. No admitted LINK, replication, served publication or other operation authorised.",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-UKE-S-tables",
+      "url": "https://assets.publishing.service.gov.uk/media/69ca4948b66990e31f67e8e3/2026_March_env_tabs_test.ods",
+      "original_url": "https://assets.publishing.service.gov.uk/media/69ca4948b66990e31f67e8e3/2026_March_env_tabs_test.ods",
+      "sha256": "e996ff3cd4d6c543ef1bd9d436f0f89f1210941600b4759fd4f2ab2cf2356ae7",
+      "original_sha256": "e996ff3cd4d6c543ef1bd9d436f0f89f1210941600b4759fd4f2ab2cf2356ae7",
+      "publisher": "HM Revenue & Customs",
+      "original_title": "Environmental Taxes Bulletin Tables (March 2026)",
+      "document_date": "2026-03-31",
+      "publication_date": "2026-03-31",
+      "reporting_period": "Historical annual fiscal periods through 2025-03-31; monthly provisional receipts through 2026-02-28 and declarations through 2026-01-31",
+      "location": "Cover_sheet!A1:A12; each CCL_and_CPF_statistics_tables; LFT_statistics_tables; AGL_statistics_tables financial-year and monthly cells as listed",
+      "scope": "UK CCL/CPF+AGL pre-April-2026 observation window; E+NI LFT from April 2018; receipts excl VAT",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T09:02:18.335694+00:00",
+      "bytes": 122911,
+      "http_status": 200,
+      "http_last_modified": "Mon, 30 Mar 2026 09:58:32 GMT",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research-only read exact public original; extract paraphrased/statistical facts and context. Source permission/purpose/audience not independently verified.",
+      "rights": "Static publisher ODS. ZIP exactly 5 files; content.xml no table:formula, table-source, database-source or macros/query; 7 plain text navigation hyperlinks (three internal, three external informational, one mailto) not data links; none followed/refreshed. March 2026 OGL companion pages; independent Source rights/operation and audience unproved.",
+      "lifecycle": "Exact URL/decoded URL and SHA absent current global/energy pairs/cross/holds; no owner-approved eligibility or lifecycle independently verified; revision and withdrawal review open.",
+      "limitations": "Annual source [revised] data marked conservative revalidation; latest months provisional. Published rounding nearest GBPm cash; no separate estimated CCL and CPF closed rows.",
+      "capture_filename": "raw/tables.ods",
+      "source_disposition": "new exact candidate revision; independent novelty unresolved",
+      "strand": "UKE",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-UKE-S-commentary",
+      "url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin/environmental-taxes-bulletin-commentary-june-2022",
+      "original_url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin/environmental-taxes-bulletin-commentary-june-2022",
+      "sha256": "162645c3b61c1803d11abfee6d0f7770055e0b8fec8858dae4a8030b9b339afe",
+      "original_sha256": "162645c3b61c1803d11abfee6d0f7770055e0b8fec8858dae4a8030b9b339afe",
+      "publisher": "HM Revenue & Customs",
+      "original_title": "Environmental Taxes Bulletin commentary (March 2026)",
+      "document_date": "2026-03-31",
+      "publication_date": "2026-03-31",
+      "reporting_period": "FY to 2025-03-31; latest receipts/declarations cutoff Feb/Jan 2026",
+      "location": "Section 1 Headlines, Section 3 Table 1, Sections 4–6",
+      "scope": "UK combined CCL/CPF/AGL and E+NI LFT after devolution",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T09:01:56.623648+00:00",
+      "bytes": 117205,
+      "http_status": 200,
+      "http_last_modified": null,
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research-only read exact public original; extract paraphrased/statistical facts and context. Source permission/purpose/audience not independently verified.",
+      "rights": "Crown copyright 2026 OGL v3 except third-party rights; not reproduced or admitted.",
+      "lifecycle": "Exact URL/decoded URL and SHA absent current global/energy pairs/cross/holds; no owner-approved eligibility or lifecycle independently verified; revision and withdrawal review open.",
+      "limitations": "Headline comparison-year typo conflict with Table 1: retained exception C10; numbers from ODS not disputed narrative. Mutable HTML exact hash only; no live Source clearance.",
+      "capture_filename": "raw/commentary.html",
+      "source_disposition": "new exact candidate revision; independent novelty unresolved",
+      "strand": "UKE",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-UKE-S-background",
+      "url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin/environmental-taxes-bulletin-background-and-references",
+      "original_url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin/environmental-taxes-bulletin-background-and-references",
+      "sha256": "0c9c2259a3313d775103867333c53a9a5d8650727c982e21ce7e170f4d86e0c6",
+      "original_sha256": "0c9c2259a3313d775103867333c53a9a5d8650727c982e21ce7e170f4d86e0c6",
+      "publisher": "HM Revenue & Customs",
+      "original_title": "Environmental Taxes Bulletin background and references",
+      "document_date": "2026-03-31",
+      "publication_date": "2026-03-31",
+      "reporting_period": "Methodology and coverage revision; no independent expiry inferred",
+      "location": "Sections 2.1–2.4 and 3.1–3.3; scope, source basis, disclosure, rounding, revisions and tax mechanisms",
+      "scope": "HMRC-administered taxes, UK aggregate geography dependent on tax and period",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T09:01:56.711634+00:00",
+      "bytes": 143281,
+      "http_status": 200,
+      "http_last_modified": null,
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research-only read exact public original; extract paraphrased/statistical facts and context. Source permission/purpose/audience not independently verified.",
+      "rights": "Crown copyright 2026 OGL v3 except third-party rights. Research-only extraction; Source eligibility independently unresolved.",
+      "lifecycle": "Exact URL/decoded URL and SHA absent current global/energy pairs/cross/holds; no owner-approved eligibility or lifecycle independently verified; revision and withdrawal review open.",
+      "limitations": "Cash and declarations lag and differ in basis; CCL/CPF split estimated; no geographic or industrial attribution for CCL/CPF/AGL.",
+      "capture_filename": "raw/background.html",
+      "source_disposition": "new exact candidate revision; independent novelty unresolved",
+      "strand": "UKE",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-UKE-S-rates",
+      "url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin/environmental-taxes-bulletin-historical-rates",
+      "original_url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin/environmental-taxes-bulletin-historical-rates",
+      "sha256": "48d9cd8bba5e16a4407c1716f54d57632cad59eadbf52e215d0fb420faf9db8e",
+      "original_sha256": "48d9cd8bba5e16a4407c1716f54d57632cad59eadbf52e215d0fb420faf9db8e",
+      "publisher": "HM Revenue & Customs",
+      "original_title": "Environmental Taxes Bulletin historical rates",
+      "document_date": "2026-03-31",
+      "publication_date": "2026-03-31",
+      "reporting_period": "Historic rates through 2025-04-01; not current 2026/27 rates",
+      "location": "Sections 1–4, Tables 1–5 and notes",
+      "scope": "Tax rates by type/territory and effective date, CPS NI exception",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T09:01:57.262452+00:00",
+      "bytes": 111309,
+      "http_status": 200,
+      "http_last_modified": null,
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research-only read exact public original; extract paraphrased/statistical facts and context. Source permission/purpose/audience not independently verified.",
+      "rights": "Crown copyright 2026 OGL v3 except third-party rights; independent rights/operation approval absent.",
+      "lifecycle": "Exact URL/decoded URL and SHA absent current global/energy pairs/cross/holds; no owner-approved eligibility or lifecycle independently verified; revision and withdrawal review open.",
+      "limitations": "Historical schedule, not current legal advice or complete 2026/27 rate schedule; rates contextual.",
+      "capture_filename": "raw/rates.html",
+      "source_disposition": "new exact candidate revision; independent novelty unresolved",
+      "strand": "UKE",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    },
+    {
+      "source_id": "R101-UKE-S-wales",
+      "url": "https://www.gov.wales/landfill-disposals-tax-statistics-july-september-2026-html",
+      "original_url": "https://www.gov.wales/landfill-disposals-tax-statistics-july-september-2026-html",
+      "sha256": "1a0b8485d88580da7fc99e426291f7a17f9dbb8b304bad8090f69d2233efad99",
+      "original_sha256": "1a0b8485d88580da7fc99e426291f7a17f9dbb8b304bad8090f69d2233efad99",
+      "publisher": "Welsh Revenue Authority / Welsh Government",
+      "original_title": "Landfill Disposals Tax statistics: July to September 2026",
+      "document_date": "2026-11-12",
+      "publication_date": "2026-11-12",
+      "reporting_period": "FY2018/19 onwards; latest 2026-07-01/2026-09-30 and FY26/27 to-date provisional, unauthorised cases as of May 2026",
+      "location": "Introduction, Main points, Analysis Tables 1–4 and notes, Methods used in release",
+      "scope": "Welsh authorised and specified unauthorised disposals; tax due allocated to time of disposal, separate actual collected cases",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T09:03:59.894646+00:00",
+      "bytes": 64563,
+      "http_status": 200,
+      "http_last_modified": "Fri, 01 Jan 2027 09:03:59 GMT",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research-only read exact public original; extract paraphrased/statistical facts and context. Source permission/purpose/audience not independently verified.",
+      "rights": "Official government publication; independent rights, operation, purpose and audience not evidenced. No copyrighted text/raw reproduction.",
+      "lifecycle": "Exact URL/decoded URL and SHA absent current global/energy pairs/cross/holds; no owner-approved eligibility or lifecycle independently verified; revision and withdrawal review open.",
+      "limitations": "Latest quarter partial returns uplifted, future revisions, rounded cells; rate regime and legal scope separate; not comparable directly to HMRC cash. No atomic amounts from WRA because allocation/provisional statistical estimation must retain context.",
+      "capture_filename": "raw/wales-report.html",
+      "source_disposition": "new exact candidate revision; independent novelty unresolved",
+      "strand": "UKE",
+      "exact_research_capture_sha256_reverified": true,
+      "comparison_disposition": "no exact URL/digest comparator hit; novelty not established",
+      "review": "independent source-owner rights/operation, purpose/audience and lifecycle and exact original/claim verification open"
+    }
+  ],
+  "deduplicated_exact_revision_pairs": [
+    {
+      "source_ids": [
+        "R101-NG-S-OVERVIEW"
+      ],
+      "url": "https://www.nytransco.com/overview",
+      "sha256": "b07cdcbb0a88794545fc29329406a703de3833e07f1863040337acd121d6e8b8",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-NG-S-SERVICES"
+      ],
+      "url": "https://www.nytransco.com/services",
+      "sha256": "ed15eb48732573669e7d2a203fea20ec3345e8397fcc75f1a14c78a6bce83756",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-NG-S-FERC"
+      ],
+      "url": "https://www.nytransco.com/ferc-information",
+      "sha256": "1c57241b102b0776c3c24b9634f4ae01c6aeab800a6b729984a71647e1892cd4",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-NG-S-TEAM"
+      ],
+      "url": "https://www.nytransco.com/our-team",
+      "sha256": "f19678f52ec552e6da927ae5d723525471b372d1d57208a5617085dddbf20ed0",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-NG-S-FAQ"
+      ],
+      "url": "https://www.propelnyenergy.com/faqs",
+      "sha256": "60cfc20eceae3c62498f774f3c4a8578ba90deee6b4e4891fe8681c9bd9232d8",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-NG-S-ENERGIZED"
+      ],
+      "url": "https://www.nytransco.com/energized",
+      "sha256": "b820285f9fdf7d75eff0326326370525dd1170ebd43454f4762091d3e522a844",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-NG-S-NYPA26"
+      ],
+      "url": "https://www.nypa.gov/News/Press-Releases/2026/20261120-propel",
+      "sha256": "053dbceb3eff148dc14a6b598d822979bbf3374160420649a71f51f53c4404d9",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-NG-S-CWIP23"
+      ],
+      "url": "https://www.nyiso.com/documents/20142/45592150/NY-Transco-2023-CWIP-Report.pdf/538480e3-208e-9956-221b-9fc054c3e81b",
+      "sha256": "83ddf501734d731fffe1b67ad78dd3c8ddfb318559d15746353721a0b2c887b8",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-NG-S-ROE25"
+      ],
+      "url": "https://nyisoviewer.etariff.biz/ViewerDocLibrary/FercOrders/20251222-3017_ER25-885-001_38160.htm",
+      "sha256": "ee1ee933ac0b2446ce492aa3d7da71ea07fbf7fcbfb42751c311431c7fb0cc56",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-NG-S-SETTLE25"
+      ],
+      "url": "https://nyisoviewer.etariff.biz/viewerdoclibrary/Filing/Filing5356/Attachments/NY%20Transco%20Base%20ROE%20Settlement%20-%20Explanatory%20Statement.pdf",
+      "sha256": "0bac3a3baceebbc28bd9647bbed86e24d8dc9c5d5f788d831b898e0fc15f5291",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-NG-S-PROPEL24"
+      ],
+      "url": "https://nyisoviewer.etariff.biz/viewerdoclibrary/Filing/Filing5268/Attachments/20250117_NY%20Transco%20Flng%20Ltr_Prpl%20Sttlmnt%20Cmplnc.pdf",
+      "sha256": "690e7258e0f09e4ad101f0c306ee02efca68e90e5c6f815c1c15825e2345076a",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-NG-S-DEP26"
+      ],
+      "url": "https://nyisoviewer.etariff.biz/viewerdoclibrary/FercOrders/20260323-3084_ER26-893-000_38536.pdf",
+      "sha256": "2c08711f48b6eab6303e1cccc2a7c78074a3d2c124a7583b0ae97944267ff168",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-SSE-S-GI-2015"
+      ],
+      "url": "https://www.ssethermal.com/news-and-views/2015/04/sses-great-island-ccgt-enters-commercial-operation/",
+      "sha256": "6725ce4c105ba2c70c4ee9e313da3e78320599f946e982d314f4eaf58833eef1",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-SSE-S-GI-SITE"
+      ],
+      "url": "https://www.ssethermal.com/flexible-generation/operational/great-island/",
+      "sha256": "b01cfe0c386ac04fbc31774db4fab039b236f40b661dd1df43d8e5ed57f01edb",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-SSE-S-TEG-2023"
+      ],
+      "url": "https://www.ssethermal.com/news-and-views/2023/02/temporary-emergency-generation-at-tarbert/",
+      "sha256": "4773beff2fb92f37a69ad58bdb246e4f45043748b4b68676fc586df5b6ea0378",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-SSE-S-TNG-FID"
+      ],
+      "url": "https://www.ssethermal.com/news-and-views/2025/02/sse-commits-to-delivering-next-generation-of-power-at-historic-tarbert-site/",
+      "sha256": "e4b6c1e005fe0de4da361086dc61cd2717d7e96a6b44f4386eb06d9eb8e8581a",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-SSE-S-TNG-TURB"
+      ],
+      "url": "https://www.ssethermal.com/news-and-views/2026/08/from-italy-to-ireland-sse-marks-arrival-of-tarbert-s-turbine/",
+      "sha256": "4dda1223f0c8a7b6d9631549ced21801ffecfff8e3f3c91ed0b4179e4a7e1f0c",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-SSE-S-TNG-SITE"
+      ],
+      "url": "https://www.ssethermal.com/flexible-generation/development/tarbert-next-generation-power-station/",
+      "sha256": "d107a88703d49f36058686fd2f470843439b234dda5b803cd0bfe8a15c4125bd",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-SSE-S-OEM-ORDER"
+      ],
+      "url": "https://www.ansaldoenergia.com/fileadmin/press_release/2025/p.r._Ansaldo_Energia_and_SSE_Thermal_to_realise_leading-edge_biofuel_power_plant_4-2-2025.pdf",
+      "sha256": "607125974059ad4d10b1045d2abd458d41a240cc5f55f0a08ab97f8c918bf0e6",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-SSE-S-TEG-MARKET"
+      ],
+      "url": "https://www.eirgrid.ie/sites/default/files/publications/TEG-Information-Note-Ver-1_0-2025-03-26.pdf",
+      "sha256": "e9a75306f9573cf91ea4e9981fb6a24bf8a612a7b1640cf772d2442c72b1d742",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-SSE-S-TEG-CONN"
+      ],
+      "url": "https://www.eirgrid.ie/sites/default/files/publications/Contracted-TSO-Non-Wind-Generators-26-02-2025.pdf",
+      "sha256": "37139519cf40be7c9a3d86569c99f489c42fb3add2187915957596a22e2beed5",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-SSE-S-AUCTION-26"
+      ],
+      "url": "https://www.sse.com/news-and-views/2023/04/sse-thermal-secures-10-year-contracts-for-two-new-low-carbon-power-stations-in-ireland/",
+      "sha256": "614a28624e57dbc3654aa94912c507b855d31ab5336ec2fe50d058e45b5c860b",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-SSE-S-AUCTION-28"
+      ],
+      "url": "https://www.ssethermal.com/news-and-views/2023/11/provisional-results-of-t-4-capacity-auction-in-ireland/",
+      "sha256": "860e289256f9ccf0458e15141e8dd1a101b6aced81ba6f07c46ed88517dfd90b",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-SSE-S-AUCTION-30"
+      ],
+      "url": "https://www.ssethermal.com/news-and-views/2026/04/sse-provisionally-secures-agreements-in-ireland-s-latest-t-4-capacity-auction/",
+      "sha256": "5898981e428221968d75ec5a61aa9b90bd4c0777aa7a52b611bf11c0616400a6",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-SSE-S-SEM-EXT"
+      ],
+      "url": "https://www.semcommittee.com/files/semcommittee/2024-11/SEMC%20207%20minutes%2029%20August%202024.pdf",
+      "sha256": "a6c81a5eb1c2ebbbfe1cfb870909d9a5ce83d576058d528146f5f4a19e96d46c",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-SSE-S-TNG-WINTER"
+      ],
+      "url": "https://www.ssethermal.com/media/302nn1o5/tarbert-next-generation-winter-25-26-newsletter.pdf",
+      "sha256": "d35844a427e128a9d043e93b3dcf2555c8313baf4595497118b109a1f65c105e",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-SSE-S-TNG-AUTUMN"
+      ],
+      "url": "https://www.ssethermal.com/media/lfnjvwnm/tarbert-next-generation-autumn-2026-newsletter.pdf",
+      "sha256": "80ce9668af5e70a80e38580d3e5f8dcc3f554752be9e08949dde64b1736fa970",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-UKE-S-tables"
+      ],
+      "url": "https://assets.publishing.service.gov.uk/media/69ca4948b66990e31f67e8e3/2026_March_env_tabs_test.ods",
+      "sha256": "e996ff3cd4d6c543ef1bd9d436f0f89f1210941600b4759fd4f2ab2cf2356ae7",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-UKE-S-commentary"
+      ],
+      "url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin/environmental-taxes-bulletin-commentary-june-2022",
+      "sha256": "162645c3b61c1803d11abfee6d0f7770055e0b8fec8858dae4a8030b9b339afe",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-UKE-S-background"
+      ],
+      "url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin/environmental-taxes-bulletin-background-and-references",
+      "sha256": "0c9c2259a3313d775103867333c53a9a5d8650727c982e21ce7e170f4d86e0c6",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-UKE-S-rates"
+      ],
+      "url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin/environmental-taxes-bulletin-historical-rates",
+      "sha256": "48d9cd8bba5e16a4407c1716f54d57632cad59eadbf52e215d0fb420faf9db8e",
+      "disposition": "candidate only; not admitted"
+    },
+    {
+      "source_ids": [
+        "R101-UKE-S-wales"
+      ],
+      "url": "https://www.gov.wales/landfill-disposals-tax-statistics-july-september-2026-html",
+      "sha256": "1a0b8485d88580da7fc99e426291f7a17f9dbb8b304bad8090f69d2233efad99",
+      "disposition": "candidate only; not admitted"
+    }
+  ],
+  "source_screen": [
+    {
+      "strand": "NG",
+      "source_id": "R101-NG-S-OVERVIEW",
+      "url": "https://www.nytransco.com/overview",
+      "sha256": "b07cdcbb0a88794545fc29329406a703de3833e07f1863040337acd121d6e8b8",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "NG",
+      "source_id": "R101-NG-S-SERVICES",
+      "url": "https://www.nytransco.com/services",
+      "sha256": "ed15eb48732573669e7d2a203fea20ec3345e8397fcc75f1a14c78a6bce83756",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "NG",
+      "source_id": "R101-NG-S-FERC",
+      "url": "https://www.nytransco.com/ferc-information",
+      "sha256": "1c57241b102b0776c3c24b9634f4ae01c6aeab800a6b729984a71647e1892cd4",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "NG",
+      "source_id": "R101-NG-S-TEAM",
+      "url": "https://www.nytransco.com/our-team",
+      "sha256": "f19678f52ec552e6da927ae5d723525471b372d1d57208a5617085dddbf20ed0",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "NG",
+      "source_id": "R101-NG-S-FAQ",
+      "url": "https://www.propelnyenergy.com/faqs",
+      "sha256": "60cfc20eceae3c62498f774f3c4a8578ba90deee6b4e4891fe8681c9bd9232d8",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "NG",
+      "source_id": "R101-NG-S-ENERGIZED",
+      "url": "https://www.nytransco.com/energized",
+      "sha256": "b820285f9fdf7d75eff0326326370525dd1170ebd43454f4762091d3e522a844",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "NG",
+      "source_id": "R101-NG-S-NYPA26",
+      "url": "https://www.nypa.gov/News/Press-Releases/2026/20261120-propel",
+      "sha256": "053dbceb3eff148dc14a6b598d822979bbf3374160420649a71f51f53c4404d9",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "NG",
+      "source_id": "R101-NG-S-CWIP23",
+      "url": "https://www.nyiso.com/documents/20142/45592150/NY-Transco-2023-CWIP-Report.pdf/538480e3-208e-9956-221b-9fc054c3e81b",
+      "sha256": "83ddf501734d731fffe1b67ad78dd3c8ddfb318559d15746353721a0b2c887b8",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "NG",
+      "source_id": "R101-NG-S-ROE25",
+      "url": "https://nyisoviewer.etariff.biz/ViewerDocLibrary/FercOrders/20251222-3017_ER25-885-001_38160.htm",
+      "sha256": "ee1ee933ac0b2446ce492aa3d7da71ea07fbf7fcbfb42751c311431c7fb0cc56",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "NG",
+      "source_id": "R101-NG-S-SETTLE25",
+      "url": "https://nyisoviewer.etariff.biz/viewerdoclibrary/Filing/Filing5356/Attachments/NY%20Transco%20Base%20ROE%20Settlement%20-%20Explanatory%20Statement.pdf",
+      "sha256": "0bac3a3baceebbc28bd9647bbed86e24d8dc9c5d5f788d831b898e0fc15f5291",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "NG",
+      "source_id": "R101-NG-S-PROPEL24",
+      "url": "https://nyisoviewer.etariff.biz/viewerdoclibrary/Filing/Filing5268/Attachments/20250117_NY%20Transco%20Flng%20Ltr_Prpl%20Sttlmnt%20Cmplnc.pdf",
+      "sha256": "690e7258e0f09e4ad101f0c306ee02efca68e90e5c6f815c1c15825e2345076a",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "NG",
+      "source_id": "R101-NG-S-DEP26",
+      "url": "https://nyisoviewer.etariff.biz/viewerdoclibrary/FercOrders/20260323-3084_ER26-893-000_38536.pdf",
+      "sha256": "2c08711f48b6eab6303e1cccc2a7c78074a3d2c124a7583b0ae97944267ff168",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R101-SSE-S-GI-2015",
+      "url": "https://www.ssethermal.com/news-and-views/2015/04/sses-great-island-ccgt-enters-commercial-operation/",
+      "sha256": "6725ce4c105ba2c70c4ee9e313da3e78320599f946e982d314f4eaf58833eef1",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R101-SSE-S-GI-SITE",
+      "url": "https://www.ssethermal.com/flexible-generation/operational/great-island/",
+      "sha256": "b01cfe0c386ac04fbc31774db4fab039b236f40b661dd1df43d8e5ed57f01edb",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R101-SSE-S-TEG-2023",
+      "url": "https://www.ssethermal.com/news-and-views/2023/02/temporary-emergency-generation-at-tarbert/",
+      "sha256": "4773beff2fb92f37a69ad58bdb246e4f45043748b4b68676fc586df5b6ea0378",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R101-SSE-S-TNG-FID",
+      "url": "https://www.ssethermal.com/news-and-views/2025/02/sse-commits-to-delivering-next-generation-of-power-at-historic-tarbert-site/",
+      "sha256": "e4b6c1e005fe0de4da361086dc61cd2717d7e96a6b44f4386eb06d9eb8e8581a",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R101-SSE-S-TNG-TURB",
+      "url": "https://www.ssethermal.com/news-and-views/2026/08/from-italy-to-ireland-sse-marks-arrival-of-tarbert-s-turbine/",
+      "sha256": "4dda1223f0c8a7b6d9631549ced21801ffecfff8e3f3c91ed0b4179e4a7e1f0c",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R101-SSE-S-TNG-SITE",
+      "url": "https://www.ssethermal.com/flexible-generation/development/tarbert-next-generation-power-station/",
+      "sha256": "d107a88703d49f36058686fd2f470843439b234dda5b803cd0bfe8a15c4125bd",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R101-SSE-S-OEM-ORDER",
+      "url": "https://www.ansaldoenergia.com/fileadmin/press_release/2025/p.r._Ansaldo_Energia_and_SSE_Thermal_to_realise_leading-edge_biofuel_power_plant_4-2-2025.pdf",
+      "sha256": "607125974059ad4d10b1045d2abd458d41a240cc5f55f0a08ab97f8c918bf0e6",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R101-SSE-S-TEG-MARKET",
+      "url": "https://www.eirgrid.ie/sites/default/files/publications/TEG-Information-Note-Ver-1_0-2025-03-26.pdf",
+      "sha256": "e9a75306f9573cf91ea4e9981fb6a24bf8a612a7b1640cf772d2442c72b1d742",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R101-SSE-S-TEG-CONN",
+      "url": "https://www.eirgrid.ie/sites/default/files/publications/Contracted-TSO-Non-Wind-Generators-26-02-2025.pdf",
+      "sha256": "37139519cf40be7c9a3d86569c99f489c42fb3add2187915957596a22e2beed5",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R101-SSE-S-AUCTION-26",
+      "url": "https://www.sse.com/news-and-views/2023/04/sse-thermal-secures-10-year-contracts-for-two-new-low-carbon-power-stations-in-ireland/",
+      "sha256": "614a28624e57dbc3654aa94912c507b855d31ab5336ec2fe50d058e45b5c860b",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R101-SSE-S-AUCTION-28",
+      "url": "https://www.ssethermal.com/news-and-views/2023/11/provisional-results-of-t-4-capacity-auction-in-ireland/",
+      "sha256": "860e289256f9ccf0458e15141e8dd1a101b6aced81ba6f07c46ed88517dfd90b",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R101-SSE-S-AUCTION-30",
+      "url": "https://www.ssethermal.com/news-and-views/2026/04/sse-provisionally-secures-agreements-in-ireland-s-latest-t-4-capacity-auction/",
+      "sha256": "5898981e428221968d75ec5a61aa9b90bd4c0777aa7a52b611bf11c0616400a6",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R101-SSE-S-SEM-EXT",
+      "url": "https://www.semcommittee.com/files/semcommittee/2024-11/SEMC%20207%20minutes%2029%20August%202024.pdf",
+      "sha256": "a6c81a5eb1c2ebbbfe1cfb870909d9a5ce83d576058d528146f5f4a19e96d46c",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R101-SSE-S-TNG-WINTER",
+      "url": "https://www.ssethermal.com/media/302nn1o5/tarbert-next-generation-winter-25-26-newsletter.pdf",
+      "sha256": "d35844a427e128a9d043e93b3dcf2555c8313baf4595497118b109a1f65c105e",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R101-SSE-S-TNG-AUTUMN",
+      "url": "https://www.ssethermal.com/media/lfnjvwnm/tarbert-next-generation-autumn-2026-newsletter.pdf",
+      "sha256": "80ce9668af5e70a80e38580d3e5f8dcc3f554752be9e08949dde64b1736fa970",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "UKE",
+      "source_id": "R101-UKE-S-tables",
+      "url": "https://assets.publishing.service.gov.uk/media/69ca4948b66990e31f67e8e3/2026_March_env_tabs_test.ods",
+      "sha256": "e996ff3cd4d6c543ef1bd9d436f0f89f1210941600b4759fd4f2ab2cf2356ae7",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "UKE",
+      "source_id": "R101-UKE-S-commentary",
+      "url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin/environmental-taxes-bulletin-commentary-june-2022",
+      "sha256": "162645c3b61c1803d11abfee6d0f7770055e0b8fec8858dae4a8030b9b339afe",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "UKE",
+      "source_id": "R101-UKE-S-background",
+      "url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin/environmental-taxes-bulletin-background-and-references",
+      "sha256": "0c9c2259a3313d775103867333c53a9a5d8650727c982e21ce7e170f4d86e0c6",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "UKE",
+      "source_id": "R101-UKE-S-rates",
+      "url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin/environmental-taxes-bulletin-historical-rates",
+      "sha256": "48d9cd8bba5e16a4407c1716f54d57632cad59eadbf52e215d0fb420faf9db8e",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    },
+    {
+      "strand": "UKE",
+      "source_id": "R101-UKE-S-wales",
+      "url": "https://www.gov.wales/landfill-disposals-tax-statistics-july-september-2026-html",
+      "sha256": "1a0b8485d88580da7fc99e426291f7a17f9dbb8b304bad8090f69d2233efad99",
+      "raw_hash_reverified": true,
+      "prior_screen": [],
+      "disposition": "no exact URL/digest comparator hit; novelty not established"
+    }
+  ],
+  "capture_attempts": [
+    {
+      "strand": "NG",
+      "capture_kind": "capture_attempts",
+      "url": "https://www.nationalgrid.com/investors/resources/reports-us",
+      "result": "HTTP 403; no original or claims captured"
+    },
+    {
+      "strand": "NG",
+      "capture_kind": "capture_attempts",
+      "url": "https://www.nationalgrid.com/document/561796/download",
+      "result": "Issuer FY2025 Niagara Mohawk original access HTTP 403; HOLD; no facts from snippet use"
+    },
+    {
+      "strand": "NG",
+      "capture_kind": "capture_attempts",
+      "url": "https://investor.conedison.com/static-files/95359ccb-4fdc-453f-8ecb-8036247ea381",
+      "result": "HTTP 403 original unavailable; candidate locator only, no claims used"
+    },
+    {
+      "strand": "NG",
+      "capture_kind": "capture_attempts",
+      "url": "https://investor.conedison.com/static-files/bb083fe2-0f5c-49af-8115-e34805e500c7",
+      "result": "HTTP 403 original unavailable; candidate locator only, no claims used"
+    },
+    {
+      "strand": "NG",
+      "capture_kind": "capture_attempts",
+      "url": "https://investor.conedison.com/static-files/4db03914-1a0d-4d5a-835b-924b727072ce",
+      "result": "HTTP 403 original unavailable; candidate locator only, no claims used"
+    },
+    {
+      "strand": "NG",
+      "capture_kind": "capture_attempts",
+      "url": "https://investor.conedison.com/sec-filings/sec-filing/10-k/0001047862-25-000011/",
+      "result": "HTTP 403 original unavailable; candidate locator only, no claims used"
+    },
+    {
+      "strand": "NG",
+      "capture_kind": "capture_attempts",
+      "url": "https://www.sec.gov/Archives/edgar/data/1047862/000104786226000064/annualreport25_finalv2.htm",
+      "result": "Exact accession retrieval incomplete; no claims used"
+    },
+    {
+      "strand": "NG",
+      "capture_kind": "capture_attempts",
+      "url": "https://www.sec.gov/Archives/edgar/data/23632/000104786226000155/ed-20260930.htm",
+      "result": "Candidate exact accession locator, no original retrieved; no claims used"
+    },
+    {
+      "strand": "NG",
+      "capture_kind": "capture_attempts",
+      "url": "https://prod-www.nypa.gov/-/media/nypa/documents/document-library/notices-and-agendas/2024/agenda-trustee-meeting-december-10-2024.pdf",
+      "result": "HTTP 503 original unavailable; no claims used"
+    },
+    {
+      "strand": "NG",
+      "capture_kind": "capture_attempts",
+      "url": "https://nytransco.com/wp-content/uploads/2023/10/LV-NY-Transco-Release.pdf",
+      "result": "HTTP 301 redirect; not pursued"
+    },
+    {
+      "strand": "NG",
+      "capture_kind": "capture_attempts",
+      "url": "https://www.nytransco.com/s/NY-Transco-FERC-Standard-of-Conduct-07-21-25-Rev-2.pdf",
+      "result": "HTTP 302 redirect; not pursued"
+    },
+    {
+      "strand": "NG",
+      "capture_kind": "capture_attempts",
+      "url": "https://www.nyiso.com/billing-rates",
+      "result": "HTTP 200 landing not used as evidence; no exact annual schedules located; no query endpoint followed"
+    },
+    {
+      "strand": "SSE",
+      "capture_kind": "held_metadata",
+      "source_id": "R101-SSE-H-GREAT-LIC-APP",
+      "url": "https://leap.epa.ie/docs/090151b280779dd8.pdf",
+      "sha256": null,
+      "publisher": "Irish Environmental Protection Agency public repository (discovery; document author not fully authenticated)",
+      "document_title": "Great Island Industrial Emissions Licence Application Form P0606-04, LA006988",
+      "document_date": "2020-09-29 receipt",
+      "retrieval_date": "2027-01-01",
+      "status": "HOLD: exact original bytes unavailable",
+      "operation": "Clean direct GET refused http 403 (some attempts 403 or 503); no bypass, no source admission or digest",
+      "lifecycle": "Unknown; not eligible, no expiry inferred",
+      "scope_or_locator": "Great Island licensee, application; no signed licence or current terms",
+      "next_action": "Source owner to secure clean exact public or authorised original revision; separately validate identities/conditions/history. No claim from snippet promoted."
+    },
+    {
+      "strand": "SSE",
+      "capture_kind": "held_metadata",
+      "source_id": "R101-SSE-H-TARB-LIC",
+      "url": "https://leap.epa.ie/docs/ced77cff-56c1-4583-9793-c169d6cf1ff3.pdf",
+      "sha256": null,
+      "publisher": "Irish Environmental Protection Agency public repository (discovery; document author not fully authenticated)",
+      "document_title": "P0607-03 industrial emissions review licence, statutory decision",
+      "document_date": "2026-03-25 reported discovery date",
+      "retrieval_date": "2027-01-01",
+      "status": "HOLD: exact original bytes unavailable",
+      "operation": "Clean direct GET refused http 403 (some attempts 403 or 503); no bypass, no source admission or digest",
+      "lifecycle": "Unknown; not eligible, no expiry inferred",
+      "scope_or_locator": "Tarbert legal licence, company register number and conditions need exact original",
+      "next_action": "Source owner to secure clean exact public or authorised original revision; separately validate identities/conditions/history. No claim from snippet promoted."
+    },
+    {
+      "strand": "SSE",
+      "capture_kind": "held_metadata",
+      "source_id": "R101-SSE-H-TARB-LIC-REVIEW",
+      "url": "https://leap.epa.ie/docs/48e1903e-c7af-49a1-b07a-0ea4a32f2c2e.pdf",
+      "sha256": null,
+      "publisher": "Irish Environmental Protection Agency public repository (discovery; document author not fully authenticated)",
+      "document_title": "Inspector’s report on industrial emissions licence review P0607-03",
+      "document_date": "Undetermined exact date",
+      "retrieval_date": "2027-01-01",
+      "status": "HOLD: exact original bytes unavailable",
+      "operation": "Clean direct GET refused http 403 (some attempts 403 or 503); no bypass, no source admission or digest",
+      "lifecycle": "Unknown; not eligible, no expiry inferred",
+      "scope_or_locator": "Review of old plant, proposed HVO new plant and historical contamination; no exact bytes",
+      "next_action": "Source owner to secure clean exact public or authorised original revision; separately validate identities/conditions/history. No claim from snippet promoted."
+    },
+    {
+      "strand": "SSE",
+      "capture_kind": "held_metadata",
+      "source_id": "R101-SSE-H-TARB-OBJECT",
+      "url": "https://leap.epa.ie/docs/7cc92125-77cc-4f1d-a379-5f054af0ddef.pdf",
+      "sha256": null,
+      "publisher": "Irish Environmental Protection Agency public repository (discovery; document author not fully authenticated)",
+      "document_title": "Applicant objection OS012239 to proposed determination P0607-03",
+      "document_date": "2026-01-15 reported discovery",
+      "retrieval_date": "2027-01-01",
+      "status": "HOLD: exact original bytes unavailable",
+      "operation": "Clean direct GET refused http 503 (some attempts 403 or 503); no bypass, no source admission or digest",
+      "lifecycle": "Unknown; not eligible, no expiry inferred",
+      "scope_or_locator": "Objection conditions, not final legal decision",
+      "next_action": "Source owner to secure clean exact public or authorised original revision; separately validate identities/conditions/history. No claim from snippet promoted."
+    },
+    {
+      "strand": "SSE",
+      "capture_kind": "held_metadata",
+      "source_id": "R101-SSE-H-TARB-DIRECTORS",
+      "url": "https://leap.epa.ie/docs/a23eb391-b172-439f-baf3-5a3b97a6b9cb.pdf",
+      "sha256": null,
+      "publisher": "Irish Environmental Protection Agency public repository (discovery; document author not fully authenticated)",
+      "document_title": "EPA 1222nd Licensing Meeting extract",
+      "document_date": "2026-03-03 reported discovery",
+      "retrieval_date": "2027-01-01",
+      "status": "HOLD: exact original bytes unavailable",
+      "operation": "Clean direct GET refused http 503 (some attempts 403 or 503); no bypass, no source admission or digest",
+      "lifecycle": "Unknown; not eligible, no expiry inferred",
+      "scope_or_locator": "Review decision chronology, precise actual conditions unverified",
+      "next_action": "Source owner to secure clean exact public or authorised original revision; separately validate identities/conditions/history. No claim from snippet promoted."
+    },
+    {
+      "strand": "SSE",
+      "capture_kind": "held_metadata",
+      "source_id": "R101-SSE-H-GREAT-GW",
+      "url": "https://leap.epa.ie/docs/fc32c7cb-4425-444f-8f27-7935ff9cb5e9.pdf",
+      "sha256": null,
+      "publisher": "Irish Environmental Protection Agency public repository (discovery; document author not fully authenticated)",
+      "document_title": "Great Island groundwater assessment report",
+      "document_date": "2026 discovery; exact issue date unverified",
+      "retrieval_date": "2027-01-01",
+      "status": "HOLD: exact original bytes unavailable",
+      "operation": "Clean direct GET refused http 403 (some attempts 403 or 503); no bypass, no source admission or digest",
+      "lifecycle": "Unknown; not eligible, no expiry inferred",
+      "scope_or_locator": "Physical dependency and monitoring evidence; exact review and contractual terms missing",
+      "next_action": "Source owner to secure clean exact public or authorised original revision; separately validate identities/conditions/history. No claim from snippet promoted."
+    },
+    {
+      "strand": "SSE",
+      "capture_kind": "held_metadata",
+      "source_id": "R101-SSE-H-GREAT-2024",
+      "url": "https://leap.epa.ie/docs/40ecb19f-f95f-4b62-ba8b-6f76b3d9fdc3.pdf",
+      "sha256": null,
+      "publisher": "Irish Environmental Protection Agency public repository (discovery; document author not fully authenticated)",
+      "document_title": "Great Island Annual Environmental Report 2024",
+      "document_date": "2024 reporting year; issue date unverified",
+      "retrieval_date": "2027-01-01",
+      "status": "HOLD: exact original bytes unavailable",
+      "operation": "Clean direct GET refused http 503 (some attempts 403 or 503); no bypass, no source admission or digest",
+      "lifecycle": "Unknown; not eligible, no expiry inferred",
+      "scope_or_locator": "Annual environmental/operational history, no cells promoted",
+      "next_action": "Source owner to secure clean exact public or authorised original revision; separately validate identities/conditions/history. No claim from snippet promoted."
+    },
+    {
+      "strand": "SSE",
+      "capture_kind": "held_metadata",
+      "source_id": "R101-SSE-H-GREAT-2023",
+      "url": "https://leap.epa.ie/docs/75933e3f-f2e1-4655-b744-2df3fa17e21b.pdf",
+      "sha256": null,
+      "publisher": "Irish Environmental Protection Agency public repository (discovery; document author not fully authenticated)",
+      "document_title": "Great Island Annual Environmental Report 2023",
+      "document_date": "2023 reporting year; issue date unverified",
+      "retrieval_date": "2027-01-01",
+      "status": "HOLD: exact original bytes unavailable",
+      "operation": "Clean direct GET refused http 403 (some attempts 403 or 503); no bypass, no source admission or digest",
+      "lifecycle": "Unknown; not eligible, no expiry inferred",
+      "scope_or_locator": "Annual environmental/operational history, no cells promoted",
+      "next_action": "Source owner to secure clean exact public or authorised original revision; separately validate identities/conditions/history. No claim from snippet promoted."
+    },
+    {
+      "strand": "SSE",
+      "capture_kind": "held_metadata",
+      "source_id": "R101-SSE-H-GREAT-2022",
+      "url": "https://leap.epa.ie/docs/4597587c-2487-430c-a88b-d6d1e8fb5e68.pdf",
+      "sha256": null,
+      "publisher": "Irish Environmental Protection Agency public repository (discovery; document author not fully authenticated)",
+      "document_title": "Great Island Annual Environmental Report 2022",
+      "document_date": "2022 reporting year; issue date unverified",
+      "retrieval_date": "2027-01-01",
+      "status": "HOLD: exact original bytes unavailable",
+      "operation": "Clean direct GET refused http 403 (some attempts 403 or 503); no bypass, no source admission or digest",
+      "lifecycle": "Unknown; not eligible, no expiry inferred",
+      "scope_or_locator": "Annual environmental/operational history, no cells promoted",
+      "next_action": "Source owner to secure clean exact public or authorised original revision; separately validate identities/conditions/history. No claim from snippet promoted."
+    },
+    {
+      "strand": "UKE",
+      "capture_kind": "capture_attempts",
+      "source_id": "R101-UKE-S-tables",
+      "url": "https://assets.publishing.service.gov.uk/media/69ca4948b66990e31f67e8e3/2026_March_env_tabs_test.ods",
+      "sha256": "e996ff3cd4d6c543ef1bd9d436f0f89f1210941600b4759fd4f2ab2cf2356ae7",
+      "status": "HTTP 200 exact raw original locally retained for rehash only; no raw original in publication",
+      "bytes": 122911
+    },
+    {
+      "strand": "UKE",
+      "capture_kind": "capture_attempts",
+      "source_id": "R101-UKE-S-commentary",
+      "url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin/environmental-taxes-bulletin-commentary-june-2022",
+      "sha256": "162645c3b61c1803d11abfee6d0f7770055e0b8fec8858dae4a8030b9b339afe",
+      "status": "HTTP 200 exact raw original locally retained for rehash only; no raw original in publication",
+      "bytes": 117205
+    },
+    {
+      "strand": "UKE",
+      "capture_kind": "capture_attempts",
+      "source_id": "R101-UKE-S-background",
+      "url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin/environmental-taxes-bulletin-background-and-references",
+      "sha256": "0c9c2259a3313d775103867333c53a9a5d8650727c982e21ce7e170f4d86e0c6",
+      "status": "HTTP 200 exact raw original locally retained for rehash only; no raw original in publication",
+      "bytes": 143281
+    },
+    {
+      "strand": "UKE",
+      "capture_kind": "capture_attempts",
+      "source_id": "R101-UKE-S-rates",
+      "url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin/environmental-taxes-bulletin-historical-rates",
+      "sha256": "48d9cd8bba5e16a4407c1716f54d57632cad59eadbf52e215d0fb420faf9db8e",
+      "status": "HTTP 200 exact raw original locally retained for rehash only; no raw original in publication",
+      "bytes": 111309
+    },
+    {
+      "strand": "UKE",
+      "capture_kind": "capture_attempts",
+      "source_id": "R101-UKE-S-wales",
+      "url": "https://www.gov.wales/landfill-disposals-tax-statistics-july-september-2026-html",
+      "sha256": "1a0b8485d88580da7fc99e426291f7a17f9dbb8b304bad8090f69d2233efad99",
+      "status": "HTTP 200 exact raw original locally retained for rehash only; no raw original in publication",
+      "bytes": 64563
+    },
+    {
+      "strand": "UKE",
+      "capture_kind": "capture_attempts",
+      "url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin",
+      "sha256": "80806bef2c2a8ce7b11b91706fbf575f7bc0415bd95a76175382423973537d56",
+      "status": "HTTP 200 publisher landing for publication and attachment verification only; no extra evidence pair claimed"
+    },
+    {
+      "strand": "UKE",
+      "capture_kind": "capture_attempts",
+      "url": "https://www.gov.wales/landfill-disposals-tax-statistics-july-september-2026",
+      "sha256": "923dc08cd7059b15db52c5d6dbc906908efc4fd2f323c0b2ea5318a486fff8ee",
+      "status": "HTTP 200 publisher landing for publication and attachment verification only; no extra evidence pair claimed"
+    },
+    {
+      "strand": "UKE",
+      "capture_kind": "capture_attempts",
+      "url": "https://revenue.scot/news-publications/publications/statistics/quarterly-slft-statistics/scottish-landfill-tax-slft-statistics-q2-2026-27",
+      "status": "HTTP 429 original fetch failed; no digest or evidence, held pending access. Not retried or substituted."
+    },
+    {
+      "strand": "UKE",
+      "capture_kind": "capture_attempts",
+      "url": "https://revenue.scot/news-publications/publications/statistics/about-slft-statistics",
+      "status": "HTTP 429 original fetch failed; no digest or evidence, held pending access. Not retried or substituted."
+    },
+    {
+      "strand": "UKE",
+      "capture_kind": "capture_attempts",
+      "url": "https://www.ofwat.gov.uk/wp-content/uploads/2026/12/PR24-Delivery-Report-2025-26.pdf",
+      "status": "Prior held or overlapping exact/semantic locator; not directly fetched"
+    },
+    {
+      "strand": "UKE",
+      "capture_kind": "capture_attempts",
+      "url": "https://www.ofwat.gov.uk/regulated-companies/company-obligations/outcomes/water-company-operational-performance-report-wcopr-2025-26/",
+      "status": "Prior held or overlapping exact/semantic locator; not directly fetched"
+    },
+    {
+      "strand": "UKE",
+      "capture_kind": "capture_attempts",
+      "url": "https://www.gov.uk/government/statistics/uk-waste-data/uk-statistics-on-waste",
+      "status": "Prior held or overlapping exact/semantic locator; not directly fetched"
+    },
+    {
+      "strand": "UKE",
+      "capture_kind": "capture_attempts",
+      "url": "https://www.gov.uk/government/statistics/hmrc-tax-and-nics-receipts-for-the-uk/hmrc-tax-receipts-and-national-insurance-contributions-for-the-uk-new-monthly-bulletin",
+      "status": "Prior held or overlapping exact/semantic locator; not directly fetched"
+    }
+  ],
+  "held_and_missing_worklist": [
+    {
+      "id": "R101-NG-C-HOLDS",
+      "strand": "NG",
+      "issue": "HOLD: current FY2024/25 and latest 2026 interim original entity financial accounts, annual formula-rate true-ups, NG ownership %/equity method, provider legal IDs and signed terms unverified. FY25 Niagara Mohawk issuer exact URL 403; distinct regulated entity not bound. Investor ConEd original reports blocked and SEC exact retrieval incomplete. NY regulator document locators contain query parameters not acquired. No retained eligible reuse, no Source admission, no proof of complete material population. Unknown remains applicable, not exempt. No raw copyrighted documents published.",
+      "source_refs": [],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[16]"
+      }
+    },
+    {
+      "id": "R101-SSE-C-PERIMETER-HOLD",
+      "strand": "SSE",
+      "issue": "HOLD: clean exact originals from Irish EPA direct endpoint refused 403/503; no bytes or SHA-256 captured and no source facts from snippets promoted. Specific locators: P0607-03 Tarbert final licence (25 March 2026 reported in discovery) https://leap.epa.ie/docs/ced77cff-56c1-4583-9793-c169d6cf1ff3.pdf; review/objection/meeting in detailed held manifest; Great Island P0606-04 licensing and commissioned groundwater work similarly held. Irish CRO number, formal licensee, permit conditions, legal perimeter, amendment and current lawful operation remain unverified. Required clean source-owner-acceptable route to exact official revision; no attempt to bypass access restriction or construct digest. No admitted relationship from this lead.",
+      "source_refs": [],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[10]"
+      }
+    },
+    {
+      "id": "R101-SSE-C-HISTORY-HOLD",
+      "strand": "SSE",
+      "issue": "HOLD comparable history. Original Great Island AER 2022/23/24 public LEAP URLs identified but exact byte retrieval denied; latest 2025 AER and 2026 interim operating evidence not located in clean exact form. No annual actual environmental cells, workforce, output/availability, revenue, capex, margins, financing, costs, taxes or scoped comparable series claimed. Obtain signed SSE Generation Ireland original legal statements for latest three available comparable annual periods and latest applicable interim (not merely group global values), actual generation, fuel/emissions, site capacity-payment cashflows and bridge to group reporting, distinguishing annual AER operational evidence from IFRS financials.",
+      "source_refs": [],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[11]"
+      }
+    },
+    {
+      "id": "R101-SSE-C-STAGES",
+      "strand": "SSE",
+      "issue": "All independent gates remain open: source-owner purpose/audience/operation/lifecycle, canonical project/legal bindings, factual-model assurance including original/cell/novelty and material population, authorised served coverage, architect/owner certification. No analytical model accepted: do not turn published supplier/vendor rationale into PESTLE/SWOT causal evidence or a score; no buyer intent, market power or opportunity asserted. Further independent materiality, outcomes, industry comparators and counter-evidence required.",
+      "source_refs": [],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[14]"
+      }
+    },
+    {
+      "id": "R101-UKE-C10",
+      "strand": "UKE",
+      "issue": "Heading 1 of HMRC March 2026 commentary states FY25 changes £35m / £3m / +£9m relative to financial year ending 2023, but Table 1 and ODS annual rows show those are FY24 comparisons: £1,827→£1,792m, £489→£486m and £350→£359m. Do not encode the contradictory narrative comparison. CCL/CPF commentary section 4 also infers pandemic-demand effects; no causal model admitted. Publisher correction and independent original review needed. Annual table data are preserved with conservative revalidation status where original row says revised; no asserted previous canonical value or withdrawal.",
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-commentary",
+          "location": "Section 1 Headlines; Section 3 Table 1 rows 2022–23,2023–24,2024–25"
+        },
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "CCL_and_CPF_statistics_tables!H32:H34, LFT_statistics_tables!H35:H37, AGL_statistics_tables!G29:G31"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[9]"
+      }
+    },
+    {
+      "id": "R101-UKE-C14",
+      "strand": "UKE",
+      "issue": "Latest full HMRC FY26 and FY27 current interim split-series cannot be established from March 2026 bulletin (receipts only to Feb 2026, declarations Jan 2026). December general HMRC monthly bulletin has prior held and exact revision entries in cumulative screens, not reopened. Scotland Q2 2026/27 publication and methodology exact clean locators returned 429 at original endpoint; no figures adopted from search snippets. Wales report is not equivalent to E+NI cash series; missing matching Scotland/Wales/England-NI boundary-basis time series remains material. Ofwat PR24 Delivery/WCOPR and PackUK/waste-statistics candidates were held or overlapping before fetch, not revisited. Preserve ONS query-bearing workbook hold.",
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "Cover_sheet!A1:A10; latest period labels"
+        },
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Sections 3.1–3.3 comparability"
+        },
+        {
+          "source_id": "R101-UKE-S-wales",
+          "location": "Methods used in this release; Table 3"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[13]"
+      }
+    }
+  ],
+  "strand_provenance_artifacts": {
+    "NG": "2027-01-01-run-101-energy-certification-national-grid-source-manifest.json",
+    "SSE": "2027-01-01-run-101-energy-certification-sse-source-manifest.json",
+    "UKE": "2027-01-01-run-101-energy-certification-industry-source-manifest.json"
+  },
+  "source_manifest_counts": {
+    "exact_source_revisions": 32,
+    "raw_exact_digests_reverified": 32,
+    "prior_url_or_digest_match": 0,
+    "no_prior_url_or_digest_match": 32,
+    "access_capture_positions_as_supplied": 34
+  },
+  "governance": {
+    "owner_source_decisions": "none established; candidate not admitted",
+    "lifecycle": "separate current owner/source eligibility and withdrawal check required",
+    "operation_rights": "Only research factual candidate notes and metadata; no new permission; no raw originals persisted",
+    "ONS_workbook": "Existing held query-bearing ONS workbook not accessed or transformed",
+    "TPC-004": "independent live inventory/two-cycle integration gate remains open"
+  }
+}

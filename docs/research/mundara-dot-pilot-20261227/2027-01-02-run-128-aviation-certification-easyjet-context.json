@@ -1,0 +1,689 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R128-EZY",
+  "group_links": [
+    {
+      "group_id": "R128-EZY-G-UKEF-2021",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F26",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20",
+        "R75-EZJ-P01",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06"
+      ]
+    },
+    {
+      "group_id": "R128-EZY-G-UKEF-2024",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F26",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20",
+        "R75-EZJ-P01",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R128-EZY-C-01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R128-EZY-G-UKEF-2021",
+        "R128-EZY-G-UKEF-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F26",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20",
+        "R75-EZJ-P01",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-EZY-S-UKEFFULL21",
+          "location": "Physical/printed p278 Business supported / Export Credits heading; p280 United Kingdom easyJet Plc row, original Maximum Liability (£) 1,228,019,858; p292 glossary Maximum liability (ML); physical p4 OGL v3.0 copyright."
+        },
+        {
+          "source_id": "R128-EZY-S-UKEFFULL24",
+          "location": "Physical/printed p219 Business supported tables / Export credits heading; p222 United Kingdom EASYJET PLC row, original Maximum Liability (£) 1,378,375,687; p235 glossary Maximum liability (ML); physical p4 OGL v3.0 copyright."
+        }
+      ],
+      "text": "UKEF is the named public export guarantee provider. Its FY2020/21 table names easyJet Plc as both exporter and borrower, non-contract specific support via Export Development Guarantee. FY2023/24 names EASYJET PLC exporter, with borrower field EDG - None. The two independently published maximum liability observations represent distinct historical business-supported vintages and the exact original amount in pounds. Do not infer individual lender, beneficiary of actual cash, drawn facility, fees, guarantee coverage percentage, tenor, refinancing, outstanding exposure or amount currently at risk from the table."
+    },
+    {
+      "id": "R128-EZY-C-02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R128-EZY-G-UKEF-2021",
+        "R128-EZY-G-UKEF-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F26",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20",
+        "R75-EZJ-P01",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-EZY-S-UKEFFULL21",
+          "location": "Physical/printed p292 glossary Maximum liability (ML)."
+        },
+        {
+          "source_id": "R128-EZY-S-UKEFFULL24",
+          "location": "Physical/printed p235 glossary Maximum liability (ML)."
+        }
+      ],
+      "text": "The two reports’ glossaries define maximum liability as the pre-issue exposure measure, maximum claims payable under UKEF product including interest. This is a reported guarantee exposure ceiling rather than financing proceeds or a company debt balance. Prior FY26 economics and liquidity axes retain their own issuer-reported basis; these figures cannot replace FY26 liquidity/current borrowing or be summed into direct public support."
+    },
+    {
+      "id": "R128-EZY-C-03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F26",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20",
+        "R75-EZJ-P01",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-EZY-S-UKEFFULL22",
+          "location": "Physical p52 printed p56 risk framework; physical p53 printed p57 named transport facility recipients."
+        }
+      ],
+      "text": "FY2021/22 UKEF Chief Risk Officer report separately identifies easyJet among three named transport beneficiaries of substantial COVID-related facilities. It reports framework-wide portfolio utilisation, not a new easyJet-specific maximum liability or new issue date. No numerical allotment or current facility state inferred."
+    },
+    {
+      "id": "R128-EZY-C-04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-M20",
+        "R75-EZJ-P01",
+        "R75-EZJ-P03",
+        "R75-EZJ-P04",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-EZY-S-ESFINE",
+          "location": "Physical p1 exact opening amount and legal party; physical/printed p2 case initiation 21 July 2023 and 10 May 2024 initial resolution; physical/printed p10 operative dismissal."
+        },
+        {
+          "source_id": "R128-EZY-S-ESBOEPDF",
+          "location": "Physical p1 printed 32555 confirms ministerial order date 21 November 2024."
+        }
+      ],
+      "text": "Exact order for proceeding SAN0010/23: the Spanish ministry identifies EASYJET AIRLINE COMPANY LIMITED as the regulated legal entity, initial resolution 10 May 2024, aggregate administrative fine originally displayed 29.094.441,00 euros (exact conversion 29.094441 EUR million), plus ancillary sanction; two very serious and two serious infractions. The official 21 November 2024 order dismisses administrative appeal 92-24 and confirms that original sanction. The fine is not restricted to cabin baggage, is not a payment or issuer consolidated fine balance, and is not independently linked to current Group accounting or legal perimeter. This exact event amount is contextual only, not artificially assigned an annual or multi-day reporting period."
+    },
+    {
+      "id": "R128-EZY-C-05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-M20",
+        "R75-EZJ-P01",
+        "R75-EZJ-P03",
+        "R75-EZJ-P04",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-EZY-S-ESBOEPDF",
+          "location": "Physical p1 printed p32555, first paragraph, docket and date."
+        },
+        {
+          "source_id": "R128-EZY-S-ESFINE",
+          "location": "Physical p10 initial order and administrative disposition."
+        }
+      ],
+      "text": "Official BOE-A-2025-4749, signed 26 February and published 10 March 2025, documents judicial proceeding 97/2025 initiated by Easyjet Airline Company Limited against that 21 November 2024 ministerial order. This proves the dated challenge, not current judicial pendency, final ruling, suspension, collectability, enforceability or payment as of 2 Jan 2027. No second numeric amount, duplicated fine, or FY26 financial result created."
+    },
+    {
+      "id": "R128-EZY-C-06",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-M20",
+        "R75-EZJ-P01",
+        "R75-EZJ-P03",
+        "R75-EZJ-P04",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-EZY-S-ESFINE",
+          "location": "Physical p1/p10 exact original amount and legal scope."
+        },
+        {
+          "source_id": "R128-EZY-S-ESBOEPDF",
+          "location": "Physical p1 printed p32555 dated judicial challenge."
+        }
+      ],
+      "text": "Context-only revalidation of retained D21-EZJ-17 at exact historical blob bfc4dc64e2665c84ee2ac7d14b4d585908c41fae, 2026-12-29-run-21-aviation-certification-ezj-observations.json $.records[16].metrics[0]. Historical rounded Group-reported EUR29m disputed fine and separate FY25 bank guarantee (metrics[1]) remain intact and not transformed. Exact regulator point-in-time EUR29.094441m amount is distinct scope and precision, not contradictory cash or new append. Pinned monetary shape demands unequal ISO start/end and the 10 May 2024 resolution is an event; no invented period, no structured revalidation until independent event semantic path and canonical legal-entity linkage. Current court outcome and FY26 accounting/granted guarantee lifecycle separately held."
+    },
+    {
+      "id": "R128-EZY-C-07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R128-EZY-G-UKEF-2021",
+        "R128-EZY-G-UKEF-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F26",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20",
+        "R75-EZJ-P01",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F12",
+        "R75-EZJ-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-EZY-S-UKEFFULL21",
+          "location": "Physical p4 explicit OGL v3.0."
+        },
+        {
+          "source_id": "R128-EZY-S-UKEFFULL24",
+          "location": "Physical p4 explicit OGL v3.0."
+        },
+        {
+          "source_id": "R128-EZY-S-ESARTPDF",
+          "location": "Physical/printed p7 Art.13 official act exclusion."
+        },
+        {
+          "source_id": "R128-EZY-S-ESBOEPDF",
+          "location": "Official notice p1."
+        },
+        {
+          "source_id": "R128-EZY-S-ESFINE",
+          "location": "Ministerial public act pp1 and 10."
+        }
+      ],
+      "text": "UKEF originals each explicitly license Crown text under OGL v3.0 subject to third-party exceptions; reviewed UKEF own table and glossary, not external imagery or agreements. Spanish official intellectual property statute Article 13 excludes official public-body acts and judicial decisions; the ministry order and BOE notice are such public acts. The statute provides a specific candidate reuse basis for government acts, not blanket website permission or independent Source approval. Current rights, exceptions, purpose and audience require independent review."
+    },
+    {
+      "id": "R128-EZY-C-08",
+      "kind": "analysis",
+      "group_ids": [
+        "R128-EZY-G-UKEF-2021",
+        "R128-EZY-G-UKEF-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F26",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20",
+        "R75-EZJ-P01",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F12",
+        "R75-EZJ-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-EZY-S-UKEFFULL21",
+          "location": "Physical/printed p278 Business supported / Export Credits heading; p280 United Kingdom easyJet Plc row, original Maximum Liability (£) 1,228,019,858; p292 glossary Maximum liability (ML); physical p4 OGL v3.0 copyright."
+        },
+        {
+          "source_id": "R128-EZY-S-UKEFFULL24",
+          "location": "Physical/printed p219 Business supported tables / Export credits heading; p222 United Kingdom EASYJET PLC row, original Maximum Liability (£) 1,378,375,687; p235 glossary Maximum liability (ML); physical p4 OGL v3.0 copyright."
+        },
+        {
+          "source_id": "R128-EZY-S-ESFINE",
+          "location": "Physical p1 opening legal recital exact aggregate fine 29.094.441,00 euros; physical/printed p2 initiation and prior 10 May resolution; physical/printed p10 operative dismissal."
+        },
+        {
+          "source_id": "R128-EZY-S-ESBOEPDF",
+          "location": "Physical p1, printed BOE Sec. III p32555, BOE-A-2025-4749, first paragraph."
+        }
+      ],
+      "text": "Material dependencies and risk: exact historical UKEF maximum-claims rows give named public financing support mechanism for E02/E07/E08, not debt or outstanding exposures. The differing borrower column shows actual source identity semantics need independent scoping, not trend/change computation. The Spanish case adds a distinct legal-entity timeline for E01/E03/E08/E11, not current liability quantified. Separate governmental roles, finance and consumer enforcement; no causal outcome or current strategic intention inferred."
+    },
+    {
+      "id": "R128-EZY-C-09",
+      "kind": "exception",
+      "group_ids": [
+        "R128-EZY-G-UKEF-2021",
+        "R128-EZY-G-UKEF-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F26",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20",
+        "R75-EZJ-P01",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-EZY-S-UKEFFULL22",
+          "location": "Physical p52, printed p56 COVID-19 Risk Framework graphic; physical p53, printed p57 Chief Risk Officer report; physical p3 copyright OGL v3.0."
+        }
+      ],
+      "text": "Further UKEF annual report vintages FY2022/23 and FY2024/25 double acquired and text-searched for easyJet names, no named support-row found; FY2021/22 narrative only. This is not evidence of zero finance, repayment, no guarantees or any current exposure; reviewer needs current original loan/guarantee lifecycle, overlap and full instrument population, latest issuer/approved legal reporting if eligible. No financial history filled artificially, no company-level FY26 result from public portfolio totals."
+    },
+    {
+      "id": "R128-EZY-C-10",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-M20",
+        "R75-EZJ-P01",
+        "R75-EZJ-P03",
+        "R75-EZJ-P04",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [],
+      "text": "Swiss FOCA scheduled-licence/foreign-operating permit and AOC/CAMO PDFs are potentially material to E01 operator/control scope. Exact licence and permit document discovery stable, but Fedlex legal rights original returned web-app HTML shell rather than verifiable legal PDF, and actual FOCA permission to use these precise records not resolved. Current AOC/CAMO revision and prior R93 hold separately reconciled in source-discovery evidence. No foreign regulatory fact, date, status or candidate emitted; preserve exact URL and hashes in detailed hold. Northern Ireland consumer regulator general rights not verified for commercial use; Portugal ANAC conditions restricted and terms raw drift. No counts or other restricted facts published; seek exact open regulatory alternatives rather than repeat previously held CAA/UKRI/ENAC facts."
+    },
+    {
+      "id": "R128-EZY-C-11",
+      "kind": "presentation",
+      "group_ids": [
+        "R128-EZY-G-UKEF-2021",
+        "R128-EZY-G-UKEF-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F26",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20",
+        "R75-EZJ-P01",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F12",
+        "R75-EZJ-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-EZY-S-UKEFFULL21",
+          "location": "Physical/printed p278 Business supported / Export Credits heading; p280 United Kingdom easyJet Plc row, original Maximum Liability (£) 1,228,019,858; p292 glossary Maximum liability (ML); physical p4 OGL v3.0 copyright."
+        },
+        {
+          "source_id": "R128-EZY-S-UKEFFULL24",
+          "location": "Physical/printed p219 Business supported tables / Export credits heading; p222 United Kingdom EASYJET PLC row, original Maximum Liability (£) 1,378,375,687; p235 glossary Maximum liability (ML); physical p4 OGL v3.0 copyright."
+        },
+        {
+          "source_id": "R128-EZY-S-ESFINE",
+          "location": "Physical p1 opening legal recital exact aggregate fine 29.094.441,00 euros; physical/printed p2 initiation and prior 10 May resolution; physical/printed p10 operative dismissal."
+        },
+        {
+          "source_id": "R128-EZY-S-ESBOEPDF",
+          "location": "Physical p1, printed BOE Sec. III p32555, BOE-A-2025-4749, first paragraph."
+        }
+      ],
+      "text": "Proposed Inside: two individual dated historical UKEF support cards with named exporter/borrower text exactly as source, original pound amounts in drill-through and pre-issue glossary badge; never connected line, totals or outstanding debt. Forces: distinct Spanish initial resolution 10 May 2024, administrative appeal 21 Nov 2024, court challenge notice 10 Mar 2025; unknown current outcome and point-in-time amount context only. No claim actual experience is served, authorised or certified."
+    },
+    {
+      "id": "R128-EZY-C-12",
+      "kind": "recommendation",
+      "group_ids": [
+        "R128-EZY-G-UKEF-2021",
+        "R128-EZY-G-UKEF-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F26",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20",
+        "R75-EZJ-P01",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F12",
+        "R75-EZJ-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-EZY-S-UKEFFULL21",
+          "location": "Physical/printed p278 Business supported / Export Credits heading; p280 United Kingdom easyJet Plc row, original Maximum Liability (£) 1,228,019,858; p292 glossary Maximum liability (ML); physical p4 OGL v3.0 copyright."
+        },
+        {
+          "source_id": "R128-EZY-S-UKEFFULL24",
+          "location": "Physical/printed p219 Business supported tables / Export credits heading; p222 United Kingdom EASYJET PLC row, original Maximum Liability (£) 1,378,375,687; p235 glossary Maximum liability (ML); physical p4 OGL v3.0 copyright."
+        },
+        {
+          "source_id": "R128-EZY-S-ESFINE",
+          "location": "Physical p1 opening legal recital exact aggregate fine 29.094.441,00 euros; physical/printed p2 initiation and prior 10 May resolution; physical/printed p10 operative dismissal."
+        },
+        {
+          "source_id": "R128-EZY-S-ESBOEPDF",
+          "location": "Physical p1, printed BOE Sec. III p32555, BOE-A-2025-4749, first paragraph."
+        }
+      ],
+      "text": "Obtain independent Source/semantic approval for each exact OGL UKEF whole group and independently resolve whether historical maximum liability is compatible with finance model; reconcile against exact instrument/issuer Group/borrower data and current lifecycle, do not append duplicate or replace live financing balances. Request independent event route and legal identity proof for Spanish administrative action, authentic current court outcome, separate guarantee/payment/accounting. Check accepted current scope/denominator, all Source/review/accepted canonical/model/served stages and independent assessment. R126 exact 73 FY26 / 84 comparative / 12 nonfinancial worklists and 25 FY24 prior links / 3 cost holds retained; R127 ENAC and merger notice untouched. No new certified or accepted counts."
+    },
+    {
+      "id": "R128-EZY-C-13",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R128-EZY-G-UKEF-2021",
+        "R128-EZY-G-UKEF-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F26",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20",
+        "R75-EZJ-P01",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F12",
+        "R75-EZJ-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-EZY-S-UKEFFULL21",
+          "location": "Physical/printed p278 Business supported / Export Credits heading; p280 United Kingdom easyJet Plc row, original Maximum Liability (£) 1,228,019,858; p292 glossary Maximum liability (ML); physical p4 OGL v3.0 copyright."
+        },
+        {
+          "source_id": "R128-EZY-S-UKEFFULL24",
+          "location": "Physical/printed p219 Business supported tables / Export credits heading; p222 United Kingdom EASYJET PLC row, original Maximum Liability (£) 1,378,375,687; p235 glossary Maximum liability (ML); physical p4 OGL v3.0 copyright."
+        },
+        {
+          "source_id": "R128-EZY-S-ESFINE",
+          "location": "Physical p1 opening legal recital exact aggregate fine 29.094.441,00 euros; physical/printed p2 initiation and prior 10 May resolution; physical/printed p10 operative dismissal."
+        }
+      ],
+      "text": "UK industry boundary: UKEF is a public financing-enabling role for named UK-destination export support, not air transport output or UK GVA; distinct facilities and country scopes, not additive market economics. Spanish consumer enforcement pertains to named carrier outside UK national accounting and linked group operating risk, separate UK Commercial Aviation target and independently evidenced economic population."
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "run_index": 102,
+  "wave": 7,
+  "slot_local": "2027-01-01T10:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "8c9a3f16ef30ab97ad5614e8558b3efd7676edf8",
+  "exact_expected_parent": "d2363c44a6beeea4acc898fd149be49842d763d3",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only; no Source admission, eligible claim extension, canonical/model/served change, certification, integration, release or deployment.",
+  "P6_1": {
+    "accepted_context": "Current main P6 Technology host J, related C/M/G. Existing DSIT 2024 provisional Digital Sector GVA subgroup shares, wider than technology provider ecosystem; no refresh or numerical add; technology/telecom overlap; roles not entity SIC classifications.",
+    "role_partitions": [
+      {
+        "role": "IP licensor, parent AI compute investments, chip designer and manufacturer",
+        "scope": "Existing Arm global IP design/licensing route; SoftBank parent, Arm issuer, Ampere and Graphcore parent AI Computing entities distinct. Parent consolidation and intercompany licensing/accounting boundaries, related-party roles and ownership changes; no consolidated parent economics attributed to Arm or UK GVA.",
+        "guidance": "IP, related-party flows, parent consolidation, fab and manufacturing activities distinct, global parent revenue is not UK GVA and no double-counting."
+      },
+      {
+        "role": "Search provider, advertiser, DSP/SSP intermediary and customer",
+        "scope": "Existing Microsoft worldwide group route; Search and news advertising vs advertising platform DSP/SSP product roles, global reporting segment, UK CMA search market scope and named customer case boundaries. Distinguish announced migration vs actual service operation, revenue vs spend or campaign effects; no UK allocation inferred.",
+        "guidance": "Provider and platform product roles distinct, margins/ad spend/revenue/case outcomes are distinct bases; UK competition scope not global group segment."
+      },
+      {
+        "role": "Robotics R&D, integrator, adopters, producers and programme hubs",
+        "scope": "UK Technology ecosystem; robotics adoption and R&D hubs, technology hardware/software supplier/integrator and adopter roles. Programme funding and projections distinct from actual installations, production, economic contribution and wider Digital Sector GVA. Patent Box tax relief relates to qualifying IP profits across sectors, not tech industry revenue or GVA.",
+        "guidance": "C manufacturing, J software, M engineering and sector-specific adopters as relevant, not disjoint enterprise categories. Grants, installations, technology adoption, Patent Box relief and economic contribution not interchangeable."
+      }
+    ],
+    "additive_candidate_GVA": "none; exact eligible national accounts partition, scope and classification unresolved; ONS query-bearing workbook hold maintained."
+  },
+  "P6_2": {
+    "HUS": "Candidate visuals only after independent review; exact source, period, scope, reported vs expected and drilldown. Preserve existing visual identity.",
+    "existing_routes": {
+      "ARM": "/mundara/uk/technology/arm",
+      "MS": "/mundara/uk/technology/microsoft",
+      "UKT": "/mundara/uk/technology"
+    },
+    "mission_linked_presentations": [
+      {
+        "strand": "ARM",
+        "id": "R102-ARM-C-PRESENT",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-102-technology-certification-arm-context.json",
+          "json_pointer": "$.context_items[19]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R102-ARM-S-FY25",
+            "location": "Arm segment table"
+          },
+          {
+            "source_id": "R102-ARM-S-FY26",
+            "location": "AI Computing segment and acquisition"
+          },
+          {
+            "source_id": "R102-ARM-S-H127",
+            "location": "AI Computing interim"
+          },
+          {
+            "source_id": "R102-ARM-S-HAASAPR",
+            "location": "Appointment"
+          },
+          {
+            "source_id": "R102-ARM-S-HAASNOV",
+            "location": "Appointment"
+          }
+        ],
+        "requirement_ids": [
+          "R72-ARM-F01",
+          "R72-ARM-F02",
+          "R72-ARM-F05",
+          "R72-ARM-F06",
+          "R72-ARM-F08",
+          "R72-ARM-F09",
+          "R72-ARM-F10",
+          "R72-ARM-F19",
+          "R72-ARM-F22",
+          "R72-ARM-F30",
+          "R72-ARM-M01",
+          "R72-ARM-M02",
+          "R72-ARM-M05",
+          "R72-ARM-M08",
+          "R72-ARM-M09",
+          "R72-ARM-M17",
+          "R72-ARM-P01",
+          "R72-ARM-P02",
+          "R72-ARM-P03",
+          "R72-ARM-P05",
+          "R72-ARM-P06",
+          "R72-ARM-P07"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "MS",
+        "id": "R102-MS-C-PRESENT",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-102-technology-certification-microsoft-context.json",
+          "json_pointer": "$.context_items[17]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R102-MS-S-SEC25Q3",
+            "location": "Note 17 offering revenues"
+          },
+          {
+            "source_id": "R102-MS-S-SEC26Q3",
+            "location": "Note 16 offering revenues"
+          },
+          {
+            "source_id": "R102-MS-S-CMA",
+            "location": "Figure 5.5"
+          },
+          {
+            "source_id": "R102-MS-S-OCT25",
+            "location": "Transition partner and future SSP statement"
+          },
+          {
+            "source_id": "R102-MS-S-YEAREND",
+            "location": "Release state"
+          }
+        ],
+        "requirement_ids": [
+          "R72-MS-F04",
+          "R72-MS-F05",
+          "R72-MS-F06",
+          "R72-MS-F08",
+          "R72-MS-F10",
+          "R72-MS-F12",
+          "R72-MS-F18",
+          "R72-MS-F19",
+          "R72-MS-F20",
+          "R72-MS-F21",
+          "R72-MS-F25",
+          "R72-MS-M01",
+          "R72-MS-M02",
+          "R72-MS-M03",
+          "R72-MS-M04",
+          "R72-MS-M05",
+          "R72-MS-M08",
+          "R72-MS-M09",
+          "R72-MS-M19",
+          "R72-MS-M20",
+          "R72-MS-P03",
+          "R72-MS-P05",
+          "R72-MS-P07"
+        ],
+        "group_ids": [
+          "R102-MS-G-Q3FY24",
+          "R102-MS-G-Y9FY24",
+          "R102-MS-G-Q3FY25",
+          "R102-MS-G-Y9FY25",
+          "R102-MS-G-Q3FY26",
+          "R102-MS-G-Y9FY26"
+        ]
+      },
+      {
+        "strand": "UKT",
+        "id": "R102-UKT-C17",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-102-technology-certification-industry-context.json",
+          "json_pointer": "$.context_items[16]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R102-UKT-S-hubs",
+            "location": "Notes to Editors and timing"
+          },
+          {
+            "source_id": "R102-UKT-S-patent-tables",
+            "location": "Table_1 and Table_4"
+          },
+          {
+            "source_id": "R102-UKT-S-ifr24",
+            "location": "Page 1"
+          },
+          {
+            "source_id": "R102-UKT-S-ifr25",
+            "location": "Europe UK"
+          },
+          {
+            "source_id": "R102-UKT-S-programme",
+            "location": "Overview"
+          }
+        ],
+        "requirement_ids": [
+          "UKT-01",
+          "UKT-03",
+          "UKT-04",
+          "UKT-05",
+          "UKT-06",
+          "UKT-07",
+          "UKT-10",
+          "UKT-11",
+          "UKT-12",
+          "UKT-13",
+          "UKT-14",
+          "UKT-15",
+          "UKT-16",
+          "UKT-22",
+          "UKT-23"
+        ],
+        "group_ids": [
+          "R102-UKT-PB-FY2021",
+          "R102-UKT-PB-FY2022",
+          "R102-UKT-PB-FY2023",
+          "R102-UKT-PB-FY2024",
+          "R102-UKT-PB-C-FY2024",
+          "R102-UKT-PB-G-FY2024",
+          "R102-UKT-PB-J-FY2024",
+          "R102-UKT-PB-M-FY2024"
+        ]
+      }
+    ],
+    "held_graphics": "No unsupported comparisons, score, commercial intent, missing/currentness, or speculative relationship."
+  },
+  "separate_workstreams": "Research handoff only, no P6.1/P6.2 implementation."
+}

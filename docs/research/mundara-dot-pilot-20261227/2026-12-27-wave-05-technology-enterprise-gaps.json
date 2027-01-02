@@ -1,0 +1,2707 @@
+{
+  "as_of": "2026-12-27",
+  "existing_profiles_strengthened": 29,
+  "deep_partial_subset": 24,
+  "additional_non_route_partial": 2,
+  "additional_role_level": 1,
+  "new_full_Twins": 0,
+  "full_standard_review_priorities": [
+    "arm",
+    "microsoft",
+    "kainos",
+    "computacenter",
+    "aws",
+    "equinix",
+    "servicenow"
+  ],
+  "profiles": [
+    {
+      "name": "Arm Holdings",
+      "slug": "arm",
+      "existing_route": true,
+      "depth": "deep partial; full-standard priority review, not complete",
+      "retained_claim_ids": [
+        "arm-revenue",
+        "arm-operating-income",
+        "arm-silicon",
+        "arm-demand",
+        "arm-oci-roadmap",
+        "r2-platform-arm-fy26-finance",
+        "r2-platform-arm-fy26-silicon",
+        "r2-platform-arm-google-tpu-case",
+        "r2-platform-arm-aws-new-case"
+      ],
+      "notes": "Separate IP model from direct silicon roadmap, delivery stages and UK engineering footprint. Existing Q2 source and core measures preserved; new details only, new revision differs.",
+      "remaining_gaps": "Effective owner Source status, current legal-entity/R&D and UK financial boundary, supply chain counterparties/current contract basis, actual silicon delivery and royalty customer split, accepted completeness schedule/leadership confirmation.",
+      "scope": "Arm Holdings group / UK design footprint",
+      "observation_ids": [
+        "TC5-ARM01",
+        "TC5-ARM02",
+        "TC5-ARM03",
+        "TC5-ARM04",
+        "TC5-ARM05",
+        "TC5-ARM06",
+        "TC5-AWS03",
+        "TC5-UK01"
+      ],
+      "existing_route_suffix": "technology/arm",
+      "retained_r2_source_keys": [
+        "arm-oci",
+        "r2-platform-arm-aws-new",
+        "r2-platform-arm-fy26",
+        "r2-platform-arm-google-tpu",
+        "twin:arm"
+      ],
+      "retained_r2_claim_ids": [
+        "arm-demand",
+        "arm-oci-roadmap",
+        "arm-operating-income",
+        "arm-revenue",
+        "arm-silicon",
+        "r2-platform-arm-aws-new-case",
+        "r2-platform-arm-fy26-finance",
+        "r2-platform-arm-fy26-silicon",
+        "r2-platform-arm-google-tpu-case"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "NVIDIA",
+      "slug": "nvidia",
+      "existing_route": true,
+      "depth": "deep partial",
+      "retained_claim_ids": [
+        "r2-platform-nvidia-uk-programme",
+        "r2-platform-nvidia-fy26-finance",
+        "r2-platform-nvidia-bristol-case"
+      ],
+      "notes": "Quarterly economics, rack-level platforms, named cloud relationships and specific Bristol GPU hardware. Date-specific interim CEO statement.",
+      "remaining_gaps": "UK legal entity accounts and revenue, exact named commercial contract/UK region applicability, hardware supply and deployment stage/ownership, latest leadership verification, Source review.",
+      "scope": "Global company + named UK programme",
+      "observation_ids": [
+        "TC5-ARM04",
+        "TC5-NV01",
+        "TC5-NV02",
+        "TC5-NV03",
+        "TC5-NV04",
+        "TC5-NV05"
+      ],
+      "existing_route_suffix": "technology/nvidia",
+      "retained_r2_source_keys": [
+        "r2-platform-msft-nvidia",
+        "r2-platform-nvidia-bristol",
+        "r2-platform-nvidia-fy26",
+        "r2-platform-nvidia-uk"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-platform-msft-nvidia-frontier",
+        "r2-platform-nvidia-bristol-case",
+        "r2-platform-nvidia-fy26-finance",
+        "r2-platform-nvidia-uk-programme"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "AMD",
+      "slug": "amd",
+      "existing_route": true,
+      "depth": "deep partial",
+      "retained_claim_ids": [
+        "r2-breadth-amd",
+        "r2-breadth-amd-estate"
+      ],
+      "notes": "Scope-aware group segments, Helios workloads, UK Zenith delivery partnership.",
+      "remaining_gaps": "UK legal entity accounts and engineering headcount, supplier contracts, current UK named customer/deployment results, regional revenue and scope.",
+      "scope": "Global chip designer; UK presence/Zenith separately",
+      "observation_ids": [
+        "TC5-AMD01",
+        "TC5-AMD02",
+        "TC5-AMD03",
+        "TC5-INT02"
+      ],
+      "existing_route_suffix": "technology/amd",
+      "retained_r2_source_keys": [
+        "r2-breadth-amd",
+        "r2-breadth-amd-estate"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-breadth-amd",
+        "r2-breadth-amd-estate"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Intel",
+      "slug": "intel",
+      "existing_route": true,
+      "depth": "deep partial",
+      "retained_claim_ids": [
+        "r2-breadth-intel",
+        "r2-breadth-offer-intel",
+        "r2-breadth-offer-inteld"
+      ],
+      "notes": "Group products vs foundry, intra-group elimination, Oracle roadmap and UK Dawn hardware.",
+      "remaining_gaps": "UK legal accounts and activities, manufacturing footprint (do not infer UK fabrication), supplier and customer commercial terms, current UK system upgrades/leadership.",
+      "scope": "Intel group, Intel Corporation (UK) Ltd identity separate",
+      "observation_ids": [
+        "TC5-INT01",
+        "TC5-INT02",
+        "TC5-INT03"
+      ],
+      "existing_route_suffix": "technology/intel",
+      "retained_r2_source_keys": [
+        "r2-breadth-intel",
+        "r2-breadth-offer-intel",
+        "r2-breadth-offer-inteld"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-breadth-intel",
+        "r2-breadth-offer-intel",
+        "r2-breadth-offer-inteld"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Amazon Web Services",
+      "slug": "aws",
+      "existing_route": true,
+      "depth": "deep partial; full-standard priority review, not complete",
+      "retained_claim_ids": [
+        "r2-platform-aws-uk-investment",
+        "r2-platform-aws-amzn-q3-finance",
+        "r2-platform-aws-bedrock-offer",
+        "r2-platform-aws-astrazeneca-assistant",
+        "r2-platform-aws-astrazeneca-data"
+      ],
+      "notes": "Existing Q3 global finances reused; UK historical investment, infrastructure zones, power purchasing/credits and CMA switching mechanisms added; new M9g region event web-only hold.",
+      "remaining_gaps": "Current UK legal entity service/revenue maps, realised UK spend vs plan, UK-specific energy/utilisation and customer contract evidence, raw M9g capture, Source rights/owner decisions.",
+      "scope": "AWS global segment + separately scoped UK footprint",
+      "observation_ids": [
+        "TC5-AWS01",
+        "TC5-AWS02",
+        "TC5-AWS03",
+        "TC5-AWS04",
+        "TC5-AWS05",
+        "TC5-UK01",
+        "TP5-SN02"
+      ],
+      "existing_route_suffix": "technology/aws",
+      "retained_r2_source_keys": [
+        "r2-customer-dojo",
+        "r2-platform-aws-amzn-q3",
+        "r2-platform-aws-astrazeneca",
+        "r2-platform-aws-bedrock",
+        "r2-platform-aws-uk",
+        "r2-platform-cma-final"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-customer-dojo",
+        "r2-platform-aws-amzn-q3-finance",
+        "r2-platform-aws-astrazeneca-assistant",
+        "r2-platform-aws-astrazeneca-data",
+        "r2-platform-aws-bedrock-offer",
+        "r2-platform-aws-uk-investment",
+        "r2-platform-cma-final-competition"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Google Cloud",
+      "slug": "google-cloud",
+      "existing_route": true,
+      "depth": "deep partial",
+      "retained_claim_ids": [
+        "r2-platform-google-10k-finance",
+        "r2-platform-google-10k-investment",
+        "r2-platform-google-john-lewis-john-lewis",
+        "r2-platform-google-john-lewis-model",
+        "r2-platform-google-john-lewis2-mesh",
+        "r2-platform-arm-google-tpu-case"
+      ],
+      "notes": "Q3 segment income, separate R&D group envelope, UK data-centre and DfT mechanisms; do not double count DeepMind.",
+      "remaining_gaps": "Current UK accounts/segment attribution, government customer case buyer-side determination, named suppliers/contracts and region availability, ownership of shared AI R&D, UK operational output.",
+      "scope": "Alphabet consolidated segment, GCP and UK group activities differentiated",
+      "observation_ids": [
+        "TC5-NV03",
+        "TC5-AWS05",
+        "TC5-GC01",
+        "TC5-GC02",
+        "TC5-GC03",
+        "TP5-OR02"
+      ],
+      "existing_route_suffix": "technology/google-cloud",
+      "retained_r2_source_keys": [
+        "r2-customer-dojo",
+        "r2-customer-lloyds-platforms",
+        "r2-platform-cma-final",
+        "r2-platform-google-10k",
+        "r2-platform-google-john-lewis",
+        "r2-platform-google-john-lewis2"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-customer-dojo",
+        "r2-customer-lloyds-platforms",
+        "r2-platform-cma-final-competition",
+        "r2-platform-google-10k-finance",
+        "r2-platform-google-10k-investment",
+        "r2-platform-google-john-lewis-john-lewis",
+        "r2-platform-google-john-lewis-model",
+        "r2-platform-google-john-lewis2-mesh"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Equinix",
+      "slug": "equinix",
+      "existing_route": true,
+      "depth": "deep partial; full-standard priority review, not complete",
+      "retained_claim_ids": [
+        "r2-breadth-equinix",
+        "r2-customer-dojo"
+      ],
+      "notes": "Global REIT/interconnection metrics, UK Hertfordshire future campus, EPIC testing programme and planned LD14.",
+      "remaining_gaps": "UK actual financials, legal asset entities and lease structure, achieved vs announced UK capacity, named UK customers beyond accepted bounded Dojo case, facilities energy and contract terms.",
+      "scope": "Global REIT; UK sites not separate telco operator",
+      "observation_ids": [
+        "TC5-EQ01",
+        "TC5-EQ02",
+        "TC5-EQ03",
+        "TC5-EQ04"
+      ],
+      "existing_route_suffix": "technology/equinix",
+      "retained_r2_source_keys": [
+        "r2-breadth-equinix",
+        "r2-customer-dojo"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-breadth-equinix",
+        "r2-customer-dojo"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Telehouse",
+      "slug": "telehouse",
+      "existing_route": true,
+      "depth": "deep partial",
+      "retained_claim_ids": [
+        "r2-breadth-telehouse",
+        "odf5-telehouse"
+      ],
+      "notes": "Property deal dimensions, distinct Docklands projects, staged construction/commissioning and signed RWE PPA corroborated by counterparties.",
+      "remaining_gaps": "Entity legal registration/UK accounts, ownership consolidation and current leadership, named tenants and revenue, realised capacity, PPA exact signed procurement terms/value, held fresh revision review.",
+      "scope": "KDDI/Telehouse Europe; UK data centre, not network operator",
+      "observation_ids": [
+        "TC5-TH01",
+        "TC5-TH02",
+        "TC5-TH03",
+        "TC5-TH04"
+      ],
+      "existing_route_suffix": "technology/telehouse",
+      "retained_r2_source_keys": [
+        "r2-breadth-telehouse"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-breadth-telehouse"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Pulsant",
+      "slug": "pulsant",
+      "existing_route": true,
+      "depth": "deep partial",
+      "retained_claim_ids": [
+        "r2-breadth-pulsant",
+        "r2-breadth-pulsant-edge"
+      ],
+      "notes": "Milton Keynes completion, SCC site acquisition, Birmingham integration, new HPE and specialist partner ecosystem.",
+      "remaining_gaps": "UK legal operating entities, ownership and current accounts, booked/realised investment and capacity utilisation, customer contract identities and actual outcomes; source review.",
+      "scope": "Regional UK data-centre/edge infrastructure platform; telecom cross-reference only",
+      "observation_ids": [
+        "TC5-PU01",
+        "TC5-PU02",
+        "TC5-PU03",
+        "TC5-PU04"
+      ],
+      "existing_route_suffix": "technology/pulsant",
+      "retained_r2_source_keys": [
+        "r2-breadth-pulsant"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-breadth-pulsant",
+        "r2-breadth-pulsant-edge"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Fractile",
+      "slug": "fractile",
+      "existing_route": false,
+      "depth": "partial non-route research candidate",
+      "retained_claim_ids": [],
+      "notes": "Legal identity, May fundraising, bounded FY25 turnover threshold, government aggregate contract announcement and founder leadership by issuer.",
+      "remaining_gaps": "Current Companies House filings, individual contract notice/award amount and delivery, customers and suppliers, legal identity mapping and Source review.",
+      "scope": "UK-founded multi-country compute-hardware developer; no route created",
+      "observation_ids": [
+        "TC5-UK02",
+        "TC5-FR01",
+        "TC5-FR02"
+      ],
+      "existing_route_suffix": null,
+      "retained_r2_source_keys": [],
+      "retained_r2_claim_ids": [],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "OLIX",
+      "slug": "olix",
+      "existing_route": false,
+      "depth": "role-level non-route research candidate",
+      "retained_claim_ids": [],
+      "notes": "Inference infrastructure architecture and government aggregate contract role, founder/CEO named by government announcement.",
+      "remaining_gaps": "Legal identity (current registry, group and reporting perimeter), financing/accounts, separate value/contract details and delivered product evidence.",
+      "scope": "Emerging inference hardware; no route created",
+      "observation_ids": [
+        "TC5-UK02",
+        "TC5-OL01"
+      ],
+      "existing_route_suffix": null,
+      "retained_r2_source_keys": [],
+      "retained_r2_claim_ids": [],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Lumai",
+      "slug": "lumai",
+      "existing_route": false,
+      "depth": "partial non-route research candidate",
+      "retained_claim_ids": [],
+      "notes": "Distinct optical prefill/decode architecture, two bounded UK programme relationships, vendor corroboration of AIRR selection.",
+      "remaining_gaps": "Legal identity, funding and financial accounts, individual public contract/notice and price, commissioning and independent trial outcomes, suppliers/relations and Source review.",
+      "scope": "UK optical compute developer; no route created",
+      "observation_ids": [
+        "TC5-UK02",
+        "TC5-LUM01",
+        "TC5-LUM02"
+      ],
+      "existing_route_suffix": null,
+      "retained_r2_source_keys": [],
+      "retained_r2_claim_ids": [],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "slug": "microsoft",
+      "existing_route": true,
+      "canonical_route": "technology/microsoft",
+      "depth": "deep partial; priority full-standard investigation",
+      "remaining_gaps": "UK legal-entity accounting and country revenue, current UK management/contracting, product vs geographic margin, actual NHS rollout/adoption and measured service outcomes.",
+      "notes": "Recast operating segments and financial model, global related party, scoped NHS direct evidence and retained UK customers/regulatory.",
+      "retained_source_ids": [
+        "r2-platform-msft-annual",
+        "r2-platform-msft-vodafone",
+        "r2-platform-msft-1stcentral",
+        "r2-platform-msft-nvidia",
+        "r2-platform-msft-office",
+        "r2-platform-cma-final",
+        "r2-customer-lloyds-platforms",
+        "r2-customer-easyjet-contact",
+        "r2-customer-sainsburys-copilot"
+      ],
+      "new_observation_ids": [
+        "TP5-MS01",
+        "TP5-MS02",
+        "TP5-MS03",
+        "TP5-MS04",
+        "TP5-MS05",
+        "TP5-MS06",
+        "TP5-MS07",
+        "TP5-SN02"
+      ],
+      "full_twin_qualifies": false,
+      "source_admissions": 0,
+      "observation_ids": [
+        "TC5-NV03",
+        "TC5-AWS05",
+        "TP5-MS01",
+        "TP5-MS02",
+        "TP5-MS03",
+        "TP5-MS04",
+        "TP5-MS05",
+        "TP5-MS06",
+        "TP5-MS07",
+        "TP5-SN02"
+      ],
+      "existing_route_suffix": "technology/microsoft",
+      "retained_r2_source_keys": [
+        "r2-customer-easyjet-contact",
+        "r2-customer-lloyds-platforms",
+        "r2-customer-sainsburys-copilot",
+        "r2-platform-cma-final",
+        "r2-platform-msft-1stcentral",
+        "r2-platform-msft-annual",
+        "r2-platform-msft-nvidia",
+        "r2-platform-msft-office",
+        "r2-platform-msft-vodafone"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-customer-easyjet-contact",
+        "r2-customer-lloyds-platforms",
+        "r2-customer-sainsburys-copilot",
+        "r2-platform-cma-final-competition",
+        "r2-platform-msft-1stcentral-motivo",
+        "r2-platform-msft-annual-finance",
+        "r2-platform-msft-annual-strategy",
+        "r2-platform-msft-nvidia-frontier",
+        "r2-platform-msft-office-footprint",
+        "r2-platform-msft-vodafone-vodafone"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "SAP SE",
+      "slug": "sap",
+      "existing_route": true,
+      "canonical_route": "technology/sap",
+      "depth": "deep partial",
+      "remaining_gaps": "Local legal entity/financial scope, migration completion and independently measured customer outcomes; current UK business/technology leadership, explicit contract boundaries.",
+      "notes": "Current group category economics and conditional transaction; retained actual UK RISE deployments.",
+      "retained_source_ids": [
+        "r2-platform-sap-annual",
+        "r2-platform-sap-centrica",
+        "r2-platform-sap-btp",
+        "r2-platform-sap-fire",
+        "r2-platform-sap-somerset",
+        "r2-platform-sap-serica",
+        "r2-platform-sap-tirlan"
+      ],
+      "new_observation_ids": [
+        "TP5-SAP01",
+        "TP5-SAP02",
+        "TP5-SAP03"
+      ],
+      "full_twin_qualifies": false,
+      "source_admissions": 0,
+      "observation_ids": [
+        "TP5-SAP01",
+        "TP5-SAP02",
+        "TP5-SAP03"
+      ],
+      "existing_route_suffix": "technology/sap",
+      "retained_r2_source_keys": [
+        "r2-platform-sap-annual",
+        "r2-platform-sap-btp",
+        "r2-platform-sap-centrica",
+        "r2-platform-sap-fire",
+        "r2-platform-sap-serica",
+        "r2-platform-sap-somerset",
+        "r2-platform-sap-tirlan"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-platform-sap-annual-delivery",
+        "r2-platform-sap-annual-finance",
+        "r2-platform-sap-btp-harrods",
+        "r2-platform-sap-btp-integration",
+        "r2-platform-sap-centrica-centrica",
+        "r2-platform-sap-fire-case",
+        "r2-platform-sap-serica-case",
+        "r2-platform-sap-somerset-case",
+        "r2-platform-sap-tirlan-case"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Oracle",
+      "slug": "oracle",
+      "existing_route": true,
+      "canonical_route": "technology/oracle",
+      "depth": "deep partial",
+      "remaining_gaps": "UK-only economics, project-level realised UK capacity/expenditure, contracts/customer scope, operating leadership, local data/tech estate.",
+      "notes": "Current IaaS/SaaS revenue model, RPO, financing, named counterparties and retained UK Lloyds/Heathrow/NHS SBS context.",
+      "retained_source_ids": [
+        "r2-platform-oracle-lloyds",
+        "r2-platform-oracle-10k",
+        "r2-platform-oracle-heathrow",
+        "r2-customer-nhs-sbs-oracle",
+        "r2-customer-dojo"
+      ],
+      "new_observation_ids": [
+        "TP5-OR01",
+        "TP5-OR02",
+        "TP5-OR03",
+        "TP5-SN02"
+      ],
+      "full_twin_qualifies": false,
+      "source_admissions": 0,
+      "observation_ids": [
+        "TC5-NV03",
+        "TC5-INT02",
+        "TP5-OR01",
+        "TP5-OR02",
+        "TP5-OR03",
+        "TP5-SN02"
+      ],
+      "existing_route_suffix": "technology/oracle",
+      "retained_r2_source_keys": [
+        "r2-customer-dojo",
+        "r2-customer-nhs-sbs-oracle",
+        "r2-platform-oracle-10k",
+        "r2-platform-oracle-heathrow",
+        "r2-platform-oracle-lloyds"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-customer-dojo",
+        "r2-customer-nhs-sbs-oracle",
+        "r2-platform-oracle-10k-finance",
+        "r2-platform-oracle-10k-model",
+        "r2-platform-oracle-heathrow-case",
+        "r2-platform-oracle-lloyds-lloyds",
+        "r2-platform-oracle-lloyds-product"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Salesforce",
+      "slug": "salesforce",
+      "existing_route": true,
+      "canonical_route": "technology/salesforce",
+      "depth": "deep partial with held UK programme/case claims",
+      "remaining_gaps": "Resolve redirected query-bearing exact source/rights; get signed Find a Tender primary, exact implementation ownership and actual delivery; UK financial/leadership scope, independent usage outcomes.",
+      "notes": "Latest group results, product measures; retained Heathrow; HMRC independent programme scope context and held supplier case.",
+      "retained_source_ids": [
+        "r2-platform-salesforce-heathrow",
+        "r2-platform-salesforce-10k"
+      ],
+      "new_observation_ids": [
+        "TP5-CRM01",
+        "TP5-CRM02",
+        "TP5-CRM06",
+        "TP5-CRM03",
+        "TP5-CRM05"
+      ],
+      "full_twin_qualifies": false,
+      "source_admissions": 0,
+      "observation_ids": [
+        "TP5-CRM01",
+        "TP5-CRM02",
+        "TP5-CRM06",
+        "TP5-CRM03",
+        "TP5-CRM05"
+      ],
+      "existing_route_suffix": "technology/salesforce",
+      "retained_r2_source_keys": [
+        "r2-platform-salesforce-10k",
+        "r2-platform-salesforce-heathrow"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-platform-salesforce-10k-finance",
+        "r2-platform-salesforce-heathrow-heathrow"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "ServiceNow",
+      "slug": "servicenow",
+      "existing_route": true,
+      "canonical_route": "technology/servicenow",
+      "depth": "deep partial; priority full-standard investigation",
+      "remaining_gaps": "UK entity economics and leadership scope, live BT offer date and customer outcomes, acquired segment economics, approved exact contractual terms.",
+      "notes": "Latest subscription and RPO contract profile, Armis closed, prospective BT channel; retained broad UK customer cases.",
+      "retained_source_ids": [
+        "r2-platform-servicenow-10k",
+        "r2-platform-snow-defra-hr",
+        "r2-platform-snow-defra-training",
+        "r2-platform-snow-grid",
+        "r2-platform-snow-natwest",
+        "r2-platform-snow-vodafone",
+        "r2-customer-bt-servicenow"
+      ],
+      "new_observation_ids": [
+        "TP5-NOW01",
+        "TP5-NOW02",
+        "TP5-NOW03",
+        "TP5-NOW04"
+      ],
+      "full_twin_qualifies": false,
+      "source_admissions": 0,
+      "observation_ids": [
+        "TP5-NOW01",
+        "TP5-NOW02",
+        "TP5-NOW03",
+        "TP5-NOW04"
+      ],
+      "existing_route_suffix": "technology/servicenow",
+      "retained_r2_source_keys": [
+        "r2-customer-bt-servicenow",
+        "r2-platform-servicenow-10k",
+        "r2-platform-snow-defra-hr",
+        "r2-platform-snow-defra-training",
+        "r2-platform-snow-grid",
+        "r2-platform-snow-natwest",
+        "r2-platform-snow-vodafone"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-customer-bt-servicenow",
+        "r2-platform-servicenow-10k-ecosystem",
+        "r2-platform-servicenow-10k-finance",
+        "r2-platform-snow-defra-hr-case",
+        "r2-platform-snow-defra-training-case",
+        "r2-platform-snow-grid-case",
+        "r2-platform-snow-natwest-case",
+        "r2-platform-snow-vodafone-case"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Snowflake",
+      "slug": "snowflake",
+      "existing_route": true,
+      "canonical_route": "technology/snowflake",
+      "depth": "deep partial",
+      "remaining_gaps": "UK revenue/legal entity, local leaders, independent measured UK use-case outcomes, actual Oracle first-party availability and contract scope.",
+      "notes": "Usage-based customer economics/retention and cloud partner dependence; retained Aviva/RAC UK customers.",
+      "retained_source_ids": [
+        "r2-platform-snowflake-aviva",
+        "r2-platform-snowflake-fy26",
+        "r2-platform-snowflake-rac",
+        "r2-platform-snowflake-forte"
+      ],
+      "new_observation_ids": [
+        "TP5-CRM05",
+        "TP5-SN01",
+        "TP5-SN02",
+        "TP5-SN03"
+      ],
+      "full_twin_qualifies": false,
+      "source_admissions": 0,
+      "observation_ids": [
+        "TP5-CRM05",
+        "TP5-SN01",
+        "TP5-SN02",
+        "TP5-SN03"
+      ],
+      "existing_route_suffix": "technology/snowflake",
+      "retained_r2_source_keys": [
+        "r2-platform-snowflake-aviva",
+        "r2-platform-snowflake-forte",
+        "r2-platform-snowflake-fy26",
+        "r2-platform-snowflake-rac"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-platform-snowflake-aviva-aviva",
+        "r2-platform-snowflake-aviva-constraints",
+        "r2-platform-snowflake-forte-forte",
+        "r2-platform-snowflake-fy26-finance",
+        "r2-platform-snowflake-rac-cortex",
+        "r2-platform-snowflake-rac-rac"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Databricks",
+      "slug": "databricks",
+      "existing_route": true,
+      "canonical_route": "technology/databricks",
+      "depth": "deep partial",
+      "remaining_gaps": "Audited legal entity/UK accounts, realised local allocation versus overlaps, actual customer deployment and contract terms, current UK operational leadership.",
+      "notes": "Private financing/run-rate distinct, product regime, named Nationwide and regional programme; retained RR/UK plan.",
+      "retained_source_ids": [
+        "r2-platform-databricks-rr",
+        "r2-platform-databricks-7b",
+        "r2-platform-databricks-850m",
+        "r2-platform-databricks-genie-fs"
+      ],
+      "new_observation_ids": [
+        "TP5-DBX01",
+        "TP5-DBX02",
+        "TP5-DBX03",
+        "TP5-DBX04",
+        "TP5-DBX05"
+      ],
+      "full_twin_qualifies": false,
+      "source_admissions": 0,
+      "observation_ids": [
+        "TP5-DBX01",
+        "TP5-DBX02",
+        "TP5-DBX03",
+        "TP5-DBX04",
+        "TP5-DBX05"
+      ],
+      "existing_route_suffix": "technology/databricks",
+      "retained_r2_source_keys": [
+        "r2-platform-databricks-7b",
+        "r2-platform-databricks-850m",
+        "r2-platform-databricks-genie-fs",
+        "r2-platform-databricks-rr"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-platform-databricks-7b-finance",
+        "r2-platform-databricks-7b-gateway",
+        "r2-platform-databricks-7b-genie",
+        "r2-platform-databricks-7b-lakebase",
+        "r2-platform-databricks-850m-accountability",
+        "r2-platform-databricks-850m-uk-investment",
+        "r2-platform-databricks-genie-fs-aml",
+        "r2-platform-databricks-genie-fs-aon",
+        "r2-platform-databricks-genie-fs-credit",
+        "r2-platform-databricks-genie-fs-indices",
+        "r2-platform-databricks-genie-fs-investment",
+        "r2-platform-databricks-genie-fs-lseg",
+        "r2-platform-databricks-genie-fs-standard",
+        "r2-platform-databricks-genie-fs-treasury",
+        "r2-platform-databricks-genie-fs-underwriting",
+        "r2-platform-databricks-rr-rolls-royce"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Sage",
+      "slug": "sage",
+      "existing_route": true,
+      "canonical_route": "technology/sage",
+      "depth": "deep partial",
+      "remaining_gaps": "Separate UK-only legal entity versus UK&I, current governance and local leadership, named customer contract and verified outcomes.",
+      "notes": "Audited group headline measures and NRR, original annual report UK&I scope, named Digital Space case.",
+      "retained_source_ids": [
+        "r2-breadth-sage",
+        "r2-breadth-offer-intacct",
+        "r2-breadth-offer-sage"
+      ],
+      "new_observation_ids": [
+        "TP5-SG01",
+        "TP5-SG02",
+        "TP5-SG03",
+        "TP5-SG04",
+        "TP5-SG05"
+      ],
+      "full_twin_qualifies": false,
+      "source_admissions": 0,
+      "observation_ids": [
+        "TP5-SG01",
+        "TP5-SG02",
+        "TP5-SG03",
+        "TP5-SG04",
+        "TP5-SG05"
+      ],
+      "existing_route_suffix": "technology/sage",
+      "retained_r2_source_keys": [
+        "r2-breadth-offer-intacct",
+        "r2-breadth-offer-sage",
+        "r2-breadth-sage"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-breadth-offer-intacct",
+        "r2-breadth-offer-sage",
+        "r2-breadth-sage"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Darktrace",
+      "slug": "darktrace",
+      "existing_route": true,
+      "canonical_route": "technology/darktrace",
+      "depth": "partial",
+      "remaining_gaps": "Post-acquisition consolidated and UK entity accounts, actual operational/commercial metrics, latest named partner/customer deployment and dated outcomes; anonymous source cannot identify entity.",
+      "notes": "Private ownership retained; updated operating leader roles and NCG named case.",
+      "retained_source_ids": [
+        "r2-breadth-darktrace",
+        "r2-breadth-ecosystem-network",
+        "r2-breadth-offer-darktrace"
+      ],
+      "new_observation_ids": [
+        "TP5-DT01",
+        "TP5-DT02",
+        "TP5-DT03"
+      ],
+      "full_twin_qualifies": false,
+      "source_admissions": 0,
+      "observation_ids": [
+        "TP5-DT01",
+        "TP5-DT02",
+        "TP5-DT03"
+      ],
+      "existing_route_suffix": "technology/darktrace",
+      "retained_r2_source_keys": [
+        "r2-breadth-darktrace",
+        "r2-breadth-ecosystem-network",
+        "r2-breadth-offer-darktrace"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-breadth-darktrace",
+        "r2-breadth-ecosystem-network",
+        "r2-breadth-offer-darktrace"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Sopra Steria",
+      "slug": "sopra-steria",
+      "existing_route": true,
+      "depth": "deep partial",
+      "remaining_gaps": [
+        "UK legal entity mapping and results/operating margin",
+        "UK delivery footprint/customer/supplier graph beyond named evidence",
+        "Programme contracts vs alliance, operational outcomes",
+        "Accepted source and completeness review"
+      ],
+      "notes": "New UK unit period, channel accounting mechanism and sovereign alliance supplement retained FY26 and UK leadership/catalogue.",
+      "observation_ids": [
+        "TS5-O001",
+        "TS5-O002",
+        "TS5-O003",
+        "TS5-O004"
+      ],
+      "existing_route_suffix": "technology/sopra-steria",
+      "retained_r2_source_keys": [
+        "r2-customer-nhs-sbs-oracle",
+        "r2-next-sopra-mortgage",
+        "r2-next-sopra-savings",
+        "r2-service-sopra-partners",
+        "r2-service-sopra-scale",
+        "r2-service-sopra-uk-leadership"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-customer-nhs-sbs-oracle",
+        "r2-next-sopra-mortgage",
+        "r2-next-sopra-savings",
+        "r2-service-sopra-partners-aws",
+        "r2-service-sopra-partners-microsoft",
+        "r2-service-sopra-partners-oracle",
+        "r2-service-sopra-scale",
+        "r2-service-sopra-uk-leadership"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Accenture",
+      "slug": "accenture",
+      "existing_route": true,
+      "depth": "deep partial",
+      "remaining_gaps": [
+        "UK-only financials, staff, operating and legal boundary",
+        "Current acquisition integration results and verified partner/customer scope",
+        "UK delivery economics and economics of managed-service contracts",
+        "Separate held query-bearing Sagacity source review"
+      ],
+      "notes": "FY27 Q1 period after retained FY26, Faculty completion relationship; not a claim of UK value added or full completeness.",
+      "observation_ids": [
+        "TS5-O005",
+        "TS5-O006",
+        "TS5-O007",
+        "TS5-O008"
+      ],
+      "existing_route_suffix": "technology/accenture",
+      "retained_r2_source_keys": [
+        "r2-service-accenture-fy26",
+        "r2-service-accenture-rt2",
+        "r2-service-accenture-rtgs"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-service-accenture-fy26-finance",
+        "r2-service-accenture-fy26-leadership",
+        "r2-service-accenture-rt2",
+        "r2-service-accenture-rtgs"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Capgemini",
+      "slug": "capgemini",
+      "existing_route": true,
+      "depth": "deep partial",
+      "remaining_gaps": [
+        "UK-only financial/accounting and legal perimeter",
+        "Separate WNS and Cloud4C geography/financial contributions",
+        "Named counterparties/verified buyer-side FSCS scope",
+        "Leadership and customer-level programme outcome evidence"
+      ],
+      "notes": "Q3 UK&I and global operating data update retained H1; financial-protection technology customer relation candidate.",
+      "observation_ids": [
+        "TS5-O009",
+        "TS5-O010",
+        "TS5-O011"
+      ],
+      "existing_route_suffix": "technology/capgemini",
+      "retained_r2_source_keys": [
+        "r2-service-capgemini-bentley",
+        "r2-service-capgemini-h126",
+        "r2-service-capgemini-operations"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-service-capgemini-bentley-delivery",
+        "r2-service-capgemini-h126-group",
+        "r2-service-capgemini-h126-leadership",
+        "r2-service-capgemini-h126-uki",
+        "r2-service-capgemini-operations-structure"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Kainos",
+      "slug": "kainos",
+      "existing_route": true,
+      "depth": "deep partial",
+      "remaining_gaps": [
+        "UK-only profit, input costs, local worker and delivery mix",
+        "Buyer-side MOD and Workday contractual corroboration",
+        "Leadership/governance schedules, supplier/customer coverage",
+        "Backlog basis reconciliation across prior dates, held issuer PDF source review"
+      ],
+      "notes": "New H1 FY27 (after retained FY26) with UK-revenue table and partner-led operating economics; high-priority full-Twin review candidate, not certified.",
+      "observation_ids": [
+        "TS5-O012",
+        "TS5-O013",
+        "TS5-O014",
+        "TS5-O015",
+        "TS5-O016",
+        "TS5-O017"
+      ],
+      "existing_route_suffix": "technology/kainos",
+      "retained_r2_source_keys": [
+        "r2-service-kainos-defra-adms",
+        "r2-service-kainos-defra-ipaffs",
+        "r2-service-kainos-dft-street-manager",
+        "r2-service-kainos-divisions",
+        "r2-service-kainos-national-highways-lab",
+        "r2-service-kainos-nhs-uec"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-service-kainos-defra-adms",
+        "r2-service-kainos-defra-ipaffs",
+        "r2-service-kainos-dft-street-manager",
+        "r2-service-kainos-divisions-digital",
+        "r2-service-kainos-divisions-fy26",
+        "r2-service-kainos-divisions-workday",
+        "r2-service-kainos-national-highways-lab",
+        "r2-service-kainos-nhs-uec"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Computacenter",
+      "slug": "computacenter",
+      "existing_route": true,
+      "depth": "deep partial",
+      "remaining_gaps": [
+        "UK segment geography/adjusted profit reconciliation",
+        "Principal/agent and imported equipment costs; UK legal/accounting structure",
+        "Hatfield outcome and named buyers/vendor dependency corroboration",
+        "Current buyer-side evidence and Source eligibility"
+      ],
+      "notes": "High-priority full-Twin investigation candidate: robust segmented UK operating economics, no accepted completeness claim.",
+      "observation_ids": [
+        "TS5-O018",
+        "TS5-O019",
+        "TS5-O020",
+        "TS5-O021"
+      ],
+      "existing_route_suffix": "technology/computacenter",
+      "retained_r2_source_keys": [
+        "r2-breadth-computacenter",
+        "r2-customer-computacenter-genesys"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-breadth-computacenter",
+        "r2-customer-computacenter-genesys"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Softcat",
+      "slug": "softcat",
+      "existing_route": true,
+      "depth": "deep partial",
+      "remaining_gaps": [
+        "UK/Ireland/international allocation and UK legal accounts",
+        "Principal-agent, import and supplier cost basis; partner contracts",
+        "Named buyers and buyer-side outcome evidence",
+        "GDT transaction completion/ownership and post-acquisition perimeter"
+      ],
+      "notes": "Company accounts add channel economics, current transformation and customer metrics; not a full Twin.",
+      "observation_ids": [
+        "TS5-O022",
+        "TS5-O023",
+        "TS5-O024",
+        "TS5-O025",
+        "TS5-O026"
+      ],
+      "existing_route_suffix": "technology/softcat",
+      "retained_r2_source_keys": [
+        "r2-breadth-softcat"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-breadth-softcat"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "IBM",
+      "slug": "ibm",
+      "existing_route": true,
+      "depth": "deep partial",
+      "remaining_gaps": [
+        "UK legal financials, local consulting unit, workforce and leadership",
+        "UK partner/customer economics and contemporary independent buyer attestations",
+        "Reconcile IBM group platform/infrastructure/cloud overlaps",
+        "Source review and comparable new periods"
+      ],
+      "notes": "SEC 10-Q gives later period group and segment economics; no UK-only or full-Twin inference.",
+      "observation_ids": [
+        "TS5-O027",
+        "TS5-O028"
+      ],
+      "existing_route_suffix": "technology/ibm",
+      "retained_r2_source_keys": [
+        "r2-next-ibm-cloudability",
+        "r2-next-ibm-turbonomic",
+        "r2-next-ibm-watsonx-data",
+        "r2-service-ibm-bbc-turbonomic",
+        "r2-service-ibm-boots-commerce",
+        "r2-service-ibm-consulting",
+        "r2-service-ibm-modernisation",
+        "r2-service-ibm-wimbledon-digital"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-next-ibm-cloudability",
+        "r2-next-ibm-turbonomic",
+        "r2-next-ibm-watsonx-data",
+        "r2-service-ibm-bbc-turbonomic",
+        "r2-service-ibm-boots-commerce",
+        "r2-service-ibm-consulting-advantage",
+        "r2-service-ibm-consulting-delivery",
+        "r2-service-ibm-modernisation-agentic",
+        "r2-service-ibm-modernisation-mainframe",
+        "r2-service-ibm-modernisation-roadmap",
+        "r2-service-ibm-wimbledon-digital"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Version 1",
+      "slug": "version-1",
+      "existing_route": true,
+      "depth": "partial",
+      "remaining_gaps": [
+        "Standalone UK entity accounts and group legal scope",
+        "HMLR £59m buyer vs £52m supplier maximum reconciliation",
+        "Lincolnshire £193m structured vs £190m supplier and signing month discrepancy",
+        "Lease/vendor/technology operating costs, leadership and validated benefits"
+      ],
+      "notes": "Substantive named buyer awards and boundary evidence, not a new shell or pipeline opportunity.",
+      "observation_ids": [
+        "TS5-O029",
+        "TS5-O030",
+        "TS5-O031",
+        "TS5-O032",
+        "TS5-O033",
+        "TS5-O034"
+      ],
+      "existing_route_suffix": "technology/version-1",
+      "retained_r2_source_keys": [
+        "r2-next-version-1",
+        "r2-service-version1-aon-case",
+        "r2-service-version1-cafcass-case",
+        "r2-service-version1-catalogue",
+        "r2-service-version1-hays-case",
+        "r2-service-version1-national-highways"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-next-version-finance",
+        "r2-next-version-perimeter",
+        "r2-service-version1-aon-case",
+        "r2-service-version1-cafcass-case",
+        "r2-service-version1-catalogue-claude",
+        "r2-service-version1-hays-case",
+        "r2-service-version1-national-highways"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Equal Experts",
+      "slug": "equal-experts",
+      "existing_route": true,
+      "depth": "partial",
+      "remaining_gaps": [
+        "UK legal accounts, global group/ownership, leadership",
+        "Buyer confirmation of AD3 benefits and scope/time-window comparability",
+        "Material customer/supplier breadth and contract terms",
+        "Source eligibility and value-added evidence"
+      ],
+      "notes": "New operational supplier case includes concrete mechanisms and cross-provider roles; no independent outcome confirmation.",
+      "observation_ids": [
+        "TS5-O035",
+        "TS5-O036"
+      ],
+      "existing_route_suffix": "technology/equal-experts",
+      "retained_r2_source_keys": [
+        "r2-next-equal-experts",
+        "r2-service-equal-hmrc",
+        "r2-service-equal-ig-engineering"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-next-equal-delivery",
+        "r2-next-equal-finance",
+        "r2-service-equal-hmrc-hmrc",
+        "r2-service-equal-ig-engineering"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "NTT DATA",
+      "slug": "ntt-data",
+      "existing_route": true,
+      "depth": "partial",
+      "remaining_gaps": [
+        "UK legal group, UK revenues/profits and delivery staff",
+        "Actual Derry investment/hiring and conditions of aid",
+        "Named buyer/customer and supplier relationships beyond programme announcements",
+        "Source review and current Alchemy integration"
+      ],
+      "notes": "Independent Invest NI verifies planned figures, not realised impact; adds concrete Northern Ireland geographic role.",
+      "observation_ids": [
+        "TS5-O037",
+        "TS5-O038",
+        "TS5-O039"
+      ],
+      "existing_route_suffix": "technology/ntt-data",
+      "retained_r2_source_keys": [
+        "r2-next-ntt-data",
+        "r2-service-ntt-arsenal-case",
+        "r2-service-ntt-british-airways",
+        "r2-service-ntt-uhl-case",
+        "r2-service-ntt-uk"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-next-ntt-finance",
+        "r2-next-ntt-model",
+        "r2-service-ntt-arsenal-case",
+        "r2-service-ntt-british-airways",
+        "r2-service-ntt-uhl-case",
+        "r2-service-ntt-uk-clients"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    },
+    {
+      "name": "Node4",
+      "slug": "node4",
+      "existing_route": true,
+      "depth": "partial",
+      "remaining_gaps": [
+        "UK private group legal perimeter/ownership and financial accounts",
+        "Customer-side status and valued terms for College and NES cases",
+        "Independent framework lot/list verification",
+        "Operational geography, leadership and current supplier agreements"
+      ],
+      "notes": "Concrete enabling relationships and framework access beyond retained customers, no opportunity/contract inference.",
+      "observation_ids": [
+        "TS5-O040",
+        "TS5-O041",
+        "TS5-O042"
+      ],
+      "existing_route_suffix": "technology/node4",
+      "retained_r2_source_keys": [
+        "r2-service-node4-acas-case",
+        "r2-service-node4-benenden-case",
+        "r2-service-node4-emr-case",
+        "r2-service-node4-essex-case",
+        "r2-service-node4-operating"
+      ],
+      "retained_r2_claim_ids": [
+        "r2-service-node4-acas-case",
+        "r2-service-node4-benenden-case",
+        "r2-service-node4-emr-case",
+        "r2-service-node4-essex-case",
+        "r2-service-node4-operating-delivery",
+        "r2-service-node4-operating-microsoft"
+      ],
+      "review_standard": "Accepted architecture/discipline and enterprise schedules apply; Standard v2 L/I/F codes are an additional proposed checklist, not policy authority. No complete Twin claim.",
+      "unresolved_common_gates": [
+        "L01 legal-entity and regional perimeter (provider view is not a bound canonical entity)",
+        "L02 and I01–I02 authoritative purpose and current accountable reporting lines",
+        "L07 matched delivery outcomes vs management target vintage",
+        "I05/I06/I07/I08/I09/I11 internal processes, actual estate, data/control and operational outcomes (specific gap text below)",
+        "I10 named customer/supplier lifecycle, contract scope and dependencies only where disclosed",
+        "F03/F04 matched comparative market and F05–F09 separate evidence-backed analysis and unresolved hypotheses; no unsupported score",
+        "Source owner review and actual accepted completeness schedule; full industry-specific proof not established"
+      ]
+    }
+  ],
+  "all_80_foundation_provider_dispositions": [
+    {
+      "key": "microsoft",
+      "name": "Microsoft",
+      "primary_group": "Software and applications",
+      "memberships": [
+        "applications",
+        "cloud",
+        "ai",
+        "cyber"
+      ],
+      "retained_source_key_count": 9,
+      "retained_claim_count": 10,
+      "new_relationship_or_profile_observation_ids": [
+        "TC5-NV03",
+        "TC5-AWS05",
+        "TP5-MS01",
+        "TP5-MS02",
+        "TP5-MS03",
+        "TP5-MS04",
+        "TP5-MS05",
+        "TP5-MS06",
+        "TP5-MS07",
+        "TP5-SN02"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "sap",
+      "name": "SAP",
+      "primary_group": "Software and applications",
+      "memberships": [
+        "applications"
+      ],
+      "retained_source_key_count": 7,
+      "retained_claim_count": 9,
+      "new_relationship_or_profile_observation_ids": [
+        "TP5-SAP01",
+        "TP5-SAP02",
+        "TP5-SAP03"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "oracle",
+      "name": "Oracle",
+      "primary_group": "Software and applications",
+      "memberships": [
+        "applications",
+        "cloud"
+      ],
+      "retained_source_key_count": 5,
+      "retained_claim_count": 7,
+      "new_relationship_or_profile_observation_ids": [
+        "TC5-NV03",
+        "TC5-INT02",
+        "TP5-OR01",
+        "TP5-OR02",
+        "TP5-OR03",
+        "TP5-SN02"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "salesforce",
+      "name": "Salesforce",
+      "primary_group": "Software and applications",
+      "memberships": [
+        "applications"
+      ],
+      "retained_source_key_count": 2,
+      "retained_claim_count": 2,
+      "new_relationship_or_profile_observation_ids": [
+        "TP5-CRM01",
+        "TP5-CRM02",
+        "TP5-CRM06",
+        "TP5-CRM03",
+        "TP5-CRM05"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "servicenow",
+      "name": "ServiceNow",
+      "primary_group": "Software and applications",
+      "memberships": [
+        "applications"
+      ],
+      "retained_source_key_count": 7,
+      "retained_claim_count": 8,
+      "new_relationship_or_profile_observation_ids": [
+        "TP5-NOW01",
+        "TP5-NOW02",
+        "TP5-NOW03",
+        "TP5-NOW04"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "sage",
+      "name": "Sage",
+      "primary_group": "Software and applications",
+      "memberships": [
+        "applications"
+      ],
+      "retained_source_key_count": 3,
+      "retained_claim_count": 3,
+      "new_relationship_or_profile_observation_ids": [
+        "TP5-SG01",
+        "TP5-SG02",
+        "TP5-SG03",
+        "TP5-SG04",
+        "TP5-SG05"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "workday",
+      "name": "Workday",
+      "primary_group": "Software and applications",
+      "memberships": [
+        "applications"
+      ],
+      "retained_source_key_count": 2,
+      "retained_claim_count": 3,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained corpus and new provider relationship context; no new independent profile counted; investigate contracting/legal scope and customer-side corroboration"
+    },
+    {
+      "key": "pega",
+      "name": "Pega",
+      "primary_group": "Software and applications",
+      "memberships": [
+        "applications"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 2,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "access-group",
+      "name": "Access Group",
+      "primary_group": "Software and applications",
+      "memberships": [
+        "applications"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 1,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "oneadvanced",
+      "name": "OneAdvanced",
+      "primary_group": "Software and applications",
+      "memberships": [
+        "applications"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 1,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "adobe",
+      "name": "Adobe",
+      "primary_group": "Software and applications",
+      "memberships": [
+        "applications"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 1,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "autodesk",
+      "name": "Autodesk",
+      "primary_group": "Software and applications",
+      "memberships": [
+        "applications"
+      ],
+      "retained_source_key_count": 3,
+      "retained_claim_count": 3,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "aveva",
+      "name": "AVEVA",
+      "primary_group": "Software and applications",
+      "memberships": [
+        "applications",
+        "frontier"
+      ],
+      "retained_source_key_count": 2,
+      "retained_claim_count": 2,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "aws",
+      "name": "AWS",
+      "primary_group": "Cloud and data platforms",
+      "memberships": [
+        "cloud",
+        "ai"
+      ],
+      "retained_source_key_count": 6,
+      "retained_claim_count": 7,
+      "new_relationship_or_profile_observation_ids": [
+        "TC5-AWS01",
+        "TC5-AWS02",
+        "TC5-AWS03",
+        "TC5-AWS04",
+        "TC5-AWS05",
+        "TC5-UK01",
+        "TP5-SN02"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "google-cloud",
+      "name": "Google Cloud",
+      "primary_group": "Cloud and data platforms",
+      "memberships": [
+        "cloud",
+        "ai"
+      ],
+      "retained_source_key_count": 6,
+      "retained_claim_count": 8,
+      "new_relationship_or_profile_observation_ids": [
+        "TC5-NV03",
+        "TC5-AWS05",
+        "TC5-GC01",
+        "TC5-GC02",
+        "TC5-GC03",
+        "TP5-OR02"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "snowflake",
+      "name": "Snowflake",
+      "primary_group": "Cloud and data platforms",
+      "memberships": [
+        "cloud",
+        "ai"
+      ],
+      "retained_source_key_count": 4,
+      "retained_claim_count": 6,
+      "new_relationship_or_profile_observation_ids": [
+        "TP5-CRM05",
+        "TP5-SN01",
+        "TP5-SN02",
+        "TP5-SN03"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "databricks",
+      "name": "Databricks",
+      "primary_group": "Cloud and data platforms",
+      "memberships": [
+        "cloud",
+        "ai"
+      ],
+      "retained_source_key_count": 4,
+      "retained_claim_count": 16,
+      "new_relationship_or_profile_observation_ids": [
+        "TP5-DBX01",
+        "TP5-DBX02",
+        "TP5-DBX03",
+        "TP5-DBX04",
+        "TP5-DBX05"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "ovhcloud",
+      "name": "OVHcloud",
+      "primary_group": "Cloud and data platforms",
+      "memberships": [
+        "cloud"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 1,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "rackspace",
+      "name": "Rackspace",
+      "primary_group": "Cloud and data platforms",
+      "memberships": [
+        "cloud",
+        "services"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 1,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "quantexa",
+      "name": "Quantexa",
+      "primary_group": "AI and decision intelligence",
+      "memberships": [
+        "ai"
+      ],
+      "retained_source_key_count": 2,
+      "retained_claim_count": 2,
+      "new_relationship_or_profile_observation_ids": [
+        "TP5-CRM03"
+      ],
+      "disposition": "Retained corpus and new provider relationship context; no new independent profile counted; investigate contracting/legal scope and customer-side corroboration"
+    },
+    {
+      "key": "faculty",
+      "name": "Faculty",
+      "primary_group": "AI and decision intelligence",
+      "memberships": [
+        "ai"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 1,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Accenture completed-acquisition relationship recorded TS5-O007; preserve standalone pre-acquisition evidence and effective dates, no separate profile count"
+    },
+    {
+      "key": "nvidia",
+      "name": "NVIDIA",
+      "primary_group": "AI and decision intelligence",
+      "memberships": [
+        "ai",
+        "infrastructure",
+        "frontier"
+      ],
+      "retained_source_key_count": 4,
+      "retained_claim_count": 4,
+      "new_relationship_or_profile_observation_ids": [
+        "TC5-ARM04",
+        "TC5-NV01",
+        "TC5-NV02",
+        "TC5-NV03",
+        "TC5-NV04",
+        "TC5-NV05"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "openai",
+      "name": "OpenAI",
+      "primary_group": "AI and decision intelligence",
+      "memberships": [
+        "ai"
+      ],
+      "retained_source_key_count": 3,
+      "retained_claim_count": 3,
+      "new_relationship_or_profile_observation_ids": [
+        "TP5-MS05"
+      ],
+      "disposition": "Retained corpus and new provider relationship context; no new independent profile counted; investigate contracting/legal scope and customer-side corroboration"
+    },
+    {
+      "key": "anthropic",
+      "name": "Anthropic",
+      "primary_group": "AI and decision intelligence",
+      "memberships": [
+        "ai"
+      ],
+      "retained_source_key_count": 3,
+      "retained_claim_count": 3,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained corpus and new provider relationship context; no new independent profile counted; investigate contracting/legal scope and customer-side corroboration"
+    },
+    {
+      "key": "google-deepmind",
+      "name": "Google DeepMind",
+      "primary_group": "AI and decision intelligence",
+      "memberships": [
+        "ai"
+      ],
+      "retained_source_key_count": 3,
+      "retained_claim_count": 3,
+      "new_relationship_or_profile_observation_ids": [
+        "TC5-GC02"
+      ],
+      "disposition": "Retained corpus and new provider relationship context; no new independent profile counted; investigate contracting/legal scope and customer-side corroboration"
+    },
+    {
+      "key": "ncc-group",
+      "name": "NCC Group",
+      "primary_group": "Cybersecurity",
+      "memberships": [
+        "cyber"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 1,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "sophos",
+      "name": "Sophos",
+      "primary_group": "Cybersecurity",
+      "memberships": [
+        "cyber"
+      ],
+      "retained_source_key_count": 2,
+      "retained_claim_count": 3,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "darktrace",
+      "name": "Darktrace",
+      "primary_group": "Cybersecurity",
+      "memberships": [
+        "cyber"
+      ],
+      "retained_source_key_count": 3,
+      "retained_claim_count": 3,
+      "new_relationship_or_profile_observation_ids": [
+        "TP5-DT01",
+        "TP5-DT02",
+        "TP5-DT03"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "palo-alto-networks",
+      "name": "Palo Alto Networks",
+      "primary_group": "Cybersecurity",
+      "memberships": [
+        "cyber"
+      ],
+      "retained_source_key_count": 4,
+      "retained_claim_count": 4,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "crowdstrike",
+      "name": "CrowdStrike",
+      "primary_group": "Cybersecurity",
+      "memberships": [
+        "cyber"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 1,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "fortinet",
+      "name": "Fortinet",
+      "primary_group": "Cybersecurity",
+      "memberships": [
+        "cyber"
+      ],
+      "retained_source_key_count": 4,
+      "retained_claim_count": 5,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "rubrik",
+      "name": "Rubrik",
+      "primary_group": "Cybersecurity",
+      "memberships": [
+        "cyber"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 3,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "accenture",
+      "name": "Accenture",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 3,
+      "retained_claim_count": 4,
+      "new_relationship_or_profile_observation_ids": [
+        "TS5-O005",
+        "TS5-O006",
+        "TS5-O007",
+        "TS5-O008"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "ibm",
+      "name": "IBM",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services",
+        "applications",
+        "cloud",
+        "ai",
+        "infrastructure"
+      ],
+      "retained_source_key_count": 8,
+      "retained_claim_count": 11,
+      "new_relationship_or_profile_observation_ids": [
+        "TS5-O027",
+        "TS5-O028"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "capgemini",
+      "name": "Capgemini",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 3,
+      "retained_claim_count": 5,
+      "new_relationship_or_profile_observation_ids": [
+        "TS5-O009",
+        "TS5-O010",
+        "TS5-O011"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "sopra-steria",
+      "name": "Sopra Steria",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 6,
+      "retained_claim_count": 8,
+      "new_relationship_or_profile_observation_ids": [
+        "TS5-O001",
+        "TS5-O002",
+        "TS5-O003",
+        "TS5-O004"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "dxc",
+      "name": "DXC",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 3,
+      "retained_claim_count": 4,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "kainos",
+      "name": "Kainos",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services",
+        "applications"
+      ],
+      "retained_source_key_count": 6,
+      "retained_claim_count": 8,
+      "new_relationship_or_profile_observation_ids": [
+        "TS5-O012",
+        "TS5-O013",
+        "TS5-O014",
+        "TS5-O015",
+        "TS5-O016",
+        "TS5-O017"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "tcs-diligenta",
+      "name": "TCS / Diligenta",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 2,
+      "retained_claim_count": 3,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "infosys",
+      "name": "Infosys",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 2,
+      "retained_claim_count": 3,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "cognizant",
+      "name": "Cognizant",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 4,
+      "retained_claim_count": 5,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "ntt-data",
+      "name": "NTT DATA",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 5,
+      "retained_claim_count": 6,
+      "new_relationship_or_profile_observation_ids": [
+        "TS5-O037",
+        "TS5-O038",
+        "TS5-O039"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "equal-experts",
+      "name": "Equal Experts",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 3,
+      "retained_claim_count": 4,
+      "new_relationship_or_profile_observation_ids": [
+        "TS5-O035",
+        "TS5-O036"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "version-1",
+      "name": "Version 1",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 6,
+      "retained_claim_count": 7,
+      "new_relationship_or_profile_observation_ids": [
+        "TS5-O029",
+        "TS5-O030",
+        "TS5-O031",
+        "TS5-O032",
+        "TS5-O033",
+        "TS5-O034"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "netcompany",
+      "name": "Netcompany",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 3,
+      "retained_claim_count": 4,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained corpus and new provider relationship context; no new independent profile counted; investigate contracting/legal scope and customer-side corroboration"
+    },
+    {
+      "key": "cgi",
+      "name": "CGI",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 4,
+      "retained_claim_count": 4,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "fujitsu",
+      "name": "Fujitsu",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 3,
+      "retained_claim_count": 4,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained corpus and new provider relationship context; no new independent profile counted; investigate contracting/legal scope and customer-side corroboration"
+    },
+    {
+      "key": "hcltech",
+      "name": "HCLTech",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 3,
+      "retained_claim_count": 4,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "wipro",
+      "name": "Wipro",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 4,
+      "retained_claim_count": 5,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "tech-mahindra",
+      "name": "Tech Mahindra",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 4,
+      "retained_claim_count": 4,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "atos-eviden",
+      "name": "Atos / Eviden",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 4,
+      "retained_claim_count": 4,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "valtech",
+      "name": "Valtech",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 2,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "deloitte",
+      "name": "Deloitte",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services"
+      ],
+      "retained_source_key_count": 2,
+      "retained_claim_count": 3,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "node4",
+      "name": "Node4",
+      "primary_group": "Technology services",
+      "memberships": [
+        "services",
+        "cloud",
+        "cyber"
+      ],
+      "retained_source_key_count": 5,
+      "retained_claim_count": 6,
+      "new_relationship_or_profile_observation_ids": [
+        "TS5-O040",
+        "TS5-O041",
+        "TS5-O042"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "computacenter",
+      "name": "Computacenter",
+      "primary_group": "Channels and distribution",
+      "memberships": [
+        "channels",
+        "services"
+      ],
+      "retained_source_key_count": 2,
+      "retained_claim_count": 2,
+      "new_relationship_or_profile_observation_ids": [
+        "TS5-O018",
+        "TS5-O019",
+        "TS5-O020",
+        "TS5-O021"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "softcat",
+      "name": "Softcat",
+      "primary_group": "Channels and distribution",
+      "memberships": [
+        "channels"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 1,
+      "new_relationship_or_profile_observation_ids": [
+        "TS5-O022",
+        "TS5-O023",
+        "TS5-O024",
+        "TS5-O025",
+        "TS5-O026"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "scc",
+      "name": "SCC",
+      "primary_group": "Channels and distribution",
+      "memberships": [
+        "channels",
+        "services"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 2,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "td-synnex",
+      "name": "TD SYNNEX",
+      "primary_group": "Channels and distribution",
+      "memberships": [
+        "channels"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 1,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "ingram-micro",
+      "name": "Ingram Micro",
+      "primary_group": "Channels and distribution",
+      "memberships": [
+        "channels"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 1,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "equinix",
+      "name": "Equinix",
+      "primary_group": "Physical infrastructure and connectivity",
+      "memberships": [
+        "infrastructure"
+      ],
+      "retained_source_key_count": 2,
+      "retained_claim_count": 2,
+      "new_relationship_or_profile_observation_ids": [
+        "TC5-EQ01",
+        "TC5-EQ02",
+        "TC5-EQ03",
+        "TC5-EQ04"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "telehouse",
+      "name": "Telehouse",
+      "primary_group": "Physical infrastructure and connectivity",
+      "memberships": [
+        "infrastructure"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 1,
+      "new_relationship_or_profile_observation_ids": [
+        "TC5-TH01",
+        "TC5-TH02",
+        "TC5-TH03",
+        "TC5-TH04"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "bt",
+      "name": "BT",
+      "primary_group": "Physical infrastructure and connectivity",
+      "memberships": [
+        "infrastructure",
+        "services"
+      ],
+      "retained_source_key_count": 6,
+      "retained_claim_count": 11,
+      "new_relationship_or_profile_observation_ids": [
+        "TP5-NOW03"
+      ],
+      "disposition": "Telecommunications Wave 6 primary identity; cross-reference retained roles, no duplicate tech profile; explicitly close VodafoneThree/CityFibre gaps"
+    },
+    {
+      "key": "pulsant",
+      "name": "Pulsant",
+      "primary_group": "Physical infrastructure and connectivity",
+      "memberships": [
+        "infrastructure"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 2,
+      "new_relationship_or_profile_observation_ids": [
+        "TC5-PU01",
+        "TC5-PU02",
+        "TC5-PU03",
+        "TC5-PU04"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "digital-realty",
+      "name": "Digital Realty",
+      "primary_group": "Physical infrastructure and connectivity",
+      "memberships": [
+        "infrastructure"
+      ],
+      "retained_source_key_count": 2,
+      "retained_claim_count": 2,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "virtus",
+      "name": "VIRTUS",
+      "primary_group": "Physical infrastructure and connectivity",
+      "memberships": [
+        "infrastructure"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 1,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "cisco",
+      "name": "Cisco",
+      "primary_group": "Physical infrastructure and connectivity",
+      "memberships": [
+        "infrastructure",
+        "cyber"
+      ],
+      "retained_source_key_count": 5,
+      "retained_claim_count": 8,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "hpe",
+      "name": "HPE",
+      "primary_group": "Physical infrastructure and connectivity",
+      "memberships": [
+        "infrastructure",
+        "cloud"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 1,
+      "new_relationship_or_profile_observation_ids": [
+        "TC5-NV05",
+        "TC5-PU04"
+      ],
+      "disposition": "Retained corpus and new provider relationship context; no new independent profile counted; investigate contracting/legal scope and customer-side corroboration"
+    },
+    {
+      "key": "dell",
+      "name": "Dell",
+      "primary_group": "Physical infrastructure and connectivity",
+      "memberships": [
+        "infrastructure"
+      ],
+      "retained_source_key_count": 2,
+      "retained_claim_count": 2,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained corpus and new provider relationship context; no new independent profile counted; investigate contracting/legal scope and customer-side corroboration"
+    },
+    {
+      "key": "broadcom-vmware",
+      "name": "Broadcom / VMware",
+      "primary_group": "Physical infrastructure and connectivity",
+      "memberships": [
+        "infrastructure"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 1,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "lenovo",
+      "name": "Lenovo",
+      "primary_group": "Physical infrastructure and connectivity",
+      "memberships": [
+        "infrastructure"
+      ],
+      "retained_source_key_count": 2,
+      "retained_claim_count": 2,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "vodafonethree",
+      "name": "VodafoneThree",
+      "primary_group": "Physical infrastructure and connectivity",
+      "memberships": [
+        "infrastructure"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 1,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Telecommunications Wave 6 primary identity; cross-reference retained roles, no duplicate tech profile; explicitly close VodafoneThree/CityFibre gaps"
+    },
+    {
+      "key": "virgin-media-o2",
+      "name": "Virgin Media O2",
+      "primary_group": "Physical infrastructure and connectivity",
+      "memberships": [
+        "infrastructure"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 1,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Telecommunications Wave 6 primary identity; cross-reference retained roles, no duplicate tech profile; explicitly close VodafoneThree/CityFibre gaps"
+    },
+    {
+      "key": "cityfibre",
+      "name": "CityFibre",
+      "primary_group": "Physical infrastructure and connectivity",
+      "memberships": [
+        "infrastructure"
+      ],
+      "retained_source_key_count": 2,
+      "retained_claim_count": 2,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Telecommunications Wave 6 primary identity; cross-reference retained roles, no duplicate tech profile; explicitly close VodafoneThree/CityFibre gaps"
+    },
+    {
+      "key": "arm",
+      "name": "Arm",
+      "primary_group": "Semiconductors and quantum",
+      "memberships": [
+        "frontier",
+        "infrastructure"
+      ],
+      "retained_source_key_count": 5,
+      "retained_claim_count": 9,
+      "new_relationship_or_profile_observation_ids": [
+        "TC5-ARM01",
+        "TC5-ARM02",
+        "TC5-ARM03",
+        "TC5-ARM04",
+        "TC5-ARM05",
+        "TC5-ARM06",
+        "TC5-AWS03",
+        "TC5-UK01"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "intel",
+      "name": "Intel",
+      "primary_group": "Semiconductors and quantum",
+      "memberships": [
+        "frontier"
+      ],
+      "retained_source_key_count": 3,
+      "retained_claim_count": 3,
+      "new_relationship_or_profile_observation_ids": [
+        "TC5-INT01",
+        "TC5-INT02",
+        "TC5-INT03"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "amd",
+      "name": "AMD",
+      "primary_group": "Semiconductors and quantum",
+      "memberships": [
+        "frontier"
+      ],
+      "retained_source_key_count": 2,
+      "retained_claim_count": 2,
+      "new_relationship_or_profile_observation_ids": [
+        "TC5-AMD01",
+        "TC5-AMD02",
+        "TC5-AMD03",
+        "TC5-INT02"
+      ],
+      "disposition": "Wave 5 substantive candidate profile; see dossier"
+    },
+    {
+      "key": "oqc",
+      "name": "OQC",
+      "primary_group": "Semiconductors and quantum",
+      "memberships": [
+        "frontier"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 2,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "riverlane",
+      "name": "Riverlane",
+      "primary_group": "Semiconductors and quantum",
+      "memberships": [
+        "frontier"
+      ],
+      "retained_source_key_count": 2,
+      "retained_claim_count": 2,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "quantinuum",
+      "name": "Quantinuum",
+      "primary_group": "Semiconductors and quantum",
+      "memberships": [
+        "frontier"
+      ],
+      "retained_source_key_count": 2,
+      "retained_claim_count": 2,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    },
+    {
+      "key": "nu-quantum",
+      "name": "Nu Quantum",
+      "primary_group": "Semiconductors and quantum",
+      "memberships": [
+        "frontier"
+      ],
+      "retained_source_key_count": 1,
+      "retained_claim_count": 1,
+      "new_relationship_or_profile_observation_ids": [],
+      "disposition": "Retained indexed role/partial only; next gap-closure slots prioritise UK audited economics, current strategy/management, customer and delivery proof; no new profile count"
+    }
+  ],
+  "cross_industry_reconciliation": [
+    "BT (telecom canonical view) ServiceNow sovereign partner planned offer for 2027 not actual deployment; carry forward once.",
+    "Equinix, Telehouse and Pulsant Technology profiles counted here, do not double count as new Telecom profiles.",
+    "Accenture and Faculty identity boundary: completed acquisition reported; Faculty retained provider not separate new profile.",
+    "HMRC ECRM, NHS Copilot, DfT CAT, Defra, Nationwide and other buyer evidence attached as relationships; preserve earlier buyer profiles, no new buyer count.",
+    "Kraken energy-platform role in prior wave not a new Technology identity; no duplicate count."
+  ],
+  "strand_findings": {
+    "compute": [
+      "Arm earnings headline, licensing/royalties, operating income and delivery timetable were already in P6.2. Recaptured URL differs from old digest; no replacement. Additional growth rate/orders-through-2027 and UK footprint are candidate dimensions. Shareholder letter is web-readable but HTTP 403, remains held and not used as direct raw proof.",
+      "The sector’s value mechanisms differ: Arm monetises IP and is preparing own silicon, AMD/NVIDIA sell compute products, Intel has a material internal foundry accounting flow, AWS/Google Cloud earn globally scoped service revenue, Equinix operates colocation/interconnection and real estate, and Telehouse/Pulsant run UK facilities. None of these whole-company metrics is an additive partition of UK GVA.",
+      "UK-specific compute mechanisms include Bristol Isambard-AI NVIDIA/HPE configuration, Cambridge Zenith AMD/Dell/StackHPC partnership, Cambridge Dawn Intel hardware, AWS UK cloud-site footprint, and Google Waltham Cross plus named DfT workflow. Scope local assets separately from consolidated finances and programme funding.",
+      "UK energy bottlenecks are tied to dated project mechanisms, not assumed buyer demand: Telehouse West Two physical commissioning stages and future power/IT ratings are distinct from Inventory Estate purchase; second ten-year RWE PPA 92 GWh/year starts in 2028. Equinix UK campus plans and Pulsant completed regional investment have different delivery stages.",
+      "CMA October cloud monitoring identifies switching/interoperability mechanism across AWS/Microsoft/Google; no formal AWS SMS designation asserted. The proposed Microsoft business-software SMS designation is provisional. UK cloud migration needs evidence of customer outcomes and policy implementation, not generic lock-in pain.",
+      "December AI hardware government reported aggregate £146.8m across Fractile/OLIX/Lumai; this is a candidate group contract fact, not allocated firm turnover or future opportunity. The £300m progress statement and £1.1bn plan include mixed levels/categories. Verify individual procurement notices and any overlap before acceptance.",
+      "Preserve technology/telecom taxonomy: physical data-centre hosting/interconnection, cloud, software, semiconductor IP/hardware and telecom operators are different roles. Telehouse, Pulsant and Equinix cross-referenced once; no new telecom identities or duplicated profiles. Hosting and semiconductor design/manufacture roles may have different SICs, and sales may embody imports.",
+      "All 9 existing compute/cloud/data-centre routes remain partial; 3 non-route candidates separately identified. No newly certified full Twin or Source admission. All new/pre-existing exact source revisions need independent owner review before any live use."
+    ],
+    "platforms": [
+      "Microsoft FY27 reports a new two-segment structure and explicit Azure and 365 cloud line revenues; preserve restated comparator and old FY26 taxonomy rather than overwriting historical labels.",
+      "Oracle infrastructure growth and capital intensity differ from software applications; new Google/Meta aggregate commitments and Snowflake cross-cloud relationships map additional ecosystem dependencies. Do not infer UK market output or sum commitment and turnover.",
+      "ServiceNow Q3 recurring contract economics plus actual Armis acquisition contrast with its future 2027 BT UK sovereign delivery role; hand off BT relation to Telecommunications wave, not a duplicate route.",
+      "Salesforce acquisition-adjusted perimeter and AI telemetry are newly quantified; HMRC case independently establishes programme scope, but supplier-specific source redirected to query-bearing locator and signed notice retrieval blocked. Tottenham case similarly held.",
+      "Databricks run-rate/funding, EMEA investment and Nationwide scoped data-governance statement complement retained UK plan without claiming overlap as additive local capex.",
+      "Sage group statutory/underlying and subscription economics provide better depth; original audited annual report UK&I £612m verified in PDF page 32; separate Ireland/UK boundary remains. Digital Space/Intacct case adds named scoped implementation context.",
+      "Darktrace new operating leadership and NCG deployment case text read directly; private financials and outcome timing remain major gaps; no identity based on anonymous case."
+    ],
+    "services": [
+      "All eleven enterprise slugs already have retained R2 Technology routes (localrepo/mundara_r2_services.py and mundara_r2_breadth.py). New observations are dated or new dimensions, not wholesale duplication; R2 retained Accenture FY26/RTGS, Capgemini H1, Kainos FY26, IBM UK cases, Sopra generic partner/catalogue, and private provider customer histories remain separate. No new canonical enterprise shells.",
+      "P6.1 architecture: separate labour-intensive professional services, ongoing managed operations, product/software intellectual property, hardware/agency distribution, and acquiring/intra-group arrangements. Product GII, IFRS net revenue, GP, billed flows, bookings, subcontracting, geographic allocations, estimates and contract ceilings require independent classification controls. None measures UK GVA or justifies adding cross-company revenue; no SIC mapping assumed and no query-bearing ONS workbook used.",
+      "Kainos and Computacenter particularly strong next full-completeness investigations because current reporting has UK revenue detail and operating mechanisms, but remaining identity, legal/statutory, named relationships, costs, controls and Source review preclude certification.",
+      "Buyer-side public structured evidence permitted direct verification even where rendered procurement pages failed: HMLR and Lincolnshire. Contradictions retained, not averaged. Candidate portfolio uses existing profile routes only; named counterparties do not mint entities.",
+      "Exact query-bearing Kainos issuer report and Accenture Sagacity press locator held. No query was stripped to imply eligibility. All original captured artefacts are provenance candidates, not admitted, and no protected raw retained source documents should be included in PR.",
+      "Use only new/held observations as candidate research; no P6.1/P6.2 runtime, Source lifecycle, admission, pipeline, deployment or commercial action. Cross-strand dedupe Faculty acquisition and Defra relationships before count; no double-count of public sector projects.",
+      "No reliable account usage measure exposed; exact retrieval times are UTC. Sources use actual raw byte SHA-256 from HTTP capture, not hashes of rendered/transcribed summaries."
+    ]
+  }
+}

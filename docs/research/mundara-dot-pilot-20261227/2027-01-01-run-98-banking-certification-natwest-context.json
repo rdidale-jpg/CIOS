@@ -1,0 +1,497 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R98-NWG-gap-closure",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R98-NWG-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F22",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-P01",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-NWG-S-PSC",
+          "location": "Persons with significant control: active NatWest Group plc entry; ceased Royal Bank of Scotland International (Holdings) Limited entry; ceased NatWest Group plc entry"
+        }
+      ],
+      "text": "Revalidation/currentness candidate, not ownership assertion. NWTDS (11194605) register lists NatWest Group plc (SC045551) as active PSC, notified 2026-05-13, for appointing/removing directors only. The RBS International (Holdings) Ltd (Jersey 65046) entry, notified 2018-02-08 with share/vote thresholds each at least 75%, ceased 2026-05-13. Historic NatWest Group plc entry both notified and ceased 2018-02-08 had share/vote and appointment rights. This is a change in register-declared control basis, not evidence of direct share transfer, exact current shareholding, price, accounting consolidation, ring-fence, or actual service transfers."
+    },
+    {
+      "id": "R98-NWG-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-P01",
+        "R74-NWG-M02",
+        "R74-NWG-M03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-NWG-S-TDSNOM",
+          "location": "Persons with significant control: active NWTDS entry; ceased RBS plc entry"
+        }
+      ],
+      "text": "TDS Nominee Company Ltd SC173197 register shows NWTDS as active corporate PSC notified 2018-09-26; categorical share and voting rights each at least 75%. The RBS plc entry notified 2016-04-06 ceased 2020-02-26. Dates overlap; do not infer transfer date, overlap economics, investment holdings or contract."
+    },
+    {
+      "id": "R98-NWG-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-P01",
+        "R74-NWG-M02",
+        "R74-NWG-M03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-NWG-S-BOBNOM",
+          "location": "Persons with significant control: active NWTDS entry; ceased NatWest Markets plc and RBS plc entries"
+        }
+      ],
+      "text": "British Overseas Bank Nominees Ltd 00220905 register shows NWTDS active corporate PSC, notified 2018-09-25, with share/vote categories each at least 75%. NatWest Markets plc SC090312 ceased 2018-09-26; historical RBS plc descriptions have earlier cessation dates; historical names and duplicate entries require exact identifier reconciliation. No separate second enterprise or economic transaction asserted."
+    },
+    {
+      "id": "R98-NWG-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-P01",
+        "R74-NWG-P05",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-NWG-S-ANWTDS",
+          "location": "Persons with significant control: active NWTDS entry; ceased Societe Generale entry"
+        }
+      ],
+      "text": "ANW TDS (Nominee 1) Ltd 11438081 reports NWTDS as active corporate PSC from notification 2022-04-01 (share and voting categories each at least 75%); Societe Generale corporate PSC notified 2018-06-28 ceased 2022-04-01. Same-day registry event, not evidence of actual asset migration, funding, customer contract, or transfer consideration."
+    },
+    {
+      "id": "R98-NWG-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-P01",
+        "R74-NWG-M02",
+        "R74-NWG-M03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-NWG-S-WGCT",
+          "location": "Persons with significant control: active NWTDS entry; ceased RBS plc and NW Markets plc entries"
+        }
+      ],
+      "text": "W G T C Nominees Ltd 01255218 lists NWTDS active corporate PSC from notification 2019-09-09 (share/vote categories each at least 75%); older RBS plc and NatWest Markets plc entries ceased 2018-09-25. Distinct filing dates do not prove a gap in actual ownership/control or a completed migration."
+    },
+    {
+      "id": "R98-NWG-C06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-P01",
+        "R74-NWG-M02",
+        "R74-NWG-M03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-NWG-S-LGPUT",
+          "location": "Persons with significant control: active NWTDS entry; ceased HSBC Bank plc and National Westminster Bank plc entries"
+        },
+        {
+          "source_id": "R98-NWG-S-LGOVER",
+          "location": "Overview: Company status/type; Accounts; Nature of business (SIC); Previous company names"
+        }
+      ],
+      "text": "L&G PUT A Ltd 09389098 lists NWTDS active corporate PSC notified 2018-09-01 with shares and votes each categorised at least 75%; prior HSBC Bank plc entry ceased 2017-05-09 and National Westminster Bank plc ceased 2018-09-01. The current corporate overview identifies former name HPUT A Limited from 2015-01-14 through 2025-08-18, SIC 99999 dormant company, accounts last made up to 2025-12-31. Alias by one registered entity; dormant classification is not proof of balance-sheet asset values or actual service economics."
+    },
+    {
+      "id": "R98-NWG-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F11",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-P01",
+        "R74-NWG-P05",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-NWG-S-LIF1",
+          "location": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 6 Jan 2026; withdrawn prior statements"
+        }
+      ],
+      "text": "The overseas register for LIF PROPERTY (1) TRUSTEE 1 LIMITED OE011289 identifies NWTDS 11194605 and Mourant Fiduciary (Jersey) Limited 103230 as active beneficial-owner role entries, each notified 2019-08-14. NWTDS is listed for significant influence as trustee, NOT a share/vote right threshold; Mourant is listed as trustee with shares/votes each above 25%, appoint/remove directors and significant influence. Annual update statements notified 2026-01-06 indicate all beneficial owners identified and no change during the update interval; 2025 statements withdrawn that day. Registry role claims, no inference of economic ownership of assets, realised fees, customer relationship or current contract performance."
+    },
+    {
+      "id": "R98-NWG-C08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F11",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-P01",
+        "R74-NWG-P05",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-NWG-S-LIF2",
+          "location": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 5 Jan 2026; withdrawn prior statements"
+        }
+      ],
+      "text": "The separate overseas register for LIF PROPERTY (1) TRUSTEE 2 LIMITED OE011300 has the same NWTDS and Mourant trust-role categories, notified 2019-08-14, and distinct annual update statements dated 2026-01-05 indicating all beneficial owners identified and no change in the update interval; preceding statements withdrawn on that date. Distinct registered legal entities, not a duplicated ID. No NWTDS economic interest, assets or actually delivered mandate implied."
+    },
+    {
+      "id": "R98-NWG-C09",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F22",
+        "R74-NWG-F30",
+        "R74-NWG-P01",
+        "R74-NWG-P07",
+        "R74-NWG-M03",
+        "R74-NWG-M19",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-NWG-S-FILE",
+          "location": "Company results: PSC02 and PSC07 dated 13 May 2026; PSC05 filed 18 Jun 2026"
+        }
+      ],
+      "text": "NWTDS filing index corroborates a PSC02 notification of NatWest Group plc and PSC07 cessation of RBS International (Holdings) Ltd both filed 2026-05-13; PSC05 filed 2026-06-18 records a change of details for NatWest Group plc dated 2026-06-11. Only filing index acquired, not PSC PDFs; exact details of June change and direct/indirect share chain remain unresolved. Separate dates for filings, notifications and underlying economic event."
+    },
+    {
+      "id": "R98-NWG-C10",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F21",
+        "R74-NWG-F30",
+        "R74-NWG-P01",
+        "R74-NWG-P02",
+        "R74-NWG-P03",
+        "R74-NWG-M05",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-NWG-S-FILE",
+          "location": "Company results: SH19, SH20, CAP-SS and RESOLUTIONS dated 19 Dec 2025"
+        }
+      ],
+      "text": "NWTDS 2025-12-19 filing index records SH19 statement of capital GBP 5.0001 million (5,000,100 GBP), SH20 directors statement, CAP-SS solvency statement dated 2025-12-18 and RES06 reduction resolution; indexed on same day. This is stated legal share capital stock, not equity, group prudential capital, income, reduction amount or cash payment. Held in context: point date and legal capital basis not a qualifying closed monetary period; actual filings and annual accounts unopened (redirect/rights controls)."
+    },
+    {
+      "id": "R98-NWG-C11",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F13",
+        "R74-NWG-F22",
+        "R74-NWG-F30",
+        "R74-NWG-P01",
+        "R74-NWG-P07",
+        "R74-NWG-M03",
+        "R74-NWG-M19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-NWG-S-FILE",
+          "location": "Company results: AP01/TM01 dated 2 Dec 2026 and TM01 dated 12 Oct 2026"
+        }
+      ],
+      "text": "NWTDS filing index reports Aaron Dene Le Cornu appointed director 2026-12-01; Natalie Brophy appointed director 2026-11-30 and Dominic Spencer Grant Simpson ceased director same day (all filed 2026-12-02); Ian Owulakwao Greenstreet ceased director 2026-09-30 (filed 2026-10-12). Statutory appointment/cessation notices, not evidence of executive portfolios, actual committee responsibility or complete current leadership. Public professional roles only; no personal information/address."
+    },
+    {
+      "id": "R98-NWG-C12",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F11",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-P01",
+        "R74-NWG-P05",
+        "R74-NWG-M01",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-NWG-S-PSC",
+          "location": "Persons with significant control: active NatWest Group plc entry; ceased Royal Bank of Scotland International (Holdings) Limited entry; ceased NatWest Group plc entry"
+        },
+        {
+          "source_id": "R98-NWG-S-TDSNOM",
+          "location": "Persons with significant control: active NWTDS entry; ceased RBS plc entry"
+        },
+        {
+          "source_id": "R98-NWG-S-BOBNOM",
+          "location": "Persons with significant control: active NWTDS entry; ceased NatWest Markets plc and RBS plc entries"
+        },
+        {
+          "source_id": "R98-NWG-S-ANWTDS",
+          "location": "Persons with significant control: active NWTDS entry; ceased Societe Generale entry"
+        },
+        {
+          "source_id": "R98-NWG-S-WGCT",
+          "location": "Persons with significant control: active NWTDS entry; ceased RBS plc and NW Markets plc entries"
+        },
+        {
+          "source_id": "R98-NWG-S-LGPUT",
+          "location": "Persons with significant control: active NWTDS entry; ceased HSBC Bank plc and National Westminster Bank plc entries"
+        },
+        {
+          "source_id": "R98-NWG-S-LIF1",
+          "location": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 6 Jan 2026; withdrawn prior statements"
+        },
+        {
+          "source_id": "R98-NWG-S-LIF2",
+          "location": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 5 Jan 2026; withdrawn prior statements"
+        }
+      ],
+      "text": "Proposed graph reconciliation: NWTDS corporate-control links to distinct nominee/vehicle entities and a trustee-influence role in overseas entities are different legal relationships. Treat register share/vote threshold bands as governance attributes only. Currentness challenge at NWTDS control basis needs source-owner review and reconciliation against actual consolidation/current shareholder register, not automatic historical overwrite. Relationship variety motivates ownership/role graph but does not prove legal or operational service flows."
+    },
+    {
+      "id": "R98-NWG-C13",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F18",
+        "R74-NWG-F19",
+        "R74-NWG-F21",
+        "R74-NWG-F22",
+        "R74-NWG-P01",
+        "R74-NWG-P02",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M05",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-NWG-S-FILE",
+          "location": "Company results: rows 2 Dec 2026 AP01/TM01; 12 Oct 2026 TM01; 18 Jun 2026 PSC05; 13 May 2026 PSC02/PSC07; 19 Dec 2025 SH20/SH19/CAP-SS/RESOLUTIONS"
+        },
+        {
+          "source_id": "R98-NWG-S-PSC",
+          "location": "Persons with significant control: active NatWest Group plc entry; ceased Royal Bank of Scotland International (Holdings) Limited entry; ceased NatWest Group plc entry"
+        }
+      ],
+      "text": "Obtain lawful PSC02/PSC07/PSC05 original documents, shareholder/capital reconciliation, latest comparable NWTDS legal-entity annual 2023–2025 and latest applicable 2026 interim or management disclosure; then map actual service mandate, fees, liabilities and commercial state separately. Confirm statutory registered directors and executive functional accountability. No query-bearing redirect pursued or Source admission assumed."
+    },
+    {
+      "id": "R98-NWG-C14",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F22",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-P01",
+        "R74-NWG-P05",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-NWG-S-PSC",
+          "location": "Persons with significant control: active NatWest Group plc entry; ceased Royal Bank of Scotland International (Holdings) Limited entry; ceased NatWest Group plc entry"
+        },
+        {
+          "source_id": "R98-NWG-S-FILE",
+          "location": "Company results: rows 2 Dec 2026 AP01/TM01; 12 Oct 2026 TM01; 18 Jun 2026 PSC05; 13 May 2026 PSC02/PSC07; 19 Dec 2025 SH20/SH19/CAP-SS/RESOLUTIONS"
+        },
+        {
+          "source_id": "R98-NWG-S-LIF1",
+          "location": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 6 Jan 2026; withdrawn prior statements"
+        },
+        {
+          "source_id": "R98-NWG-S-LIF2",
+          "location": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 5 Jan 2026; withdrawn prior statements"
+        },
+        {
+          "source_id": "R98-NWG-S-LGOVER",
+          "location": "Overview: Company status/type; Accounts; Nature of business (SIC); Previous company names"
+        }
+      ],
+      "text": "After independent approvals only, propose Landscape identity graph with separate line styles for corporate PSC share/vote category and trust-influence role, showing notified/ceased dates and registered IDs; NWTDS control edge should explicitly say register-declared appointment right and caution direct ownership not established. Inside legal filing timeline separates statement of capital, notification dates and director appointments; no flow or scaled monetary chart without accounted assets/revenue. Drill-down each node to precise registry section + source revision + classification + scope warning; suppress native graphic and all Force scoring pending approval."
+    },
+    {
+      "id": "R98-NWG-C15",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F02",
+        "R74-NWG-F03",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F29",
+        "R74-NWG-P01",
+        "R74-NWG-P05",
+        "R74-NWG-M02",
+        "R74-NWG-M05",
+        "R74-NWG-M08",
+        "R74-NWG-M09"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-NWG-S-LGOVER",
+          "location": "Overview: Company status/type; Accounts; Nature of business (SIC); Previous company names"
+        },
+        {
+          "source_id": "R98-NWG-S-LIF1",
+          "location": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 6 Jan 2026; withdrawn prior statements"
+        },
+        {
+          "source_id": "R98-NWG-S-LIF2",
+          "location": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 5 Jan 2026; withdrawn prior statements"
+        }
+      ],
+      "text": "P6.1 role census candidate distinction: depositary/trustee/nominee legal structures may support material financial-service ecosystem role mapping; corporate PSC and beneficiaries are not official SIC market-share categories, UK GVA, UK employment, or output. Overseas trustee entities cannot be counted as UK economic output; dormant SIC 99999 is specific register classification, not a banking industry GVA partition. No numeric contribution/aggregation or additional enterprise profile proposed."
+    },
+    {
+      "id": "R98-NWG-C16",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F12",
+        "R74-NWG-F18",
+        "R74-NWG-F19",
+        "R74-NWG-F20",
+        "R74-NWG-F21",
+        "R74-NWG-F25",
+        "R74-NWG-F26",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-F31",
+        "R74-NWG-P05",
+        "R74-NWG-P06",
+        "R74-NWG-M02",
+        "R74-NWG-M05",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [],
+      "text": "Aberforth originals H-ASCOT-* and legal terms H-ABLEGAL metadata only, rights HOLD after original capture. No held values/claims were adopted or repeated; no alternative provider used to bypass terms. Sunnica statutory originals HTTP503; no statutory relationship assertion. Companies House filing PDFs remain unopened because prior query-bearing/signed-redirect Source restriction remains; no eligibility inferred. R92 prior original-byte holds remain unchanged. No current technical systems, resilience, actual service/KPI, commercial supplier/payment or contract state proved."
+    },
+    {
+      "id": "R98-NWG-C17",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F21",
+        "R74-NWG-F22",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-P01",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-NWG-S-POLICY",
+          "location": "Service information: Disclaimer; Company search and disqualified directors search; Company information supplied by Companies House; Company accounts; Acceptable use of Companies House searchable databases; Terms and conditions (Find and update company information service); footer"
+        }
+      ],
+      "text": "Public individual Companies House register searches are bounded. Official guidance updated 2026-06-09 explains records can be incomplete or inaccurate, not comprehensive legal evidence, and warns against bulk-download/degrading service. Crown copyright footer on register pages is not blanket OGL over filer records; candidate factual paraphrases only, owner admission and independent role/currentness confirmation required."
+    }
+  ]
+}

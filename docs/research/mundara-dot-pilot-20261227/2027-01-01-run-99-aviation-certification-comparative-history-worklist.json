@@ -1,0 +1,2788 @@
+{
+  "run_index": 99,
+  "wave": 7,
+  "slot_local": "2027-01-01T07:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only; all candidate and context layers subject to independent review. No Source admission, permission expansion, canonical/model/served mutation, certification, integration, release or deployment.",
+  "baseline": {
+    "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-easyjet-retained-benchmark-comparison.json",
+    "blob": "7d14365791f477633fb7dbe026d0da948b2768c2",
+    "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+    "json_pointer": "$"
+  },
+  "proposed_axes_count": 84,
+  "match_state_counts": {
+    "no_pointer_in_reviewed_sample": 28,
+    "exact_axis_pointer_in_reviewed_sample": 56
+  },
+  "current_metric_positions": [
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-headline-reval",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "revenue",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "495"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-headline-reval",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[0].metrics[1]"
+      },
+      "metric": "profit_before_tax",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "38"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[1].metrics[0]"
+      },
+      "metric": "cost_of_sales",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "-434"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[1].metrics[1]"
+      },
+      "metric": "gross_profit",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "61"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[1].metrics[2]"
+      },
+      "metric": "administrative_expenses",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "-23"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[1].metrics[3]"
+      },
+      "metric": "operating_profit",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "38"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[1].metrics[4]"
+      },
+      "metric": "interest_and_other_finance_income",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "1"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[1].metrics[5]"
+      },
+      "metric": "interest_and_other_finance_expense",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "-1"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[1].metrics[6]"
+      },
+      "metric": "net_finance_income",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "0"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[1].metrics[7]"
+      },
+      "metric": "tax_expense",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "0"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[1].metrics[8]"
+      },
+      "metric": "profit_for_year",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "38"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-revenue-mix",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[2].metrics[0]"
+      },
+      "metric": "revenue_as_principal",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual statutory revenue or finance income, principal gross versus agent net commission",
+      "unit": "GBP million",
+      "value": "490"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-revenue-mix",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[2].metrics[1]"
+      },
+      "metric": "revenue_as_agent",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual statutory revenue or finance income, principal gross versus agent net commission",
+      "unit": "GBP million",
+      "value": "5"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-revenue-mix",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[2].metrics[2]"
+      },
+      "metric": "intragroup_interest_income",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual interest receivable from fellow Group undertakings, not revenue",
+      "unit": "GBP million",
+      "value": "1"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[3].metrics[0]"
+      },
+      "metric": "intangible_assets",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2022, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "7"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[3].metrics[1]"
+      },
+      "metric": "deferred_tax_assets",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2022, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "9"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[3].metrics[2]"
+      },
+      "metric": "trade_and_other_receivables",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2022, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "109"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[3].metrics[3]"
+      },
+      "metric": "current_intragroup_receivables",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2022, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "153"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[3].metrics[4]"
+      },
+      "metric": "derivative_financial_assets_intragroup",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2022, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "2"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[3].metrics[5]"
+      },
+      "metric": "trade_and_other_payables",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2022, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "-87"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[3].metrics[6]"
+      },
+      "metric": "current_unearned_revenue",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2022, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "-109"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[3].metrics[7]"
+      },
+      "metric": "derivative_financial_liabilities_intragroup",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2022, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "0"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[3].metrics[8]"
+      },
+      "metric": "current_intragroup_payables",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2022, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "-88"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[3].metrics[9]"
+      },
+      "metric": "current_provisions",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2022, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "0"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[3].metrics[10]"
+      },
+      "metric": "noncurrent_unearned_revenue",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2022, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "-1"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[3].metrics[11]"
+      },
+      "metric": "total_equity",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2022, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "33"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[3].metrics[12]"
+      },
+      "metric": "capital_contribution",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2022, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "20"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[3].metrics[13]"
+      },
+      "metric": "hedging_reserve",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2022, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "1"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[3].metrics[14]"
+      },
+      "metric": "retained_earnings",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2022, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "12"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-contracts",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[4].metrics[0]"
+      },
+      "metric": "prepayments",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported closing balance at 30 September 2022; positive liability magnitude from note",
+      "unit": "GBP million",
+      "value": "96"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-contracts",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[4].metrics[1]"
+      },
+      "metric": "prepayments_intragroup_seat_capacity",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported closing balance at 30 September 2022; positive liability magnitude from note",
+      "unit": "GBP million",
+      "value": "93"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-contracts",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[4].metrics[2]"
+      },
+      "metric": "unearned_revenue_contract_liability",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported closing balance at 30 September 2022; positive liability magnitude from note",
+      "unit": "GBP million",
+      "value": "110"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-contracts",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[4].metrics[3]"
+      },
+      "metric": "other_contract_liability",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported closing balance at 30 September 2022; positive liability magnitude from note",
+      "unit": "GBP million",
+      "value": "7"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-liability-release",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[5].metrics[0]"
+      },
+      "metric": "revenue_from_opening_unearned_revenue",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual revenue recognised from opening contract liability balances",
+      "unit": "GBP million",
+      "value": "45"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-liability-release",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[5].metrics[1]"
+      },
+      "metric": "revenue_from_opening_other_contract_liability",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual revenue recognised from opening contract liability balances",
+      "unit": "GBP million",
+      "value": "2"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-staff",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[6].metrics[0]"
+      },
+      "metric": "employee_expenses",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual employee expenses, amount not signed",
+      "unit": "GBP million",
+      "value": "12"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-staff",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[6].metrics[1]"
+      },
+      "metric": "wages_and_salaries",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual employee expenses, amount not signed",
+      "unit": "GBP million",
+      "value": "10"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-staff",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[6].metrics[2]"
+      },
+      "metric": "social_security_costs",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual employee expenses, amount not signed",
+      "unit": "GBP million",
+      "value": "1"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-staff",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[6].metrics[3]"
+      },
+      "metric": "pension_costs",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual employee expenses, amount not signed",
+      "unit": "GBP million",
+      "value": "1"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-staff",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[6].metrics[4]"
+      },
+      "metric": "share_based_payments",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual employee expenses, amount not signed",
+      "unit": "GBP million",
+      "value": "0"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-staff",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[6].metrics[5]"
+      },
+      "metric": "employees",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported average monthly number of persons employed, sales marketing and administration",
+      "unit": "people",
+      "value": "142"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2022-royalty",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[7].metrics[0]"
+      },
+      "metric": "brand_licence_royalty_expense",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual expense under brand licence and other agreements with easyGroup and others, positive magnitude",
+      "unit": "GBP million",
+      "value": "0.9"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-headline-reval",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[8].metrics[0]"
+      },
+      "metric": "revenue",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "1046"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-headline-reval",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[8].metrics[1]"
+      },
+      "metric": "profit_before_tax",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "122"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[9].metrics[0]"
+      },
+      "metric": "cost_of_sales",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "-912"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[9].metrics[1]"
+      },
+      "metric": "gross_profit",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "134"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[9].metrics[2]"
+      },
+      "metric": "administrative_expenses",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "-24"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[9].metrics[3]"
+      },
+      "metric": "operating_profit",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "110"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[9].metrics[4]"
+      },
+      "metric": "interest_and_other_finance_income",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "12"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[9].metrics[5]"
+      },
+      "metric": "interest_and_other_finance_expense",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "0"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[9].metrics[6]"
+      },
+      "metric": "net_finance_income",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "12"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[9].metrics[7]"
+      },
+      "metric": "tax_expense",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "-1"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[9].metrics[8]"
+      },
+      "metric": "profit_for_year",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "121"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-revenue-mix",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[10].metrics[0]"
+      },
+      "metric": "revenue_as_principal",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual statutory revenue or finance income, principal gross versus agent net commission",
+      "unit": "GBP million",
+      "value": "1040"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-revenue-mix",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[10].metrics[1]"
+      },
+      "metric": "revenue_as_agent",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual statutory revenue or finance income, principal gross versus agent net commission",
+      "unit": "GBP million",
+      "value": "6"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-revenue-mix",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[10].metrics[2]"
+      },
+      "metric": "intragroup_interest_income",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual interest receivable from fellow Group undertakings, not revenue",
+      "unit": "GBP million",
+      "value": "11"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[11].metrics[0]"
+      },
+      "metric": "intangible_assets",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2023, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "16"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[11].metrics[1]"
+      },
+      "metric": "deferred_tax_assets",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2023, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "8"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[11].metrics[2]"
+      },
+      "metric": "trade_and_other_receivables",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2023, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "188"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[11].metrics[3]"
+      },
+      "metric": "current_intragroup_receivables",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2023, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "397"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[11].metrics[4]"
+      },
+      "metric": "derivative_financial_assets_intragroup",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2023, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "0"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[11].metrics[5]"
+      },
+      "metric": "trade_and_other_payables",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2023, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "-128"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[11].metrics[6]"
+      },
+      "metric": "current_unearned_revenue",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2023, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "-206"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[11].metrics[7]"
+      },
+      "metric": "derivative_financial_liabilities_intragroup",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2023, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "-3"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[11].metrics[8]"
+      },
+      "metric": "current_intragroup_payables",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2023, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "-142"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[11].metrics[9]"
+      },
+      "metric": "current_provisions",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2023, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "-3"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[11].metrics[10]"
+      },
+      "metric": "noncurrent_unearned_revenue",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2023, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "-3"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[11].metrics[11]"
+      },
+      "metric": "total_equity",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2023, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "152"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[11].metrics[12]"
+      },
+      "metric": "capital_contribution",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2023, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "20"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[11].metrics[13]"
+      },
+      "metric": "hedging_reserve",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2023, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "-2"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[11].metrics[14]"
+      },
+      "metric": "retained_earnings",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2023, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "134"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-contracts",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[12].metrics[0]"
+      },
+      "metric": "prepayments",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported closing balance at 30 September 2023; positive liability magnitude from note",
+      "unit": "GBP million",
+      "value": "163"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-contracts",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[12].metrics[1]"
+      },
+      "metric": "prepayments_intragroup_seat_capacity",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported closing balance at 30 September 2023; positive liability magnitude from note",
+      "unit": "GBP million",
+      "value": "158"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-contracts",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[12].metrics[2]"
+      },
+      "metric": "unearned_revenue_contract_liability",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported closing balance at 30 September 2023; positive liability magnitude from note",
+      "unit": "GBP million",
+      "value": "209"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-contracts",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[12].metrics[3]"
+      },
+      "metric": "other_contract_liability",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported closing balance at 30 September 2023; positive liability magnitude from note",
+      "unit": "GBP million",
+      "value": "5"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-liability-release",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[13].metrics[0]"
+      },
+      "metric": "revenue_from_opening_unearned_revenue",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual revenue recognised from opening contract liability balances",
+      "unit": "GBP million",
+      "value": "100"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-liability-release",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[13].metrics[1]"
+      },
+      "metric": "revenue_from_opening_other_contract_liability",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual revenue recognised from opening contract liability balances",
+      "unit": "GBP million",
+      "value": "3"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-staff",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[14].metrics[0]"
+      },
+      "metric": "employee_expenses",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual employee expenses, amount not signed",
+      "unit": "GBP million",
+      "value": "17"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-staff",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[14].metrics[1]"
+      },
+      "metric": "wages_and_salaries",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual employee expenses, amount not signed",
+      "unit": "GBP million",
+      "value": "13"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-staff",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[14].metrics[2]"
+      },
+      "metric": "social_security_costs",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual employee expenses, amount not signed",
+      "unit": "GBP million",
+      "value": "2"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-staff",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[14].metrics[3]"
+      },
+      "metric": "pension_costs",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual employee expenses, amount not signed",
+      "unit": "GBP million",
+      "value": "1"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-staff",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[14].metrics[4]"
+      },
+      "metric": "share_based_payments",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual employee expenses, amount not signed",
+      "unit": "GBP million",
+      "value": "1"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-staff",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[14].metrics[5]"
+      },
+      "metric": "employees",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported average monthly number of persons employed, sales marketing and administration",
+      "unit": "people",
+      "value": "224"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-royalty",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[15].metrics[0]"
+      },
+      "metric": "brand_licence_royalty_expense",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual expense under brand licence and other agreements with easyGroup and others, positive magnitude",
+      "unit": "GBP million",
+      "value": "1.9"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-headline-reval",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[16].metrics[0]"
+      },
+      "metric": "revenue",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "1521"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-headline-reval",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[16].metrics[1]"
+      },
+      "metric": "profit_before_tax",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "190"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[17].metrics[0]"
+      },
+      "metric": "cost_of_sales",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "-1300"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[17].metrics[1]"
+      },
+      "metric": "gross_profit",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "221"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[17].metrics[2]"
+      },
+      "metric": "administrative_expenses",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "-57"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[17].metrics[3]"
+      },
+      "metric": "operating_profit",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "164"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[17].metrics[4]"
+      },
+      "metric": "interest_and_other_finance_income",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "27"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[17].metrics[5]"
+      },
+      "metric": "interest_and_other_finance_expense",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "-1"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[17].metrics[6]"
+      },
+      "metric": "net_finance_income",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "26"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[17].metrics[7]"
+      },
+      "metric": "tax_expense",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "-1"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[17].metrics[8]"
+      },
+      "metric": "profit_for_year",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual income statement amounts, expense signs as published",
+      "unit": "GBP million",
+      "value": "189"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-revenue-mix",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[18].metrics[0]"
+      },
+      "metric": "revenue_as_principal",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual statutory revenue or finance income, principal gross versus agent net commission",
+      "unit": "GBP million",
+      "value": "1515"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-revenue-mix",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[18].metrics[1]"
+      },
+      "metric": "revenue_as_agent",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual statutory revenue or finance income, principal gross versus agent net commission",
+      "unit": "GBP million",
+      "value": "6"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-revenue-mix",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[18].metrics[2]"
+      },
+      "metric": "intragroup_interest_income",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual interest receivable from fellow Group undertakings, not revenue",
+      "unit": "GBP million",
+      "value": "25"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[19].metrics[0]"
+      },
+      "metric": "intangible_assets",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2024, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "25"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[19].metrics[1]"
+      },
+      "metric": "deferred_tax_assets",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2024, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "9"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[19].metrics[2]"
+      },
+      "metric": "trade_and_other_receivables",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2024, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "250"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[19].metrics[3]"
+      },
+      "metric": "current_intragroup_receivables",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2024, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "621"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[19].metrics[4]"
+      },
+      "metric": "derivative_financial_assets_intragroup",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2024, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "0"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[19].metrics[5]"
+      },
+      "metric": "trade_and_other_payables",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2024, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "-166"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[19].metrics[6]"
+      },
+      "metric": "current_unearned_revenue",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2024, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "-286"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[19].metrics[7]"
+      },
+      "metric": "derivative_financial_liabilities_intragroup",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2024, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "-14"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[19].metrics[8]"
+      },
+      "metric": "current_intragroup_payables",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2024, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "-187"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[19].metrics[9]"
+      },
+      "metric": "current_provisions",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2024, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "-6"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[19].metrics[10]"
+      },
+      "metric": "noncurrent_unearned_revenue",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2024, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "-4"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[19].metrics[11]"
+      },
+      "metric": "total_equity",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2024, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "275"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[19].metrics[12]"
+      },
+      "metric": "capital_contribution",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2024, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "20"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[19].metrics[13]"
+      },
+      "metric": "hedging_reserve",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2024, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "-9"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[19].metrics[14]"
+      },
+      "metric": "retained_earnings",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported year-end carrying amount at 30 September 2024, liabilities signed as published",
+      "unit": "GBP million",
+      "value": "264"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-contracts",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[20].metrics[0]"
+      },
+      "metric": "prepayments",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported closing balance at 30 September 2024; positive liability magnitude from note",
+      "unit": "GBP million",
+      "value": "221"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-contracts",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[20].metrics[1]"
+      },
+      "metric": "prepayments_intragroup_seat_capacity",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported closing balance at 30 September 2024; positive liability magnitude from note",
+      "unit": "GBP million",
+      "value": "212"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-contracts",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[20].metrics[2]"
+      },
+      "metric": "unearned_revenue_contract_liability",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported closing balance at 30 September 2024; positive liability magnitude from note",
+      "unit": "GBP million",
+      "value": "290"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-contracts",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[20].metrics[3]"
+      },
+      "metric": "other_contract_liability",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported closing balance at 30 September 2024; positive liability magnitude from note",
+      "unit": "GBP million",
+      "value": "5"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-liability-release",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[21].metrics[0]"
+      },
+      "metric": "revenue_from_opening_unearned_revenue",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual revenue recognised from opening contract liability balances",
+      "unit": "GBP million",
+      "value": "194"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-liability-release",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[21].metrics[1]"
+      },
+      "metric": "revenue_from_opening_other_contract_liability",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual revenue recognised from opening contract liability balances",
+      "unit": "GBP million",
+      "value": "5"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-staff",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[22].metrics[0]"
+      },
+      "metric": "employee_expenses",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual employee expenses, amount not signed",
+      "unit": "GBP million",
+      "value": "26"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-staff",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[22].metrics[1]"
+      },
+      "metric": "wages_and_salaries",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual employee expenses, amount not signed",
+      "unit": "GBP million",
+      "value": "20"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-staff",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[22].metrics[2]"
+      },
+      "metric": "social_security_costs",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual employee expenses, amount not signed",
+      "unit": "GBP million",
+      "value": "2"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-staff",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[22].metrics[3]"
+      },
+      "metric": "pension_costs",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual employee expenses, amount not signed",
+      "unit": "GBP million",
+      "value": "2"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-staff",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[22].metrics[4]"
+      },
+      "metric": "share_based_payments",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual employee expenses, amount not signed",
+      "unit": "GBP million",
+      "value": "2"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-staff",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[22].metrics[5]"
+      },
+      "metric": "employees",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported average monthly number of persons employed, sales marketing and administration",
+      "unit": "people",
+      "value": "334"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-royalty",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[23].metrics[0]"
+      },
+      "metric": "brand_licence_royalty_expense",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual expense under brand licence and other agreements with easyGroup and others, positive magnitude",
+      "unit": "GBP million",
+      "value": "2.8"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[24].metrics[0]"
+      },
+      "metric": "cash_and_cash_equivalents",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported year-end cash and cash equivalents with original maturity under three months, at 30 September 2023",
+      "unit": "GBP million",
+      "value": "28"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-cash",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[25].metrics[0]"
+      },
+      "metric": "cash_and_cash_equivalents",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported year-end cash and cash equivalents with original maturity under three months, at 30 September 2024",
+      "unit": "GBP million",
+      "value": "33"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-software",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[26].metrics[0]"
+      },
+      "metric": "software_intangible_additions",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual computer software capital additions and amortisation charge, positive magnitudes",
+      "unit": "GBP million",
+      "value": "14"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2023-software",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[26].metrics[1]"
+      },
+      "metric": "software_intangible_amortisation",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual computer software capital additions and amortisation charge, positive magnitudes",
+      "unit": "GBP million",
+      "value": "5"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-software",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[27].metrics[0]"
+      },
+      "metric": "software_intangible_additions",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual computer software capital additions and amortisation charge, positive magnitudes",
+      "unit": "GBP million",
+      "value": "17"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-software",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[27].metrics[1]"
+      },
+      "metric": "software_intangible_amortisation",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual computer software capital additions and amortisation charge, positive magnitudes",
+      "unit": "GBP million",
+      "value": "8"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-HOL-2024-dividends",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[28].metrics[0]"
+      },
+      "metric": "dividends_paid",
+      "scope": "easyJet Holidays Limited (11927917), UK standalone legal-entity accounts, not consolidated Group or reporting segment",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported dividend paid in annual period, positive magnitude",
+      "unit": "GBP million",
+      "value": "60"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[29].metrics[0]"
+      },
+      "metric": "finance_income",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "24.702021"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[29].metrics[1]"
+      },
+      "metric": "finance_expense",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "-24.70102"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[29].metrics[2]"
+      },
+      "metric": "other_operating_revenue",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "0.307832"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[29].metrics[3]"
+      },
+      "metric": "gross_margin",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "0.308833"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[29].metrics[4]"
+      },
+      "metric": "other_operating_expenses",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "-0.276085"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[29].metrics[5]"
+      },
+      "metric": "profit_before_tax",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "0.032748"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[29].metrics[6]"
+      },
+      "metric": "tax_expense",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "-0.004912"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[29].metrics[7]"
+      },
+      "metric": "profit_for_year",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "0.027836"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[29].metrics[8]"
+      },
+      "metric": "employees",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported average annual number of employees inside or outside the Netherlands",
+      "unit": "people",
+      "value": "0"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[30].metrics[0]"
+      },
+      "metric": "noncurrent_intragroup_receivables",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2022, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "1188.068823"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[30].metrics[1]"
+      },
+      "metric": "current_intragroup_receivables",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2022, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "13.302184"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[30].metrics[2]"
+      },
+      "metric": "cash_and_cash_equivalents",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2022, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "0"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[30].metrics[3]"
+      },
+      "metric": "vat_receivable",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2022, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "0.01886"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[30].metrics[4]"
+      },
+      "metric": "total_assets",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2022, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "1201.389867"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[30].metrics[5]"
+      },
+      "metric": "total_equity",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2022, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "0.045045"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[30].metrics[6]"
+      },
+      "metric": "long_term_debt",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2022, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "1188.068823"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[30].metrics[7]"
+      },
+      "metric": "other_current_liabilities",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2022, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "13.26805"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[30].metrics[8]"
+      },
+      "metric": "corporate_income_tax_payable",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2022, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "0.007949"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2022-cashflow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[31].metrics[0]"
+      },
+      "metric": "net_cash_from_operating_activities",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2021-10-01/2022-09-30",
+      "basis": "Reported annual net operating cash movement, exact EUR converted",
+      "unit": "EUR million",
+      "value": "0"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[32].metrics[0]"
+      },
+      "metric": "finance_income",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "24.702141"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[32].metrics[1]"
+      },
+      "metric": "finance_expense",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "-24.698324"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[32].metrics[2]"
+      },
+      "metric": "other_operating_revenue",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "0.214089"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[32].metrics[3]"
+      },
+      "metric": "gross_margin",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "0.217906"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[32].metrics[4]"
+      },
+      "metric": "other_operating_expenses",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "-0.193886"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[32].metrics[5]"
+      },
+      "metric": "profit_before_tax",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "0.02402"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[32].metrics[6]"
+      },
+      "metric": "tax_expense",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "-0.004324"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[32].metrics[7]"
+      },
+      "metric": "profit_for_year",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "0.019696"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[32].metrics[8]"
+      },
+      "metric": "employees",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported average annual number of employees inside or outside the Netherlands",
+      "unit": "people",
+      "value": "0"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[33].metrics[0]"
+      },
+      "metric": "current_intragroup_receivables",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2023, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "13.31196"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[33].metrics[1]"
+      },
+      "metric": "cash_and_cash_equivalents",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2023, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "0.012577"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[33].metrics[2]"
+      },
+      "metric": "total_assets",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2023, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "1203.595432"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[33].metrics[3]"
+      },
+      "metric": "total_equity",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2023, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "0.064741"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[33].metrics[4]"
+      },
+      "metric": "long_term_debt",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2023, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "1190.267146"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[33].metrics[5]"
+      },
+      "metric": "other_current_liabilities",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2023, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "13.255718"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[33].metrics[6]"
+      },
+      "metric": "corporate_income_tax_payable",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2023, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "0.007827"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-cashflow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[34].metrics[0]"
+      },
+      "metric": "net_cash_from_operating_activities",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "Reported annual net operating cash movement, exact EUR converted",
+      "unit": "EUR million",
+      "value": "0.012577"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[35].metrics[0]"
+      },
+      "metric": "finance_income",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "24.692446"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[35].metrics[1]"
+      },
+      "metric": "finance_expense",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "-24.692397"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[35].metrics[2]"
+      },
+      "metric": "other_operating_revenue",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "0.545029"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[35].metrics[3]"
+      },
+      "metric": "gross_margin",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "0.545078"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[35].metrics[4]"
+      },
+      "metric": "other_operating_expenses",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "-0.493719"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[35].metrics[5]"
+      },
+      "metric": "profit_before_tax",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "0.051359"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[35].metrics[6]"
+      },
+      "metric": "tax_expense",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "-0.009759"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[35].metrics[7]"
+      },
+      "metric": "profit_for_year",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported standalone annual amounts, signed per income statement, exact EUR converted to EUR million",
+      "unit": "EUR million",
+      "value": "0.0416"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-flow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[35].metrics[8]"
+      },
+      "metric": "employees",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported average annual number of employees inside or outside the Netherlands",
+      "unit": "people",
+      "value": "0"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[36].metrics[0]"
+      },
+      "metric": "noncurrent_intragroup_receivables",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2024, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "1192.459447"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[36].metrics[1]"
+      },
+      "metric": "current_intragroup_receivables",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2024, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "13.236696"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[36].metrics[2]"
+      },
+      "metric": "cash_and_cash_equivalents",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2024, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "0.027432"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[36].metrics[3]"
+      },
+      "metric": "vat_receivable",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2024, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "0.000959"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[36].metrics[4]"
+      },
+      "metric": "total_assets",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2024, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "1205.724534"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[36].metrics[5]"
+      },
+      "metric": "total_equity",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2024, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "0.106341"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[36].metrics[6]"
+      },
+      "metric": "long_term_debt",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2024, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "1192.459447"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[36].metrics[7]"
+      },
+      "metric": "other_current_liabilities",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2024, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "13.146493"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-balance",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[36].metrics[8]"
+      },
+      "metric": "corporate_income_tax_payable",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported standalone year-end carrying amount at 30 September 2024, liability amounts as positive magnitudes; exact EUR converted",
+      "unit": "EUR million",
+      "value": "0.012253"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2024-cashflow",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[37].metrics[0]"
+      },
+      "metric": "net_cash_from_operating_activities",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2023-10-01/2024-09-30",
+      "basis": "Reported annual net operating cash movement, exact EUR converted",
+      "unit": "EUR million",
+      "value": "0.014855"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-balance-reval",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[38].metrics[0]"
+      },
+      "metric": "noncurrent_intragroup_receivables",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "FY24 original reported prior-year comparative carrying amount at 30 September 2023; exact EUR converted",
+      "unit": "EUR million",
+      "value": "1190.267146"
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R99-EZY-FIN-2023-balance-reval",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[38].metrics[1]"
+      },
+      "metric": "vat_receivable",
+      "scope": "easyJet FinCo B.V. (Dutch registration 80014224), standalone finance-entity accounts, not consolidated Group",
+      "period": "2022-10-01/2023-09-30",
+      "basis": "FY24 original reported prior-year comparative carrying amount at 30 September 2023; exact EUR converted",
+      "unit": "EUR million",
+      "value": "0.003749"
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R99-UKA-G-FY23-CDRL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "cases_opened",
+      "scope": "CAA scheme subtotal: CDRL (AviationADR)",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "CAA reported total cases opened, excluding the separately stated opened-and-rejected column",
+      "unit": "cases",
+      "value": "35147"
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R99-UKA-G-FY23-CDRL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[0].metrics[1]"
+      },
+      "metric": "cases_closed",
+      "scope": "CAA scheme subtotal: CDRL (AviationADR)",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "CAA reported total cases closed, including adjudicated and rejected/discontinued case closures",
+      "unit": "cases",
+      "value": "19363"
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R99-UKA-G-FY23-CEDR",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[1].metrics[0]"
+      },
+      "metric": "cases_opened",
+      "scope": "CAA scheme subtotal: CEDR",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "CAA reported total cases opened, excluding the separately stated opened-and-rejected column",
+      "unit": "cases",
+      "value": "6930"
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R99-UKA-G-FY23-CEDR",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[1].metrics[1]"
+      },
+      "metric": "cases_closed",
+      "scope": "CAA scheme subtotal: CEDR",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "CAA reported total cases closed, including adjudicated and rejected/discontinued case closures",
+      "unit": "cases",
+      "value": "6850"
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R99-UKA-G-FY23-PACT",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[2].metrics[0]"
+      },
+      "metric": "cases_opened",
+      "scope": "CAA scheme subtotal: CAA Passenger Advice and Complaints Team (PACT)",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "CAA reported total cases opened, excluding the separately stated opened-and-rejected column",
+      "unit": "cases",
+      "value": "3534"
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R99-UKA-G-FY23-PACT",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[2].metrics[1]"
+      },
+      "metric": "cases_closed",
+      "scope": "CAA scheme subtotal: CAA Passenger Advice and Complaints Team (PACT)",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "CAA reported total cases closed, including adjudicated and rejected/discontinued case closures",
+      "unit": "cases",
+      "value": "3028"
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R99-UKA-G-FY25-CEDR-SERVICE",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-99-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[3].metrics[0]"
+      },
+      "metric": "complaints_received",
+      "scope": "CEDR aviation ADR scheme own-service complaints (not underlying complaints against airlines/airports)",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Reviewer Table 12 reported number of service complaints about the ADR scheme",
+      "unit": "count",
+      "value": "24"
+    }
+  ],
+  "current_scope_limitations": {
+    "EZJ": "Maintain consolidated carrier, package holiday legal entity, Dutch finance vehicle and earlier airline legal scope separately. Resolve latest FY25/FY26 and applicable interim standalone originals, currency/basis and eliminations; reconcile exact borrower, hedge, contract-state, named dependencies, accountabilities and current operations. Independent review and canonical/Source/model/served stages remain open.",
+    "BA": "Maintain British Airways Plc, BA Cityflyer, BA Holidays and IAG group evidence separately; resolve latest interim/three comparable years within one accounting perimeter, direct suppliers/contract state and BA-specific outcomes vs group due diligence; statutory workforce denominator/accountability and operational scope. Independent review required.",
+    "UKA": "Map UK aviation operating roles, airport/air navigation/MRO/support, economic geography and coverage vs H51/H52 and related C/K/N; separate passenger dispute-resolution providers/CAA/PACT and regulatory flows from output; resolve comparator differences, role scopes, actual legal transition and current metrics, no GVA weights. Independent review."
+  },
+  "gap_note": "Seek latest applicable interim plus 3 comparable annual periods; current disclosed comparators/standalone scope distinct; inaccessible evidence is not N/A. Existing 84-axis proposed calibration not a final completeness denominator."
+}

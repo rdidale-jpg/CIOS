@@ -1,0 +1,716 @@
+{
+  "date": "2026-12-28",
+  "run_index": 13,
+  "main": "00fc830375dddd464a96946c6c344573afe9323d",
+  "expected_parent": "d4746d1d09a5a1962182a0efb722261c46e06e1b",
+  "retained_scope_reuse": {
+    "wave04_prior_observations": 66,
+    "wave04_prior_capture_rows": 73,
+    "wave04_prior_adapter_trace_rows": 22,
+    "p61_prior_exact_candidate_pairs": 9,
+    "trace_rows": 242,
+    "unique_exact_pairs": 124,
+    "current_exact_pairs": 32,
+    "superseded_exact_pairs": 0,
+    "noncurrent_or_unlisted_pairs": 92,
+    "claim_relationship_pointers": 200,
+    "all_bundled_lifecycle_rows_checked": 304,
+    "bundled_states": {
+      "current": 301,
+      "superseded": 3
+    },
+    "p70_total_reviewed": 346,
+    "p70_wave04_dispositions": 66,
+    "p70_cross_sector_relevant_dispositions": 19,
+    "p70_profile_rows_inspected": 110,
+    "p70_wave04_profile_rows": 21
+  },
+  "prior_inventory_reference": {
+    "file": "2026-12-28-run-12-energy-depth-retained-inventory.json",
+    "sha": "43573160b448c2c640573b325d98be7fc330ca32",
+    "ref": "d4746d1d09a5a1962182a0efb722261c46e06e1b",
+    "unchanged_arrays_exact_equality": [
+      "source_trace_rows",
+      "unique_exact_pairs",
+      "claim_relationship_pointers",
+      "adapter_literal_inventory",
+      "p70_context_dispositions",
+      "wave4_profile_role_inventory",
+      "wave4_gap_records"
+    ],
+    "decision": "Recomputed complete material scope against verified current main and exact current branch artifacts. All seven arrays equal previous scope; link rather than duplicate 411KB rows. Reuse context not new evidence count."
+  },
+  "target_prior_observation_groups": [
+    {
+      "id": "EN04-SSE01",
+      "source_id": "sse",
+      "entities": [
+        "SSE"
+      ],
+      "period": "6m to 30 Sep 2026; group and segment, comparatives restated where indicated",
+      "locator": "PDF p2, financial highlights; p5",
+      "provenance_status": "new or revalidated primary candidate; not admitted",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-SSE02",
+      "source_id": "sse",
+      "entities": [
+        "SSE"
+      ],
+      "period": "6m to 30 Sep 2026; group and segment, comparatives restated where indicated",
+      "locator": "PDF p5–6, Key Financial Metrics",
+      "provenance_status": "new or revalidated primary candidate; not admitted",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-SSE03",
+      "source_id": "sse",
+      "entities": [
+        "SSE"
+      ],
+      "period": "6m to 30 Sep 2026; group and segment, comparatives restated where indicated",
+      "locator": "PDF p7, adjusted investment and capex table",
+      "provenance_status": "new or revalidated primary candidate; not admitted",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-SSE04",
+      "source_id": "sse",
+      "entities": [
+        "SSE"
+      ],
+      "period": "6m to 30 Sep 2026; group and segment, comparatives restated where indicated",
+      "locator": "PDF p4, operational KPIs",
+      "provenance_status": "new or revalidated primary candidate; not admitted",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-SSE05",
+      "source_id": "sse",
+      "entities": [
+        "SSE"
+      ],
+      "period": "6m to 30 Sep 2026; group and segment, comparatives restated where indicated",
+      "locator": "PDF p2–3, p8 strategic plan",
+      "provenance_status": "new or revalidated primary candidate; not admitted",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-SSE06",
+      "source_id": "ssefd",
+      "entities": [
+        "SSE"
+      ],
+      "period": "2026–31 SHET regulated licensee",
+      "locator": "PDF p6, table 1",
+      "provenance_status": "new or revalidated primary candidate; not admitted",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-OCT01",
+      "source_id": "oct",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "period": "year to 30 Apr 2025, group and explicitly scoped UK / international measures",
+      "locator": "PDF p4 and p8, CFO review",
+      "provenance_status": "new or revalidated primary candidate; not admitted",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-OCT02",
+      "source_id": "oct",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "period": "year to 30 Apr 2025, group and explicitly scoped UK / international measures",
+      "locator": "PDF p6, strategy and UK retail, footnote 4",
+      "provenance_status": "new or revalidated primary candidate; not admitted",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-OCT03",
+      "source_id": "oct",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "period": "year to 30 Apr 2025, group and explicitly scoped UK / international measures",
+      "locator": "PDF p7–8, low-carbon services and OE Gen",
+      "provenance_status": "new or revalidated primary candidate; not admitted",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-OCT04",
+      "source_id": "oct",
+      "entities": [
+        "Octopus Energy Group",
+        "Kraken"
+      ],
+      "period": "year to 30 Apr 2025, group and explicitly scoped UK / international measures",
+      "locator": "PDF p6–7, Kraken; footnotes 5–6; p3",
+      "provenance_status": "new or revalidated primary candidate; not admitted",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-OCT05",
+      "source_id": "krakendeal",
+      "entities": [
+        "Octopus Energy Group",
+        "Kraken"
+      ],
+      "period": "dated investment round/de-merger announcement, expected split",
+      "locator": "29 Dec 2025 announcement, funding and ownership paragraphs",
+      "provenance_status": "new or revalidated primary candidate; not admitted",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    }
+  ],
+  "target_retained_adapter_claims": [
+    {
+      "id": "p59-sse",
+      "publisher": "SSE plc",
+      "url": "https://www.sse.com/investors/annual-report-2026/",
+      "title": "SSE Annual Report 2026 performance highlights",
+      "document_date": null,
+      "reporting_period": "2025/26 reporting, five-year plan to 2030",
+      "sha256": "56372adee865c644c7e13e19155035138bd571ec44267895ff9ba8f5ee0331df",
+      "retrieved_at": "2026-12-26T19:17:27.842904+00:00",
+      "source_status": "not in bundled register; conditional or context only",
+      "repo_path": "cios/applications/flora/mundara_p59_evidence.py",
+      "claim_records": [
+        {
+          "claim_id": "p59-sse-investment",
+          "topic": "finance",
+          "title": "Record capital deployment and a separate forward plan",
+          "observation": "SSE reported £3.586bn adjusted investment and capex in FY26. Its £33bn five-year investment plan to 2030 primarily focuses on electricity networks; the plan is not realised spending.",
+          "scope": "SSE group · adjusted investment and capex, forward plan",
+          "locator": "Performance highlights",
+          "metrics": [
+            [
+              "Adjusted investment and capex",
+              3.586,
+              "GBP billion"
+            ]
+          ]
+        },
+        {
+          "claim_id": "p59-sse-profit",
+          "topic": "finance",
+          "title": "Reported and adjusted operating profit differ",
+          "observation": "Group reported operating profit was £1,889m; adjusted operating profit was £2,237m. The two bases must not be mixed with each other or regulator allowances.",
+          "scope": "SSE group · FY26 profit bases",
+          "locator": "Performance highlights",
+          "metrics": [
+            [
+              "Reported operating profit",
+              1889,
+              "GBP million"
+            ],
+            [
+              "Adjusted operating profit",
+              2237,
+              "GBP million"
+            ]
+          ]
+        }
+      ],
+      "limitation": "Original public publisher bytes retrieved on 26 December 2026; isolated facts and original analytical paraphrases only. No canonical binding."
+    },
+    {
+      "id": "p59-octopus-energy",
+      "publisher": "Octopus Energy Group",
+      "url": "https://octopus.energy/press/octopus-energy-group-to-spin-off-kraken/",
+      "title": "Kraken spin-off announcement",
+      "document_date": "2025-09-18",
+      "reporting_period": "September 2025 announcement",
+      "sha256": "79d8b02737d413b7f0e60af77d89ed75926ae8f4f3ef4f4e5922f2dc51c92cfc",
+      "retrieved_at": "2026-12-26T19:17:33.573206+00:00",
+      "source_status": "not in bundled register; conditional or context only",
+      "repo_path": "cios/applications/flora/mundara_p59_evidence.py",
+      "claim_records": [
+        {
+          "claim_id": "p59-octopus-energy-platform",
+          "topic": "strategy",
+          "title": "Utility retail and platform licensing are distinct",
+          "observation": "Octopus Energy Group announced a spin-off of Kraken. At announcement Kraken was contracted for more than 70m household and business accounts globally; contracted accounts are neither active accounts nor Octopus UK energy customers. The announcement is not proof of completed separation.",
+          "scope": "Octopus Energy Group / Kraken · global contracted platform accounts",
+          "locator": "Opening announcement",
+          "metrics": []
+        }
+      ],
+      "limitation": "Original public publisher bytes retrieved on 26 December 2026; isolated facts and original analytical paraphrases only. No canonical binding."
+    }
+  ],
+  "P70_target_dispositions": [
+    {
+      "wave": 4,
+      "candidate_id": "EN04-OCT01",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "oct",
+      "locator": "PDF p4 and p8, CFO review",
+      "source_trace": {
+        "manifest_status": "new or revalidated primary candidate; not admitted",
+        "original_url": "https://octopusenergy.group/static/documents/OEGL_Financial_statements_Annual_Report_FY25.pdf",
+        "original_sha256": "54e7ec98cd61dbecf927a7e4dacc6474c3649194f37352d26cdf271477f303af",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new original factual observation",
+      "author_source_disposition": "new or revalidated primary candidate; not admitted",
+      "mapped_route_references": [
+        "/mundara/uk/energy/octopus-energy"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-OCT02",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "oct",
+      "locator": "PDF p6, strategy and UK retail, footnote 4",
+      "source_trace": {
+        "manifest_status": "new or revalidated primary candidate; not admitted",
+        "original_url": "https://octopusenergy.group/static/documents/OEGL_Financial_statements_Annual_Report_FY25.pdf",
+        "original_sha256": "54e7ec98cd61dbecf927a7e4dacc6474c3649194f37352d26cdf271477f303af",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new original factual observation",
+      "author_source_disposition": "new or revalidated primary candidate; not admitted",
+      "mapped_route_references": [
+        "/mundara/uk/energy/octopus-energy"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-OCT03",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "oct",
+      "locator": "PDF p7–8, low-carbon services and OE Gen",
+      "source_trace": {
+        "manifest_status": "new or revalidated primary candidate; not admitted",
+        "original_url": "https://octopusenergy.group/static/documents/OEGL_Financial_statements_Annual_Report_FY25.pdf",
+        "original_sha256": "54e7ec98cd61dbecf927a7e4dacc6474c3649194f37352d26cdf271477f303af",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new original factual observation",
+      "author_source_disposition": "new or revalidated primary candidate; not admitted",
+      "mapped_route_references": [
+        "/mundara/uk/energy/octopus-energy"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-OCT04",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "oct",
+      "locator": "PDF p6–7, Kraken; footnotes 5–6; p3",
+      "source_trace": {
+        "manifest_status": "new or revalidated primary candidate; not admitted",
+        "original_url": "https://octopusenergy.group/static/documents/OEGL_Financial_statements_Annual_Report_FY25.pdf",
+        "original_sha256": "54e7ec98cd61dbecf927a7e4dacc6474c3649194f37352d26cdf271477f303af",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new original factual observation",
+      "author_source_disposition": "new or revalidated primary candidate; not admitted",
+      "mapped_route_references": [
+        "/mundara/uk/energy/octopus-energy"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-OCT05",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "krakendeal",
+      "locator": "29 Dec 2025 announcement, funding and ownership paragraphs",
+      "source_trace": {
+        "manifest_status": "new or revalidated primary candidate; not admitted",
+        "original_url": "https://www.kraken.tech/press-releases/octopus-energy-group-to-spin-out-kraken-at-valuation-of-usd8-65bn",
+        "original_sha256": "2558d98d8366f6f98fe594a2e233b4524b8e71c337edef55401f39fa01ecd021",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new original factual observation",
+      "author_source_disposition": "new or revalidated primary candidate; not admitted",
+      "mapped_route_references": [
+        "/mundara/uk/energy/octopus-energy"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-SSE01",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "sse",
+      "locator": "PDF p2, financial highlights; p5",
+      "source_trace": {
+        "manifest_status": "new or revalidated primary candidate; not admitted",
+        "original_url": "https://www.sse.com/media/jufdibx4/hy26-27-interim-results-statement.pdf",
+        "original_sha256": "f27a54eb8a0001f03113b5968e19e4bf83e57e39d9387366dd9a164a9a93b7a2",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new original factual observation",
+      "author_source_disposition": "new or revalidated primary candidate; not admitted",
+      "mapped_route_references": [
+        "/mundara/uk/energy/sse"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-SSE02",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "sse",
+      "locator": "PDF p5–6, Key Financial Metrics",
+      "source_trace": {
+        "manifest_status": "new or revalidated primary candidate; not admitted",
+        "original_url": "https://www.sse.com/media/jufdibx4/hy26-27-interim-results-statement.pdf",
+        "original_sha256": "f27a54eb8a0001f03113b5968e19e4bf83e57e39d9387366dd9a164a9a93b7a2",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new original factual observation",
+      "author_source_disposition": "new or revalidated primary candidate; not admitted",
+      "mapped_route_references": [
+        "/mundara/uk/energy/sse"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-SSE03",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "sse",
+      "locator": "PDF p7, adjusted investment and capex table",
+      "source_trace": {
+        "manifest_status": "new or revalidated primary candidate; not admitted",
+        "original_url": "https://www.sse.com/media/jufdibx4/hy26-27-interim-results-statement.pdf",
+        "original_sha256": "f27a54eb8a0001f03113b5968e19e4bf83e57e39d9387366dd9a164a9a93b7a2",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new original factual observation",
+      "author_source_disposition": "new or revalidated primary candidate; not admitted",
+      "mapped_route_references": [
+        "/mundara/uk/energy/sse"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-SSE04",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "sse",
+      "locator": "PDF p4, operational KPIs",
+      "source_trace": {
+        "manifest_status": "new or revalidated primary candidate; not admitted",
+        "original_url": "https://www.sse.com/media/jufdibx4/hy26-27-interim-results-statement.pdf",
+        "original_sha256": "f27a54eb8a0001f03113b5968e19e4bf83e57e39d9387366dd9a164a9a93b7a2",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new original factual observation",
+      "author_source_disposition": "new or revalidated primary candidate; not admitted",
+      "mapped_route_references": [
+        "/mundara/uk/energy/sse"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-SSE05",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "sse",
+      "locator": "PDF p2–3, p8 strategic plan",
+      "source_trace": {
+        "manifest_status": "new or revalidated primary candidate; not admitted",
+        "original_url": "https://www.sse.com/media/jufdibx4/hy26-27-interim-results-statement.pdf",
+        "original_sha256": "f27a54eb8a0001f03113b5968e19e4bf83e57e39d9387366dd9a164a9a93b7a2",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new original factual observation",
+      "author_source_disposition": "new or revalidated primary candidate; not admitted",
+      "mapped_route_references": [
+        "/mundara/uk/energy/sse"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-SSE06",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "ssefd",
+      "locator": "PDF p6, table 1",
+      "source_trace": {
+        "manifest_status": "new or revalidated primary candidate; not admitted",
+        "original_url": "https://www.ofgem.gov.uk/sites/default/files/2025-12/RIIO-3-Final-Determinations-SHET.pdf",
+        "original_sha256": "e6dfc74818a607a93af9c1dee81f151d9c3ea04bf04ba77cabf02dec901c582f",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new original factual observation",
+      "author_source_disposition": "new or revalidated primary candidate; not admitted",
+      "mapped_route_references": [
+        "/mundara/uk/energy/sse"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    }
+  ],
+  "baseline_public_audit_rows": [
+    {
+      "industry": "Banking",
+      "profile": "Lloyds Banking Group",
+      "route": "/mundara/uk/banking/lloyds",
+      "role": "Native reference/provider",
+      "live_depth": "Detailed",
+      "live_evidence_topics": "Economics · Suppliers and relationships · Strategy and forces · Market and customers",
+      "native_calibration": "True",
+      "dedicated_p54_art": "False",
+      "landscape_status": "200",
+      "landscape_images": "/mundara/art/bank-cutaway | /mundara/art/lloyds",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "1",
+      "landscape_text_words": "843",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "3",
+      "inside_status": "200",
+      "inside_images": "/mundara/art/bank-cutaway",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "2",
+      "inside_text_words": "283",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "10",
+      "forces_status": "200",
+      "forces_images": "/mundara/art/banking-topics | /mundara/art/lloyds",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "271",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "6"
+    },
+    {
+      "industry": "Energy & Utilities",
+      "profile": "SSE",
+      "route": "/mundara/uk/energy/sse",
+      "role": "Energy production and networks",
+      "live_depth": "Focused",
+      "live_evidence_topics": "Economics",
+      "native_calibration": "False",
+      "dedicated_p54_art": "False",
+      "landscape_status": "200",
+      "landscape_images": "",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "0",
+      "landscape_text_words": "86",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "0",
+      "inside_status": "200",
+      "inside_images": "",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "0",
+      "inside_text_words": "76",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "0",
+      "forces_status": "200",
+      "forces_images": "",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "78",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "0"
+    },
+    {
+      "industry": "Energy & Utilities",
+      "profile": "Octopus Energy Group",
+      "route": "/mundara/uk/energy/octopus-energy",
+      "role": "Supply and customer energy services",
+      "live_depth": "Focused",
+      "live_evidence_topics": "Strategy and forces",
+      "native_calibration": "False",
+      "dedicated_p54_art": "False",
+      "landscape_status": "200",
+      "landscape_images": "",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "0",
+      "landscape_text_words": "91",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "0",
+      "inside_status": "200",
+      "inside_images": "",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "0",
+      "inside_text_words": "81",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "0",
+      "forces_status": "200",
+      "forces_images": "",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "83",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "0"
+    },
+    {
+      "industry": "Commercial Aviation",
+      "profile": "easyJet",
+      "route": "/mundara/uk/aviation/easyjet",
+      "role": "Native reference/provider",
+      "live_depth": "Detailed",
+      "live_evidence_topics": "Economics · Operations · Suppliers and relationships · Strategy and forces · Market and customers",
+      "native_calibration": "True",
+      "dedicated_p54_art": "False",
+      "landscape_status": "200",
+      "landscape_images": "/mundara/art/airport-cutaway | /mundara/art/easyjet",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "1",
+      "landscape_text_words": "1081",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "1",
+      "inside_status": "200",
+      "inside_images": "/mundara/art/airport-cutaway",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "2",
+      "inside_text_words": "271",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "8",
+      "forces_status": "200",
+      "forces_images": "/mundara/art/aviation-topics | /mundara/art/easyjet",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "262",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "6"
+    }
+  ],
+  "current_authority": {
+    "pr808": "merged; main authoritative",
+    "pr816": "merged audit and gap-planning context; #816 now merged into main; audit only, SSE Focused Economics, Octopus Focused Strategy and forces",
+    "pr817": "PR remains draft; separately main P7.3 documentation and role projections now present, exact main read; no new Source approval or proof of rendering",
+    "authoritative_standard": "v1.0 Production Contract accepted #713; v2 proposed explicitly not authority, 31 families, 20 models, schedules, authority / source gates, benchmark reference journeys, doctrine all read at verified main",
+    "P70": "66 Wave04 adjudications within 346; document identity never claim equivalence, no live admission",
+    "P71": "8 actual reference journeys checked from current trace; not evidence for Energy rendering"
+  },
+  "run12_shared_equinox_pointer": "D12-NG-21; capacity and broader NGED heat pump adoption retained; no duplicate project/customer count; trial-level increments separate.",
+  "p74_implementation_context": "Main includes P7.2 audit + P7.3 reconciled routes and P7.4 implementation/design; no Dot ingestion. Existing route plans unchanged for target SSE/Octopus; P7.5 DOT-enrichment says explicit review and freeze, not new admission. No integration task operated.",
+  "source_boundary": "No effective Source/live permission access. 32 bundled current exact pairs are lifecycle reference only; target p59 anchors unlisted/conditional, actual prior evidence visible as audit topic, not a new permission. All 304 states checked. Existing eligible use is source-owner dependent. Zero admissions or claims certified. No ONS held workbook accessed."
+}

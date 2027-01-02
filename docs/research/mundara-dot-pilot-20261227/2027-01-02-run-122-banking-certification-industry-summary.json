@@ -1,0 +1,128 @@
+{
+  "run_index": 122,
+  "wave": 7,
+  "scheduled_slot_local": "2027-01-02T06:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research candidate only; independent source, original verification, binding, model, served and certification gates open. No live mutation.",
+  "factual_groups": 12,
+  "new_candidate_groups": 8,
+  "revalidation_candidate_groups": 4,
+  "metric_positions": 12,
+  "measure_positions": 12,
+  "context_items": 16,
+  "source_pairs": 6,
+  "held_gaps": 4,
+  "other_route_facts": 5,
+  "industry_profiles_strengthened_partial_candidate": 1,
+  "enterprise_profiles_strengthened": 0,
+  "eligible_retained_reused": 0,
+  "retained_candidate_groups_cross_referenced": 14,
+  "prior_vintage_comparator_positions": 10,
+  "total_and_repeat_levy_surcharge_context_positions": 18,
+  "subject": "UK Banking",
+  "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+  "identity_scope": {
+    "exact_native_subject": "UK Banking",
+    "existing_route": "/mundara/uk/banking",
+    "existing_asset": "BK-IND-002",
+    "prior_native_exact": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-113-banking-native-identity-calibration-observations.json",
+      "blob": "6cfe7dadf06cb98b01f52851984a27689d6060a9",
+      "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+      "json_pointer": "$.records"
+    },
+    "legacy_wider_subject": {
+      "name": "UK Banking and wider Financial Services",
+      "historical_receipts_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+        "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+        "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+        "json_pointer": "$.records"
+      },
+      "qualification": "Historical legacy subject and exact groups retained unchanged; no current new identity or relabelled records."
+    },
+    "candidate_scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+    "principal_classification_limitation": "HMRC population potentially within surcharge eligibility; not a SIC-only, core bank-only, or exact firm identity census. Mixed group activities retained with scope caveat."
+  },
+  "counts": {
+    "factual_groups": 12,
+    "new_candidate_groups": 8,
+    "revalidation_candidate_groups": 4,
+    "metric_positions": 12,
+    "measure_positions": 12,
+    "context_items": 16,
+    "source_pairs": 6,
+    "held_gaps": 4,
+    "other_route_facts": 5,
+    "industry_profiles_strengthened_partial_candidate": 1,
+    "enterprise_profiles_strengthened": 0,
+    "eligible_retained_reused": 0,
+    "retained_candidate_groups_cross_referenced": 14,
+    "prior_vintage_comparator_positions": 10,
+    "total_and_repeat_levy_surcharge_context_positions": 18
+  },
+  "context_kinds": {
+    "fact_requiring_other_route": 5,
+    "context": 3,
+    "analysis": 1,
+    "exception": 4,
+    "industry_aggregation": 1,
+    "presentation": 1,
+    "recommendation": 1
+  },
+  "independent_stages": {
+    "original_verification": "Six official exact revision pairs double-captured; original ODS selected values checked from displayed decimal with literal rounding and actual receipt basis. Prior 2025-vintage published revisions confirmed. Independent claim scope/source review open.",
+    "source_admission": "Open; independent exact revision and allowed operation/purpose/audience, rights, lifecycle and withdrawal acceptance.",
+    "canonical_binding": "Open; verify existing subject, precise reporting object/role/scope, canonical novelty and correction/contradiction adjudication.",
+    "model_acceptance": "Open; independent scope reconciliation, temporal vintages, accepted analysis and counterevidence.",
+    "served_coverage": "Unchanged/unverified; independent native evidence, access, withdrawal and experience QA required.",
+    "certification_review": "Trusted accepted current independent assessment not available; no certification denominator, trust mark or award."
+  },
+  "source_screens": {
+    "exact_matches": {
+      "ods26": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "ods25": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "landing": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "landing25": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "guide": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "bulletin": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      }
+    },
+    "positions": {
+      "pairs": 983,
+      "cross": 33857,
+      "holds": 37279
+    },
+    "historical_typed_axes": 4628,
+    "comparator_distinct_semantic_matches": 3
+  },
+  "source_pairs_double_capture_verified": 6,
+  "no_authority": "No Source grant, canonical novelty, merged/deployed, production or schedule mutation. No eligible retained claim reuse; prior exact evidence used only for research comparison."
+}

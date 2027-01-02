@@ -1,0 +1,895 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R100-HMRC-SDIL",
+  "group_links": [
+    {
+      "group_id": "R100-H-F001",
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R100-H-F002",
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R100-H-F003",
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R100-H-F004",
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R100-H-F005",
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R100-H-F006",
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R100-H-F007",
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R100-H-F008",
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R100-H-F009",
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R100-H-F010",
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R100-H-F011",
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R100-H-F012",
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R100-H-F013",
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R100-H-F014",
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R100-H-C001",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F01",
+        "R76-HMRC-F02",
+        "R76-HMRC-F03",
+        "R76-HMRC-F04",
+        "R76-HMRC-F10",
+        "R76-HMRC-F24",
+        "R76-HMRC-M01",
+        "R76-HMRC-M08",
+        "R76-HMRC-P01",
+        "R76-HMRC-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S02",
+          "location": "Background; When the levy is due"
+        },
+        {
+          "source_id": "R100-H-S06",
+          "location": "Registration; Small producers; Connected persons"
+        }
+      ],
+      "text": "HMRC’s statutory UK levy administration covers liable packaged/imported sugary drinks. Distinguish brand owner/producer, packager for another, importer, registered warehouse, and small producer (rolling worldwide 1 million litre threshold involving connected persons); small producer may elect registration for its packager. Role-only populations; no enterprise customers or contracted provider names. No new legal entity or claim of exhaustive population."
+    },
+    {
+      "id": "R100-H-C002",
+      "kind": "context",
+      "group_ids": [
+        "R100-H-F001",
+        "R100-H-F002",
+        "R100-H-F003",
+        "R100-H-F006"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S01",
+          "location": "Headline statistics; About this release"
+        },
+        {
+          "source_id": "R100-H-S12",
+          "location": "Receipts_Annually AP23:AP26; Cover_Sheet cash source and data"
+        }
+      ],
+      "text": "Cash receipts series in latest annual table: FY ending 2023/24/25/26 GBP355m/338m/327m/354m. The older Jan 2026 issue reports first three identically; FY24/25 are represented once only in atomic rows. No change to historical artifacts. Cash is not accrual Trust Statement or departmental income. FY25 was provisional in Jan 2026; Dec general cash table has aligned earlier figures; preserve editions."
+    },
+    {
+      "id": "R100-H-C003",
+      "kind": "analysis",
+      "group_ids": [
+        "R100-H-F007",
+        "R100-H-F008",
+        "R100-H-F009",
+        "R100-H-F010",
+        "R100-H-F011",
+        "R100-H-F012",
+        "R100-H-F013",
+        "R100-H-F014"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S12",
+          "location": "Receipts_Monthly AP103:AP110 and AP115:AP122; cover provisional data"
+        }
+      ],
+      "text": "April–November 2026 monthly cash GBP million 86/1/0/97/0/0/101/1, compared with same months 2025: 80/1/0/86/0/0/93/0; sums of rounded published cells 286 and 260, difference 26. This is calculated context, not separately reported atomic YTD. Provisional current months subject annual alignment; zeros reported at GBP million rounding, not absence of taxable activity. Avoid attributing delta to consumption or enforcement."
+    },
+    {
+      "id": "R100-H-C004",
+      "kind": "context",
+      "group_ids": [
+        "R100-H-F002",
+        "R100-H-F003",
+        "R100-H-F004",
+        "R100-H-F005"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F21",
+        "R76-HMRC-M02",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S01",
+          "location": "Tables 1–3 and explanatory text"
+        }
+      ],
+      "text": "Quarterly accrual declarations distinguish packaged/imported, high/lower rate, gross liability, net after credits, and export credit (lost or destroyed also eligible). Q2 FY25/26 higher-rate shares approx 96.7%/95.5% of net as published; import share of gross 10.6% both. FY24/25 gross GBP372m each versus net GBP331m/323m and export credits GBP41m/44m. Export credits do not necessarily reconcile all reduction; preserve rounding and other-credit distinctions, not inferred undisclosed values."
+    },
+    {
+      "id": "R100-H-C005",
+      "kind": "exception",
+      "group_ids": [
+        "R100-H-F002",
+        "R100-H-F003",
+        "R100-H-F004",
+        "R100-H-F005"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S01",
+          "location": "Table 1 suppression note and Table 3 treatment"
+        },
+        {
+          "source_id": "R100-H-S03",
+          "location": "Documents: accompanying statistics tables 2026"
+        }
+      ],
+      "text": "HOLD: Q3/Q4 FY2024-25 net liability cells suppressed in published commentary for disclosure. Do not derive them by subtracting or using external file-linked ODS caches. The accompanying workbook is held based on external-workbook named sheets; request clean official published extract if policy permits."
+    },
+    {
+      "id": "R100-H-C006",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S05",
+          "location": "When to register; What you’ll need; How to register"
+        },
+        {
+          "source_id": "R100-H-S06",
+          "location": "Small producers; Connected persons"
+        },
+        {
+          "source_id": "R100-H-S13",
+          "location": "When levy is due; Who pays"
+        }
+      ],
+      "text": "Registration needs business UTR/postcode, packaging/warehouse locations and liable volume forecasts/previous volumes by band; 30-day rules depend on the activity and trigger, earliest applicable date. Digital sign-in role, no live access performed. Domestic liable release from packing or registered warehouse, or availability to sale/free allocation, creates reporting event. Packager is liable for domestic packaged drinks; importing path considered separately."
+    },
+    {
+      "id": "R100-H-C007",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F14",
+        "R76-HMRC-F16",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S04",
+          "location": "Return timing; What to include; Records you need to keep"
+        },
+        {
+          "source_id": "R100-H-S08",
+          "location": "Submit your return; rate-change note"
+        }
+      ],
+      "text": "Returns must use the registered online service each fixed calendar quarter, within 30 days of period end, including nil returns except small-producer-only registration. Return quantities distinguish liability bands, packager/importer, small-producer status and eligible export/loss/destruction credits; diluted drinks reported on ready-to-drink basis. Records include liability calculations, amendments, shipment/warehouse details and delivery/removal timings; published retention six years from end of relevant quarter."
+    },
+    {
+      "id": "R100-H-C008",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F14",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-F30",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S04",
+          "location": "Claiming credits following 1 April 2025 and 1 April 2026 rate changes; Correct an error"
+        },
+        {
+          "source_id": "R100-H-S08",
+          "location": "Rate-change note"
+        }
+      ],
+      "text": "Documented dependency and exception: updated online service applies new levy rate to all post-change return credits and cannot process credit claims on former-rate payments directly. Former-rate claims go to HMRC via specified email with period, basis and band data within two years of chargeable event; HMRC checks then adjusts online net amount. In-year credits handled online; online correction route ordinarily available. Not observed completion time, control efficacy or privacy assurance."
+    },
+    {
+      "id": "R100-H-C009",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F14",
+        "R76-HMRC-F15",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F22",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S02",
+          "location": "Publication methodology: Data sources"
+        }
+      ],
+      "text": "HMRC says SDIL receipts use Enterprise Tax Management Platform (ETMP) accounting data; liabilities derive from trader returns held in data warehouses for operational, management and analytics use. Named system dependency is credible, not proof of architecture, system owner, hosting or supplier. Returns do not collect regional liability data; no regional tax allocation from this release."
+    },
+    {
+      "id": "R100-H-C010",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F20",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-F30",
+        "R76-HMRC-M06",
+        "R76-HMRC-M10",
+        "R76-HMRC-M13",
+        "R76-HMRC-M14",
+        "R76-HMRC-M19",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S13",
+          "location": "How much you’ll pay: rate table"
+        },
+        {
+          "source_id": "R100-H-S04",
+          "location": "Claiming credits following rate changes"
+        }
+      ],
+      "text": "Current published bands from April 2026 GBP2.08/2.78 per 10 litres for lower/higher rate, versus GBP1.94/2.59 from April 2025 and GBP0.18/0.24 per litre from Apr 2018. Thresholds lower 5 to under 8 grams per 100ml, higher 8+. Tax rate units are not supported monetary-million facts and remain context. Actual tax revenue comparison spans rate changes; no volume elasticity claim."
+    },
+    {
+      "id": "R100-H-C011",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F20",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-F30",
+        "R76-HMRC-M06",
+        "R76-HMRC-M13",
+        "R76-HMRC-M14",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S07",
+          "location": "General description; Detailed proposal; Policy objective"
+        }
+      ],
+      "text": "HMRC Oct 2026 policy paper describes proposed Finance Bill 2026-27 changes: remove registration for producers not liable as packager/importer from 1 Apr 2027; lower threshold from 5g to 4.5g/100ml and remove specified added-sugar milk/milk-substitute exemptions from 1 Jan 2028. Different deduction treatment for lactose-derived sugars in milk. These are dated proposed changes, not confirmed enactment, achieved outcomes or commercial intent."
+    },
+    {
+      "id": "R100-H-C012",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F09",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-F30",
+        "R76-HMRC-M05",
+        "R76-HMRC-M06",
+        "R76-HMRC-M13",
+        "R76-HMRC-M14",
+        "R76-HMRC-M19",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S07",
+          "location": "Summary of impacts: Exchequer, administrative and operational impact; monitoring"
+        }
+      ],
+      "text": "Policy assessment gives forecast exchequer increments GBP0m/10m/40m/40m/40m/45m for fiscal years ending 2027–2032. HMRC anticipates IT changes assessed below GBP0.1m, predicts only additional 4% soft-drink sales paying after reformulation and around 100 producers/importers not currently registered; these are assessment/forecast, not achieved or audited values, not atomic actuals. DHSC and receipt information cited for monitoring; functional dependency role, not a contract or named accountable leader."
+    },
+    {
+      "id": "R100-H-C013",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F01",
+        "R76-HMRC-F04",
+        "R76-HMRC-F24",
+        "R76-HMRC-F30",
+        "R76-HMRC-M06",
+        "R76-HMRC-M13",
+        "R76-HMRC-P01",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S02",
+          "location": "Soft Drinks Industry Levy rates"
+        },
+        {
+          "source_id": "R100-H-S13",
+          "location": "How much you’ll pay"
+        },
+        {
+          "source_id": "R100-H-S07",
+          "location": "Current law; Proposed revisions"
+        }
+      ],
+      "text": "HOLD: Jan 2026 background rate section phrases lower threshold as greater than 5g whereas March 2026 guidance explicitly includes 5g; policy paper uses 5g threshold. Reconcile precise statutory wording with current legal owner; no rule inference, and 2028 proposal not live. Review pending legislative state separately."
+    },
+    {
+      "id": "R100-H-C014",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R100-H-F001",
+        "R100-H-F002",
+        "R100-H-F003",
+        "R100-H-F006"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F02",
+        "R76-HMRC-F03",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F08",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M05",
+        "R76-HMRC-M08",
+        "R76-HMRC-M09",
+        "R76-HMRC-P01",
+        "R76-HMRC-P02"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S01",
+          "location": "Headline statistics; About this release"
+        },
+        {
+          "source_id": "R100-H-S02",
+          "location": "Background; Publication methodology"
+        },
+        {
+          "source_id": "R100-H-S12",
+          "location": "Cover_Sheet; Annual cash column AP"
+        }
+      ],
+      "text": "P6.1 classification context: public tax administration is central-government role; packaged beverage production/contract packaging/import/distribution and warehouse are separate real-economy activities. Administered UK levy cash, declarations, credits and exchequer forecasts are fiscal flows, not HMRC departmental output or UK GVA. No regional liability collected; no invented SIC allocations or direct GVA contributions. Distinct actors can overlap; no additive census."
+    },
+    {
+      "id": "R100-H-C015",
+      "kind": "hypothesis",
+      "group_ids": [
+        "R100-H-F004",
+        "R100-H-F005",
+        "R100-H-F007",
+        "R100-H-F008",
+        "R100-H-F009",
+        "R100-H-F010",
+        "R100-H-F011",
+        "R100-H-F012",
+        "R100-H-F013",
+        "R100-H-F014"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-M06",
+        "R76-HMRC-M10",
+        "R76-HMRC-M13",
+        "R76-HMRC-M14",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S04",
+          "location": "Credit workaround"
+        },
+        {
+          "source_id": "R100-H-S07",
+          "location": "Proposed revisions; Monitoring"
+        },
+        {
+          "source_id": "R100-H-S12",
+          "location": "Monthly cash column AP"
+        }
+      ],
+      "text": "Hypothesis only: rate uplift and planned scope change could alter return populations, credit/correction workload and cash pattern; documented old-rate workaround may create additional manual casework. Test using comparable band-level volumes, same-rate cohorts, registered population, credit backlog and service completion, plus counterevidence. Do not infer actual burden, product response, tax gap or causal PESTLE forces from receipts."
+    },
+    {
+      "id": "R100-H-C016",
+      "kind": "presentation",
+      "group_ids": [
+        "R100-H-F001",
+        "R100-H-F002",
+        "R100-H-F003",
+        "R100-H-F006",
+        "R100-H-F007",
+        "R100-H-F008",
+        "R100-H-F009",
+        "R100-H-F010",
+        "R100-H-F011",
+        "R100-H-F012",
+        "R100-H-F013",
+        "R100-H-F014"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S01",
+          "location": "Headline statistics"
+        },
+        {
+          "source_id": "R100-H-S12",
+          "location": "Receipts_Annually AP23:AP26; Receipts_Monthly AP103:AP110 and AP115:AP122"
+        }
+      ],
+      "text": "Proposed Landscape/evidence: separately plot four fiscal annual cash points and two April–November monthly cohort lines, annotate rate changes and receipt lag/provisional status; independently derived YTD sum shown as calculation not published aggregate, no year-on-year causal label. Use separate Inside gross/net/credit comparison bars for quarter dates and visible rounding/suppression. Drill to exact source group and cell or commentary locator, not raw document export."
+    },
+    {
+      "id": "R100-H-C017",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F14",
+        "R76-HMRC-F16",
+        "R76-HMRC-F20",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S02",
+          "location": "Data sources; When levy due"
+        },
+        {
+          "source_id": "R100-H-S04",
+          "location": "Online return; former-rate credits"
+        },
+        {
+          "source_id": "R100-H-S05",
+          "location": "Registration information"
+        },
+        {
+          "source_id": "R100-H-S07",
+          "location": "Proposals and Monitoring"
+        }
+      ],
+      "text": "Proposed Inside service-flow graphic: brand/producer → liable packaging or import → release from site/warehouse or sale allocation → registration and quarterly digital return → ETMP cash receipt and separate trader-return warehouse; optional credit/correction branch with former-rate email and caseworker checking. Unweighted role-only arrows, no architecture claim. Forces: dated April 2026 tariff update and Oct 2026 proposed policy only, separate facts and mechanisms; show monitoring role DHSC without relationship completeness or commercial scoring."
+    },
+    {
+      "id": "R100-H-C018",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F08",
+        "R76-HMRC-F13",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F25",
+        "R76-HMRC-F26",
+        "R76-HMRC-F27",
+        "R76-HMRC-F28",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M07",
+        "R76-HMRC-M08",
+        "R76-HMRC-M09",
+        "R76-HMRC-M12",
+        "R76-HMRC-M13",
+        "R76-HMRC-M17",
+        "R76-HMRC-M18",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05",
+        "R76-HMRC-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S04",
+          "location": "Return and record duties"
+        },
+        {
+          "source_id": "R100-H-S02",
+          "location": "Publication methodology; publication calendar"
+        },
+        {
+          "source_id": "R100-H-S07",
+          "location": "Operational impact; monitoring"
+        }
+      ],
+      "text": "HOLD: latest same-scope detailed liabilities edition remains through Q2 FY26; updated annual Jan 2027 release pending. No reliable SDIL statutory service cost allocation, taxpayer counts, end-to-end timings, compliance audits/appeals and outcome rates, ETMP or warehouse accountable owner, staff, data sharing/security controls, named suppliers, procurement spend/contract ID or expiry. Request current operational MI, audited reconciliation, approved independent accountability/system evidence and eligibility; do not mark inapplicable."
+    },
+    {
+      "id": "R100-H-C019",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F14",
+        "R76-HMRC-F15",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M13",
+        "R76-HMRC-M16",
+        "R76-HMRC-M20",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S02",
+          "location": "Data sources"
+        },
+        {
+          "source_id": "R100-H-S04",
+          "location": "Former-year credit workflow"
+        },
+        {
+          "source_id": "R100-H-S07",
+          "location": "Operational impact"
+        }
+      ],
+      "text": "HOLD: system and service-channel names do not establish vendor or hosting contracts, data architecture, data classification/current privacy assessment, cyber or resilience/availability. IT cost forecast is not actual spend. External-workbook source is not relied upon. Original bytes for source rehash only; no raw file published. Request independent system inventory/procurement records and owner rights."
+    },
+    {
+      "id": "R100-H-C020",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F09",
+        "R76-HMRC-F14",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-F31",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M05",
+        "R76-HMRC-M06",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M14",
+        "R76-HMRC-M19",
+        "R76-HMRC-P01",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S02",
+          "location": "Publication calendar; Data sources"
+        },
+        {
+          "source_id": "R100-H-S07",
+          "location": "Proposed revisions; Monitoring"
+        },
+        {
+          "source_id": "R100-H-S12",
+          "location": "Cover_Sheet; SDIL column"
+        }
+      ],
+      "text": "Independent reviewers should confirm exact statutory HMRC canonical identity/service role and scope, reconfirm published rates/reform commencement, recapture source revisions, inspect ODS static SDIL column against prior exact candidate and verify novelty, operation/rights/purpose/audience and lifecycle; reconcile source data before model acceptance and served-view QA. Revisit next January liability edition outside pilot only under separate authority; no integration or Source changes and TPC-004 remains open."
+    },
+    {
+      "id": "R100-H-C021",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F14",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-H-S03",
+          "location": "Documents and publication date"
+        },
+        {
+          "source_id": "R100-H-S02",
+          "location": "Publication calendar"
+        },
+        {
+          "source_id": "R100-H-S12",
+          "location": "Cover_Sheet source data and provisional note"
+        }
+      ],
+      "text": "Cumulative screen: 1,163 exact pair pointers, 12,414 cross-sector and 19,480 holds; no URL/digest hits for eight GOV.UK SDIL pages or current rates page; prior exact NS_Table.ods byte match retained candidate and no-repeat comparator, so only distinct SDIL-axis findings marked revalidation, not append. No source-owner approved eligible reuse established, and prior held ONS query workbook remains untouched. Independent novelty and scope check required."
+    }
+  ]
+}

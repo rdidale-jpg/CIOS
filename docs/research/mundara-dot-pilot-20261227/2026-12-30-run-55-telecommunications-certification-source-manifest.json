@@ -1,0 +1,3380 @@
+{
+  "scope": "Research only exact primary revisions; current bundled pins not eligibility; held aliases never admitted",
+  "counts": {
+    "exact_original_pairs": 37,
+    "evidence_linked_pairs": 37,
+    "prior_telecom_exact_pairs": 3,
+    "not_in_reconciled_telecom_pair_index": 34,
+    "same_literal_url_other_historical_digest_pairs_not_proof_of_revision": 1,
+    "bundled_current_pairs_not_proof_of_eligibility": 0,
+    "held_or_unresolved_source_aliases": 0,
+    "explicit_strand_hold_rows": 49,
+    "prior_failed_response_same_url_pairs_not_revision_changes": 0,
+    "capture_exact_retained_pairs_not_evidence_linked": 0,
+    "failed_capture_attempts": 9,
+    "held_before_request_count": 1,
+    "excluded_held_discovery_response_count": 0,
+    "redirect_only_count": 0,
+    "discovery_only_not_relied_on_count": 11
+  },
+  "exact_revision_pairs": [
+    {
+      "revision_key": "R55-SRC-e6ec68bdd3020bd8bba9",
+      "exact_original_url": "https://binaries.vodafone.co.uk/gbnnsauqav4t/36BKeM8aDVb7QYTAeDAwQM/70d186c03cf6fc38970f89cf79f152c1/vodafone-tv.pdf",
+      "sha256": "a168a137cb01f17d97e093454523d3f4c8742bc1ba9af2306ee8ced77d7c4fa5",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-tvtermspdf"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-V3-01",
+        "R55-V3-03",
+        "R55-V3-05",
+        "R55-V3-06",
+        "R55-V3-07",
+        "R55-V3-10",
+        "R55-V3-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Vodafone Limited",
+      "title": "Publisher filename locator: vodafone-tv.pdf",
+      "document_date": "Version 1.0 October 2026; exact day not supplied",
+      "reporting_period": "Consumer UK TV service terms displayed 30 Dec 2026",
+      "retrievals": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-tvtermspdf",
+          "retrieved_at": "2026-12-30T11:10:54.935699+00:00",
+          "bytes": 442976,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Clean direct public original, factual research only; no source-owner purpose/audience/operation/rights inferred",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public legal terms; legislation/individual contract summary may qualify; not execution, individual contract acceptance or observed customer outcomes."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-9d2aa3246924e8d7a499",
+      "exact_original_url": "https://binaries.vodafone.co.uk/gbnnsauqav4t/6Lqyscz7bjZQDDcx1JNMqB/1875296bcf2d69e214908e1a6b496e12/vodafone-tv-app.pdf",
+      "sha256": "ad95373e673eab903a8240e8bd08fca74d020f2269504da83a00e173de4eece7",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-tvapppdf"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-V3-01",
+        "R55-V3-07",
+        "R55-V3-09",
+        "R55-V3-10",
+        "R55-V3-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Vodafone Limited",
+      "title": "Publisher filename locator: vodafone-tv-app.pdf",
+      "document_date": "Version 1.0 October 2026; exact day not supplied",
+      "reporting_period": "UK consumer Vodafone TV App terms",
+      "retrievals": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-tvapppdf",
+          "retrieved_at": "2026-12-30T11:10:54.936429+00:00",
+          "bytes": 306971,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Clean direct public original, factual research only; no source-owner purpose/audience/operation/rights inferred",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public terms; technical limits and model may differ by rights holder, availability and specific accounts."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-4d7908ea0e5d3fe1b5e5",
+      "exact_original_url": "https://binaries.vodafone.co.uk/gbnnsauqav4t/3WD1iWZe7vPzakIjRJFHkg/5f77d56baf9c89d048c84d1e94dc64ac/vodafone-tv-box.pdf",
+      "sha256": "4ddfee8207e9a765bbfa25f41eb46fec27ee34fa9145dcfe7c54961f466da4eb",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-tvboxpdf"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-V3-01",
+        "R55-V3-03",
+        "R55-V3-09",
+        "R55-V3-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Vodafone Limited",
+      "title": "Publisher filename locator: vodafone-tv-box.pdf",
+      "document_date": "Version 1.0 October 2026; exact day not supplied",
+      "reporting_period": "UK consumer Vodafone TV Box terms",
+      "retrievals": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-tvboxpdf",
+          "retrieved_at": "2026-12-30T11:10:54.938245+00:00",
+          "bytes": 284133,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Clean direct public original, factual research only; no source-owner purpose/audience/operation/rights inferred",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Separate equipment and account use terms; not supplier procurement contract or complete inventory."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-ce4da77f222e7058ff94",
+      "exact_original_url": "https://www.vodafone.co.uk/tv",
+      "sha256": "3ee566f022b870d0235a20605907d49e8ba77daa1b391e4a70bb25ade3e31fea",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-tvprod"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-V3-01",
+        "R55-V3-07",
+        "R55-V3-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Vodafone Limited",
+      "title": "Our best TV packages | Vodafone UK",
+      "document_date": "Live page; no explicit revision date displayed; retrieved 30 Dec 2026",
+      "reporting_period": "Current public product/FAQ/legal snapshot",
+      "retrievals": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-tvprod",
+          "retrieved_at": "2026-12-30T11:08:59.362885+00:00",
+          "bytes": 851050,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Clean direct public original, factual research only; no source-owner purpose/audience/operation/rights inferred",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Displayed commercial description, not signed agreement or actual uptake; use exact dated terms for contractual restrictions."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-87776ec57319bb1d0fe3",
+      "exact_original_url": "https://www.netgem.com/sites/default/files/netgem/fichiers/investisseurs/communiques-de-presse-reglementes/PR%20Netgem_Vodafone_%2003092026.pdf",
+      "sha256": "e5ca10d9c67c2e939381e4f7f6b448aef6ffc5f1c9d560d0390b3614fc966404",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-netgselectpdf"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-V3-02",
+        "R55-V3-03",
+        "R55-V3-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Netgem Group",
+      "title": "Publisher filename locator: PR Netgem_Vodafone_ 03092026.pdf",
+      "document_date": "3 Sep 2026",
+      "reporting_period": "Regulated information, agreement selection and product roles",
+      "retrievals": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-netgselectpdf",
+          "retrieved_at": "2026-12-30T11:09:29.181574+00:00",
+          "bytes": 231101,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Clean direct public original, factual research only; no source-owner purpose/audience/operation/rights inferred",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Supplier announcement of multi-year agreement; duration length/value and full legal counterparty schedules undisclosed."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-a8884aa8cd1cb6c24c3a",
+      "exact_original_url": "https://www.netgem.com/sites/default/files/netgem/fichiers/investisseurs/communiques-de-presse-reglementes/2026%2010%2015%20CP%20PR%20Point%20activit%C3%A9%202026%20T3%20-%20Netgem%20-%20PROJET%20V2%20UK.pdf",
+      "sha256": "83155219fce52a64ccd600ccb5ca1939f1cee9663cbee0bcd3514da05e368fe9",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-netgq3pdf"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-V3-02",
+        "R55-V3-03",
+        "R55-V3-04"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Netgem Group",
+      "title": "Publisher filename locator: 2026 10 15 CP PR Point activité 2026 T3 - Netgem - PROJET V2 UK.pdf",
+      "document_date": "15 Oct 2026",
+      "reporting_period": "Q3 2026 business update including 1 Oct UK launch",
+      "retrievals": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-netgq3pdf",
+          "retrieved_at": "2026-12-30T11:09:29.181117+00:00",
+          "bytes": 3419541,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Clean direct public original, factual research only; no source-owner purpose/audience/operation/rights inferred",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulated supplier report; general PLEIO monetisation mechanism distinct from exact Vodafone contract economics; no UK Vodafone revenue or subscriber count."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-43cf9254d461adb0c788",
+      "exact_original_url": "https://www.vodafone.co.uk/newscentre/press-release/new-vodafone-tv-netflix-hbo-max-17quid-a-month/",
+      "sha256": "65db114e7acf0f882cc97f8557a273d8b1858386aa602046183cc12c163ca7de",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-tvlaunch"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-V3-02",
+        "R55-V3-05",
+        "R55-V3-06",
+        "R55-V3-07",
+        "R55-V3-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Vodafone UK",
+      "title": "New Vodafone TV with Netflix and HBO Max for just £17 a month",
+      "document_date": "2 Oct 2026",
+      "reporting_period": "Launch availability and offer terms 2 Oct 2026; future price dates",
+      "retrievals": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-tvlaunch",
+          "retrieved_at": "2026-12-30T11:08:59.358731+00:00",
+          "bytes": 76070,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Clean direct public original, factual research only; no source-owner purpose/audience/operation/rights inferred",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Dated launch announcement; offer scope, exclusions and effective dates; no actual customer, revenue or margin measures."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-231f6169b5fd383bbaa5",
+      "exact_original_url": "https://www.vodafone.co.uk/privacy/tv",
+      "sha256": "5a15f96f60aa294a081ba35884dcc873bdbf110dd4c719ebe3b50409bd11aaaa",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-tvpriv"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-V3-02",
+        "R55-V3-10"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Vodafone Limited",
+      "title": "Vodafone TV privacy supplement | Vodafone UK",
+      "document_date": "Live page, no explicit revision date on supplement, retrieved 30 Dec 2026",
+      "reporting_period": "TV and TV App personal data policies as shown",
+      "retrievals": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-tvpriv",
+          "retrieved_at": "2026-12-30T11:08:59.364647+00:00",
+          "bytes": 391214,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Clean direct public original, factual research only; no source-owner purpose/audience/operation/rights inferred",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Self-described uses and possible data flows; no assurance of actual controls or all relevant legal processing relationships."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-f9c5b16e5b73c39c45b5",
+      "exact_original_url": "https://www.vodafone.co.uk/newscentre/press-release/vf-tv-5g-broadband-bundles-new-netflix-plan/",
+      "sha256": "782f17e65d97e6fe4cb6234e6d72cb77a3ce3e705d592732543979fa87a3326b",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [
+        "af95a5dcbbe5e5bb19b14c7672e563ceb49563ad7b5d058622577692038e4386"
+      ],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-tv5g"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-V3-05",
+        "R55-V3-06"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Vodafone UK",
+      "title": "5G Broadband customers can now get Vodafone TV bundles",
+      "document_date": "18 Nov 2026",
+      "reporting_period": "Expanded availability announced 18 Nov 2026",
+      "retrievals": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-tv5g",
+          "retrieved_at": "2026-12-30T11:08:59.359696+00:00",
+          "bytes": 55697,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Clean direct public original, factual research only; no source-owner purpose/audience/operation/rights inferred",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Same original locator as R31-V3-13; current byte digest differs, all extracted visible text matches prior local capture SHA256 ad95cf5403ee417bdc39cd584fc4f2054d3929495b8f19c2b0a09abc819f7676. Preserve exact distinct revisions; only scope revalidation/context, no repeated rates."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-4a2201104e1bd9e9bdcb",
+      "exact_original_url": "https://www.vodafone.co.uk/newscentre/press-release/introducing-vodafone-tv/",
+      "sha256": "ee8d799246203b31a1b1ca6bd085f90a66d68348b3610aeb05feef779e299972",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-tvintro"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-V3-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Vodafone UK / VodafoneThree",
+      "title": "Less searching and more streaming with Vodafone TV",
+      "document_date": "3 Sep 2026",
+      "reporting_period": "Pre-launch announced Oct 2026",
+      "retrievals": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-tvintro",
+          "retrieved_at": "2026-12-30T11:08:59.358144+00:00",
+          "bytes": 58745,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Clean direct public original, factual research only; no source-owner purpose/audience/operation/rights inferred",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Product announcement; capability statements and targets not measured usage."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-d15b16621c5feba4363d",
+      "exact_original_url": "https://binaries.vodafone.co.uk/gbnnsauqav4t/2E67MTzEJvpK2PkbmxCDtp/8b9e013be51b23314ea7cd2437291ffa/vodafone-tv-anti-piracy-policy.pdf",
+      "sha256": "1242c7d674bd27bb9afb4c11ea6da505253f3fb1b6eb50c8451db763e371d4af",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-tvantipdf"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-V3-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Vodafone Limited",
+      "title": "Publisher filename locator: vodafone-tv-anti-piracy-policy.pdf",
+      "document_date": "Version 1.1 November 2026; exact day not supplied",
+      "reporting_period": "UK consumer TV anti-piracy policy",
+      "retrievals": [
+        {
+          "strand": "V3",
+          "source_alias": "R55-V3-S-tvantipdf",
+          "retrieved_at": "2026-12-30T11:10:54.945398+00:00",
+          "bytes": 319220,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Clean direct public original, factual research only; no source-owner purpose/audience/operation/rights inferred",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Stated contractual controls and potential response only; no actual monitoring implementation, incidents or remediation."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-c9051c5cee2e75ba5600",
+      "exact_original_url": "https://cdn.cityfibre.com/reports/CityFibre-2023-Annual-Report.pdf",
+      "sha256": "2389981d270b473e760acaa018544f3de7b06b6b044d2457a48ac669f4a99f47",
+      "prior_telecom_revision_match": true,
+      "prior_pair_ref": "RP-beb37ad34d39c5d0e96be3",
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-CF23"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-CITY-01",
+        "R55-CITY-02",
+        "R55-CITY-03",
+        "R55-CITY-04",
+        "R55-CITY-05",
+        "R55-CITY-06"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "CityFibre Infrastructure Holdings Limited",
+      "title": "Annual report and consolidated accounts 2023",
+      "document_date": "2024-04-24",
+      "reporting_period": "FY ended 31 December 2023; 2022 comparative",
+      "retrievals": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-CF23",
+          "retrieved_at": "2026-12-29T11:05:35.134411+00:00",
+          "bytes": 2953822,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Retained exact original hash revalidated locally; no Source permission or eligibility",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Exact prior candidate original, no owner eligibility; operating perimeter changes FY24–25."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-7252e1c06301a30704e3",
+      "exact_original_url": "https://cdn.cityfibre.com/Documents/CFIH-Group-2024-Accounts.pdf",
+      "sha256": "3e22d8541183f560951f8010e3cacf0690a05c0acda3ac8d2a1c0e9711e45b81",
+      "prior_telecom_revision_match": true,
+      "prior_pair_ref": "RP-0635e690116f4fa25b64fe",
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-CF24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-CITY-01",
+        "R55-CITY-02",
+        "R55-CITY-03",
+        "R55-CITY-04",
+        "R55-CITY-05",
+        "R55-CITY-06"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "CityFibre Infrastructure Holdings Limited",
+      "title": "Annual report and consolidated accounts 2024",
+      "document_date": "2025-05-28",
+      "reporting_period": "FY ended 31 December 2024; 2023 comparative",
+      "retrievals": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-CF24",
+          "retrieved_at": "2026-12-29T11:05:35.060995+00:00",
+          "bytes": 1332776,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Retained exact original hash revalidated locally; no Source permission or eligibility",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Exact prior candidate original, no owner eligibility. FY24 commitment comparator differs in FY25; hold trend."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-7bc7b8c11509f402a239",
+      "exact_original_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+      "sha256": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+      "prior_telecom_revision_match": true,
+      "prior_pair_ref": "RP-333d36a9c8e5ce0e8ec4a7",
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-CF25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-CITY-01",
+        "R55-CITY-02",
+        "R55-CITY-03",
+        "R55-CITY-04",
+        "R55-CITY-05",
+        "R55-CITY-06"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "CityFibre Infrastructure Holdings Limited",
+      "title": "Signed group accounts 2025",
+      "document_date": "2026-04-30",
+      "reporting_period": "FY ended 31 December 2025; 2024 comparative",
+      "retrievals": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-CF25",
+          "retrieved_at": "2026-12-29T11:05:35.035680+00:00",
+          "bytes": 1188446,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Retained exact original hash revalidated locally; no Source permission or eligibility",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Exact prior candidate original, no owner eligibility. FY24 capital commitments changed without reconciliation located; hold."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-d799bc0126f490b7ea1f",
+      "exact_original_url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report",
+      "sha256": "0959d5eb1494d17f20c64641d93275fc5153b4b4e26a55deadc66069bda0b82d",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-WP2"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-CITY-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Building Digital UK / Department for Digital, Culture, Media & Sport; evaluation team GC Insight, Belmana and Darren Kilburn",
+      "title": "LFFN evaluation work package two report index",
+      "document_date": "2026-12-11",
+      "reporting_period": "Historical LFFN delivery, evaluation interviews and documentary review, published 11 Dec 2026",
+      "retrievals": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-WP2",
+          "retrieved_at": "2026-12-30T11:08:33.329352+00:00",
+          "bytes": 81185,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Report index, not substantive enterprise result"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-511bcefac827dea8fed5",
+      "exact_original_url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/strengthening-relationships-and-partnership-working",
+      "sha256": "1fa17d2d400741ca7269eb35231b923a538935db32b3083d938297f8605fcc86",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-WP2REL"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-CITY-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Building Digital UK / Department for Digital, Culture, Media & Sport; evaluation team GC Insight, Belmana and Darren Kilburn",
+      "title": "Strengthening relationships and partnership working",
+      "document_date": "2026-12-11",
+      "reporting_period": "Historical LFFN delivery, evaluation interviews and documentary review, published 11 Dec 2026",
+      "retrievals": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-WP2REL",
+          "retrieved_at": "2026-12-30T11:08:33.332301+00:00",
+          "bytes": 193030,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Attribution based on interviews; non-exhaustive, no signed legal terms"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-c226351ff1652763f03e",
+      "exact_original_url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/appendix-defining-the-knowledge-assets-of-lffn",
+      "sha256": "88f67dc67f9212545f2c13386b8cf87f8c357fc7b2b24fe36f32314e7b29db32",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-WP2APPENDIX"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-CITY-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Building Digital UK / Department for Digital, Culture, Media & Sport; evaluation team GC Insight, Belmana and Darren Kilburn",
+      "title": "Appendix: defining the knowledge assets of LFFN",
+      "document_date": "2026-12-11",
+      "reporting_period": "Historical LFFN delivery, evaluation interviews and documentary review, published 11 Dec 2026",
+      "retrievals": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-WP2APPENDIX",
+          "retrieved_at": "2026-12-30T11:08:33.334942+00:00",
+          "bytes": 90287,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Qualitative model genealogy; no financial causation"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-826cdff97bbce48df096",
+      "exact_original_url": "https://cityfibre.com/news/cityfibre-and-toob-agree-strategic-relationship-in-industry-first",
+      "sha256": "a68d44ccb95fc2947db1356dc3bae88b11e386ec3f8cd79c27c569cf09ae41ff",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-TOOB"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-CITY-10",
+        "R55-CITY-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "CityFibre",
+      "title": "CityFibre and toob agree strategic relationship",
+      "document_date": "2022-11-22",
+      "reporting_period": "22 November 2022 announcement and summer 2023 expected integration",
+      "retrievals": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-TOOB",
+          "retrieved_at": "2026-12-30T11:08:33.337125+00:00",
+          "bytes": 84471,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Two directions distinct; launch and future target not actual aggregate footprint"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-e6e40635201830034300",
+      "exact_original_url": "https://cityfibre.com/help-support/i-already-have-full-fibre-broadband-how-do-i-switch-providers",
+      "sha256": "cbe0021486ed53f57a1afac9dc856b031be2fd42bbc3f7d9b1c7747217601cac",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-SWITCH"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-CITY-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "CityFibre",
+      "title": "I already have full fibre broadband, how do I switch providers?",
+      "document_date": "undated",
+      "reporting_period": "Captured 30 December 2026; guidance date not published",
+      "retrievals": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-SWITCH",
+          "retrieved_at": "2026-12-30T11:08:33.337880+00:00",
+          "bytes": 83166,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Conflicting customer guidance; original preserved as held comparator, no user instruction or currentness asserted"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-c2e1603b1d3e56e56335",
+      "exact_original_url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/introduction-and-methodology",
+      "sha256": "e2e7e9cddbbe2b7be56da408795bd0ab12f80a9f28f47dc21a3f4bad9226573a",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-INTRODUCTIONANDMETHODOLOGY"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-CITY-07",
+        "R55-CITY-08",
+        "R55-CITY-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Building Digital UK / Department for Digital, Culture, Media & Sport; evaluation team GC Insight, Belmana and Darren Kilburn",
+      "title": "Introduction and methodology",
+      "document_date": "2026-12-11",
+      "reporting_period": "Historical LFFN delivery, evaluation interviews and documentary review, published 11 Dec 2026",
+      "retrievals": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-INTRODUCTIONANDMETHODOLOGY",
+          "retrieved_at": "2026-12-30T11:09:00.119374+00:00",
+          "bytes": 100979,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Qualitative interview-based contribution analysis, not monetised benefits or quantified counterfactual"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-ff295f13c2a8bdf15d24",
+      "exact_original_url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/scaling-and-replication-of-lffn-models",
+      "sha256": "c300ba94176dd97f3156640bbece3f1e1c8ef5c86e84a1247330bbe07a341806",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-SCALINGANDREPLICATIONOFLFFNMODELS"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-CITY-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Building Digital UK / Department for Digital, Culture, Media & Sport; evaluation team GC Insight, Belmana and Darren Kilburn",
+      "title": "Scaling and replication of LFFN models",
+      "document_date": "2026-12-11",
+      "reporting_period": "Historical LFFN delivery, evaluation interviews and documentary review, published 11 Dec 2026",
+      "retrievals": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-SCALINGANDREPLICATIONOFLFFNMODELS",
+          "retrieved_at": "2026-12-30T11:09:00.123921+00:00",
+          "bytes": 223954,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Qualitative evaluation; consultant team member identified York case, not independent contract original"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-1835440347e20625cc92",
+      "exact_original_url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/informing-the-hubs-product",
+      "sha256": "5ebeceaaa1bbab4b4ea226c47069bb12c257ee3ee5aa03b1e3dc3fac29b74d82",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-INFORMINGTHEHUBSPRODUCT"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-CITY-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Building Digital UK / Department for Digital, Culture, Media & Sport; evaluation team GC Insight, Belmana and Darren Kilburn",
+      "title": "Informing the Hubs product",
+      "document_date": "2026-12-11",
+      "reporting_period": "Historical LFFN delivery, evaluation interviews and documentary review, published 11 Dec 2026",
+      "retrievals": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-INFORMINGTHEHUBSPRODUCT",
+          "retrieved_at": "2026-12-30T11:09:00.127267+00:00",
+          "bytes": 151211,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Interview-based procurement-model findings; not award, call-off, revenue or buyer intent"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-2bdd4ba7084aaf93f680",
+      "exact_original_url": "https://cityfibre.com/help-support/what-is-one-touch-switch",
+      "sha256": "6a00c2cb652cd02b69225015b4c1ca746d0685fc0e1f8e4fe9c83bdf989da4b3",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-OTS"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-CITY-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "CityFibre",
+      "title": "What is One Touch Switch?",
+      "document_date": "undated",
+      "reporting_period": "Captured 30 December 2026; page describes rule date 23 Oct 2024",
+      "retrievals": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-OTS",
+          "retrieved_at": "2026-12-30T11:09:07.462622+00:00",
+          "bytes": 83206,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "No independent adjudication of current regulatory operation; conflict with separate help page"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-b91750f50d43d05d3985",
+      "exact_original_url": "https://www.toob.co.uk/news/33-new-towns-and-cities-to-benefit-from-toob/",
+      "sha256": "248bfaa43eccfe24a237dd7a3881b88186178bd4a3fe864518f3701fafc34dfe",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-TOOBACTUAL"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-CITY-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "toob",
+      "title": "toob full-fibre broadband launches to additional homes and towns",
+      "document_date": "2025-09-30",
+      "reporting_period": "30 September 2025 reported customers and launch scope",
+      "retrievals": [
+        {
+          "strand": "CITY",
+          "source_alias": "R55-CITY-S-TOOBACTUAL",
+          "retrieved_at": "2026-12-30T11:09:07.619226+00:00",
+          "bytes": 74351,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Issuer reported rounded/lower bounds; availability not customer count, no proof of reciprocal wholesale integration"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-7107099e51b8e54b6a66",
+      "exact_original_url": "https://www.gov.uk/government/consultations/proposals-for-new-legislation-to-strengthen-the-security-and-resilience-of-critical-undersea-infrastructure-cui/critical-undersea-infrastructure-security-and-resilience-proposals-for-modernising-the-uks-legislation-white-paper",
+      "sha256": "6a4b0503415f7ce9e17cfec4a5a826030f546c4d38a2914cc29c87baaa49df8b",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-WHITE"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-UKTEL-01",
+        "R55-UKTEL-02",
+        "R55-UKTEL-03",
+        "R55-UKTEL-04",
+        "R55-UKTEL-05",
+        "R55-UKTEL-06",
+        "R55-UKTEL-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DCMS; joint ministerial DCMS/DESNZ White Paper",
+      "title": "Critical Undersea Infrastructure Security and Resilience, CP 1683, ISBN 978-1-5286-6814-9",
+      "document_date": "2026-10-22; metadata update 2026-12-03",
+      "reporting_period": "government review and October proposals; not enacted",
+      "retrievals": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-WHITE",
+          "retrieved_at": "2026-12-30T11:07:58.768395+00:00",
+          "bytes": 387800,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public original read; SHA256; paraphrased factual observations only. Owner approval of purpose, audience, retention, exact operation, currency and lifecycle pending; no raw document retained in PR.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public government or publisher/issuer original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-9b592a58598cf36e8e06",
+      "exact_original_url": "https://www.gov.uk/government/consultations/proposals-for-new-legislation-to-strengthen-the-security-and-resilience-of-critical-undersea-infrastructure-cui",
+      "sha256": "46bb7ee13c5c4a59f96411e38aff5d0db52440ed6bf9f166637f0f7288019a37",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-CONSULT"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-UKTEL-01",
+        "R55-UKTEL-02",
+        "R55-UKTEL-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DCMS (GOV.UK publishing metadata; DSIT contact in content)",
+      "title": "CUI legislation consultation",
+      "document_date": "2026-10-22; public update date same; metadata update 2026-12-03",
+      "reporting_period": "open consultation, due 2027-01-14",
+      "retrievals": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-CONSULT",
+          "retrieved_at": "2026-12-30T11:07:58.771110+00:00",
+          "bytes": 78969,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public original read; SHA256; paraphrased factual observations only. Owner approval of purpose, audience, retention, exact operation, currency and lifecycle pending; no raw document retained in PR.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public government or publisher/issuer original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-855be09120c7811f3658",
+      "exact_original_url": "https://www.gov.uk/guidance/marine-licensing-cables",
+      "sha256": "561dabe48bdd05f415bddb470094cbe97e0d0786aaaf36bbe2274bf591c61bdf",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-MARINE"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-UKTEL-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Marine Management Organisation",
+      "title": "Apply to lay cables",
+      "document_date": "2014-06-11; public update 2021-01-06; metadata update 2026-11-16",
+      "reporting_period": "guidance page at retrieval; not a consent or licence",
+      "retrievals": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-MARINE",
+          "retrieved_at": "2026-12-30T11:07:58.777946+00:00",
+          "bytes": 78909,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public original read; SHA256; paraphrased factual observations only. Owner approval of purpose, audience, retention, exact operation, currency and lifecycle pending; no raw document retained in PR.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public government or publisher/issuer original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-47e41fc2ead2863e7146",
+      "exact_original_url": "https://globalmarine.co.uk/services/subsea-cable-maintenance/",
+      "sha256": "3b799299e80b0e781db9ffd6c882e2ab814f4bad1e9cb76e0ec706b955a64b71",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-MAINTENANCE"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-UKTEL-10",
+        "R55-UKTEL-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Global Marine",
+      "title": "Subsea Cable Maintenance",
+      "document_date": "undated page; metadata modified 2024-11-20",
+      "reporting_period": "publisher service descriptions; KPI period not specified",
+      "retrievals": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-MAINTENANCE",
+          "retrieved_at": "2026-12-30T11:08:03.135616+00:00",
+          "bytes": 201090,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact clean public original read; SHA256; paraphrased factual observations only. Owner approval of purpose, audience, retention, exact operation, currency and lifecycle pending; no raw document retained in PR.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public government or publisher/issuer original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-fd26984bfc66f36922be",
+      "exact_original_url": "https://www.gov.uk/guidance/marine-licence-requirements-for-activities-in-areas-beyond-national-jurisdiction-abnj",
+      "sha256": "d22b9654f6371310360a221848605d2c3f0336e5f4db5ccabc8a1da962ec21e4",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-ABNJ"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-UKTEL-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Marine Management Organisation",
+      "title": "Marine licence requirements for activities in areas beyond national jurisdiction",
+      "document_date": "2026-08-09; public update 2026-08-14; metadata update 2026-11-16",
+      "reporting_period": "guidance for England, Northern Ireland and Wales at retrieval; separate Scotland link",
+      "retrievals": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-ABNJ",
+          "retrieved_at": "2026-12-30T11:08:03.652875+00:00",
+          "bytes": 99989,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public original read; SHA256; paraphrased factual observations only. Owner approval of purpose, audience, retention, exact operation, currency and lifecycle pending; no raw document retained in PR.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public government or publisher/issuer original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-ecfe93baa8506f3eb747",
+      "exact_original_url": "https://www.acma2017.com/",
+      "sha256": "32f7c3f620b08e77ffb21057921ca666a29514b0e6f18ad95bc2dd756de5cde3",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-ACMA"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-UKTEL-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Atlantic Cable Maintenance Agreement",
+      "title": "ACMA website",
+      "document_date": "undated living web page",
+      "reporting_period": "at retrieval; no exact membership snapshot",
+      "retrievals": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-ACMA",
+          "retrieved_at": "2026-12-30T11:08:20.282534+00:00",
+          "bytes": 20599,
+          "http_status": "200",
+          "content_type": "text/html;charset=UTF-8",
+          "operation": "Exact clean public original read; SHA256; paraphrased factual observations only. Owner approval of purpose, audience, retention, exact operation, currency and lifecycle pending; no raw document retained in PR.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public government or publisher/issuer original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-0fd02d8515910ef84c10",
+      "exact_original_url": "https://globalmarine.co.uk/acma-2017-agreement-extended-to-the-end-of-2025-with-suppliers-global-marine-and-orange-marine/",
+      "sha256": "c2a9fe57a9c3a8b2197ccf78a8bb3d6e4e5f800043c548137751005261435584",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-ACMAEXT"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-UKTEL-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Global Marine (joint announcement naming ACMA and Orange Marine)",
+      "title": "ACMA 2017 agreement extension",
+      "document_date": "2020-11-25",
+      "reporting_period": "historic agreement extension to end December 2025",
+      "retrievals": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-ACMAEXT",
+          "retrieved_at": "2026-12-30T11:08:20.283340+00:00",
+          "bytes": 91074,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact clean public original read; SHA256; paraphrased factual observations only. Owner approval of purpose, audience, retention, exact operation, currency and lifecycle pending; no raw document retained in PR.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public government or publisher/issuer original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-41da5d77ad2e9a9dadf5",
+      "exact_original_url": "https://globalmarine.co.uk/about-us/about-global-marine/",
+      "sha256": "b81de2df67879259d35aeddeb7fefaf28da77b74307c78888dab5e03cb4bb007",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-GMABOUT"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-UKTEL-10"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Global Marine",
+      "title": "About Global Marine",
+      "document_date": "undated page; metadata modified 2026-11-17",
+      "reporting_period": "publisher remit/accountability at retrieval",
+      "retrievals": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-GMABOUT",
+          "retrieved_at": "2026-12-30T11:08:20.285522+00:00",
+          "bytes": 106773,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact clean public original read; SHA256; paraphrased factual observations only. Owner approval of purpose, audience, retention, exact operation, currency and lifecycle pending; no raw document retained in PR.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public government or publisher/issuer original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-69e87844f0623b293e1a",
+      "exact_original_url": "https://wholesale.orange.com/wholesale/en/news/powering-global-subsea-connectivity-with-orange-marine.html",
+      "sha256": "9d0ef6995a8c03d7d14c5702cb79d6ed6921dd643c54a922ed2e2373a6869186",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-ORANGE"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-UKTEL-10"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Orange Wholesale",
+      "title": "Powering global subsea connectivity with Orange Marine",
+      "document_date": "undated living page",
+      "reporting_period": "international service roles at retrieval; historical examples",
+      "retrievals": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-ORANGE",
+          "retrieved_at": "2026-12-30T11:08:20.291705+00:00",
+          "bytes": 73893,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public original read; SHA256; paraphrased factual observations only. Owner approval of purpose, audience, retention, exact operation, currency and lifecycle pending; no raw document retained in PR.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public government or publisher/issuer original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-c0b278432d92d9391b43",
+      "exact_original_url": "https://www.gov.uk/government/news/plan-to-toughen-protections-for-subsea-internet-cables-amid-heightened-russian-activity",
+      "sha256": "8a45a854bf6064141b75acc3c7d871813caea622fabda0412ac42a0209c4f8cd",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-GOV2026"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-UKTEL-02",
+        "R55-UKTEL-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DSIT",
+      "title": "Plan to toughen protections for subsea internet cables",
+      "document_date": "2026-05-29; metadata update 2026-12-10",
+      "reporting_period": "historical policy announcement; no annual estimate methods",
+      "retrievals": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-GOV2026",
+          "retrieved_at": "2026-12-30T11:08:23.500273+00:00",
+          "bytes": 78235,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public original read; SHA256; paraphrased factual observations only. Owner approval of purpose, audience, retention, exact operation, currency and lifecycle pending; no raw document retained in PR.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public government or publisher/issuer original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-ac13b86fc8be873fcea4",
+      "exact_original_url": "https://globalmarine.co.uk/global-marine-selects-orange-marines-next-generation-alpha-rov/",
+      "sha256": "156a83311a7a11e9bdcac58d9604ac52b23c035a6512be280382f15aafad8dfb",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-ROV"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-UKTEL-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Global Marine, collaboration with Orange Marine",
+      "title": "Global Marine selects Orange Marine next-generation Alpha ROV",
+      "document_date": "2026-09-22",
+      "reporting_period": "announced collaboration; future delivery, not completed",
+      "retrievals": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-ROV",
+          "retrieved_at": "2026-12-30T11:10:27.115960+00:00",
+          "bytes": 92664,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact clean public original read; SHA256; paraphrased factual observations only. Owner approval of purpose, audience, retention, exact operation, currency and lifecycle pending; no raw document retained in PR.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public government or publisher/issuer original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-1fcafc288a56887e1583",
+      "exact_original_url": "https://globalmarine.co.uk/global-marine-awarded-16-cable-r100-project-by-bt/",
+      "sha256": "765574f7e5d1cc52c1448eebf22e4e9621c3a005b5fd6a082827e56b04c8eb68",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-R100"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-UKTEL-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Global Marine",
+      "title": "Global Marine awarded R100 project by BT",
+      "document_date": "2021-03-15; metadata modified 2022-04-29",
+      "reporting_period": "historic award and study/permitting stage",
+      "retrievals": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-R100",
+          "retrieved_at": "2026-12-30T11:10:27.120962+00:00",
+          "bytes": 87923,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact clean public original read; SHA256; paraphrased factual observations only. Owner approval of purpose, audience, retention, exact operation, currency and lifecycle pending; no raw document retained in PR.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public government or publisher/issuer original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R55-SRC-58ba64d83425ea23bddb",
+      "exact_original_url": "https://globalmarine.co.uk/global-marine-group-to-safeguard-orsteds-uk-power-cables-under-the-atlantic-cable-maintenance-agreement/",
+      "sha256": "6daecb858e5aaf3260bf5828e1462199069aea01945dc08d88972f4b7a5e38d3",
+      "prior_telecom_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_telecom_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-ORSTED"
+        }
+      ],
+      "used_by_group_ids": [
+        "R55-UKTEL-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Global Marine Group",
+      "title": "Global Marine Group to safeguard Ørsted UK power cables under ACMA",
+      "document_date": "2019-06-25; metadata modified 2019-12-01",
+      "reporting_period": "historic agreement/framework announcement",
+      "retrievals": [
+        {
+          "strand": "UKTEL",
+          "source_alias": "R55-UKTEL-ORSTED",
+          "retrieved_at": "2026-12-30T11:10:27.122120+00:00",
+          "bytes": 90057,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact clean public original read; SHA256; paraphrased factual observations only. Owner approval of purpose, audience, retention, exact operation, currency and lifecycle pending; no raw document retained in PR.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public government or publisher/issuer original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    }
+  ],
+  "held_source_aliases": [],
+  "explicit_strand_hold_cases": [
+    {
+      "strand": "V3",
+      "hold": "Zero approved or live eligible reuse. Source-owner exact purpose, audience, identity, rights, lifecycle and withdrawal checks not established. Preserve query-bearing ONS workbook hold. Older 2G and national-slicing capture hashes remain held discovery-only; new direct revisions candidate, not promotion."
+    },
+    {
+      "strand": "V3",
+      "hold": "Current signed FY26 legal statements and full comparable legal-entity economic series remain missing/held; reuse R25 group/predecessor contexts as candidate only. No new source/permission/access operation, live binding, serving or certification."
+    },
+    {
+      "strand": "V3",
+      "hold": "Primary public award URLs NCG 2024 (notice 6c433fe3-1484-4234-a1ff-aece100a2472), FCDO (64f306f9-8299-4cb4-ad1d-4a4a4cc2773f), SYork (118521-2026), NYork (629669b1-175e-41c9-a68d-83e10ea2374a), BIP (bb337817-431a-4b90-b277-79d90198721a) blocked 403 for byte capture; other Find a Tender notices and Thames Water original PDF inaccessible. No aggregator data or notice amounts used. NCG later renewal original not identified. Next review permitted exact official original transport, authority/terms and legal parties."
+    },
+    {
+      "strand": "V3",
+      "hold": "Actual consumer/enterprise customer usage, measured network/service attainment and signed contract/assignment/payment lifecycle remain open. Standard conditional terms are neither performed contracts nor outcomes. Current DaaS exact contract/individual support terms and launch timing unresolved."
+    },
+    {
+      "strand": "V3",
+      "hold": "R19 Cellnex Co-op release web/PDF date discrepancy preserved; same-URL new HTML versions distinguish deployed versus exploratory product but no duplicate counts. Currys mixed footprint and 99.95/99.96 coverage plan variants unresolved. Haven contract exclusivity limited pending exact definitions and cohort overlap; no additive counts."
+    },
+    {
+      "strand": "V3",
+      "hold": "CSL unnamed retail case and Allwyn project not identified as same; 99.99% reported uptime held as unverified numeric methodology; Thames exact telemetry cohort and customer corroboration pending. Commissioned Cebr potential economics and causal/ONS methodology held; no output or GVA use. R31 carbon conflicts and tariff version held unchanged."
+    },
+    {
+      "strand": "V3",
+      "hold": "All three original filing history index byte revisions matched held historical digests; inspected only, no new/revalidated candidate, capital metric or identity conclusion counted. Original FY26 Holdings AA index document: https://find-and-update.company-information.service.gov.uk/company/14903490/filing-history/MzU1NTUzNjM5MGFkaXF6a2N4/document?format=pdf&download=0 ; Vodafone Ltd FY26 AA: https://find-and-update.company-information.service.gov.uk/company/01471587/filing-history/MzU1NTUzNjM5MWFkaXF6a2N4/document?format=pdf&download=0 ; H3G FY25 AA https://find-and-update.company-information.service.gov.uk/company/03885486/filing-history/MzQ5NjIxNDgzM2FkaXF6a2N4/document?format=pdf&download=0 ; source-index links only; do not fetch query-bearing transport or substitute search snippets/redirected signed token; parent exact lease and owner eligibility review outstanding. H3G FY26 AA not listed. Latest signed statutory comparable legal 3 annual+interim not achieved."
+    },
+    {
+      "strand": "V3",
+      "hold": "Holdings capital reduction original stable locator returned 302 query-bearing signed transport held, no credentials stored. Ericsson three original pages HTTP403, no vendor claim taken. FY26 full parent PDF guessed locator 404; official note web pages individually captured with exact byte hashes. No use of unsafe query-bearing CH redirect or snippets."
+    },
+    {
+      "strand": "V3",
+      "hold": "Pension current after September scheme desegregation and July owner buyout: merged funding, IAS19 allocation, guarantees and indemnities unknown. Pay snapshots all pre-merger. Postmerger payroll census/current employer legal scope and April 2026 employer return gap not adjudicated non-applicable."
+    },
+    {
+      "strand": "V3",
+      "hold": "D2D earlier separately located operator trial discovery remains held; fresh corporate pages are candidates on own identifiers only. Exact full license original, actual trial/current implementation and contract economics unavailable; no acceptance or deployed-product status asserted."
+    },
+    {
+      "strand": "V3",
+      "hold": "No signed statutory legal-entity financial original obtained in this run; all inherited CH query-bearing transports and workbook holds preserved; latest interim plus three legal comparable annual periods remain unclosed. No owner-eligible reuse inferred."
+    },
+    {
+      "strand": "V3",
+      "hold": "Four Find a Tender HTML locator attempts returned HTTP403; no award, named procurement role, estimate or contract reported from snippets. Failed direct Vodafone missed-payment page HTTP503; no claim from it. ADR statement PDF linked with query-bearing URL was not fetched. No held, failed or query-bearing source parsed/used; existing industry ADR/compensation candidate measures not repeated."
+    },
+    {
+      "strand": "V3",
+      "hold": "Legal proceedings: merits still unproven for CAT class action; case dates may change. No final liability, monetary damages, class size, payment, accounting impact or joint obligation apportionment asserted. Amendment/class definition currency, disclosure completion and separate appeal status require exact case review."
+    },
+    {
+      "strand": "V3",
+      "hold": "Current operational terms and privacy snapshots disclose process and relationships but not actual execution, performance, entity-wide deployment or audited effectiveness. FCA permission as self-disclosed requires independent original register; past year complaint data and denominator history remain missing, not N/A."
+    },
+    {
+      "strand": "V3",
+      "hold": "Named insurance partner roles and survey tool disclosure require executed current agreement, legal role/counterparty/terms and currentness checks. No invented customer/supplier/contract/workload or expiry dates, opportunities, causal impact or unsupported scores."
+    },
+    {
+      "strand": "V3",
+      "hold": "No access to signed FY26 legal statutory accounts and earlier legal annual history in this bounded run; current parent holdings, three annual periods/latest applicable interim and comparability gaps carried; no downgrade, no held transport retry or ONS workbook use."
+    },
+    {
+      "strand": "V3",
+      "hold": "Two iD help and coverage page clean attempts returned HTTP403; no claims derived from snippets. A successful iD community page containing an employee response was inspected as unvalidated context only; absent official public help original and contract state, no new MVNO attribution or contradiction asserted. No new source from this strand admitted."
+    },
+    {
+      "strand": "V3",
+      "hold": "Product launch date 1 Oct supplier report vs public 2 Oct announcement both maintained. General September launch description and later November offer differ by customer eligibility. TV terms legal bundle constraint prevails over standalone marketing label. 5G terms generally permit eligible upgrades, but 18 Nov offer excludes existing 5G Broadband customers; do not infer broader or permanent exclusion."
+    },
+    {
+      "strand": "V3",
+      "hold": "Netgem multi-year agreement named roles/operation corroborated across supplier and Vodafone originals; exact duration, legal signatories, SLA, fees, data-processing agreement, cost and volume/actuals remain missing. Supplier generally stated fee categories not contractual facts for Vodafone; no box manufacturer identified. Actual support, security and data-control operation unverified."
+    },
+    {
+      "strand": "V3",
+      "hold": "No actual measured subscriber segmentation, content contract value, recognition, uptake, ARPU, service performance, contract spend or realised credit. March/April tariff billing and future planned price values not treated as actual. Exact individual contract summary and VAT basis must be independently reconciled. No owner-approved reuse evidenced."
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H01",
+      "state": "carried from exact prior R49; carried from exact prior R43; carried from exact prior R37; carried from exact prior R31; held unchanged",
+      "reason": "R11 standalone legal CFI Ltd 09759465 FY23–25 statutory accounts signed-query transport remains held; not replaced by CFIH consolidated report. No attempt to follow query-bearing redirect. Current legal interim and FY26 consolidated accounts missing.",
+      "prior_claims": [
+        "DOT11-CF-02",
+        "DOT11-CF-03",
+        "DOT11-CF-04",
+        "DOT11-CF-05",
+        "DOT11-CF-24"
+      ],
+      "next_action": "Source-owner authorised exact clean original/provenance and legal/group eliminations; keep the legal metrics held.",
+      "prior_hold_ref": "R49-CITY-H01"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H02",
+      "state": "carried from exact prior R49; carried from exact prior R43; carried from exact prior R37; carried from exact prior R31; held changed revision and disclosure conflict",
+      "reason": "About page clean original digest differs from retained lifecycle current revision; do not treat new or old snapshot as current evidence eligibility. Details updated 17 Nov and old terms disagree with latest date-defined 9M and Entanet transfer coverage.",
+      "source_attempt_refs": [
+        "R31-CITY-S-ABOUT",
+        "R31-CITY-S-DETAILS",
+        "R31-CITY-S-TERMS",
+        "R31-CITY-S-Q326"
+      ],
+      "next_action": "Independent source revision and purpose owner validation; verify latest complete ownership and post-divestment group perimeter, timestamp and KPI methodology.",
+      "prior_hold_ref": "R49-CITY-H02"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H03",
+      "state": "carried from exact prior R49; carried from exact prior R43; carried from exact prior R37; carried from exact prior R31; held original inaccessible",
+      "reason": "Nokia counterparty original returned HTTP403; search snippet not used as claim. Prior R11 supplier candidate remains unchanged. No new evidence of contract duration or deployment.",
+      "source_attempt_refs": [
+        "R31-CITY-S-NOKIA"
+      ],
+      "next_action": "Seek independently authorised original clean bytes or permitted alternate issuer revision; match actual delivery and scope.",
+      "prior_hold_ref": "R49-CITY-H03"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H04",
+      "state": "carried from exact prior R49; carried from exact prior R43; carried from exact prior R37; carried from exact prior R31; material coverage missing",
+      "reason": "Application/service/operating asset inventory, exact supplier/customer contract legal obligations lifecycle, geographic coverage and independently measured outcomes remain missing; all 20 analytical model runs and all admission/served/review stages remain open.",
+      "next_action": "Authorised role/object census; existing canonical binding, Source owner scope/purpose/audience, independent model and served journey review; no procurement intention.",
+      "prior_hold_ref": "R49-CITY-H04"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H05",
+      "state": "carried from exact prior R49; carried from exact prior R43; carried from exact prior R37; carried from exact prior R31; existing governance hold unchanged",
+      "reason": "Query-bearing ONS workbook and Source control held. TPC-004 integration two-cycle/live inventory gate remains open, no Integration Dot operation.",
+      "next_action": "Separate authorised review only.",
+      "prior_hold_ref": "R49-CITY-H05"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H06",
+      "state": "carried from exact prior R49; carried from exact prior R43; carried from exact prior R37; held source-specific perimeter and discrepancy",
+      "reason": "R37-CITY-04: BDUK supplier interview turnover proportion/series has unknown legal denominator and no counterfactual. Case/national chapters give nine versus ten subsequent contracts. No values or bridge from these to CFIH or UK GVA; prior official Project Gigabit register not overridden. Case geography synthesis also separates areas entered from direct award areas.",
+      "prior_claims": [
+        "DOT11-CF-02",
+        "DOT11-CF-05",
+        "DOT11-BD-01",
+        "R37-CITY-04"
+      ],
+      "source_attempt_refs": [
+        "R37-CITY-S-CASE",
+        "R37-CITY-S-NATIONAL",
+        "R37-CITY-S-SYNTHESIS"
+      ],
+      "next_action": "Obtain clean authorised signed legal accounts and eligibility, primary dated executed award ledger and legal perimeter; confirm local interview turnover denominator and underlying contract receipts.",
+      "prior_hold_ref": "R49-CITY-H06"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H07",
+      "state": "carried from exact prior R49; carried from exact prior R43; carried from exact prior R37; held currentness and contractual scope",
+      "reason": "Highland May21 revised completion was planned; actual completion, CityFibre legal receipts/Capita terms and GCU subcontract unknown. Suffolk MLL extension through 2029 not CityFibre term. Undated web offers/support, Velox diagnostics testing/announced features and Ethernet compensation require independent lifecycle and actual contract review.",
+      "prior_claims": [
+        "R37-CITY-06",
+        "R37-CITY-07",
+        "R37-CITY-08",
+        "R37-CITY-14",
+        "R37-CITY-15",
+        "R37-CITY-16"
+      ],
+      "next_action": "Exact dated current contract notices/agreements and lawful scope; close direct legal supplier/customer and active state; no assumption from marketing or past programme completion.",
+      "prior_hold_ref": "R49-CITY-H07"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H08",
+      "state": "carried from exact prior R49; carried from exact prior R43; carried from exact prior R37; held causal/model/served outcome",
+      "reason": "Case observations and evaluator classifications are bounded, not independently accepted model outcomes, counterfactual proof, national effects, CityFibre wholesale realised prices or financial benefit. No numerical offer chart, exact local denominators or incumbent intent.",
+      "prior_claims": [
+        "R37-CITY-02",
+        "R37-CITY-03",
+        "R37-CITY-10",
+        "R37-CITY-11",
+        "R37-CITY-12"
+      ],
+      "next_action": "Primary underlying permitted datasets and matched comparison definitions/interview limitations; independent researcher/architect model and native journey review.",
+      "prior_hold_ref": "R49-CITY-H08"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H09",
+      "state": "carried from exact prior R49; carried from exact prior R43; held conflicting comparator",
+      "reason": "FY24 original £68.034m versus FY25 comparative £24.786m capital commitment; no reconciliation located, hold trend and both competing atoms.",
+      "prior_claims": [
+        "R43-CITY-04"
+      ],
+      "source_attempt_refs": [
+        "R43-CITY-S-CF24",
+        "R43-CITY-S-CF25"
+      ],
+      "next_action": "Obtain original revision/accounting bridge and independent financial/owner adjudication before comparative calculation.",
+      "prior_hold_ref": "R49-CITY-H09"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H10",
+      "state": "carried from exact prior R49; carried from exact prior R43; held vendor performance claims",
+      "reason": "Red Helix test times and capacity, IQGeo QA time/first-time/zero revisits, Edgility TCO/carbon not comparable company KPIs: missing cohorts, periods and baseline definitions.",
+      "prior_claims": [
+        "R43-CITY-09",
+        "R43-CITY-10",
+        "R43-CITY-11"
+      ],
+      "source_attempt_refs": [
+        "R43-CITY-S-REDHELIX",
+        "R43-CITY-S-IQGEO",
+        "R43-CITY-S-EDGILITY"
+      ],
+      "next_action": "Obtain approved original dated outcome measurements and matched denominators; no numeric outcome or force score in candidate screens.",
+      "prior_hold_ref": "R49-CITY-H10"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H11",
+      "state": "carried from exact prior R49; carried from exact prior R43; held currentness and legal endpoints",
+      "reason": "Historical Edgility/Sabio/Indigo/Entanet supplier roles are not active contracts; Entanet transferred outside group after historical announcements. Indigo page stale AIM mention. CFIH and CFL registered charges do not establish lender balances, release details or contractual counterparty census.",
+      "prior_claims": [
+        "R43-CITY-06",
+        "R43-CITY-11",
+        "R43-CITY-12",
+        "R43-CITY-13"
+      ],
+      "source_attempt_refs": [
+        "R43-CITY-S-CFIHCHARGES",
+        "R43-CITY-S-CFILTDCHARGES",
+        "R43-CITY-S-EDGILITY",
+        "R43-CITY-S-INDIGO",
+        "R43-CITY-S-SABIO",
+        "R43-CITY-S-SERVICENOW"
+      ],
+      "next_action": "Seek exact current legal endpoint, approved instrument/contract scope, state, service and actual measured outcomes. Do not follow signed-query document transport.",
+      "prior_hold_ref": "R49-CITY-H11"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H12",
+      "state": "carried from exact prior R49; carried from exact prior R43; held digest change and failed vendor complement",
+      "reason": "About page changed exact retained SHA and remains held (not used); Ciena direct vendor original returned access failure, no hash claim. CityFibre historic Ciena account used separately; independent corroboration remains absent.",
+      "prior_claims": [
+        "R43-CITY-14"
+      ],
+      "source_attempt_refs": [
+        "R43-CITY-S-ABOUT",
+        "R43-CITY-S-CIENA"
+      ],
+      "next_action": "Independent lifecycle review of changed about page; if useful, obtain clean authorised archived Ciena revision.",
+      "prior_hold_ref": "R49-CITY-H12"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H13",
+      "state": "carried from exact prior R49; held conflicting legal population",
+      "reason": "FY25 Note 24 reports Fibrecity Holdings within 31 Dec subsidiary list, but discloses dissolution 15 April 2025 in same note. Do not publish count or current parent tree; obtain direct exact Companies House status and reconcile issuer correction. Consolidated Note 24 vs C9 owner names IOT Bidco omission held.",
+      "claim_refs": [
+        "R49-CITY-07"
+      ],
+      "next_action": "Independent identity reviewer obtain exact current registry for implicated entities and topco ownership rights and reconcile inconsistent notes.",
+      "prior_hold_ref": "R49-CITY-H13"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H14",
+      "state": "carried from exact prior R49; held related-party aggregate discrepancy and currentness",
+      "reason": "Existing £1k C5/C9 intercompany aggregate discrepancy remains unadjudicated. Distinct disclosed counterparty figures only; no assertion of exact current legal owner or service delivery role",
+      "claim_refs": [
+        "R49-CITY-08",
+        "R49-CITY-09"
+      ],
+      "next_action": "Financial and identity owner review exact note changes, loan basis, settlement, and period to currentness.",
+      "prior_hold_ref": "R49-CITY-H14"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H15",
+      "state": "carried from exact prior R49; held historical build supplier currentness and comparability",
+      "reason": "Historical county/local appointments and contract awards lack complete named legal endpoints, current status, actual awarded partner values, termination and renewals; programme subsidy and targets not current award or outcome. Ipswich issuer RFS approximate; not active homes. No commercial intent inferred.",
+      "claim_refs": [
+        "R49-CITY-13",
+        "R49-CITY-14",
+        "R49-CITY-15"
+      ],
+      "next_action": "Seek original dated supplier contract lifecycle and independent delivery outcomes; bind region/measure denominator and deduplicate county programme phases.",
+      "prior_hold_ref": "R49-CITY-H15"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H16",
+      "state": "carried from exact prior R49; held post-year-end consultation outcomes and liability comparison",
+      "reason": "FY25 signed accounts describe subsequent restructuring proposal and inability to estimate costs, without current state or actual outcomes. Existing FY25 provision and post-year-end potential obligation distinct; no forecast.",
+      "claim_refs": [
+        "R49-CITY-12"
+      ],
+      "next_action": "Seek exact authorised subsequent statement, consultation outcome and FY26 accounting disclosure.",
+      "prior_hold_ref": "R49-CITY-H16"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H17",
+      "state": "held parent-company earnings and investment/loan adjudication",
+      "reason": "FY25 p81 company-only cash flow operating subtotal checks including visually verified finance cost, but reported £5.685m PBT vs £95.498m loss in p80 equity and s408 P&L omission prevent profit/tax bridge. C5 FY23 amendment 1 Dec 2023 and 30 Jun 2029, FY24 amendment 1 Dec 2024 and same maturity, FY25 amendment 1 Dec 2024 but 26 Jun 2029. Prior £1k balance mismatch held. No current loan prediction, exact tax figure or impairment affected named subsidiary.",
+      "claim_refs": [
+        "R55-CITY-05",
+        "R55-CITY-06"
+      ],
+      "next_action": "Independent financial owner obtain exact parent earnings/tax and loan agreement revision/currentness and impairment binding with legal/accounting reconciliation."
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H18",
+      "state": "held public award direct provenance and causal monetisation",
+      "reason": "WP2 provides qualitative historical 2021 York access/managed-service separation and ongoing Wolverhampton account coordination, but signed award, legal supplier endpoint, values and operational outcomes not verified. Search exposed query/session-bearing York direct decision and meeting locator; no request. No savings estimate or commercial opportunity.",
+      "claim_refs": [
+        "R55-CITY-07",
+        "R55-CITY-08",
+        "R55-CITY-09"
+      ],
+      "next_action": "Obtain clean exact York direct procurement/award, contract schedule and current legal delivery/service parties; corroborate evaluation through independent original. Review WP2 consultant conflict and qualitative scope."
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H19",
+      "state": "held reciprocal wholesale technical integration and lifecycle",
+      "reason": "toob retail service direction independently reported in 2025; separate 2022 reverse aggregation was only heads of terms, with historical targets and anticipated technical integration. Current reciprocal integration completion, operator legal endpoint, actual footprint/active connections, commercial terms unavailable. Do not add target to CityFibre RFS or customer totals.",
+      "claim_refs": [
+        "R55-CITY-10",
+        "R55-CITY-11"
+      ],
+      "next_action": "Obtain exact current original contract/technical integration status, actual wholesale footprint, current take-up measures and legal parties; independent source and commercial reviewer."
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-H20",
+      "state": "held switching documentation conflict",
+      "reason": "CityFibre two simultaneously retrievable undated help pages describe different actions for customers. No currently authoritative procedure, regulatory violation or instructions asserted. Existing prior Ofcom clean exact pair RP-c6dbb70ff54913d0ae4c86 is only retained candidate; not newly recaptured or admitted.",
+      "claim_refs": [
+        "R55-CITY-12"
+      ],
+      "next_action": "Review exact live authorised regulatory and operator currentness, applicable exceptions and current process; only then model/serve."
+    },
+    {
+      "strand": "UKTEL",
+      "source_alias": "R55-UKTEL-COMMITTEE",
+      "original_url": "https://publications.parliament.uk/pa/jt5901/jtselect/jtnatsec/723/report.html",
+      "locator": "Exact attempted original; no reliable original body",
+      "disposition": "held_original_unavailable_or_prior_hold",
+      "http_status": "403",
+      "action": "No retry/bypass, no content inference. Independent Source owner review."
+    },
+    {
+      "strand": "UKTEL",
+      "source_alias": "R55-UKTEL-RESPONSE",
+      "original_url": "https://publications.parliament.uk/pa/jt5901/jtselect/jtnatsec/1574/report.html",
+      "locator": "Exact attempted original; no reliable original body",
+      "disposition": "held_original_unavailable_or_prior_hold",
+      "http_status": "403",
+      "action": "No retry/bypass, no content inference. Independent Source owner review."
+    },
+    {
+      "strand": "UKTEL",
+      "source_alias": "R55-UKTEL-REPAIR24",
+      "original_url": "https://questions-statements.parliament.uk/written-questions/detail/2024-12-04/hl3205",
+      "locator": "Exact attempted original; no reliable original body",
+      "disposition": "held_original_unavailable_or_prior_hold",
+      "http_status": "403",
+      "action": "No retry/bypass, no content inference. Independent Source owner review."
+    },
+    {
+      "strand": "UKTEL",
+      "source_alias": "R55-UKTEL-COORD",
+      "original_url": "https://committees.parliament.uk/committee/111/national-security-strategy-joint-committee/news/211009/government-strengthens-undersea-cables-coordination-following-committee-report/",
+      "locator": "Exact attempted original; no reliable original body",
+      "disposition": "held_original_unavailable_or_prior_hold",
+      "http_status": "403",
+      "action": "No retry/bypass, no content inference. Independent Source owner review."
+    },
+    {
+      "strand": "UKTEL",
+      "source_alias": "R55-UKTEL-QUESTION26",
+      "original_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-09/8471/",
+      "locator": "Exact attempted original; no reliable original body",
+      "disposition": "held_original_unavailable_or_prior_hold",
+      "http_status": "403",
+      "action": "No retry/bypass, no content inference. Independent Source owner review."
+    },
+    {
+      "strand": "UKTEL",
+      "source_alias": "R55-UKTEL-QUESTION25",
+      "original_url": "https://questions-statements.parliament.uk/written-questions/detail/2025-06-13/59936/",
+      "locator": "Exact attempted original; no reliable original body",
+      "disposition": "held_original_unavailable_or_prior_hold",
+      "http_status": "403",
+      "action": "No retry/bypass, no content inference. Independent Source owner review."
+    },
+    {
+      "strand": "UKTEL",
+      "source_alias": "R55-UKTEL-QUESTION26SOVEREIGN",
+      "original_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-05-20/3606",
+      "locator": "Exact attempted original; no reliable original body",
+      "disposition": "held_original_unavailable_or_prior_hold",
+      "http_status": "403",
+      "action": "No retry/bypass, no content inference. Independent Source owner review."
+    },
+    {
+      "strand": "UKTEL",
+      "source_alias": "R55-UKTEL-MAINTENANCE",
+      "original_url": "https://globalmarine.co.uk/services/subsea-cable-maintenance/",
+      "locator": "KPI and period claims",
+      "disposition": "held_temporal_scope_and_basis",
+      "action": "Get approved dated performance evidence; no operational status claim."
+    },
+    {
+      "strand": "UKTEL",
+      "source_alias": "R55-UKTEL-GOV2026",
+      "original_url": "https://www.gov.uk/government/news/plan-to-toughen-protections-for-subsea-internet-cables-amid-heightened-russian-activity",
+      "locator": "Economy dependency estimate",
+      "disposition": "held_denominator_method",
+      "action": "Get independent national statistical basis. No GVA or loss estimate."
+    }
+  ],
+  "unmatched_group_refs": [],
+  "missing_exact_revision_or_locator_refs": [],
+  "capture_attempts": [
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-tvintro",
+      "key": "tvintro",
+      "url": "https://www.vodafone.co.uk/newscentre/press-release/introducing-vodafone-tv/",
+      "retrieved_at": "2026-12-30T11:08:59.358144+00:00",
+      "final_url": "https://www.vodafone.co.uk/newscentre/press-release/introducing-vodafone-tv/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 58745,
+      "sha256": "ee8d799246203b31a1b1ca6bd085f90a66d68348b3610aeb05feef779e299972",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.vodafone.co.uk/newscentre/press-release/introducing-vodafone-tv/",
+          "status": 200
+        }
+      ],
+      "title": "Less searching and more streaming with Vodafone TV",
+      "meta_date": [
+        "2026-09-02T23:01:55+00:00"
+      ],
+      "disposition": "linked manifest candidate; identity exact, owner eligibility unverified",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-tvlaunch",
+      "key": "tvlaunch",
+      "url": "https://www.vodafone.co.uk/newscentre/press-release/new-vodafone-tv-netflix-hbo-max-17quid-a-month/",
+      "retrieved_at": "2026-12-30T11:08:59.358731+00:00",
+      "final_url": "https://www.vodafone.co.uk/newscentre/press-release/new-vodafone-tv-netflix-hbo-max-17quid-a-month/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 76070,
+      "sha256": "65db114e7acf0f882cc97f8557a273d8b1858386aa602046183cc12c163ca7de",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.vodafone.co.uk/newscentre/press-release/new-vodafone-tv-netflix-hbo-max-17quid-a-month/",
+          "status": 200
+        }
+      ],
+      "title": "New Vodafone TV with Netflix and HBO Max for just £17 a month",
+      "meta_date": [
+        "2026-10-02T08:28:51+00:00"
+      ],
+      "disposition": "linked manifest candidate; identity exact, owner eligibility unverified",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-tv5g",
+      "key": "tv5g",
+      "url": "https://www.vodafone.co.uk/newscentre/press-release/vf-tv-5g-broadband-bundles-new-netflix-plan/",
+      "retrieved_at": "2026-12-30T11:08:59.359696+00:00",
+      "final_url": "https://www.vodafone.co.uk/newscentre/press-release/vf-tv-5g-broadband-bundles-new-netflix-plan/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 55697,
+      "sha256": "782f17e65d97e6fe4cb6234e6d72cb77a3ce3e705d592732543979fa87a3326b",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.vodafone.co.uk/newscentre/press-release/vf-tv-5g-broadband-bundles-new-netflix-plan/",
+          "status": 200
+        }
+      ],
+      "title": "5G Broadband customers can now get Vodafone TV bundles",
+      "meta_date": [
+        "2026-11-18T12:16:22+00:00"
+      ],
+      "disposition": "linked manifest candidate; identity exact, owner eligibility unverified",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-tvprod",
+      "key": "tvprod",
+      "url": "https://www.vodafone.co.uk/tv",
+      "retrieved_at": "2026-12-30T11:08:59.362885+00:00",
+      "final_url": "https://www.vodafone.co.uk/tv",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 851050,
+      "sha256": "3ee566f022b870d0235a20605907d49e8ba77daa1b391e4a70bb25ade3e31fea",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.vodafone.co.uk/tv",
+          "status": 200
+        }
+      ],
+      "title": "Our best TV packages | Vodafone UK",
+      "meta_date": [],
+      "disposition": "linked manifest candidate; identity exact, owner eligibility unverified",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-tvpriv",
+      "key": "tvpriv",
+      "url": "https://www.vodafone.co.uk/privacy/tv",
+      "retrieved_at": "2026-12-30T11:08:59.364647+00:00",
+      "final_url": "https://www.vodafone.co.uk/privacy/tv",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 391214,
+      "sha256": "5a15f96f60aa294a081ba35884dcc873bdbf110dd4c719ebe3b50409bd11aaaa",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.vodafone.co.uk/privacy/tv",
+          "status": 200
+        }
+      ],
+      "title": "Vodafone TV privacy supplement | Vodafone UK",
+      "meta_date": [],
+      "disposition": "linked manifest candidate; identity exact, owner eligibility unverified",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-netgselect",
+      "key": "netgselect",
+      "url": "https://www.netgem.com/en/news/netgems-pleio-platform-selected-vodafonethree-its-vodafone-television-and-entertainment",
+      "retrieved_at": "2026-12-30T11:08:59.367350+00:00",
+      "final_url": "https://www.netgem.com/en/news/netgems-pleio-platform-selected-vodafonethree-its-vodafone-television-and-entertainment",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 60616,
+      "sha256": "657631c52dce1e75fbad7e89bab2bc3fd005cc3da396be4939ee030ec4a5e542",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.netgem.com/en/news/netgems-pleio-platform-selected-vodafonethree-its-vodafone-television-and-entertainment",
+          "status": 200
+        }
+      ],
+      "title": "Netgem's PLEIO platform selected by VodafoneThree for its Vodafone television and entertainment service | Netgem Group",
+      "meta_date": [],
+      "disposition": "held/unavailable or inspected context only; no separate new claim derived",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-netglaunch",
+      "key": "netglaunch",
+      "url": "https://www.netgem.com/en/news/vodafonethree-launches-vodafone-tv-uk",
+      "retrieved_at": "2026-12-30T11:08:59.372919+00:00",
+      "final_url": "https://www.netgem.com/en/news/vodafonethree-launches-vodafone-tv-uk",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 59924,
+      "sha256": "45ef305868feb214084cbd0514027615ac32470ce5cede6659337041bddd21a6",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.netgem.com/en/news/vodafonethree-launches-vodafone-tv-uk",
+          "status": 200
+        }
+      ],
+      "title": "VodafoneThree launches Vodafone TV in the UK! | Netgem Group",
+      "meta_date": [],
+      "disposition": "held/unavailable or inspected context only; no separate new claim derived",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-netginvestors",
+      "key": "netginvestors",
+      "url": "https://www.netgem.com/en/investors/regulatory-press-releases",
+      "retrieved_at": "2026-12-30T11:08:59.375360+00:00",
+      "final_url": "https://www.netgem.com/en/investors/regulatory-press-releases",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 145463,
+      "sha256": "99e29af39db7d504624e38d30d9c15374302e8727ef6c4376a779d92ddfd8f34",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.netgem.com/en/investors/regulatory-press-releases",
+          "status": 200
+        }
+      ],
+      "title": "Regulated press releases | Netgem Group",
+      "meta_date": [],
+      "disposition": "held/unavailable or inspected context only; no separate new claim derived",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-netglaw",
+      "key": "netglaw",
+      "url": "https://www.smb.london/news/smb-advises-netgem-on-landmark-vodafonethree-tv-and-entertainment-platform-deal/",
+      "retrieved_at": "2026-12-30T11:08:59.383480+00:00",
+      "final_url": "https://www.smb.london/news/smb-advises-netgem-on-landmark-vodafonethree-tv-and-entertainment-platform-deal/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 70048,
+      "sha256": "130534b14ad5a599be7dd12b1afbc2b833cca5ecd2849b1b7691371fea825c4c",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.smb.london/news/smb-advises-netgem-on-landmark-vodafonethree-tv-and-entertainment-platform-deal/",
+          "status": 200
+        }
+      ],
+      "title": "\n SMB advises Netgem on landmark VodafoneThree TV and entertainment platform deal | Simons Muirhead Burton SMB advises Netgem on landmark VodafoneThree TV and entertainment platform deal | Simons Muirhead Burton",
+      "meta_date": [
+        "2026-10-16T14:12:57+00:00"
+      ],
+      "disposition": "held/unavailable or inspected context only; no separate new claim derived",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-netgq3pdf",
+      "key": "netgq3pdf",
+      "url": "https://www.netgem.com/sites/default/files/netgem/fichiers/investisseurs/communiques-de-presse-reglementes/2026%2010%2015%20CP%20PR%20Point%20activit%C3%A9%202026%20T3%20-%20Netgem%20-%20PROJET%20V2%20UK.pdf",
+      "retrieved_at": "2026-12-30T11:09:29.181117+00:00",
+      "final_url": "https://www.netgem.com/sites/default/files/netgem/fichiers/investisseurs/communiques-de-presse-reglementes/2026%2010%2015%20CP%20PR%20Point%20activit%C3%A9%202026%20T3%20-%20Netgem%20-%20PROJET%20V2%20UK.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 3419541,
+      "sha256": "83155219fce52a64ccd600ccb5ca1939f1cee9663cbee0bcd3514da05e368fe9",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.netgem.com/sites/default/files/netgem/fichiers/investisseurs/communiques-de-presse-reglementes/2026%2010%2015%20CP%20PR%20Point%20activit%C3%A9%202026%20T3%20-%20Netgem%20-%20PROJET%20V2%20UK.pdf",
+          "status": 200
+        }
+      ],
+      "disposition": "linked manifest candidate; identity exact, owner eligibility unverified",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-netgselectpdf",
+      "key": "netgselectpdf",
+      "url": "https://www.netgem.com/sites/default/files/netgem/fichiers/investisseurs/communiques-de-presse-reglementes/PR%20Netgem_Vodafone_%2003092026.pdf",
+      "retrieved_at": "2026-12-30T11:09:29.181574+00:00",
+      "final_url": "https://www.netgem.com/sites/default/files/netgem/fichiers/investisseurs/communiques-de-presse-reglementes/PR%20Netgem_Vodafone_%2003092026.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 231101,
+      "sha256": "e5ca10d9c67c2e939381e4f7f6b448aef6ffc5f1c9d560d0390b3614fc966404",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.netgem.com/sites/default/files/netgem/fichiers/investisseurs/communiques-de-presse-reglementes/PR%20Netgem_Vodafone_%2003092026.pdf",
+          "status": 200
+        }
+      ],
+      "disposition": "linked manifest candidate; identity exact, owner eligibility unverified",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-tvtermsindex",
+      "key": "tvtermsindex",
+      "url": "https://www.vodafone.co.uk/terms-and-conditions",
+      "retrieved_at": "2026-12-30T11:09:29.182478+00:00",
+      "final_url": "https://www.vodafone.co.uk/terms-and-conditions",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 351178,
+      "sha256": "c1ae1b483dd2743b7b68af2ac0c427a8ba5449a53e2c12124956171d044e72ba",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.vodafone.co.uk/terms-and-conditions",
+          "status": 200
+        }
+      ],
+      "title": "Vodafone Terms and Conditions | Vodafone UK",
+      "meta_date": [],
+      "disposition": "held/unavailable or inspected context only; no separate new claim derived",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-iDlive",
+      "key": "iDlive",
+      "url": "https://www.idmobile.co.uk/help-and-support/vodafone-three-merger",
+      "retrieved_at": "2026-12-30T11:09:29.188571+00:00",
+      "final_url": "https://www.idmobile.co.uk/help-and-support/vodafone-three-merger",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 5383,
+      "sha256": null,
+      "source_status": "held/not admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.idmobile.co.uk/help-and-support/vodafone-three-merger",
+          "status": 403
+        }
+      ],
+      "disposition": "held/unavailable or inspected context only; no separate new claim derived",
+      "normalized_http_status": "403",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-iDcoverage",
+      "key": "iDcoverage",
+      "url": "https://www.idmobile.co.uk/upgrades/coverage",
+      "retrieved_at": "2026-12-30T11:09:29.189305+00:00",
+      "final_url": "https://www.idmobile.co.uk/upgrades/coverage",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 5291,
+      "sha256": null,
+      "source_status": "held/not admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.idmobile.co.uk/upgrades/coverage",
+          "status": 403
+        }
+      ],
+      "disposition": "held/unavailable or inspected context only; no separate new claim derived",
+      "normalized_http_status": "403",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-iDdec",
+      "key": "iDdec",
+      "url": "https://community.idmobile.co.uk/coverage-network-24/is-id-mobile-using-the-joint-three-and-vodafone-network-where-available-98125",
+      "retrieved_at": "2026-12-30T11:09:29.190785+00:00",
+      "final_url": "https://community.idmobile.co.uk/coverage-network-24/is-id-mobile-using-the-joint-three-and-vodafone-network-where-available-98125",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 516036,
+      "sha256": "ccbfee1509fa0a96e5b1f5619a900e52dba84cf556e792a42ca9af68e381a64d",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://community.idmobile.co.uk/coverage-network-24/is-id-mobile-using-the-joint-three-and-vodafone-network-where-available-98125",
+          "status": 200
+        }
+      ],
+      "title": "Is ID Mobile using the joint Three and Vodafone network where available? | iD Mobile Community ",
+      "meta_date": [],
+      "disposition": "held/unavailable or inspected context only; no separate new claim derived",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-broadterms",
+      "key": "broadterms",
+      "url": "https://www.vodafone.co.uk/terms-and-conditions/broadband",
+      "retrieved_at": "2026-12-30T11:10:45.026701+00:00",
+      "final_url": "https://www.vodafone.co.uk/terms-and-conditions/broadband",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 486775,
+      "sha256": "68c87fd9e6b5452c4a32728f0d155c81335649f28c4bc5aa2034a4757d090981",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.vodafone.co.uk/terms-and-conditions/broadband",
+          "status": 200
+        }
+      ],
+      "title": "Vodafone Terms and Conditions | Vodafone UK",
+      "meta_date": [],
+      "disposition": "held/unavailable or inspected context only; no separate new claim derived",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-tvtermspdf",
+      "key": "tvtermspdf",
+      "url": "https://binaries.vodafone.co.uk/gbnnsauqav4t/36BKeM8aDVb7QYTAeDAwQM/70d186c03cf6fc38970f89cf79f152c1/vodafone-tv.pdf",
+      "retrieved_at": "2026-12-30T11:10:54.935699+00:00",
+      "final_url": "https://binaries.vodafone.co.uk/gbnnsauqav4t/36BKeM8aDVb7QYTAeDAwQM/70d186c03cf6fc38970f89cf79f152c1/vodafone-tv.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 442976,
+      "sha256": "a168a137cb01f17d97e093454523d3f4c8742bc1ba9af2306ee8ced77d7c4fa5",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://binaries.vodafone.co.uk/gbnnsauqav4t/36BKeM8aDVb7QYTAeDAwQM/70d186c03cf6fc38970f89cf79f152c1/vodafone-tv.pdf",
+          "status": 200
+        }
+      ],
+      "disposition": "linked manifest candidate; identity exact, owner eligibility unverified",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-tvapppdf",
+      "key": "tvapppdf",
+      "url": "https://binaries.vodafone.co.uk/gbnnsauqav4t/6Lqyscz7bjZQDDcx1JNMqB/1875296bcf2d69e214908e1a6b496e12/vodafone-tv-app.pdf",
+      "retrieved_at": "2026-12-30T11:10:54.936429+00:00",
+      "final_url": "https://binaries.vodafone.co.uk/gbnnsauqav4t/6Lqyscz7bjZQDDcx1JNMqB/1875296bcf2d69e214908e1a6b496e12/vodafone-tv-app.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 306971,
+      "sha256": "ad95373e673eab903a8240e8bd08fca74d020f2269504da83a00e173de4eece7",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://binaries.vodafone.co.uk/gbnnsauqav4t/6Lqyscz7bjZQDDcx1JNMqB/1875296bcf2d69e214908e1a6b496e12/vodafone-tv-app.pdf",
+          "status": 200
+        }
+      ],
+      "disposition": "linked manifest candidate; identity exact, owner eligibility unverified",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-tvboxpdf",
+      "key": "tvboxpdf",
+      "url": "https://binaries.vodafone.co.uk/gbnnsauqav4t/3WD1iWZe7vPzakIjRJFHkg/5f77d56baf9c89d048c84d1e94dc64ac/vodafone-tv-box.pdf",
+      "retrieved_at": "2026-12-30T11:10:54.938245+00:00",
+      "final_url": "https://binaries.vodafone.co.uk/gbnnsauqav4t/3WD1iWZe7vPzakIjRJFHkg/5f77d56baf9c89d048c84d1e94dc64ac/vodafone-tv-box.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 284133,
+      "sha256": "4ddfee8207e9a765bbfa25f41eb46fec27ee34fa9145dcfe7c54961f466da4eb",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://binaries.vodafone.co.uk/gbnnsauqav4t/3WD1iWZe7vPzakIjRJFHkg/5f77d56baf9c89d048c84d1e94dc64ac/vodafone-tv-box.pdf",
+          "status": 200
+        }
+      ],
+      "disposition": "linked manifest candidate; identity exact, owner eligibility unverified",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-tvantipdf",
+      "key": "tvantipdf",
+      "url": "https://binaries.vodafone.co.uk/gbnnsauqav4t/2E67MTzEJvpK2PkbmxCDtp/8b9e013be51b23314ea7cd2437291ffa/vodafone-tv-anti-piracy-policy.pdf",
+      "retrieved_at": "2026-12-30T11:10:54.945398+00:00",
+      "final_url": "https://binaries.vodafone.co.uk/gbnnsauqav4t/2E67MTzEJvpK2PkbmxCDtp/8b9e013be51b23314ea7cd2437291ffa/vodafone-tv-anti-piracy-policy.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 319220,
+      "sha256": "1242c7d674bd27bb9afb4c11ea6da505253f3fb1b6eb50c8451db763e371d4af",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://binaries.vodafone.co.uk/gbnnsauqav4t/2E67MTzEJvpK2PkbmxCDtp/8b9e013be51b23314ea7cd2437291ffa/vodafone-tv-anti-piracy-policy.pdf",
+          "status": 200
+        }
+      ],
+      "disposition": "linked manifest candidate; identity exact, owner eligibility unverified",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-S-WP2",
+      "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report",
+      "retrieved_at": "2026-12-30T11:08:33.329352+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 81185,
+      "sha256": "0959d5eb1494d17f20c64641d93275fc5153b4b4e26a55deadc66069bda0b82d",
+      "source_id": "R55-CITY-S-WP2",
+      "original_url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report",
+      "original_bytes_sha256": "0959d5eb1494d17f20c64641d93275fc5153b4b4e26a55deadc66069bda0b82d",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+      "source_operation": "No owner-approved reuse, admission, or expanded operation established",
+      "attempt_disposition": "new_candidate_original",
+      "disposition": "linked_manifest_clean",
+      "final_url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report",
+          "status": 200
+        }
+      ],
+      "publisher": "Building Digital UK / Department for Digital, Culture, Media & Sport; evaluation team GC Insight, Belmana and Darren Kilburn",
+      "title": "LFFN evaluation work package two report index",
+      "document_date": "2026-12-11",
+      "reporting_period": "Historical LFFN delivery, evaluation interviews and documentary review, published 11 Dec 2026",
+      "precise_scope": "Public evaluation scope and publication metadata",
+      "limitations": "Report index, not substantive enterprise result",
+      "key": "WP2",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "No exact stored URL or digest matched in retained clean pair ledger; prior claim novelty still independently reviewed",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-S-WP2REL",
+      "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/strengthening-relationships-and-partnership-working",
+      "retrieved_at": "2026-12-30T11:08:33.332301+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 193030,
+      "sha256": "1fa17d2d400741ca7269eb35231b923a538935db32b3083d938297f8605fcc86",
+      "source_id": "R55-CITY-S-WP2REL",
+      "original_url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/strengthening-relationships-and-partnership-working",
+      "original_bytes_sha256": "1fa17d2d400741ca7269eb35231b923a538935db32b3083d938297f8605fcc86",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+      "source_operation": "No owner-approved reuse, admission, or expanded operation established",
+      "attempt_disposition": "new_candidate_original",
+      "disposition": "linked_manifest_clean",
+      "final_url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/strengthening-relationships-and-partnership-working",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/strengthening-relationships-and-partnership-working",
+          "status": 200
+        }
+      ],
+      "publisher": "Building Digital UK / Department for Digital, Culture, Media & Sport; evaluation team GC Insight, Belmana and Darren Kilburn",
+      "title": "Strengthening relationships and partnership working",
+      "document_date": "2026-12-11",
+      "reporting_period": "Historical LFFN delivery, evaluation interviews and documentary review, published 11 Dec 2026",
+      "precise_scope": "Qualitative relationships between suppliers, BDUK and authorities; CityFibre named role observations",
+      "limitations": "Attribution based on interviews; non-exhaustive, no signed legal terms",
+      "key": "WP2REL",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "No exact stored URL or digest matched in retained clean pair ledger; prior claim novelty still independently reviewed",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-S-WP2APPENDIX",
+      "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/appendix-defining-the-knowledge-assets-of-lffn",
+      "retrieved_at": "2026-12-30T11:08:33.334942+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 90287,
+      "sha256": "88f67dc67f9212545f2c13386b8cf87f8c357fc7b2b24fe36f32314e7b29db32",
+      "source_id": "R55-CITY-S-WP2APPENDIX",
+      "original_url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/appendix-defining-the-knowledge-assets-of-lffn",
+      "original_bytes_sha256": "88f67dc67f9212545f2c13386b8cf87f8c357fc7b2b24fe36f32314e7b29db32",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+      "source_operation": "No owner-approved reuse, admission, or expanded operation established",
+      "attempt_disposition": "new_candidate_original",
+      "disposition": "linked_manifest_clean",
+      "final_url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/appendix-defining-the-knowledge-assets-of-lffn",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/appendix-defining-the-knowledge-assets-of-lffn",
+          "status": 200
+        }
+      ],
+      "publisher": "Building Digital UK / Department for Digital, Culture, Media & Sport; evaluation team GC Insight, Belmana and Darren Kilburn",
+      "title": "Appendix: defining the knowledge assets of LFFN",
+      "document_date": "2026-12-11",
+      "reporting_period": "Historical LFFN delivery, evaluation interviews and documentary review, published 11 Dec 2026",
+      "precise_scope": "PSAT model lineage, distinction from separate public-sector models",
+      "limitations": "Qualitative model genealogy; no financial causation",
+      "key": "WP2APPENDIX",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "No exact stored URL or digest matched in retained clean pair ledger; prior claim novelty still independently reviewed",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-S-TOOB",
+      "url": "https://cityfibre.com/news/cityfibre-and-toob-agree-strategic-relationship-in-industry-first",
+      "retrieved_at": "2026-12-30T11:08:33.337125+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 84471,
+      "sha256": "a68d44ccb95fc2947db1356dc3bae88b11e386ec3f8cd79c27c569cf09ae41ff",
+      "source_id": "R55-CITY-S-TOOB",
+      "original_url": "https://cityfibre.com/news/cityfibre-and-toob-agree-strategic-relationship-in-industry-first",
+      "original_bytes_sha256": "a68d44ccb95fc2947db1356dc3bae88b11e386ec3f8cd79c27c569cf09ae41ff",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+      "source_operation": "No owner-approved reuse, admission, or expanded operation established",
+      "attempt_disposition": "new_candidate_original",
+      "disposition": "linked_manifest_clean",
+      "final_url": "https://cityfibre.com/news/cityfibre-and-toob-agree-strategic-relationship-in-industry-first",
+      "redirect_chain": [
+        {
+          "url": "https://cityfibre.com/news/cityfibre-and-toob-agree-strategic-relationship-in-industry-first",
+          "status": 200
+        }
+      ],
+      "publisher": "CityFibre",
+      "title": "CityFibre and toob agree strategic relationship",
+      "document_date": "2022-11-22",
+      "reporting_period": "22 November 2022 announcement and summer 2023 expected integration",
+      "precise_scope": "Historical retail distribution agreement and proposed wholesale aggregation in southern England",
+      "limitations": "Two directions distinct; launch and future target not actual aggregate footprint",
+      "key": "TOOB",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "No exact stored URL or digest matched in retained clean pair ledger; prior claim novelty still independently reviewed",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-S-SWITCH",
+      "url": "https://cityfibre.com/help-support/i-already-have-full-fibre-broadband-how-do-i-switch-providers",
+      "retrieved_at": "2026-12-30T11:08:33.337880+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 83166,
+      "sha256": "cbe0021486ed53f57a1afac9dc856b031be2fd42bbc3f7d9b1c7747217601cac",
+      "source_id": "R55-CITY-S-SWITCH",
+      "original_url": "https://cityfibre.com/help-support/i-already-have-full-fibre-broadband-how-do-i-switch-providers",
+      "original_bytes_sha256": "cbe0021486ed53f57a1afac9dc856b031be2fd42bbc3f7d9b1c7747217601cac",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+      "source_operation": "No owner-approved reuse, admission, or expanded operation established",
+      "attempt_disposition": "new_candidate_original",
+      "disposition": "linked_manifest_clean",
+      "final_url": "https://cityfibre.com/help-support/i-already-have-full-fibre-broadband-how-do-i-switch-providers",
+      "redirect_chain": [
+        {
+          "url": "https://cityfibre.com/help-support/i-already-have-full-fibre-broadband-how-do-i-switch-providers",
+          "status": 200
+        }
+      ],
+      "publisher": "CityFibre",
+      "title": "I already have full fibre broadband, how do I switch providers?",
+      "document_date": "undated",
+      "reporting_period": "Captured 30 December 2026; guidance date not published",
+      "precise_scope": "Residential switch between ISPs on CityFibre network",
+      "limitations": "Conflicting customer guidance; original preserved as held comparator, no user instruction or currentness asserted",
+      "key": "SWITCH",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "Clean exact captured original; current operational claim held pending conflict reconciliation; do not serve switching instructions.",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-S-EXECUTIVESUMMARY",
+      "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/executive-summary",
+      "retrieved_at": "2026-12-30T11:09:00.115659+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 91213,
+      "sha256": "9a1c1eca2c4853dadf3be6b6b9c53b739a17284b3f62c87ab7f6fff0bcb553bc",
+      "disposition": "200_reviewed_not_used",
+      "attempt_disposition": "no_incremental_CityFibre_claim",
+      "reason": "WP2 supporting thematic chapter reviewed; no incremental CityFibre-specific observation included",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-S-INTRODUCTIONANDMETHODOLOGY",
+      "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/introduction-and-methodology",
+      "retrieved_at": "2026-12-30T11:09:00.119374+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 100979,
+      "sha256": "e2e7e9cddbbe2b7be56da408795bd0ab12f80a9f28f47dc21a3f4bad9226573a",
+      "source_id": "R55-CITY-S-INTRODUCTIONANDMETHODOLOGY",
+      "original_url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/introduction-and-methodology",
+      "original_bytes_sha256": "e2e7e9cddbbe2b7be56da408795bd0ab12f80a9f28f47dc21a3f4bad9226573a",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+      "source_operation": "No owner-approved reuse, admission, or expanded operation established",
+      "attempt_disposition": "new_candidate_original",
+      "disposition": "linked_manifest_clean",
+      "final_url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/introduction-and-methodology",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/introduction-and-methodology",
+          "status": 200
+        }
+      ],
+      "publisher": "Building Digital UK / Department for Digital, Culture, Media & Sport; evaluation team GC Insight, Belmana and Darren Kilburn",
+      "title": "Introduction and methodology",
+      "document_date": "2026-12-11",
+      "reporting_period": "Historical LFFN delivery, evaluation interviews and documentary review, published 11 Dec 2026",
+      "precise_scope": "LFFN WP2 methodology and evidence limits",
+      "limitations": "Qualitative interview-based contribution analysis, not monetised benefits or quantified counterfactual",
+      "key": "INTRODUCTIONANDMETHODOLOGY",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "No exact stored URL or digest matched in retained clean pair ledger; prior claim novelty still independently reviewed",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-S-BUILDINGCONFIDENCEANDCAPABILITY",
+      "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/building-confidence-and-capability",
+      "retrieved_at": "2026-12-30T11:09:00.120369+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 196572,
+      "sha256": "ded91173ae1f34b117d2d692d582dc1976e5b1d33c0f3e63f3144031c10d4e50",
+      "disposition": "200_reviewed_not_used",
+      "attempt_disposition": "no_incremental_CityFibre_claim",
+      "reason": "WP2 supporting thematic chapter reviewed; no incremental CityFibre-specific observation included",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-S-SCALINGANDREPLICATIONOFLFFNMODELS",
+      "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/scaling-and-replication-of-lffn-models",
+      "retrieved_at": "2026-12-30T11:09:00.123921+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 223954,
+      "sha256": "c300ba94176dd97f3156640bbece3f1e1c8ef5c86e84a1247330bbe07a341806",
+      "source_id": "R55-CITY-S-SCALINGANDREPLICATIONOFLFFNMODELS",
+      "original_url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/scaling-and-replication-of-lffn-models",
+      "original_bytes_sha256": "c300ba94176dd97f3156640bbece3f1e1c8ef5c86e84a1247330bbe07a341806",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+      "source_operation": "No owner-approved reuse, admission, or expanded operation established",
+      "attempt_disposition": "new_candidate_original",
+      "disposition": "linked_manifest_clean",
+      "final_url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/scaling-and-replication-of-lffn-models",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/scaling-and-replication-of-lffn-models",
+          "status": 200
+        }
+      ],
+      "publisher": "Building Digital UK / Department for Digital, Culture, Media & Sport; evaluation team GC Insight, Belmana and Darren Kilburn",
+      "title": "Scaling and replication of LFFN models",
+      "document_date": "2026-12-11",
+      "reporting_period": "Historical LFFN delivery, evaluation interviews and documentary review, published 11 Dec 2026",
+      "precise_scope": "York City Council case, public-sector fibre commercial arrangement; later London knowledge routes",
+      "limitations": "Qualitative evaluation; consultant team member identified York case, not independent contract original",
+      "key": "SCALINGANDREPLICATIONOFLFFNMODELS",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "No exact stored URL or digest matched in retained clean pair ledger; prior claim novelty still independently reviewed",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-S-INFORMINGTHEHUBSPRODUCT",
+      "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/informing-the-hubs-product",
+      "retrieved_at": "2026-12-30T11:09:00.127267+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 151211,
+      "sha256": "5ebeceaaa1bbab4b4ea226c47069bb12c257ee3ee5aa03b1e3dc3fac29b74d82",
+      "source_id": "R55-CITY-S-INFORMINGTHEHUBSPRODUCT",
+      "original_url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/informing-the-hubs-product",
+      "original_bytes_sha256": "5ebeceaaa1bbab4b4ea226c47069bb12c257ee3ee5aa03b1e3dc3fac29b74d82",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+      "source_operation": "No owner-approved reuse, admission, or expanded operation established",
+      "attempt_disposition": "new_candidate_original",
+      "disposition": "linked_manifest_clean",
+      "final_url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/informing-the-hubs-product",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/informing-the-hubs-product",
+          "status": 200
+        }
+      ],
+      "publisher": "Building Digital UK / Department for Digital, Culture, Media & Sport; evaluation team GC Insight, Belmana and Darren Kilburn",
+      "title": "Informing the Hubs product",
+      "document_date": "2026-12-11",
+      "reporting_period": "Historical LFFN delivery, evaluation interviews and documentary review, published 11 Dec 2026",
+      "precise_scope": "BDUK+CCS supplier engagement and public procurement framework design",
+      "limitations": "Interview-based procurement-model findings; not award, call-off, revenue or buyer intent",
+      "key": "INFORMINGTHEHUBSPRODUCT",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "No exact stored URL or digest matched in retained clean pair ledger; prior claim novelty still independently reviewed",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-S-LEARNINGANDDEVELOPMENTOFBDUKSTAFF",
+      "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/learning-and-development-of-bduk-staff",
+      "retrieved_at": "2026-12-30T11:09:00.128710+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 152726,
+      "sha256": "410d71fbfc3299e35c45dfc7dafe6a3a12a0047ed48a5b1265921c6d68550a53",
+      "disposition": "200_reviewed_not_used",
+      "attempt_disposition": "no_incremental_CityFibre_claim",
+      "reason": "WP2 supporting thematic chapter reviewed; no incremental CityFibre-specific observation included",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-S-CONCLUSIONS",
+      "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/conclusions",
+      "retrieved_at": "2026-12-30T11:09:07.454189+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 117396,
+      "sha256": "a5df07fb07312a31cfcabc1ec760748ddf01ca7f5ef37b76da59929bcd571fe7",
+      "disposition": "200_reviewed_not_used",
+      "attempt_disposition": "no_incremental_CityFibre_claim",
+      "reason": "WP2 supporting thematic chapter reviewed; no incremental CityFibre-specific observation included",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-S-OTS",
+      "url": "https://cityfibre.com/help-support/what-is-one-touch-switch",
+      "retrieved_at": "2026-12-30T11:09:07.462622+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 83206,
+      "sha256": "6a00c2cb652cd02b69225015b4c1ca746d0685fc0e1f8e4fe9c83bdf989da4b3",
+      "source_id": "R55-CITY-S-OTS",
+      "original_url": "https://cityfibre.com/help-support/what-is-one-touch-switch",
+      "original_bytes_sha256": "6a00c2cb652cd02b69225015b4c1ca746d0685fc0e1f8e4fe9c83bdf989da4b3",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+      "source_operation": "No owner-approved reuse, admission, or expanded operation established",
+      "attempt_disposition": "new_candidate_original",
+      "disposition": "linked_manifest_clean",
+      "final_url": "https://cityfibre.com/help-support/what-is-one-touch-switch",
+      "redirect_chain": [
+        {
+          "url": "https://cityfibre.com/help-support/what-is-one-touch-switch",
+          "status": 200
+        }
+      ],
+      "publisher": "CityFibre",
+      "title": "What is One Touch Switch?",
+      "document_date": "undated",
+      "reporting_period": "Captured 30 December 2026; page describes rule date 23 Oct 2024",
+      "precise_scope": "Residential broadband switching guidance and service responsibility",
+      "limitations": "No independent adjudication of current regulatory operation; conflict with separate help page",
+      "key": "OTS",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "Clean exact captured original; current operational claim held pending conflict reconciliation; do not serve switching instructions.",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-S-TOOBACTUAL",
+      "url": "https://www.toob.co.uk/news/33-new-towns-and-cities-to-benefit-from-toob/",
+      "retrieved_at": "2026-12-30T11:09:07.619226+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 74351,
+      "sha256": "248bfaa43eccfe24a237dd7a3881b88186178bd4a3fe864518f3701fafc34dfe",
+      "source_id": "R55-CITY-S-TOOBACTUAL",
+      "original_url": "https://www.toob.co.uk/news/33-new-towns-and-cities-to-benefit-from-toob/",
+      "original_bytes_sha256": "248bfaa43eccfe24a237dd7a3881b88186178bd4a3fe864518f3701fafc34dfe",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Public primary original; research-only capture and paraphrase; no Source admission",
+      "source_operation": "No owner-approved reuse, admission, or expanded operation established",
+      "attempt_disposition": "new_candidate_original",
+      "disposition": "linked_manifest_clean",
+      "final_url": "https://www.toob.co.uk/news/33-new-towns-and-cities-to-benefit-from-toob/",
+      "redirect_chain": [
+        {
+          "url": "https://www.toob.co.uk/news/33-new-towns-and-cities-to-benefit-from-toob/",
+          "status": 200
+        }
+      ],
+      "publisher": "toob",
+      "title": "toob full-fibre broadband launches to additional homes and towns",
+      "document_date": "2025-09-30",
+      "reporting_period": "30 September 2025 reported customers and launch scope",
+      "precise_scope": "Retail broadband across own network versus CityFibre wholesale access; England and Scotland",
+      "limitations": "Issuer reported rounded/lower bounds; availability not customer count, no proof of reciprocal wholesale integration",
+      "key": "TOOBACTUAL",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "No exact stored URL or digest matched in retained clean pair ledger; prior claim novelty still independently reviewed",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-A-YORK-DIRECT",
+      "status": "not_attempted",
+      "http_status": "not_attempted",
+      "attempt_disposition": "held_before_request",
+      "disposition": "held_before_request",
+      "publisher": "City of York Council",
+      "document_date": "2021-08-26",
+      "reason": "Registry search exposed decision locators containing session/query and meeting-pack query/fragment parameters; not fetched; require clean independently confirmed direct award original.",
+      "limitations": "Not fetched; no original digest, do not use indexed extract as claim evidence. WP2 source reports historical term separately.",
+      "normalized_http_status": "not_attempted",
+      "research_disposition": "held_before_request; no HTTP request attempted due existing hold"
+    },
+    {
+      "strand": "CITY",
+      "url": "https://cdn.cityfibre.com/reports/CityFibre-2023-Annual-Report.pdf",
+      "retrieved_at": "2026-12-29T11:05:35.134411+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "bytes": 2953822,
+      "sha256": "2389981d270b473e760acaa018544f3de7b06b6b044d2457a48ac669f4a99f47",
+      "id": "R55-CITY-S-CF23",
+      "retained_source_id": "R49-CITY-S-CF23",
+      "reviewed_at": "2026-12-30T11:18:02.039571+00:00",
+      "capture_mode": "Retained exact original local bytes hash revalidated; prior retrieval timestamp retained; no new network capture",
+      "source_id": "R55-CITY-S-CF23",
+      "key": "CF23",
+      "original_url": "https://cdn.cityfibre.com/reports/CityFibre-2023-Annual-Report.pdf",
+      "original_bytes_sha256": "2389981d270b473e760acaa018544f3de7b06b6b044d2457a48ac669f4a99f47",
+      "publisher": "CityFibre Infrastructure Holdings Limited",
+      "title": "Annual report and consolidated accounts 2023",
+      "document_date": "2024-04-24",
+      "reporting_period": "FY ended 31 December 2023; 2022 comparative",
+      "precise_scope": "CFIH consolidated accounts, 08772997; separate parent statements not mixed",
+      "limitations": "Exact prior candidate original, no owner eligibility; operating perimeter changes FY24–25.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Retained exact original hash revalidated locally; no Source permission or eligibility",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [
+        "RP-beb37ad34d39c5d0e96be3"
+      ],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "Exact prior candidate original bytes revalidated locally; independent current lifecycle and purpose/audience not established",
+      "redirect_chain": [
+        {
+          "url": "https://cdn.cityfibre.com/reports/CityFibre-2023-Annual-Report.pdf",
+          "status": 200
+        }
+      ],
+      "final_url": "https://cdn.cityfibre.com/reports/CityFibre-2023-Annual-Report.pdf",
+      "attempt_disposition": "reused_exact_retained_candidate_original",
+      "disposition": "reused_exact_retained_candidate_original",
+      "normalized_http_status": "200",
+      "exact_prior_capture_pair_ref": "RP-beb37ad34d39c5d0e96be3",
+      "research_disposition": "retained candidate exact revision revalidated in capture; no eligible reuse or new claim inferred"
+    },
+    {
+      "strand": "CITY",
+      "url": "https://cdn.cityfibre.com/Documents/CFIH-Group-2024-Accounts.pdf",
+      "retrieved_at": "2026-12-29T11:05:35.060995+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "bytes": 1332776,
+      "sha256": "3e22d8541183f560951f8010e3cacf0690a05c0acda3ac8d2a1c0e9711e45b81",
+      "id": "R55-CITY-S-CF24",
+      "retained_source_id": "R49-CITY-S-CF24",
+      "reviewed_at": "2026-12-30T11:18:02.039571+00:00",
+      "capture_mode": "Retained exact original local bytes hash revalidated; prior retrieval timestamp retained; no new network capture",
+      "source_id": "R55-CITY-S-CF24",
+      "key": "CF24",
+      "original_url": "https://cdn.cityfibre.com/Documents/CFIH-Group-2024-Accounts.pdf",
+      "original_bytes_sha256": "3e22d8541183f560951f8010e3cacf0690a05c0acda3ac8d2a1c0e9711e45b81",
+      "publisher": "CityFibre Infrastructure Holdings Limited",
+      "title": "Annual report and consolidated accounts 2024",
+      "document_date": "2025-05-28",
+      "reporting_period": "FY ended 31 December 2024; 2023 comparative",
+      "precise_scope": "CFIH consolidated accounts, 08772997; separate parent statements not mixed",
+      "limitations": "Exact prior candidate original, no owner eligibility. FY24 commitment comparator differs in FY25; hold trend.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Retained exact original hash revalidated locally; no Source permission or eligibility",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [
+        "RP-0635e690116f4fa25b64fe"
+      ],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "Exact prior candidate original bytes revalidated locally; independent current lifecycle and purpose/audience not established",
+      "redirect_chain": [
+        {
+          "url": "https://cdn.cityfibre.com/Documents/CFIH-Group-2024-Accounts.pdf",
+          "status": 200
+        }
+      ],
+      "final_url": "https://cdn.cityfibre.com/Documents/CFIH-Group-2024-Accounts.pdf",
+      "attempt_disposition": "reused_exact_retained_candidate_original",
+      "disposition": "reused_exact_retained_candidate_original",
+      "normalized_http_status": "200",
+      "exact_prior_capture_pair_ref": "RP-0635e690116f4fa25b64fe",
+      "research_disposition": "retained candidate exact revision revalidated in capture; no eligible reuse or new claim inferred"
+    },
+    {
+      "strand": "CITY",
+      "url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+      "retrieved_at": "2026-12-29T11:05:35.035680+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "bytes": 1188446,
+      "sha256": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+      "id": "R55-CITY-S-CF25",
+      "retained_source_id": "R49-CITY-S-CF25",
+      "reviewed_at": "2026-12-30T11:18:02.039571+00:00",
+      "capture_mode": "Retained exact original local bytes hash revalidated; prior retrieval timestamp retained; no new network capture",
+      "source_id": "R55-CITY-S-CF25",
+      "key": "CF25",
+      "original_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+      "original_bytes_sha256": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+      "publisher": "CityFibre Infrastructure Holdings Limited",
+      "title": "Signed group accounts 2025",
+      "document_date": "2026-04-30",
+      "reporting_period": "FY ended 31 December 2025; 2024 comparative",
+      "precise_scope": "CFIH consolidated audited accounts 08772997, not standalone 09759465 or UK-GVA",
+      "limitations": "Exact prior candidate original, no owner eligibility. FY24 capital commitments changed without reconciliation located; hold.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Retained exact original hash revalidated locally; no Source permission or eligibility",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [
+        "RP-333d36a9c8e5ce0e8ec4a7"
+      ],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "Exact prior candidate original bytes revalidated locally; independent current lifecycle and purpose/audience not established",
+      "redirect_chain": [
+        {
+          "url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+          "status": 200
+        }
+      ],
+      "final_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+      "attempt_disposition": "reused_exact_retained_candidate_original",
+      "disposition": "reused_exact_retained_candidate_original",
+      "normalized_http_status": "200",
+      "exact_prior_capture_pair_ref": "RP-333d36a9c8e5ce0e8ec4a7",
+      "research_disposition": "retained candidate exact revision revalidated in capture; no eligible reuse or new claim inferred"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-WHITE",
+      "url": "https://www.gov.uk/government/consultations/proposals-for-new-legislation-to-strengthen-the-security-and-resilience-of-critical-undersea-infrastructure-cui/critical-undersea-infrastructure-security-and-resilience-proposals-for-modernising-the-uks-legislation-white-paper",
+      "retrieved_at": "2026-12-30T11:07:58.768395+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 387800,
+      "sha256": "6a4b0503415f7ce9e17cfec4a5a826030f546c4d38a2914cc29c87baaa49df8b",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-CONSULT",
+      "url": "https://www.gov.uk/government/consultations/proposals-for-new-legislation-to-strengthen-the-security-and-resilience-of-critical-undersea-infrastructure-cui",
+      "retrieved_at": "2026-12-30T11:07:58.771110+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 78969,
+      "sha256": "46bb7ee13c5c4a59f96411e38aff5d0db52440ed6bf9f166637f0f7288019a37",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-COMMITTEE",
+      "url": "https://publications.parliament.uk/pa/jt5901/jtselect/jtnatsec/723/report.html",
+      "retrieved_at": "2026-12-30T11:07:58.776607+00:00",
+      "status": "403",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "normalized_http_status": "403",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-RESPONSE",
+      "url": "https://publications.parliament.uk/pa/jt5901/jtselect/jtnatsec/1574/report.html",
+      "retrieved_at": "2026-12-30T11:07:58.777120+00:00",
+      "status": "403",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "normalized_http_status": "403",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-REPAIR24",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2024-12-04/hl3205",
+      "retrieved_at": "2026-12-30T11:07:58.777661+00:00",
+      "status": "403",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "normalized_http_status": "403",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-MARINE",
+      "url": "https://www.gov.uk/guidance/marine-licensing-cables",
+      "retrieved_at": "2026-12-30T11:07:58.777946+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 78909,
+      "sha256": "561dabe48bdd05f415bddb470094cbe97e0d0786aaaf36bbe2274bf591c61bdf",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-MAINTENANCE",
+      "url": "https://globalmarine.co.uk/services/subsea-cable-maintenance/",
+      "retrieved_at": "2026-12-30T11:08:03.135616+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 201090,
+      "sha256": "3b799299e80b0e781db9ffd6c882e2ab814f4bad1e9cb76e0ec706b955a64b71",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-COORD",
+      "url": "https://committees.parliament.uk/committee/111/national-security-strategy-joint-committee/news/211009/government-strengthens-undersea-cables-coordination-following-committee-report/",
+      "retrieved_at": "2026-12-30T11:08:03.397623+00:00",
+      "status": "403",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "normalized_http_status": "403",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-ABNJ",
+      "url": "https://www.gov.uk/guidance/marine-licence-requirements-for-activities-in-areas-beyond-national-jurisdiction-abnj",
+      "retrieved_at": "2026-12-30T11:08:03.652875+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 99989,
+      "sha256": "d22b9654f6371310360a221848605d2c3f0336e5f4db5ccabc8a1da962ec21e4",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-ACMA",
+      "url": "https://www.acma2017.com/",
+      "retrieved_at": "2026-12-30T11:08:20.282534+00:00",
+      "status": "200",
+      "content_type": "text/html;charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 20599,
+      "sha256": "32f7c3f620b08e77ffb21057921ca666a29514b0e6f18ad95bc2dd756de5cde3",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-ACMAEXT",
+      "url": "https://globalmarine.co.uk/acma-2017-agreement-extended-to-the-end-of-2025-with-suppliers-global-marine-and-orange-marine/",
+      "retrieved_at": "2026-12-30T11:08:20.283340+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 91074,
+      "sha256": "c2a9fe57a9c3a8b2197ccf78a8bb3d6e4e5f800043c548137751005261435584",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-GMABOUT",
+      "url": "https://globalmarine.co.uk/about-us/about-global-marine/",
+      "retrieved_at": "2026-12-30T11:08:20.285522+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 106773,
+      "sha256": "b81de2df67879259d35aeddeb7fefaf28da77b74307c78888dab5e03cb4bb007",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-ORANGE",
+      "url": "https://wholesale.orange.com/wholesale/en/news/powering-global-subsea-connectivity-with-orange-marine.html",
+      "retrieved_at": "2026-12-30T11:08:20.291705+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 73893,
+      "sha256": "9d0ef6995a8c03d7d14c5702cb79d6ed6921dd643c54a922ed2e2373a6869186",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-QUESTION26",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-09/8471/",
+      "retrieved_at": "2026-12-30T11:08:20.293938+00:00",
+      "status": "403",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "normalized_http_status": "403",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-QUESTION25",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-06-13/59936/",
+      "retrieved_at": "2026-12-30T11:08:20.296226+00:00",
+      "status": "403",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "normalized_http_status": "403",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-QUESTION26SOVEREIGN",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-05-20/3606",
+      "retrieved_at": "2026-12-30T11:08:23.417532+00:00",
+      "status": "403",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "normalized_http_status": "403",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-GOV2026",
+      "url": "https://www.gov.uk/government/news/plan-to-toughen-protections-for-subsea-internet-cables-amid-heightened-russian-activity",
+      "retrieved_at": "2026-12-30T11:08:23.500273+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 78235,
+      "sha256": "8a45a854bf6064141b75acc3c7d871813caea622fabda0412ac42a0209c4f8cd",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-ROV",
+      "url": "https://globalmarine.co.uk/global-marine-selects-orange-marines-next-generation-alpha-rov/",
+      "retrieved_at": "2026-12-30T11:10:27.115960+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 92664,
+      "sha256": "156a83311a7a11e9bdcac58d9604ac52b23c035a6512be280382f15aafad8dfb",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-R100",
+      "url": "https://globalmarine.co.uk/global-marine-awarded-16-cable-r100-project-by-bt/",
+      "retrieved_at": "2026-12-30T11:10:27.120962+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 87923,
+      "sha256": "765574f7e5d1cc52c1448eebf22e4e9621c3a005b5fd6a082827e56b04c8eb68",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-ORSTED",
+      "url": "https://globalmarine.co.uk/global-marine-group-to-safeguard-orsteds-uk-power-cables-under-the-atlantic-cable-maintenance-agreement/",
+      "retrieved_at": "2026-12-30T11:10:27.122120+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 90057,
+      "sha256": "6daecb858e5aaf3260bf5828e1462199069aea01945dc08d88972f4b7a5e38d3",
+      "normalized_http_status": "200"
+    }
+  ],
+  "failed_capture_holds": [
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-iDlive",
+      "url": "https://www.idmobile.co.uk/help-and-support/vodafone-three-merger",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-iDcoverage",
+      "url": "https://www.idmobile.co.uk/upgrades/coverage",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-COMMITTEE",
+      "url": "https://publications.parliament.uk/pa/jt5901/jtselect/jtnatsec/723/report.html",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-RESPONSE",
+      "url": "https://publications.parliament.uk/pa/jt5901/jtselect/jtnatsec/1574/report.html",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-REPAIR24",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2024-12-04/hl3205",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-COORD",
+      "url": "https://committees.parliament.uk/committee/111/national-security-strategy-joint-committee/news/211009/government-strengthens-undersea-cables-coordination-following-committee-report/",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-QUESTION26",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-09/8471/",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-QUESTION25",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-06-13/59936/",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R55-UKTEL-QUESTION26SOVEREIGN",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-05-20/3606",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    }
+  ],
+  "held_before_request": [
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-A-YORK-DIRECT",
+      "url": null,
+      "http_status": null,
+      "action": "Preserve existing no-fetch hold; no substitute evidence."
+    }
+  ],
+  "held_discovery": [],
+  "redirect_only": [],
+  "discovery_only": [
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-netgselect",
+      "url": "https://www.netgem.com/en/news/netgems-pleio-platform-selected-vodafonethree-its-vodafone-television-and-entertainment",
+      "http_status": "200"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-netglaunch",
+      "url": "https://www.netgem.com/en/news/vodafonethree-launches-vodafone-tv-uk",
+      "http_status": "200"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-netginvestors",
+      "url": "https://www.netgem.com/en/investors/regulatory-press-releases",
+      "http_status": "200"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-netglaw",
+      "url": "https://www.smb.london/news/smb-advises-netgem-on-landmark-vodafonethree-tv-and-entertainment-platform-deal/",
+      "http_status": "200"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-tvtermsindex",
+      "url": "https://www.vodafone.co.uk/terms-and-conditions",
+      "http_status": "200"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-iDdec",
+      "url": "https://community.idmobile.co.uk/coverage-network-24/is-id-mobile-using-the-joint-three-and-vodafone-network-where-available-98125",
+      "http_status": "200"
+    },
+    {
+      "strand": "V3",
+      "id": "R55-V3-S-broadterms",
+      "url": "https://www.vodafone.co.uk/terms-and-conditions/broadband",
+      "http_status": "200"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-S-EXECUTIVESUMMARY",
+      "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/executive-summary",
+      "http_status": "200"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-S-BUILDINGCONFIDENCEANDCAPABILITY",
+      "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/building-confidence-and-capability",
+      "http_status": "200"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-S-LEARNINGANDDEVELOPMENTOFBDUKSTAFF",
+      "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/learning-and-development-of-bduk-staff",
+      "http_status": "200"
+    },
+    {
+      "strand": "CITY",
+      "id": "R55-CITY-S-CONCLUSIONS",
+      "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-two-report/conclusions",
+      "http_status": "200"
+    }
+  ],
+  "retained_capture_matches": [],
+  "query_bearing_ons_workbook": "original hold remains; no access, no stripping/reconstruction"
+}

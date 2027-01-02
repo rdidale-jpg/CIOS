@@ -1,0 +1,615 @@
+{
+  "mission_id": "R118-HMRC-DISPUTES",
+  "run_index": 118,
+  "slot_local": "2027-01-02 02:00 Europe/London",
+  "source_status": "Exact repeated original candidate revisions (9 new source-coordinate captures, 1 exact retained candidate source revision); none admitted by research. No eligible retained claim reuse demonstrated.",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+  "sources": [
+    {
+      "source_id": "R118-HMRC-S-A24",
+      "url": "https://www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2023-to-2024/hmrcs-annual-report-and-accounts-2023-to-2024-our-accountability",
+      "sha256": "fc9ac11a3ee9ccc4e11ee2150f21e26a13b526485e4dcff2967ec4b5ff5def61",
+      "retrieval_date": "2027-01-02",
+      "retrieval_time_context": "2 Jan 2027, 02:00 Europe/London scheduled mission; two capture starts UTC below",
+      "retrieval_starts_utc": [
+        "2027-01-02T01:58:39Z",
+        "2027-01-02T01:58:44Z"
+      ],
+      "exact_repeat_sha256": [
+        "fc9ac11a3ee9ccc4e11ee2150f21e26a13b526485e4dcff2967ec4b5ff5def61",
+        "fc9ac11a3ee9ccc4e11ee2150f21e26a13b526485e4dcff2967ec4b5ff5def61"
+      ],
+      "original_bytes": 706809,
+      "http_status": 200,
+      "returned_exact_url": "https://www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2023-to-2024/hmrcs-annual-report-and-accounts-2023-to-2024-our-accountability",
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "HM Revenue & Customs",
+      "title": "HMRC annual report and accounts 2023 to 2024: Our accountability",
+      "document_date": "2024-07-30 displayed; HTML meta first published 2024-10-04",
+      "reporting_period": "2023-04-01/2024-03-31 with 2022-23 comparator",
+      "scope": "HM Revenue & Customs (HMRC), civil tax dispute resolution service: alternative dispute resolution (ADR), internal statutory review, external tribunal and court interface, civil compliance governance, not HMRC complaints, tax receipts, whole department workload, court-system totals or legal advice.",
+      "locator": "Our accountability, Tax Assurance Commissioner report: HTML headings table-14-alternative-dispute-referrals, table-15-overview-of-outcomes-of-reviews, table-16-overview-of-tax-appeals, table-17-data-relating-to-decided-appeals",
+      "source_status": "candidate_not_admitted",
+      "operation": "Read-only public original repeated byte capture and scoped fact/locator extraction. No production Source permission, raw export, grant, canonical mutation or publication.",
+      "rights": "GOV.UK source footer and/or copyright notice states Open Government Licence v3.0, except where stated, Crown copyright. Licence URL https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Publisher attributed, facts only/paraphrases. Independent verification required for any exceptions, rights, operation, purpose and audience.",
+      "lifecycle": "No exact eligible admission, continued lifecycle or refresh authorization established. Independent owner verifies operation, purpose, audience, rights, currentness, conflict, withdrawal and lifecycle; no invented expiry.",
+      "limitations": "Single fiscal-year figures and overlapping comparator. Fiscal-year closures include applications from earlier tax years. Counts of cases, not unique people or application-year cohort. Displayed integer preserved without comma, note marker excluded only from value. HTML metadata updated 2026-09-30; actual captured bytes and display date stated, not a conjectured publication sequence.",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "static_exact_hits": [],
+      "comparison_disposition": "No exact URL/hash hit in current cumulative, cross-sector, held and main static source screens; candidate novelty only, not canonical novelty.",
+      "candidate_measure_selector": {
+        "metric": "cases_closed",
+        "exact_locator": "HTML XPath //*[@id='table-14-alternative-dispute-referrals']/following::table[1]/tbody/tr[8]/td[2], Cases closed row, 2023-24 column: 367 (note 1), unit case count; below-table note: prior-tax-year applications.",
+        "displayed_row_label": "Cases closed",
+        "displayed_period_column": "2023-24",
+        "displayed_value_with_note": "367 (note 1)",
+        "displayed_unit_context": "Case count from row label Cases closed; no scaled or monetary unit stated",
+        "reported_integer": "367",
+        "scope_context": "Alternative dispute referrals; ADR service annual closure flow",
+        "basis_context": "Source table following note/footnote 1: includes applications from a previous tax year",
+        "note": "Source-locator metadata for independent verification, not an independent proof or approved binding."
+      }
+    },
+    {
+      "source_id": "R118-HMRC-S-A25",
+      "url": "https://www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2024-to-2025/hmrcs-annual-report-and-accounts-2024-to-2025-our-accountability",
+      "sha256": "492f84d8d7a088aafaf37dc26a059953a9668bd5f1ebda7655f571b6a50fdbe5",
+      "retrieval_date": "2027-01-02",
+      "retrieval_time_context": "2 Jan 2027, 02:00 Europe/London scheduled mission; two capture starts UTC below",
+      "retrieval_starts_utc": [
+        "2027-01-02T01:58:39Z",
+        "2027-01-02T01:58:44Z"
+      ],
+      "exact_repeat_sha256": [
+        "492f84d8d7a088aafaf37dc26a059953a9668bd5f1ebda7655f571b6a50fdbe5",
+        "492f84d8d7a088aafaf37dc26a059953a9668bd5f1ebda7655f571b6a50fdbe5"
+      ],
+      "original_bytes": 882324,
+      "http_status": 200,
+      "returned_exact_url": "https://www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2024-to-2025/hmrcs-annual-report-and-accounts-2024-to-2025-our-accountability",
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "HM Revenue & Customs",
+      "title": "HMRC annual report and accounts 2024 to 2025: Our accountability",
+      "document_date": "2025-07-17 displayed; HTML meta first published 2025-09-26",
+      "reporting_period": "2024-04-01/2025-03-31 with 2023-24 comparator",
+      "scope": "HM Revenue & Customs (HMRC), civil tax dispute resolution service: alternative dispute resolution (ADR), internal statutory review, external tribunal and court interface, civil compliance governance, not HMRC complaints, tax receipts, whole department workload, court-system totals or legal advice.",
+      "locator": "Our accountability, Tax Assurance Commissioner report: HTML headings table-9-alternative-dispute-referrals, table-10-overview-of-outcomes-of-reviews, table-11-overview-of-tax-appeals, table-12-data-relating-to-decided-appeals",
+      "source_status": "candidate_not_admitted",
+      "operation": "Read-only public original repeated byte capture and scoped fact/locator extraction. No production Source permission, raw export, grant, canonical mutation or publication.",
+      "rights": "GOV.UK source footer and/or copyright notice states Open Government Licence v3.0, except where stated, Crown copyright. Licence URL https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Publisher attributed, facts only/paraphrases. Independent verification required for any exceptions, rights, operation, purpose and audience.",
+      "lifecycle": "No exact eligible admission, continued lifecycle or refresh authorization established. Independent owner verifies operation, purpose, audience, rights, currentness, conflict, withdrawal and lifecycle; no invented expiry.",
+      "limitations": "Fiscal-year closures include applications from previous tax years. Comparative 2023-24 figures reconcile; not separately appended. HTML metadata updated 2026-09-30; display date distinguished.",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "static_exact_hits": [],
+      "comparison_disposition": "No exact URL/hash hit in current cumulative, cross-sector, held and main static source screens; candidate novelty only, not canonical novelty.",
+      "candidate_measure_selector": {
+        "metric": "cases_closed",
+        "exact_locator": "HTML XPath //*[@id='table-9-alternative-dispute-referrals']/following::table[1]/tbody/tr[8]/td[2], Cases closed row, 2024-25 column: 521 (note), unit case count; below-table note: prior-tax-year applications.",
+        "displayed_row_label": "Cases closed",
+        "displayed_period_column": "2024-25",
+        "displayed_value_with_note": "521 (note)",
+        "displayed_unit_context": "Case count from row label Cases closed; no scaled or monetary unit stated",
+        "reported_integer": "521",
+        "scope_context": "Alternative dispute referrals; ADR service annual closure flow",
+        "basis_context": "Source table following note/footnote 1: includes applications from a previous tax year",
+        "note": "Source-locator metadata for independent verification, not an independent proof or approved binding."
+      }
+    },
+    {
+      "source_id": "R118-HMRC-S-P26",
+      "url": "https://assets.publishing.service.gov.uk/media/6a4f66c406e7256c331df8a2/HMRC_annual_report_and_accounts_2025_to_2026.pdf",
+      "sha256": "60c3bf382903629b2b0506fa6d1c130e1c54ec6d07c994b9c539fffc6bd1bb07",
+      "retrieval_date": "2027-01-02",
+      "retrieval_time_context": "2 Jan 2027, 02:00 Europe/London scheduled mission; two capture starts UTC below",
+      "retrieval_starts_utc": [
+        "2027-01-02T01:58:39Z",
+        "2027-01-02T01:58:45Z"
+      ],
+      "exact_repeat_sha256": [
+        "60c3bf382903629b2b0506fa6d1c130e1c54ec6d07c994b9c539fffc6bd1bb07",
+        "60c3bf382903629b2b0506fa6d1c130e1c54ec6d07c994b9c539fffc6bd1bb07"
+      ],
+      "original_bytes": 11329840,
+      "http_status": 200,
+      "returned_exact_url": "https://assets.publishing.service.gov.uk/media/6a4f66c406e7256c331df8a2/HMRC_annual_report_and_accounts_2025_to_2026.pdf",
+      "content_type": "application/pdf",
+      "publisher": "HM Revenue & Customs",
+      "title": "HMRC annual report and accounts 2025 to 2026",
+      "document_date": "2026-07-09 (ordered printed by House of Commons)",
+      "reporting_period": "2025-04-01/2026-03-31 with 2024-25 comparator",
+      "scope": "HM Revenue & Customs (HMRC), civil tax dispute resolution service: alternative dispute resolution (ADR), internal statutory review, external tribunal and court interface, civil compliance governance, not HMRC complaints, tax receipts, whole department workload, court-system totals or legal advice.",
+      "locator": "PDF physical pages 119–126 (printed 117–124): Tax Assurance Commissioner foreword; Table 10 ADR (physical 123, printed 121), Tables 11–12 (124/122), Table 13 (125/123), Table 14 (126/124); copyright page physical 4",
+      "source_status": "retained_exact_candidate_not_admitted",
+      "operation": "Read-only public original repeated byte capture and scoped fact/locator extraction. No production Source permission, raw export, grant, canonical mutation or publication.",
+      "rights": "Copyright page states Crown copyright 2026, Open Government Licence v3.0 except where otherwise stated. Attribution HM Revenue & Customs. No third-party copyrighted figures/artwork/raw source exported. Independent owner must verify source-specific rights and exact purpose, audience and operation.",
+      "lifecycle": "No exact eligible admission, continued lifecycle or refresh authorization established. Independent owner verifies operation, purpose, audience, rights, currentness, conflict, withdrawal and lifecycle; no invented expiry.",
+      "limitations": "Exact prior retained candidate revision recaptured, not eligible claim reuse. ADR closure footnote includes applications originating in earlier tax years. Cases resolved broad outcome; court settled and struck-out treatment explicitly differs across annual periods; protected tax estimate is not cash or revenue. No current assessment or source authorization follows.",
+      "prior_screen": {
+        "pairs": [
+          {
+            "file": "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-01.json",
+            "blob": "05b3c84bafc8390b2e1964c200b1bf4401de014b",
+            "pointer": "$.records[51]",
+            "ref": "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-01.json#$.records[51]",
+            "status": "retained_candidate_not_admitted_or_live_verified",
+            "pair_ref": "CG-RP-acb623c6712abd965390f9",
+            "url": "https://assets.publishing.service.gov.uk/media/6a4f66c406e7256c331df8a2/HMRC_annual_report_and_accounts_2025_to_2026.pdf",
+            "sha256": "60c3bf382903629b2b0506fa6d1c130e1c54ec6d07c994b9c539fffc6bd1bb07"
+          }
+        ],
+        "cross": [
+          {
+            "file": "2027-01-01-run-93-aviation-certification-cross-sector-review-pointers-01.json",
+            "blob": "e364bac687c5cf8cc5340fb2c63173a17a045250",
+            "pointer": "$.records[20]",
+            "ref": "2026-12-30-run-52-government-certification-source-manifest.json#$.exact_revision_pairs[20]",
+            "status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+            "pair_ref": null,
+            "url": null,
+            "sha256": "60c3bf382903629b2b0506fa6d1c130e1c54ec6d07c994b9c539fffc6bd1bb07"
+          },
+          {
+            "file": "2027-01-01-run-92-banking-certification-retained-cross-sector-pointers-01.json",
+            "blob": "99384c459f5435271548abbe577a4bf2e534ec08",
+            "pointer": "$.records[97]",
+            "ref": "2026-12-30-run-52-government-certification-source-manifest.json#$.exact_revision_pairs[20]",
+            "status": "cross-sector candidate revision; no eligibility transfer",
+            "pair_ref": null,
+            "url": "https://assets.publishing.service.gov.uk/media/6a4f66c406e7256c331df8a2/HMRC_annual_report_and_accounts_2025_to_2026.pdf",
+            "sha256": "60c3bf382903629b2b0506fa6d1c130e1c54ec6d07c994b9c539fffc6bd1bb07"
+          },
+          {
+            "file": "2026-12-30-run-52-government-certification-source-manifest.json",
+            "blob": "ef7778b1d4a0384f790efafccdfe25bd243246be",
+            "pointer": "$.exact_revision_pairs[20]",
+            "ref": "2026-12-30-run-52-government-certification-source-manifest.json#$.exact_revision_pairs[20]",
+            "status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+            "pair_ref": null,
+            "url": null,
+            "sha256": "60c3bf382903629b2b0506fa6d1c130e1c54ec6d07c994b9c539fffc6bd1bb07"
+          },
+          {
+            "file": "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-01.json",
+            "blob": "05b3c84bafc8390b2e1964c200b1bf4401de014b",
+            "pointer": "$.records[51]",
+            "ref": "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-01.json#$.records[51]",
+            "status": "retained_candidate_not_admitted_or_live_verified",
+            "pair_ref": "CG-RP-acb623c6712abd965390f9",
+            "url": "https://assets.publishing.service.gov.uk/media/6a4f66c406e7256c331df8a2/HMRC_annual_report_and_accounts_2025_to_2026.pdf",
+            "sha256": "60c3bf382903629b2b0506fa6d1c130e1c54ec6d07c994b9c539fffc6bd1bb07"
+          },
+          {
+            "file": "2027-01-01-run-100-government-certification-retained-inventory.json",
+            "blob": "dc5220dbb37708615431e58612327fecb9060ad9",
+            "pointer": "$.exact_government_candidate_revision_pairs[51]",
+            "ref": "2027-01-01-run-100-government-certification-retained-inventory.json#$.exact_government_candidate_revision_pairs[51]",
+            "status": "retained_candidate_not_admitted_or_live_verified",
+            "pair_ref": null,
+            "url": "https://assets.publishing.service.gov.uk/media/6a4f66c406e7256c331df8a2/HMRC_annual_report_and_accounts_2025_to_2026.pdf",
+            "sha256": "60c3bf382903629b2b0506fa6d1c130e1c54ec6d07c994b9c539fffc6bd1bb07"
+          }
+        ],
+        "holds": []
+      },
+      "static_exact_hits": [],
+      "comparison_disposition": "Retained exact prior research-source revision matches all observed prior hashes; newly located claim at Table 10 (not same-source canonical novelty). No retained eligible claim or Source permission established.",
+      "candidate_measure_selector": {
+        "metric": "cases_closed",
+        "exact_locator": "PDF physical p123 (printed p121), Table 10 Alternative dispute referrals, Cases closed row, 2025-26 column: 533 superscript 1, unit case count; footnote 1 includes applications from a previous tax year.",
+        "displayed_row_label": "Cases closed",
+        "displayed_period_column": "2025-26",
+        "displayed_value_with_note": "533¹",
+        "displayed_unit_context": "Case count from row label Cases closed; no scaled or monetary unit stated",
+        "reported_integer": "533",
+        "scope_context": "Alternative dispute referrals; ADR service annual closure flow",
+        "basis_context": "Source table following note/footnote 1: includes applications from a previous tax year",
+        "note": "Source-locator metadata for independent verification, not an independent proof or approved binding.",
+        "physical_page": 123,
+        "printed_page": 121,
+        "text_bbox_points_for_533": [
+          491.76,
+          453.0,
+          506.844,
+          465.285
+        ]
+      }
+    },
+    {
+      "source_id": "R118-HMRC-S-Q2",
+      "url": "https://www.gov.uk/government/publications/hmrc-performance-update-july-to-september-2026/hmrc-performance-data-2026-to-2027-quarter-2",
+      "sha256": "069822cf4c9d122b97efe92cd6e8f5739f1933ffc1558af8383a566e5502cffe",
+      "retrieval_date": "2027-01-02",
+      "retrieval_time_context": "2 Jan 2027, 02:00 Europe/London scheduled mission; two capture starts UTC below",
+      "retrieval_starts_utc": [
+        "2027-01-02T01:58:39Z",
+        "2027-01-02T01:58:44Z"
+      ],
+      "exact_repeat_sha256": [
+        "069822cf4c9d122b97efe92cd6e8f5739f1933ffc1558af8383a566e5502cffe",
+        "069822cf4c9d122b97efe92cd6e8f5739f1933ffc1558af8383a566e5502cffe"
+      ],
+      "original_bytes": 175225,
+      "http_status": 200,
+      "returned_exact_url": "https://www.gov.uk/government/publications/hmrc-performance-update-july-to-september-2026/hmrc-performance-data-2026-to-2027-quarter-2",
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "HM Revenue & Customs",
+      "title": "HMRC performance data 2026 to 2027: quarter 2",
+      "document_date": "2026-11-12",
+      "reporting_period": "2026-04-01/2026-09-30; Q1 2026-04-01/2026-06-30; Q2 2026-07-01/2026-09-30",
+      "scope": "HM Revenue & Customs (HMRC), civil tax dispute resolution service: alternative dispute resolution (ADR), internal statutory review, external tribunal and court interface, civil compliance governance, not HMRC complaints, tax receipts, whole department workload, court-system totals or legal advice.",
+      "locator": "HTML h3#reviews-and-litigation, h3#dispute-resolution and following table, h3#litigation and following table and Notes 1–2",
+      "source_status": "candidate_not_admitted",
+      "operation": "Read-only public original repeated byte capture and scoped fact/locator extraction. No production Source permission, raw export, grant, canonical mutation or publication.",
+      "rights": "GOV.UK source footer and/or copyright notice states Open Government Licence v3.0, except where stated, Crown copyright. Licence URL https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Publisher attributed, facts only/paraphrases. Independent verification required for any exceptions, rights, operation, purpose and audience.",
+      "lifecycle": "No exact eligible admission, continued lifecycle or refresh authorization established. Independent owner verifies operation, purpose, audience, rights, currentness, conflict, withdrawal and lifecycle; no invented expiry.",
+      "limitations": "Published provisional statistics; reported automated penalty review labels differ from annual automated penalties and default surcharge wording; no unverified splice. Only court/tribunal decisions, exclusions apply; no ADR closure interim stated. The previously drifting October monthly page remains held, not recaptured or substituted.",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "static_exact_hits": [],
+      "comparison_disposition": "No exact URL/hash hit in current cumulative, cross-sector, held and main static source screens; candidate novelty only, not canonical novelty."
+    },
+    {
+      "source_id": "R118-HMRC-S-CODE",
+      "url": "https://www.gov.uk/government/publications/resolving-tax-disputes/code-of-governance-for-resolving-tax-disputes",
+      "sha256": "3243d7810a8162a866118f1b57134e9ccac76c8dacc19e947fa4ccad266b01fc",
+      "retrieval_date": "2027-01-02",
+      "retrieval_time_context": "2 Jan 2027, 02:00 Europe/London scheduled mission; two capture starts UTC below",
+      "retrieval_starts_utc": [
+        "2027-01-02T01:58:39Z",
+        "2027-01-02T01:58:44Z"
+      ],
+      "exact_repeat_sha256": [
+        "3243d7810a8162a866118f1b57134e9ccac76c8dacc19e947fa4ccad266b01fc",
+        "3243d7810a8162a866118f1b57134e9ccac76c8dacc19e947fa4ccad266b01fc"
+      ],
+      "original_bytes": 113630,
+      "http_status": 200,
+      "returned_exact_url": "https://www.gov.uk/government/publications/resolving-tax-disputes/code-of-governance-for-resolving-tax-disputes",
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "HM Revenue & Customs",
+      "title": "Code of Governance for Resolving Tax Disputes",
+      "document_date": "2023-09-14 published; displayed revision 2024-09-12",
+      "reporting_period": "Dated code as published; not a measurement period",
+      "scope": "HM Revenue & Customs (HMRC), civil tax dispute resolution service: alternative dispute resolution (ADR), internal statutory review, external tribunal and court interface, civil compliance governance, not HMRC complaints, tax receipts, whole department workload, court-system totals or legal advice.",
+      "locator": "Sections 1–11; sections 4–7 commissioner remit, boards and approvals; 9–11 assurance, ADR, reviews and appeals",
+      "source_status": "candidate_not_admitted",
+      "operation": "Read-only public original repeated byte capture and scoped fact/locator extraction. No production Source permission, raw export, grant, canonical mutation or publication.",
+      "rights": "GOV.UK source footer and/or copyright notice states Open Government Licence v3.0, except where stated, Crown copyright. Licence URL https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Publisher attributed, facts only/paraphrases. Independent verification required for any exceptions, rights, operation, purpose and audience.",
+      "lifecycle": "No exact eligible admission, continued lifecycle or refresh authorization established. Independent owner verifies operation, purpose, audience, rights, currentness, conflict, withdrawal and lifecycle; no invented expiry.",
+      "limitations": "Published arrangements and thresholds, not a census of actual decisions, current statutory/legal advice, controls testing or independent CIOS review. Exceptions and full board criteria not reconstructed.",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "static_exact_hits": [],
+      "comparison_disposition": "No exact URL/hash hit in current cumulative, cross-sector, held and main static source screens; candidate novelty only, not canonical novelty."
+    },
+    {
+      "source_id": "R118-HMRC-S-CONS",
+      "url": "https://www.gov.uk/government/consultations/the-tax-administration-framework-review-improving-hmrcs-approach-to-dispute-resolution/the-tax-administration-framework-review-improving-hmrcs-approach-to-dispute-resolution",
+      "sha256": "e406bf899c70b6ea0360e1f798086c49e80fa735534ab9a5ac4a2c4772a7bd1b",
+      "retrieval_date": "2027-01-02",
+      "retrieval_time_context": "2 Jan 2027, 02:00 Europe/London scheduled mission; two capture starts UTC below",
+      "retrieval_starts_utc": [
+        "2027-01-02T01:58:46Z",
+        "2027-01-02T01:58:50Z"
+      ],
+      "exact_repeat_sha256": [
+        "e406bf899c70b6ea0360e1f798086c49e80fa735534ab9a5ac4a2c4772a7bd1b",
+        "e406bf899c70b6ea0360e1f798086c49e80fa735534ab9a5ac4a2c4772a7bd1b"
+      ],
+      "original_bytes": 255805,
+      "http_status": 200,
+      "returned_exact_url": "https://www.gov.uk/government/consultations/the-tax-administration-framework-review-improving-hmrcs-approach-to-dispute-resolution/the-tax-administration-framework-review-improving-hmrcs-approach-to-dispute-resolution",
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "HM Revenue & Customs",
+      "title": "The Tax Administration Framework Review – Improving HMRC’s approach to dispute resolution",
+      "document_date": "2025-04-28",
+      "reporting_period": "Consultation open 2025-04-28 to 2025-07-07",
+      "scope": "HM Revenue & Customs (HMRC), civil tax dispute resolution service: alternative dispute resolution (ADR), internal statutory review, external tribunal and court interface, civil compliance governance, not HMRC complaints, tax receipts, whole department workload, court-system totals or legal advice.",
+      "locator": "Summary; 1 Introduction; 3 awareness and digital support; 4 potential aligned appeals; 5 reforms to ADR access",
+      "source_status": "candidate_not_admitted",
+      "operation": "Read-only public original repeated byte capture and scoped fact/locator extraction. No production Source permission, raw export, grant, canonical mutation or publication.",
+      "rights": "GOV.UK source footer and/or copyright notice states Open Government Licence v3.0, except where stated, Crown copyright. Licence URL https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Publisher attributed, facts only/paraphrases. Independent verification required for any exceptions, rights, operation, purpose and audience.",
+      "lifecycle": "No exact eligible admission, continued lifecycle or refresh authorization established. Independent owner verifies operation, purpose, audience, rights, currentness, conflict, withdrawal and lifecycle; no invented expiry.",
+      "limitations": "Proposal and reported stakeholder feedback, not enacted policy. No realised adoption, digitally integrated product, implementation dates, savings or individual identities inferred.",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "static_exact_hits": [],
+      "comparison_disposition": "No exact URL/hash hit in current cumulative, cross-sector, held and main static source screens; candidate novelty only, not canonical novelty."
+    },
+    {
+      "source_id": "R118-HMRC-S-MAN",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/alternative-dispute-resolution-guidance/adrg01100",
+      "sha256": "0434f0f3aa695690eca4798106f4efbd26bb890c7ad1e3972ded0d2f1d873a5b",
+      "retrieval_date": "2027-01-02",
+      "retrieval_time_context": "2 Jan 2027, 02:00 Europe/London scheduled mission; two capture starts UTC below",
+      "retrieval_starts_utc": [
+        "2027-01-02T01:59:48Z",
+        "2027-01-02T01:59:52Z"
+      ],
+      "exact_repeat_sha256": [
+        "0434f0f3aa695690eca4798106f4efbd26bb890c7ad1e3972ded0d2f1d873a5b",
+        "0434f0f3aa695690eca4798106f4efbd26bb890c7ad1e3972ded0d2f1d873a5b"
+      ],
+      "original_bytes": 61121,
+      "http_status": 200,
+      "returned_exact_url": "https://www.gov.uk/hmrc-internal-manuals/alternative-dispute-resolution-guidance/adrg01100",
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "HM Revenue & Customs",
+      "title": "ADRG01100 – How does the process work in practice",
+      "document_date": "2023-02-01 published; displayed updated 2026-09-11",
+      "reporting_period": "Guidance at captured revision; not a realised SLA period",
+      "scope": "HM Revenue & Customs (HMRC), civil tax dispute resolution service: alternative dispute resolution (ADR), internal statutory review, external tribunal and court interface, civil compliance governance, not HMRC complaints, tax receipts, whole department workload, court-system totals or legal advice.",
+      "locator": "ADRG01100 main heading and five substantive paragraphs",
+      "source_status": "candidate_not_admitted",
+      "operation": "Read-only public original repeated byte capture and scoped fact/locator extraction. No production Source permission, raw export, grant, canonical mutation or publication.",
+      "rights": "GOV.UK source footer and/or copyright notice states Open Government Licence v3.0, except where stated, Crown copyright. Licence URL https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Publisher attributed, facts only/paraphrases. Independent verification required for any exceptions, rights, operation, purpose and audience.",
+      "lifecycle": "No exact eligible admission, continued lifecycle or refresh authorization established. Independent owner verifies operation, purpose, audience, rights, currentness, conflict, withdrawal and lifecycle; no invented expiry.",
+      "limitations": "Guidance states a suitability decision within 30 days and process aim of 4 months; no actual SLA outcome; Crown body access via Customer Compliance Manager; no individual data.",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "static_exact_hits": [],
+      "comparison_disposition": "No exact URL/hash hit in current cumulative, cross-sector, held and main static source screens; candidate novelty only, not canonical novelty."
+    },
+    {
+      "source_id": "R118-HMRC-S-EXT",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/alternative-dispute-resolution-guidance/adrg01200",
+      "sha256": "a169e9960a8113f5cb8d0e1e3668a2d73eaaa5f2f83ce5377ab407828bb6358d",
+      "retrieval_date": "2027-01-02",
+      "retrieval_time_context": "2 Jan 2027, 02:00 Europe/London scheduled mission; two capture starts UTC below",
+      "retrieval_starts_utc": [
+        "2027-01-02T01:59:48Z",
+        "2027-01-02T01:59:52Z"
+      ],
+      "exact_repeat_sha256": [
+        "a169e9960a8113f5cb8d0e1e3668a2d73eaaa5f2f83ce5377ab407828bb6358d",
+        "a169e9960a8113f5cb8d0e1e3668a2d73eaaa5f2f83ce5377ab407828bb6358d"
+      ],
+      "original_bytes": 60945,
+      "http_status": 200,
+      "returned_exact_url": "https://www.gov.uk/hmrc-internal-manuals/alternative-dispute-resolution-guidance/adrg01200",
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "HM Revenue & Customs",
+      "title": "ADRG01200 – The use of external mediators",
+      "document_date": "2023-02-01 published; displayed updated 2026-09-11",
+      "reporting_period": "Guidance at captured revision; not a contract period",
+      "scope": "HM Revenue & Customs (HMRC), civil tax dispute resolution service: alternative dispute resolution (ADR), internal statutory review, external tribunal and court interface, civil compliance governance, not HMRC complaints, tax receipts, whole department workload, court-system totals or legal advice.",
+      "locator": "ADRG01200 main heading and three substantive paragraphs",
+      "source_status": "candidate_not_admitted",
+      "operation": "Read-only public original repeated byte capture and scoped fact/locator extraction. No production Source permission, raw export, grant, canonical mutation or publication.",
+      "rights": "GOV.UK source footer and/or copyright notice states Open Government Licence v3.0, except where stated, Crown copyright. Licence URL https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Publisher attributed, facts only/paraphrases. Independent verification required for any exceptions, rights, operation, purpose and audience.",
+      "lifecycle": "No exact eligible admission, continued lifecycle or refresh authorization established. Independent owner verifies operation, purpose, audience, rights, currentness, conflict, withdrawal and lifecycle; no invented expiry.",
+      "limitations": "Optional accredited external mediator is taxpayer-funded at applicant choice; no identified provider, HMRC procurement, amount, revenue, relationship lifecycle or counterparty population asserted.",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "static_exact_hits": [],
+      "comparison_disposition": "No exact URL/hash hit in current cumulative, cross-sector, held and main static source screens; candidate novelty only, not canonical novelty."
+    },
+    {
+      "source_id": "R118-HMRC-S-ADR",
+      "url": "https://www.gov.uk/guidance/tax-disputes-alternative-dispute-resolution-adr",
+      "sha256": "8cd1111ba82f29db8b2cdae964fbed929098207f38a264b51cca4b7598a62f14",
+      "retrieval_date": "2027-01-02",
+      "retrieval_time_context": "2 Jan 2027, 02:00 Europe/London scheduled mission; two capture starts UTC below",
+      "retrieval_starts_utc": [
+        "2027-01-02T01:59:48Z",
+        "2027-01-02T01:59:52Z"
+      ],
+      "exact_repeat_sha256": [
+        "8cd1111ba82f29db8b2cdae964fbed929098207f38a264b51cca4b7598a62f14",
+        "8cd1111ba82f29db8b2cdae964fbed929098207f38a264b51cca4b7598a62f14"
+      ],
+      "original_bytes": 100248,
+      "http_status": 200,
+      "returned_exact_url": "https://www.gov.uk/guidance/tax-disputes-alternative-dispute-resolution-adr",
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "HM Revenue & Customs",
+      "title": "Use alternative dispute resolution to settle a tax dispute",
+      "document_date": "2014-12-08 published; displayed revised 2024-01-24",
+      "reporting_period": "Guidance revision applicable scope to verify; prior displayed revision",
+      "scope": "HM Revenue & Customs (HMRC), civil tax dispute resolution service: alternative dispute resolution (ADR), internal statutory review, external tribunal and court interface, civil compliance governance, not HMRC complaints, tax receipts, whole department workload, court-system totals or legal advice.",
+      "locator": "Headings How ADR works; What ADR can be used for; When you can apply; How to apply; What happens next; If your application is rejected; Updates",
+      "source_status": "candidate_not_admitted",
+      "operation": "Read-only public original repeated byte capture and scoped fact/locator extraction. No production Source permission, raw export, grant, canonical mutation or publication.",
+      "rights": "GOV.UK source footer and/or copyright notice states Open Government Licence v3.0, except where stated, Crown copyright. Licence URL https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Publisher attributed, facts only/paraphrases. Independent verification required for any exceptions, rights, operation, purpose and audience.",
+      "lifecycle": "No exact eligible admission, continued lifecycle or refresh authorization established. Independent owner verifies operation, purpose, audience, rights, currentness, conflict, withdrawal and lifecycle; no invented expiry.",
+      "limitations": "Public guidance, not enacted reform/law or actual service throughput. Direct and indirect tax routes differ; do not infer FY26 widened eligibility from 2024 text. Contact details, persons and forms not exported.",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "static_exact_hits": [],
+      "comparison_disposition": "No exact URL/hash hit in current cumulative, cross-sector, held and main static source screens; candidate novelty only, not canonical novelty."
+    },
+    {
+      "source_id": "R118-HMRC-S-LSS",
+      "url": "https://www.gov.uk/government/publications/litigation-and-settlement-strategy-lss",
+      "sha256": "e840deb29446ec87112667ad493280bcf23a727ffd7d5177fc27d078f0437a53",
+      "retrieval_date": "2027-01-02",
+      "retrieval_time_context": "2 Jan 2027, 02:00 Europe/London scheduled mission; two capture starts UTC below",
+      "retrieval_starts_utc": [
+        "2027-01-02T01:59:48Z",
+        "2027-01-02T01:59:51Z"
+      ],
+      "exact_repeat_sha256": [
+        "e840deb29446ec87112667ad493280bcf23a727ffd7d5177fc27d078f0437a53",
+        "e840deb29446ec87112667ad493280bcf23a727ffd7d5177fc27d078f0437a53"
+      ],
+      "original_bytes": 72532,
+      "http_status": 200,
+      "returned_exact_url": "https://www.gov.uk/government/publications/litigation-and-settlement-strategy-lss",
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "HM Revenue & Customs",
+      "title": "Litigation and Settlement Strategy (LSS)",
+      "document_date": "2011-07-15 published; displayed revised 2017-10-30",
+      "reporting_period": "Captured public landing page, not revised 2026 strategy",
+      "scope": "HM Revenue & Customs (HMRC), civil tax dispute resolution service: alternative dispute resolution (ADR), internal statutory review, external tribunal and court interface, civil compliance governance, not HMRC complaints, tax receipts, whole department workload, court-system totals or legal advice.",
+      "locator": "Details; Updates; link to commentary PDF",
+      "source_status": "candidate_not_admitted",
+      "operation": "Read-only public original repeated byte capture and scoped fact/locator extraction. No production Source permission, raw export, grant, canonical mutation or publication.",
+      "rights": "GOV.UK source footer and/or copyright notice states Open Government Licence v3.0, except where stated, Crown copyright. Licence URL https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Publisher attributed, facts only/paraphrases. Independent verification required for any exceptions, rights, operation, purpose and audience.",
+      "lifecycle": "No exact eligible admission, continued lifecycle or refresh authorization established. Independent owner verifies operation, purpose, audience, rights, currentness, conflict, withdrawal and lifecycle; no invented expiry.",
+      "limitations": "Landing content describes civil law framework irrespective of means of resolution. Referenced commentary not newly fetched. Does not establish completion of FY26 autumn LSS update; verify latest adopted authoritative text.",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "static_exact_hits": [],
+      "comparison_disposition": "No exact URL/hash hit in current cumulative, cross-sector, held and main static source screens; candidate novelty only, not canonical novelty."
+    }
+  ],
+  "held_metadata": [
+    {
+      "hold_id": "R118-HMRC-H01",
+      "url": "https://www.gov.uk/government/publications/hmrc-performance-update-october-2026/hmrc-performance-data-2026-to-2027-october",
+      "status": "retained earlier drift/hold; not retrieved this mission",
+      "prior_exact_screen_hits": [
+        {
+          "file": "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-02.json",
+          "blob": "504b3ea6060cdd62df59db586cfd4b0758b71c4b",
+          "pointer": "$.records[209]",
+          "ref": "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-05.json#$.records[163]",
+          "url": "https://www.gov.uk/government/publications/hmrc-performance-update-october-2026/hmrc-performance-data-2026-to-2027-october",
+          "sha256": "101f1c88c7bc9caedd604c13da72cf24a339b4400e94fb3518b6e66e5a03cb55",
+          "status": "retained_candidate_not_admitted_or_live_verified"
+        },
+        {
+          "file": "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-02.json",
+          "blob": "504b3ea6060cdd62df59db586cfd4b0758b71c4b",
+          "pointer": "$.records[210]",
+          "ref": "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-05.json#$.records[164]",
+          "url": "https://www.gov.uk/government/publications/hmrc-performance-update-october-2026/hmrc-performance-data-2026-to-2027-october",
+          "sha256": "c63cc8cd9aba06a427bb13d848dd890e3f21e385040e3222df4c601ce798ecd5",
+          "status": "retained_candidate_not_admitted_or_live_verified"
+        },
+        {
+          "file": "2027-01-01-run-94-government-certification-source-manifest.json",
+          "blob": "96927be6b10b26368468f8a5be37987a0366d52e",
+          "pointer": "$.excluded_preliminary_reconnaissance[7]",
+          "ref": "2027-01-01-run-94-government-certification-source-manifest.json#$.excluded_preliminary_reconnaissance[7]",
+          "url": "https://www.gov.uk/government/publications/hmrc-performance-update-october-2026/hmrc-performance-data-2026-to-2027-october",
+          "sha256": "e96f2f4bef8539b8c44d32be0a8d13e61a8c16bc51c71921d4a83454b8ef3967",
+          "status": null
+        },
+        {
+          "file": "2027-01-01-run-95-energy-certification-retained-inventory.json",
+          "blob": "7df1c4c2141a2d86185314afbf010172119acdb0",
+          "pointer": "$.R89_to_R94_direct_comparator_pointers.hold[462]",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "url": "https://www.gov.uk/government/publications/hmrc-performance-update-october-2026/hmrc-performance-data-2026-to-2027-october",
+          "sha256": "e96f2f4bef8539b8c44d32be0a8d13e61a8c16bc51c71921d4a83454b8ef3967",
+          "status": null
+        },
+        {
+          "file": "2027-01-01-run-96-technology-certification-retained-inventory.json",
+          "blob": "1484968c4eaf01994e62bb795a3f446e071612fa",
+          "pointer": "$.latest_direct_source_screen_positions.holds[308]",
+          "ref": "2027-01-01-run-94-government-certification-source-manifest.json#$.excluded_preliminary_reconnaissance[7]",
+          "url": "https://www.gov.uk/government/publications/hmrc-performance-update-october-2026/hmrc-performance-data-2026-to-2027-october",
+          "sha256": "e96f2f4bef8539b8c44d32be0a8d13e61a8c16bc51c71921d4a83454b8ef3967",
+          "status": null
+        },
+        {
+          "file": "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-02.json",
+          "blob": "504b3ea6060cdd62df59db586cfd4b0758b71c4b",
+          "pointer": "$.records[209]",
+          "ref": "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-05.json#$.records[163]",
+          "url": "https://www.gov.uk/government/publications/hmrc-performance-update-october-2026/hmrc-performance-data-2026-to-2027-october",
+          "sha256": "101f1c88c7bc9caedd604c13da72cf24a339b4400e94fb3518b6e66e5a03cb55",
+          "status": "retained_candidate_not_admitted_or_live_verified"
+        },
+        {
+          "file": "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-02.json",
+          "blob": "504b3ea6060cdd62df59db586cfd4b0758b71c4b",
+          "pointer": "$.records[210]",
+          "ref": "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-05.json#$.records[164]",
+          "url": "https://www.gov.uk/government/publications/hmrc-performance-update-october-2026/hmrc-performance-data-2026-to-2027-october",
+          "sha256": "c63cc8cd9aba06a427bb13d848dd890e3f21e385040e3222df4c601ce798ecd5",
+          "status": "retained_candidate_not_admitted_or_live_verified"
+        },
+        {
+          "file": "2027-01-01-run-100-government-certification-retained-inventory.json",
+          "blob": "dc5220dbb37708615431e58612327fecb9060ad9",
+          "pointer": "$.exact_government_candidate_revision_pairs[659]",
+          "ref": "2027-01-01-run-100-government-certification-retained-inventory.json#$.exact_government_candidate_revision_pairs[659]",
+          "url": "https://www.gov.uk/government/publications/hmrc-performance-update-october-2026/hmrc-performance-data-2026-to-2027-october",
+          "sha256": "101f1c88c7bc9caedd604c13da72cf24a339b4400e94fb3518b6e66e5a03cb55",
+          "status": "retained_candidate_not_admitted_or_live_verified"
+        },
+        {
+          "file": "2027-01-01-run-100-government-certification-retained-inventory.json",
+          "blob": "dc5220dbb37708615431e58612327fecb9060ad9",
+          "pointer": "$.exact_government_candidate_revision_pairs[660]",
+          "ref": "2027-01-01-run-100-government-certification-retained-inventory.json#$.exact_government_candidate_revision_pairs[660]",
+          "url": "https://www.gov.uk/government/publications/hmrc-performance-update-october-2026/hmrc-performance-data-2026-to-2027-october",
+          "sha256": "c63cc8cd9aba06a427bb13d848dd890e3f21e385040e3222df4c601ce798ecd5",
+          "status": "retained_candidate_not_admitted_or_live_verified"
+        },
+        {
+          "file": "2027-01-01-run-94-government-certification-source-manifest.json",
+          "blob": "96927be6b10b26368468f8a5be37987a0366d52e",
+          "pointer": "$.excluded_preliminary_reconnaissance[7]",
+          "ref": "2027-01-01-run-94-government-certification-source-manifest.json#$.excluded_preliminary_reconnaissance[7]",
+          "url": "https://www.gov.uk/government/publications/hmrc-performance-update-october-2026/hmrc-performance-data-2026-to-2027-october",
+          "sha256": "e96f2f4bef8539b8c44d32be0a8d13e61a8c16bc51c71921d4a83454b8ef3967",
+          "status": null
+        },
+        {
+          "file": "2027-01-01-run-95-energy-certification-retained-inventory.json",
+          "blob": "7df1c4c2141a2d86185314afbf010172119acdb0",
+          "pointer": "$.R89_to_R94_direct_comparator_pointers.hold[462]",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "url": "https://www.gov.uk/government/publications/hmrc-performance-update-october-2026/hmrc-performance-data-2026-to-2027-october",
+          "sha256": "e96f2f4bef8539b8c44d32be0a8d13e61a8c16bc51c71921d4a83454b8ef3967",
+          "status": null
+        },
+        {
+          "file": "2027-01-01-run-96-technology-certification-retained-inventory.json",
+          "blob": "1484968c4eaf01994e62bb795a3f446e071612fa",
+          "pointer": "$.latest_direct_source_screen_positions.holds[308]",
+          "ref": "2027-01-01-run-94-government-certification-source-manifest.json#$.excluded_preliminary_reconnaissance[7]",
+          "url": "https://www.gov.uk/government/publications/hmrc-performance-update-october-2026/hmrc-performance-data-2026-to-2027-october",
+          "sha256": "e96f2f4bef8539b8c44d32be0a8d13e61a8c16bc51c71921d4a83454b8ef3967",
+          "status": null
+        },
+        {
+          "file": "2027-01-01-run-94-government-certification-source-manifest.json",
+          "blob": "96927be6b10b26368468f8a5be37987a0366d52e",
+          "pointer": "$.excluded_preliminary_reconnaissance[7]",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "url": "https://www.gov.uk/government/publications/hmrc-performance-update-october-2026/hmrc-performance-data-2026-to-2027-october",
+          "sha256": "e96f2f4bef8539b8c44d32be0a8d13e61a8c16bc51c71921d4a83454b8ef3967",
+          "status": null
+        }
+      ],
+      "disposition": "R94 excluded new bytes against distinct prior revisions; preserve all earlier pointers. No source-index alias or facts extracted from drifting URL. Independently obtain stable current original without rewriting past revision."
+    }
+  ],
+  "comparison_scope": "Current cumulative government 1,214 exact-pair positions, cross-sector 33,488 positions, held 37,200 positions plus current main candidate revisions, P70 reconciliation and F3 Source-Use-Register. Source-coordinate comparison plus 8,950 historical atomic metrics/73 files and retained HMRC artefacts screened for ADR closed counts. No same-subject closed ADR annual measures found; prior R22 complaints, R46 Large Business enquiry case timings, R106 WMBC compliance and R112 TSS different populations. P26 overlaps exact source previously but not these claim selectors. Actual canonical novelty remains independent. Earlier obligations retained.",
+  "source_policy": "Owner standing Source direction in issue #841 comment 8284644052, latest commission 8296182791 research-only; no permission/readback inferred. Preserve earlier Source holds including ONS workbook; no direct Source mutation."
+}

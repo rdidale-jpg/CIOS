@@ -1,0 +1,2822 @@
+{
+  "scope": "Research only exact primary revisions; current bundled pins not eligibility; held aliases never admitted",
+  "counts": {
+    "exact_original_pairs": 26,
+    "evidence_linked_pairs": 26,
+    "prior_banking_exact_pairs": 5,
+    "not_in_reconciled_banking_pair_index": 21,
+    "same_literal_url_other_historical_digest_pairs_not_proof_of_revision": 0,
+    "bundled_current_pairs_not_proof_of_eligibility": 0,
+    "held_or_unresolved_source_aliases": 0,
+    "explicit_strand_hold_rows": 115,
+    "prior_failed_response_same_url_pairs_not_revision_changes": 0,
+    "capture_exact_retained_pairs_not_evidence_linked": 0,
+    "retained_originals_local_rehash_no_http": 5,
+    "retained_locator_not_refetched_count": 1,
+    "failed_capture_attempts": 3,
+    "held_before_request_count": 2,
+    "excluded_held_discovery_response_count": 0,
+    "redirect_only_count": 0,
+    "discovery_only_not_relied_on_count": 8
+  },
+  "exact_revision_pairs": [
+    {
+      "revision_key": "R56-SRC-8ced80555f48ce43a943",
+      "exact_original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2023/q4/2023-lbg-fy-pillar-3.pdf",
+      "sha256": "588c054d1757b72a273557ae1d0b53cb71e15d1fa483ce55e353eed92776a641",
+      "prior_banking_revision_match": true,
+      "prior_pair_ref": "BANK-RP-35353e17f93f8e0d61c96a",
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D56-LBG-S-P23"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-LBG-01",
+        "R56-LBG-02",
+        "R56-LBG-03",
+        "R56-LBG-04",
+        "R56-LBG-05",
+        "R56-LBG-06",
+        "R56-LBG-07",
+        "R56-LBG-08",
+        "R56-LBG-09",
+        "R56-LBG-10",
+        "R56-LBG-11",
+        "R56-LBG-12",
+        "R56-LBG-13",
+        "R56-LBG-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Lloyds Banking Group plc",
+      "title": "2023 year-end Pillar 3 disclosures",
+      "document_date": "31 December 2023 (cover reporting date; release day not established)",
+      "reporting_period": "31 Dec 2023",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D56-LBG-S-P23",
+          "retrieved_at": "2026-12-29T23:57:58.612903+00:00",
+          "bytes": 2830558,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Previously captured, exact clean candidate primary document URL+SHA256 rehashed locally and new tables read on 30 Dec 2026. Original retrieval timestamp preserved; no new HTTP attempt, Source operation, owner eligibility or lifecycle change.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulatory accounting consolidation for Group banking/investment operations; insurer equity subject to special regulatory treatment, not consolidated IFRS group or UK geographic measure. Reported regulatory quantities, not GVA. Disclosure unaudited unless expressly indicated."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-7c56bf2d37c7072840f2",
+      "exact_original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2024/q4/2024-lbg-fy-pillar-3.pdf",
+      "sha256": "3cd7dc96f380d7810aa10b87a7e0c34d8b67c5271ab13071fe7b8895f7132df0",
+      "prior_banking_revision_match": true,
+      "prior_pair_ref": "BANK-RP-efe15b7e7c233a183bdb24",
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D56-LBG-S-P24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-LBG-01",
+        "R56-LBG-02",
+        "R56-LBG-03",
+        "R56-LBG-04",
+        "R56-LBG-05",
+        "R56-LBG-06",
+        "R56-LBG-07",
+        "R56-LBG-08",
+        "R56-LBG-09",
+        "R56-LBG-10",
+        "R56-LBG-11",
+        "R56-LBG-12",
+        "R56-LBG-13",
+        "R56-LBG-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Lloyds Banking Group plc",
+      "title": "2024 year-end Pillar 3 disclosures",
+      "document_date": "2025-02-20",
+      "reporting_period": "31 Dec 2024",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D56-LBG-S-P24",
+          "retrieved_at": "2026-12-29T23:57:58.611760+00:00",
+          "bytes": 2456873,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Previously captured, exact clean candidate primary document URL+SHA256 rehashed locally and new tables read on 30 Dec 2026. Original retrieval timestamp preserved; no new HTTP attempt, Source operation, owner eligibility or lifecycle change.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulatory accounting consolidation for Group banking/investment operations; insurer equity subject to special regulatory treatment, not consolidated IFRS group or UK geographic measure. Reported regulatory quantities, not GVA. Disclosure unaudited unless expressly indicated."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-8b3ab1c6e287dee2228a",
+      "exact_original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2025/q4/2025-lbg-fy-pillar-3.pdf",
+      "sha256": "7bdd2a718e77dbee96773774bcb6b1ec28b92221d0cd5db80f4d50e2a3afc436",
+      "prior_banking_revision_match": true,
+      "prior_pair_ref": "BANK-RP-305485902214462caf76b5",
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D56-LBG-S-P25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-LBG-01",
+        "R56-LBG-02",
+        "R56-LBG-03",
+        "R56-LBG-04",
+        "R56-LBG-05",
+        "R56-LBG-06",
+        "R56-LBG-07",
+        "R56-LBG-08",
+        "R56-LBG-09",
+        "R56-LBG-10",
+        "R56-LBG-11",
+        "R56-LBG-12",
+        "R56-LBG-13",
+        "R56-LBG-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Lloyds Banking Group plc",
+      "title": "2025 year-end Pillar 3 disclosures",
+      "document_date": "2026-02-17",
+      "reporting_period": "31 Dec 2025",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D56-LBG-S-P25",
+          "retrieved_at": "2026-12-29T23:57:20.123498+00:00",
+          "bytes": 1509107,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Previously captured, exact clean candidate primary document URL+SHA256 rehashed locally and new tables read on 30 Dec 2026. Original retrieval timestamp preserved; no new HTTP attempt, Source operation, owner eligibility or lifecycle change.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulatory accounting consolidation for Group banking/investment operations; insurer equity subject to special regulatory treatment, not consolidated IFRS group or UK geographic measure. Reported regulatory quantities, not GVA. Disclosure unaudited unless expressly indicated."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-b5299a5b31be77e05000",
+      "exact_original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q2/2026-lbg-hy-pillar-3.pdf",
+      "sha256": "cf9ba4c5f84aaefdedd2821b1f405b1b610207ae741ce60e894052adb00e3674",
+      "prior_banking_revision_match": true,
+      "prior_pair_ref": "BANK-RP-0c66187304c402f934367c",
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D56-LBG-S-PH26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-LBG-01",
+        "R56-LBG-02",
+        "R56-LBG-03",
+        "R56-LBG-04",
+        "R56-LBG-05",
+        "R56-LBG-06",
+        "R56-LBG-07",
+        "R56-LBG-08",
+        "R56-LBG-09",
+        "R56-LBG-12",
+        "R56-LBG-13",
+        "R56-LBG-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Lloyds Banking Group plc",
+      "title": "2026 half-year Pillar 3 disclosures",
+      "document_date": "2026-08-12",
+      "reporting_period": "30 Jun 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D56-LBG-S-PH26",
+          "retrieved_at": "2026-12-29T23:57:58.601402+00:00",
+          "bytes": 926560,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Previously captured, exact clean candidate primary document URL+SHA256 rehashed locally and new tables read on 30 Dec 2026. Original retrieval timestamp preserved; no new HTTP attempt, Source operation, owner eligibility or lifecycle change.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulatory accounting consolidation for Group banking/investment operations; insurer equity subject to special regulatory treatment, not consolidated IFRS group or UK geographic measure. Reported regulatory quantities, not GVA. Disclosure unaudited unless expressly indicated."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-1ced4c5920ec954b5aac",
+      "exact_original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-pillar-3.pdf",
+      "sha256": "aa30c2b3e228e83b35a66027d1e2b4714ceb1592b14ca8427aefc6dc9b8bad20",
+      "prior_banking_revision_match": true,
+      "prior_pair_ref": "BANK-RP-f4a45ce2cfbb881c44051c",
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D56-LBG-S-P26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-LBG-02",
+        "R56-LBG-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Lloyds Banking Group plc",
+      "title": "Q3 2026 Pillar 3 disclosures",
+      "document_date": "2026-10-29",
+      "reporting_period": "30 Sep 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D56-LBG-S-P26",
+          "retrieved_at": "2026-12-29T23:57:58.605272+00:00",
+          "bytes": 130397,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Previously captured, exact clean candidate primary document URL+SHA256 rehashed locally and new tables read on 30 Dec 2026. Original retrieval timestamp preserved; no new HTTP attempt, Source operation, owner eligibility or lifecycle change.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulatory accounting consolidation for Group banking/investment operations; insurer equity subject to special regulatory treatment, not consolidated IFRS group or UK geographic measure. Reported regulatory quantities, not GVA. Disclosure unaudited unless expressly indicated."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-4034fb0c74ce040ebfad",
+      "exact_original_url": "https://www.gov.uk/guidance/general-export-facility",
+      "sha256": "ed9f05e97760f67d0f417c9657982788b1b55d83b4a2a2a028987eaf5a992c3f",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-gef"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-NWG-01",
+        "R56-NWG-02",
+        "R56-NWG-04"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK Export Finance",
+      "title": "General Export Facility",
+      "document_date": "2020-12-07; updated 2026-11-20",
+      "reporting_period": "Policy and participating-lender list as at displayed revision 2026-11-20",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-gef",
+          "retrieved_at": "2026-12-30T12:10:48.019837+00:00",
+          "bytes": 108417,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Candidate research capture from clean original Government scheme-owner or technology supplier own-role facts only; no issuer Financial input, protected prose redistribution, operating access, reuse rights, current Source admission, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Government scheme conditions and approved-lender rows; no live membership revalidated, product-specific NatWest contract, actual fee/guarantee or bank financial measurement."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-0a43da10b668e5691111",
+      "exact_original_url": "https://www.gov.uk/government/news/uk-lenders-step-up-with-11-billion-push-to-back-british-businesses",
+      "sha256": "561720b40e892c814b66c28286a4d991fc38893f1560993aa775fd18d2df520b",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-lenders"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-NWG-03",
+        "R56-NWG-04",
+        "R56-NWG-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK Export Finance; Department for Business and Trade; HM Treasury",
+      "title": "UK lenders step up with £11 billion push to back British businesses",
+      "document_date": "2026-01-26; updated 2026-02-02",
+      "reporting_period": "Agreement announced 26 Jan 2026",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-lenders",
+          "retrieved_at": "2026-12-30T12:11:47.716510+00:00",
+          "bytes": 85738,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Candidate research capture from clean original Government scheme-owner or technology supplier own-role facts only; no issuer Financial input, protected prose redistribution, operating access, reuse rights, current Source admission, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Government own programme roles and commitment, not realised financing or bank Financial input; no individual bank allocation from five-bank package except separately identified in own-role case source."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-43cfb67eaaa2f7beba5d",
+      "exact_original_url": "https://www.gov.uk/government/news/british-exporters-to-be-given-greater-access-to-finance-as-ukef-strengthens-support-for-ukraine",
+      "sha256": "5bcf7117f0540de6ad3f9db6795b7ba080c86fabf78e726549fb22e4c921ba0b",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-gefbudget"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-NWG-04"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK Export Finance",
+      "title": "British exporters to be given greater access to finance as UKEF strengthens support for Ukraine",
+      "document_date": "2026-10-28",
+      "reporting_period": "Policy announcement 28 Oct 2026; implementation not evidenced",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-gefbudget",
+          "retrieved_at": "2026-12-30T12:11:47.732634+00:00",
+          "bytes": 74477,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Candidate research capture from clean original Government scheme-owner or technology supplier own-role facts only; no issuer Financial input, protected prose redistribution, operating access, reuse rights, current Source admission, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Future changes announced; no evidence of implementation date or changed NatWest product; use GEF-specific paragraphs only."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-eb9909b2e360c6969aeb",
+      "exact_original_url": "https://www.gov.uk/government/news/packed-with-potential-cheshire-packaging-firm-seals-4-million-deal-backed-by-ukef",
+      "sha256": "39d0207dd9f79a211087b90be13121227e937079a342e811e6dda474e52c4908",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-packaging"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-NWG-03",
+        "R56-NWG-05",
+        "R56-NWG-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK Export Finance",
+      "title": "Packed with potential: Cheshire packaging firm seals £4 million deal backed by UKEF",
+      "document_date": "2026-05-19",
+      "reporting_period": "Case described as at 19 May 2026",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-packaging",
+          "retrieved_at": "2026-12-30T12:10:48.018937+00:00",
+          "bytes": 74548,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Candidate research capture from clean original Government scheme-owner or technology supplier own-role facts only; no issuer Financial input, protected prose redistribution, operating access, reuse rights, current Source admission, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Government own-role case; named exporter, supplier working-capital and GEF; no bank Financial result or exposure, guarantee share, buyer identity, disbursement/repayment or audited outcomes."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-1fcf5256703abf92da1e",
+      "exact_original_url": "https://www.gov.uk/government/news/folkestone-business-wins-us-contract-through-475000-uk-export-finance-deal",
+      "sha256": "17294f8d4aa9c8c6eafe9772e8c669e863ded677a42944b9a38ef3b059306bda",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-dyrhoff"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-NWG-06",
+        "R56-NWG-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK Export Finance",
+      "title": "Folkestone business wins US contract through $475,000 UK Export Finance deal",
+      "document_date": "2025-07-23",
+      "reporting_period": "Case described as at 23 Jul 2025",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-dyrhoff",
+          "retrieved_at": "2026-12-30T12:11:47.676346+00:00",
+          "bytes": 76015,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Candidate research capture from clean original Government scheme-owner or technology supplier own-role facts only; no issuer Financial input, protected prose redistribution, operating access, reuse rights, current Source admission, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Government own-role reported facility amount not guarantee liability, outstanding loan, bank revenue, or export sale value. No actual facility-specific guarantee terms."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-5bb9fccb0858fa573626",
+      "exact_original_url": "https://www.gov.uk/government/news/ukef-support-helps-uk-boat-manufacturer-charter-new-waters",
+      "sha256": "3a12f0e4f8fa6a4279bde6ad25ac0190a052430d11da4b329a0eafc6e542f742",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-mst"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-NWG-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK Export Finance",
+      "title": "UKEF support helps UK boat manufacturer charter new waters",
+      "document_date": "2023-06-13",
+      "reporting_period": "Case described as at 13 Jun 2023",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-mst",
+          "retrieved_at": "2026-12-30T12:11:47.683886+00:00",
+          "bytes": 76985,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Candidate research capture from clean original Government scheme-owner or technology supplier own-role facts only; no issuer Financial input, protected prose redistribution, operating access, reuse rights, current Source admission, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Government own programme case; use finance mechanism only. No technical, military or customer contract specifications used."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-97969396816576150b4e",
+      "exact_original_url": "https://www.gov.uk/government/news/uk-export-finance-backs-bristol-tech-firm-revolutionising-automotive-industry",
+      "sha256": "fba1037909472c204fcf5016983b3d88ebe397cac15ee08a213471b0c905d183",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-dynisma"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-NWG-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK Export Finance; Department for Business and Trade",
+      "title": "UK Export Finance backs Bristol tech firm revolutionising automotive industry",
+      "document_date": "2025-07-07",
+      "reporting_period": "Case described as at 7 Jul 2025",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-dynisma",
+          "retrieved_at": "2026-12-30T12:11:47.687155+00:00",
+          "bytes": 77301,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Candidate research capture from clean original Government scheme-owner or technology supplier own-role facts only; no issuer Financial input, protected prose redistribution, operating access, reuse rights, current Source admission, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Government own programme case; separate surety bond, GEF capacity and export contract; different types and currencies, no aggregation or bank accounting/actual guarantee exposure."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-9a5d74b8a7b55d52e71b",
+      "exact_original_url": "https://www.gov.uk/government/news/50-million-uk-export-finance-loan-guarantee-helps-trifast-further-expand-its-global-reach",
+      "sha256": "8beda25c9127af6f34df5d20c1ee53ca98d63f6dba97eb3c8d6801c4b83ad22d",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-trifast"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-NWG-09",
+        "R56-NWG-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK Export Finance",
+      "title": "£50 million UK Export Finance loan guarantee helps Trifast further expand its global reach",
+      "document_date": "2023-08-09; updated 2023-08-10",
+      "reporting_period": "Case described as at 10 Aug 2023",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-trifast",
+          "retrieved_at": "2026-12-30T12:11:47.692029+00:00",
+          "bytes": 77940,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Candidate research capture from clean original Government scheme-owner or technology supplier own-role facts only; no issuer Financial input, protected prose redistribution, operating access, reuse rights, current Source admission, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Government own programme case; entire facility, named HSBC/NatWest/Citi finance arrangements and Export Development Guarantee; no allocations by bank, draw, bank accounting, share or legal terms."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-612c79927a1ac5361ea7",
+      "exact_original_url": "https://www.gov.uk/government/news/coventry-robotics-firm-enters-spanish-market-with-14-million-deal",
+      "sha256": "2c41fa32fd1ba55934a6addc8915ae4f16faf75f1b5f35f822b5066975ef9d16",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-expert"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-NWG-10"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK Export Finance",
+      "title": "Coventry robotics firm enters Spanish market with €1.4 million deal",
+      "document_date": "2024-09-03",
+      "reporting_period": "Case described as at 3 Sep 2024",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-expert",
+          "retrieved_at": "2026-12-30T12:11:47.696790+00:00",
+          "bytes": 72694,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Candidate research capture from clean original Government scheme-owner or technology supplier own-role facts only; no issuer Financial input, protected prose redistribution, operating access, reuse rights, current Source admission, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Government own programme case; working capital amount distinct from unspecified export sale value and third-party buyer; no bank exposure or return."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-17e9cc10334787f3c21b",
+      "exact_original_url": "https://www.gov.uk/government/news/derbyshire-based-business-secures-23-million-ukef-backed-facility-to-expand-exports",
+      "sha256": "b917304ff5a7358544822a472029ee5a991449ffe96d8ceed84ac3bbc025bdaf",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-superior"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-NWG-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK Export Finance",
+      "title": "Derbyshire-based business secures £2.3 million UKEF-backed facility to expand exports",
+      "document_date": "2025-08-06",
+      "reporting_period": "Case described as at 6 Aug 2025",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-superior",
+          "retrieved_at": "2026-12-30T12:11:47.709500+00:00",
+          "bytes": 74458,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Candidate research capture from clean original Government scheme-owner or technology supplier own-role facts only; no issuer Financial input, protected prose redistribution, operating access, reuse rights, current Source admission, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Government own programme case; role and facility amount not balance-sheet/earned income; staffing outcomes exporter only as reported, attribution not independently causal."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-4af34a305d5b12cd2dd5",
+      "exact_original_url": "https://ukstories.microsoft.com/features/how-natwest-building-relationship-bank-digital-world/",
+      "sha256": "f14da01fd8bd4d114e614194b66cf01bc0a59573d84710db7890d72261839da6",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-msretail"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-NWG-12",
+        "R56-NWG-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Microsoft UK Stories; Elham Rizi-Shorvon",
+      "title": "How NatWest is building a relationship bank in a digital world",
+      "document_date": "2023-05-03",
+      "reporting_period": "Historic first-stage customer-service transformation reported 3 May 2023; metric intervals not fully dated",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-msretail",
+          "retrieved_at": "2026-12-30T12:12:20.783314+00:00",
+          "bytes": 199155,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Candidate research capture from clean original Government scheme-owner or technology supplier own-role facts only; no issuer Financial input, protected prose redistribution, operating access, reuse rights, current Source admission, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Direct technology supplier case, marketing narrative; use only supplier-role, service architecture and process counts, not supplier-quoted bank/software savings or financial inputs. No present contract or operational dependency inferred."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-cc2e64a5d2466fd09cd0",
+      "exact_original_url": "https://www.datadoghq.com/case-studies/natwest-boxed/",
+      "sha256": "640bcf43e1bab076ae84909d76ee583f272f130225efbadd95f5cd56ff237e0f",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-datadog"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-NWG-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Datadog",
+      "title": "How NatWest Boxed uses Datadog to manage cloud costs across enterprise teams",
+      "document_date": "2025-07-21 (page article:published_time metadata; no displayed date)",
+      "reporting_period": "Historic NatWest Boxed case journey reported on 2025-07-21; no precise measurement period disclosed",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R56-NWG-S-datadog",
+          "retrieved_at": "2026-12-30T12:12:20.793134+00:00",
+          "bytes": 189208,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Candidate research capture from clean original Government scheme-owner or technology supplier own-role facts only; no issuer Financial input, protected prose redistribution, operating access, reuse rights, current Source admission, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Counterparty supplier own case. Boxed scope only; undated operational improvement intervals; marketing attribution, cost allocation share not accounts statement; do not rely on estimated savings, bank cost or monetary outcomes."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-0f3ceb0a60ac5d8bdf1b",
+      "exact_original_url": "https://www.theia.org/news/press-releases/investors-mark-year-fund-inflows-2",
+      "sha256": "856825c051c87b01d9217b28a6c9f0a792d066e7c497eb7fb0344ebb2e731e79",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R56-UKB-IAOCT"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-UKB-05"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "The Investment Association",
+      "title": "Investors mark year of fund inflows",
+      "document_date": "3 December 2026",
+      "reporting_period": "October 2026 and comparators",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R56-UKB-IAOCT",
+          "retrieved_at": "2026-12-30T12:09:41.174458+00:00",
+          "bytes": 100375,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public original retrieval and hash; paraphrased reported facts only. Source owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw bytes not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-96606d7051ea58bec700",
+      "exact_original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026",
+      "sha256": "4c46bc92432283fe64791d08306f53aa42669efda8817dd953b2081e3ac29475",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R56-UKB-WEALTH"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-UKB-01",
+        "R56-UKB-10",
+        "R56-UKB-11",
+        "R56-UKB-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Conduct Authority",
+      "title": "Wealth management survey report – 2026",
+      "document_date": "18 August 2026",
+      "reporting_period": "2025 collection based on data up to 31 December 2024; 2022–25 comparative cohort",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R56-UKB-WEALTH",
+          "retrieved_at": "2026-12-30T12:09:41.185850+00:00",
+          "bytes": 242339,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public original retrieval and hash; paraphrased reported facts only. Source owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw bytes not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-cb12be744f3763a3d51b",
+      "exact_original_url": "https://www.fca.org.uk/publications/policy-statements/ps26-7-progressing-fund-tokenisation",
+      "sha256": "b3fc925ab0a4c508ee8293367920361d6c7dc437ab366b0f38919efb1765de48",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R56-UKB-TOKEN"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-UKB-13",
+        "R56-UKB-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Conduct Authority",
+      "title": "PS26/7 Progressing fund tokenisation (landing page)",
+      "document_date": "30 April 2026 policy statement publication/update",
+      "reporting_period": "2026 decision and implementation",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R56-UKB-TOKEN",
+          "retrieved_at": "2026-12-30T12:09:45.996144+00:00",
+          "bytes": 169954,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public original retrieval and hash; paraphrased reported facts only. Source owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw bytes not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-c310407d69b15eb1ef70",
+      "exact_original_url": "https://www.fca.org.uk/publications/corporate-documents/tokenisation-roadmap-our-plan-wholesale-markets",
+      "sha256": "711016f49c6cadb4fd59619de6bfec5d82f369779fdc8ff7bc648df93ac76cad",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R56-UKB-ROADMAP"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-UKB-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Conduct Authority and Bank of England",
+      "title": "Tokenisation Roadmap: our plan for wholesale markets (landing page)",
+      "document_date": "7 December 2026",
+      "reporting_period": "December 2026 roadmap",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R56-UKB-ROADMAP",
+          "retrieved_at": "2026-12-30T12:09:46.064705+00:00",
+          "bytes": 160871,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public original retrieval and hash; paraphrased reported facts only. Source owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw bytes not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-30cd1bb46d362808a314",
+      "exact_original_url": "https://www.theia.org/sites/default/files/2026-10/Investment%20Management%20in%20the%20UK%202025-2026.pdf",
+      "sha256": "80db1255d7af9add0fe96096e766ee617d1e9568fb9503ce4e34eae2466b44c0",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R56-UKB-IA25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-UKB-01",
+        "R56-UKB-02",
+        "R56-UKB-03",
+        "R56-UKB-04",
+        "R56-UKB-06",
+        "R56-UKB-07",
+        "R56-UKB-08",
+        "R56-UKB-09",
+        "R56-UKB-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "The Investment Association",
+      "title": "Investment Management in the UK 2025–2026: The Investment Association Annual Survey",
+      "document_date": "October 2026",
+      "reporting_period": "CY2025 and comparators; June 2025 structure",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R56-UKB-IA25",
+          "retrieved_at": "2026-12-30T12:10:35.386431+00:00",
+          "bytes": 4997532,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact clean public original retrieval and hash; paraphrased reported facts only. Source owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw bytes not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-23dc1016628625bfe869",
+      "exact_original_url": "https://www.theia.org/sites/default/files/2025-10/Investment%20Management%20in%20the%20UK%202024-2025_1.pdf",
+      "sha256": "38230fffbcd5cfea6fecbf0fc9754d407cb7eb9ccf3287af778d4a8c6bab6234",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R56-UKB-IA24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-UKB-02",
+        "R56-UKB-04",
+        "R56-UKB-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "The Investment Association",
+      "title": "Investment Management in the UK 2024–2025: The Investment Association Annual Survey",
+      "document_date": "October 2025",
+      "reporting_period": "CY2024 and comparators",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R56-UKB-IA24",
+          "retrieved_at": "2026-12-30T12:10:35.387092+00:00",
+          "bytes": 5797614,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact clean public original retrieval and hash; paraphrased reported facts only. Source owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw bytes not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-4e842184e4328a9fdd7a",
+      "exact_original_url": "https://www.theia.org/sites/default/files/2024-10/Investment%20Management%20in%20the%20UK%202023-2024.pdf",
+      "sha256": "30de3f78abd4d1b3f12f099e3b4ecefe2511e1d0e27527673e32b9e581ffef60",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R56-UKB-IA23"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-UKB-01",
+        "R56-UKB-02",
+        "R56-UKB-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "The Investment Association",
+      "title": "Investment Management in the UK 2023–2024: The Investment Association Annual Survey",
+      "document_date": "October 2024",
+      "reporting_period": "CY2023 and comparators",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R56-UKB-IA23",
+          "retrieved_at": "2026-12-30T12:10:35.388203+00:00",
+          "bytes": 5451233,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact clean public original retrieval and hash; paraphrased reported facts only. Source owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw bytes not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-97d738cdd72624ed1085",
+      "exact_original_url": "https://www.fca.org.uk/publication/policy/ps26-7.pdf",
+      "sha256": "f2f663459ca36cc19ec2325846fb9898de4fe5b8db452d9ae9dc4d6bed17059b",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R56-UKB-TOKENPDF"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-UKB-13",
+        "R56-UKB-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Conduct Authority",
+      "title": "PS26/7 Progressing fund tokenisation",
+      "document_date": "April 2026; instruments made 23 April, effective 30 April 2026",
+      "reporting_period": "2026 policy decision and instruments",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R56-UKB-TOKENPDF",
+          "retrieved_at": "2026-12-30T12:10:35.394247+00:00",
+          "bytes": 1032648,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact clean public original retrieval and hash; paraphrased reported facts only. Source owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw bytes not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R56-SRC-66d5b50d88c32b106628",
+      "exact_original_url": "https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf",
+      "sha256": "81931e9f7114a426d8a70bb08f17ab43974feb8c885baec11ac3409361c63b9c",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R56-UKB-ROADPDF"
+        }
+      ],
+      "used_by_group_ids": [
+        "R56-UKB-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Conduct Authority and Bank of England",
+      "title": "Tokenisation Roadmap: our plan for wholesale markets",
+      "document_date": "December 2026",
+      "reporting_period": "December 2026 roadmap, planned 2027 milestones",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R56-UKB-ROADPDF",
+          "retrieved_at": "2026-12-30T12:10:39.335707+00:00",
+          "bytes": 544765,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact clean public original retrieval and hash; paraphrased reported facts only. Source owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw bytes not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    }
+  ],
+  "held_source_aliases": [],
+  "explicit_strand_hold_cases": [
+    {
+      "strand": "LBG",
+      "source_id": "D38-LBG-S-TUSKSUSSEX",
+      "url": "https://www.find-tender.service.gov.uk/Notice/070899-2026",
+      "retrieved_at": "2026-12-29T18:04:17.550618+00:00",
+      "http_status": 403,
+      "status": "held/not admitted",
+      "reason": "Exact original denied or unavailable; no third-party fact reuse and no access circumvention.",
+      "research_disposition": "held until independent exact original available"
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D38-LBG-S-TUSKINC",
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/bf7f0f91-02d8-48e1-8278-d287f1b79230",
+      "retrieved_at": "2026-12-29T18:04:17.554883+00:00",
+      "http_status": 403,
+      "status": "held/not admitted",
+      "reason": "Exact original denied or unavailable; no third-party fact reuse and no access circumvention.",
+      "research_disposition": "held until independent exact original available"
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D38-LBG-S-SFCR25",
+      "url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group_sfcr_2025.pdf",
+      "status": "held conflicting completion state",
+      "reason": "SFCR p19/31 describes sold in February; pp24–25 describe SPA, conditional approval and later completion; Chesnara current-facing page still prospective.",
+      "research_disposition": "Retain agreement and prospective conditions only; do not infer sale completed/ownership changed, independent closing evidence needed."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D38-LBG-S-SFCR24ADD",
+      "url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group-sfcr-2024-addendum.pdf",
+      "status": "revised specific QRT rows",
+      "reason": "FY24 p183 R0630 addendum correction; do not silently substitute full group R0690. Income/expenditure corrected rows not used.",
+      "research_disposition": "Exact addendum paired, independent version review needed."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "R26-LBG-S-SWL25",
+      "status": "existing specific accounting-source hold",
+      "reason": "Rothesay transfer-date component discrepancies; not reused/reopened, SFCR distinct regulatory dimensions and no held component values claimed."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D38-LBG-S-SOLVIDX",
+      "url": "https://www.scottishwidows.co.uk/about-us/financial-information/solvency-ii-returns.html",
+      "status": "latest interim missing",
+      "reason": "Issuer regulatory index lists FY25 latest; no H1 2026 matching publication located, not N/A or group proxy.",
+      "research_disposition": "Owner seek exact standalone interim/prudential return or report inaccessible."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "BOE-LIST-2025-INSURER-ANNEX",
+      "status": "not captured",
+      "reason": "Insurer annex search yielded page-fragment locator only; no original clean direct link found in verified BOE index. No values from annex asserted.",
+      "research_disposition": "Find explicit clean published original; do not derive a fragment-free substitute."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-CLOUD-SCOPE-TENSION",
+      "status": "unchanged prior hold",
+      "reason": "Cloud/data centre scope and AI net benefit unestablished."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D44-LBG-S-IRAF22",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/investor-news/2022/lbg-resolvability-assessment-framework-public-disclosure-10-june-2022.pdf",
+      "status": "held/not admitted",
+      "reason": "Issuer FY22 disclosure candidate endpoint 404; no fact use or bypass.",
+      "research_disposition": "Obtain exact official unblocked 2022 original if required; BoE 2022 independently locates regulator finding only."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-DIVISIONAL-INTERIM",
+      "status": "missing applicable",
+      "reason": "H126/Q326 Pillar 3 do not expose same divisional EAD/RWA table located in FY23–FY25.",
+      "research_disposition": "Obtain comparable latest original; no estimate or nonapplicability."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-COVERPOOL-DEC23DEC24",
+      "status": "missing applicable",
+      "reason": "Clean programme index did not yield same period-end December 2023/24 monthly investor reports; audited LLP annual reports differ in bases and FY25 annual text unavailable.",
+      "research_disposition": "Seek original same-basis period-end reports, independent review of accounting/programme bridge and distribution; no imputation."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-RAF-POST2024",
+      "status": "missing applicable",
+      "reason": "Issuer 2024 self-report and independent regulator 2024 assessment historical; no subsequent action closure evidenced.",
+      "research_disposition": "Obtain exact later assessment or response; valuation enhancement remains last verified 2024 only."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-COVERED-PLACEMENT",
+      "status": "partial / held actual external placement",
+      "reason": "Final terms and series outstanding corroborated but holder/retained vs sold, proceeds and contract actual distribution not disclosed.",
+      "research_disposition": "Seek exact source of holdings/distribution and current prospectus; no commercial opportunity, buyer, placement or incremental finance assertion."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D44-LBG-S-MREL24",
+      "url": "https://www.bankofengland.co.uk/financial-stability/resolution/mrels-2024",
+      "status": "same-locator different digest; no silent supersession",
+      "reason": "Direct current HTML captured exact hash different from prior R38-NWG-01 source revision; newly observed Lloyds row has not been compared to old bytes by owner.",
+      "prior_versions": [
+        {
+          "ref": "BANK-RP-f0fcdc6f1b4ddbea256359",
+          "sha256": "248ddfcb558acb574dcb6b406516373a2c8466dd491ed5a0c0e742174873afbe"
+        }
+      ],
+      "research_disposition": "Distinct claimant row candidate; independently reconcile revision, no old record overwritten or promotion."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D44-LBG-S-MREL25",
+      "url": "https://www.bankofengland.co.uk/financial-stability/resolution/mrels-2025",
+      "status": "same-locator different digest; no silent supersession",
+      "reason": "Direct current HTML captured exact hash different from prior R38-NWG-01 source revision; newly observed Lloyds row has not been compared to old bytes by owner.",
+      "prior_versions": [
+        {
+          "ref": "BANK-RP-a630916db3675d4f780cb8",
+          "sha256": "45fc5b0081b2e73fef9e2b4b6f8b41797b7fd15c0e7513eeffe32892e1a8ecb0"
+        }
+      ],
+      "research_disposition": "Distinct claimant row candidate; independently reconcile revision, no old record overwritten or promotion."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D44-LBG-S-MREL26",
+      "url": "https://www.bankofengland.co.uk/financial-stability/resolution/mrels-2026",
+      "status": "same-locator different digest; no silent supersession",
+      "reason": "Direct current HTML captured exact hash different from prior R38-NWG-01 source revision; newly observed Lloyds row has not been compared to old bytes by owner.",
+      "prior_versions": [
+        {
+          "ref": "BANK-RP-d5d203b60e1c59907050da",
+          "sha256": "797e2f3e2190e0ae5b2cf7c4f4cac0b490810c37dc06d0ec6b6d3eabe43fdcaf"
+        }
+      ],
+      "research_disposition": "Distinct claimant row candidate; independently reconcile revision, no old record overwritten or promotion."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D50-LBG-S-FICO",
+      "url": "https://investors.fico.com/news-releases/news-release-details/fico-platform-helps-lloyds-banking-group-say-yes-more-customers",
+      "status": "held/not admitted",
+      "reason": "Direct original access 403; no extraction or fact use.",
+      "research_disposition": "Seek permitted exact original and independently establish owner, purpose, audience, currentness; no proxy or alternate-relay bypass."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D50-LBG-S-STRIPESP",
+      "url": "https://stripe.com/newsroom/news/lloyds-and-stripe",
+      "status": "held/not admitted",
+      "reason": "Original issued 307 redirect, not direct successful capture; separately exact UK-locale original independently 200 and preflight clear.",
+      "research_disposition": "No fact use from redirect body or claim of admission; retain both locators."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-NPL-OPENING-BREAK",
+      "status": "unresolved comparison conflict",
+      "reason": "FY23 CR2 closing £10,763m; FY24 opening £10,764m; each bridge balances; no silent normalization, rounding cause not established.",
+      "research_disposition": "Source-owner/issuer reconcile exact original periods and explanation; no derived continuous stock chain."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-CREDIT-DETAIL-Q326",
+      "status": "missing applicable",
+      "reason": "Q326 Pillar 3 abbreviated, detailed same-scope CR1/2 CQ5 CCR1/2/8 not located; H126 latest same template reviewed.",
+      "research_disposition": "Obtain comparable next/latest original when accessible and independently reviewed; not N/A."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-OR1-INDICATOR-REVISION",
+      "status": "candidate revision preserved",
+      "reason": "FY23 management estimate 17,700m vs next FY historical 17,188m; do not overwrite prior vintage. FY24 estimate 16,290m preserved in FY25 table.",
+      "research_disposition": "Independently review revisions and basis; no maturity or cap model update."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-TRADE-STRIPE-AGORA-TERMS",
+      "status": "partial role/lifecycle, missing applicable",
+      "reason": "Named relationships and test/operating cases but legal entities, actual signed terms, supplier value, ongoing volumes, service owner, independent outcomes and current contract state missing.",
+      "research_disposition": "Obtain exact current contract/service/control evidence and regulator/project/member originals; no inferred current service deployment or opportunities."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-CCYB-GEOGRAPHY-SCOPE",
+      "status": "partial applicable/held binding",
+      "reason": "CCyB risk population exclusions and country weighting basis; not geography allocations of revenue/assets or UK GVA; rounded FY23 rate comparator differs.",
+      "research_disposition": "Resolve governing definitions and source vintage, owner and scope; preserve granular observed rate precision."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-MR2A-PERIMETER-LABEL",
+      "status": "comparison held",
+      "reason": "FY23/24 named Corporate Markets regulatory entity in MR2-A; FY25/H126 unlabelled Group table. Matching historical comparator is not proof of legal continuity.",
+      "research_disposition": "Seek exact issuer reconciliation and model scope; no joined chart."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-Q326-GRANULARITY",
+      "status": "missing applicable",
+      "reason": "Latest detailed comparable CCyB/CQ4/LR1/LR3/SEC/MR1/MR2-A/IRRBB tables are June 2026; Q3 abbreviated. KM1 row 9 supplies only a 1.8% rounded institution-specific CCyB rate, not Q3 CCyB2 exact-rate/absolute requirement. Asset encumbrance latest same-template annual FY25.",
+      "research_disposition": "Seek latest exact comparable interim or confirm formal schedule; cannot treat missing as non-applicable."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-AE-MEDIAN-NOT-SPOT",
+      "status": "basis guard",
+      "reason": "AE1/2/3 annual median basis; spot balance sheet stocks cannot substitute.",
+      "research_disposition": "Reconcile quarter-return medians independently; no GVA/economic output or financing contract amounts inferred."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-IRRBB-RULE-MODEL",
+      "status": "applicable model/review gap",
+      "reason": "Issuer disclosure of model sensitivities and deposit assumptions is not independent model proof or prediction; exact PRA governing revision not obtained in this slot.",
+      "research_disposition": "Review exact original current rule, scope, shock sizes, product floors, hedging, methodology and model validation; no accepted strategy/forces claim."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R26-NWG-S-nwm23",
+      "url": "https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/results-center/16022024/nwm-annual-report.pdf",
+      "retrieved_at": "2026-12-29T05:58:24.593729+00:00",
+      "http_status": 404,
+      "status": "held/not admitted",
+      "reason": "Initial guessed annual report path 404; FY2023 comparative from audited FY2024 report used instead. Locate exact original FY23 source via 2024 archive and verify comparative/restatement."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R26-NWG-S-fca25h2",
+      "url": "https://www.fca.org.uk/publication/data/firm-level-complaints-data-2025-h2.xlsx",
+      "retrieved_at": "2026-12-29T05:58:57.553902+00:00",
+      "http_status": 200,
+      "status": "candidate, revision collision held",
+      "reason": "Same literal URL, prior R07 HTTP503 digest 9deff96f... is failure bytes, not valid prior workbook revision; RBS aggregates/percentage definitions conflict with BK-ENT-002. Verify original source used by main and current exact workbook, identity/currentness/lifecycle; no automatic correction."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R26-NWG-S-complaintsbank",
+      "url": "https://www.natwestgroup.com/who-we-are/contact-us/feedback-and-complaints/national-westminster-bank-plc.html",
+      "retrieved_at": "2026-12-29T05:58:11.795540+00:00",
+      "http_status": 200,
+      "status": "candidate, scope/period held",
+      "reason": "Issuer H1 26 heading but literal reporting period starts 1 Jan 2025; FCA period explicit and candidate separate. Exact entity inclusion and denominator definitions must be resolved."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R26-NWG-S-fca26h1",
+      "url": "https://www.fca.org.uk/publication/data/firm-level-complaints-data-2026-h1.xlsx",
+      "retrieved_at": "2026-12-29T05:58:57.553319+00:00",
+      "http_status": 200,
+      "status": "exact prior revision retained for candidate revalidation only",
+      "reason": "Latest FCA main return NWB metrics overlap R07; RBS legal name changed between periods. Source eligibility, legal ID and audience pending; no promotion."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R26-NWG-S-nwbh126",
+      "url": "https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/results-center/31072026/nwb-h1-2026-results.pdf",
+      "retrieved_at": "2026-12-29T05:58:03.951997+00:00",
+      "http_status": 200,
+      "status": "candidate partial, provisional accounting",
+      "reason": "Acquisition-date PPA is preliminary; no invented cause of £40m perimeter difference, no additive Group economics."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R26-NWG-S-archive26",
+      "url": "https://investors.natwestgroup.com/reports-archive/2026",
+      "retrieved_at": "2026-12-29T05:58:03.955408+00:00",
+      "http_status": 200,
+      "status": "candidate index only",
+      "reason": "NWH latest located prudential Q3 prior R20, not independently established latest IFRS interim; no absent disclosure equated to not applicable."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R38-NWG-S-psr24",
+      "url": "https://www.psr.org.uk/media/b50p3mlm/psr-2024-app-scam-performance-data-february-2026.pdf",
+      "status": "held prior R26 unresolved capture; no fetch",
+      "reason": "Exact locator on R32 held list; no request made. Resolve source-owner review and prior nonclaim capture status independently."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R38-NWG-S-psr23",
+      "url": "https://www.psr.org.uk/information-for-consumers/app-fraud-performance-data/app-fraud-performance-data-2023-tables/",
+      "status": "discovery captured; excluded, no reliance",
+      "reason": "R26 2023 PSR PDF exact locator had unresolved/held status, as determined during retained reconciliation; public HTML equivalent not used to substitute. PSR index similarly excluded; no PSR findings or metrics claimed."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R38-NWG-S-sagaar",
+      "url": "https://www.corporate.saga.co.uk/reports/2026.html",
+      "status": "candidate date conflict, no rewrite",
+      "reason": "Customer annual report says partnership went live Dec 2025, new savings product publicly launched Jan 2026; two separate reported milestones pending scope and legal effective date resolution. No contract expiry calculated."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R38-NWG-S-raf",
+      "url": "https://www.bankofengland.co.uk/financial-stability/resolution/resolvability-assessment-framework",
+      "status": "page update stamp conflict; candidate policy context",
+      "reason": "25 March 2026 page update stamp and 26 March 2026 policy update body both preserved; June 4 RAF disclosures page supports threshold and scope. No inferred revised RAF firm-specific assessment."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-capital",
+      "url": "https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-agrees-enable-guarantee-transaction-supporting-ps200m-funding-capital-tap",
+      "status": "failed_no_reliance",
+      "http_status": 403,
+      "reason": "HTTP failure; do not rely, no mirror substitution"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-4syte",
+      "url": "https://www.british-business-bank.co.uk/news-and-events/news/4syte-agrees-ps100m-funding-facility-natwest-supported-british-business-bank",
+      "status": "failed_no_reliance",
+      "http_status": 403,
+      "reason": "HTTP failure; do not rely, no mirror substitution"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-rural",
+      "url": "https://www.british-business-bank.co.uk/news-and-events/news/rural-asset-finance-agrees-ps120m-funding-facility-natwest-and-bci-capital-supported-british",
+      "status": "failed_no_reliance",
+      "http_status": 403,
+      "reason": "HTTP failure; do not rely, no mirror substitution"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-awsconnect",
+      "url": "https://aws.amazon.com/blogs/contact-center/how-natwest-simplified-contact-center-analytics-with-amazon-connect-analytics-data-lake/",
+      "status": "failed_no_reliance",
+      "http_status": 403,
+      "reason": "HTTP failure; do not rely, no mirror substitution"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-featurespace",
+      "url": "https://www.featurespace.com/case-studies/natwest",
+      "status": "held_discovery_no_reliance",
+      "http_status": 200,
+      "reason": "HTTP200 client-side shell with no substantive own evidence; no use of query-bearing PDF locator; no circumvention."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-cma24",
+      "url": "https://www.gov.uk/government/publications/sme-banking-2002-behavioural-undertakings-report-on-banks-compliance-audit-2024",
+      "status": "held_discovery_no_reliance",
+      "http_status": 200,
+      "reason": "Discovery index only; exact linked annual report independently captured."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-cmaaction",
+      "url": "https://assets.publishing.service.gov.uk/media/630dce82d3bf7f3661760faf/NWG_Action_Plan_-_FINAL.pdf",
+      "status": "held_discovery_no_reliance",
+      "http_status": 200,
+      "reason": "Regulator-hosted NatWest-authored action plan; excluded to preserve issuer proposed-use restriction. No reliance or realised completion inferred."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-cma23",
+      "url": "https://www.gov.uk/government/publications/sme-banking-2002-behavioural-undertakings-report-on-banks-compliance-audit-2023",
+      "status": "held_discovery_no_reliance",
+      "http_status": 200,
+      "reason": "Discovery index only; exact linked annual report independently captured."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-cma22",
+      "url": "https://www.gov.uk/government/publications/sme-banking-2002-behavioural-undertakings-report-on-banks-compliance-audit-2022",
+      "status": "held_discovery_no_reliance",
+      "http_status": 200,
+      "reason": "Discovery index only; exact linked annual report independently captured."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-featurespace-pdf",
+      "url": null,
+      "status": "held_query_bearing_discovery_no_fetch",
+      "http_status": null,
+      "reason": "Search result exposed query-bearing alternate PDF; never opened, stripped or captured. Preserve as unresolved discovery, not source or claim."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-pegahub",
+      "url": "https://www.pega.com/customers/natwest-unlocks-customer-decision-hub",
+      "status": "held comparisons/metrics",
+      "reason": "Earlier 33 channels/19m and later 40 channels/20m supplier cohorts lack precise comparable dates/definitions. No numeric growth or sales causality; independently verify channel, customer and marketing attribution definitions."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-cma23rep",
+      "url": "https://www.gov.uk/government/publications/sme-banking-2002-behavioural-undertakings-report-on-banks-compliance-audit-2023/sme-banking-behavioural-undertakings-2002-annual-report-on-compliance-july-2022-to-june-2023",
+      "status": "held bank-specific count",
+      "reason": "Cross-bank no notifications cannot become NatWest reported zero; unnamed 2021/22 event not attributed. Latest 2025/26 and interim compliance reports not established; explicit gap."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-cmavar",
+      "url": "https://assets.publishing.service.gov.uk/media/6836be3cc239ae3e866c0412/Varied_directions_to_NatWest.pdf",
+      "status": "currentness candidate only",
+      "reason": "Historical 2025 regulator rationale does not override historical exceptions or establish current compliance. Preserve actual original supersession boundary and separately check subsequent directives."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-judgment",
+      "url": "https://www.judiciary.uk/judgments/r-v-national-westminster-bank/",
+      "status": "excluded_discovery_no_reliance",
+      "http_status": 200,
+      "reason": "Judiciary index discovered; no use of fragment-bearing search hit or underlying PDF from rejected mixed batch. FCA own records sufficient."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-psr2023",
+      "url": "https://www.psr.org.uk/information-for-consumers/app-fraud-performance-data/app-fraud-performance-data-2023-tables/",
+      "status": "held",
+      "http_status": null,
+      "reason": "redirect or locator held: no fetch"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-psrindex",
+      "url": "https://www.psr.org.uk/app-fraud-data/",
+      "status": "held",
+      "http_status": null,
+      "reason": "redirect or locator held: no fetch"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos231book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324341/Business-complaints-data-H1-2023.xlsx",
+      "status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "reason": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos232book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324426/Business-complaints-data-H2-2023.xlsx",
+      "status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "reason": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos241book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324493/Business-complaints-data-H1-2024.xlsx",
+      "status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "reason": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos242book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324596/Business-complaints-data-H2-2024.xlsx",
+      "status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "reason": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos251book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324668/Business-complaints-data-H1-2025.xlsx",
+      "status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "reason": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos252book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324827/Business-complaints-data-H2-2025.xlsx",
+      "status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "reason": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos26book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324897/Business-complaints-data-H1-2026.xlsx",
+      "status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "reason": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-judgmentpdf",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2022/07/FCA-v-Natwest-Sentencing-remarks-131221.pdf",
+      "status": "excluded_rejected_mixed_batch_no_reliance",
+      "http_status": null,
+      "reason": "Mixed capture batch rejected; no result or PDF bytes inspected or relied on. Temporary PDF removed; no alternate use of fragment-bearing search result. FCA own press release sufficient."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos252",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h2-2025",
+      "status": "held timing and outcomes comparisons",
+      "reason": "One-off nine-month interval and 45/45 threshold; generic 30/30 text overridden by specific note. No annualisation or 6-month comparison without matching period; no upheld/resolved or proactive settlement counts under workbook hold."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos242",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h2-2024",
+      "status": "held early-resolution link/date conflict",
+      "reason": "Early resolution link display says July–December 2023 on H2 2024 page; filename H2 2024. No workbook inspected or date silently corrected."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos26",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2026",
+      "status": "candidate metadata correction not admission",
+      "reason": "Exact retained R32 source previously unlinked and reporting period mislabelled calendar H1; actual Apr–Sep 2026. No Source/published correction."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-cmaretailletter",
+      "url": "https://assets.publishing.service.gov.uk/media/683f0c5e2c163eb35f1e4557/Letter_to_NatWest_Group_plc.pdf",
+      "status": "distinct units / unresolved currentness",
+      "reason": "58,000 letters and 46,800 accounts not unique people, despite public summary approximate 104,800 customers. No sum, overcharge, current control effectiveness, implementation assurance or affected-denominator inference."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fcafine",
+      "url": "https://www.fca.org.uk/news/press-releases/natwest-fined-264.8million-anti-money-laundering-failures",
+      "status": "held bank Financial reconciliation",
+      "reason": "Historic court sentence not cashflow, provision, FCA receipts or issuer Finance input. Do not substitute sanction for comparable economics or assert current AML failure/relationship."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R56-NWG-S-collab",
+      "url": "https://newsroom.accenture.com/news/2025/natwest-group-to-accelerate-bank-wide-data-and-ai-transformation-through-5-year-collaboration-with-accenture-and-aws",
+      "status": "excluded_joint_issuer_overlap_no_reliance",
+      "http_status": 200,
+      "reason": "Supplier newsroom hosts evidently joint issuer announcement; discovery indicates substantially repeated bank release and D20-NAT-21 subject. Exclude rather than use as alternate issuer-derived source; no observation relies on it."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R56-NWG-S-analytics",
+      "url": "https://aws.amazon.com/blogs/contact-center/how-natwest-simplified-contact-center-analytics-with-amazon-connect-analytics-data-lake/",
+      "status": "held",
+      "http_status": null,
+      "reason": "R44 explicit failed/held locator R44-NWG-S-awsconnect; no request, re-fetch or alternate."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R56-NWG-S-lex",
+      "url": "https://aws.amazon.com/blogs/contact-center/simplifying-banking-self-service-at-natwest-using-amazon-connect-and-amazon-lex/",
+      "status": "failed_no_reliance",
+      "http_status": 403,
+      "reason": "HTTP failure; do not rely or substitute alternate"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R56-NWG-S-qconnect",
+      "url": "https://aws.amazon.com/blogs/contact-center/insights-and-learning-of-amazon-q-in-connect-at-natwest/",
+      "status": "failed_no_reliance",
+      "http_status": 403,
+      "reason": "HTTP failure; do not rely or substitute alternate"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R56-NWG-S-capitaltap",
+      "url": "https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-agrees-enable-guarantee-transaction-supporting-ps200m-funding-capital-tap",
+      "status": "held",
+      "http_status": null,
+      "reason": "R44 explicit failed/held locator R44-NWG-S-capital; no request, re-fetch or alternate."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R56-NWG-S-mscrm",
+      "url": "https://www.microsoft.com/en/customers/story/1460234973719557006-natwest",
+      "status": "failed_no_reliance",
+      "http_status": 404,
+      "reason": "HTTP failure; do not rely or substitute alternate"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R56-NWG-S-servicenow",
+      "url": "https://www.servicenow.com/customers/natwest.html",
+      "status": "retained_locator_no_fetch",
+      "http_status": null,
+      "reason": "Exact prior retained BANK-RP-56f65c0da52d818663a52e locator; deliberately no repeated acquisition, new evidence or eligible reuse asserted."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R56-NWG-S-gef",
+      "url": "https://www.gov.uk/guidance/general-export-facility",
+      "status": "held implementation currentness",
+      "reason": "November guidance still £10m delegated; October announcement plans £15m; no effective date or actual roll-out. Record distinct planned and published states, no current £15m use."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R56-NWG-S-lenders",
+      "url": "https://www.gov.uk/government/news/uk-lenders-step-up-with-11-billion-push-to-back-british-businesses",
+      "status": "held bank Financial reconciliation",
+      "reason": "Collective £11bn announced package and £2bn NatWest portion in Packaging One context, not actual lending, financial statement, guarantee amount, market share or GVA. Do not add amounts or include government case financial metrics in issuer Financial lane."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R56-NWG-S-datadog",
+      "url": "https://www.datadoghq.com/case-studies/natwest-boxed/",
+      "status": "excluded supplier-estimated financial savings and private topology",
+      "reason": "Operational allocation coverage only; supplier estimated savings not Financial input, and no contract currentness or actual cost/balance accepted."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R56-NWG-S-msretail",
+      "url": "https://ukstories.microsoft.com/features/how-natwest-building-relationship-bank-digital-world/",
+      "status": "excluded supplier-quoted bank software savings",
+      "reason": "Historical application/service capacity only; no bank savings, customer population, financial result or current application/resilience model; separate volume bases."
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-introduction",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-portfolio-overview",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-portfolio-overview-key-facts",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-portfolio-overview-portfolio-insights",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-portfolio-overview-evolving-market-structure",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-digital-transformation-and-innovation",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-digital-transformation-and-innovation-digital-engagement-and-channel-adoption",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-digital-transformation-and-innovation-ai",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-digital-transformation-and-innovation-outsourcing",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-financial-crime-effective-controls-are-essential",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-improving-outcomes-on-vulnerability-and-fair-value",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-improving-outcomes-on-vulnerability-and-fair-value-vulnerability-improving-identification-and-support",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-improving-outcomes-on-vulnerability-and-fair-value-fair-value-pricing-clarity-and-client-understanding",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-diversity-and-talent-workforce-versus-client-base",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-conclusion",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-annex-a-methodology",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-annex-b-glossary-of-terms-defined-for-the-purpose-of-the-survey",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-introduction",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-portfolio-overview",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-portfolio-overview-key-facts",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-portfolio-overview-portfolio-insights",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-portfolio-overview-evolving-market-structure",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-digital-transformation-and-innovation",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-digital-transformation-and-innovation-digital-engagement-and-channel-adoption",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-digital-transformation-and-innovation-ai",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-digital-transformation-and-innovation-outsourcing",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-financial-crime-effective-controls-are-essential",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-improving-outcomes-on-vulnerability-and-fair-value",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-improving-outcomes-on-vulnerability-and-fair-value-vulnerability-improving-identification-and-support",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-improving-outcomes-on-vulnerability-and-fair-value-fair-value-pricing-clarity-and-client-understanding",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-diversity-and-talent-workforce-versus-client-base",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-conclusion",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-annex-a-methodology",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026#lf-chapter-id-annex-b-glossary-of-terms-defined-for-the-purpose-of-the-survey",
+      "discovery_page": "wealth.links.json",
+      "disposition": "query/fragment-bearing link discovery only, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-HOLD-IA-TABLE",
+      "disposition": "Ten-year FUM and sales table HTML returned 200 but exposed column headers without data values; no inferred table cells. Annual survey comparators plus October release used. No held underlying query-bearing workbook retrieval."
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-HOLD-IA-REVISION",
+      "disposition": "2024 18% headline operating margin vs later 19.1%, and £25.0bn vs £25.4bn revenue. Old-vintage cells held for reconciliation, no overwriting or claimed withdrawal. 2023 latest same-vintage economics and current UK-managed AUM interim missing."
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-HOLD-POPULATION",
+      "disposition": "Full legal firm and enabling population, verified UK GVA and independent SIC bridge remain missing; role estimates overlapping, no accepted scope denominator or Source admission."
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-HOLD-SOURCE",
+      "disposition": "All candidate observations require Source owner approval for purpose/audience/operation, eligibility, lifecycle, canonical binding and independent model/served review. ONS query-bearing workbook hold unchanged."
+    }
+  ],
+  "unmatched_group_refs": [],
+  "missing_exact_revision_or_locator_refs": [],
+  "capture_attempts": [
+    {
+      "strand": "LBG",
+      "id": "D56-LBG-S-P23",
+      "source_id": "D56-LBG-S-P23",
+      "key": "P23",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2023/q4/2023-lbg-fy-pillar-3.pdf",
+      "original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2023/q4/2023-lbg-fy-pillar-3.pdf",
+      "retrieved_at": "2026-12-29T23:57:58.612903+00:00",
+      "retrieval_date": "2026-12-29",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 2830558,
+      "sha256": "588c054d1757b72a273557ae1d0b53cb71e15d1fa483ce55e353eed92776a641",
+      "source_status": "candidate_not_admitted",
+      "redirect": null,
+      "prior_exact_matches": [
+        "BANK-RP-35353e17f93f8e0d61c96a"
+      ],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Retained prior exact byte capture revalidated locally; HTTP status is original capture status, NO current HTTP attempt.",
+      "reason": null,
+      "retained_exact_copy": true,
+      "normalized_http_status": "200",
+      "research_disposition": "local_rehash_prior_exact_candidate; original HTTP status only, no current network request"
+    },
+    {
+      "strand": "LBG",
+      "id": "D56-LBG-S-P24",
+      "source_id": "D56-LBG-S-P24",
+      "key": "P24",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2024/q4/2024-lbg-fy-pillar-3.pdf",
+      "original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2024/q4/2024-lbg-fy-pillar-3.pdf",
+      "retrieved_at": "2026-12-29T23:57:58.611760+00:00",
+      "retrieval_date": "2026-12-29",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 2456873,
+      "sha256": "3cd7dc96f380d7810aa10b87a7e0c34d8b67c5271ab13071fe7b8895f7132df0",
+      "source_status": "candidate_not_admitted",
+      "redirect": null,
+      "prior_exact_matches": [
+        "BANK-RP-efe15b7e7c233a183bdb24"
+      ],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Retained prior exact byte capture revalidated locally; HTTP status is original capture status, NO current HTTP attempt.",
+      "reason": null,
+      "retained_exact_copy": true,
+      "normalized_http_status": "200",
+      "research_disposition": "local_rehash_prior_exact_candidate; original HTTP status only, no current network request"
+    },
+    {
+      "strand": "LBG",
+      "id": "D56-LBG-S-P25",
+      "source_id": "D56-LBG-S-P25",
+      "key": "P25",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2025/q4/2025-lbg-fy-pillar-3.pdf",
+      "original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2025/q4/2025-lbg-fy-pillar-3.pdf",
+      "retrieved_at": "2026-12-29T23:57:20.123498+00:00",
+      "retrieval_date": "2026-12-29",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1509107,
+      "sha256": "7bdd2a718e77dbee96773774bcb6b1ec28b92221d0cd5db80f4d50e2a3afc436",
+      "source_status": "candidate_not_admitted",
+      "redirect": null,
+      "prior_exact_matches": [
+        "BANK-RP-305485902214462caf76b5"
+      ],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Retained prior exact byte capture revalidated locally; HTTP status is original capture status, NO current HTTP attempt.",
+      "reason": null,
+      "retained_exact_copy": true,
+      "normalized_http_status": "200",
+      "research_disposition": "local_rehash_prior_exact_candidate; original HTTP status only, no current network request"
+    },
+    {
+      "strand": "LBG",
+      "id": "D56-LBG-S-PH26",
+      "source_id": "D56-LBG-S-PH26",
+      "key": "PH26",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q2/2026-lbg-hy-pillar-3.pdf",
+      "original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q2/2026-lbg-hy-pillar-3.pdf",
+      "retrieved_at": "2026-12-29T23:57:58.601402+00:00",
+      "retrieval_date": "2026-12-29",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 926560,
+      "sha256": "cf9ba4c5f84aaefdedd2821b1f405b1b610207ae741ce60e894052adb00e3674",
+      "source_status": "candidate_not_admitted",
+      "redirect": null,
+      "prior_exact_matches": [
+        "BANK-RP-0c66187304c402f934367c"
+      ],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Retained prior exact byte capture revalidated locally; HTTP status is original capture status, NO current HTTP attempt.",
+      "reason": null,
+      "retained_exact_copy": true,
+      "normalized_http_status": "200",
+      "research_disposition": "local_rehash_prior_exact_candidate; original HTTP status only, no current network request"
+    },
+    {
+      "strand": "LBG",
+      "id": "D56-LBG-S-P26",
+      "source_id": "D56-LBG-S-P26",
+      "key": "P26",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-pillar-3.pdf",
+      "original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-pillar-3.pdf",
+      "retrieved_at": "2026-12-29T23:57:58.605272+00:00",
+      "retrieval_date": "2026-12-29",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 130397,
+      "sha256": "aa30c2b3e228e83b35a66027d1e2b4714ceb1592b14ca8427aefc6dc9b8bad20",
+      "source_status": "candidate_not_admitted",
+      "redirect": null,
+      "prior_exact_matches": [
+        "BANK-RP-f4a45ce2cfbb881c44051c"
+      ],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Retained prior exact byte capture revalidated locally; HTTP status is original capture status, NO current HTTP attempt.",
+      "reason": null,
+      "retained_exact_copy": true,
+      "normalized_http_status": "200",
+      "research_disposition": "local_rehash_prior_exact_candidate; original HTTP status only, no current network request"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-collab",
+      "key": "collab",
+      "url": "https://newsroom.accenture.com/news/2025/natwest-group-to-accelerate-bank-wide-data-and-ai-transformation-through-5-year-collaboration-with-accenture-and-aws",
+      "retrieved_at": "2026-12-30T12:10:48.005767+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://newsroom.accenture.com/news/2025/natwest-group-to-accelerate-bank-wide-data-and-ai-transformation-through-5-year-collaboration-with-accenture-and-aws",
+          "status": 200
+        }
+      ],
+      "final_url": "https://newsroom.accenture.com/news/2025/natwest-group-to-accelerate-bank-wide-data-and-ai-transformation-through-5-year-collaboration-with-accenture-and-aws",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 15810,
+      "sha256": "cf6d23ca17754a17166bf827867bd991545bcad288e1ea56e86117deadeac885",
+      "source_status": "excluded_joint_issuer_overlap_no_reliance",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "error": "Supplier newsroom hosts evidently joint issuer announcement; discovery indicates substantially repeated bank release and D20-NAT-21 subject. Exclude rather than use as alternate issuer-derived source; no observation relies on it.",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-analytics",
+      "key": "analytics",
+      "url": "https://aws.amazon.com/blogs/contact-center/how-natwest-simplified-contact-center-analytics-with-amazon-connect-analytics-data-lake/",
+      "retrieved_at": "2026-12-30T12:10:48.010206+00:00",
+      "redirect_chain": [],
+      "source_status": "held",
+      "error": "R44 explicit failed/held locator R44-NWG-S-awsconnect; no request, re-fetch or alternate.",
+      "normalized_http_status": "unknown",
+      "research_disposition": "held_before_request; no HTTP request attempted due existing hold"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-lex",
+      "key": "lex",
+      "url": "https://aws.amazon.com/blogs/contact-center/simplifying-banking-self-service-at-natwest-using-amazon-connect-and-amazon-lex/",
+      "retrieved_at": "2026-12-30T12:10:48.012222+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://aws.amazon.com/blogs/contact-center/simplifying-banking-self-service-at-natwest-using-amazon-connect-and-amazon-lex/",
+          "status": 403
+        }
+      ],
+      "final_url": "https://aws.amazon.com/blogs/contact-center/simplifying-banking-self-service-at-natwest-using-amazon-connect-and-amazon-lex/",
+      "http_status": 403,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 195,
+      "sha256": "5b131ca14aa96311d3432b0062c7443d3b0e6346ec279bd376a75f0a76bcd5d7",
+      "source_status": "failed_no_reliance",
+      "normalized_http_status": "403",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-qconnect",
+      "key": "qconnect",
+      "url": "https://aws.amazon.com/blogs/contact-center/insights-and-learning-of-amazon-q-in-connect-at-natwest/",
+      "retrieved_at": "2026-12-30T12:10:48.013765+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://aws.amazon.com/blogs/contact-center/insights-and-learning-of-amazon-q-in-connect-at-natwest/",
+          "status": 403
+        }
+      ],
+      "final_url": "https://aws.amazon.com/blogs/contact-center/insights-and-learning-of-amazon-q-in-connect-at-natwest/",
+      "http_status": 403,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 195,
+      "sha256": "5b131ca14aa96311d3432b0062c7443d3b0e6346ec279bd376a75f0a76bcd5d7",
+      "source_status": "failed_no_reliance",
+      "normalized_http_status": "403",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-capitaltap",
+      "key": "capitaltap",
+      "url": "https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-agrees-enable-guarantee-transaction-supporting-ps200m-funding-capital-tap",
+      "retrieved_at": "2026-12-30T12:10:48.018540+00:00",
+      "redirect_chain": [],
+      "source_status": "held",
+      "error": "R44 explicit failed/held locator R44-NWG-S-capital; no request, re-fetch or alternate.",
+      "normalized_http_status": "unknown",
+      "research_disposition": "held_before_request; no HTTP request attempted due existing hold"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-packaging",
+      "key": "packaging",
+      "url": "https://www.gov.uk/government/news/packed-with-potential-cheshire-packaging-firm-seals-4-million-deal-backed-by-ukef",
+      "retrieved_at": "2026-12-30T12:10:48.018937+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/government/news/packed-with-potential-cheshire-packaging-firm-seals-4-million-deal-backed-by-ukef",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.gov.uk/government/news/packed-with-potential-cheshire-packaging-firm-seals-4-million-deal-backed-by-ukef",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 74548,
+      "sha256": "39d0207dd9f79a211087b90be13121227e937079a342e811e6dda474e52c4908",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-gef",
+      "key": "gef",
+      "url": "https://www.gov.uk/guidance/general-export-facility",
+      "retrieved_at": "2026-12-30T12:10:48.019837+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/guidance/general-export-facility",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.gov.uk/guidance/general-export-facility",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 108417,
+      "sha256": "ed9f05e97760f67d0f417c9657982788b1b55d83b4a2a2a028987eaf5a992c3f",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-dyrhoff",
+      "key": "dyrhoff",
+      "url": "https://www.gov.uk/government/news/folkestone-business-wins-us-contract-through-475000-uk-export-finance-deal",
+      "retrieved_at": "2026-12-30T12:11:47.676346+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/government/news/folkestone-business-wins-us-contract-through-475000-uk-export-finance-deal",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.gov.uk/government/news/folkestone-business-wins-us-contract-through-475000-uk-export-finance-deal",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 76015,
+      "sha256": "17294f8d4aa9c8c6eafe9772e8c669e863ded677a42944b9a38ef3b059306bda",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-mst",
+      "key": "mst",
+      "url": "https://www.gov.uk/government/news/ukef-support-helps-uk-boat-manufacturer-charter-new-waters",
+      "retrieved_at": "2026-12-30T12:11:47.683886+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/government/news/ukef-support-helps-uk-boat-manufacturer-charter-new-waters",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.gov.uk/government/news/ukef-support-helps-uk-boat-manufacturer-charter-new-waters",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 76985,
+      "sha256": "3a12f0e4f8fa6a4279bde6ad25ac0190a052430d11da4b329a0eafc6e542f742",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-dynisma",
+      "key": "dynisma",
+      "url": "https://www.gov.uk/government/news/uk-export-finance-backs-bristol-tech-firm-revolutionising-automotive-industry",
+      "retrieved_at": "2026-12-30T12:11:47.687155+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/government/news/uk-export-finance-backs-bristol-tech-firm-revolutionising-automotive-industry",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.gov.uk/government/news/uk-export-finance-backs-bristol-tech-firm-revolutionising-automotive-industry",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 77301,
+      "sha256": "fba1037909472c204fcf5016983b3d88ebe397cac15ee08a213471b0c905d183",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-trifast",
+      "key": "trifast",
+      "url": "https://www.gov.uk/government/news/50-million-uk-export-finance-loan-guarantee-helps-trifast-further-expand-its-global-reach",
+      "retrieved_at": "2026-12-30T12:11:47.692029+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/government/news/50-million-uk-export-finance-loan-guarantee-helps-trifast-further-expand-its-global-reach",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.gov.uk/government/news/50-million-uk-export-finance-loan-guarantee-helps-trifast-further-expand-its-global-reach",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 77940,
+      "sha256": "8beda25c9127af6f34df5d20c1ee53ca98d63f6dba97eb3c8d6801c4b83ad22d",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-expert",
+      "key": "expert",
+      "url": "https://www.gov.uk/government/news/coventry-robotics-firm-enters-spanish-market-with-14-million-deal",
+      "retrieved_at": "2026-12-30T12:11:47.696790+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/government/news/coventry-robotics-firm-enters-spanish-market-with-14-million-deal",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.gov.uk/government/news/coventry-robotics-firm-enters-spanish-market-with-14-million-deal",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 72694,
+      "sha256": "2c41fa32fd1ba55934a6addc8915ae4f16faf75f1b5f35f822b5066975ef9d16",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-superior",
+      "key": "superior",
+      "url": "https://www.gov.uk/government/news/derbyshire-based-business-secures-23-million-ukef-backed-facility-to-expand-exports",
+      "retrieved_at": "2026-12-30T12:11:47.709500+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/government/news/derbyshire-based-business-secures-23-million-ukef-backed-facility-to-expand-exports",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.gov.uk/government/news/derbyshire-based-business-secures-23-million-ukef-backed-facility-to-expand-exports",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 74458,
+      "sha256": "b917304ff5a7358544822a472029ee5a991449ffe96d8ceed84ac3bbc025bdaf",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-lenders",
+      "key": "lenders",
+      "url": "https://www.gov.uk/government/news/uk-lenders-step-up-with-11-billion-push-to-back-british-businesses",
+      "retrieved_at": "2026-12-30T12:11:47.716510+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/government/news/uk-lenders-step-up-with-11-billion-push-to-back-british-businesses",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.gov.uk/government/news/uk-lenders-step-up-with-11-billion-push-to-back-british-businesses",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 85738,
+      "sha256": "561720b40e892c814b66c28286a4d991fc38893f1560993aa775fd18d2df520b",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-gefbudget",
+      "key": "gefbudget",
+      "url": "https://www.gov.uk/government/news/british-exporters-to-be-given-greater-access-to-finance-as-ukef-strengthens-support-for-ukraine",
+      "retrieved_at": "2026-12-30T12:11:47.732634+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/government/news/british-exporters-to-be-given-greater-access-to-finance-as-ukef-strengthens-support-for-ukraine",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.gov.uk/government/news/british-exporters-to-be-given-greater-access-to-finance-as-ukef-strengthens-support-for-ukraine",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 74477,
+      "sha256": "5bcf7117f0540de6ad3f9db6795b7ba080c86fabf78e726549fb22e4c921ba0b",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-mscrm",
+      "key": "mscrm",
+      "url": "https://www.microsoft.com/en/customers/story/1460234973719557006-natwest",
+      "retrieved_at": "2026-12-30T12:12:20.776333+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/en/customers/story/1460234973719557006-natwest",
+          "status": 404
+        }
+      ],
+      "final_url": "https://www.microsoft.com/en/customers/story/1460234973719557006-natwest",
+      "http_status": 404,
+      "content_type": "text/html",
+      "bytes": 77108,
+      "sha256": "52f87b3fe21b4f6e54b786815223ef528716d94f645f63303c2c126ecd8396bb",
+      "source_status": "failed_no_reliance",
+      "normalized_http_status": "404",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-msretail",
+      "key": "msretail",
+      "url": "https://ukstories.microsoft.com/features/how-natwest-building-relationship-bank-digital-world/",
+      "retrieved_at": "2026-12-30T12:12:20.783314+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://ukstories.microsoft.com/features/how-natwest-building-relationship-bank-digital-world/",
+          "status": 200
+        }
+      ],
+      "final_url": "https://ukstories.microsoft.com/features/how-natwest-building-relationship-bank-digital-world/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 199155,
+      "sha256": "f14da01fd8bd4d114e614194b66cf01bc0a59573d84710db7890d72261839da6",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-servicenow",
+      "key": "servicenow",
+      "url": "https://www.servicenow.com/customers/natwest.html",
+      "retrieved_at": "2026-12-30T12:12:20.790674+00:00",
+      "redirect_chain": [],
+      "source_status": "retained_locator_no_fetch",
+      "error": "Exact prior retained BANK-RP-56f65c0da52d818663a52e locator; deliberately no repeated acquisition, new evidence or eligible reuse asserted.",
+      "normalized_http_status": "unknown",
+      "research_disposition": "retained locator intentionally not refetched; no new evidence or eligibility"
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-datadog",
+      "key": "datadog",
+      "url": "https://www.datadoghq.com/case-studies/natwest-boxed/",
+      "retrieved_at": "2026-12-30T12:12:20.793134+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.datadoghq.com/case-studies/natwest-boxed/",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.datadoghq.com/case-studies/natwest-boxed/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 189208,
+      "sha256": "640bcf43e1bab076ae84909d76ee583f272f130225efbadd95f5cd56ff237e0f",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-IA",
+      "url": "https://www.theia.org/industry-data/IMS",
+      "retrieved_at": "2026-12-30T12:09:41.170973+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 201487,
+      "sha256": "458bee1687503320ab623d8eef692a2a0d9f98588b6bd95cc5c8a27dc7ce78c9",
+      "disposition": "discovery_only; original capture hashed, no extracted fact or evidence link",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-IA25PRESS",
+      "url": "https://www.theia.org/news/press-releases/uk-institutional-assets-near-all-time-high-ps44-trillion-2025-amid-pension",
+      "retrieved_at": "2026-12-30T12:09:41.173833+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 52728,
+      "sha256": "a28ed73b06544358a01a03af3b5fdf3c00ac29b1868e3e37cc0a71ce0e138a3e",
+      "disposition": "discovery_only; original capture hashed, no extracted fact or evidence link",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-IAOCT",
+      "url": "https://www.theia.org/news/press-releases/investors-mark-year-fund-inflows-2",
+      "retrieved_at": "2026-12-30T12:09:41.174458+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 100375,
+      "sha256": "856825c051c87b01d9217b28a6c9f0a792d066e7c497eb7fb0344ebb2e731e79",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-IAFUM",
+      "url": "https://www.theia.org/industry-data/fund-statistics/funds-under-management",
+      "retrieved_at": "2026-12-30T12:09:41.180885+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 47309,
+      "sha256": "095cb246b686b2aa6fd2db6854aa6281cc42e86da3eb3a85d4f8de53c2a7ff18",
+      "disposition": "discovery_only; original capture hashed, no extracted fact or evidence link",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-IASALES",
+      "url": "https://www.theia.org/industry-data/fund-statistics/retail-sales",
+      "retrieved_at": "2026-12-30T12:09:41.183361+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 47467,
+      "sha256": "287a7cddd4e04b2e45a338066424b20561f562114851207513b18c22e942a9a4",
+      "disposition": "discovery_only; original capture hashed, no extracted fact or evidence link",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-WEALTH",
+      "url": "https://www.fca.org.uk/data/wealth-management-survey-report-2026",
+      "retrieved_at": "2026-12-30T12:09:41.185850+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 242339,
+      "sha256": "4c46bc92432283fe64791d08306f53aa42669efda8817dd953b2081e3ac29475",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-TOKEN",
+      "url": "https://www.fca.org.uk/publications/policy-statements/ps26-7-progressing-fund-tokenisation",
+      "retrieved_at": "2026-12-30T12:09:45.996144+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 169954,
+      "sha256": "b3fc925ab0a4c508ee8293367920361d6c7dc437ab366b0f38919efb1765de48",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-ROADMAP",
+      "url": "https://www.fca.org.uk/publications/corporate-documents/tokenisation-roadmap-our-plan-wholesale-markets",
+      "retrieved_at": "2026-12-30T12:09:46.064705+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 160871,
+      "sha256": "711016f49c6cadb4fd59619de6bfec5d82f369779fdc8ff7bc648df93ac76cad",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-MMF",
+      "url": "https://www.bankofengland.co.uk/working-paper/2026/a-simulation-framework-for-sterling-money-market-funds",
+      "retrieved_at": "2026-12-30T12:09:46.119430+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 75383,
+      "sha256": "4513bca09772bbd238fbe81ae751b349192dfeae4f7651eb6cffc065badf043c",
+      "disposition": "discovery_only; original capture hashed, no extracted fact or evidence link",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-IA25",
+      "url": "https://www.theia.org/sites/default/files/2026-10/Investment%20Management%20in%20the%20UK%202025-2026.pdf",
+      "retrieved_at": "2026-12-30T12:10:35.386431+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 4997532,
+      "sha256": "80db1255d7af9add0fe96096e766ee617d1e9568fb9503ce4e34eae2466b44c0",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-IA24",
+      "url": "https://www.theia.org/sites/default/files/2025-10/Investment%20Management%20in%20the%20UK%202024-2025_1.pdf",
+      "retrieved_at": "2026-12-30T12:10:35.387092+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 5797614,
+      "sha256": "38230fffbcd5cfea6fecbf0fc9754d407cb7eb9ccf3287af778d4a8c6bab6234",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-IA23",
+      "url": "https://www.theia.org/sites/default/files/2024-10/Investment%20Management%20in%20the%20UK%202023-2024.pdf",
+      "retrieved_at": "2026-12-30T12:10:35.388203+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 5451233,
+      "sha256": "30de3f78abd4d1b3f12f099e3b4ecefe2511e1d0e27527673e32b9e581ffef60",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-FUM10",
+      "url": "https://www.theia.org/industry-data/fund-statistics/funds-under-management/8",
+      "retrieved_at": "2026-12-30T12:10:35.389551+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 56458,
+      "sha256": "483fc83eab3ddee888fb6ac161ea59f706395a95bb79209cfd76b3d77d2a88a9",
+      "disposition": "discovery_only; original capture hashed, no extracted fact or evidence link",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-SALES10",
+      "url": "https://www.theia.org/industry-data/fund-statistics/retail-sales/20",
+      "retrieved_at": "2026-12-30T12:10:35.391615+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 56257,
+      "sha256": "5311afb3020cd52ade39010049729ffea1f42205b7784b7029debf10889fc967",
+      "disposition": "discovery_only; original capture hashed, no extracted fact or evidence link",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-TOKENPDF",
+      "url": "https://www.fca.org.uk/publication/policy/ps26-7.pdf",
+      "retrieved_at": "2026-12-30T12:10:35.394247+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 1032648,
+      "sha256": "f2f663459ca36cc19ec2325846fb9898de4fe5b8db452d9ae9dc4d6bed17059b",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-ROADPDF",
+      "url": "https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf",
+      "retrieved_at": "2026-12-30T12:10:39.335707+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 544765,
+      "sha256": "81931e9f7114a426d8a70bb08f17ab43974feb8c885baec11ac3409361c63b9c",
+      "normalized_http_status": "200"
+    }
+  ],
+  "failed_capture_holds": [
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-lex",
+      "url": "https://aws.amazon.com/blogs/contact-center/simplifying-banking-self-service-at-natwest-using-amazon-connect-and-amazon-lex/",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-qconnect",
+      "url": "https://aws.amazon.com/blogs/contact-center/insights-and-learning-of-amazon-q-in-connect-at-natwest/",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-mscrm",
+      "url": "https://www.microsoft.com/en/customers/story/1460234973719557006-natwest",
+      "http_status": "404",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    }
+  ],
+  "held_before_request": [
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-analytics",
+      "url": "https://aws.amazon.com/blogs/contact-center/how-natwest-simplified-contact-center-analytics-with-amazon-connect-analytics-data-lake/",
+      "http_status": null,
+      "action": "Preserve existing no-fetch hold; no substitute evidence."
+    },
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-capitaltap",
+      "url": "https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-agrees-enable-guarantee-transaction-supporting-ps200m-funding-capital-tap",
+      "http_status": null,
+      "action": "Preserve existing no-fetch hold; no substitute evidence."
+    }
+  ],
+  "held_discovery": [],
+  "redirect_only": [],
+  "discovery_only": [
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-collab",
+      "url": "https://newsroom.accenture.com/news/2025/natwest-group-to-accelerate-bank-wide-data-and-ai-transformation-through-5-year-collaboration-with-accenture-and-aws",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-IA",
+      "url": "https://www.theia.org/industry-data/IMS",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-IA25PRESS",
+      "url": "https://www.theia.org/news/press-releases/uk-institutional-assets-near-all-time-high-ps44-trillion-2025-amid-pension",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-IAFUM",
+      "url": "https://www.theia.org/industry-data/fund-statistics/funds-under-management",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-IASALES",
+      "url": "https://www.theia.org/industry-data/fund-statistics/retail-sales",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-MMF",
+      "url": "https://www.bankofengland.co.uk/working-paper/2026/a-simulation-framework-for-sterling-money-market-funds",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-FUM10",
+      "url": "https://www.theia.org/industry-data/fund-statistics/funds-under-management/8",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKB",
+      "id": "R56-UKB-SALES10",
+      "url": "https://www.theia.org/industry-data/fund-statistics/retail-sales/20",
+      "http_status": "200"
+    }
+  ],
+  "retained_capture_matches": [],
+  "retained_local_rehash_no_http": [
+    {
+      "strand": "LBG",
+      "id": "D56-LBG-S-P23",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2023/q4/2023-lbg-fy-pillar-3.pdf",
+      "sha256": "588c054d1757b72a273557ae1d0b53cb71e15d1fa483ce55e353eed92776a641",
+      "prior_pair_ref": "BANK-RP-35353e17f93f8e0d61c96a",
+      "original_http_status": "200",
+      "current_http_status": null
+    },
+    {
+      "strand": "LBG",
+      "id": "D56-LBG-S-P24",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2024/q4/2024-lbg-fy-pillar-3.pdf",
+      "sha256": "3cd7dc96f380d7810aa10b87a7e0c34d8b67c5271ab13071fe7b8895f7132df0",
+      "prior_pair_ref": "BANK-RP-efe15b7e7c233a183bdb24",
+      "original_http_status": "200",
+      "current_http_status": null
+    },
+    {
+      "strand": "LBG",
+      "id": "D56-LBG-S-P25",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2025/q4/2025-lbg-fy-pillar-3.pdf",
+      "sha256": "7bdd2a718e77dbee96773774bcb6b1ec28b92221d0cd5db80f4d50e2a3afc436",
+      "prior_pair_ref": "BANK-RP-305485902214462caf76b5",
+      "original_http_status": "200",
+      "current_http_status": null
+    },
+    {
+      "strand": "LBG",
+      "id": "D56-LBG-S-PH26",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q2/2026-lbg-hy-pillar-3.pdf",
+      "sha256": "cf9ba4c5f84aaefdedd2821b1f405b1b610207ae741ce60e894052adb00e3674",
+      "prior_pair_ref": "BANK-RP-0c66187304c402f934367c",
+      "original_http_status": "200",
+      "current_http_status": null
+    },
+    {
+      "strand": "LBG",
+      "id": "D56-LBG-S-P26",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-pillar-3.pdf",
+      "sha256": "aa30c2b3e228e83b35a66027d1e2b4714ceb1592b14ca8427aefc6dc9b8bad20",
+      "prior_pair_ref": "BANK-RP-f4a45ce2cfbb881c44051c",
+      "original_http_status": "200",
+      "current_http_status": null
+    }
+  ],
+  "retained_locator_not_refetched": [
+    {
+      "strand": "NWG",
+      "id": "R56-NWG-S-servicenow",
+      "url": "https://www.servicenow.com/customers/natwest.html",
+      "action": "Exact prior retained BANK-RP-56f65c0da52d818663a52e locator; deliberately no repeated acquisition, new evidence or eligible reuse asserted."
+    }
+  ],
+  "query_bearing_ons_workbook": "original hold remains; no access, no stripping/reconstruction"
+}

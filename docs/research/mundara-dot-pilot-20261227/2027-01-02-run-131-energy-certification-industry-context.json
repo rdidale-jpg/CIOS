@@ -1,0 +1,823 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R131-UKE-CCC",
+  "group_links": [
+    {
+      "group_id": "R131-UKE-CCC-G-FY2026-ACCRUAL",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2025-ACCRUAL",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2024-ACCRUAL",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2023-ACCRUAL",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2022-ACCRUAL",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2026-CASH",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2025-CASH",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2024-CASH",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2023-CASH",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2022-CASH",
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2026-STOCK",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2025-STOCK",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2023-STOCK",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2022-STOCK",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2026-FTE",
+      "requirement_ids": [
+        "UKE-06",
+        "UKE-07",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-17",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2025-FTE",
+      "requirement_ids": [
+        "UKE-06",
+        "UKE-07",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-17",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2024-FTE",
+      "requirement_ids": [
+        "UKE-06",
+        "UKE-07",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-17",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2023-FTE",
+      "requirement_ids": [
+        "UKE-06",
+        "UKE-07",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-17",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2026-TIMELINESS",
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-15",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R131-UKE-CCC-G-FY2025-TIMELINESS",
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-15",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R131-UKE-CCC-C-REMIT",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-10",
+        "UKE-11",
+        "UKE-13",
+        "UKE-15"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R131-UKE-CCC-S-ARA26",
+          "location": "PDF pp8,12,15–16, Sections 1.1 and 1.2.1, Table 1"
+        }
+      ],
+      "text": "Formally Committee on Climate Change, the CCC is a statutory independent non-departmental public body under the Climate Change Act 2008. The mitigation committee advises on emissions targets and tracks progress; the adaptation committee advises and tracks preparations for climate impacts; a shared analytical secretariat develops evidence and recommendations. The legal duties include UK carbon budgets, progress reporting, preparation for climate risks, devolved legislation, and advice on international aviation/shipping and onshore petroleum if requested. This oversight/advice function is materially distinct from energy production, supply/price regulation, planning approvals and network system operation. Existing UK Energy & Utilities role enrichment only; no approved census or enterprise identity."
+    },
+    {
+      "id": "R131-UKE-CCC-C-ACCOUNTABILITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-07",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-15",
+        "UKE-19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R131-UKE-CCC-S-ARA26",
+          "location": "PDF pp12,34–36,39,43,48; committee structure; Accounting Officer; Tables 9 and 13; external/internal assurance"
+        }
+      ],
+      "text": "As reported in the FY26 report, the mitigation committee is jointly sponsored by DESNZ and the three devolved administrations, while adaptation is jointly sponsored by Defra and those administrations. Sponsors appoint committee members; the DESNZ Accounting Officer designates the CCC Chief Executive as Accounting Officer. Nigel Topping is reported as chair and Emma Pinchbeck signs as Chief Executive/Accounting Officer on 27 November 2026. Audit and Risk Assurance Committee (ARAC) and Operations Board provide governance and resource oversight. NAO financial statement and regularity opinions at p64 are unmodified; internal audit opinion is moderate with opportunities to strengthen oversight and project management. These dates do not establish 2 January live office-holder status."
+    },
+    {
+      "id": "R131-UKE-CCC-C-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R131-UKE-CCC-G-FY2026-ACCRUAL",
+        "R131-UKE-CCC-G-FY2025-ACCRUAL",
+        "R131-UKE-CCC-G-FY2024-ACCRUAL",
+        "R131-UKE-CCC-G-FY2023-ACCRUAL",
+        "R131-UKE-CCC-G-FY2022-ACCRUAL",
+        "R131-UKE-CCC-G-FY2026-CASH",
+        "R131-UKE-CCC-G-FY2025-CASH",
+        "R131-UKE-CCC-G-FY2024-CASH",
+        "R131-UKE-CCC-G-FY2023-CASH",
+        "R131-UKE-CCC-G-FY2022-CASH",
+        "R131-UKE-CCC-G-FY2026-STOCK",
+        "R131-UKE-CCC-G-FY2025-STOCK",
+        "R131-UKE-CCC-G-FY2023-STOCK",
+        "R131-UKE-CCC-G-FY2022-STOCK",
+        "R131-UKE-CCC-G-FY2026-FTE",
+        "R131-UKE-CCC-G-FY2025-FTE",
+        "R131-UKE-CCC-G-FY2024-FTE",
+        "R131-UKE-CCC-G-FY2023-FTE",
+        "R131-UKE-CCC-G-FY2026-TIMELINESS",
+        "R131-UKE-CCC-G-FY2025-TIMELINESS"
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-03",
+        "UKE-05",
+        "UKE-09",
+        "UKE-11",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R131-UKE-CCC-S-ARA26",
+          "location": "PDF pp8,12,14,34,64,75,87; scope, going concern, audit, accounting policies and note 3.3.24"
+        },
+        {
+          "source_id": "R131-UKE-CCC-S-ARA23",
+          "location": "PDF p87, note 13; historical grant mechanism"
+        }
+      ],
+      "text": "All typed groups relate to the statutory whole-body CCC, not the mitigation subcommittee alone and not an energy-only accounting perimeter. Its wider transport, adaptation and cross-government advice means accounting amounts are not total energy-sector market sales, demand, private revenue, GVA or a component directly addable to a government consolidated total. Accounts follow FReM/IFRS adaptation and public-sector grant funding; the FY23 source identifies BEIS as then grant channel on behalf of sponsors; FY26 identifies DESNZ, Defra and devolved sponsors with material grant and service transactions."
+    },
+    {
+      "id": "R131-UKE-CCC-C-FINANCE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R131-UKE-CCC-G-FY2026-ACCRUAL",
+        "R131-UKE-CCC-G-FY2025-ACCRUAL",
+        "R131-UKE-CCC-G-FY2024-ACCRUAL",
+        "R131-UKE-CCC-G-FY2023-ACCRUAL",
+        "R131-UKE-CCC-G-FY2022-ACCRUAL",
+        "R131-UKE-CCC-G-FY2026-CASH",
+        "R131-UKE-CCC-G-FY2025-CASH",
+        "R131-UKE-CCC-G-FY2024-CASH",
+        "R131-UKE-CCC-G-FY2023-CASH",
+        "R131-UKE-CCC-G-FY2022-CASH",
+        "R131-UKE-CCC-G-FY2026-STOCK",
+        "R131-UKE-CCC-G-FY2025-STOCK",
+        "R131-UKE-CCC-G-FY2023-STOCK",
+        "R131-UKE-CCC-G-FY2022-STOCK"
+      ],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R131-UKE-CCC-S-ARA26",
+          "location": "PDF pp14,70–74,80–81,87; Tables 30–33, 36–37 and notes 3.3.24"
+        },
+        {
+          "source_id": "R131-UKE-CCC-S-ARA23",
+          "location": "PDF pp67–70 and 87–88; historical statements and notes 13–14"
+        }
+      ],
+      "text": "Mechanism: reported expenditure is mainly staff and analytical/research programme activity; grants from sponsors are financing cash flows and credited to equity as parliamentary funding, not operating revenue. The FY26 report states non-lease unrelated income from FCDO for the ongoing UK PACT collaboration. The FY26 property/data-service overheads and grant terms link statutory advice delivery to shared government capacity. FY26 audited net liabilities are £925,829; report explains future grant-in-aid finances liabilities on maturity and confirms receipt of FY27 funding, not a guarantee of subsequent appropriations. Do not confuse funding with sales or infer financial distress, enterprise valuation, investment contracts or supplier market shares."
+    },
+    {
+      "id": "R131-UKE-CCC-C-REPORTING-BREAKS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R131-UKE-CCC-G-FY2026-CASH",
+        "R131-UKE-CCC-G-FY2025-CASH",
+        "R131-UKE-CCC-G-FY2024-CASH",
+        "R131-UKE-CCC-G-FY2023-CASH",
+        "R131-UKE-CCC-G-FY2022-CASH",
+        "R131-UKE-CCC-G-FY2026-STOCK",
+        "R131-UKE-CCC-G-FY2025-STOCK",
+        "R131-UKE-CCC-G-FY2023-STOCK",
+        "R131-UKE-CCC-G-FY2022-STOCK"
+      ],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R131-UKE-CCC-S-ARA26",
+          "location": "PDF p71 Table 31 note; p73 Table 32; pp75–76 accounting policies"
+        },
+        {
+          "source_id": "R131-UKE-CCC-S-ARA25",
+          "location": "PDF pp84,86; prior position and cash flow presentation"
+        },
+        {
+          "source_id": "R131-UKE-CCC-S-ARA23",
+          "location": "PDF p88 note 14 Prior period adjustment; pp68–70 restated comparative"
+        }
+      ],
+      "text": "FY26 positions explicitly reclassify right-of-use assets wholly non-current; FY25 comparative non-current right-of-use £1,587,590 replaces prior split £1,360,493 non-current and £227,097 current. Total assets/equity are unchanged. Do not draw like-for-like current asset trends across this classification break. FY25 comparator uses aggregate lease repayments in FY26 Table 32; FY25 original used principal line and dash interest line; FY24 and FY23 original statements distinguished financing principal and interest. FY22 position/cash comparisons are explicitly restated in FY23 report note 14; no rewriting historical evidence. FY26 cash operating subtotal uses net operating expenditure (before interest); FY24 FY23/FY22 earlier presentation cash net expenditure includes interest as printed. Preserve those definitional breaks in any trend analysis."
+    },
+    {
+      "id": "R131-UKE-CCC-C-ACTIVITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R131-UKE-CCC-G-FY2026-TIMELINESS",
+        "R131-UKE-CCC-G-FY2025-TIMELINESS"
+      ],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-15",
+        "UKE-19",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R131-UKE-CCC-S-ARA26",
+          "location": "PDF pp13,16–17,39; Figure 1 and Section 1.2.2, Table 9"
+        }
+      ],
+      "text": "FY26 report documents 4 expert advice reports, 3 progress reports, 15 government advisory letters, 7 research papers, and 12 UK/devolved administration visits; these are separate reported outputs, not an additive coverage numerator or statutory role population. Figure also reports media mentions, which is publicity and not independent assurance or measured energy transition. Advice publication 100% in both reported year panels relates to advice reports published within statutory deadlines, not adoption, implementation, or industry compliance. Scope and denominator wording preserved; no unseen absolute denominator inferred."
+    },
+    {
+      "id": "R131-UKE-CCC-C-CAPABILITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R131-UKE-CCC-G-FY2026-FTE",
+        "R131-UKE-CCC-G-FY2025-FTE",
+        "R131-UKE-CCC-G-FY2024-FTE",
+        "R131-UKE-CCC-G-FY2023-FTE"
+      ],
+      "requirement_ids": [
+        "UKE-06",
+        "UKE-07",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-17",
+        "UKE-19",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R131-UKE-CCC-S-ARA26",
+          "location": "PDF pp10,14,43,60; corporate service programme risk/assurance; Tables 13 and 27"
+        },
+        {
+          "source_id": "R131-UKE-CCC-S-ARA25",
+          "location": "PDF p73; Staff numbers (audited)"
+        },
+        {
+          "source_id": "R131-UKE-CCC-S-ARA23",
+          "location": "PDF p56; Staff numbers (audited)"
+        }
+      ],
+      "text": "Reported annual average staffing reflects programme delivery. FY26 62.8 FTE (43.7 permanent, 19.1 other) versus FY25 56.8 (37.2 permanent, 19.6 other). FY26 components include chief executive, adaptation, mitigation and corporate/communications; other staff include secondees, short-term and fixed-term arrangements. The report links the increase to Climate Change Risk Assessment and Corporate Services Review Programme. Staff turnover reported 12% FY26 vs 21% FY25; underlying turnover-denominator definition and calculations not stated in cited sections; context only. Do not use FTE as people count or infer staffing productivity."
+    },
+    {
+      "id": "R131-UKE-CCC-C-DEPENDENCIES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-17",
+        "UKE-19",
+        "UKE-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R131-UKE-CCC-S-ARA26",
+          "location": "PDF pp10,31,43,75,81,87; procurement of digital/IT support, Table 13, notes 3.3.4, 3.3.16 and 3.3.24"
+        }
+      ],
+      "text": "Defra digital/data/technology/security provision is a reported material dependency, with staff following Defra IT policy and a service assurance representative attending ARAC in March 2026. Government Property Agency calculates the accommodation dilapidation obligation and provides property/accommodation services. FCDO supports CCC cooperation with UK PACT. These are named evidenced governmental service/funding relationships, not inferred commercial supplier contracts, uncovered contract awards, delivery values beyond specified factual lines or current exclusive supply."
+    },
+    {
+      "id": "R131-UKE-CCC-C-REGULATION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-09",
+        "UKE-11",
+        "UKE-15",
+        "UKE-16",
+        "UKE-18",
+        "UKE-19",
+        "UKE-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R131-UKE-CCC-S-ARA26",
+          "location": "PDF pp15–17 Table 1 and Section 1.2.2; p39 Table 9"
+        }
+      ],
+      "text": "The CCC reports published advice on the fourth Welsh carbon budget on 14 May 2025, Scotland’s carbon budgets on 21 May 2025, advice on onshore petroleum extraction in England on 21 January 2026, and supplementary Seventh Carbon Budget analysis in March 2026. It states Wales set its fourth budget in December 2025 and Scotland set budgets in October 2025, with Scotland publishing a climate plan in March 2026. These are the CCC report’s descriptions, not yet reconciled to the original enacted legislation, independently reviewed scenario or realized sector outcomes. Candidate traces: advice → legislative budget decision → delivery programme → actual energy activity; only first two stages reported here."
+    },
+    {
+      "id": "R131-UKE-CCC-C-PROGRAMMES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-09",
+        "UKE-11",
+        "UKE-13",
+        "UKE-15",
+        "UKE-16",
+        "UKE-17",
+        "UKE-18",
+        "UKE-19",
+        "UKE-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R131-UKE-CCC-S-ARA26",
+          "location": "PDF pp8–10,14,17,39; chair/CEO reporting and Tables 1,9"
+        }
+      ],
+      "text": "Reported priorities include electrification, low-carbon heat, transport charging, energy security, renewables costs and analytical tests of alternative technology/carbon-price assumptions. CCC reports scenario conclusions about net-zero economics; those are model-based conclusions, not measured UK GVA, current market quantities, cost forecasts eligible as facts or a recommendation to purchase a supplier service. As stated in the annual report, advice published after FY26 year-end (including Heathrow expansion advice in September 2026 and adaptation advice in May 2026) remains dated after the accounting period; no attribution to FY26 operational performance."
+    },
+    {
+      "id": "R131-UKE-CCC-C-EMISSIONS-COMPARABILITY",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-04",
+        "UKE-06",
+        "UKE-16",
+        "UKE-17",
+        "UKE-18",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R131-UKE-CCC-S-ARA26",
+          "location": "PDF p26 Table 3, emissions overview and explicit comparison caveat"
+        }
+      ],
+      "text": "CCC organization reported 366.04 tCO2e over FY26 (location-based) versus 471.02 tCO2e for an 11-month FY25 period (market-based) with materially different Scope 3 boundaries. Not typed: unsupported emissions predicate in pinned structured vocabulary; explicit non-comparability and incomplete scope. These are CCC office operations, not energy industry national emissions. No reduction claim, category completeness or current emissions estimate. Retain both exact reported amounts and source caveat in contextual review."
+    },
+    {
+      "id": "R131-UKE-CCC-C-STOCK-CONFLICT",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R131-UKE-CCC-S-ARA24",
+          "location": "PDF p67 Statement of Financial Position; FY2023-24 original column"
+        },
+        {
+          "source_id": "R131-UKE-CCC-S-ARA25",
+          "location": "PDF p84 Statement of financial position; FY2023/24 comparative column"
+        },
+        {
+          "source_id": "R131-UKE-CCC-S-ARA26",
+          "location": "PDF p74 Table 33, balance at 31 March 2024"
+        }
+      ],
+      "text": "HOLD entire FY24 position group. FY24 original displays trade and other receivables £9,217 and total current assets £1,582,277; FY25 comparator displays £9,216 and £1,582,276 while leaving total assets £1,588,115, the current/noncurrent totals sum £1,588,114 in comparator. Both revisions show equity £93,503; no note establishing correction found. Preserve 33 exact signed position selectors (including dash) in detailed manifest; no partial atom offer, no silent £1 correction. FY24 original PDF explicit publisher text reuse permission but not OGL; used solely in context, not typed. Independent original/semantic conflict review required."
+    },
+    {
+      "id": "R131-UKE-CCC-C-FTE-CONFLICT",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-06",
+        "UKE-07",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R131-UKE-CCC-S-ARA23",
+          "location": "PDF p56 Staff numbers audited, FY2021-22 Total/Permanent/Others columns"
+        }
+      ],
+      "text": "HOLD whole FY22 FTE comparison: original table total annual FTE 35.8 but permanent total 27.7 and others 6.0 sum 33.7. Some adaptation/mitigation rows also appear discrepant. Preserve exact total and both contradictory subtotals in detailed held selectors; do not infer missing component, silently correct or offer standalone total pending independent review. FY23 through FY26 actual FTE totals remain distinct."
+    },
+    {
+      "id": "R131-UKE-CCC-C-SOURCE-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-07",
+        "UKE-09",
+        "UKE-14",
+        "UKE-15",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R131-UKE-CCC-S-ARA26",
+          "location": "PDF p4 rights notice, p3 title, p1 cover; direct current publisher original"
+        },
+        {
+          "source_id": "R131-UKE-CCC-S-ARA25",
+          "location": "PDF p4 rights notice; p3 document publication date"
+        },
+        {
+          "source_id": "R131-UKE-CCC-S-ARA24",
+          "location": "PDF p3 text reproduction permission; historical revision"
+        },
+        {
+          "source_id": "R131-UKE-CCC-S-ARA23",
+          "location": "PDF p3 Crown copyright OGL notice"
+        }
+      ],
+      "text": "All four direct PDFs retrieved twice, exact bytes match. Three primary ARA originals expressly OGL v3.0 (except specified third-party exceptions); FY24 contextual comparator has distinct publisher permission, not an OGL grant. Attribution to CCC copyright and exact document title, no logos/photographs copied. Independent current Source operation/purpose/audience, semantic whole-group predicates/selectors, lifecycle/withdrawal, binding and novelty review remain OPEN. FY26 cover and internal title differ on SG number; retained both, HC 811 and hash unambiguous. FY25 publisher landing Jan 5 2026 differs from document publication Dec 16 2025; both retained. No literal CCC or exact CCC URLs/assets in current static reviewer catalogue; PDF format compatibility only; no authority to create reviewer policy."
+    },
+    {
+      "id": "R131-UKE-CCC-C-ASSESSMENT-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-03",
+        "UKE-04",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-10",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-15",
+        "UKE-16",
+        "UKE-17",
+        "UKE-18",
+        "UKE-19",
+        "UKE-20",
+        "UKE-21",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [],
+      "text": "Current independently accepted energy-industry scope/denominator and exact material role inventory, Source/semantic decisions, canonical identities/model/current served experience and trusted independent assessment/readback unavailable in this research lane. #829 proposed calibration only; R125 existing research gap and role worklists are retained by exact refs. No research claim closes certification requirement, no independent production receipt or certificate observed. No actual latest interim CCC FY27 observed; FY26 current published annual original, not proof of more current change."
+    },
+    {
+      "id": "R131-UKE-CCC-C-OVERLAP",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-03",
+        "UKE-05",
+        "UKE-07",
+        "UKE-09",
+        "UKE-10",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-15",
+        "UKE-18",
+        "UKE-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R131-UKE-CCC-S-ARA26",
+          "location": "PDF pp12,15–17,35,87; statutory responsibilities and sponsor/related parties"
+        }
+      ],
+      "text": "Treat CCC as a cross-cutting statutory advisory/oversight node connected to Energy & Utilities and Central Government; potential links to Aviation are role-level only. Neither aggregate sponsor transfers nor whole-body spend into a sector total. Distinguish CCC evidence/advice from Ofgem regulator decisions, DESNZ policy, NESO operational/system planning, and commercial enterprise decisions. The source evidence supports a scoped link proposal, not an approved economic classification, hierarchy or complete population."
+    },
+    {
+      "id": "R131-UKE-CCC-C-NATIVE",
+      "kind": "presentation",
+      "group_ids": [
+        "R131-UKE-CCC-G-FY2026-ACCRUAL",
+        "R131-UKE-CCC-G-FY2025-ACCRUAL",
+        "R131-UKE-CCC-G-FY2024-ACCRUAL",
+        "R131-UKE-CCC-G-FY2023-ACCRUAL",
+        "R131-UKE-CCC-G-FY2022-ACCRUAL",
+        "R131-UKE-CCC-G-FY2026-CASH",
+        "R131-UKE-CCC-G-FY2025-CASH",
+        "R131-UKE-CCC-G-FY2024-CASH",
+        "R131-UKE-CCC-G-FY2023-CASH",
+        "R131-UKE-CCC-G-FY2022-CASH",
+        "R131-UKE-CCC-G-FY2026-STOCK",
+        "R131-UKE-CCC-G-FY2025-STOCK",
+        "R131-UKE-CCC-G-FY2023-STOCK",
+        "R131-UKE-CCC-G-FY2022-STOCK",
+        "R131-UKE-CCC-G-FY2026-FTE",
+        "R131-UKE-CCC-G-FY2025-FTE",
+        "R131-UKE-CCC-G-FY2024-FTE",
+        "R131-UKE-CCC-G-FY2023-FTE",
+        "R131-UKE-CCC-G-FY2026-TIMELINESS",
+        "R131-UKE-CCC-G-FY2025-TIMELINESS"
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-07",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-15",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R131-UKE-CCC-S-ARA26",
+          "location": "PDF pp12,15–17,60,70–74,87; role, activity, accounts and provenance"
+        }
+      ],
+      "text": "Proposed Landscape drill-down: clearly titled “CCC statutory advisory and oversight – selected whole-body evidence, not sector totals”; show remit, sponsor/service nodes, latest signed report with direct exact locator and grants/cost series. Inside industry: report → authoritative decision → actual implementation chain only where separately evidenced; suppress sector-summed CCC spend and FY24 position chart; mark reclassified asset series break. Forces: dated evidence-to-decision milestones and conditional impacts kept separate; no opportunity score. Preserve explicit candidate/source review state. No actual native publication or readback."
+    },
+    {
+      "id": "R131-UKE-CCC-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-03",
+        "UKE-04",
+        "UKE-06",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-10",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-15",
+        "UKE-16",
+        "UKE-17",
+        "UKE-18",
+        "UKE-19",
+        "UKE-20",
+        "UKE-21",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R131-UKE-CCC-S-ARA26",
+          "location": "PDF pp15–17 and 39; programme source routes"
+        },
+        {
+          "source_id": "R131-UKE-CCC-S-ARA25",
+          "location": "PDF p84; comparator discrepancy needs independent evidence"
+        },
+        {
+          "source_id": "R131-UKE-CCC-S-ARA23",
+          "location": "PDF p56; FTE comparison discrepancy needs independent evidence"
+        }
+      ],
+      "text": "Request independent legal/perimeter/Source and semantic review for exact CCC original, existing UK Energy & Utilities role binding, OGL operation/purpose/audience and current readback. Review actual independent material industry role census and accepted requirement schedule before supplementing omitted obligations. Locate authoritative enacted budget instruments and actual downstream activity/market evidence rather than repeat annual bookkeeping. Resolve two whole-group conflicts; check current CCC leadership, FY27 reporting, source lifecycle and actual served provenance."
+    }
+  ]
+}

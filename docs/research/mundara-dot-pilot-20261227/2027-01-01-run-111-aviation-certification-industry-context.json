@@ -1,0 +1,872 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R111-UKA-workforce-and-airport-dependencies",
+  "group_links": [
+    {
+      "group_id": "R111-UKA-G-WORKFORCE-2019",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R111-UKA-G-WORKFORCE-2020",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R111-UKA-G-WORKFORCE-2021",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R111-UKA-G-WORKFORCE-2022",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R111-UKA-G-WORKFORCE-2023",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R111-UKA-G-WORKFORCE-2024",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R111-UKA-G-WORKFORCE-2025",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R111-UKA-C-PERSONNEL-8",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R111-UKA-G-WORKFORCE-2019",
+        "R111-UKA-G-WORKFORCE-2020",
+        "R111-UKA-G-WORKFORCE-2021",
+        "R111-UKA-G-WORKFORCE-2022",
+        "R111-UKA-G-WORKFORCE-2023",
+        "R111-UKA-G-WORKFORCE-2024",
+        "R111-UKA-G-WORKFORCE-2025"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0203",
+          "location": "AVI0203!A8,F8:L8, F7:L7 years 2019–25; A4:A5 and Notes!B4"
+        }
+      ],
+      "text": "Worldwide employees of UK-registered airlines, printed integer persons, point-date each 31 December, role Pilots and co-pilots: 2019 13,320 (F8), 2020 12,041 (G8), 2021 12,259 (H8), 2022 12,934 (I8), 2023 13,908 (J8), 2024 15,362 (K8), 2025 16,528 (L8). Full and part time where personnel type known; not FTE, UK-resident workers or standalone supplier headcount. Separate category slices, not a complete ecosystem census or additive to total."
+    },
+    {
+      "id": "R111-UKA-C-PERSONNEL-9",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R111-UKA-G-WORKFORCE-2019",
+        "R111-UKA-G-WORKFORCE-2020",
+        "R111-UKA-G-WORKFORCE-2021",
+        "R111-UKA-G-WORKFORCE-2022",
+        "R111-UKA-G-WORKFORCE-2023",
+        "R111-UKA-G-WORKFORCE-2024",
+        "R111-UKA-G-WORKFORCE-2025"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0203",
+          "location": "AVI0203!A9,F9:L9, F7:L7 years 2019–25; A4:A5 and Notes!B4"
+        }
+      ],
+      "text": "Worldwide employees of UK-registered airlines, printed integer persons, point-date each 31 December, role Other cockpit personnel: 2019 0 (F9), 2020 0 (G9), 2021 0 (H9), 2022 0 (I9), 2023 5 (J9), 2024 7 (K9), 2025 12 (L9). Full and part time where personnel type known; not FTE, UK-resident workers or standalone supplier headcount. Separate category slices, not a complete ecosystem census or additive to total."
+    },
+    {
+      "id": "R111-UKA-C-PERSONNEL-10",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R111-UKA-G-WORKFORCE-2019",
+        "R111-UKA-G-WORKFORCE-2020",
+        "R111-UKA-G-WORKFORCE-2021",
+        "R111-UKA-G-WORKFORCE-2022",
+        "R111-UKA-G-WORKFORCE-2023",
+        "R111-UKA-G-WORKFORCE-2024",
+        "R111-UKA-G-WORKFORCE-2025"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0203",
+          "location": "AVI0203!A10,F10:L10, F7:L7 years 2019–25; A4:A5 and Notes!B4"
+        }
+      ],
+      "text": "Worldwide employees of UK-registered airlines, printed integer persons, point-date each 31 December, role Cabin attendants: 2019 34,736 (F10), 2020 25,080 (G10), 2021 24,986 (H10), 2022 32,344 (I10), 2023 36,883 (J10), 2024 36,689 (K10), 2025 38,042 (L10). Full and part time where personnel type known; not FTE, UK-resident workers or standalone supplier headcount. Separate category slices, not a complete ecosystem census or additive to total."
+    },
+    {
+      "id": "R111-UKA-C-PERSONNEL-11",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R111-UKA-G-WORKFORCE-2019",
+        "R111-UKA-G-WORKFORCE-2020",
+        "R111-UKA-G-WORKFORCE-2021",
+        "R111-UKA-G-WORKFORCE-2022",
+        "R111-UKA-G-WORKFORCE-2023",
+        "R111-UKA-G-WORKFORCE-2024",
+        "R111-UKA-G-WORKFORCE-2025"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0203",
+          "location": "AVI0203!A11,F11:L11, F7:L7 years 2019–25; A4:A5 and Notes!B4"
+        }
+      ],
+      "text": "Worldwide employees of UK-registered airlines, printed integer persons, point-date each 31 December, role Maintenance and overhaul personnel: 2019 8,303 (F11), 2020 6,605 (G11), 2021 6,484 (H11), 2022 6,823 (I11), 2023 7,253 (J11), 2024 8,038 (K11), 2025 8,417 (L11). Full and part time where personnel type known; not FTE, UK-resident workers or standalone supplier headcount. Separate category slices, not a complete ecosystem census or additive to total."
+    },
+    {
+      "id": "R111-UKA-C-PERSONNEL-12",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R111-UKA-G-WORKFORCE-2019",
+        "R111-UKA-G-WORKFORCE-2020",
+        "R111-UKA-G-WORKFORCE-2021",
+        "R111-UKA-G-WORKFORCE-2022",
+        "R111-UKA-G-WORKFORCE-2023",
+        "R111-UKA-G-WORKFORCE-2024",
+        "R111-UKA-G-WORKFORCE-2025"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0203",
+          "location": "AVI0203!A12,F12:L12, F7:L7 years 2019–25; A4:A5 and Notes!B4"
+        }
+      ],
+      "text": "Worldwide employees of UK-registered airlines, printed integer persons, point-date each 31 December, role Tickets and sales personnel: 2019 5,117 (F12), 2020 4,568 (G12), 2021 4,725 (H12), 2022 6,573 (I12), 2023 7,219 (J12), 2024 7,855 (K12), 2025 7,929 (L12). Full and part time where personnel type known; not FTE, UK-resident workers or standalone supplier headcount. Separate category slices, not a complete ecosystem census or additive to total."
+    },
+    {
+      "id": "R111-UKA-C-PERSONNEL-13",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R111-UKA-G-WORKFORCE-2019",
+        "R111-UKA-G-WORKFORCE-2020",
+        "R111-UKA-G-WORKFORCE-2021",
+        "R111-UKA-G-WORKFORCE-2022",
+        "R111-UKA-G-WORKFORCE-2023",
+        "R111-UKA-G-WORKFORCE-2024",
+        "R111-UKA-G-WORKFORCE-2025"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0203",
+          "location": "AVI0203!A13,F13:L13, F7:L7 years 2019–25; A4:A5 and Notes!B4"
+        }
+      ],
+      "text": "Worldwide employees of UK-registered airlines, printed integer persons, point-date each 31 December, role All other personnel: 2019 22,522 (F13), 2020 16,439 (G13), 2021 15,925 (H13), 2022 20,525 (I13), 2023 23,319 (J13), 2024 25,238 (K13), 2025 25,458 (L13). Full and part time where personnel type known; not FTE, UK-resident workers or standalone supplier headcount. Separate category slices, not a complete ecosystem census or additive to total."
+    },
+    {
+      "id": "R111-UKA-C-WORKFORCE-SCOPE",
+      "kind": "analysis",
+      "group_ids": [
+        "R111-UKA-G-WORKFORCE-2019",
+        "R111-UKA-G-WORKFORCE-2020",
+        "R111-UKA-G-WORKFORCE-2021",
+        "R111-UKA-G-WORKFORCE-2022",
+        "R111-UKA-G-WORKFORCE-2023",
+        "R111-UKA-G-WORKFORCE-2024",
+        "R111-UKA-G-WORKFORCE-2025"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-16",
+        "UKA-18",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0203",
+          "location": "AVI0203!A4:A5,A7:L14; Notes!B4"
+        }
+      ],
+      "text": "Published total recovered above 2019 count by 2023; 2025 96,386 compared with 83,998 in 2019 and 64,379 in 2021. Observation is carrier-perimeter workforce change, not proof of productivity, shortage, causal restructuring, UK jobs or UK GVA. Maintenance and overhaul personnel are airline-employed, distinct from external MRO service providers. Airport, ANSP, oversight and ground transport worker populations require separate non-overlapping scope; legal entities and geographic apportionment absent."
+    },
+    {
+      "id": "R111-UKA-C-TRANSFER-GATWICK",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0106",
+          "location": "AVI0106!A9:B12,G9:M12; row 8 year labels; A4:A6; Notes!B4:B6"
+        }
+      ],
+      "text": "Gatwick airport passenger type, published whole percent for transfer and terminating and separate sample people, selected years 2019, 2022, 2023, 2024, 2025. Gatwick / Transfer: G9=9, J9=6, K9=7, L9=6, M9=5; Gatwick / Terminating: G10=91, J10=94, K10=93, L10=94, M10=95; Gatwick / Sample size: G12=31,661, J12=22,817, K12=25,735, L12=24,054, M12=23,590. CAA departing survey weighted on same-characteristics assumption for arrivals and departures; 2020 unavailable, 2021 half year. No attribution to named airline, no absolute passenger flow or realized contract; scope airport, not airport legal entity economics."
+    },
+    {
+      "id": "R111-UKA-C-TRANSFER-HEATHROW",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0106",
+          "location": "AVI0106!A13:B16,G13:M16; row 8 year labels; A4:A6; Notes!B4:B6"
+        }
+      ],
+      "text": "Heathrow airport passenger type, published whole percent for transfer and terminating and separate sample people, selected years 2019, 2022, 2023, 2024, 2025. Heathrow / Transfer: G13=34, J13=25, K13=27, L13=27, M13=26; Heathrow / Terminating: G14=66, J14=75, K14=73, L14=73, M14=74; Heathrow / Sample size: G16=57,256, J16=38,372, K16=49,652, L16=50,598, M16=46,743. CAA departing survey weighted on same-characteristics assumption for arrivals and departures; 2020 unavailable, 2021 half year. No attribution to named airline, no absolute passenger flow or realized contract; scope airport, not airport legal entity economics."
+    },
+    {
+      "id": "R111-UKA-C-TRANSFER-LUTON",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0106",
+          "location": "AVI0106!A17:B20,G17:M20; row 8 year labels; A4:A6; Notes!B4:B6"
+        }
+      ],
+      "text": "Luton airport passenger type, published whole percent for transfer and terminating and separate sample people, selected years 2019, 2022, 2023, 2024, 2025. Luton / Transfer: G17=3, J17=2, K17=4, L17=2, M17=2; Luton / Terminating: G18=97, J18=98, K18=96, L18=98, M18=98; Luton / Sample size: G20=11,052, J20=7,855, K20=8,430, L20=10,530, M20=9,610. CAA departing survey weighted on same-characteristics assumption for arrivals and departures; 2020 unavailable, 2021 half year. No attribution to named airline, no absolute passenger flow or realized contract; scope airport, not airport legal entity economics."
+    },
+    {
+      "id": "R111-UKA-C-TRANSFER-MANCHESTER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0106",
+          "location": "AVI0106!A21:B24,G21:M24; row 8 year labels; A4:A6; Notes!B4:B6"
+        }
+      ],
+      "text": "Manchester airport passenger type, published whole percent for transfer and terminating and separate sample people, selected years 2019, 2022, 2023, 2024, 2025. Manchester / Transfer: G21=4, J21=2, K21=2, L21=2, M21=1; Manchester / Terminating: G22=96, J22=98, K22=98, L22=98, M22=99; Manchester / Sample size: G24=27,035, J24=22,430, K24=29,658, L24=27,794, M24=23,218. CAA departing survey weighted on same-characteristics assumption for arrivals and departures; 2020 unavailable, 2021 half year. No attribution to named airline, no absolute passenger flow or realized contract; scope airport, not airport legal entity economics."
+    },
+    {
+      "id": "R111-UKA-C-TRANSFER-STANSTED",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0106",
+          "location": "AVI0106!A25:B28,G25:M28; row 8 year labels; A4:A6; Notes!B4:B6"
+        }
+      ],
+      "text": "Stansted airport passenger type, published whole percent for transfer and terminating and separate sample people, selected years 2019, 2022, 2023, 2024, 2025. Stansted / Transfer: G25=4, J25=4, K25=5, L25=4, M25=3; Stansted / Terminating: G26=96, J26=96, K26=95, L26=96, M26=97; Stansted / Sample size: G28=26,633, J28=15,786, K28=16,127, L28=15,019, M28=13,626. CAA departing survey weighted on same-characteristics assumption for arrivals and departures; 2020 unavailable, 2021 half year. No attribution to named airline, no absolute passenger flow or realized contract; scope airport, not airport legal entity economics."
+    },
+    {
+      "id": "R111-UKA-C-SURFACE-GATWICK",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0107",
+          "location": "AVI0107!A10:B18,G10:M18; row 9 year labels; A4:A7; Notes!B4:B10"
+        }
+      ],
+      "text": "Gatwick terminating passenger access mode, 2019/2022/2023/2024/2025 printed whole percentages and sample people: Gatwick / Private Car [Note 4]: G10=34, J10=38, K10=38, L10=38, M10=42; Gatwick / Taxi/Minicab: G12=16, J12=17, K12=16, L12=16, M12=14; Gatwick / Rail: G13=41, J13=41, K13=39, L13=40, M13=39; Gatwick / Bus/Coach: G14=6, J14=3, K14=5, L14=5, M14=5; Gatwick / Tram/Tube: G15=0, J15=0, K15=[n], L15=0, M15=[n]; Gatwick / Sample size: G18=28,248, J18=21,289, K18=23,878, L18=22,191, M18=21,936. Survey excludes unknown/no answer; 2020 unavailable, 2021 only six months; historical revisions. [n] where printed means no responses provided in category, not a reported numeric zero. Mode groups may not sum exactly to 100 due rounding/omitted categories. Rail includes Heathrow Express at Heathrow; tram/tube includes Elizabeth Line; Luton rail includes station shuttle/DART. No named supplier contract inferred."
+    },
+    {
+      "id": "R111-UKA-C-SURFACE-HEATHROW",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0107",
+          "location": "AVI0107!A19:B27,G19:M27; row 9 year labels; A4:A7; Notes!B4:B10"
+        }
+      ],
+      "text": "Heathrow terminating passenger access mode, 2019/2022/2023/2024/2025 printed whole percentages and sample people: Heathrow / Private Car [Note 4]: G19=26, J19=29, K19=26, L19=26, M19=25; Heathrow / Taxi/Minicab: G21=32, J21=35, K21=32, L21=31, M21=31; Heathrow / Rail [Note 5]: G22=8, J22=8, K22=6, L22=5, M22=4; Heathrow / Bus/Coach: G23=11, J23=8, K23=10, L23=10, M23=10; Heathrow / Tram/Tube [Note 6]: G24=20, J24=17, K24=24, L24=27, M24=27; Heathrow / Sample size: G27=36,205, J27=28,451, K27=35,707, L27=36,405, M27=34,268. Survey excludes unknown/no answer; 2020 unavailable, 2021 only six months; historical revisions. [n] where printed means no responses provided in category, not a reported numeric zero. Mode groups may not sum exactly to 100 due rounding/omitted categories. Rail includes Heathrow Express at Heathrow; tram/tube includes Elizabeth Line; Luton rail includes station shuttle/DART. No named supplier contract inferred."
+    },
+    {
+      "id": "R111-UKA-C-SURFACE-LUTON",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0107",
+          "location": "AVI0107!A28:B36,G28:M36; row 9 year labels; A4:A7; Notes!B4:B10"
+        }
+      ],
+      "text": "Luton terminating passenger access mode, 2019/2022/2023/2024/2025 printed whole percentages and sample people: Luton / Private Car [Note 4]: G28=41, J28=47, K28=44, L28=54, M28=46; Luton / Taxi/Minicab: G30=17, J30=16, K30=15, L30=15, M30=19; Luton / Rail [Note 7]: G31=21, J31=23, K31=22, L31=19, M31=24; Luton / Bus/Coach: G32=20, J32=13, K32=16, L32=10, M32=10; Luton / Tram/Tube: G33=0, J33=0, K33=[n], L33=[n], M33=[n]; Luton / Sample size: G36=10,641, J36=7,636, K36=8,067, L36=10,212, M36=9,402. Survey excludes unknown/no answer; 2020 unavailable, 2021 only six months; historical revisions. [n] where printed means no responses provided in category, not a reported numeric zero. Mode groups may not sum exactly to 100 due rounding/omitted categories. Rail includes Heathrow Express at Heathrow; tram/tube includes Elizabeth Line; Luton rail includes station shuttle/DART. No named supplier contract inferred."
+    },
+    {
+      "id": "R111-UKA-C-SURFACE-MANCHESTER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0107",
+          "location": "AVI0107!A37:B45,G37:M45; row 9 year labels; A4:A7; Notes!B4:B10"
+        }
+      ],
+      "text": "Manchester terminating passenger access mode, 2019/2022/2023/2024/2025 printed whole percentages and sample people: Manchester / Private Car [Note 4]: G37=49, J37=52, K37=52, L37=50, M37=49; Manchester / Taxi/Minicab: G39=29, J39=32, K39=30, L39=31, M39=30; Manchester / Rail: G40=16, J40=13, K40=13, L40=14, M40=16; Manchester / Bus/Coach: G41=3, J41=2, K41=3, L41=3, M41=2; Manchester / Tram/Tube: G42=1, J42=1, K42=1, L42=1, M42=1; Manchester / Sample size: G45=25,670, J45=21,866, K45=28,962, L45=27,245, M45=22,756. Survey excludes unknown/no answer; 2020 unavailable, 2021 only six months; historical revisions. [n] where printed means no responses provided in category, not a reported numeric zero. Mode groups may not sum exactly to 100 due rounding/omitted categories. Rail includes Heathrow Express at Heathrow; tram/tube includes Elizabeth Line; Luton rail includes station shuttle/DART. No named supplier contract inferred."
+    },
+    {
+      "id": "R111-UKA-C-SURFACE-STANSTED",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0107",
+          "location": "AVI0107!A46:B54,G46:M54; row 9 year labels; A4:A7; Notes!B4:B10"
+        }
+      ],
+      "text": "Stansted terminating passenger access mode, 2019/2022/2023/2024/2025 printed whole percentages and sample people: Stansted / Private Car [Note 4]: G46=35, J46=42, K46=41, L46=41, M46=40; Stansted / Taxi/Minicab: G48=11, J48=11, K48=10, L48=10, M48=10; Stansted / Rail: G49=31, J49=28, K49=30, L49=31, M49=34; Stansted / Bus/Coach: G50=20, J50=17, K50=18, L50=16, M50=14; Stansted / Tram/Tube: G51=0, J51=0, K51=0, L51=0, M51=0; Stansted / Sample size: G54=25,286, J54=15,082, K54=15,235, L54=14,445, M54=13,160. Survey excludes unknown/no answer; 2020 unavailable, 2021 only six months; historical revisions. [n] where printed means no responses provided in category, not a reported numeric zero. Mode groups may not sum exactly to 100 due rounding/omitted categories. Rail includes Heathrow Express at Heathrow; tram/tube includes Elizabeth Line; Luton rail includes station shuttle/DART. No named supplier contract inferred."
+    },
+    {
+      "id": "R111-UKA-C-CARGO",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0201",
+          "location": "AVI0201f!A4,A7:L16; Notes!B4:B5"
+        }
+      ],
+      "text": "UK-registered airline cargo tonne-km (freight and mail), printed million tonne-km, 2019 and 2022–2025: International Total: F10=7,035, I10=5,379, J10=6,277, K10=7,898, L10=7,964; Domestic Total: F13=22, I13=28, J13=31, K13=24, L13=22; All Services Scheduled: F14=5,953, I14=4,070, J14=4,473, K14=5,257, L14=5,502; All Services Non-scheduled: F15=1,104, I15=1,337, J15=1,836, K15=2,665, L15=2,483; All Services Total: F16=7,057, I16=5,407, J16=6,308, K16=7,922, L16=7,985. Excludes sub-charter undertaken on behalf of UK airlines. International/domestic and scheduled/non-scheduled partitions overlap totals; rounding means sums need not reconcile exactly. Not tonnes at UK airports, revenue, UK scope or GVA. Predicate/measurement semantics not forced into closed group; contextual route only."
+    },
+    {
+      "id": "R111-UKA-C-SOURCE-LICENCE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-02",
+        "UKA-06",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-landing",
+          "location": "AVI01/AVI02 tables, publication history and OGL footer"
+        },
+        {
+          "source_id": "R111-UKA-S-notes",
+          "location": "Notes and definitions for passenger survey and airline statistics"
+        }
+      ],
+      "text": "DfT published these tables on 17 December 2026 as official statistics; original ODS cover cites CAA underlying data. GOV.UK OGL v3.0 notice except where otherwise stated, and no conflicting source-specific restriction identified. Exact ODS bytes independently re-fetched and matched. Public open reuse candidate, not a CIOS admission or receipt; no reproduction of raw sources."
+    },
+    {
+      "id": "R111-UKA-C-DEPENDENCIES",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0106",
+          "location": "AVI0106!A9:M28 transfer versus terminating, Notes"
+        },
+        {
+          "source_id": "R111-UKA-S-avi0107",
+          "location": "AVI0107!A10:M54 modes, Notes"
+        },
+        {
+          "source_id": "R111-UKA-S-avi0201",
+          "location": "AVI0201f!A7:L16 freight and mail"
+        }
+      ],
+      "text": "A hub-transfer population and a terminating passenger population create distinct service needs; access modes only relate to the terminating population. Rail, road, taxi, bus, passenger handling, baggage, cargo logistics and airport infrastructure are different enabling roles. Heathrow transfer 26% in 2025 compared with Gatwick 5%; Heathrow tube/tram 27% versus rail 4% and private car 25%, among terminating only. Neither the survey nor cargo series demonstrates a buyer requirement, contract, mechanism impact, competitive ranking or actual individual supplier volumes. Distinguish ground and air-side service population; do not allocate all ground transport activities into aviation SIC or double count."
+    },
+    {
+      "id": "R111-UKA-C-VISUAL",
+      "kind": "presentation",
+      "group_ids": [
+        "R111-UKA-G-WORKFORCE-2019",
+        "R111-UKA-G-WORKFORCE-2020",
+        "R111-UKA-G-WORKFORCE-2021",
+        "R111-UKA-G-WORKFORCE-2022",
+        "R111-UKA-G-WORKFORCE-2023",
+        "R111-UKA-G-WORKFORCE-2024",
+        "R111-UKA-G-WORKFORCE-2025"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0203",
+          "location": "AVI0203!F7:L14; Notes!B4"
+        },
+        {
+          "source_id": "R111-UKA-S-avi0106",
+          "location": "AVI0106!G8:M28; Notes"
+        },
+        {
+          "source_id": "R111-UKA-S-avi0107",
+          "location": "AVI0107!G9:M54; Notes"
+        }
+      ],
+      "text": "Conditional Landscape: labelled worldwide UK-registered carrier year-end headcount 2019–25 as distinct line, category stack separate from total. Label known class and FTE limitation. Inside: explicit airport terminal vs transfer role-flow and selected surface modes using same survey cohort, no combined shares across denominators. Mark 2020 absent and 2021 H2, and revised history; no extrapolated survey or mixed-denominator stacked chart. No UK GVA area from headcount or cargo. Show source locators and all caveats; no current served assertion."
+    },
+    {
+      "id": "R111-UKA-C-MISSING",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "Independent current assessment not exposed; no certification inference. UK-resident employment, distinct airport/MRO/ANSP and other enabling headcounts, workforce by precise legal entity and role, UK output, intermediate inputs/GVA, reconciled service mechanisms, latest applicable interim and actual annual economics, named supplier/customer/legal agreements, accountability, measured tech/resilience and comparative market/forces remain open. Preserve all R105/R99 and earlier requirements; independent admission, rights/audience, source verification, canonical binding, model, served/HUS and assessment stages open."
+    },
+    {
+      "id": "R111-UKA-C-SURVEY-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-UKA-S-avi0106",
+          "location": "Notes!B4:B6"
+        },
+        {
+          "source_id": "R111-UKA-S-avi0107",
+          "location": "Notes!B4:B10; A4:A7"
+        }
+      ],
+      "text": "2020 missing, 2021 partly observed; revised historical modes and historical transfer/terminating cohorts require comparison by exact revision, not replacement of previous values. Rounded shares are survey estimates; unsupported predicates and category scopes held contextual. No full annual 2021 comparison or interpretation of [x]/[n] as zero."
+    }
+  ]
+}

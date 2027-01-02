@@ -1,0 +1,591 @@
+{
+  "run_index": 116,
+  "mission_id": "R116-LBG-dormant-assets-participation-and-reclaims",
+  "sources": [
+    {
+      "source_id": "R116-LBG-S2024",
+      "url": "https://assets.publishing.service.gov.uk/media/669e6ce50808eaf43b50d45e/RFL_AR2024.pdf",
+      "sha256": "90b8a987d36ff4f04e821a6a92a0e45ac738b974ff7886939ac91e52662d9e9c",
+      "publisher": "HM Treasury and Reclaim Fund Ltd (official government corporate report, presented to Parliament)",
+      "title": "Reclaim Fund Ltd Annual Report and Accounts 2023/24",
+      "document_date": "2024-07-23",
+      "document_date_basis": "GOV.UK publication date; accounting period printed in annual report and financial statements",
+      "reporting_period": "2023-04-01/2024-03-31",
+      "scope": "Reclaim Fund Ltd government department-sponsored public body; UK Dormant Assets Scheme, Bank and Building Societies sector Main Scheme participant-level amounts specifically for Lloyds Bank plc and Bank of Scotland plc, grouped under Lloyds Banking Group; RFL accounting, not LBG issuer figures",
+      "retrieval_date": "2027-01-02",
+      "locators": [
+        "PDF p85 (printed p81) Participating financial institutions, Lloyds Banking Group / Lloyds Bank plc, 2023/24 annual columns, £’000: received 16,038, reclaims paid 802; corroboration PDF pp76,81 notes 4 & 9, same entity/year.",
+        "PDF p85 (printed p81) Participating financial institutions, Lloyds Banking Group / Bank of Scotland plc, 2023/24 annual columns, £’000: received 32,224, reclaims paid 4,016; corroboration PDF pp76,81 notes 4 & 9, same entity/year.",
+        "PDF pp76,81,85; note 4/note 9/participating financial institutions, 2023/24",
+        "PDF p85 preceding participant annual table"
+      ],
+      "raw_original_filename": "raw/rfl-2024.pdf",
+      "bytes": 2732922,
+      "capture_http_status": 200,
+      "redirect_followed": false,
+      "repeat_capture": {
+        "http_status": 200,
+        "same_bytes": true,
+        "sha256": "90b8a987d36ff4f04e821a6a92a0e45ac738b974ff7886939ac91e52662d9e9c"
+      },
+      "landing_page": "https://www.gov.uk/government/publications/reclaim-fund-ltd-annual-report-and-accounts-202324",
+      "rights": "Original PDF physical page 3 expressly identifies 2024 Crown copyright and Open Government Licence v3.0, subject to stated exceptions incl third-party material; GOV.UK publisher page links exact attachment and repeats OGL v3.0. No third-party credit/rights restriction is indicated for the RFL-authored participant accounting tables and workflow. OGL permits commercial and non-commercial reuse with attribution and exclusions; use agency factual table values and paraphrase, no logos, protected third-party material, personal data, original PDF redistribution or endorsement. Standing public/open Source route candidate; independent review of actual operation/purpose/audience, source status/withdrawal remains mandatory.",
+      "licence_evidence": {
+        "original_pdf_page": 3,
+        "printed_notice": "© Crown copyright 2024; Open Government Licence v3.0 except where otherwise stated",
+        "landing_footer": "Open Government Licence v3.0 except where otherwise stated",
+        "gov_uk_terms": "https://www.gov.uk/help/terms-conditions",
+        "terms_locator": "Using GOV.UK content",
+        "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "licence_locator": "Using Information under this licence; attribution and exemptions",
+        "licence_retrieval": "Official National Archives search result returned exact OGL v3 text (using information, commercial/non-commercial use and attribution), direct web open unavailable; exact original PDF and GOV.UK publisher and terms accessible. No rights claim for excluded material."
+      },
+      "status": "candidate_not_admitted",
+      "operation": "Direct exact original public government factual accounting/reporting and scheme role metadata. Proposed standing public/open candidate review only; no Source grant or output publication.",
+      "lifecycle": "Exact clean unredirected original bytes retrieved twice at capture and hashes identical; no known same URL/hash or dormant-assets terms in checked latest Banking historical/prior inventories. No live Source admission/withdrawal/currentness readback; independently revalidate before use; no invented expiry.",
+      "limitations": "Reported actual RFL receipts and reclaim payments attributed to each legally named participant, in £ thousands as displayed; not participant revenue, loan/lending, balance-sheet deposits, loss or UK GVA. Annual scopes to 31 March, not LBG calendar-year IFRS accounts. Do not double-count appendix vs notes or repeated comparative year. RFL scheme-level numbers not attributable to LBG; no customer/movement counts or current named participant contract terms, control telemetry or individual service performance.",
+      "disposition": "Open official original exact candidate revision for independent Source, identity, novelty, period/unit and protected-attribute review; not already eligible/admitted.",
+      "exact_whole_fact_selectors": [
+        {
+          "group_id": "R116-LBG-LB-DormantAssets-FY2024",
+          "metric": "dormant_assets_received_from_participant",
+          "source_context": "PARTICIPATING FINANCIAL INSTITUTIONS, Bank and Building Societies sector Participants, Lloyds Banking Group row heading",
+          "source_page": 85,
+          "printed_page": 81,
+          "row_label": "Lloyds Bank plc",
+          "column_group": "Dormant assets received from Participants",
+          "column_label": "2023/24",
+          "data_column_1_based": 1,
+          "displayed_value": "16,038",
+          "raw_integer": 16038,
+          "raw_numeric": "16038",
+          "source_displayed_unit": "£’000",
+          "source_unit": "GBP thousand",
+          "original_displayed_unit": "£’000",
+          "currency": "GBP",
+          "canonical_unit": "GBP million",
+          "scale_divisor": "1000",
+          "candidate_value": "16.038",
+          "reporting_period": "2023-04-01/2024-03-31",
+          "corroborating_locator": "PDF p76 (printed p72), note 4, named row, first current-year column, displayed 16,038 £’000",
+          "prior_comparator_check": "Same exact 2023/24 comparator in FY2025 original note 4 (no duplicate closed metric)"
+        },
+        {
+          "group_id": "R116-LBG-LB-DormantAssets-FY2024",
+          "metric": "dormant_asset_reclaims_paid_to_participant",
+          "source_context": "PARTICIPATING FINANCIAL INSTITUTIONS, Bank and Building Societies sector Participants, Lloyds Banking Group row heading",
+          "source_page": 85,
+          "printed_page": 81,
+          "row_label": "Lloyds Bank plc",
+          "column_group": "Reclaims paid to Participants",
+          "column_label": "2023/24",
+          "data_column_1_based": 3,
+          "displayed_value": "802",
+          "raw_integer": 802,
+          "raw_numeric": "802",
+          "source_displayed_unit": "£’000",
+          "source_unit": "GBP thousand",
+          "original_displayed_unit": "£’000",
+          "currency": "GBP",
+          "canonical_unit": "GBP million",
+          "scale_divisor": "1000",
+          "candidate_value": "0.802",
+          "reporting_period": "2023-04-01/2024-03-31",
+          "corroborating_locator": "PDF p81 (printed p77), note 9, named row, first current-year column, displayed 802 £’000",
+          "prior_comparator_check": "Same exact 2023/24 comparator in FY2025 original note 9 (no duplicate closed metric)"
+        },
+        {
+          "group_id": "R116-LBG-BOS-DormantAssets-FY2024",
+          "metric": "dormant_assets_received_from_participant",
+          "source_context": "PARTICIPATING FINANCIAL INSTITUTIONS, Bank and Building Societies sector Participants, Lloyds Banking Group row heading",
+          "source_page": 85,
+          "printed_page": 81,
+          "row_label": "Bank of Scotland plc",
+          "column_group": "Dormant assets received from Participants",
+          "column_label": "2023/24",
+          "data_column_1_based": 1,
+          "displayed_value": "32,224",
+          "raw_integer": 32224,
+          "raw_numeric": "32224",
+          "source_displayed_unit": "£’000",
+          "source_unit": "GBP thousand",
+          "original_displayed_unit": "£’000",
+          "currency": "GBP",
+          "canonical_unit": "GBP million",
+          "scale_divisor": "1000",
+          "candidate_value": "32.224",
+          "reporting_period": "2023-04-01/2024-03-31",
+          "corroborating_locator": "PDF p76 (printed p72), note 4, named row, first current-year column, displayed 32,224 £’000",
+          "prior_comparator_check": "Same exact 2023/24 comparator in FY2025 original note 4 (no duplicate closed metric)"
+        },
+        {
+          "group_id": "R116-LBG-BOS-DormantAssets-FY2024",
+          "metric": "dormant_asset_reclaims_paid_to_participant",
+          "source_context": "PARTICIPATING FINANCIAL INSTITUTIONS, Bank and Building Societies sector Participants, Lloyds Banking Group row heading",
+          "source_page": 85,
+          "printed_page": 81,
+          "row_label": "Bank of Scotland plc",
+          "column_group": "Reclaims paid to Participants",
+          "column_label": "2023/24",
+          "data_column_1_based": 3,
+          "displayed_value": "4,016",
+          "raw_integer": 4016,
+          "raw_numeric": "4016",
+          "source_displayed_unit": "£’000",
+          "source_unit": "GBP thousand",
+          "original_displayed_unit": "£’000",
+          "currency": "GBP",
+          "canonical_unit": "GBP million",
+          "scale_divisor": "1000",
+          "candidate_value": "4.016",
+          "reporting_period": "2023-04-01/2024-03-31",
+          "corroborating_locator": "PDF p81 (printed p77), note 9, named row, first current-year column, displayed 4,016 £’000",
+          "prior_comparator_check": "Same exact 2023/24 comparator in FY2025 original note 9 (no duplicate closed metric)"
+        }
+      ],
+      "retained_revision_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "semantic_screen": {
+        "historical_artifacts_scanned": 56,
+        "exact_case_terms_or_axis_hits": {},
+        "qualification": "No matching dormant asset/Reclaim Fund case terms or these proposed axes in checked current Banking historical set, no exact source pair or URL in screened sector/cross/holds. Main accepted source/novelty/serving remains independent. No prior canonical uniqueness inference."
+      }
+    },
+    {
+      "source_id": "R116-LBG-S2025",
+      "url": "https://assets.publishing.service.gov.uk/media/687669a888da2e5804bb6a8f/RFL_AR2025.pdf",
+      "sha256": "2832b5655a17eea92161045cf8d9b23544bce46e97b204f8341510689b418f12",
+      "publisher": "HM Treasury and Reclaim Fund Ltd (official government corporate report, presented to Parliament)",
+      "title": "Reclaim Fund Ltd Annual Report and Accounts 2024/25",
+      "document_date": "2025-07-17",
+      "document_date_basis": "GOV.UK publication date; accounting period printed in annual report and financial statements",
+      "reporting_period": "2024-04-01/2025-03-31",
+      "scope": "Reclaim Fund Ltd government department-sponsored public body; UK Dormant Assets Scheme, Bank and Building Societies sector Main Scheme participant-level amounts specifically for Lloyds Bank plc and Bank of Scotland plc, grouped under Lloyds Banking Group; RFL accounting, not LBG issuer figures",
+      "retrieval_date": "2027-01-02",
+      "locators": [
+        "PDF p93 (printed p88) Participating financial institutions, Lloyds Banking Group / Lloyds Bank plc, 2024/25 annual columns, £’000: received 18,202, reclaims paid 643; corroboration PDF pp84,89 notes 4 & 9, same entity/year.",
+        "PDF p93 (printed p88) Participating financial institutions, Lloyds Banking Group / Bank of Scotland plc, 2024/25 annual columns, £’000: received 12,118, reclaims paid 4,564; corroboration PDF pp84,89 notes 4 & 9, same entity/year.",
+        "PDF pp84,89,93; note 4/note 9/participating financial institutions, 2024/25",
+        "PDF p93 preceding participant annual table"
+      ],
+      "raw_original_filename": "raw/rfl-2025.pdf",
+      "bytes": 3141344,
+      "capture_http_status": 200,
+      "redirect_followed": false,
+      "repeat_capture": {
+        "http_status": 200,
+        "same_bytes": true,
+        "sha256": "2832b5655a17eea92161045cf8d9b23544bce46e97b204f8341510689b418f12"
+      },
+      "landing_page": "https://www.gov.uk/government/publications/reclaim-fund-ltd-annual-report-and-accounts-202425",
+      "rights": "Original PDF physical page 4 expressly identifies 2025 Crown copyright and Open Government Licence v3.0, subject to stated exceptions incl third-party material; GOV.UK publisher page links exact attachment and repeats OGL v3.0. No third-party credit/rights restriction is indicated for the RFL-authored participant accounting tables and workflow. OGL permits commercial and non-commercial reuse with attribution and exclusions; use agency factual table values and paraphrase, no logos, protected third-party material, personal data, original PDF redistribution or endorsement. Standing public/open Source route candidate; independent review of actual operation/purpose/audience, source status/withdrawal remains mandatory.",
+      "licence_evidence": {
+        "original_pdf_page": 4,
+        "printed_notice": "© Crown copyright 2025; Open Government Licence v3.0 except where otherwise stated",
+        "landing_footer": "Open Government Licence v3.0 except where otherwise stated",
+        "gov_uk_terms": "https://www.gov.uk/help/terms-conditions",
+        "terms_locator": "Using GOV.UK content",
+        "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "licence_locator": "Using Information under this licence; attribution and exemptions",
+        "licence_retrieval": "Official National Archives search result returned exact OGL v3 text (using information, commercial/non-commercial use and attribution), direct web open unavailable; exact original PDF and GOV.UK publisher and terms accessible. No rights claim for excluded material."
+      },
+      "status": "candidate_not_admitted",
+      "operation": "Direct exact original public government factual accounting/reporting and scheme role metadata. Proposed standing public/open candidate review only; no Source grant or output publication.",
+      "lifecycle": "Exact clean unredirected original bytes retrieved twice at capture and hashes identical; no known same URL/hash or dormant-assets terms in checked latest Banking historical/prior inventories. No live Source admission/withdrawal/currentness readback; independently revalidate before use; no invented expiry.",
+      "limitations": "Reported actual RFL receipts and reclaim payments attributed to each legally named participant, in £ thousands as displayed; not participant revenue, loan/lending, balance-sheet deposits, loss or UK GVA. Annual scopes to 31 March, not LBG calendar-year IFRS accounts. Do not double-count appendix vs notes or repeated comparative year. RFL scheme-level numbers not attributable to LBG; no customer/movement counts or current named participant contract terms, control telemetry or individual service performance.",
+      "disposition": "Open official original exact candidate revision for independent Source, identity, novelty, period/unit and protected-attribute review; not already eligible/admitted.",
+      "exact_whole_fact_selectors": [
+        {
+          "group_id": "R116-LBG-LB-DormantAssets-FY2025",
+          "metric": "dormant_assets_received_from_participant",
+          "source_context": "PARTICIPATING FINANCIAL INSTITUTIONS, Bank and Building Societies sector Participants, Lloyds Banking Group row heading",
+          "source_page": 93,
+          "printed_page": 88,
+          "row_label": "Lloyds Bank plc",
+          "column_group": "Dormant assets received from Participants",
+          "column_label": "2024/25",
+          "data_column_1_based": 1,
+          "displayed_value": "18,202",
+          "raw_integer": 18202,
+          "raw_numeric": "18202",
+          "source_displayed_unit": "£’000",
+          "source_unit": "GBP thousand",
+          "original_displayed_unit": "£’000",
+          "currency": "GBP",
+          "canonical_unit": "GBP million",
+          "scale_divisor": "1000",
+          "candidate_value": "18.202",
+          "reporting_period": "2024-04-01/2025-03-31",
+          "corroborating_locator": "PDF p84 (printed p79), note 4, named row, first current-year column, displayed 18,202 £’000",
+          "prior_comparator_check": "Same exact 2024/25 comparator in FY2026 original note 4 (no duplicate closed metric)"
+        },
+        {
+          "group_id": "R116-LBG-LB-DormantAssets-FY2025",
+          "metric": "dormant_asset_reclaims_paid_to_participant",
+          "source_context": "PARTICIPATING FINANCIAL INSTITUTIONS, Bank and Building Societies sector Participants, Lloyds Banking Group row heading",
+          "source_page": 93,
+          "printed_page": 88,
+          "row_label": "Lloyds Bank plc",
+          "column_group": "Reclaims paid to Participants",
+          "column_label": "2024/25",
+          "data_column_1_based": 3,
+          "displayed_value": "643",
+          "raw_integer": 643,
+          "raw_numeric": "643",
+          "source_displayed_unit": "£’000",
+          "source_unit": "GBP thousand",
+          "original_displayed_unit": "£’000",
+          "currency": "GBP",
+          "canonical_unit": "GBP million",
+          "scale_divisor": "1000",
+          "candidate_value": "0.643",
+          "reporting_period": "2024-04-01/2025-03-31",
+          "corroborating_locator": "PDF p89 (printed p84), note 9, named row, first current-year column, displayed 643 £’000",
+          "prior_comparator_check": "Same exact 2024/25 comparator in FY2026 original note 9 (no duplicate closed metric)"
+        },
+        {
+          "group_id": "R116-LBG-BOS-DormantAssets-FY2025",
+          "metric": "dormant_assets_received_from_participant",
+          "source_context": "PARTICIPATING FINANCIAL INSTITUTIONS, Bank and Building Societies sector Participants, Lloyds Banking Group row heading",
+          "source_page": 93,
+          "printed_page": 88,
+          "row_label": "Bank of Scotland plc",
+          "column_group": "Dormant assets received from Participants",
+          "column_label": "2024/25",
+          "data_column_1_based": 1,
+          "displayed_value": "12,118",
+          "raw_integer": 12118,
+          "raw_numeric": "12118",
+          "source_displayed_unit": "£’000",
+          "source_unit": "GBP thousand",
+          "original_displayed_unit": "£’000",
+          "currency": "GBP",
+          "canonical_unit": "GBP million",
+          "scale_divisor": "1000",
+          "candidate_value": "12.118",
+          "reporting_period": "2024-04-01/2025-03-31",
+          "corroborating_locator": "PDF p84 (printed p79), note 4, named row, first current-year column, displayed 12,118 £’000",
+          "prior_comparator_check": "Same exact 2024/25 comparator in FY2026 original note 4 (no duplicate closed metric)"
+        },
+        {
+          "group_id": "R116-LBG-BOS-DormantAssets-FY2025",
+          "metric": "dormant_asset_reclaims_paid_to_participant",
+          "source_context": "PARTICIPATING FINANCIAL INSTITUTIONS, Bank and Building Societies sector Participants, Lloyds Banking Group row heading",
+          "source_page": 93,
+          "printed_page": 88,
+          "row_label": "Bank of Scotland plc",
+          "column_group": "Reclaims paid to Participants",
+          "column_label": "2024/25",
+          "data_column_1_based": 3,
+          "displayed_value": "4,564",
+          "raw_integer": 4564,
+          "raw_numeric": "4564",
+          "source_displayed_unit": "£’000",
+          "source_unit": "GBP thousand",
+          "original_displayed_unit": "£’000",
+          "currency": "GBP",
+          "canonical_unit": "GBP million",
+          "scale_divisor": "1000",
+          "candidate_value": "4.564",
+          "reporting_period": "2024-04-01/2025-03-31",
+          "corroborating_locator": "PDF p89 (printed p84), note 9, named row, first current-year column, displayed 4,564 £’000",
+          "prior_comparator_check": "Same exact 2024/25 comparator in FY2026 original note 9 (no duplicate closed metric)"
+        }
+      ],
+      "retained_revision_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "semantic_screen": {
+        "historical_artifacts_scanned": 56,
+        "exact_case_terms_or_axis_hits": {},
+        "qualification": "No matching dormant asset/Reclaim Fund case terms or these proposed axes in checked current Banking historical set, no exact source pair or URL in screened sector/cross/holds. Main accepted source/novelty/serving remains independent. No prior canonical uniqueness inference."
+      }
+    },
+    {
+      "source_id": "R116-LBG-S2026",
+      "url": "https://assets.publishing.service.gov.uk/media/6a50f2c92467584757371d30/RFL_Annual_Report_2026.pdf",
+      "sha256": "206557d64b9e4ce96c68694268c6ea6732ee46948dd330df7042641471b4289a",
+      "publisher": "HM Treasury and Reclaim Fund Ltd (official government corporate report, presented to Parliament)",
+      "title": "Reclaim Fund Ltd Annual Report and Accounts 2025/26",
+      "document_date": "2026-07-14",
+      "document_date_basis": "GOV.UK publication date; accounting period printed in annual report and financial statements",
+      "reporting_period": "2025-04-01/2026-03-31",
+      "scope": "Reclaim Fund Ltd government department-sponsored public body; UK Dormant Assets Scheme, Bank and Building Societies sector Main Scheme participant-level amounts specifically for Lloyds Bank plc and Bank of Scotland plc, grouped under Lloyds Banking Group; RFL accounting, not LBG issuer figures",
+      "retrieval_date": "2027-01-02",
+      "locators": [
+        "PDF p95 (printed p90) Participating financial institutions, Lloyds Banking Group / Lloyds Bank plc, 2025/26 annual columns, £’000: received 13,292, reclaims paid 838; corroboration PDF pp84,90 notes 4 & 9, same entity/year.",
+        "PDF p95 (printed p90) Participating financial institutions, Lloyds Banking Group / Bank of Scotland plc, 2025/26 annual columns, £’000: received 72,094, reclaims paid 3,103; corroboration PDF pp84,90 notes 4 & 9, same entity/year.",
+        "PDF p17 (printed p12), From Dormancy to Distribution; p95 (printed p90), participant table",
+        "PDF p17 (printed p12), About RFL and the Dormant Assets Scheme; From Dormancy to Distribution graphic",
+        "PDF pp84,90,95; note 4/note 9/participating financial institutions, 2025/26",
+        "PDF p17 (printed p12), Where does the money go?; p18 (printed p13), distribution priorities",
+        "PDF p17 workflow; p95 current reporting rows",
+        "PDF pp83–84 note 4; pp89–90 note 9; p95 appendix with annual and since-inception columns",
+        "PDF p17 TAA and customer relationship process; p95 named participant rows",
+        "PDF p17 relationship; p95 participating financial institutions"
+      ],
+      "raw_original_filename": "raw/rfl-2026.pdf",
+      "bytes": 8155205,
+      "capture_http_status": 200,
+      "redirect_followed": false,
+      "repeat_capture": {
+        "http_status": 200,
+        "same_bytes": true,
+        "sha256": "206557d64b9e4ce96c68694268c6ea6732ee46948dd330df7042641471b4289a"
+      },
+      "landing_page": "https://www.gov.uk/government/publications/reclaim-fund-ltd-annual-report-and-accounts-202526",
+      "rights": "Original PDF physical page 4 expressly identifies 2026 Crown copyright and Open Government Licence v3.0, subject to stated exceptions incl third-party material; GOV.UK publisher page links exact attachment and repeats OGL v3.0. No third-party credit/rights restriction is indicated for the RFL-authored participant accounting tables and workflow. OGL permits commercial and non-commercial reuse with attribution and exclusions; use agency factual table values and paraphrase, no logos, protected third-party material, personal data, original PDF redistribution or endorsement. Standing public/open Source route candidate; independent review of actual operation/purpose/audience, source status/withdrawal remains mandatory.",
+      "licence_evidence": {
+        "original_pdf_page": 4,
+        "printed_notice": "© Crown copyright 2026; Open Government Licence v3.0 except where otherwise stated",
+        "landing_footer": "Open Government Licence v3.0 except where otherwise stated",
+        "gov_uk_terms": "https://www.gov.uk/help/terms-conditions",
+        "terms_locator": "Using GOV.UK content",
+        "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "licence_locator": "Using Information under this licence; attribution and exemptions",
+        "licence_retrieval": "Official National Archives search result returned exact OGL v3 text (using information, commercial/non-commercial use and attribution), direct web open unavailable; exact original PDF and GOV.UK publisher and terms accessible. No rights claim for excluded material."
+      },
+      "status": "candidate_not_admitted",
+      "operation": "Direct exact original public government factual accounting/reporting and scheme role metadata. Proposed standing public/open candidate review only; no Source grant or output publication.",
+      "lifecycle": "Exact clean unredirected original bytes retrieved twice at capture and hashes identical; no known same URL/hash or dormant-assets terms in checked latest Banking historical/prior inventories. No live Source admission/withdrawal/currentness readback; independently revalidate before use; no invented expiry.",
+      "limitations": "Reported actual RFL receipts and reclaim payments attributed to each legally named participant, in £ thousands as displayed; not participant revenue, loan/lending, balance-sheet deposits, loss or UK GVA. Annual scopes to 31 March, not LBG calendar-year IFRS accounts. Do not double-count appendix vs notes or repeated comparative year. RFL scheme-level numbers not attributable to LBG; no customer/movement counts or current named participant contract terms, control telemetry or individual service performance.",
+      "disposition": "Open official original exact candidate revision for independent Source, identity, novelty, period/unit and protected-attribute review; not already eligible/admitted.",
+      "exact_whole_fact_selectors": [
+        {
+          "group_id": "R116-LBG-LB-DormantAssets-FY2026",
+          "metric": "dormant_assets_received_from_participant",
+          "source_context": "PARTICIPATING FINANCIAL INSTITUTIONS, Bank and Building Societies sector Participants, Lloyds Banking Group row heading",
+          "source_page": 95,
+          "printed_page": 90,
+          "row_label": "Lloyds Bank plc",
+          "column_group": "Dormant assets received from Participants",
+          "column_label": "2025/26",
+          "data_column_1_based": 1,
+          "displayed_value": "13,292",
+          "raw_integer": 13292,
+          "raw_numeric": "13292",
+          "source_displayed_unit": "£’000",
+          "source_unit": "GBP thousand",
+          "original_displayed_unit": "£’000",
+          "currency": "GBP",
+          "canonical_unit": "GBP million",
+          "scale_divisor": "1000",
+          "candidate_value": "13.292",
+          "reporting_period": "2025-04-01/2026-03-31",
+          "corroborating_locator": "PDF p84 (printed p79), note 4, named row, first current-year column, displayed 13,292 £’000",
+          "prior_comparator_check": "Latest available report fiscal year; no subsequent report relied upon"
+        },
+        {
+          "group_id": "R116-LBG-LB-DormantAssets-FY2026",
+          "metric": "dormant_asset_reclaims_paid_to_participant",
+          "source_context": "PARTICIPATING FINANCIAL INSTITUTIONS, Bank and Building Societies sector Participants, Lloyds Banking Group row heading",
+          "source_page": 95,
+          "printed_page": 90,
+          "row_label": "Lloyds Bank plc",
+          "column_group": "Reclaims paid to Participants",
+          "column_label": "2025/26",
+          "data_column_1_based": 3,
+          "displayed_value": "838",
+          "raw_integer": 838,
+          "raw_numeric": "838",
+          "source_displayed_unit": "£’000",
+          "source_unit": "GBP thousand",
+          "original_displayed_unit": "£’000",
+          "currency": "GBP",
+          "canonical_unit": "GBP million",
+          "scale_divisor": "1000",
+          "candidate_value": "0.838",
+          "reporting_period": "2025-04-01/2026-03-31",
+          "corroborating_locator": "PDF p90 (printed p85), note 9, named row, first current-year column, displayed 838 £’000",
+          "prior_comparator_check": "Latest available report fiscal year; no subsequent report relied upon"
+        },
+        {
+          "group_id": "R116-LBG-BOS-DormantAssets-FY2026",
+          "metric": "dormant_assets_received_from_participant",
+          "source_context": "PARTICIPATING FINANCIAL INSTITUTIONS, Bank and Building Societies sector Participants, Lloyds Banking Group row heading",
+          "source_page": 95,
+          "printed_page": 90,
+          "row_label": "Bank of Scotland plc",
+          "column_group": "Dormant assets received from Participants",
+          "column_label": "2025/26",
+          "data_column_1_based": 1,
+          "displayed_value": "72,094",
+          "raw_integer": 72094,
+          "raw_numeric": "72094",
+          "source_displayed_unit": "£’000",
+          "source_unit": "GBP thousand",
+          "original_displayed_unit": "£’000",
+          "currency": "GBP",
+          "canonical_unit": "GBP million",
+          "scale_divisor": "1000",
+          "candidate_value": "72.094",
+          "reporting_period": "2025-04-01/2026-03-31",
+          "corroborating_locator": "PDF p84 (printed p79), note 4, named row, first current-year column, displayed 72,094 £’000",
+          "prior_comparator_check": "Latest available report fiscal year; no subsequent report relied upon"
+        },
+        {
+          "group_id": "R116-LBG-BOS-DormantAssets-FY2026",
+          "metric": "dormant_asset_reclaims_paid_to_participant",
+          "source_context": "PARTICIPATING FINANCIAL INSTITUTIONS, Bank and Building Societies sector Participants, Lloyds Banking Group row heading",
+          "source_page": 95,
+          "printed_page": 90,
+          "row_label": "Bank of Scotland plc",
+          "column_group": "Reclaims paid to Participants",
+          "column_label": "2025/26",
+          "data_column_1_based": 3,
+          "displayed_value": "3,103",
+          "raw_integer": 3103,
+          "raw_numeric": "3103",
+          "source_displayed_unit": "£’000",
+          "source_unit": "GBP thousand",
+          "original_displayed_unit": "£’000",
+          "currency": "GBP",
+          "canonical_unit": "GBP million",
+          "scale_divisor": "1000",
+          "candidate_value": "3.103",
+          "reporting_period": "2025-04-01/2026-03-31",
+          "corroborating_locator": "PDF p90 (printed p85), note 9, named row, first current-year column, displayed 3,103 £’000",
+          "prior_comparator_check": "Latest available report fiscal year; no subsequent report relied upon"
+        }
+      ],
+      "retained_revision_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "semantic_screen": {
+        "historical_artifacts_scanned": 56,
+        "exact_case_terms_or_axis_hits": {},
+        "qualification": "No matching dormant asset/Reclaim Fund case terms or these proposed axes in checked current Banking historical set, no exact source pair or URL in screened sector/cross/holds. Main accepted source/novelty/serving remains independent. No prior canonical uniqueness inference."
+      }
+    }
+  ],
+  "capture_attempts": [
+    {
+      "source_id": "R116-LBG-S2024",
+      "url": "https://assets.publishing.service.gov.uk/media/669e6ce50808eaf43b50d45e/RFL_AR2024.pdf",
+      "sha256": "90b8a987d36ff4f04e821a6a92a0e45ac738b974ff7886939ac91e52662d9e9c",
+      "http_status": 200,
+      "repeat_http_status": 200,
+      "same_bytes": true,
+      "status": "candidate_not_admitted",
+      "redirect_followed": false
+    },
+    {
+      "source_id": "R116-LBG-S2025",
+      "url": "https://assets.publishing.service.gov.uk/media/687669a888da2e5804bb6a8f/RFL_AR2025.pdf",
+      "sha256": "2832b5655a17eea92161045cf8d9b23544bce46e97b204f8341510689b418f12",
+      "http_status": 200,
+      "repeat_http_status": 200,
+      "same_bytes": true,
+      "status": "candidate_not_admitted",
+      "redirect_followed": false
+    },
+    {
+      "source_id": "R116-LBG-S2026",
+      "url": "https://assets.publishing.service.gov.uk/media/6a50f2c92467584757371d30/RFL_Annual_Report_2026.pdf",
+      "sha256": "206557d64b9e4ce96c68694268c6ea6732ee46948dd330df7042641471b4289a",
+      "http_status": 200,
+      "repeat_http_status": 200,
+      "same_bytes": true,
+      "status": "candidate_not_admitted",
+      "redirect_followed": false
+    }
+  ],
+  "retained_comparator_screen": {
+    "pairs": {
+      "records_scanned": 966,
+      "exact_matches": {
+        "R116-LBG-S2024": [],
+        "R116-LBG-S2025": [],
+        "R116-LBG-S2026": []
+      }
+    },
+    "cross": {
+      "records_scanned": 33386,
+      "exact_matches": {
+        "R116-LBG-S2024": [],
+        "R116-LBG-S2025": [],
+        "R116-LBG-S2026": []
+      }
+    },
+    "holds": {
+      "records_scanned": 37180,
+      "exact_matches": {
+        "R116-LBG-S2024": [],
+        "R116-LBG-S2025": [],
+        "R116-LBG-S2026": []
+      }
+    }
+  },
+  "historical_semantic_screen": {
+    "artifacts": 56,
+    "matches": {}
+  },
+  "prior_comparator_checks": {
+    "FY2023/24": "FY2024/25 note 4 and note 9 comparative cells equal original 2023/24 rows for both legally named participants",
+    "FY2024/25": "FY2025/26 note 4 and note 9 comparative cells equal original 2024/25 rows for both legally named participants",
+    "disposition": "Comparison preserved for research, not duplicate observations"
+  },
+  "held_metadata": [
+    {
+      "id": "R116-LBG-H01",
+      "status": "held_metric_binding",
+      "context": "R116-LBG-C06",
+      "issue": "Proposed snake-case monetary semantics for RFL party-specific flows require independent protected catalogue/identity/basis/novelty binding. Do not treat as bank financials."
+    },
+    {
+      "id": "R116-LBG-H02",
+      "status": "held_currentness",
+      "context": "R116-LBG-C07",
+      "issue": "Reported scheme participation/TAA framework, actual activity in fiscal years ended March, not exact latest contract status/terms or current accountable bank staff."
+    },
+    {
+      "id": "R116-LBG-H03",
+      "status": "held_cumulative_basis",
+      "context": "R116-LBG-C06",
+      "issue": "Since-inception table columns and totals not appended to annual groups; cumulative first-date and reporting basis require separate verification."
+    },
+    {
+      "id": "R116-LBG-H04",
+      "status": "held_denominator",
+      "context": "R116-LBG-C05",
+      "issue": "Distinct annual receipts/reclaim flows from different potential cohorts; no reclaim rate, account count, volume, success, compliance or causal mechanism estimate."
+    },
+    {
+      "id": "R116-LBG-H05",
+      "status": "held_dependencies",
+      "context": "R116-LBG-C07",
+      "issue": "No named current technology vendor/application, infrastructure, SLA, interface/hosting, data sharing or operational control effectiveness."
+    },
+    {
+      "id": "R116-LBG-H06",
+      "status": "held_comparable_history",
+      "context": "R116-LBG-C11",
+      "issue": "No new annual/interim bank financial statements or reconciled capital/margin/credit metrics; RFL annual figures do not close these gaps."
+    },
+    {
+      "id": "R116-LBG-H07",
+      "status": "held_industry_accounting",
+      "context": "R116-LBG-C09",
+      "issue": "Scheme participant monetary transfer/reclaim flows not UK GVA, bank financial output or wider-industry contribution; no aggregation."
+    },
+    {
+      "id": "R116-LBG-H08",
+      "status": "held_prior_research",
+      "context": "R116-LBG-C10",
+      "issue": "Preserve R110 regulatory controls, R104 LBGI, R98 MBNA, prior FMI and other prior scope/right/eligibility holds, query-bearing ONS workbook and TPC-004."
+    },
+    {
+      "id": "R116-LBG-H09",
+      "status": "held_assessment_authority",
+      "context": "R116-LBG-C10",
+      "issue": "No independent current certification, accepted Source operation, canonical/model/serving readback; research-only gap closure."
+    }
+  ]
+}

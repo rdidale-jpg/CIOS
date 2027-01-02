@@ -1,0 +1,1055 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R96-ARM",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R96-ARM-C-LICENSE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F10",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F22",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-M01",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-LICPDF",
+          "location": "PDF p.1, agreement statement, platform and Arm executive statement"
+        },
+        {
+          "source_id": "R96-ARM-S-ARMBLOG",
+          "location": "Innovation Inside: SiPearl paragraph; June 8 2021"
+        },
+        {
+          "source_id": "R96-ARM-S-LICENSE",
+          "location": "Timeline April 2020; Among our technological partnerships"
+        }
+      ],
+      "text": "Reported facts (external customer/licence relationship). On 21 Apr 2020 SiPearl publicly said it had signed a technology licensing agreement with Arm for the Neoverse platform then codenamed Zeus, including POP IP and ecosystem support, for its first processor. Arm Infrastructure SVP/GM Chris Bergey was quoted on the relationship. Arm’s 8 Jun 2021 own article confirms SiPearl’s intended Neoverse V1 integration in Rhea. The licensee timeline links it to Neoverse V1. The announced 2022 launch was an intention, not a shipped or royalty-bearing actual. This is signed licence-stage evidence, not the contract instrument, Arm legal party, licensing fee, expiry, exclusivity or royalty terms."
+    },
+    {
+      "id": "R96-ARM-C-IDENTITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F02",
+        "R72-ARM-F03",
+        "R72-ARM-F08",
+        "R72-ARM-F13",
+        "R72-ARM-F18",
+        "R72-ARM-P01",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P07",
+        "R72-ARM-M02",
+        "R72-ARM-M08"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-LICENSE",
+          "location": "SiPearl designing European CPUs; Timeline; ecosystem"
+        },
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "PDF pp.1–3: company and investor/operations"
+        },
+        {
+          "source_id": "R96-ARM-S-SKY",
+          "location": "PDF pp.1–2: SiPearl SAS and about"
+        }
+      ],
+      "text": "Reported facts: SiPearl is an external privately held fabless company founded in France in June 2019, operational from Jan 2020 under the European Processor Initiative; the 17 Nov 2026 MOU identifies it as SiPearl SAS. It describes operations/teams in France, Spain, Italy and, by Dec 2026 source, Taiwan. This is not an Arm consolidated unit, legal UK operation or new Twin; propose independent canonical binding to existing Arm route as a named licensee/investee/technology partner and separate external operating object. No exact shareholding or control, legal registration IDs, geographic revenue, precise workforce census or consolidation is shown."
+    },
+    {
+      "id": "R96-ARM-C-INVESTOR",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F19",
+        "R72-ARM-P01",
+        "R72-ARM-P02",
+        "R72-ARM-M01",
+        "R72-ARM-M05",
+        "R72-ARM-M19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-EIB",
+          "location": "5 Apr 2023, investors and financing"
+        },
+        {
+          "source_id": "R96-ARM-S-LICENSE",
+          "location": "Timeline Apr 2023 and Dec 2023"
+        },
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "PDF pp.2–3: investor names; final tranche"
+        }
+      ],
+      "text": "Reported facts: EIB’s 5 Apr 2023 release lists Arm as investor in SiPearl’s initial Series A alongside Atos/Eviden, EIC Fund and the French State. SiPearl’s own timeline identifies Arm and the French State participating in the €15m equity component of the December 2023 extension (plus €8m bank debt); July 2025 final tranche identifies EIC/French State and Cathay Venture. This establishes two distinct roles (IP licensor and investor) by disclosed events; no allocation of the €15m to Arm, its exact stake, instrument, valuation, investment vehicle, recognised gain or current transaction is disclosed."
+    },
+    {
+      "id": "R96-ARM-C-FINANCE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F09",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F30",
+        "R72-ARM-P02",
+        "R72-ARM-M05",
+        "R72-ARM-M19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-EIB",
+          "location": "Opening: initial €90m including up to €25m convertible debt; total funding"
+        },
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "PDF pp.1–2: final €32m tranche, completed Series A €130m"
+        },
+        {
+          "source_id": "R96-ARM-S-SIKIT",
+          "location": "Printed p.12: initial €75m, extension €23m, final €32m; seed separate"
+        }
+      ],
+      "text": "Reported financing basis: EIB announced an initial financing package of EUR 90m on 5 Apr 2023 including up to EUR 25m convertible debt; its EUR 110.5m cumulative financing statement included EUR 20.5m grant support. SiPearl’s June 2026 press kit p.12 states initial close EUR 75m including EUR 10m EIB convertible bonds; extension EUR 23m (EUR 15m equity and EUR 8m bank debt), final EUR 32m, total EUR 130m. SiPearl confirmed final tranche EUR 32m and total EUR 130m on 8 Jul 2025. All are external funding amounts, not Arm investment, sales, EBITDA, UK GVA or cash-flow periods. They do not have an exact annual accounting period or Arm allocation; preserve as route-specific context, not closed factual rows."
+    },
+    {
+      "id": "R96-ARM-C-FINANCE-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F09",
+        "R72-ARM-F19",
+        "R72-ARM-P02",
+        "R72-ARM-M05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-LICENSE",
+          "location": "Timeline Apr 2023: €90m announced, up to €25m EIB, €10m ultimately subscribed"
+        },
+        {
+          "source_id": "R96-ARM-S-EIB",
+          "location": "Original 5 Apr 2023 announcement"
+        },
+        {
+          "source_id": "R96-ARM-S-SIKIT",
+          "location": "Printed p.12 financing stage reconciliation"
+        },
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "PDF p.1 final total"
+        }
+      ],
+      "text": "Reconciliation/held measurement basis: EUR 90m announced less EUR 15m difference between maximum EIB convertible tranche (25m) and ultimately subscribed (10m) equals the later EUR 75m first-close basis; EUR 75m + 23m + 32m = EUR 130m. This derived bridge explains disclosed stage totals but is not verified cash receipt, balance sheet equity, original share/instrument mix or Arm economics. Initial EUR 110.5m including grants is not comparable to Series A-only totals; no addition across overlapping periods. If independently retained same-period financing is affected, route as revalidation, not a new append. Obtain instrument-level signed/financial statements and Arm-specific investment disclosure before use."
+    },
+    {
+      "id": "R96-ARM-C-FAB",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F03",
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F10",
+        "R72-ARM-F11",
+        "R72-ARM-F15",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F24",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "PDF p.1: Rhea1 tape-out and Taiwan TSMC handoff"
+        },
+        {
+          "source_id": "R96-ARM-S-SIKIT",
+          "location": "Printed p.13: June 2025 tape-out and N6P foundry"
+        },
+        {
+          "source_id": "R96-ARM-S-LICENSE",
+          "location": "Among our technological partnerships"
+        }
+      ],
+      "text": "Reported facts: Rhea1 was taped out in June 2025 (month stated June 2026 kit) and transferred to the Taiwanese TSMC foundry; SiPearl’s July 2025 release reports Arm Neoverse V1-based design and the handoff for manufacture. Company timeline identifies Siemens emulation tooling, Ansys power validation and Synopsys IP as other technological partner roles, with TSMC manufacturer. These are SiPearl external design-chain dependencies, not Arm internal estate, direct Arm procurement or verified individual fab site/wafer volumes."
+    },
+    {
+      "id": "R96-ARM-C-POWER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F11",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F22",
+        "R72-ARM-F24",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M03",
+        "R72-ARM-M04",
+        "R72-ARM-M16",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-POWER",
+          "location": "PDF pp.1–2: May 13 power-on, 12-week validation plan"
+        },
+        {
+          "source_id": "R96-ARM-S-BRINGUP",
+          "location": "Introduction and Current software ecosystem tested on Rhea1"
+        }
+      ],
+      "text": "Reported actual milestone and forecast distinguished: SiPearl says first Rhea1 power-on occurred 13 May 2026 in its own development programme; the 26 May announcement began a 12-week functional verification process and scheduled general availability at year-end. On 29 Oct 2026 its performance engineering manager reported completion of bring-up and testing multiple named toolchains, numerical libraries, OpenMP/Kokkos runtimes, AI frameworks and inference engines (GCC, LLVM/Clang, OpenBLAS, PyTorch, TensorFlow, ONNX Runtime, vLLM), plus verification/stress suites. The reported testing is vendor/prototype scope; no exact software release matrix or independent acceptance, deployed site or Arm outcome."
+    },
+    {
+      "id": "R96-ARM-C-SPEC",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F11",
+        "R72-ARM-F14",
+        "R72-ARM-F15",
+        "R72-ARM-F16",
+        "R72-ARM-F24",
+        "R72-ARM-F29",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-M03",
+        "R72-ARM-M04",
+        "R72-ARM-M16",
+        "R72-ARM-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-FLY",
+          "location": "PDF p.1 Key features and p.2 diagram/about"
+        },
+        {
+          "source_id": "R96-ARM-S-POWER",
+          "location": "PDF p.2: memory, computing, I/O"
+        },
+        {
+          "source_id": "R96-ARM-S-BRINGUP",
+          "location": "Key features and ISA & architecture"
+        }
+      ],
+      "text": "Reported design specification, not actual operating metrics: Rhea1 has 80 Arm Neoverse V1 cores, two 256-bit SVE engines per core, 61 billion transistors (vendor descriptor), in-package HBM2e (flyer 64 GiB) and four DDR5 interfaces. October blog states Arm CoreLink CMN-700 coherent mesh and Armv8.4 ISA, designed for memory-bound HPC and varied AI precision. Attribute to SiPearl design; neither Arm manufactures this chip nor demonstrated performance is inferred from these specifications. Keep exact specification values in context: no canonical structured predicates for chip core count, transistor count or memory capacity."
+    },
+    {
+      "id": "R96-ARM-C-SPEC-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F14",
+        "R72-ARM-F15",
+        "R72-ARM-F18",
+        "R72-ARM-F21",
+        "R72-ARM-F24",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-M04",
+        "R72-ARM-M13",
+        "R72-ARM-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-FLY",
+          "location": "PDF p.1 High-Speed I/O: 96 (6 x16) lanes PCIe Gen5/CCIX2.0"
+        },
+        {
+          "source_id": "R96-ARM-S-POWER",
+          "location": "PDF p.2: 104 lanes (6 x16 + 2 x4)"
+        },
+        {
+          "source_id": "R96-ARM-S-BRINGUP",
+          "location": "Key features: 104 lanes PCIe Gen5"
+        }
+      ],
+      "text": "Hold inconsistent I/O descriptions: F1.0 public flyer lists 96 (6 × 16) PCIe Gen5/CCIX2.0 lanes; May power-on and October engineering article state 104 PCIe Gen5 lanes with additional 2 × 4 in May. Could reflect connectivity subset or revision, but no authorised mapping or reconciled product datasheet establishes which count applies to which configuration. Do not present a single number or treat it as installed hardware. Seek normative exact revision, external/internal interface denominator and final system configuration."
+    },
+    {
+      "id": "R96-ARM-C-PROC",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F05",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F22",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M05",
+        "R72-ARM-M19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-PROC",
+          "location": "Contract award, ownership and co-funding paragraphs"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTECH",
+          "location": "JUPITER at a Glance: total budget, acquisition/operating costs"
+        }
+      ],
+      "text": "Reported signed procurement announcement dated 3 Oct 2023: EuroHPC JU awarded JUPITER procurement to an Eviden-led consortium with ParTec; EuroHPC owns and JSC operates at Forschungszentrum Jülich. Expected budget EUR 273m for acquiring, delivering, installing and maintenance, funded 50% EuroHPC and remainder equally German federal/state ministries (25% each implied by stated equal shares). June 2026 JSC technical overview gives EUR 500m wider acquisition and operational budget. Separate budget envelopes, not actual contract expenditure or Arm/SiPearl revenue; overlap means not additive. Preserve tender/contract object distinct from delivered component."
+    },
+    {
+      "id": "R96-ARM-C-BULL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F05",
+        "R72-ARM-F08",
+        "R72-ARM-F10",
+        "R72-ARM-F11",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F22",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M01",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-BULL",
+          "location": "PDF p.1: first samples delivered and XH3000 integration; p.2 first order and significant revenue"
+        }
+      ],
+      "text": "Reported actual stage: on 22 Sep 2026 SiPearl and Bull said first Rhea1 CPU samples had been delivered to Bull and integration had begun on BullSequana XH3000 for JUPITER’s CPU blade. The release calls equipment supplied the first Rhea1 order and first significant SiPearl revenue; it gives no price, recognised amount or accounting period. Named accountability statements: Anders Dam Jensen (EuroHPC executive director), Prof Thomas Lippert (JSC director), Bruno Lecointe (Bull HPC/AI/Quantum head), Philippe Notton (SiPearl CEO/founder). Not proof of Arm royalty recognition, finished cluster installation, acceptance, full deployment or service availability."
+    },
+    {
+      "id": "R96-ARM-C-JUP-STAGE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F10",
+        "R72-ARM-F11",
+        "R72-ARM-F12",
+        "R72-ARM-F15",
+        "R72-ARM-F18",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M02",
+        "R72-ARM-M03",
+        "R72-ARM-M04",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-JUPTECH",
+          "location": "JUPITER Cluster, Booster, management and last update"
+        },
+        {
+          "source_id": "R96-ARM-S-JUP",
+          "location": "System description as at 17 Sep 2026"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTOP",
+          "location": "18 Nov: JUPITER is expanding"
+        }
+      ],
+      "text": "Reported staged operator evidence: 26 Jun technical overview and 17 Sep JSC page describe installed 2025 Booster: 5,884 nodes each four NVIDIA GH200 Grace–Hopper chips; proposed AMD Turin partition 582 nodes, two 96-core CPUs/node, and separate Rhea1 partition 162 nodes × two 80-core CPUs/node. On 18 Nov 2026 JSC explicitly reports Cluster installed and AMD-partition first access still expected soon; Rhea1 162-node addition scheduled during 2027. These are separate module states. Do not present 162 nodes as installed, infer 324 shipped CPUs or assign Booster measured outcomes to SiPearl. Latest snapshot remains dated, not a live check."
+    },
+    {
+      "id": "R96-ARM-C-JUP-PERFORMANCE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F07",
+        "R72-ARM-F12",
+        "R72-ARM-F15",
+        "R72-ARM-F21",
+        "R72-ARM-F24",
+        "R72-ARM-F25",
+        "R72-ARM-F29",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M04",
+        "R72-ARM-M08",
+        "R72-ARM-M09",
+        "R72-ARM-M16",
+        "R72-ARM-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-JUPTECH",
+          "location": "JUPITER at a Glance and Booster: HPL FP64 benchmark 1 ExaFLOP/s"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTOP",
+          "location": "Opening performance, energy-efficiency and project-allocation paragraphs; 17 Nov certification event"
+        }
+      ],
+      "text": "Reported measured system/Booster outcomes: operator reports 1 ExaFLOP/s HPL FP64 Booster performance and November SC26 TOP500 fifth-place result. Operator reports roughly 63 billion operations/W on Green500 and more than 500 national/international projects allocated computing time since 2025 installation. These are installed JUPITER/Booster-system outcomes, not independently attributable to Arm CPU IP alone and not Rhea1 outcomes. Values are performance different bases, rounded/lower-bound counts, and unsupported structured predicates; retain contexts, no closed rows/market share/adoption counts."
+    },
+    {
+      "id": "R96-ARM-C-JUP-CONFLICT",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F03",
+        "R72-ARM-F04",
+        "R72-ARM-F11",
+        "R72-ARM-F15",
+        "R72-ARM-F18",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F24",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M04",
+        "R72-ARM-M13",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-JUPPAGE",
+          "location": "19 Jun Infrastructure: >1,300 Cluster nodes, Europe manufacture"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTECH",
+          "location": "26 Jun Cluster: 162 Rhea nodes + 582 AMD nodes"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTOP",
+          "location": "18 Nov JUPITER is expanding"
+        },
+        {
+          "source_id": "R96-ARM-S-EURO",
+          "location": "JUPITER CPU entry present tense"
+        },
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "PDF p.1 TSMC Taiwan hand-off"
+        }
+      ],
+      "text": "Held currentness/contradictions: broad 19 Jun Jülich project overview describes >1,300 Cluster nodes and Rhea manufacture in Europe, but 26 Jun more detailed/17 Sep status describe 582 AMD + 162 planned Rhea nodes; 18 Nov operator explicitly dates Rhea addition to 2027. EuroHPC undated directory describes Cluster using Rhea1 in present tense; it is architecture, not installed proof. SiPearl identifies Taiwan TSMC foundry, inconsistent with broad geography statement. No conflation: different planned designs/dates and chip design vs manufacturing geography possible, but exact scope or specific fab location not reconciled. Retain all revisions, use dated stage narrative conditional on independent review, seek accepted as-built inventory, actual chip fabrication scope and operator acceptance before any current factual binding."
+    },
+    {
+      "id": "R96-ARM-C-ALICE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F03",
+        "R72-ARM-F04",
+        "R72-ARM-F05",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F22",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M05",
+        "R72-ARM-M19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-CEA",
+          "location": "18 Nov 2025: consortium, project investment, CEA host and dedicated scalar partition"
+        }
+      ],
+      "text": "Reported procurement event: CEA on 18 Nov 2025 reports EuroHPC and Jules Verne consortium selection of Eviden for French Alice Recoque exascale system (GENCI/CEA, SURF and GRNET), co-funded France/Netherlands/Greece, hosted at CEA TGCC. The source identifies AMD EPYC Venice/MI430X accelerated computing and a separate SiPearl Rhea2 scalar partition using Eviden BXI v3 interconnect. Stated EUR 554m investment over five operating years and 2026 installation start are forward project envelope and schedule, not actual disbursement or Rhea/Arm receipts. No measured Rhea2 result, contract instrument or accepted partition."
+    },
+    {
+      "id": "R96-ARM-C-MOBIUS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F10",
+        "R72-ARM-F11",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F22",
+        "R72-ARM-F24",
+        "R72-ARM-F28",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M16",
+        "R72-ARM-M17",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-MOB",
+          "location": "PDF pp.1–2: strategic co-operation and investment agreements, M100 architecture, InPsytech, later Rhea2"
+        }
+      ],
+      "text": "Reported signed strategic co-operation and investment agreements 22 Oct 2026: Taiwan Egis Group and SiPearl, with Egis company Alcor Micro and SiPearl developing Mobius100 based on Arm Neoverse V3, including UCIe 2.0 IP from InPsytech. SiPearl says it will use M100 architecture for Rhea2. Engineering samples targeted 2027, volume production H2 2028, subsequent Rhea2 launch; conditional on development, validation and demand. Actual agreement event only, not confirmed Arm licence grant for this product, final foundry, engineering shipment, commercial volumes or investment amount."
+    },
+    {
+      "id": "R96-ARM-C-RHEA2-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F09",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F24",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M04",
+        "R72-ARM-M13",
+        "R72-ARM-M14",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-SIKIT",
+          "location": "Printed p.28: JUPITER award Oct 2022, Rhea1 and Rhea2 installation 2027"
+        },
+        {
+          "source_id": "R96-ARM-S-PROC",
+          "location": "3 Oct 2023 JUPITER signed procurement announcement"
+        },
+        {
+          "source_id": "R96-ARM-S-CEA",
+          "location": "18 Nov 2025 project installation start 2026"
+        },
+        {
+          "source_id": "R96-ARM-S-MOB",
+          "location": "PDF p.2: M100 engineering sample/production then Rhea2 launch conditional"
+        }
+      ],
+      "text": "Held roadmap comparability: June 2026 kit p.28 projects Rhea2 installation in 2027; October 2026 M100 architecture announcement targets sample 2027, volume H2 2028 and later Rhea2 launch. CEA’s 2026 installation start is whole-system, not Rhea2 availability. Kit labels JUPITER award Oct 2022, while Oct 2023 procurer announcement and company timeline describe signed system contract in 2023; design-win vs contract stage not proven. Do not assume schedule revision, delay/cancellation, installation or exact ordering between distinct events. Seek updated partition-specific delivery/commissioning plan, underlying award and actual qualification evidence."
+    },
+    {
+      "id": "R96-ARM-C-SKYE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F03",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F25",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-P01",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M04",
+        "R72-ARM-M06",
+        "R72-ARM-M07",
+        "R72-ARM-M13",
+        "R72-ARM-M19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-SKY",
+          "location": "PDF p.1: signed nonbinding MOU, proposed 51/49 JV, licence and approval conditions"
+        }
+      ],
+      "text": "Reported event 17 Nov 2026: SkyeChip Berhad and SiPearl SAS signed a nonbinding MOU for next-generation Arm Neoverse CSS platform. The proposed Malaysia JV targeted December 2026, SkyeChip 51%/SiPearl 49%, future Arm licence application and definitive agreements/board/regulatory/export-control clearance (negotiation intended within 90 days). Targets and conditions, not actual ownership, incorporation, licence or committed Arm business. Current documentation does not prove subsequent event; obtain company registry/definitive announcement and actual licence grant before relationship status changes."
+    },
+    {
+      "id": "R96-ARM-C-CUBE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F10",
+        "R72-ARM-F11",
+        "R72-ARM-F12",
+        "R72-ARM-F14",
+        "R72-ARM-F15",
+        "R72-ARM-F16",
+        "R72-ARM-F18",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M02",
+        "R72-ARM-M03",
+        "R72-ARM-M04",
+        "R72-ARM-M16",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-CUBE",
+          "location": "PDF pp.1–2: HPE lab unit delivery, test state and partner roles"
+        }
+      ],
+      "text": "Reported OpenCUBE pilot milestone 23 Sep 2026: SiPearl delivered first Rhea1 Seine reference server to HPE Grenoble lab following internal HPE Slingshot integration tests; pilot-system tests were next. KTH coordinator/middleware, ECMWF weather research benchmarks and workflows, HPE system architecture/network/OpenCHAMI/LLVM contributions, Semidynamics RISC-V design partner, SiPearl hardware and OS bring-up/profiling are named project roles. Distinguish lab sample from commercial sale, verified production cloud platform, HPE customer contract or Arm install. Named project participants are not automatically Arm suppliers or buyers."
+    },
+    {
+      "id": "R96-ARM-C-FORTH",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F11",
+        "R72-ARM-F12",
+        "R72-ARM-F14",
+        "R72-ARM-F16",
+        "R72-ARM-F18",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F24",
+        "R72-ARM-F27",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M03",
+        "R72-ARM-M04",
+        "R72-ARM-M08",
+        "R72-ARM-M09",
+        "R72-ARM-M16",
+        "R72-ARM-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-FORTH",
+          "location": "PDF pp.1–2: integration at Grenoble, three goals, completion; grant 101092993"
+        }
+      ],
+      "text": "Reported prototype validation: SiPearl and FORTH 10 Dec 2026 announced integration/testing of RISER accelerator card using EPAC 1.5 RISC-V CPU with Arm-based Rhea1 Seine Server at Grenoble. Parties say all three goals were met (card/system software offload validation, HPC application feasibility, FORTH team training); Horizon Europe RISER grant 101092993 spans 2023–2026. Vendor/research partner self-report, not independent acceptance or quantified performance/service benefit. Mixed Arm/RISC-V roles can complement one another; no substitution, market share or directly attributed Arm economics inferred."
+    },
+    {
+      "id": "R96-ARM-C-AXELERA",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F16",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F24",
+        "R72-ARM-F27",
+        "R72-ARM-F28",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M04",
+        "R72-ARM-M08",
+        "R72-ARM-M16",
+        "R72-ARM-M17",
+        "R72-ARM-M19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-AXEL",
+          "location": "PDF pp.1–2: combined server announcement, forward delivery, 2027 availability"
+        }
+      ],
+      "text": "Reported 3 Dec 2026 launch announcement of external SiPearl/Axelera AI server combining Rhea1 and Axelera Europa accelerator. First deliveries expected in days, wider availability from 2027; no subsequent proof in this source. No buyer named, no installed outcome, contractual state beyond partnership announcement, shipment count or Arm licence/royalty evidence. Keep product/architecture ecosystem route distinct from Arm’s own internal AI operations."
+    },
+    {
+      "id": "R96-ARM-C-FLOWS",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F07",
+        "R72-ARM-F08",
+        "R72-ARM-F10",
+        "R72-ARM-F11",
+        "R72-ARM-F12",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F21",
+        "R72-ARM-F25",
+        "R72-ARM-F26",
+        "R72-ARM-F27",
+        "R72-ARM-F29",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-M01",
+        "R72-ARM-M02",
+        "R72-ARM-M03",
+        "R72-ARM-M04",
+        "R72-ARM-M07",
+        "R72-ARM-M08",
+        "R72-ARM-M09",
+        "R72-ARM-M12",
+        "R72-ARM-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-LICPDF",
+          "location": "PDF p.1: licence grant announcement"
+        },
+        {
+          "source_id": "R96-ARM-S-BULL",
+          "location": "PDF pp.1–2: first samples and order"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTOP",
+          "location": "JUPITER is expanding"
+        },
+        {
+          "source_id": "R96-ARM-S-FORTH",
+          "location": "PDF p.1: prototype validation"
+        },
+        {
+          "source_id": "R96-ARM-S-MOB",
+          "location": "PDF pp.1–2: V3 and chiplets"
+        }
+      ],
+      "text": "Observation/inference boundary: a candidate role chain is Arm IP licensor/investor → SiPearl fabless processor design → TSMC manufacture → Bull system integrator → EuroHPC owner/JSC operator → research/public/industry user classes. Separate AMD/NVIDIA alternate/complementary partitions, software ecosystems and research prototype channels. Only exact evidenced edges should survive independent model review; financial capture, exclusivity, dependency strength, buyer power and Arm internal flow are not proven. Do not transform contextual events into Material Pressure or commercial opportunities."
+    },
+    {
+      "id": "R96-ARM-C-FORCES",
+      "kind": "hypothesis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F07",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F25",
+        "R72-ARM-F26",
+        "R72-ARM-F27",
+        "R72-ARM-F28",
+        "R72-ARM-F29",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M06",
+        "R72-ARM-M07",
+        "R72-ARM-M08",
+        "R72-ARM-M10",
+        "R72-ARM-M11",
+        "R72-ARM-M12",
+        "R72-ARM-M13",
+        "R72-ARM-M14",
+        "R72-ARM-M15",
+        "R72-ARM-M16",
+        "R72-ARM-M17",
+        "R72-ARM-M18",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-PROC",
+          "location": "Co-funding and EU procurement goals"
+        },
+        {
+          "source_id": "R96-ARM-S-CEA",
+          "location": "Project sovereignty goals and architecture"
+        },
+        {
+          "source_id": "R96-ARM-S-MOB",
+          "location": "PDF p.1 international collaboration"
+        },
+        {
+          "source_id": "R96-ARM-S-SKY",
+          "location": "PDF p.1 conditional license and export approvals"
+        },
+        {
+          "source_id": "R96-ARM-S-FORTH",
+          "location": "PDF p.1 complementary Arm/RISC-V prototype"
+        }
+      ],
+      "text": "Hypothesis for later independently qualified risk/pressure analysis: public European HPC sovereignty procurement may create demand for multiple processor architectures while leading-node foundry and IP dependencies remain transnational. Mixed scalar/accelerator partitions and joint projects suggest interoperability and substitution questions, not competitive outcomes. No Arm-specific materiality, exposure magnitude, pricing leverage, counterfactual, consequence or independently eligible input; ADR-026 qualification remains open. Track actual award/qualification/stage changes and seek counterevidence; no PESTLE/SWOT score or buyer intent."
+    },
+    {
+      "id": "R96-ARM-C-P62",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F11",
+        "R72-ARM-F12",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M13",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-LICPDF",
+          "location": "PDF p.1 licence event"
+        },
+        {
+          "source_id": "R96-ARM-S-BULL",
+          "location": "PDF pp.1–2 first customer sample stage"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTOP",
+          "location": "JUPITER is expanding"
+        },
+        {
+          "source_id": "R96-ARM-S-CEA",
+          "location": "Dedicated Rhea2 scalar partition"
+        },
+        {
+          "source_id": "R96-ARM-S-MOB",
+          "location": "PDF p.2 conditional later roadmap"
+        }
+      ],
+      "text": "Proposed native view, not rendered: Landscape/Inside role map shows distinct Arm licensor/investor, SiPearl design, TSMC manufacture, Bull/ParTec integration, EuroHPC owner/JSC operation and research users. Inside a dual-track milestone strip shows signed licence (2020), tape-out (June 2025), power-on (13 May 2026), samples (22 Sep), vendor bring-up (29 Oct), operator 18 Nov AMD status and planned Rhea1 2027, separate Alice award and conditional Rhea2 schedule. Style actual vs announced/held separately, exact dated source drill-down; do not draw an active Rhea node count, performance bar chart comparing distinct modules or budget stack summing overlapping scope. Forces shows explicitly unqualified context, never implication of a material pressure."
+    },
+    {
+      "id": "R96-ARM-C-P61",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F03",
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F08",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-P01",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P07",
+        "R72-ARM-M02",
+        "R72-ARM-M05",
+        "R72-ARM-M08",
+        "R72-ARM-M09"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-PROC",
+          "location": "EUR 273m expected specified procurement"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTECH",
+          "location": "EUR 500m wider operation/acquisition"
+        },
+        {
+          "source_id": "R96-ARM-S-CEA",
+          "location": "EUR 554m over five years project"
+        },
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "SiPearl financing, TSMC Taiwan manufacture"
+        },
+        {
+          "source_id": "R96-ARM-S-LICENSE",
+          "location": "SiPearl geo/roles"
+        }
+      ],
+      "text": "P6.1 research-only partition recommendation: official economic crosswalk should distinguish UK-resident semiconductor IP design/licensing, foreign design company, foundry manufacturing, server integration, hosted research/HPC services and project procurement/public funding. These source amounts are all euro-denominated foreign/project scopes and overlapping procurement/operations or financing flows; none supports UK GVA or Arm UK output. Do not add volumes/funding as industry revenues or turn role names into SIC codes. Keep industry census and economic series separate; query-bearing ONS workbook hold unchanged."
+    },
+    {
+      "id": "R96-ARM-C-REMAIN",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F02",
+        "R72-ARM-F03",
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F13",
+        "R72-ARM-F14",
+        "R72-ARM-F17",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F21",
+        "R72-ARM-F22",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F25",
+        "R72-ARM-F26",
+        "R72-ARM-P01",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-P07",
+        "R72-ARM-M05",
+        "R72-ARM-M06",
+        "R72-ARM-M07",
+        "R72-ARM-M09",
+        "R72-ARM-M13",
+        "R72-ARM-M14",
+        "R72-ARM-M20"
+      ],
+      "source_refs": [],
+      "text": "Carry forward R90 exact matrix, R78 comparative FY24–FY26 and latest interim Arm issuer economics, and unresolved R90 UK legal vehicle/ownership/T R-1 contradiction; not recaptured because unrelated to this new gap and no eligible reuse established. Seek actual Arm legal licensor/investor perimeter, current instrument amount/terms/revenue type/royalty recognition, Arm UK-resident legal/entity financial bridge, exact verified partner outcome and actual configuration/installation/qualification; obtain original procurement/licence instruments, rights/withdrawal/currentness across all candidate sources. Internal Arm app estate, leadership accountability scope, security effectiveness, supplier lifecycle, customer denominator, strategy outcomes and comparators remain material unknown. Independent review, model acceptance, served coverage and certification remain open; no assumed N/A."
+    },
+    {
+      "id": "R96-ARM-C-ATOMIC-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F13",
+        "R72-ARM-F19",
+        "R72-ARM-F21",
+        "R72-ARM-F24",
+        "R72-ARM-F30",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M05",
+        "R72-ARM-M09",
+        "R72-ARM-M19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-EIB",
+          "location": "Financing event and maximum component"
+        },
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "Financing event; company-reported workforce"
+        },
+        {
+          "source_id": "R96-ARM-S-BULL",
+          "location": "First order and significant revenue, no figure"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTOP",
+          "location": "System performance and approximate/lower-bound outcomes"
+        },
+        {
+          "source_id": "R96-ARM-S-SKY",
+          "location": "Future JV ownership targets"
+        }
+      ],
+      "text": "Atomic handoff route decision: no factual closed group proposed for this mission. Sources support qualitative facts and dates, technology design specifications outside finite structured predicates, project budgets/conditional future states, reported external financing events without exact Arm accounting interval or value and unquantified order/revenue. Workforce boilerplate is not exact Arm workforce or a stated reporting census; no unsupported group or imputed time period. All material evidence is preserved in linked context/exception, including numeric distinctions. Independent reviewer decides novelty, canonical binding and other route; not an admission hold waiver."
+    }
+  ]
+}

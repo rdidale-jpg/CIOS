@@ -1,0 +1,3001 @@
+{
+  "run_index": 127,
+  "wave": 7,
+  "slot_local": "2027-01-02T11:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "allocated_sector": "Telecommunications",
+  "supplemental_critical_path_sector": "Commercial Aviation",
+  "research_start_main": "89006dcf2a2e302f10b9ba4165230b0d1343e1bb",
+  "main": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+  "publication_main_verified": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+  "exact_expected_parent": "821694f370286c5447913a2ff4bc903b802f0228",
+  "proposed_calibration_only": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only; no Source, canonical/model, served, certification, production, schedule, merge or deploy mutation. Temporary owner split: wave 1 allocated industry, wave 2 easyJet and UK Commercial Aviation critical path until both trusted current certifications; no additional scheduled opportunity or writer.",
+  "groups": [
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "id": "R127-CF-G-SOUTH-202312-12074634",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202312-PDF",
+          "location": "PDF p33, layout line 35; (G) CITYFIBRE LIMITED; payment date 29/12/2023, Transaction number 12074634, service code 5130; Net Amount 3,404.48 GBP; Communications Telephone Call Charges"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-observations.json",
+        "pointer": "$.records[0]"
+      },
+      "metrics": 1
+    },
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "id": "R127-CF-G-SOUTH-202412-12076047",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202412-PDF",
+          "location": "PDF p40, layout line 28; (G) CITYFIBRE LIMITED; payment date 24/12/2024, Transaction number 12076047, service code 7130; Net Amount 3,404.48 GBP; Internet"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-observations.json",
+        "pointer": "$.records[1]"
+      },
+      "metrics": 1
+    },
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "id": "R127-CF-G-SOUTH-202512-12077452",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202512-PDF",
+          "location": "PDF p42, layout line 74; (G) CITYFIBRE LIMITED; payment date 23/12/2025, Transaction number 12077452, service code 7130; Net Amount 3,404.48 GBP; Internet"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-observations.json",
+        "pointer": "$.records[2]"
+      },
+      "metrics": 1
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-G-IT-ALL-2024",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "Printed/physical p64, Figure 56 – Top-5 traffico passeggeri – totalità dei vettori; EasyJet Europe, Quota su tot, 7,5%; numerator 13.727.432; denominator: 182,4 mln passengers; exact counting basis and conflict notes in detailed source-selector QA."
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[0]"
+      },
+      "metrics": 1
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-G-IT-DOMESTIC-2024",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "Printed/physical p64, Figure 57 national domestic carrier traffic discussion; EasyJet Europe, quota, 7,7%; numerator 2,8 mln; denominator: 36,3 mln passengers; exact counting basis and conflict notes in detailed source-selector QA."
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[1]"
+      },
+      "metrics": 1
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-G-IT-INTERNATIONAL-2024",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "Printed/physical p65, Figure 58 international carrier traffic discussion; EasyJet Europe, quota, 7,5%; numerator 10,9 mln; denominator: 146,1 mln passengers; exact counting basis and conflict notes in detailed source-selector QA."
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[2]"
+      },
+      "metrics": 1
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-G-IT-LOWCOST-2024",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "Printed/physical p68, Figure 60 – Top-5 traffico passeggeri – vettori low cost; EasyJet Europe, Quota su tot, 12,0%; numerator 13.727.432; denominator: 114,2 mln passengers; exact counting basis and conflict notes in detailed source-selector QA."
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[3]"
+      },
+      "metrics": 1
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-G-IT-DOMESTIC-2025",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "Printed/physical p63, Figure 51 national domestic carrier traffic discussion; EasyJet Europe, quota, 6,8%; numerator 2,5 mln; denominator: 36,2 mln passengers; exact counting basis and conflict notes in detailed source-selector QA."
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[4]"
+      },
+      "metrics": 1
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-G-IT-INTERNATIONAL-2025",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "Printed/physical p64, Figure 52 international carrier traffic discussion; EasyJet Europe, quota, 7,8%; numerator 12,3 mln; denominator: 157,2 mln passengers; exact counting basis and conflict notes in detailed source-selector QA."
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[5]"
+      },
+      "metrics": 1
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-G-IT-LOWCOST-2025",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "Printed/physical p67, Figure 54 – Top-5 traffico passeggeri – vettori low cost; EasyJet Europe, Quota su tot, 12,1%; numerator 14.731.109; denominator: 121,7 mln passengers; exact counting basis and conflict notes in detailed source-selector QA."
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[6]"
+      },
+      "metrics": 1
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-G-BOP-2023",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-PINK26",
+          "location": "PDF pp36–38 (0-based 35–37), Table 3.2 Air transport, 2023, £ million. Exports (Credits): FJOJ 8 922 FJOK 2 895 FJOL 5 604 FJOI 17 421 Imports (Debits): FJQB 14 158 FJQC 659 FJCA 4 058 FJQA 18 875 Balances: FJRV −5 236 FJRW 2 236 FJRX 1 546 FJRU −1 454"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-13",
+        "UKA-16",
+        "UKA-22"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[0]"
+      },
+      "metrics": 12
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-G-BOP-2024",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-PINK26",
+          "location": "PDF pp36–38 (0-based 35–37), Table 3.2 Air transport, 2024, £ million. Exports (Credits): FJOJ 9 517 FJOK 3 224 FJOL 5 951 FJOI 18 692 Imports (Debits): FJQB 15 324 FJQC 573 FJCA 4 401 FJQA 20 298 Balances: FJRV −5 807 FJRW 2 651 FJRX 1 550 FJRU −1 606"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-13",
+        "UKA-16",
+        "UKA-22"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[1]"
+      },
+      "metrics": 12
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-G-BOP-2025",
+      "novelty": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-PINK26",
+          "location": "PDF pp36–38 (0-based 35–37), Table 3.2 Air transport, 2025, £ million. Exports (Credits): FJOJ 10 377 FJOK 2 514 FJOL 5 633 FJOI 18 524 Imports (Debits): FJQB 15 112 FJQC 611 FJCA 4 208 FJQA 19 931 Balances: FJRV −4 735 FJRW 1 903 FJRX 1 425 FJRU −1 407"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-13",
+        "UKA-16",
+        "UKA-22"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[2]"
+      },
+      "metrics": 12
+    }
+  ],
+  "typed_metric_positions": [
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "group_id": "R127-CF-G-SOUTH-202312-12074634",
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-observations.json",
+        "pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "published_buyer_expenditure_transaction",
+      "scope": "UK public-sector buyer Southend-on-Sea City Council; named supplier (G) CITYFIBRE LIMITED as displayed; transaction number 12074634 dated 2023-12-29, single displayed named-supplier row in reporting month; service code 5130",
+      "period": "2023-12-01/2023-12-31",
+      "basis": "Buyer-side individual published expenditure transaction line, Net Amount in GBP net of VAT within stated monthly spend-over-500 return; not verified unique invoice or seller revenue",
+      "unit": "GBP million",
+      "value": "0.00340448"
+    },
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "group_id": "R127-CF-G-SOUTH-202412-12076047",
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-observations.json",
+        "pointer": "$.records[1].metrics[0]"
+      },
+      "metric": "published_buyer_expenditure_transaction",
+      "scope": "UK public-sector buyer Southend-on-Sea City Council; named supplier (G) CITYFIBRE LIMITED as displayed; transaction number 12076047 dated 2024-12-24, single displayed named-supplier row in reporting month; service code 7130",
+      "period": "2024-12-01/2024-12-31",
+      "basis": "Buyer-side individual published expenditure transaction line, Net Amount in GBP net of VAT within stated monthly spend-over-500 return; not verified unique invoice or seller revenue",
+      "unit": "GBP million",
+      "value": "0.00340448"
+    },
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "group_id": "R127-CF-G-SOUTH-202512-12077452",
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-observations.json",
+        "pointer": "$.records[2].metrics[0]"
+      },
+      "metric": "published_buyer_expenditure_transaction",
+      "scope": "UK public-sector buyer Southend-on-Sea City Council; named supplier (G) CITYFIBRE LIMITED as displayed; transaction number 12077452 dated 2025-12-23, single displayed named-supplier row in reporting month; service code 7130",
+      "period": "2025-12-01/2025-12-31",
+      "basis": "Buyer-side individual published expenditure transaction line, Net Amount in GBP net of VAT within stated monthly spend-over-500 return; not verified unique invoice or seller revenue",
+      "unit": "GBP million",
+      "value": "0.00340448"
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "group_id": "R127-EZY-G-IT-ALL-2024",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "market_share",
+      "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC all carrier passenger transport to/from Italian airports, domestic flight departures counted once, international flights departures and arrivals; commercial scheduled/charter only",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported market share: Figure 56 – Top-5 traffico passeggeri – totalità dei vettori, Quota su tot displayed 7,5%; displayed passenger numerator 13.727.432; denominator: 182,4 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+      "unit": "percent",
+      "value": "7.5"
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "group_id": "R127-EZY-G-IT-DOMESTIC-2024",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[1].metrics[0]"
+      },
+      "metric": "market_share",
+      "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC Italian domestic services only, domestic departures counted once to avoid double counting; commercial scheduled/charter only",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported market share: Figure 57 national domestic carrier traffic discussion, quota displayed 7,7%; displayed passenger numerator 2,8 mln; denominator: 36,3 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+      "unit": "percent",
+      "value": "7.7"
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "group_id": "R127-EZY-G-IT-INTERNATIONAL-2024",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[2].metrics[0]"
+      },
+      "metric": "market_share",
+      "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC international services with an airport in Italy as origin or destination, both arrivals and departures at Italian airports; commercial scheduled/charter only",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported market share: Figure 58 international carrier traffic discussion, quota displayed 7,5%; displayed passenger numerator 10,9 mln; denominator: 146,1 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+      "unit": "percent",
+      "value": "7.5"
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "group_id": "R127-EZY-G-IT-LOWCOST-2024",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[3].metrics[0]"
+      },
+      "metric": "market_share",
+      "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC low-cost carrier passenger subset to/from Italy; domestic departures once, international arrivals and departures; source carrier classification; commercial scheduled/charter only",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported market share: Figure 60 – Top-5 traffico passeggeri – vettori low cost, Quota su tot displayed 12,0%; displayed passenger numerator 13.727.432; denominator: 114,2 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+      "unit": "percent",
+      "value": "12.0"
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "group_id": "R127-EZY-G-IT-DOMESTIC-2025",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[4].metrics[0]"
+      },
+      "metric": "market_share",
+      "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC Italian domestic services only, domestic departures counted once to avoid double counting; commercial scheduled/charter only",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported market share: Figure 51 national domestic carrier traffic discussion, quota displayed 6,8%; displayed passenger numerator 2,5 mln; denominator: 36,2 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+      "unit": "percent",
+      "value": "6.8"
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "group_id": "R127-EZY-G-IT-INTERNATIONAL-2025",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[5].metrics[0]"
+      },
+      "metric": "market_share",
+      "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC international services with an airport in Italy as origin or destination, both arrivals and departures at Italian airports; commercial scheduled/charter only",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported market share: Figure 52 international carrier traffic discussion, quota displayed 7,8%; displayed passenger numerator 12,3 mln; denominator: 157,2 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+      "unit": "percent",
+      "value": "7.8"
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "group_id": "R127-EZY-G-IT-LOWCOST-2025",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "pointer": "$.records[6].metrics[0]"
+      },
+      "metric": "market_share",
+      "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC low-cost carrier passenger subset to/from Italy; domestic departures once, international arrivals and departures; source carrier classification; commercial scheduled/charter only",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Reported market share: Figure 54 – Top-5 traffico passeggeri – vettori low cost, Quota su tot displayed 12,1%; displayed passenger numerator 14.731.109; denominator: 121,7 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+      "unit": "percent",
+      "value": "12.1"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2023",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "air_passenger_transport_services_exports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Exports (Credits); reported Passenger revenue",
+      "unit": "GBP million",
+      "value": "8922"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2023",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[1]"
+      },
+      "metric": "air_freight_transport_services_exports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Exports (Credits); reported Freight on UK exports and cross trades",
+      "unit": "GBP million",
+      "value": "2895"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2023",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[2]"
+      },
+      "metric": "air_transport_disbursements_in_uk_exports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Exports (Credits); reported Disbursements in the UK",
+      "unit": "GBP million",
+      "value": "5604"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2023",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[3]"
+      },
+      "metric": "air_transport_services_exports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Exports (Credits); reported Total air transport",
+      "unit": "GBP million",
+      "value": "17421"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2023",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[4]"
+      },
+      "metric": "air_passenger_transport_services_imports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Imports (Debits); reported Passenger expenditure",
+      "unit": "GBP million",
+      "value": "14158"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2023",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[5]"
+      },
+      "metric": "air_freight_transport_services_imports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Imports (Debits); reported Freight",
+      "unit": "GBP million",
+      "value": "659"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2023",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[6]"
+      },
+      "metric": "air_transport_disbursements_abroad_imports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Imports (Debits); reported Disbursements abroad",
+      "unit": "GBP million",
+      "value": "4058"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2023",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[7]"
+      },
+      "metric": "air_transport_services_imports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Imports (Debits); reported Total air transport",
+      "unit": "GBP million",
+      "value": "18875"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2023",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[8]"
+      },
+      "metric": "air_passenger_transport_services_trade_balance",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Balances; reported Passenger",
+      "unit": "GBP million",
+      "value": "-5236"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2023",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[9]"
+      },
+      "metric": "air_freight_transport_services_trade_balance",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Balances; reported Freight",
+      "unit": "GBP million",
+      "value": "2236"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2023",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[10]"
+      },
+      "metric": "air_transport_disbursements_trade_balance",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Balances; reported Disbursements",
+      "unit": "GBP million",
+      "value": "1546"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2023",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[0].metrics[11]"
+      },
+      "metric": "air_transport_services_trade_balance",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Balances; reported Total air transport",
+      "unit": "GBP million",
+      "value": "-1454"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2024",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[0]"
+      },
+      "metric": "air_passenger_transport_services_exports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Exports (Credits); reported Passenger revenue",
+      "unit": "GBP million",
+      "value": "9517"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2024",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[1]"
+      },
+      "metric": "air_freight_transport_services_exports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Exports (Credits); reported Freight on UK exports and cross trades",
+      "unit": "GBP million",
+      "value": "3224"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2024",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[2]"
+      },
+      "metric": "air_transport_disbursements_in_uk_exports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Exports (Credits); reported Disbursements in the UK",
+      "unit": "GBP million",
+      "value": "5951"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2024",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[3]"
+      },
+      "metric": "air_transport_services_exports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Exports (Credits); reported Total air transport",
+      "unit": "GBP million",
+      "value": "18692"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2024",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[4]"
+      },
+      "metric": "air_passenger_transport_services_imports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Imports (Debits); reported Passenger expenditure",
+      "unit": "GBP million",
+      "value": "15324"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2024",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[5]"
+      },
+      "metric": "air_freight_transport_services_imports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Imports (Debits); reported Freight",
+      "unit": "GBP million",
+      "value": "573"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2024",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[6]"
+      },
+      "metric": "air_transport_disbursements_abroad_imports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Imports (Debits); reported Disbursements abroad",
+      "unit": "GBP million",
+      "value": "4401"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2024",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[7]"
+      },
+      "metric": "air_transport_services_imports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Imports (Debits); reported Total air transport",
+      "unit": "GBP million",
+      "value": "20298"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2024",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[8]"
+      },
+      "metric": "air_passenger_transport_services_trade_balance",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Balances; reported Passenger",
+      "unit": "GBP million",
+      "value": "-5807"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2024",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[9]"
+      },
+      "metric": "air_freight_transport_services_trade_balance",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Balances; reported Freight",
+      "unit": "GBP million",
+      "value": "2651"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2024",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[10]"
+      },
+      "metric": "air_transport_disbursements_trade_balance",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Balances; reported Disbursements",
+      "unit": "GBP million",
+      "value": "1550"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2024",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[1].metrics[11]"
+      },
+      "metric": "air_transport_services_trade_balance",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Balances; reported Total air transport",
+      "unit": "GBP million",
+      "value": "-1606"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2025",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[0]"
+      },
+      "metric": "air_passenger_transport_services_exports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Exports (Credits); reported Passenger revenue; latest annual vintage subject to revision",
+      "unit": "GBP million",
+      "value": "10377"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2025",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[1]"
+      },
+      "metric": "air_freight_transport_services_exports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Exports (Credits); reported Freight on UK exports and cross trades; latest annual vintage subject to revision",
+      "unit": "GBP million",
+      "value": "2514"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2025",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[2]"
+      },
+      "metric": "air_transport_disbursements_in_uk_exports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Exports (Credits); reported Disbursements in the UK; latest annual vintage subject to revision",
+      "unit": "GBP million",
+      "value": "5633"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2025",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[3]"
+      },
+      "metric": "air_transport_services_exports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Exports (Credits); reported Total air transport; latest annual vintage subject to revision",
+      "unit": "GBP million",
+      "value": "18524"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2025",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[4]"
+      },
+      "metric": "air_passenger_transport_services_imports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Imports (Debits); reported Passenger expenditure; latest annual vintage subject to revision",
+      "unit": "GBP million",
+      "value": "15112"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2025",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[5]"
+      },
+      "metric": "air_freight_transport_services_imports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Imports (Debits); reported Freight; latest annual vintage subject to revision",
+      "unit": "GBP million",
+      "value": "611"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2025",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[6]"
+      },
+      "metric": "air_transport_disbursements_abroad_imports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Imports (Debits); reported Disbursements abroad; latest annual vintage subject to revision",
+      "unit": "GBP million",
+      "value": "4208"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2025",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[7]"
+      },
+      "metric": "air_transport_services_imports",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Imports (Debits); reported Total air transport; latest annual vintage subject to revision",
+      "unit": "GBP million",
+      "value": "19931"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2025",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[8]"
+      },
+      "metric": "air_passenger_transport_services_trade_balance",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Balances; reported Passenger; latest annual vintage subject to revision",
+      "unit": "GBP million",
+      "value": "-4735"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2025",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[9]"
+      },
+      "metric": "air_freight_transport_services_trade_balance",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Balances; reported Freight; latest annual vintage subject to revision",
+      "unit": "GBP million",
+      "value": "1903"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2025",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[10]"
+      },
+      "metric": "air_transport_disbursements_trade_balance",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Balances; reported Disbursements; latest annual vintage subject to revision",
+      "unit": "GBP million",
+      "value": "1425"
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "group_id": "R127-UKA-G-BOP-2025",
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+        "pointer": "$.records[2].metrics[11]"
+      },
+      "metric": "air_transport_services_trade_balance",
+      "scope": "United Kingdom balance of payments; air transport services product, cross-border transactions UK resident/non-resident basis; not SIC 51 turnover or GVA",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "ONS annual BoP trade in services current-price non-seasonally-adjusted (CPNSA); Balances; reported Total air transport; latest annual vintage subject to revision",
+      "unit": "GBP million",
+      "value": "-1407"
+    }
+  ],
+  "context_index": [
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "id": "R127-CF-C-BUYER-202312",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202312-PDF",
+          "location": "Named CityFibre supplier rows; exact page/line, displayed amount, date, reference, code and purpose in detailed source selectors"
+        },
+        {
+          "source_id": "R127-CF-S-SOUTH-202312-TXT",
+          "location": "Period start/end date, Data perimeter, Licence, Attributes and net-of-VAT basis"
+        }
+      ],
+      "group_ids": [
+        "R127-CF-G-SOUTH-202312-12074634"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-context.json",
+        "pointer": "$.context_items[0]"
+      }
+    },
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "id": "R127-CF-C-BUYER-202412",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202412-PDF",
+          "location": "Named CityFibre supplier rows; exact page/line, displayed amount, date, reference, code and purpose in detailed source selectors"
+        },
+        {
+          "source_id": "R127-CF-S-SOUTH-202412-TXT",
+          "location": "Period start/end date, Data perimeter, Licence, Attributes and net-of-VAT basis"
+        }
+      ],
+      "group_ids": [
+        "R127-CF-G-SOUTH-202412-12076047"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-context.json",
+        "pointer": "$.context_items[1]"
+      }
+    },
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "id": "R127-CF-C-BUYER-202512",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202512-PDF",
+          "location": "Named CityFibre supplier rows; exact page/line, displayed amount, date, reference, code and purpose in detailed source selectors"
+        },
+        {
+          "source_id": "R127-CF-S-SOUTH-202512-TXT",
+          "location": "Period start/end date, Data perimeter, Licence, Attributes and net-of-VAT basis"
+        }
+      ],
+      "group_ids": [
+        "R127-CF-G-SOUTH-202512-12077452"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-context.json",
+        "pointer": "$.context_items[2]"
+      }
+    },
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "id": "R127-CF-C-BUYER-202510",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202510-PDF",
+          "location": "Named CityFibre supplier rows; exact page/line, displayed amount, date, reference, code and purpose in detailed source selectors"
+        },
+        {
+          "source_id": "R127-CF-S-SOUTH-202510-TXT",
+          "location": "Period start/end date, Data perimeter, Licence, Attributes and net-of-VAT basis"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-context.json",
+        "pointer": "$.context_items[3]"
+      }
+    },
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "id": "R127-CF-C-BUYER-202511",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202511-PDF",
+          "location": "Named CityFibre supplier rows; exact page/line, displayed amount, date, reference, code and purpose in detailed source selectors"
+        },
+        {
+          "source_id": "R127-CF-S-SOUTH-202511-TXT",
+          "location": "Period start/end date, Data perimeter, Licence, Attributes and net-of-VAT basis"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-context.json",
+        "pointer": "$.context_items[4]"
+      }
+    },
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "id": "R127-CF-C-REPEATED-HOLD",
+      "kind": "exception",
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202312-PDF",
+          "location": "p4 supplier lines ref 12074568, 05/12/2023, duplicate displayed 2,531.18"
+        },
+        {
+          "source_id": "R127-CF-S-SOUTH-202510-PDF",
+          "location": "p1, p40 same-reference supplier lines; ref 12077255 and repeated 762.8 and 552.8 displayed amounts"
+        },
+        {
+          "source_id": "R127-CF-S-SOUTH-202511-PDF",
+          "location": "p33 supplier lines share date and ref 12077384"
+        }
+      ],
+      "group_ids": [
+        "R127-CF-G-SOUTH-202312-12074634",
+        "R127-CF-G-SOUTH-202412-12076047",
+        "R127-CF-G-SOUTH-202512-12077452"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-context.json",
+        "pointer": "$.context_items[5]"
+      }
+    },
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "id": "R127-CF-C-DECEMBER-COMPARISON",
+      "kind": "analysis",
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202312-PDF",
+          "location": "p33, row 29/12/2023 ref 12074634; 3,404.48"
+        },
+        {
+          "source_id": "R127-CF-S-SOUTH-202412-PDF",
+          "location": "p40, row 24/12/2024 ref 12076047; 3,404.48"
+        },
+        {
+          "source_id": "R127-CF-S-SOUTH-202512-PDF",
+          "location": "p42, row 23/12/2025 ref 12077452; 3,404.48"
+        }
+      ],
+      "group_ids": [
+        "R127-CF-G-SOUTH-202312-12074634",
+        "R127-CF-G-SOUTH-202412-12076047",
+        "R127-CF-G-SOUTH-202512-12077452"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-context.json",
+        "pointer": "$.context_items[6]"
+      }
+    },
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "id": "R127-CF-C-BUYER-BOUNDARY",
+      "kind": "context",
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [],
+      "group_ids": [
+        "R127-CF-G-SOUTH-202312-12074634",
+        "R127-CF-G-SOUTH-202412-12076047",
+        "R127-CF-G-SOUTH-202512-12077452"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-context.json",
+        "pointer": "$.context_items[7]"
+      }
+    },
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "id": "R127-CF-C-GIGABIT-SCOPE",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F10",
+        "R55-CITY-F11",
+        "R55-CITY-F15",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F23",
+        "R55-CITY-F24",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M04",
+        "R55-CITY-M05",
+        "R55-CITY-M06",
+        "R55-CITY-M08",
+        "R55-CITY-M09",
+        "R55-CITY-M19",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-CFC-LETTER",
+          "location": "PDF p1, ministerial date/signature and paragraphs on contract redesign, initial/deferred and commercial scope"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-context.json",
+        "pointer": "$.context_items[8]"
+      }
+    },
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "id": "R127-CF-C-GIGABIT-RIGHTS-HOLD",
+      "kind": "exception",
+      "requirement_ids": [
+        "R55-CITY-F04",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F23",
+        "R55-CITY-F24",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-M02",
+        "R55-CITY-M06",
+        "R55-CITY-M19",
+        "R55-CITY-P01",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-CFC-LETTER",
+          "location": "PDF p1, no explicit licence notice; deposited letter metadata only"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-context.json",
+        "pointer": "$.context_items[9]"
+      }
+    },
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "id": "R127-CF-C-MODEL",
+      "kind": "analysis",
+      "requirement_ids": [
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F10",
+        "R55-CITY-F19",
+        "R55-CITY-F23",
+        "R55-CITY-F24",
+        "R55-CITY-F26",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M06",
+        "R55-CITY-M07",
+        "R55-CITY-M08",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-CFC-LETTER",
+          "location": "p1 redesign and differentiated initial/deferred/commercial scope"
+        }
+      ],
+      "group_ids": [
+        "R127-CF-G-SOUTH-202312-12074634",
+        "R127-CF-G-SOUTH-202412-12076047",
+        "R127-CF-G-SOUTH-202512-12077452"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-context.json",
+        "pointer": "$.context_items[10]"
+      }
+    },
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "id": "R127-CF-C-PRESENT",
+      "kind": "presentation",
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M19",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [],
+      "group_ids": [
+        "R127-CF-G-SOUTH-202312-12074634",
+        "R127-CF-G-SOUTH-202412-12076047",
+        "R127-CF-G-SOUTH-202512-12077452"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-context.json",
+        "pointer": "$.context_items[11]"
+      }
+    },
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "id": "R127-CF-C-INDUSTRY",
+      "kind": "industry_aggregation",
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F23",
+        "R55-CITY-F29",
+        "R55-CITY-F31",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-M09",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [],
+      "group_ids": [
+        "R127-CF-G-SOUTH-202312-12074634",
+        "R127-CF-G-SOUTH-202412-12076047",
+        "R127-CF-G-SOUTH-202512-12077452"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-context.json",
+        "pointer": "$.context_items[12]"
+      }
+    },
+    {
+      "strand": "TEL",
+      "enterprise": "CityFibre",
+      "id": "R127-CF-C-NEXT",
+      "kind": "recommendation",
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F07",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F10",
+        "R55-CITY-F11",
+        "R55-CITY-F12",
+        "R55-CITY-F13",
+        "R55-CITY-F14",
+        "R55-CITY-F15",
+        "R55-CITY-F16",
+        "R55-CITY-F17",
+        "R55-CITY-F18",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F23",
+        "R55-CITY-F24",
+        "R55-CITY-F25",
+        "R55-CITY-F26",
+        "R55-CITY-F27",
+        "R55-CITY-F28",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M03",
+        "R55-CITY-M04",
+        "R55-CITY-M05",
+        "R55-CITY-M06",
+        "R55-CITY-M07",
+        "R55-CITY-M08",
+        "R55-CITY-M09",
+        "R55-CITY-M10",
+        "R55-CITY-M11",
+        "R55-CITY-M12",
+        "R55-CITY-M13",
+        "R55-CITY-M14",
+        "R55-CITY-M15",
+        "R55-CITY-M16",
+        "R55-CITY-M17",
+        "R55-CITY-M18",
+        "R55-CITY-M19",
+        "R55-CITY-M20",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P04",
+        "R55-CITY-P05",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "source_refs": [],
+      "group_ids": [
+        "R127-CF-G-SOUTH-202312-12074634",
+        "R127-CF-G-SOUTH-202412-12076047",
+        "R127-CF-G-SOUTH-202512-12077452"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-context.json",
+        "pointer": "$.context_items[13]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-C-01",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-EUCELLARPDF",
+          "location": "Physical/printed PDF p1, paragraph 1, C/2026/6673; notice title, notification party/date, proposed whole-group control and 6 Aug bid announcement."
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[0]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-C-02",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F26",
+        "R75-EZJ-F31",
+        "R75-EZJ-M04",
+        "R75-EZJ-M20",
+        "R75-EZJ-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-EUCELLARPDF",
+          "location": "Physical/printed PDF p1 paragraph 2, notifying undertakings’ business activities, approximate holding and brand-owner/licensor relationship."
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[1]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-C-03",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-EUCELLARPDF",
+          "location": "Physical/printed PDF p1 paragraphs 3–4; p2 continuation of observations route."
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[2]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-C-04",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "p117 Table VET2 row 3 EasyJet Europe Austria, 2024 13.727.225, 2023 12.655.877; p63 fn16."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "p115 Table VET2 row 4 EasyJet Europe Austria, 2025 14.730.982, 2024 13.727.225; p62 fn11."
+        }
+      ],
+      "group_ids": [
+        "R127-EZY-G-IT-ALL-2024",
+        "R127-EZY-G-IT-DOMESTIC-2024",
+        "R127-EZY-G-IT-INTERNATIONAL-2024",
+        "R127-EZY-G-IT-LOWCOST-2024",
+        "R127-EZY-G-IT-DOMESTIC-2025",
+        "R127-EZY-G-IT-INTERNATIONAL-2025",
+        "R127-EZY-G-IT-LOWCOST-2025"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[3]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-C-05",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "p117 Table VET2 Easyjet UK row 12 and EasyJet Switzerland row 27, 2024 vs 2023; p63 fn16."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "p115 Table VET2 Easyjet UK row 12 and EasyJet Switzerland row 30, 2025 vs 2024; p62 fn11."
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[4]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-C-06",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "p118 Table VET3 EasyJet Europe row 3 national and row 3 international; p63 fn16 and p65 fn17."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "p116 Table VET3 EasyJet Europe row 4 national and row 3 international; p62 fn11 and p64 fn12."
+        }
+      ],
+      "group_ids": [
+        "R127-EZY-G-IT-ALL-2024",
+        "R127-EZY-G-IT-DOMESTIC-2024",
+        "R127-EZY-G-IT-INTERNATIONAL-2024",
+        "R127-EZY-G-IT-LOWCOST-2024",
+        "R127-EZY-G-IT-DOMESTIC-2025",
+        "R127-EZY-G-IT-INTERNATIONAL-2025",
+        "R127-EZY-G-IT-LOWCOST-2025"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[5]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-C-07",
+      "kind": "exception",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M19",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "p63 Fig50 rows EasyJet Europe and Wizz Air Malta; p67 Fig54 named rows; p115 Table VET2 named rows."
+        }
+      ],
+      "group_ids": [
+        "R127-EZY-G-IT-ALL-2024",
+        "R127-EZY-G-IT-DOMESTIC-2024",
+        "R127-EZY-G-IT-INTERNATIONAL-2024",
+        "R127-EZY-G-IT-LOWCOST-2024",
+        "R127-EZY-G-IT-DOMESTIC-2025",
+        "R127-EZY-G-IT-INTERNATIONAL-2025",
+        "R127-EZY-G-IT-LOWCOST-2025"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[6]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-C-08",
+      "kind": "exception",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M19",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "p64 Fig56, p67 fn18, p68 Fig60, p117 VET2."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "p66 fn13, p67 narrative and Fig54, p115 VET2."
+        }
+      ],
+      "group_ids": [
+        "R127-EZY-G-IT-ALL-2024",
+        "R127-EZY-G-IT-DOMESTIC-2024",
+        "R127-EZY-G-IT-INTERNATIONAL-2024",
+        "R127-EZY-G-IT-LOWCOST-2024",
+        "R127-EZY-G-IT-DOMESTIC-2025",
+        "R127-EZY-G-IT-INTERNATIONAL-2025",
+        "R127-EZY-G-IT-LOWCOST-2025"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[7]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-C-09",
+      "kind": "exception",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-F06",
+        "R75-EZJ-F30",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "p64 narrative adjacent Figure57, historical comparison text ambiguous; p117 VET2 exact counts only."
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[8]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-C-10",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-F30",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-CAD52",
+          "location": "Article 52(2) open-data default, explicit licence and personal-data exception."
+        },
+        {
+          "source_id": "R127-EZY-S-CAD1",
+          "location": "Article 1(1)(l-ter) open-data definition, including commercial use."
+        },
+        {
+          "source_id": "R127-EZY-S-CAD2",
+          "location": "Article 2(2) subject scope."
+        },
+        {
+          "source_id": "R127-EZY-S-AGIDLIC",
+          "location": "Physical/printed p86 §6.1; open-by-default guidance and licence recommendation."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "p2 credited ENAC statistics directorate."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "p2 credited ENAC statistics directorate."
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[9]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-C-11",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-EUDEC",
+          "location": "Articles 1,2,4,6 in Official Journal L330 14 Dec 2011; re-use scope, general principle, exclusions and conditions."
+        },
+        {
+          "source_id": "R127-EZY-S-EUCELLARPDF",
+          "location": "Official Journal C/2026/6673, p1 masthead, para1–4."
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[10]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-C-12",
+      "kind": "analysis",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M09",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-M20",
+        "R75-EZJ-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-EUCELLARPDF",
+          "location": "Physical/printed pp1–2, numbered paragraphs 1–4; para2 activities and currently described approximate holding; para3 final decision reserved; para4 observations within 10 days."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "Physical/printed PDF §1.1.2 p13; §2.1.3 pp63–68 figs56–60; §5.1 pp115,117,118 Table VET1/VET2/VET3."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "Physical/printed PDF §1.2.2 p14; §2.1.3 pp62–67 figs50–54; §5.1 pp113,115,116 Table VET1/VET2/VET3."
+        }
+      ],
+      "group_ids": [
+        "R127-EZY-G-IT-ALL-2024",
+        "R127-EZY-G-IT-DOMESTIC-2024",
+        "R127-EZY-G-IT-INTERNATIONAL-2024",
+        "R127-EZY-G-IT-LOWCOST-2024",
+        "R127-EZY-G-IT-DOMESTIC-2025",
+        "R127-EZY-G-IT-INTERNATIONAL-2025",
+        "R127-EZY-G-IT-LOWCOST-2025"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[11]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-C-13",
+      "kind": "presentation",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M09",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-M20",
+        "R75-EZJ-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-EUCELLARPDF",
+          "location": "Physical/printed pp1–2, numbered paragraphs 1–4; para2 activities and currently described approximate holding; para3 final decision reserved; para4 observations within 10 days."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "Physical/printed PDF §1.1.2 p13; §2.1.3 pp63–68 figs56–60; §5.1 pp115,117,118 Table VET1/VET2/VET3."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "Physical/printed PDF §1.2.2 p14; §2.1.3 pp62–67 figs50–54; §5.1 pp113,115,116 Table VET1/VET2/VET3."
+        }
+      ],
+      "group_ids": [
+        "R127-EZY-G-IT-ALL-2024",
+        "R127-EZY-G-IT-DOMESTIC-2024",
+        "R127-EZY-G-IT-INTERNATIONAL-2024",
+        "R127-EZY-G-IT-LOWCOST-2024",
+        "R127-EZY-G-IT-DOMESTIC-2025",
+        "R127-EZY-G-IT-INTERNATIONAL-2025",
+        "R127-EZY-G-IT-LOWCOST-2025"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[12]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-C-14",
+      "kind": "recommendation",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M09",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-M05",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-EUCELLARPDF",
+          "location": "Physical/printed pp1–2, numbered paragraphs 1–4; para2 activities and currently described approximate holding; para3 final decision reserved; para4 observations within 10 days."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "Physical/printed PDF §1.1.2 p13; §2.1.3 pp63–68 figs56–60; §5.1 pp115,117,118 Table VET1/VET2/VET3."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "Physical/printed PDF §1.2.2 p14; §2.1.3 pp62–67 figs50–54; §5.1 pp113,115,116 Table VET1/VET2/VET3."
+        }
+      ],
+      "group_ids": [
+        "R127-EZY-G-IT-ALL-2024",
+        "R127-EZY-G-IT-DOMESTIC-2024",
+        "R127-EZY-G-IT-INTERNATIONAL-2024",
+        "R127-EZY-G-IT-LOWCOST-2024",
+        "R127-EZY-G-IT-DOMESTIC-2025",
+        "R127-EZY-G-IT-INTERNATIONAL-2025",
+        "R127-EZY-G-IT-LOWCOST-2025"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[13]"
+      }
+    },
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "id": "R127-EZY-C-15",
+      "kind": "industry_aggregation",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M19",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-EUCELLARPDF",
+          "location": "Physical/printed pp1–2, numbered paragraphs 1–4; para2 activities and currently described approximate holding; para3 final decision reserved; para4 observations within 10 days."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "Physical/printed PDF §1.1.2 p13; §2.1.3 pp63–68 figs56–60; §5.1 pp115,117,118 Table VET1/VET2/VET3."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "Physical/printed PDF §1.2.2 p14; §2.1.3 pp62–67 figs50–54; §5.1 pp113,115,116 Table VET1/VET2/VET3."
+        }
+      ],
+      "group_ids": [
+        "R127-EZY-G-IT-ALL-2024",
+        "R127-EZY-G-IT-DOMESTIC-2024",
+        "R127-EZY-G-IT-INTERNATIONAL-2024",
+        "R127-EZY-G-IT-LOWCOST-2024",
+        "R127-EZY-G-IT-DOMESTIC-2025",
+        "R127-EZY-G-IT-INTERNATIONAL-2025",
+        "R127-EZY-G-IT-LOWCOST-2025"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-easyjet-context.json",
+        "pointer": "$.context_items[14]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-C-TRADE-BASIS",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-13",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-PINK26",
+          "location": "PDF p1 date/remit; pp36–38 Table 3.2 Air transport headings, annual columns and £ million unit"
+        }
+      ],
+      "group_ids": [
+        "R127-UKA-G-BOP-2023",
+        "R127-UKA-G-BOP-2024",
+        "R127-UKA-G-BOP-2025"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[0]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-C-TRADE-RECON",
+      "kind": "analysis",
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-13",
+        "UKA-16",
+        "UKA-18",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "source_refs": [],
+      "group_ids": [
+        "R127-UKA-G-BOP-2023",
+        "R127-UKA-G-BOP-2024",
+        "R127-UKA-G-BOP-2025"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[1]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-C-TRADE-HISTORY",
+      "kind": "exception",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-06",
+        "UKA-22",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "group_ids": [
+        "R127-UKA-G-BOP-2023",
+        "R127-UKA-G-BOP-2024",
+        "R127-UKA-G-BOP-2025"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[2]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-C-TRADE-VISUAL",
+      "kind": "presentation",
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-05",
+        "UKA-11",
+        "UKA-13",
+        "UKA-23"
+      ],
+      "source_refs": [],
+      "group_ids": [
+        "R127-UKA-G-BOP-2023",
+        "R127-UKA-G-BOP-2024",
+        "R127-UKA-G-BOP-2025"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[3]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-C-ENERGY",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-14",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-ENV0102",
+          "location": "ENV0102a_energy_consumption!AE17:AG19; AE6:AG6, Notes 1–5,8; Mtoe"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[4]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-C-GHG-DIRECT",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-06",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-ENV0201",
+          "location": "ENV0201a_source!AM15:AO15, AM22:AO22; AM6:AO6; Notes 1–3,7–8"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[5]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-C-GHG-BOUNDARIES",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-06",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-ENV0201",
+          "location": "ENV0201b_end_user!AM9:AO9, ENV0201c_industry!AM14:AO14; AM6:AO6; Notes 1–3,10"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[6]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-C-CO2",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-06",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-ENV0202",
+          "location": "ENV0202a_source!AM15:AO15, AM22:AO22; b_end_user!AM9:AO9; c_industry!AM14:AO14; row6 headers; Notes 1–3,7,8,10"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[7]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-C-NOX",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-06",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-ENV0301",
+          "location": "ENV0301c_NOx!AM14:AO14, AM24:AO24, AM6:AO6; Notes 4,8; ktNOx"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[8]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-C-METHOD",
+      "kind": "fact_requiring_other_route",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-05",
+        "UKA-06",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-METHOD",
+          "location": "Greenhouse gas emissions: By source, End user and Environmental Accounts; Aviation fuel consumption"
+        },
+        {
+          "source_id": "R127-UKA-S-COMPARE",
+          "location": "Coverage/methodology overview, Summary comparison table, emissions savings/SAF, conclusion"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[9]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-C-PREDICATE-HOLD",
+      "kind": "exception",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-06",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-ENV0102",
+          "location": "ENV0102a row 6 original Mtoe header"
+        },
+        {
+          "source_id": "R127-UKA-S-ENV0201",
+          "location": "ENV0201a/b/c row 6 original MtCO2e headers"
+        },
+        {
+          "source_id": "R127-UKA-S-ENV0202",
+          "location": "ENV0202a/b/c row 6 original MtCO2 headers"
+        },
+        {
+          "source_id": "R127-UKA-S-ENV0301",
+          "location": "ENV0301c row 6 original ktNOx headers"
+        }
+      ],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[10]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-C-ENV-VISUAL",
+      "kind": "presentation",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-05",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-21",
+        "UKA-23"
+      ],
+      "source_refs": [],
+      "group_ids": [
+        "R127-UKA-G-BOP-2023",
+        "R127-UKA-G-BOP-2024",
+        "R127-UKA-G-BOP-2025"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[11]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-C-SOURCE-HOLD",
+      "kind": "exception",
+      "requirement_ids": [
+        "UKA-22",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "group_ids": [
+        "R127-UKA-G-BOP-2023",
+        "R127-UKA-G-BOP-2024",
+        "R127-UKA-G-BOP-2025"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[12]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-C-ASSESSMENT",
+      "kind": "exception",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "group_ids": [
+        "R127-UKA-G-BOP-2023",
+        "R127-UKA-G-BOP-2024",
+        "R127-UKA-G-BOP-2025"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[13]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-C-NEXT",
+      "kind": "recommendation",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "group_ids": [
+        "R127-UKA-G-BOP-2023",
+        "R127-UKA-G-BOP-2024",
+        "R127-UKA-G-BOP-2025"
+      ],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[14]"
+      }
+    },
+    {
+      "strand": "UKA",
+      "enterprise": "UK Commercial Aviation",
+      "id": "R127-UKA-C-SCOTLAND-UNIT-HOLD",
+      "kind": "exception",
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-16",
+        "UKA-22",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "group_ids": [],
+      "record": {
+        "artifact": "2027-01-02-run-127-aviation-certification-industry-context.json",
+        "pointer": "$.context_items[15]"
+      }
+    }
+  ],
+  "gate": "candidate only; actual semantic novelty and whole-group acceptance independently required"
+}

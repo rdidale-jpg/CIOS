@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-28",
+  "run_index": 13,
+  "scope": "Research-only handoff to independent P6.1 and P6.2 teams, not an implementation or integration commission.",
+  "authority_main": "00fc830375dddd464a96946c6c344573afe9323d",
+  "prior_exact_p61_reconciliation": "2026-12-27-wave-04-energy-economic-reconciliation.json at current parent, unchanged SHA 198f4116ce59b0dad835c1bcf683caa3633f3228; original nine ONS HTML exact pins not re-fetched. Query-bearing ONS workbook held and unopened.",
+  "economic_mosaic": {
+    "basis": "2024 UK GDP output CVM parts per thousand; separate historical country mosaic current-price GVA and geographic label not silently reconciled; no new values from enterprise accounts.",
+    "D": {
+      "parent": 18.5,
+      "electricity_D35.1": 14.2,
+      "gas_steam_D35.2_3": 4.3
+    },
+    "E": {
+      "parent": 11.6,
+      "water_E36": 3.6,
+      "sewerage_E37": 3.6,
+      "waste_E38": 4.2,
+      "remediation_E39": 0.2
+    },
+    "selected_sum": 30.1,
+    "status": "Derived selection D+E not a published parent, not £ GVA. Existing role context not an official SIC assignment. Main P7.4 artwork changes do not change exact weights. P7.4 current main headline notes retained country total discrepancy (stated 1001 vs sum 1002); separate pinned source review only; no correction or geometry change proposed.",
+    "arithmetic": [
+      "14.2+4.3=18.5",
+      "3.6+3.6+4.2+0.2=11.6",
+      "18.5+11.6=30.1"
+    ]
+  },
+  "scope_partition_candidates": [
+    {
+      "role": "Electricity production / renewables and thermal",
+      "enterprise": "SSE",
+      "official_statistical_context": "D35.1; individual SSE segment may encompass UK/Ireland and JV interests; no legal SIC allocation asserted.",
+      "measurement_boundary": "Installed/contracted MW, generated MWh and net sales/IFRS profits differ. Award capacity/FID future not actual generation. CfD strike has constant-price bases; no revenue derived by capacity×price."
+    },
+    {
+      "role": "Transmission owner and distribution operator",
+      "enterprise": "SSE / SHET / SSEN Distribution",
+      "official_statistical_context": "D35.1 activity context; distinct licence areas and entities.",
+      "measurement_boundary": "100% legal SHET, 75% adjusted economics and distinct regulated allowances, RAV, accounting assets, capex and cash; all non-equivalent. Network owner versus NESO system operator distinct."
+    },
+    {
+      "role": "Gas and electricity retail",
+      "enterprise": "Octopus Energy Group; Octopus Energy Ltd + Operations Ltd (CSS); separate legal supply company",
+      "official_statistical_context": "D35 trading/retail role mapping, gas/electricity separate where evidence; Group includes international and other activities.",
+      "measurement_boundary": "GB consolidated segmental regulatory report is not legal-only or global accounts. Supply revenue includes pass-through/input commodity costs; meters/MPANs/MPRNs vs people/households/accounts; cannot use as GVA or enterprise contribution."
+    },
+    {
+      "role": "Flexible demand response / household devices and energy services",
+      "enterprise": "Octopus / NGED EQUINOX",
+      "official_statistical_context": "Cross-cutting operating role, not one disjoint SIC bucket. D market activity, installation/construction, devices and technology may sit in C/F/J/M.",
+      "measurement_boundary": "Trial cohort kW/kWh and participation vs licensed portfolio or installed device stocks. Multi-supplier cost not Octopus expenditure or sector GVA. Customer value and grid benefit are separate, no multiplication of cohort averages."
+    },
+    {
+      "role": "Technology / platform and smart meter communications",
+      "enterprise": "Kraken / SmartDCC / software partners, linked historical Octopus and role-only",
+      "official_statistical_context": "Potential J software and communications/enabling roles; no automatic D classification.",
+      "measurement_boundary": "Contracted, active, internal/third-party platform accounts, ARR/licensing recognised revenue and former subsidiary perimeter remain distinct. Partner list does not bind a supplier contract or deployment."
+    },
+    {
+      "role": "Equipment manufacturing, marine engineering and funding enablement",
+      "enterprise": "Siemens Energy, Cadeler, Fugro, CIP, LCCC as evidenced counterparties; no pilot profile addition",
+      "official_statistical_context": "C, H/M, K and institutional roles as context only; no official entity classification asserted.",
+      "measurement_boundary": "Supplier relationship, reservation, financing and scheme counterparty not electricity-generation output. LCCC CfD not retail/customer service or realised contract payments. No sum of awards, purchase orders, projected jobs or premium."
+    },
+    {
+      "role": "Water and wastewater, materials recovery and remediation",
+      "enterprise": "Existing adjacent profiles/roles, e.g. United Utilities; research priority",
+      "official_statistical_context": "E36–E39 explicitly required; water RCV ≠ energy RAV.",
+      "measurement_boundary": "No extrapolation from electricity profiles to water/waste; next close role-specific economics and population denominators."
+    }
+  ],
+  "comparison_controls": [
+    "SSE annual external UK destination revenue vs UK energy activity and adjusted group segment economics; separate intersegment gross and eliminations. Reported statutory IFRS and alternative performance measures are not interchangeable.",
+    "Regulatory licensee cost allowance in 2023/24 or other real prices vs actual issuer cash in nominal GBP; no £ or percentage response without compatible comparator. ED3 business plan proposal vs determination vs output measured separately.",
+    "Octopus energy group FY25 and standalone legal retail, regulatory CSS GB supply combined and FY26/ post-Kraken perimeter not interchangeable; historic support/hedge instruments, annual revenue vs end-date customers/fuel accounts, cash and margin basis.",
+    "Octopus CSS discrepant revisions for FY24; hold incompatible volumes and weighted procurement cost cross-period charts pending owner exact revision and restatement bridge. Distinct direct/indirect reclassification not cost growth.",
+    "Berwick Bank wider 4.1/4.15/4.3 GW differing dated project estimates; only precisely awarded 1,380 MW scoped. SSE agreement closing pending and CIP discovery contradiction held. Neither FID nor scheduled commissioned output asserted.",
+    "EQUINOX cohort response and survey metrics scoped by design and period; disclosed budget/spend under different project/NIC envelopes cannot be mixed. Reported 61% Octopus vs 95% all project continuation unknown denominators/scope, no ranked comparisons.",
+    "Do not add legal subsidiaries, supplier and group accounts, regulatory charges, merchant trading and downstream bills across value chain. No enterprise revenue, capex, funding envelope, installed capacity or workforce as UK GDP/GVA.",
+    "OEL FY24 FRS101 restated operating profit £183.6m differs from OEL regulatory CSS FY24 EBIT £186.7m by £3.1m; do not force a reconciliation despite matched dates. FY25 public-linked CSS PDF metadata DRAFT, review final and approval.",
+    "SSE FY26 company-commissioned direct UK GVA estimate only a candidate separate from output GDP weights; indirect/induced spillover not additive."
+  ],
+  "experience_contract": "Same existing Landscape/Inside/Forces. Use disclosed segment/geographic comparisons and actual signed reconciliations; label APM, regulatory and legal bases. Show bounded physical/service flow with confirmed roles, measured actuals, dates and drill-down. Separate observed results from scenario/target/future dates. No unsupported topology, maturity or score. Source-eligible and rendered coverage unchanged in this pilot.",
+  "benchmark": "P7.2 audited rows at current main: Lloyds/easyJet native calibration true; Inside linked topics 10/8, both SSE and Octopus 0 in historical specimen, no proof current production state. Focused topic labels not completeness score. No new benchmark or runtime test commissioned; independent review required before any render.",
+  "remaining_owner_actions": [
+    "Retain exact D/E statistical crosswalk and source hold; resolve country-pin total discrepancy only via existing Financial/Source owners.",
+    "Review source revisions, scopes/terms and canonical identity edges; no automatic Source changes or use of held financial/transport legal material.",
+    "Independent P6.2 review seven domains and 31 family pointers per profile (62 total); exact prior eligible claim linkage, withdrawal and render tests must be separately authorised.",
+    "Continue next high-value energy depth EDF, United Utilities/water and waste enabling gaps, then priority Government/Technology and Banking/Aviation residual."
+  ],
+  "commissioned_direct_contribution_candidate": {
+    "claim_ids": [
+      "D13-SSE-43",
+      "D13-SSE-44"
+    ],
+    "source": "https://www.sse.com/media/13whxzjn/economic-impact-assessment-fy25-26-report.pdf",
+    "scope": "SSE UK direct gross value added estimate as commissioned by SSE and modelled by KPMG, not official ONS allocation or admitted intelligence. FY26 direct £3.47bn; FY25 comparable £3.41bn at 2026 prices, £3.30bn nominal. FY26 indirect £4.51bn and induced £1.69bn excluded from additive enterprise estimates; published total £9.66bn is rounded. Verify direct boundary, JV treatment, labour-cost geography apportionment and economic perimeter with Source owner before using any mapped contribution. No stat weights or UK totals changed."
+  }
+}

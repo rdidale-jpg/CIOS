@@ -1,0 +1,34 @@
+{
+  "run_index": 128,
+  "wave": 7,
+  "slot_local": "2027-01-02T12:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "allocated_sector": "Banking/wider Financial Services",
+  "supplemental_critical_path_sector": "Commercial Aviation",
+  "research_start_main": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+  "main": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+  "publication_main_verified": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+  "exact_expected_parent": "a51a866d9e6b204fdb08377ccea5dcca2159f1cc",
+  "proposed_calibration_only": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only; no Source, canonical/model, served, certification, production, schedule, merge or deploy mutation. Temporary owner split: wave 1 allocated industry, wave 2 easyJet and UK Commercial Aviation critical path until both trusted current certifications; no additional scheduled opportunity or writer.",
+  "current_scope": {
+    "BANK": "UK Banking",
+    "EZJ": "easyJet plc",
+    "UKA": "UK Commercial Aviation"
+  },
+  "strand_matrices": {
+    "BANK": "2027-01-02-run-128-banking-certification-industry-requirements-and-field-gap-matrix.json",
+    "EZJ": "2027-01-02-run-128-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+    "UKA": "2027-01-02-run-128-aviation-certification-industry-requirements-and-field-gap-matrix.json"
+  },
+  "actual_family_critical_path": "2027-01-02-run-128-aviation-certification-critical-path-worklist.json",
+  "independent_stages": {
+    "source_discovery": "candidate originals/held exceptions only",
+    "source_semantic_review": "independent exact current Source and semantic plan required; see literal route map",
+    "canonical_model": "actual startup inventory HOLD; per-target exact readback unavailable",
+    "served": "current scoped publication/evidence/device/access proof unavailable",
+    "independent_assessment": "accepted scope/inventory/per-item disposition unavailable"
+  },
+  "qualification": "No readiness/certification denominator or count inferred; separate subject worklists retained in linked artifacts."
+}

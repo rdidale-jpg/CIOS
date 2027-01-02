@@ -1,0 +1,699 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R98-LBG-MBNA-gap-closure",
+  "group_links": [
+    {
+      "group_id": "R98-LBG-2022-flow",
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2022-balance",
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2022-credit",
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F11",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P03",
+        "R74-LBG-P04"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2022-exposure",
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F21",
+        "R74-LBG-M13",
+        "R74-LBG-P03",
+        "R74-LBG-P04"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2022-dividend",
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2023-flow",
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2023-flow-reval",
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2023-balance",
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2023-credit",
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F11",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P03",
+        "R74-LBG-P04"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2023-credit-reval",
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F11",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P03",
+        "R74-LBG-P04"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2023-exposure",
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F21",
+        "R74-LBG-M13",
+        "R74-LBG-P03",
+        "R74-LBG-P04"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2023-dividend",
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2024-flow",
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2024-flow-reval",
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2024-balance",
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2024-funding-reval",
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M20",
+        "R74-LBG-P02",
+        "R74-LBG-P05"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2024-credit",
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F11",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P03",
+        "R74-LBG-P04"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2024-credit-reval",
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F11",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P03",
+        "R74-LBG-P04"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2024-exposure",
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F21",
+        "R74-LBG-M13",
+        "R74-LBG-P03",
+        "R74-LBG-P04"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2024-dividend",
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2025-flow",
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2025-flow-reval",
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2025-balance",
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2025-funding-reval",
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M20",
+        "R74-LBG-P02",
+        "R74-LBG-P05"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2025-credit",
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F11",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P03",
+        "R74-LBG-P04"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2025-credit-reval",
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F11",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P03",
+        "R74-LBG-P04"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2025-exposure",
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F21",
+        "R74-LBG-M13",
+        "R74-LBG-P03",
+        "R74-LBG-P04"
+      ]
+    },
+    {
+      "group_id": "R98-LBG-2025-dividend",
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-P02",
+        "R74-LBG-P03"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R98-LBG-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F04",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-P01",
+        "R74-LBG-M01",
+        "R74-LBG-M02"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-LBG-S25",
+          "location": "Strategic report printed pp1–2/PDF pp2–3; notes 16, 26, 31 printed pp26,31,38/PDF pp27,32,39"
+        }
+      ],
+      "text": "Original-byte revalidation of R92-LBG-C01, not a new entity. MBNA Limited (02783251) separately reports UK card and unsecured credit operations within Lloyds Banking Group. Bank of Scotland plc is immediate parent; Lloyds Banking Group plc ultimate parent. Loans.co.uk Limited is a wholly owned non-trading UK subsidiary. Consumer-credit product/brand and legal entity remain separate; FlexPay through Black Horse brand is not proof of Black Horse Limited auto-finance activity. Current legal/regulated permissions and Group reporting bridge remain held pending exact canonical identity and regulator review."
+    },
+    {
+      "id": "R98-LBG-C02",
+      "kind": "analysis",
+      "group_ids": [
+        "R98-LBG-2022-flow",
+        "R98-LBG-2023-flow",
+        "R98-LBG-2024-flow",
+        "R98-LBG-2025-flow",
+        "R98-LBG-2023-flow-reval",
+        "R98-LBG-2024-flow-reval",
+        "R98-LBG-2025-flow-reval",
+        "R98-LBG-2022-balance",
+        "R98-LBG-2023-balance",
+        "R98-LBG-2024-balance",
+        "R98-LBG-2025-balance",
+        "R98-LBG-2022-credit",
+        "R98-LBG-2023-credit",
+        "R98-LBG-2024-credit",
+        "R98-LBG-2025-credit",
+        "R98-LBG-2023-credit-reval",
+        "R98-LBG-2024-credit-reval",
+        "R98-LBG-2025-credit-reval",
+        "R98-LBG-2022-dividend",
+        "R98-LBG-2023-dividend",
+        "R98-LBG-2024-dividend",
+        "R98-LBG-2025-dividend"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P03"
+      ],
+      "source_refs": [],
+      "text": "Comparability work: MBNA standalone annual FY22–FY25 (FY24 comparative in FY25 original), latest standalone interim not located. All four annual candidate bridges arithmetically reconcile: net interest + net fees + other income + signed loan impairment + regulatory provision charge + subsidiary investment impairment reversal when reported + other operating expenses = PBT; PBT + signed tax = continuing profit; continuing profit + discontinued loss = reported annual comprehensive income. Gross less allowance equals net loan stock; stages sum to gross. Assets = liabilities plus equity. Year-end equity 2022 £670.044m; equity plus 2023 profit £152.273m less dividends paid £490m = £332.317m, then 2024 profit £196.892m less dividends £93.6m = £435.609m, then 2025 profit £139.574m less dividends £372m = £203.183m. FY22 cash dividends nil despite approved £280m paid in FY23; the FY22 £200m share-capital reduction transferred to retained earnings, not changed total equity. These bridges are derived reconciliation checks, not separate reported facts. Group consolidation and UK economic contribution require elimination of intra-group balances/transactions. Do not extrapolate annual entity history from prior H1 2026 complaints measures; scope differs. FY22 adds a fourth legal-entity year and comparison of same metrics from FY23 disclosed prior-year column."
+    },
+    {
+      "id": "R98-LBG-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R98-LBG-2022-exposure",
+        "R98-LBG-2023-exposure",
+        "R98-LBG-2024-exposure",
+        "R98-LBG-2025-exposure",
+        "R98-LBG-2022-credit",
+        "R98-LBG-2023-credit",
+        "R98-LBG-2024-credit",
+        "R98-LBG-2025-credit"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-P04",
+        "R74-LBG-M03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-LBG-S22",
+          "location": "Note 27.1 Credit concentration and maximum exposure, printed p38/PDF p39"
+        },
+        {
+          "source_id": "R98-LBG-S23",
+          "location": "Note 27.1 Credit concentration and maximum exposure, printed p33/PDF p34"
+        },
+        {
+          "source_id": "R98-LBG-S25",
+          "location": "Note 27.1 Credit concentration and maximum exposure, printed p33/PDF p34"
+        }
+      ],
+      "text": "Legal-entity credit concentration is stated as UK customers. Commitment exposure is undrawn off-balance-sheet exposure; it is neither principal outstanding nor unique customers. Company discloses scorecard and credit-reference-agency-supported approval, individual affordability/sustainability checks and stress testing. These are evidenced process/role mechanisms; no named agency, outsourcing contract, approval rate or measured transformation benefit established. Prior R92-LBG-C03 account counts and R62 complaints distinct denominator; no repeat as closed row."
+    },
+    {
+      "id": "R98-LBG-C04",
+      "kind": "analysis",
+      "group_ids": [
+        "R98-LBG-2024-funding-reval",
+        "R98-LBG-2025-funding-reval",
+        "R98-LBG-2022-balance",
+        "R98-LBG-2023-balance",
+        "R98-LBG-2024-balance",
+        "R98-LBG-2025-balance"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-M20",
+        "R74-LBG-P02",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-LBG-S23",
+          "location": "Note 27.2 Liquidity risk, contractual maturities of financial liabilities, printed p37/PDF p38"
+        },
+        {
+          "source_id": "R98-LBG-S25",
+          "location": "Note 27.2 Liquidity risk, contractual maturities of financial liabilities, printed p36/PDF p37"
+        }
+      ],
+      "text": "Funding maturity new contextual axis. Annual statements report all borrowed funds in intra-group funding; FY22 contractual bucket amounts GBP m ≤1 month 9.910, 3–12 months 3314.239, 1–5 years 2212.952 (FY23 comparative); FY23 312.282, 3–12 months 3304.298, 1–5 years 2261.096; FY24 217.097/3633.753/1692.204; FY25 1071.921/4264.451/811.668. Respect contractual term, not observed run-off or future distress. FY25 larger short-dated amount and smaller 1–5-year amount is a balance-sheet maturity observation, not proof of refinancing pressure. Treasury monitors obligations at Group level; regulatory liquidity and prudential capital scope not MBNA standalone ratios. Names in funding notes counterparty roles only, no external supplier opportunity."
+    },
+    {
+      "id": "R98-LBG-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F02",
+        "R74-LBG-F08",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F20",
+        "R74-LBG-F29",
+        "R74-LBG-F30",
+        "R74-LBG-F31",
+        "R74-LBG-P02",
+        "R74-LBG-P05",
+        "R74-LBG-M02",
+        "R74-LBG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-LBG-S22",
+          "location": "Note 15.2 Securitisation transactions, printed p29/PDF p30; Note 1 accounting policy"
+        },
+        {
+          "source_id": "R98-LBG-S23",
+          "location": "Note 15.2 Securitisation transactions, printed p25/PDF p26; Note 1 accounting policy"
+        },
+        {
+          "source_id": "R98-LBG-S25",
+          "location": "Note 15.2 Securitisation transactions, printed p26/PDF p27; Note 1.15 accounting policy printed p16/PDF p17"
+        }
+      ],
+      "text": "New dated dependency comparison: same named securitisation vehicle Wilmington Cards 2021-1 plc and Class A/D notes reported, with FY22 and FY23 accounts specifying scheduled redemption 18 March 2026 and 18 March 2027 respectively. FY25 original specifies 18 March 2033 and 18 March 2034 respectively. This is a seven-year change in disclosed schedules, not proven contract-renewal completion/effective date. FY22/FY23 historical notes-in-issue value GBP m 4356.146/4359.750; GBP4350m securitised loan pool as reported. FY24/FY25 amounts were provisional R92 context, now exact source revalidation only. Self-retained arrangement means underlying loans remain recognised, not additive economic output. Independently obtain exact SPV disclosure/legal amendment, trustee/security roles, actual counterparties/exposure and effective dates; no signed or restricted redirect accessed."
+    },
+    {
+      "id": "R98-LBG-C06",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M20",
+        "R74-LBG-P02",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-LBG-S25",
+          "location": "Note 26 Related party transactions printed p31/PDF p32, table and accompanying narrative"
+        }
+      ],
+      "text": "R92-LBG-C05 conflict confirmed visually in FY25 original: comparative FY24 amount due from Wilmington Cards 2021-1 plc is £146.226m in the table, £138.441m in narrative; no preference, correction or closed claim; independent original FY24 signed issuer revision/clarification needed. FY25 £135.151m agreement is prior R92 statement, not new axis here. FY24 standalone candidate remains held because signed redirect unavailable under controls. FY25 provides FY24 comparative date with exact same scope but must not be treated as FY24 document. No eligible Source claim inferred."
+    },
+    {
+      "id": "R98-LBG-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F13",
+        "R74-LBG-F14",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-M03",
+        "R74-LBG-M04",
+        "R74-LBG-M20",
+        "R74-LBG-P05",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-LBG-S23",
+          "location": "Note 8 Staff costs printed p22/PDF p23; Note 18 Intangible assets printed pp27–28/PDF pp28–29"
+        },
+        {
+          "source_id": "R98-LBG-S25",
+          "location": "Notes 8,18,26 printed pp22,27–28,31/PDF pp23,28–29,32; Directors report printed p4/PDF p5"
+        }
+      ],
+      "text": "Exact-source revalidation of R92-LBG-C06/C07/C08. FY23 year-end software carrying amount £7.245m; FY25 comparative £15.327m and current £17.976m are capitalised software, not all technology expense or benefit. FY25 related-party management recharge and banking transactions disclose internal dependency on Bank of Scotland plc and Lloyds Bank plc; internal provider role does not prove external vendor or current contract. FY25 reported UK average monthly staff 68 and restated FY24 average 94 versus previously reported 180; expense unchanged. FY23 originally 295. Keep the basis break and contradictory headcount series held, not a chart of reductions. Exact current application estate, hosting/data contracts, owners, supplier renewal and measured productivity remain open. Board/committee structure in annual report does not establish current post-2026 individual directors and roles."
+    },
+    {
+      "id": "R98-LBG-C08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F21",
+        "R74-LBG-F23",
+        "R74-LBG-F24",
+        "R74-LBG-M06",
+        "R74-LBG-M13",
+        "R74-LBG-M14",
+        "R74-LBG-P02",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-LBG-S25",
+          "location": "Note 27.3 Interest rate risk sensitivity, printed p36/PDF p37 (FY25/FY24)"
+        }
+      ],
+      "text": "Reported modeled immediate +100bps rate shock gives annual PBT sensitivity of £22.047m contraction at FY25 vs £16.631m FY24 on the disclosed assumptions. This is a modeled scenario, not observed PBT, rate forecast, quantified PESTLE pressure, or commercial recommendation. Trace conditional repricing assumptions, compare actual balance structure and verify independent analytical model before showing a signed sensitivity under Forces."
+    },
+    {
+      "id": "R98-LBG-C09",
+      "kind": "presentation",
+      "group_ids": [
+        "R98-LBG-2022-flow",
+        "R98-LBG-2023-flow",
+        "R98-LBG-2024-flow",
+        "R98-LBG-2025-flow",
+        "R98-LBG-2023-flow-reval",
+        "R98-LBG-2024-flow-reval",
+        "R98-LBG-2025-flow-reval",
+        "R98-LBG-2022-balance",
+        "R98-LBG-2023-balance",
+        "R98-LBG-2024-balance",
+        "R98-LBG-2025-balance",
+        "R98-LBG-2022-credit",
+        "R98-LBG-2023-credit",
+        "R98-LBG-2024-credit",
+        "R98-LBG-2025-credit",
+        "R98-LBG-2023-credit-reval",
+        "R98-LBG-2024-credit-reval",
+        "R98-LBG-2025-credit-reval",
+        "R98-LBG-2022-exposure",
+        "R98-LBG-2023-exposure",
+        "R98-LBG-2024-exposure",
+        "R98-LBG-2025-exposure",
+        "R98-LBG-2022-dividend",
+        "R98-LBG-2023-dividend",
+        "R98-LBG-2024-dividend",
+        "R98-LBG-2025-dividend",
+        "R98-LBG-2024-funding-reval",
+        "R98-LBG-2025-funding-reval"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [],
+      "text": "Proposed native explanatory sequence, admission/model/served review pending: Landscape nested legal entity/brand tree, annual PBT/NII paired bars, gross/net/ECL bridge with FY24 comparison marked as FY25 document. Inside separate gross loan stage stock and commitments; contractual maturity bars and non-additive self-retained securitisation flow with lender/SPV and elimination edge. Drill-down exposes original revision, locator, period, £m conversion, candidate status and unresolved discrepancy. Do not show a total IT expense chart, headcount trend, proof of supplier opportunities, certification seal or UK GVA. Forces sensitivity only as model after review."
+    },
+    {
+      "id": "R98-LBG-C10",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R98-LBG-2022-balance",
+        "R98-LBG-2023-balance",
+        "R98-LBG-2024-balance",
+        "R98-LBG-2025-balance",
+        "R98-LBG-2022-exposure",
+        "R98-LBG-2023-exposure",
+        "R98-LBG-2024-exposure",
+        "R98-LBG-2025-exposure"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F08",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M05",
+        "R74-LBG-P01",
+        "R74-LBG-P07"
+      ],
+      "source_refs": [],
+      "text": "P6.1 candidate boundary: MBNA is a UK card/consumer-credit operating role within Banking/Financial Services; internal treasury funding and self-retained securitisation roles are not independent final output. Do not map operational roles to the Companies House SIC identically or count MBNA carrying balances, commitments, consolidated parent results or notes as UK GVA. Establish official SIC/exact geographic production-unit intermediate consumption and intra-group eliminations independently; keep query-bearing ONS workbook on HOLD."
+    },
+    {
+      "id": "R98-LBG-C11",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F06",
+        "R74-LBG-F13",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F22",
+        "R74-LBG-F30",
+        "R74-LBG-F31",
+        "R74-LBG-P01",
+        "R74-LBG-P02",
+        "R74-LBG-P05",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [],
+      "text": "Holds carried forward: exact standalone FY24 signed revision, latest applicable standalone interim economics, original SPV amendment/effective event and full legal counterparty role/state census, current director appointment/cessation originals, complete workforce comparator basis, software/apps/hosting supplier contract lifecycle, current regulated permissions/currentness, and Source-owner admission/lifecycle/operation/audience are unresolved. Prior R92 signed redirect not retried; no query-bearing source fetched. No retained eligible observation reused in new closed rows; R92-LBG-C11 PFI snapshot baseline preserved by exact pointer; do not recapture held §5 public deep-link or transfer eligibility."
+    },
+    {
+      "id": "R98-LBG-C12",
+      "kind": "recommendation",
+      "group_ids": [
+        "R98-LBG-2022-flow",
+        "R98-LBG-2023-flow",
+        "R98-LBG-2024-flow",
+        "R98-LBG-2025-flow",
+        "R98-LBG-2023-flow-reval",
+        "R98-LBG-2024-flow-reval",
+        "R98-LBG-2025-flow-reval",
+        "R98-LBG-2022-balance",
+        "R98-LBG-2023-balance",
+        "R98-LBG-2024-balance",
+        "R98-LBG-2025-balance",
+        "R98-LBG-2022-credit",
+        "R98-LBG-2023-credit",
+        "R98-LBG-2024-credit",
+        "R98-LBG-2025-credit",
+        "R98-LBG-2023-credit-reval",
+        "R98-LBG-2024-credit-reval",
+        "R98-LBG-2025-credit-reval",
+        "R98-LBG-2024-funding-reval",
+        "R98-LBG-2025-funding-reval",
+        "R98-LBG-2022-exposure",
+        "R98-LBG-2023-exposure",
+        "R98-LBG-2024-exposure",
+        "R98-LBG-2025-exposure",
+        "R98-LBG-2022-dividend",
+        "R98-LBG-2023-dividend",
+        "R98-LBG-2024-dividend",
+        "R98-LBG-2025-dividend"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [],
+      "text": "Next independent action: validate current legal ID and product role; compare all proposed axes to retained source/claim inventory, especially FY24 comparison reporting identity; validate signed original pages and annual balances, accounting predicates and IFRS signed movements. Source owner to decide original revision operation, rights, purpose, audience, currentness and lifecycle; architect to review nesting and Group consolidation; independent analytical and rendered evidence reviews only afterward. NO-GO for any gate pass, integration, release or seal."
+    }
+  ]
+}

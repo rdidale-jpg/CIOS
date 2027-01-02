@@ -1,0 +1,185 @@
+{
+  "run_index": 120,
+  "wave": 7,
+  "slot_local": "2027-01-02T04:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "research_start_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "publication_main_verified": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "factual_groups": 19,
+  "new_candidate_groups": 19,
+  "revalidation_candidate_groups": 0,
+  "metric_positions": 91,
+  "context_items": 73,
+  "reported_fact_context_items": 46,
+  "held_exception_items": 11,
+  "held_capture_metadata_positions": 10,
+  "context_kinds": {
+    "fact_requiring_other_route": 46,
+    "analysis": 4,
+    "context": 3,
+    "exception": 11,
+    "industry_aggregation": 3,
+    "presentation": 3,
+    "recommendation": 3
+  },
+  "exact_source_revisions": 33,
+  "distinct_source_urls": 33,
+  "cross_capture_revision_stability_holds": 0,
+  "source_aliases": 33,
+  "source_no_exact_url_or_digest_match": 33,
+  "source_prior_url_or_digest_matches": 0,
+  "retained_source_pairs_screened": 1301,
+  "retained_source_pointer_positions_overlapping": {
+    "pairs": 1301,
+    "cross": 33619,
+    "holds": 37215
+  },
+  "retained_historical_artifacts": {
+    "context_files": 15,
+    "context_positions": 307,
+    "observation_files": 53,
+    "observation_positions": 932
+  },
+  "retained_historical_typed_axes": 3210,
+  "eligible_retained_claim_reuse": 0,
+  "existing_partial_profiles_strengthened": 2,
+  "additional_industry_role_enrichments": 1,
+  "new_unique_profiles": 0,
+  "role_only_new_profiles": 0,
+  "requirement_anchors": 140,
+  "assurance_positions": 18,
+  "enterprise_field_domains": 14,
+  "industry_field_domains": 7,
+  "counts_by_mission": {
+    "ARM": {
+      "enterprise": "Arm Holdings",
+      "factual_groups": 0,
+      "new_candidate_groups": 0,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 0,
+      "context_items": 35,
+      "reported_fact_context_items": 25,
+      "exception_items": 4,
+      "exact_sources": 6,
+      "files": [
+        "2027-01-02-run-120-technology-certification-arm-atomic-index-source-manifest.json",
+        "2027-01-02-run-120-technology-certification-arm-context.json",
+        "2027-01-02-run-120-technology-certification-arm-handover.md",
+        "2027-01-02-run-120-technology-certification-arm-lint.json",
+        "2027-01-02-run-120-technology-certification-arm-mission.json",
+        "2027-01-02-run-120-technology-certification-arm-observations.json",
+        "2027-01-02-run-120-technology-certification-arm-requirements-and-field-gap-matrix.json",
+        "2027-01-02-run-120-technology-certification-arm-source-manifest.json",
+        "2027-01-02-run-120-technology-certification-arm-summary.json"
+      ]
+    },
+    "MS": {
+      "enterprise": "Microsoft",
+      "factual_groups": 4,
+      "new_candidate_groups": 4,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 4,
+      "context_items": 17,
+      "reported_fact_context_items": 9,
+      "exception_items": 3,
+      "exact_sources": 13,
+      "files": [
+        "2027-01-02-run-120-technology-certification-microsoft-atomic-index-source-manifest.json",
+        "2027-01-02-run-120-technology-certification-microsoft-context.json",
+        "2027-01-02-run-120-technology-certification-microsoft-handover.md",
+        "2027-01-02-run-120-technology-certification-microsoft-lint.json",
+        "2027-01-02-run-120-technology-certification-microsoft-mission.json",
+        "2027-01-02-run-120-technology-certification-microsoft-observations.json",
+        "2027-01-02-run-120-technology-certification-microsoft-requirements-and-field-gap-matrix.json",
+        "2027-01-02-run-120-technology-certification-microsoft-source-manifest.json",
+        "2027-01-02-run-120-technology-certification-microsoft-summary.json"
+      ]
+    },
+    "UKT": {
+      "enterprise": "UK Technology",
+      "factual_groups": 15,
+      "new_candidate_groups": 15,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 87,
+      "context_items": 21,
+      "reported_fact_context_items": 12,
+      "exception_items": 4,
+      "exact_sources": 14,
+      "files": [
+        "2027-01-02-run-120-technology-certification-industry-atomic-index-source-manifest.json",
+        "2027-01-02-run-120-technology-certification-industry-context.json",
+        "2027-01-02-run-120-technology-certification-industry-handover.md",
+        "2027-01-02-run-120-technology-certification-industry-lint.json",
+        "2027-01-02-run-120-technology-certification-industry-mission.json",
+        "2027-01-02-run-120-technology-certification-industry-observations.json",
+        "2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+        "2027-01-02-run-120-technology-certification-industry-source-manifest.json",
+        "2027-01-02-run-120-technology-certification-industry-summary.json"
+      ]
+    }
+  },
+  "registered_atomic_delivery_activity_R87_through_R120": {
+    "basis": "Actual run-register candidate handoff counts of prospective atomic authoring from R87 inclusive, no extrapolation to older legacy records or unmatched status. Counts are delivery positions, not distinct or accepted claims; revalidation remains separate. R113 supplemental identity-calibration files separately retained, no double count added.",
+    "by_sector": {
+      "Banking/wider Financial Services": {
+        "runs_counted": 5,
+        "new_candidate_groups": 74,
+        "revalidation_candidate_groups": 8,
+        "factual_groups": 82,
+        "metric_positions": 348,
+        "context_items": 221,
+        "context_only_runs": 1
+      },
+      "Commercial Aviation": {
+        "runs_counted": 6,
+        "new_candidate_groups": 84,
+        "revalidation_candidate_groups": 7,
+        "factual_groups": 91,
+        "metric_positions": 357,
+        "context_items": 332,
+        "context_only_runs": 1
+      },
+      "Central Government": {
+        "runs_counted": 6,
+        "new_candidate_groups": 213,
+        "revalidation_candidate_groups": 91,
+        "factual_groups": 304,
+        "metric_positions": 1646,
+        "context_items": 341,
+        "context_only_runs": 0
+      },
+      "Energy & Utilities": {
+        "runs_counted": 6,
+        "new_candidate_groups": 205,
+        "revalidation_candidate_groups": 16,
+        "factual_groups": 221,
+        "metric_positions": 724,
+        "context_items": 329,
+        "context_only_runs": 0
+      },
+      "Technology": {
+        "runs_counted": 6,
+        "new_candidate_groups": 79,
+        "revalidation_candidate_groups": 10,
+        "factual_groups": 89,
+        "metric_positions": 172,
+        "context_items": 380,
+        "context_only_runs": 0
+      },
+      "Telecommunications": {
+        "runs_counted": 5,
+        "new_candidate_groups": 27,
+        "revalidation_candidate_groups": 0,
+        "factual_groups": 27,
+        "metric_positions": 27,
+        "context_items": 304,
+        "context_only_runs": 2
+      }
+    }
+  }
+}

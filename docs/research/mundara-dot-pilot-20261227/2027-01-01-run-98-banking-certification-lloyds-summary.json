@@ -1,0 +1,122 @@
+{
+  "run_index": 98,
+  "mission_id": "R98-LBG-MBNA-gap-closure",
+  "subject": "Lloyds Banking Group",
+  "candidate_binding": "BK-ENT-001 existing reference; nested MBNA Ltd, not new twin",
+  "counts": {
+    "groups": 28,
+    "measure_positions": 127,
+    "new_candidate_groups": 20,
+    "revalidation_candidate_groups": 8,
+    "context_items": 12,
+    "source_pairs": 3,
+    "held_exceptions": 6,
+    "requirement_rows": 58,
+    "verified_eligible_reuse_rows": 0,
+    "new_candidate_measure_positions": 110,
+    "revalidation_candidate_measure_positions": 17
+  },
+  "retained_comparator_screen": {
+    "R98-LBG-S22": {
+      "pairs": [],
+      "cross": [],
+      "holds": []
+    },
+    "R98-LBG-S23": {
+      "pairs": [],
+      "cross": [],
+      "holds": [
+        {
+          "file": "2027-01-01-run-92-banking-certification-source-manifest.json",
+          "blob": "47d908d7b399da6d63ee1639c9818e3c890465ec",
+          "pointer": "$.new_original_locator_discovery_holds[0]",
+          "ref": "2027-01-01-run-92-banking-certification-source-manifest.json#$.new_original_locator_discovery_holds[0]",
+          "source_id": "R92-LBG-S23",
+          "status": "candidate_not_admitted; original revision byte digest HOLD",
+          "pair_ref": null,
+          "lifecycle": "not verified against exact original revision; do not promote"
+        },
+        {
+          "file": "2027-01-01-run-95-energy-certification-retained-inventory.json",
+          "blob": "7df1c4c2141a2d86185314afbf010172119acdb0",
+          "pointer": "$.R89_to_R94_direct_comparator_pointers.hold[133]",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "source_id": "R92-LBG-S23",
+          "status": "candidate_not_admitted; original revision byte digest HOLD",
+          "pair_ref": null,
+          "lifecycle": null
+        },
+        {
+          "file": "2027-01-01-run-96-technology-certification-retained-inventory.json",
+          "blob": "1484968c4eaf01994e62bb795a3f446e071612fa",
+          "pointer": "$.latest_direct_source_screen_positions.holds[257]",
+          "ref": "2027-01-01-run-92-banking-certification-source-manifest.json#$.new_original_locator_discovery_holds[0]",
+          "source_id": "R92-LBG-S23",
+          "status": "candidate_not_admitted; original revision byte digest HOLD",
+          "pair_ref": null,
+          "lifecycle": "not verified against exact original revision; do not promote"
+        }
+      ]
+    },
+    "R98-LBG-S25": {
+      "pairs": [],
+      "cross": [],
+      "holds": [
+        {
+          "file": "2027-01-01-run-92-banking-certification-source-manifest.json",
+          "blob": "47d908d7b399da6d63ee1639c9818e3c890465ec",
+          "pointer": "$.new_original_locator_discovery_holds[2]",
+          "ref": "2027-01-01-run-92-banking-certification-source-manifest.json#$.new_original_locator_discovery_holds[2]",
+          "source_id": "R92-LBG-S25",
+          "status": "candidate_not_admitted; original revision byte digest HOLD",
+          "pair_ref": null,
+          "lifecycle": "not verified against exact original revision; do not promote"
+        },
+        {
+          "file": "2027-01-01-run-95-energy-certification-retained-inventory.json",
+          "blob": "7df1c4c2141a2d86185314afbf010172119acdb0",
+          "pointer": "$.R89_to_R94_direct_comparator_pointers.hold[135]",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "source_id": "R92-LBG-S25",
+          "status": "candidate_not_admitted; original revision byte digest HOLD",
+          "pair_ref": null,
+          "lifecycle": null
+        },
+        {
+          "file": "2027-01-01-run-96-technology-certification-retained-inventory.json",
+          "blob": "1484968c4eaf01994e62bb795a3f446e071612fa",
+          "pointer": "$.latest_direct_source_screen_positions.holds[259]",
+          "ref": "2027-01-01-run-92-banking-certification-source-manifest.json#$.new_original_locator_discovery_holds[2]",
+          "source_id": "R92-LBG-S25",
+          "status": "candidate_not_admitted; original revision byte digest HOLD",
+          "pair_ref": null,
+          "lifecycle": "not verified against exact original revision; do not promote"
+        }
+      ]
+    }
+  },
+  "screen_inventory_counts": {
+    "pairs": 905,
+    "cross": 7217,
+    "holds": 10048
+  },
+  "held_ids": [
+    "R98-LBG-H01",
+    "R98-LBG-H02",
+    "R98-LBG-H03",
+    "R98-LBG-H04",
+    "R98-LBG-H05",
+    "R98-LBG-H06"
+  ],
+  "research_disposition": "Partial profile strengthened, independent review pending; no full or role-only promotion",
+  "baseline_retained": "R92-LBG-C11 PFI baseline pointer; no new eligibility transfer or repeated closed rows",
+  "stages": {
+    "research": "Exact source bytes and candidate axes checked; independent novelty not established; raw originals not published",
+    "original_revision_verification": "3 public original PDFs SHA256 captured and locators inspected; FY24 original and standalone interim held",
+    "source_admission": "independent Source-owner purpose/operation/rights/audience/currentness/lifecycle pending; no admission asserted",
+    "canonical_binding": "independent BK-ENT-001 nested MBNA entity, metric/basis/scope/period/state/novelty review pending",
+    "analytical_model": "independent completeness and model input/reasoning review pending",
+    "served_coverage": "independent native screen and provenance/explanation QA pending",
+    "certification": "independent researcher/architect review required; no gate or seal asserted"
+  }
+}

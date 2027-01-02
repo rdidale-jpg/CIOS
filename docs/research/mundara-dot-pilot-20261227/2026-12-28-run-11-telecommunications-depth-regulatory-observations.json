@@ -1,0 +1,1278 @@
+{
+  "as_of": "2026-12-28",
+  "strand": "Regulator",
+  "group_dispositions": {
+    "new_candidate_not_admitted": 18,
+    "corroboration_or_merged_into_existing_group": 1,
+    "held_only": 1,
+    "retained_revalidation": 2
+  },
+  "observations": [
+    {
+      "id": "R11-REG-001",
+      "enterprise": [
+        "VodafoneThree"
+      ],
+      "field": "identity_remit",
+      "classification": "legal/regulatory state",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "cma_case",
+          "location": "Vodafone buyout of CK Hutchison: 31 July 2026; Clause 2.3"
+        }
+      ],
+      "observation": "CMA confirms CK Hutchison ceased control on 30 July 2026 and its undertaking obligations ceased under clause 2.3. Vodafone’s obligations and the final undertakings themselves are unchanged and remain effective.",
+      "metrics": {
+        "effective_date": "2026-07-30"
+      },
+      "scope": "VodafoneThree Holdings Limited (formerly Vodafone UK Trading Holdings Limited), obligation parties distinguished from operating companies",
+      "limitations": "Ownership fact retained; legal effect newly extracted. This is not proof of compliance or amendment of Source authority.",
+      "presentation": {
+        "target_screen": "Forces / Inside",
+        "graphic": "Timeline of ownership and legal scope with separate continuing/ceased obligations",
+        "candidate_explanatory_wording": "The change in shareholding removed CK Hutchison’s undertaking obligations, not Vodafone’s obligations.",
+        "drilldown": "CMA case update and exact Final Undertakings.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [
+        "TEL6-O004",
+        "TEL6-O005",
+        "TEL6-O015"
+      ],
+      "source_identity_refs": [
+        {
+          "alias": "cma_case",
+          "identity": "DOT11-S-4c46c3f5b0efd76732d7"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted",
+      "corroboration_group_aliases": [
+        "DOT11-VT-04"
+      ]
+    },
+    {
+      "id": "R11-REG-002",
+      "enterprise": [
+        "VodafoneThree"
+      ],
+      "field": "leadership_accountability",
+      "classification": "binding governance mechanism",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "cma_joint",
+          "location": "pp1–2 paras 2–8"
+        },
+        {
+          "source_id": "cma_trustee",
+          "location": "p1; CMA approval 25 April 2025"
+        },
+        {
+          "source_id": "cma_case",
+          "location": "Case closure; Final Undertakings"
+        }
+      ],
+      "observation": "Network commitment is jointly enforceable through CMA undertakings and Ofcom spectrum licence. Ofcom has primary monitoring and normal enforcement lead; quarterly regulator coordination; CMA approved Monitoring Trustee Partners B.V. on 25 April 2025.",
+      "metrics": {
+        "CMA_undertakings_accepted": "2025-03-28",
+        "Ofcom_licence_variation": "2025-04-03",
+        "trustee_approved": "2025-04-25",
+        "regulator_coordination_interval": "quarterly"
+      },
+      "scope": "UK network commitment, legal/regulatory accountability; monitoring trustee as appointed independent assurance provider",
+      "limitations": "Appointment document does not show fee, contract terms or current trustee performance; no regulator compliance decision inferred.",
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Accountability map with statutory and independent-assurance arrows",
+        "candidate_explanatory_wording": "Ofcom is primary network-commitment monitor; CMA retains parallel enforcement powers.",
+        "drilldown": "Exact joint statement paras 3–8 and appointment.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [
+        "TEL6-O015"
+      ],
+      "source_identity_refs": [
+        {
+          "alias": "cma_joint",
+          "identity": "DOT11-S-1a236994ca5a79213dc3"
+        },
+        {
+          "alias": "cma_trustee",
+          "identity": "DOT11-S-16cca2efcb97c8949410"
+        },
+        {
+          "alias": "cma_case",
+          "identity": "DOT11-S-4c46c3f5b0efd76732d7"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted",
+      "corroboration_group_aliases": [
+        "DOT11-VT-26"
+      ]
+    },
+    {
+      "id": "R11-REG-003",
+      "enterprise": [
+        "VodafoneThree"
+      ],
+      "field": "strategy_technology_measured_outcomes",
+      "classification": "binding future target, not measured result",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "cma_final_undertakings",
+          "location": "Annex A pp23–24 §§2.1–2.3; Site Target and Spectrum Configuration Target Tables"
+        }
+      ],
+      "observation": "The enforceable upgraded-site schedule uses urban/rural and high/mid/low spectrum criteria; Year 3 and 5 counts are redacted publicly and Year 8 cumulative total shown only as a 25,000–30,000 range. Public high, mid, low site spectrum deployment configurations are 414.8, 214.8 and 94.8 MHz respectively.",
+      "metrics": {
+        "milestone_years": [
+          3,
+          5,
+          8
+        ],
+        "Y3_and_Y5_public_counts": null,
+        "Y8_public_range_sites": [
+          25000,
+          30000
+        ],
+        "per_site_configuration_MHz": {
+          "high": 414.8,
+          "mid": 214.8,
+          "low": 94.8
+        }
+      },
+      "scope": "UK qualifying upgraded sites under Annex A legal definitions; MHz per site deployed on listed bands for 4G/5G",
+      "limitations": "Not a cumulative spectrum holding or aggregate MHz, not actual achieved site count. Do not draw Y3/Y5 bars or convert Year1 internal milestone % into legal compliance.",
+      "presentation": {
+        "target_screen": "Forces / Inside",
+        "graphic": "Milestone schedule with Y3/Y5 redacted and Y8 bounded target; category legend",
+        "candidate_explanatory_wording": "The binding upgrade programme has defined intermediate and final qualifying-site milestones.",
+        "drilldown": "Annex A site and spectrum definitions; compare trustee assessment when eligible.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [
+        "TEL6-O008",
+        "TEL6-O015"
+      ],
+      "source_identity_refs": [
+        {
+          "alias": "cma_final_undertakings",
+          "identity": "DOT11-S-1e7a4dabee256c11f954"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "R11-REG-004",
+      "enterprise": [
+        "VodafoneThree"
+      ],
+      "field": "strategy_measured_outcomes",
+      "classification": "reporting and assurance mechanism",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "cma_final_undertakings",
+          "location": "Annex A pp26–28 §3.1–3.3 and §3.2"
+        },
+        {
+          "source_id": "cma_apr",
+          "location": "Year 1 progress report; prior TEL6-O008–009"
+        },
+        {
+          "source_id": "cma_case",
+          "location": "29 September 2026 published Year 1 report"
+        }
+      ],
+      "observation": "Operator must provide annual underlying network and coverage measurements within 20 working days of each anniversary; trustee assesses integrity of the measurement system and progress/compliance within one month of receipt. Nonconfidential operator publication follows trustee report, but the operator report alone does not prove a trustee finding. Required measures distinguish coverage by population/geography, 4G/5G, nations, speed and initial eMOCN.",
+      "metrics": {
+        "operator_report_deadline_working_days": 20,
+        "trustee_report_deadline_months_after_receipt": 1,
+        "retained_Y1_internal_target_pct": 103.26
+      },
+      "scope": "Annex A annual report cycle, initial MOCN measures first 3 reports, UK and home nations",
+      "limitations": "Y1 internal target revalidation exact digest only (separate prior claim, not counted again); public numbers/denominator redacted so cannot independently recalculate internal % or legal target status. Trustee assessment not captured.",
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Evidence chain from site records to operator report to trustee assessment, no green completion indicator",
+        "candidate_explanatory_wording": "Published company progress and independent legal assurance are different evidence objects.",
+        "drilldown": "Trustee’s Network Commitment Report; redacted public schedule; retained Y1 report.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [
+        "TEL6-O008",
+        "TEL6-O009",
+        "TEL6-O015"
+      ],
+      "source_identity_refs": [
+        {
+          "alias": "cma_final_undertakings",
+          "identity": "DOT11-S-1e7a4dabee256c11f954"
+        },
+        {
+          "alias": "cma_apr",
+          "identity": "DOT11-S-c7471b69d8d91eb468be"
+        },
+        {
+          "alias": "cma_case",
+          "identity": "DOT11-S-4c46c3f5b0efd76732d7"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "R11-REG-005",
+      "enterprise": [
+        "VodafoneThree"
+      ],
+      "field": "functions_customer_service_flows",
+      "classification": "binding retail remedy schedule",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "cma_final_undertakings",
+          "location": "Annex B pp43–44 §1 and Tables B.1/B.2"
+        }
+      ],
+      "observation": "Specific protected tariffs are required through Year 3 commitment milestone. The schedule defines six standard plans across Three, SMARTY, Vodafone and VOXI, with two social tariffs under eligibility criteria.",
+      "metrics": {
+        "basis": "GBP headline monthly schedule, data GB, commitment months; old legal baseline not observed current prices",
+        "standard": [
+          {
+            "brand": "Three",
+            "monthly_GBP": 14,
+            "intro_GBP": 7,
+            "intro_months_new": 6,
+            "data_GB": 25,
+            "months": 24
+          },
+          {
+            "brand": "Three",
+            "monthly_GBP": 16,
+            "intro_GBP": 8,
+            "intro_months_new": 6,
+            "data_GB": 120,
+            "months": 24
+          },
+          {
+            "brand": "SMARTY",
+            "monthly_GBP": 6,
+            "data_GB": 5,
+            "months": 1
+          },
+          {
+            "brand": "Vodafone",
+            "monthly_GBP": 21,
+            "data_GB": 50,
+            "months": 24
+          },
+          {
+            "brand": "Vodafone",
+            "monthly_GBP": 25,
+            "data_GB": 150,
+            "months": 24
+          },
+          {
+            "brand": "VOXI",
+            "monthly_GBP": 10,
+            "data_GB": 20,
+            "months": 1
+          }
+        ],
+        "social": [
+          {
+            "brand": "VOXI",
+            "monthly_GBP": 10,
+            "data_GB": 20,
+            "first_6_months_data": "unlimited",
+            "term": "rolling 30 days"
+          },
+          {
+            "brand": "SMARTY",
+            "monthly_GBP": 12,
+            "data": "unlimited",
+            "term": "rolling monthly"
+          }
+        ]
+      },
+      "scope": "Specified UK consumer retail tariffs, explicitly narrower than entire tariff portfolio",
+      "limitations": "Permitted compliant predefined mid-contract rises for PAYM SIMO, temporary promotions and brand reassignment. This is not current price research, available customer count, contract revenue or evidence each protected offer remains available.",
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Plain tariff matrix labelled legal schedule with comparable tariff type, term and eligibility; no live offer price display",
+        "candidate_explanatory_wording": "Merger remedy protects specified tariff structures, not all retail prices.",
+        "drilldown": "Annex B tables and §§1.4–1.7; trustee retail report required for outcome.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [
+        "TEL6-O015"
+      ],
+      "source_identity_refs": [
+        {
+          "alias": "cma_final_undertakings",
+          "identity": "DOT11-S-1e7a4dabee256c11f954"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "R11-REG-006",
+      "enterprise": [
+        "VodafoneThree"
+      ],
+      "field": "customer_flows_accountability",
+      "classification": "binding customer-protection assurance",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "cma_final_undertakings",
+          "location": "Annex B pp44–47 §§2–4"
+        }
+      ],
+      "observation": "Regulator requires protected plan availability and an offer to already directly contracted comparison websites under applicable terms; this does not prove the websites publish the offer or establish new contracts. Ofcom-approved alternative dispute resolution mechanism remains specified.",
+      "metrics": {
+        "ADR_setup_deadline_months": 2,
+        "ADR_report_frequency": "quarterly",
+        "trustee_retail_report_interval_months": 4,
+        "first_trustee_report_after_completion_months": 6
+      },
+      "scope": "UK remedy-protected plans only; intermediary commercial arrangements not named",
+      "limitations": "No evidence those reports have been issued or of their findings, named partners, dispute counts, or actual tariff availability.",
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Retail remedy workflow from customer-facing display to ADR to trustee reporting",
+        "candidate_explanatory_wording": "Retail protections have visibility, dispute-handling and monitoring requirements.",
+        "drilldown": "Annex B §§2–4; seek public independent outcome and available tariff evidence.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [
+        "TEL6-O015"
+      ],
+      "source_identity_refs": [
+        {
+          "alias": "cma_final_undertakings",
+          "identity": "DOT11-S-1e7a4dabee256c11f954"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "R11-REG-007",
+      "enterprise": [
+        "VodafoneThree"
+      ],
+      "field": "supplier_customer_contract_role",
+      "classification": "binding wholesale access remedy",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "cma_final_undertakings",
+          "location": "Annex C pp48–51 §§1–2.5, Appendix C.1 §9"
+        }
+      ],
+      "observation": "Eligible MVNOs seeking protected wholesale reference offer access must request before Year 3 milestone. Draft agreement within two weeks; disagreement triggers route after five months. Signed agreement by Year 3 milestone plus one year, onboarding/service launch by plus two years subject to exclusions. Equivalent QoS applies to MVNOs using this protected offer.",
+      "metrics": {
+        "draft_deadline_weeks": 2,
+        "dispute_after_draft_months": 5,
+        "request_before_milestone_year": 3,
+        "execute_plus_years": 1,
+        "launch_plus_years": 2
+      },
+      "scope": "Eligible UK MVNO request route using specific WRO; other contracts remain ordinary commercial negotiation",
+      "limitations": "Eligible is legal remedy term, NOT CIOS Source eligibility; no identified request, agreement, active customer, buyer intention, achieved migration or measured QoS.",
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Eligibility-to-execution flow with deadlines and conditions; no pipeline/funnel numbers",
+        "candidate_explanatory_wording": "The WRO creates a time-limited access route with specified negotiation and service conditions.",
+        "drilldown": "Annex C §2 and Appendix C.1; independent trustee and customer disclosures for actual uptake.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [
+        "TEL6-O015"
+      ],
+      "source_identity_refs": [
+        {
+          "alias": "cma_final_undertakings",
+          "identity": "DOT11-S-1e7a4dabee256c11f954"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted",
+      "corroboration_group_aliases": [
+        "DOT11-VT-26"
+      ]
+    },
+    {
+      "id": "R11-REG-008",
+      "enterprise": [
+        "VodafoneThree"
+      ],
+      "field": "technology_dependencies_and_contracts",
+      "classification": "binding exception/operational limit",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "cma_final_undertakings",
+          "location": "Annex C pp50–51 §§2.6–2.10; pp66–67 Appendices C.3/C.4"
+        }
+      ],
+      "observation": "The WRO can be refused under defined capacity and other exceptions. Public redacted threshold is 15–20% of total network capacity for forecast aggregate MVNO data traffic; simultaneous required onboarding limit six Tier 1 light MVNOs and three Tier 2/3 total. Public tables show two existing VUK and four existing 3UK live-contract rows, with identities, expiry and rollover terms fully redacted.",
+      "metrics": {
+        "aggregate_forecast_12_month_capacity_exception_pct_public_range": [
+          15,
+          20
+        ],
+        "Tier1_light_simultaneous_onboarding_required_max": 6,
+        "Tier2_or_3_simultaneous_total_required_max": 3,
+        "redacted_live_contract_rows": {
+          "VUK": 2,
+          "3UK": 4
+        }
+      },
+      "scope": "UK wholesale remedy terms; historical pre-existing live contract lists at undertaking, not current active buyers",
+      "limitations": "Legal exception and required limit not actual headroom or active customers; six historical redacted rows not count of current unique MVNOs. No guesses at counterparties or terms.",
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Conditional onboarding workflow; no customer-name or utilisation graphic",
+        "candidate_explanatory_wording": "Wholesale reference offer has defined capacity, integration and onboarding conditions; named existing contracts remain redacted.",
+        "drilldown": "Appendix C schedule and public redactions; seek customer evidence separately.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [
+        "TEL6-O015"
+      ],
+      "source_identity_refs": [
+        {
+          "alias": "cma_final_undertakings",
+          "identity": "DOT11-S-1e7a4dabee256c11f954"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted",
+      "corroboration_group_aliases": [
+        "DOT11-VT-26"
+      ]
+    },
+    {
+      "id": "R11-REG-009",
+      "enterprise": [
+        "VodafoneThree"
+      ],
+      "field": "strategy_forces_mechanisms",
+      "classification": "open regulatory investigation; no wrongdoing finding",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "ofcom_three_investigation",
+          "location": "opening text, 15 Dec 2025, status Open, relevant provisions"
+        }
+      ],
+      "observation": "Ofcom opened an own-initiative investigation following a UK-wide Three voice-service outage on 25 June 2025 affecting ability to contact emergency services. It is testing statutory security-risk and mitigation measures against sections 105A/105C and the 2022 Security Measures Regulations. Publisher page shows Open as of retrieval.",
+      "metrics": {
+        "incident_date": "2025-06-25",
+        "case_opened": "2025-12-15",
+        "case_id": "CW/01331/12/25",
+        "status": "Open as retrieved"
+      },
+      "scope": "Three UK operating entity within merged group; Ofcom page spells Hutchinson, canonical CMA/issuer identity uses Hutchison",
+      "limitations": "No finding of breach, cause, outage duration, affected-user count, penalty or resolution; not an allegation against entire group. Identity spelling preserved separate.",
+      "presentation": {
+        "target_screen": "Forces / Inside",
+        "graphic": "Dated incident-to-case timeline with unresolved case status; no breach/traffic-light scoring",
+        "candidate_explanatory_wording": "A historical Three outage is under separate regulatory investigation; its result remains unknown.",
+        "drilldown": "Official live case and eventual decision; no inference from ownership change.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [],
+      "source_identity_refs": [
+        {
+          "alias": "ofcom_three_investigation",
+          "identity": "DOT11-S-7f5b25022a3944d22e31"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "R11-REG-010",
+      "enterprise": [
+        "VodafoneThree"
+      ],
+      "field": "measured_customer_service_outcomes",
+      "classification": "regulator published rounded service measurement",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "ofcom_q2_bb_img",
+          "location": "Original Q2 2026 Ofcom service chart; provider rows and industry-average box"
+        },
+        {
+          "source_id": "ofcom_complaints_report",
+          "location": "Fixed broadband, league table 1/2; comparability"
+        },
+        {
+          "source_id": "ofcom_complaints_landing",
+          "location": "Main findings (Q2 2026, published 26 Oct 2026)"
+        }
+      ],
+      "observation": "Ofcom published fixed broadband complaints per 100,000 subscriber rates for individual provider(s) and the industry comparison. Vodafone complaints decreased from Q1; grouped as comparable with EE, TalkTalk and BT.",
+      "metrics": {
+        "period": "2026-Q2 (Apr–Jun)",
+        "unit": "complaints to Ofcom per 100,000 subscribers, rounded publisher chart",
+        "provider_display_values": {
+          "Vodafone": 7
+        },
+        "industry_average_display_value": 6
+      },
+      "scope": "UK residential retail fixed broadband only, provider-specific; not VodafoneThree legal group",
+      "limitations": "Coarse rounded published chart checked directly; actual differences <1 deemed comparable by Ofcom. No claims about all complaints, satisfaction, causal merger impact or additive service/provider rates; underlying query-bearing CSV not used.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Zero-baseline categorical bar with published rounded rates and same-service industry marker; note comparable group; never sum brands",
+        "candidate_explanatory_wording": "Fixed Broadband complaint figures are Ofcom escalations normalised by individual service subscribers.",
+        "drilldown": "Ofcom source chart and method/comparability notes; request exact data revision before longer time-series.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [],
+      "source_identity_refs": [
+        {
+          "alias": "ofcom_q2_bb_img",
+          "identity": "DOT11-S-159179aaeadc513e6149"
+        },
+        {
+          "alias": "ofcom_complaints_report",
+          "identity": "DOT11-S-663448d79a0bed8d7f9a"
+        },
+        {
+          "alias": "ofcom_complaints_landing",
+          "identity": "DOT11-S-244050199da7ef6cfac1"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted",
+      "corroboration_group_aliases": [
+        "DOT11-VT-29"
+      ]
+    },
+    {
+      "id": "R11-REG-011",
+      "enterprise": [
+        "VodafoneThree"
+      ],
+      "field": "measured_customer_service_outcomes",
+      "classification": "regulator published rounded service measurement",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "ofcom_q2_mobile_img",
+          "location": "Original Q2 2026 Ofcom service chart; provider rows and industry-average box"
+        },
+        {
+          "source_id": "ofcom_complaints_report",
+          "location": "Pay-monthly mobile, league table 1/2; comparability"
+        },
+        {
+          "source_id": "ofcom_complaints_landing",
+          "location": "Main findings (Q2 2026, published 26 Oct 2026)"
+        }
+      ],
+      "observation": "Ofcom published pay-monthly mobile complaints per 100,000 subscriber rates for individual provider(s) and the industry comparison. Vodafone and Three lie in a comparable group using unrounded differences, despite distinct rounded labels.",
+      "metrics": {
+        "period": "2026-Q2 (Apr–Jun)",
+        "unit": "complaints to Ofcom per 100,000 subscribers, rounded publisher chart",
+        "provider_display_values": {
+          "Vodafone": 1,
+          "Three": 2
+        },
+        "industry_average_display_value": 2
+      },
+      "scope": "UK residential retail pay-monthly mobile only, provider-specific; not VodafoneThree legal group",
+      "limitations": "Coarse rounded published chart checked directly; actual differences <1 deemed comparable by Ofcom. No claims about all complaints, satisfaction, causal merger impact or additive service/provider rates; underlying query-bearing CSV not used.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Zero-baseline categorical bar with published rounded rates and same-service industry marker; note comparable group; never sum brands",
+        "candidate_explanatory_wording": "Pay-Monthly Mobile complaint figures are Ofcom escalations normalised by individual service subscribers.",
+        "drilldown": "Ofcom source chart and method/comparability notes; request exact data revision before longer time-series.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [],
+      "source_identity_refs": [
+        {
+          "alias": "ofcom_q2_mobile_img",
+          "identity": "DOT11-S-058f65cff3cc207d4ca8"
+        },
+        {
+          "alias": "ofcom_complaints_report",
+          "identity": "DOT11-S-663448d79a0bed8d7f9a"
+        },
+        {
+          "alias": "ofcom_complaints_landing",
+          "identity": "DOT11-S-244050199da7ef6cfac1"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted",
+      "corroboration_group_aliases": [
+        "DOT11-VT-29"
+      ]
+    },
+    {
+      "id": "R11-REG-012",
+      "enterprise": [
+        "VodafoneThree"
+      ],
+      "field": "measured_customer_service_outcomes",
+      "classification": "regulator published rounded service measurement",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "ofcom_q2_landline_img",
+          "location": "Original Q2 2026 Ofcom service chart; provider rows and industry-average box"
+        },
+        {
+          "source_id": "ofcom_complaints_report",
+          "location": "Landline, league table 1/2; comparability"
+        },
+        {
+          "source_id": "ofcom_complaints_landing",
+          "location": "Main findings (Q2 2026, published 26 Oct 2026)"
+        }
+      ],
+      "observation": "Ofcom published landline complaints per 100,000 subscriber rates for individual provider(s) and the industry comparison. Vodafone grouped as comparable with Utility Warehouse, Sky and Virgin Media, among fewest complaints.",
+      "metrics": {
+        "period": "2026-Q2 (Apr–Jun)",
+        "unit": "complaints to Ofcom per 100,000 subscribers, rounded publisher chart",
+        "provider_display_values": {
+          "Vodafone": 2
+        },
+        "industry_average_display_value": 3
+      },
+      "scope": "UK residential retail landline only, provider-specific; not VodafoneThree legal group",
+      "limitations": "Coarse rounded published chart checked directly; actual differences <1 deemed comparable by Ofcom. No claims about all complaints, satisfaction, causal merger impact or additive service/provider rates; underlying query-bearing CSV not used.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Zero-baseline categorical bar with published rounded rates and same-service industry marker; note comparable group; never sum brands",
+        "candidate_explanatory_wording": "Landline complaint figures are Ofcom escalations normalised by individual service subscribers.",
+        "drilldown": "Ofcom source chart and method/comparability notes; request exact data revision before longer time-series.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [],
+      "source_identity_refs": [
+        {
+          "alias": "ofcom_q2_landline_img",
+          "identity": "DOT11-S-3a25ef4f483245869bd0"
+        },
+        {
+          "alias": "ofcom_complaints_report",
+          "identity": "DOT11-S-663448d79a0bed8d7f9a"
+        },
+        {
+          "alias": "ofcom_complaints_landing",
+          "identity": "DOT11-S-244050199da7ef6cfac1"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted",
+      "corroboration_group_aliases": [
+        "DOT11-VT-29"
+      ]
+    },
+    {
+      "id": "R11-REG-013",
+      "enterprise": [
+        "VodafoneThree"
+      ],
+      "field": "measured_outcomes_reporting",
+      "classification": "methodology and revision status",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "ofcom_complaints_report",
+          "location": "19 Nov 2026 update; first paragraphs; methodology"
+        },
+        {
+          "source_id": "ofcom_quality_landing",
+          "location": "18 Sep 2026 reissue note"
+        }
+      ],
+      "observation": "Ofcom switched telecom complaints publication from quarterly to half-yearly and will stop pay-TV reporting. First H2 2026 report expected Q1 2027. Separate service quality report revised 18 Sep 2026 corrects EE 2024 broadband/landline fault data and associated industry averages; underlying period remains 2024.",
+      "metrics": {
+        "complaints_new_frequency_months": 6,
+        "first_H2_2026_report_expected": "2027-Q1",
+        "quality_reissue_date": "2026-09-18",
+        "quality_measurement_year": 2024,
+        "corrected_affected_pages": [
+          5,
+          28,
+          31,
+          32
+        ]
+      },
+      "scope": "Provider complaint publication process and separate historical service-quality revision",
+      "limitations": "Q3 2026 must not be marked missing as a separate normal report; do not compare half-year counts directly with quarter or depict 2024 as post-merger outcomes. Exact numerical quality rows not used.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "No chart; methodology/revision and expected-next-data disclosure",
+        "candidate_explanatory_wording": "The next reporting period and corrections matter for meaningful service comparisons.",
+        "drilldown": "Current landing pages; source-owner decision on exact PDF/CSV revisions.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [],
+      "source_identity_refs": [
+        {
+          "alias": "ofcom_complaints_report",
+          "identity": "DOT11-S-663448d79a0bed8d7f9a"
+        },
+        {
+          "alias": "ofcom_quality_landing",
+          "identity": "DOT11-S-db4f56a8b30f8eee2517"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "R11-REG-014",
+      "enterprise": [
+        "CityFibre",
+        "VodafoneThree"
+      ],
+      "field": "supplier_customer_contract_role",
+      "classification": "independent named wholesale customer relationship corroboration",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "cma_nex_final",
+          "location": "pp32–33 paras 4.11–4.16 incl. footnote 84"
+        }
+      ],
+      "observation": "CMA identifies CityFibre as a materially smaller wholesaler than Openreach but second nationally, with existing wholesale service contracts with Sky and VodafoneThree. VodafoneThree is a retail ISP customer of the fixed broadband network, not its mobile-network capacity customer.",
+      "metrics": {
+        "named_Isp_counterparties": [
+          "Sky",
+          "VodafoneThree"
+        ],
+        "role": "fixed broadband wholesale access"
+      },
+      "scope": "CityFibre fixed network / individual ISP relationships, not their entire enterprise revenue or group-wide procurement contracts",
+      "limitations": "Sky relationship already retained; VodafoneThree wholesale customer link and independent CMA corroboration of contract state newly extracted. No contract duration, locations, service volumes, customer concentration or commercial terms published in this cited section. Count the CityFibre–VodafoneThree relationship once with inverse links.",
+      "presentation": {
+        "target_screen": "Landscape / Inside",
+        "graphic": "Directional fixed-access supplier/customer link with separate Openreach market reference, no edge width",
+        "candidate_explanatory_wording": "CMA identifies CityFibre as a wholesale fixed-network supplier to Sky and VodafoneThree.",
+        "drilldown": "Report §4.11 and §4.15, contract terms unknown; link to retained Sky launch and W06 evidence.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [
+        "TEL6-O024",
+        "TEL6-O029",
+        "TEL6-O055",
+        "TEL6-O074"
+      ],
+      "source_identity_refs": [
+        {
+          "alias": "cma_nex_final",
+          "identity": "DOT11-S-6c1d1c495b7a834e1f64"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "counted_under": [
+        "DOT11-CF-21"
+      ],
+      "distinct_additional_locator_note": "CMA independent fixed wholesale contract corroboration plus Sky retained relationship; one shared relationship group under DOT11-CF-21, distinct mobile site transmission and residential fixed-access edges.",
+      "group_disposition": "corroboration_or_merged_into_existing_group"
+    },
+    {
+      "id": "R11-REG-015",
+      "enterprise": [
+        "CityFibre"
+      ],
+      "field": "technology_and_operating_model",
+      "classification": "source-attributed infrastructure dependency",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "cma_nex_final",
+          "location": "pp27–29 §§4.2–4.4 and Fig4.1 notes; regulatory appendix reference"
+        }
+      ],
+      "observation": "CMA report reproduces parties’ stylised supply-chain diagram indicating CityFibre combines its own physical build with regulated Openreach physical infrastructure access (ducts/poles). Underlying technology is full-fibre; XGS-PON has technical symmetric capability up to 10Gbps.",
+      "metrics": {
+        "XGS_PON_capability_Gbps_up_to_symmetric": 10,
+        "dependency_role": "Openreach regulated PIA, plus self-build"
+      },
+      "scope": "Network build and local access layer; infrastructure dependency rather than ISP wholesale service or retail use",
+      "limitations": "Parties’ diagram is not direct contract proof or dependency share. 10Gbps is capability and already retained; not measured speed or user service guarantee. No subscriber data or UK GVA.",
+      "presentation": {
+        "target_screen": "Landscape / Inside",
+        "graphic": "Layered supply chain, separate physical infrastructure / network / ISP / consumer; only evidenced arrows",
+        "candidate_explanatory_wording": "Network construction can combine own assets and regulated access, then wholesale network services to ISPs.",
+        "drilldown": "CMA Fig4.1 notes and definitions; verify licence/access contracts and actual mix.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [
+        "TEL6-O024",
+        "TEL6-O029",
+        "TEL6-O030"
+      ],
+      "source_identity_refs": [
+        {
+          "alias": "cma_nex_final",
+          "identity": "DOT11-S-6c1d1c495b7a834e1f64"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "R11-REG-016",
+      "enterprise": [
+        "CityFibre"
+      ],
+      "field": "multi_period_economics_functions",
+      "classification": "regulator market mechanism observation",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "cma_nex_final",
+          "location": "pp33–34 paras 4.13–4.19, footnote 94 and Fig4.2"
+        }
+      ],
+      "observation": "CMA identifies network scale and wholesale prices as highest-ranked factors in its phase 2 third-party questionnaire; scale/integration cost, service levels and technology reliability affect wholesale network choice. Public mechanism includes upfront connection, integration and recurrent rental fees, migration and volume incentives; Openreach Equinox 2 acts as benchmark.",
+      "metrics": {
+        "survey_average_ranks": {
+          "network_scale_customers": 2.3,
+          "network_scale_suppliers": 1.8,
+          "price_customers": 2.5,
+          "price_suppliers": 1.8
+        },
+        "rank_basis": "CMA phase 2 third-party questionnaire eight initial factors; smaller rank more important; sample size not asserted"
+      },
+      "scope": "CMA fixed wholesale market analysis, not CityFibre or VodafoneThree actual contract pricing, volumes or individual participant survey ratings",
+      "limitations": "Questionnaire not representative market-wide score; no CityFibre price/volume/contract terms; economics mechanism, not accounting metric or buyer intent.",
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Qualitative fee-flow and decision mechanism; no enterprise scores or ranked benchmark bar",
+        "candidate_explanatory_wording": "Wholesale deals depend on the interaction of scale, integration, recurring rental and service performance.",
+        "drilldown": "CMA paras 4.13–4.19, footnotes 91–98; request actual contractual or segmented accounts where eligible.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [],
+      "source_identity_refs": [
+        {
+          "alias": "cma_nex_final",
+          "identity": "DOT11-S-6c1d1c495b7a834e1f64"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "R11-REG-017",
+      "enterprise": [
+        "CityFibre"
+      ],
+      "field": "identity_perimeter_and_measured_outcomes",
+      "classification": "CMA original regulator analytical snapshot",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "cma_nex_final",
+          "location": "p32 Table 4.1 and note; Appendix C for date changes"
+        }
+      ],
+      "observation": "CMA’s Jan 2026 dataset-based footprint comparison shows CityFibre at 4.6m covered premises and 14.2% of 32.2m UK premises; Openreach total 32.2m/99.9%, its FTTP 20.4m/63.4%, VMO2/nexfibre 18.1m/56.2% and Substantial 3.0m/9.4%.",
+      "metrics": {
+        "basis": "CMA analysis of Ofcom Connected Nations January 2026 dataset and VMO2 date redacted; published rounded millions and percent coverage",
+        "UK_premises_m": 32.2,
+        "footprints": {
+          "CityFibre": [
+            4.6,
+            14.2
+          ],
+          "Openreach_total": [
+            32.2,
+            99.9
+          ],
+          "Openreach_FTTP": [
+            20.4,
+            63.4
+          ],
+          "VMO2_nexfibre_total": [
+            18.1,
+            56.2
+          ],
+          "Substantial": [
+            3.0,
+            9.4
+          ]
+        }
+      },
+      "scope": "UK network coverage snapshot (CMA report dated Dec; underlying data Jan or date redacted), includes overlapping networks and VMO2 legacy/HFC",
+      "limitations": "Do not add footprints; percentages calculated unrounded by CMA (not from displayed rounded values); no customer connections, revenue, GVA/SIC partitions or comparison with CityFibre later RFS counts. CMA report exact revision differs from held Connected Nations sources; underlying dataset not fetched or admitted, require dependency review.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Optional same-basis separate network columns with overlap warning; Openreach FTTP nested within total; no pie/partition",
+        "candidate_explanatory_wording": "The regulator comparison is an earlier footprint snapshot, not current market shares or paying connections.",
+        "drilldown": "CMA table incl. methodology and redactions; reconcile source-owner approved underlying dataset before admission.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [
+        "TEL6-O018",
+        "TEL6-O025",
+        "TEL6-O055"
+      ],
+      "source_identity_refs": [
+        {
+          "alias": "cma_nex_final",
+          "identity": "DOT11-S-6c1d1c495b7a834e1f64"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted",
+      "dependency_note": "Primary CMA analysis is accessible directly; held underlying Connected Nations dataset was neither fetched under an exception nor admitted; no dependent display until review."
+    },
+    {
+      "id": "R11-REG-018",
+      "enterprise": [
+        "CityFibre"
+      ],
+      "field": "strategy_forces_mechanisms",
+      "classification": "regulator counterfactual judgement; not event",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "cma_nex_final",
+          "location": "pp6–11 Summary §§23–28, 35–40; p16 §1.4 (3 of 4 members), p54 §5.64 investment uncertainty"
+        }
+      ],
+      "observation": "CMA’s most likely counterfactual was CityFibre acquiring Substantial and selling the retail business to a third party, after a 2025 sale process with bids. The regulator notes uncertainty; three of four group members supported SLC conclusion, fourth reached different most-likely counterfactual. The actual prohibition is retained, not an acquisition or proof of financing.",
+      "metrics": {
+        "inquiry_group_support_count": 3,
+        "inquiry_group_member_count": 4,
+        "sale_process_year": 2025
+      },
+      "scope": "Specific hypothetical competition alternative absent prohibited nexfibre/Substantial transaction, regulator assessment 14 Dec 2026",
+      "limitations": "No realised acquisition, expected buyer, financing completion or commercial opportunity. Third-party challenges cited include debt/lender and execution risks; no speculation. Distinguish historical regulatory judgement from CityFibre’s actual financial position.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Separate actual prohibition and counterfactual branches; no forecast acquisition arrow or probability score",
+        "candidate_explanatory_wording": "The competition decision rested on a contested regulator counterfactual, not an accomplished CityFibre transaction.",
+        "drilldown": "CMA §1.4 dissent and §§23–28; monitor only independently disclosed actual transaction events.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [
+        "TEL6-O055",
+        "TEL6-O074"
+      ],
+      "source_identity_refs": [
+        {
+          "alias": "cma_nex_final",
+          "identity": "DOT11-S-6c1d1c495b7a834e1f64"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "R11-REG-019",
+      "enterprise": [
+        "CityFibre"
+      ],
+      "field": "strategy_measured_outcomes",
+      "classification": "CMA hypothetical scenario arithmetic",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "cma_nex_final",
+          "location": "pp10–11 Summary §§36–40"
+        }
+      ],
+      "observation": "Assuming all VMO2 HFC upgrades to FTTP, CMA models approximately 14% footprint overlap by Substantial and 18% by CityFibre, minimal overlap between them; footprint with three wholesale competitors falls from about 32% in counterfactual to 18% in prohibited transaction scenario. On current-FTTP-only basis CMA cites separate 13% and 19% overlap.",
+      "metrics": {
+        "basis": "CMA hypothetical scenario using full HFC→FTTP assumption; share of VMO2/nexfibre footprint",
+        "overlap_Substantial_pct": 14,
+        "overlap_CityFibre_pct": 18,
+        "three_way_counterfactual_pct": 32,
+        "three_way_transaction_pct": 18,
+        "derived_change_pp": -14,
+        "alternative_current_FTTP_overlap_pct": [
+          13,
+          19
+        ]
+      },
+      "scope": "CMA relevant market within combined FTTP networks; alternative transaction assessment, not actual realised network configuration",
+      "limitations": "All estimates approximate and conditional, not market share or coverage of whole UK. The deal was prohibited: no actual observed competition change. Separate current FTTP denominator. Raw underlying dataset not admitted.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Scenario paired bars labelled hypothetical full-upgrade denominator with actual prohibition note; no pie or actual time-series",
+        "candidate_explanatory_wording": "CMA estimated the prohibited deal would reduce three-way competition relative to an alternative counterfactual.",
+        "drilldown": "Summary §§36–40; appendix C, conditional assumptions and dissent.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [
+        "TEL6-O055",
+        "TEL6-O074"
+      ],
+      "source_identity_refs": [
+        {
+          "alias": "cma_nex_final",
+          "identity": "DOT11-S-6c1d1c495b7a834e1f64"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "R11-REG-020",
+      "enterprise": [
+        "VodafoneThree",
+        "CityFibre"
+      ],
+      "field": "technology_service_measurement",
+      "classification": "held evidence gap",
+      "novelty": "held",
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "source_refs": [
+        {
+          "source_id": "ofcom_mm_landing",
+          "location": "Mobile Matters 2026 description & coverage; updated 16 Oct 2026"
+        },
+        {
+          "source_id": "ofcom_mm_report",
+          "location": "query-bearing redirect recorded"
+        },
+        {
+          "source_id": "ofcom_mm_method",
+          "location": "query-bearing redirect recorded"
+        },
+        {
+          "source_id": "ofcom_mm_csv",
+          "location": "query-bearing redirect recorded"
+        },
+        {
+          "source_id": "ofcom_mm25_report",
+          "location": "query-bearing redirect recorded"
+        },
+        {
+          "source_id": "ofcom_mm25_csv",
+          "location": "query-bearing redirect recorded"
+        },
+        {
+          "source_id": "ofcom_tar_vol2",
+          "location": "query-bearing redirect recorded"
+        }
+      ],
+      "observation": "Potential matched provider/technology operational evidence exists, but the exact PDF/CSV revisions reached by official links have query-bearing original URLs. Hold measurement claims and any wholesale access regulatory detail based on those revisions pending explicit Source governance.",
+      "metrics": {},
+      "scope": "Ofcom Mobile Matters UK crowdsourced data Aug 2025–Jul 2026 and prior reports; TAR 2026–31 vol 2",
+      "limitations": "No held metrics included; do not claim verified current source or substitute a stripped URL; Ofcom Mobile Matters relates to mobile operators and is not CityFibre fixed-fibre quality.",
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "None",
+        "candidate_explanatory_wording": "Operational measures remain unverified for governed use until exact revision reviewed.",
+        "drilldown": "Source owner review of original redirect targets, methodology and lifecycle; no admissions.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [],
+      "source_identity_refs": [
+        {
+          "alias": "ofcom_mm_landing",
+          "identity": "DOT11-S-aa020fd296fdd14327b7"
+        },
+        {
+          "alias": "ofcom_mm_report",
+          "identity": "DOT11-S-d42899a573bdbd9fce19"
+        },
+        {
+          "alias": "ofcom_mm_method",
+          "identity": "DOT11-S-3598b7cb5bbae061c27d"
+        },
+        {
+          "alias": "ofcom_mm_csv",
+          "identity": "DOT11-S-54d55d5a919cf1d3922e"
+        },
+        {
+          "alias": "ofcom_mm25_report",
+          "identity": "DOT11-S-2103640d668ea15a0d7f"
+        },
+        {
+          "alias": "ofcom_mm25_csv",
+          "identity": "DOT11-S-2736ec36671de8f58bf5"
+        },
+        {
+          "alias": "ofcom_tar_vol2",
+          "identity": "DOT11-S-7ac78fb93c28abf74b3d"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "R11-REG-021",
+      "enterprise": [
+        "VodafoneThree"
+      ],
+      "field": "strategy_measured_outcomes",
+      "classification": "retained exact-byte source revalidation",
+      "novelty": "retained_revalidation",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "cma_apr",
+          "location": "Year 1 nonconfidential operator report; exact SHA matches prior W6 source"
+        }
+      ],
+      "observation": "Exact original document recaptured; no new group for reported Year 1 progress or speed/coverage claims.",
+      "metrics": {},
+      "scope": "Operator-submitted Y1, prior TEL6-O008/9",
+      "limitations": "No acceptance/eligible credit; retained candidate, not certified; no duplicate claim count.",
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "None",
+        "candidate_explanatory_wording": "Retained operator report is unchanged.",
+        "drilldown": "Retained W6 sources and observations.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [
+        "TEL6-O008",
+        "TEL6-O009"
+      ],
+      "source_identity_refs": [
+        {
+          "alias": "cma_apr",
+          "identity": "DOT11-S-c7471b69d8d91eb468be"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "retained_revalidation"
+    },
+    {
+      "id": "R11-REG-022",
+      "enterprise": [
+        "CityFibre"
+      ],
+      "field": "strategy_forces_mechanisms",
+      "classification": "retained exact-byte source revalidation",
+      "novelty": "retained_revalidation",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "cma_nex_summary",
+          "location": "14 Dec 2026 summary original exact SHA matches W6 source"
+        },
+        {
+          "source_id": "cma_nex_case",
+          "location": "case index original latest digest changed; prohibition still shown"
+        }
+      ],
+      "observation": "Already-recorded nexfibre/Substantial prohibition independently confirmed; no duplicate prohibition claim. Full report detail above is newly extracted.",
+      "metrics": {},
+      "scope": "CMA final decision",
+      "limitations": "Source index HTML revision differs; summary exact; no new primary claim/admission for prohibition.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "None",
+        "candidate_explanatory_wording": "No realised combination.",
+        "drilldown": "Retained TEL6-O055/O074.",
+        "rendering_state": "research draft only; no rendered coverage or maturity claim"
+      },
+      "retained_context_ids": [
+        "TEL6-O055",
+        "TEL6-O074"
+      ],
+      "source_identity_refs": [
+        {
+          "alias": "cma_nex_summary",
+          "identity": "DOT11-S-d2b33cf99ca70dddbadd"
+        },
+        {
+          "alias": "cma_nex_case",
+          "identity": "DOT11-S-fb0d0d0e0bb266383d34"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "retained_revalidation"
+    }
+  ],
+  "qa": {
+    "CMA_hypothetical_pp_change": -14,
+    "CMA_footprint_rounded_check": {
+      "displayed_calc_pct": 14.286,
+      "reported_pct": 14.2,
+      "reason": "source coverage based on unrounded actual inputs; displayed rounded millions should not override source"
+    },
+    "Ofcom_rates_not_additive": "different provider denominators and service markets; no merged group rates, no sums",
+    "BDUK_months_with_total_reconciling_within_rounding": 12,
+    "BDUK_months_checked": 13,
+    "BDUK_series_rows": 122,
+    "BDUK_all_numeric_built_at_or_below_reported_scope": true,
+    "December_2025_all_supplier_built_numeric_row_sum_minus_total": 370,
+    "December_2025_status": "published total and numeric displayed row sum differ beyond rounding; hold all-supplier total comparison for this period, preserve individual CityFibre rows as candidate; no correction invented.",
+    "January_2026_Nottinghamshire_West_Lincs_built": "dash in table; preserve null, not zero; numerator partial and ratio withheld."
+  },
+  "retained_inventory_assurance": {
+    "wave6_observation_scope": "W6 TEL6-O001–32 and merger context TEL6-O055/O074; all 81 record groups inspected",
+    "wave6_source_manifest_count": 84,
+    "main_lifecycle_revision_count": 304,
+    "main_lifecycle_counts": {
+      "current": 301,
+      "superseded": 3
+    },
+    "exact_prior_byte_recaptures": [
+      {
+        "source_id": "cma_apr",
+        "prior": [
+          {
+            "source_id": "cmaVTannual",
+            "prior_sha256": "56c41b81562906bec2d6a45200bfb595afc5067a79ccc645b10ce0158255299f",
+            "same_revision": true
+          }
+        ]
+      },
+      {
+        "source_id": "cma_nex_summary",
+        "prior": [
+          {
+            "source_id": "cmanexfinal",
+            "prior_sha256": "59ed7815e57908994bad239cbce4dcabcfed5f39d2c3f4c303c5c3bbb18b52fe",
+            "same_revision": true
+          }
+        ]
+      }
+    ],
+    "source_policy": "No new admission; live lifecycle and source-owner approval unavailable to strand. Exact prior candidate recapture not eligible-retained by itself."
+  },
+  "architecture_handoff": {
+    "P6.1": "Do not treat network footprints, legal obligations, complaints or UK-region contract scope as SIC partition or GVA; overlaps explicit. Physical infrastructure operator / network wholesaler / retail ISP is economic role taxonomy, not official classification.",
+    "P6.2": "Candidate observations carry route-specific screen and wording. Review eligibility, current identity, exact dependency lineage, drilldown and correct graphics first. No rendered coverage/maturity promotion."
+  },
+  "BDUK_scope_note": "All 13 months integrated once under DOT11-BD-01; 8 months independently reconciled. No additional BDUK observation count."
+}

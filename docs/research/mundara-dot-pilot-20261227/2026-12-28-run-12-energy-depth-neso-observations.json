@@ -1,0 +1,2194 @@
+{
+  "run_index": 12,
+  "date": "2026-12-28",
+  "strand": "NESO",
+  "disposition": "research-only, no eligible or rendered claim",
+  "observations": [
+    {
+      "id": "D12-NESO-01",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "identity/perimeter",
+      "classification": "issuer-reported fact",
+      "novelty": "material enrichment of prior candidate; repeated anchors excluded from net-new measure count",
+      "observation": "Companies’ audited FY24, FY25 and FY26 statements identify the same legal registration 11014226 (formerly National Grid Electricity System Operator Limited). DESNZ acquired the shares on 1 October 2024; FY25 spans both regimes. FY26 is the first complete year under public ownership. The Secretary of State is sole shareholder and WGA, not DESNZ departmental group, consolidates the company. The issuer describes operational independence while government holds ultimate ownership.",
+      "metrics": [
+        {
+          "metric": "public ownership share",
+          "values": {
+            "from 2024-10-01": 100
+          },
+          "unit": "percent",
+          "basis": "reported"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-annual24",
+          "locator": "PDF/printed p91 statement of financial position and signature"
+        },
+        {
+          "source_id": "D12-NESO-S-annual25",
+          "locator": "PDF/printed p112 and note 1 accounting policies, p114–115"
+        },
+        {
+          "source_id": "D12-NESO-S-annual26",
+          "locator": "PDF/printed p124, 150 note20, 153 note22"
+        },
+        {
+          "source_id": "D12-NESO-S-reg_finance",
+          "locator": "Regulatory finance; ownership paragraph"
+        }
+      ],
+      "reporting_period": "FY24–FY26; transition 1 Oct 2024",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Entity continuity does not establish like-for-like economic incentives. No UK territorial allocation beyond issuer GB; no parent consolidation claim. Cross-reference parent DESNZ strand.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "Dated transition/perimeter diagram; not a parent group revenue bar",
+        "wording": "One legal company, a change of ownership and regulatory regime.",
+        "drill_down": "Entity registration, ownership bridge and audited statements; review transfer accounting and source lifecycle."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-annual24",
+          "identity": "DOT12-S-b5256d004998ddf652f2",
+          "exact_locator": "PDF/printed p91 statement of financial position and signature",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-annual25",
+          "identity": "DOT12-S-c641b4a6491ae2e0a5c2",
+          "exact_locator": "PDF/printed p112 and note 1 accounting policies, p114–115",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed p124, 150 note20, 153 note22",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-reg_finance",
+          "identity": "DOT12-S-21e283c977a2d201e62a",
+          "exact_locator": "Regulatory finance; ownership paragraph",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "deduplication_note": "Identity/legal continuity independently verified; DESNZ ownership anchor shared with GOV-NES01, count only legal continuity and regime date elements.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-02",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "economics/reconciliation",
+      "classification": "issuer-reported factual measures with explicit derived arithmetic where marked",
+      "novelty": "material enrichment of prior candidate; repeated anchors excluded from net-new measure count",
+      "observation": "An audited four-year statutory series extends the FY26/FY25 topline already retained in Wave04 with pre-transfer comparatives and profit-after-tax. FY25 exceptional gain 13m (income tax effect -3m) is classified separately; FY26 no exceptional gain. The revenue and financial-return regimes change in FY25; losses are not ordinary commercial profitability or enduring financing losses.",
+      "metrics": [
+        {
+          "metric": "revenue",
+          "values": {
+            "FY23": 4579,
+            "FY24": 3809,
+            "FY25": 2904,
+            "FY26": 3824
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "operating costs before exceptional items",
+          "values": {
+            "FY23": 4473,
+            "FY24": 2960,
+            "FY25": 3327,
+            "FY26": 3945
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "operating profit/(loss) after exceptions",
+          "values": {
+            "FY23": 106,
+            "FY24": 849,
+            "FY25": -409,
+            "FY26": -127
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "profit/(loss) after tax",
+          "values": {
+            "FY23": 91,
+            "FY24": 658,
+            "FY25": -291,
+            "FY26": -76
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "FY25 exceptional gain before tax",
+          "values": {
+            "FY25": 13
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "FY25 exceptional gain after tax",
+          "values": {
+            "FY25": 10
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-annual24",
+          "locator": "PDF/printed p90 statement of profit or loss"
+        },
+        {
+          "source_id": "D12-NESO-S-annual25",
+          "locator": "PDF/printed p110 same statement"
+        },
+        {
+          "source_id": "D12-NESO-S-annual26",
+          "locator": "PDF/printed p122 same statement; p132 note3"
+        }
+      ],
+      "reporting_period": "FY23–FY26 YE March",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "No simple CAGR, margin ranking or GVA; pre-transfer profits include timing and old regulatory treatment. FY25/FY26 revenue/op loss values reused context not counted new alone.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "4-year P&L rows with regime break at October FY25; avoid unqualified trend",
+        "wording": "Reported accounting outcome; ownership and funding changed during FY25.",
+        "drill_down": "Exact statement, comparison basis and profit-neutrality bridge D12-NESO-03."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-annual24",
+          "identity": "DOT12-S-b5256d004998ddf652f2",
+          "exact_locator": "PDF/printed p90 statement of profit or loss",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-annual25",
+          "identity": "DOT12-S-c641b4a6491ae2e0a5c2",
+          "exact_locator": "PDF/printed p110 same statement",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed p122 same statement; p132 note3",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-03",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "economics/reconciliation",
+      "classification": "issuer-reported factual measures with explicit derived arithmetic where marked",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "The FY25 regulatory pack reconciles £3,308.2m allowed BSUoS to £2,820.2m collected resulting in £488.0m undercollection, attributed to returning FY24 overcollection through FY25 tariffs. The statutory net loss of £291m is largely timing-related; named bridge includes legacy RAV return and pre-Day1/pension permanent items separately from timing. The reported signed bridge items sum to -0.1m residual after adding starting net loss, rounding not another claim.",
+      "metrics": [
+        {
+          "metric": "allowed vs collected BSUoS",
+          "values": {
+            "FY25 allowed": 3308.2,
+            "FY25 collected": 2820.2,
+            "FY25 shortfall": 488.0
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "profit neutrality bridge adjustments",
+          "values": {
+            "RAV return": -61.1,
+            "pre Day1 surplus": -5.1,
+            "pension asset": -12.5,
+            "external underrecovery": 488,
+            "fast money": -47.3,
+            "regulatory cost treatment": -3.6,
+            "corporation tax": -85.7,
+            "revenue timing": 18.2
+          },
+          "unit": "GBP million",
+          "basis": "reported signed adjustments"
+        },
+        {
+          "metric": "bridge residual",
+          "values": {
+            "FY25": -0.1
+          },
+          "unit": "GBP million",
+          "basis": "derived using rounded starting loss and listed adjustments"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-reg_accounts25",
+          "locator": "PDF pp5–7, Key Financial Measures 1 & 2"
+        },
+        {
+          "source_id": "D12-NESO-S-annual25",
+          "locator": "PDF/printed p110 statutory P&L"
+        }
+      ],
+      "reporting_period": "FY25 spanning transfer",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "No claim all future amounts collected or FY26 profitability neutralised; FY26 pack needed. Allowed revenue != actual collected != annual loss; no cross-funding assumption.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "Waterfall with permanent/timing colour and residual rounding label",
+        "wording": "Undercollection and accounting timing explain differences; not conventional shareholder profit.",
+        "drill_down": "Reconcile exact decimals with RFRP table 2; confirm FY26 corresponding pack."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-reg_accounts25",
+          "identity": "DOT12-S-2b5924bb592e820d4d86",
+          "exact_locator": "PDF pp5–7, Key Financial Measures 1 & 2",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-annual25",
+          "identity": "DOT12-S-c641b4a6491ae2e0a5c2",
+          "exact_locator": "PDF/printed p110 statutory P&L",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-04",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "economics/reconciliation",
+      "classification": "issuer-reported factual measures with explicit derived arithmetic where marked",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "FY25 RFRP maps statutory expenditure including capital additions (£3,519m) to licence expenditure of £469.7m by excluding external balancing, depreciation, TNUoS and specified separately recovered costs, adjusting regulatory vs accounting definitions and pension credit. The listed adjustments exactly bridge on reported precision.",
+      "metrics": [
+        {
+          "metric": "statutory expenditure incl capital additions",
+          "values": {
+            "FY25": 3519
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "licence expenditure",
+          "values": {
+            "FY25": 469.7
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "bridge adjustment",
+          "values": {
+            "external balancing": -2712.6,
+            "depreciation": -107,
+            "TNUoS": -81.6,
+            "FSO": -100.6,
+            "other specific costs": -55.6,
+            "definition differences": -4.4,
+            "pension asset": 12.5
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-reg_accounts25",
+          "locator": "PDF pp7–8, Key Financial Measures 3"
+        }
+      ],
+      "reporting_period": "FY25",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Licence expenditure does not equal FY25 total company costs, operational spend or UK value added. Some entries are rounded and exclude pass-through.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "Expenditure-definition waterfall, separate statutory and licence totals",
+        "wording": "The regulated internal-cost base is far narrower than total spending.",
+        "drill_down": "Scope definition, statutory capex and separately recovered costs."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-reg_accounts25",
+          "identity": "DOT12-S-2b5924bb592e820d4d86",
+          "exact_locator": "PDF pp7–8, Key Financial Measures 3",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-05",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "economics/reconciliation",
+      "classification": "issuer-reported factual measures with explicit derived arithmetic where marked",
+      "novelty": "material enrichment of prior candidate; repeated anchors excluded from net-new measure count",
+      "observation": "Audited FY26 Note 3 disaggregates FY26/FY25 before-exception operating costs. FY26 balancing cost is £3,131m vs £2,713m; cost stack also includes depreciation/impairment, net payroll, licence and other costs; R&D subset £24m each year. Components reconcile to 3,945m and 3,327m respectively. This statutory balancing cost is not the same subset as C9 service-spend.",
+      "metrics": [
+        {
+          "metric": "system balancing cost",
+          "values": {
+            "FY25": 2713,
+            "FY26": 3131
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "depreciation/amortisation/impairment",
+          "values": {
+            "FY25": 107,
+            "FY26": 137
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "net payroll",
+          "values": {
+            "FY25": 126,
+            "FY26": 172
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "licence fee",
+          "values": {
+            "FY25": 44,
+            "FY26": 53
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "other costs",
+          "values": {
+            "FY25": 337,
+            "FY26": 452
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "included R&D (subset of other)",
+          "values": {
+            "FY25": 24,
+            "FY26": 24
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-annual26",
+          "locator": "PDF/printed p132 note3 and footnote1"
+        },
+        {
+          "source_id": "D12-NESO-S-balance26",
+          "locator": "PDF p1, C9 spend report title/scope"
+        }
+      ],
+      "reporting_period": "FY25–FY26",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "No add C9 costs or R&D to parent cost stack; do not equate balancing costs with procurement awards. FY26 statutory source identical retained candidate asset; new disaggregation.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "Two stacked cost bars with before-exception basis",
+        "wording": "Most statutory cost is balancing; staff, depreciation, licence and other costs are distinct.",
+        "drill_down": "Operating-cost note and regulatory expenditure bridge."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed p132 note3 and footnote1",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-balance26",
+          "identity": "DOT12-S-12325293c92884d0fbb5",
+          "exact_locator": "PDF p1, C9 spend report title/scope",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-06",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "economics/reconciliation",
+      "classification": "issuer-reported fact",
+      "novelty": "material enrichment of prior candidate; repeated anchors excluded from net-new measure count",
+      "observation": "FY26 statutory TNUoS revenue is net of consideration paid to owners and SHEPD because NESO is an agent (not network principal). Gas planning revenue appears from 1 October 2025, invoiced monthly to National Gas with forecast true-up. In FY26 disclosed GB revenue £3,824m includes gas £28m and net TNUoS £72m; FY25 comparator £2,904m includes no gas and £82m net TNUoS.",
+      "metrics": [
+        {
+          "metric": "net TNUoS revenue",
+          "values": {
+            "FY25": 82,
+            "FY26": 72
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "consideration paid to network owners and SHEPD",
+          "values": {
+            "FY25": 4500,
+            "FY26": 5455
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "gas planning revenue",
+          "values": {
+            "FY25": 0,
+            "FY26": 28
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "other revenue",
+          "values": {
+            "FY25": 2,
+            "FY26": 4
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-annual26",
+          "locator": "PDF/printed pp130–131 note2, disaggregation table and footnote1"
+        },
+        {
+          "source_id": "D12-NESO-S-reg_accounts25",
+          "locator": "PDF p5 Revenue Reconciliation"
+        }
+      ],
+      "reporting_period": "FY25–FY26; gas 2025-10-01 onward",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Gross TNUoS throughput is not NESO turnover/GVA; transmission owner revenue must not be double counted. NG D12-NG-07 counterpart relationship corroboration, do not count second independent new edge. National Gas named payer, not evidence of buying intent.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "Flow diagram for agent/principal revenue, with separate gas charge lane",
+        "wording": "NESO collects network charges as agent and records its own costs recovered net.",
+        "drill_down": "IFRS 15 judgment, tariff basis and counterparties; scope mapping P6.1."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "dedup_cross_strand": "D12-NG-07 NGET/NESO network-owner/agent edge is corroboration and must not be counted twice; this record adds distinct financial, historical and other counterparty detail only",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed pp130–131 note2, disaggregation table and footnote1",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-reg_accounts25",
+          "identity": "DOT12-S-2b5924bb592e820d4d86",
+          "exact_locator": "PDF p5 Revenue Reconciliation",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "deduplication_note": "Distinct new net-agent revenue and gas planner billing elements; D12-NG-07 is the single locus for the shared current NGET–NESO billing edge (nonadditive).",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-07",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "economics/reconciliation",
+      "classification": "issuer-reported factual measures with explicit derived arithmetic where marked",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "Audited liquidity/equity series distinguishes cash from invested assets and new regulatory model. Cash and investments fell across FY25–26 (£686m to £471m), whilst net assets declined £738m to £663m. FY24 invested asset includes intercompany arrangements rather than current equivalent cash equivalents. Closing assets less liabilities reconciles each year.",
+      "metrics": [
+        {
+          "metric": "total assets",
+          "values": {
+            "FY24": 2265,
+            "FY25": 1873,
+            "FY26": 1756
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "total liabilities",
+          "values": {
+            "FY24": 1238,
+            "FY25": 1135,
+            "FY26": 1093
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "Net assets",
+          "values": {
+            "FY24": 1027,
+            "FY25": 738,
+            "FY26": 663
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "cash",
+          "values": {
+            "FY24": 30,
+            "FY25": 55,
+            "FY26": 59
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "financial assets and other investments",
+          "values": {
+            "FY24": 1194,
+            "FY25": 631,
+            "FY26": 412
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "cash plus investments",
+          "values": {
+            "FY25": 686,
+            "FY26": 471
+          },
+          "unit": "GBP million",
+          "basis": "derived sum of audited lines"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-annual24",
+          "locator": "PDF/printed p91 financial position"
+        },
+        {
+          "source_id": "D12-NESO-S-annual25",
+          "locator": "PDF/printed p112 financial position"
+        },
+        {
+          "source_id": "D12-NESO-S-annual26",
+          "locator": "PDF/printed p124 financial position"
+        }
+      ],
+      "reporting_period": "FY24–FY26 year end",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Cash plus financial assets is not pure cash or borrowing capacity; FY24 prior group perimeter/portfolio composition differs. No new facility claim (prior NES04).",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "Two or three distinct rows; no liquidity-ratio claim",
+        "wording": "Balance sheet shows declining assets and separately identified cash holdings.",
+        "drill_down": "Financial position notes and cash-flow presentation."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-annual24",
+          "identity": "DOT12-S-b5256d004998ddf652f2",
+          "exact_locator": "PDF/printed p91 financial position",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-annual25",
+          "identity": "DOT12-S-c641b4a6491ae2e0a5c2",
+          "exact_locator": "PDF/printed p112 financial position",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed p124 financial position",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-08",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "economics/reconciliation",
+      "classification": "issuer-reported factual measures with explicit derived arithmetic where marked",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "FY26 cash-flow statement shows cash used in operating activities 80m vs 313m FY25. Investing generated 93m vs 479m; financing used 9m vs 141m. FY25 comparator is presented on revised cash-flow basis; FY25 loan receipts from prior parent 1,190m and repayment 132m are transfer-era flows. FY26 net increase 4m and FY25 25m reconciled.",
+      "metrics": [
+        {
+          "metric": "net operating cash flow",
+          "values": {
+            "FY25": -313,
+            "FY26": -80
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "net investing cash flow",
+          "values": {
+            "FY25": 479,
+            "FY26": 93
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "net financing cash flow",
+          "values": {
+            "FY25": -141,
+            "FY26": -9
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "net cash movement",
+          "values": {
+            "FY25": 25,
+            "FY26": 4
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-annual26",
+          "locator": "PDF/printed p125 statement of cash flow, restated comparator and prior-parent loan receipt"
+        },
+        {
+          "source_id": "D12-NESO-S-annual25",
+          "locator": "PDF/printed p113 original FY25 statement of cash flow"
+        }
+      ],
+      "reporting_period": "FY25–FY26",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Use FY26 restated comparator, preserve earlier version as historical; no additive capex or previous parent receipts as operating income. Separate provider/facility decisions.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "Cash-flow bridge with revised comparison flag",
+        "wording": "Cash flow differs from statutory profit and former group settlements.",
+        "drill_down": "Cash flow statement with old and new revision and account lines."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed p125 statement of cash flow, restated comparator and prior-parent loan receipt",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-annual25",
+          "identity": "DOT12-S-c641b4a6491ae2e0a5c2",
+          "exact_locator": "PDF/printed p113 original FY25 statement of cash flow",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-09",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "functions/service flows",
+      "classification": "issuer-reported fact",
+      "novelty": "material enrichment of prior candidate; repeated anchors excluded from net-new measure count",
+      "observation": "NESO identifies three primary objectives (security of electricity/gas supply, climate target contribution, efficiency/economy) and secondary considerations for competition, consumers, whole-system impacts and innovation. The issuer organises functions around energy markets, connections, operations, resilience, strategic planning, energy insight, security and digital/data/AI. They are functional service domains, not profit segments, supported by two regulated licences (electricity system operator and gas system planner).",
+      "metrics": [
+        {
+          "metric": "regulatory licence count",
+          "values": {
+            "as captured": 2
+          },
+          "unit": "count",
+          "basis": "reported"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-annual26",
+          "locator": "PDF/printed pp6–7, statutory duties and core activities diagram"
+        },
+        {
+          "source_id": "D12-NESO-S-reg_finance",
+          "locator": "Regulatory finance, licence and methodology description"
+        }
+      ],
+      "reporting_period": "FY26 current; post-October 2024 remit",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Statutory text not independently reinterpreted; parent statutory/governance strand supplies separate original law/framework. No official SIC or BU financial allocations.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Role-first function map, separate planning/operations; no segment chart",
+        "wording": "National system operator/planner across functional services, not retailer or network owner.",
+        "drill_down": "Service domains, related duties, licences and named operational leadership."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed pp6–7, statutory duties and core activities diagram",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-reg_finance",
+          "identity": "DOT12-S-21e283c977a2d201e62a",
+          "exact_locator": "Regulatory finance, licence and methodology description",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "deduplication_note": "Issuer functional-domain and licence detail increment; statutory objectives overlap GOV-NES02 and are not counted separately as new.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-10",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "functions/service flows",
+      "classification": "issuer-reported fact",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "FY26 accounts disclose Elexon providing initial BSUoS billing volumes 15 working days after settlement, final volumes 14 months later; £20m of final volume income in-year relates to prior periods. The electricity supplier pays BSUoS under regulated code CUSC; changes to regulatory under/overcollections flow into later tariffs. Elexon is named data/settlement participant, not identified as customer, technology supplier or contract award.",
+      "metrics": [
+        {
+          "metric": "initial volume lag",
+          "values": {
+            "current": 15
+          },
+          "unit": "working days",
+          "basis": "reported"
+        },
+        {
+          "metric": "final volume lag",
+          "values": {
+            "current": 14
+          },
+          "unit": "months",
+          "basis": "reported"
+        },
+        {
+          "metric": "final volume income relating to prior periods",
+          "values": {
+            "FY26": 20
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-annual26",
+          "locator": "PDF/printed p130 note2, BSUoS paragraph"
+        }
+      ],
+      "reporting_period": "FY26",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "No Elexon commercial terms, customer identities or contract period inferred; settlement lag not payment lag.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Flow arrows settlement, data, accrual, billing and true-up",
+        "wording": "Elexon supplies settlement volumes; tariffs recover balancing and permitted costs.",
+        "drill_down": "Billing basis and data handoff; procurement ownership and integration control evidence missing."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed p130 note2, BSUoS paragraph",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-11",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "supplier/customer/contract",
+      "classification": "issuer-reported factual measures with explicit derived arithmetic where marked",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "The FY26 Note2 newly publishes Customer D FY25 comparator and BSUoS revenue for A–D. Four anonymised customers accounted for £1,958m/£3,720m (52.6%) in FY26 vs £1,499m/£2,820m (53.2%) FY25. Threshold applies to customer contribution to total NESO revenue, not BSUoS alone; figures are derived concentration on a BSUoS denominator.",
+      "metrics": [
+        {
+          "metric": "customer A BSUoS revenue",
+          "values": {
+            "FY25": 503,
+            "FY26": 646
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "customer B",
+          "values": {
+            "FY25": 406,
+            "FY26": 480
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "customer C",
+          "values": {
+            "FY25": 339,
+            "FY26": 426
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "customer D",
+          "values": {
+            "FY25": 251,
+            "FY26": 406
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "A-D share of BSUoS revenue",
+          "values": {
+            "FY25": 53.16,
+            "FY26": 52.63
+          },
+          "unit": "percent",
+          "basis": "derived rounded",
+          "denominator": "BSUoS revenues 2820/3720 GBPm"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-annual26",
+          "locator": "PDF/printed p131 note2, major customer table and footnote1"
+        }
+      ],
+      "reporting_period": "FY25–FY26",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "No names or identity mapping; customers are electricity supplier payers; cannot derive market share or dependency/power without legal mapping and tariffs.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Four anonymised rows plus other; not named relationship diagram",
+        "wording": "Named identities undisclosed; concentration measured on disclosed BSUoS revenue.",
+        "drill_down": "Exact denominator, table footnote and disclosure threshold; hold identity."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed p131 note2, major customer table and footnote1",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-12",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "leadership/accountability",
+      "classification": "issuer-reported fact",
+      "novelty": "material enrichment of prior candidate; repeated anchors excluded from net-new measure count",
+      "observation": "The current issuer Executive Committee identifies interim CEO Kayte O’Neill, interim COO Julian Leslie, CIO Shubhi Rajnish, CFO Charlie Pate, plus corporate affairs Laura Lotinga, legal/regulation Zoe Morrissey, strategy/policy Claire Dykta and people Andreia de Melo Cabral. The operations committee is COO-led; named remit holders are Craig Dyke (system operations), Colm Murphy (connections), Matt Magill (engineering/customer solutions), Steve Wallace (interim transformation/major projects), Anu Gibson (customer), Rebecca Beresford (markets), Deborah Petterson (resilience/emergency management).",
+      "metrics": [],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-leaders",
+          "locator": "Executive Committee and Operations Executive Committee role listings"
+        },
+        {
+          "source_id": "D12-NESO-S-leader_transition",
+          "locator": "December leadership transition"
+        },
+        {
+          "source_id": "D12-NESO-S-annual26",
+          "locator": "PDF/printed p71 chair succession narrative"
+        }
+      ],
+      "reporting_period": "roles captured 2026-12-28; interim CEO December 2026",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Prior CEO departure is reused context; role snapshot not permanent appointment, individual reporting line inferred only where committee lead expressly stated. No budget thresholds/buying intent or personal data.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Two role-first committees, label interim and snapshot date",
+        "wording": "Accountability mapped by official committee mandate; appointment is not procurement authority.",
+        "drill_down": "Issuer role records and transition; confirm delegated limits and role changes."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-leaders",
+          "identity": "DOT12-S-2e7316c5e3b55df5042f",
+          "exact_locator": "Executive Committee and Operations Executive Committee role listings",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-leader_transition",
+          "identity": "DOT12-S-dc6c7071d8bda428ea10",
+          "exact_locator": "December leadership transition",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed p71 chair succession narrative",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-13",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "leadership/accountability",
+      "classification": "issuer-reported fact",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "Board sets strategy, direction, performance and risk; chair leads board and is accountable to shareholder; day-to-day operations are delegated to CEO supported by executive committee. Dr Paul Golby is Board chair and chairs People & Governance committee. FY26 Board describes active oversight of connections reform, corporate plan, risk framework and ongoing separation, with FY27 formal work on DESNZ/Ofgem roles and transitional/operational service agreements.",
+      "metrics": [],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-board_division",
+          "locator": "PDF p1, introduction and Chair responsibilities"
+        },
+        {
+          "source_id": "D12-NESO-S-board_terms",
+          "locator": "PDF p1 terms effective date; board responsibilities pp2–4"
+        },
+        {
+          "source_id": "D12-NESO-S-board",
+          "locator": "Board remit and Chair entry"
+        },
+        {
+          "source_id": "D12-NESO-S-annual26",
+          "locator": "PDF/printed p71 areas of focus, succession and FY27 priorities"
+        }
+      ],
+      "reporting_period": "board terms from 2024-10-01; FY26/27 and retrieved 2026-12-28",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "No individual contract authority from title; Board report describes oversight and plans, not completed transition or confirmed spending.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Governance-to-executive accountability map; no buyers arrows",
+        "wording": "Board governs, executive management delivers; independence and transition still monitored.",
+        "drill_down": "Terms, division and current chair role; programme-level owner and limits remain gaps."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-board_division",
+          "identity": "DOT12-S-9a34daec4d772e8b26d1",
+          "exact_locator": "PDF p1, introduction and Chair responsibilities",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-board_terms",
+          "identity": "DOT12-S-04453c08db030ca398c4",
+          "exact_locator": "PDF p1 terms effective date; board responsibilities pp2–4",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-board",
+          "identity": "DOT12-S-333b6c7b1dab7350ac93",
+          "exact_locator": "Board remit and Chair entry",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed p71 areas of focus, succession and FY27 priorities",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-14",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "leadership/accountability",
+      "classification": "issuer-reported factual measures with explicit derived arithmetic where marked",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "Issuer audited workforce shows YE 2,358 staff vs 2,076, monthly average 2,219 vs 1,850; gross payroll £201m vs £161m, capitalised £29m vs £35m and net £172m vs £126m. Gross less capitalised reconciles to net costs. Headcount basis and payroll accounting kept separate.",
+      "metrics": [
+        {
+          "metric": "period-end employees",
+          "values": {
+            "FY25": 2076,
+            "FY26": 2358
+          },
+          "unit": "people including directors",
+          "basis": "reported"
+        },
+        {
+          "metric": "monthly average employees",
+          "values": {
+            "FY25": 1850,
+            "FY26": 2219
+          },
+          "unit": "people including directors",
+          "basis": "reported"
+        },
+        {
+          "metric": "gross payroll",
+          "values": {
+            "FY25": 161,
+            "FY26": 201
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "capitalised payroll",
+          "values": {
+            "FY25": 35,
+            "FY26": 29
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "net payroll",
+          "values": {
+            "FY25": 126,
+            "FY26": 172
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-annual26",
+          "locator": "PDF/printed pp132–133 notes3(a),(d)"
+        }
+      ],
+      "reporting_period": "FY25–FY26",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Headcount not FTE; not labour productivity metric or UK GVA wage total. No team size or redeployment inferred.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Two-period headcount and payroll reconciliation, separate scales",
+        "wording": "NESO grew its employee base; payroll includes capitalised and expensed components.",
+        "drill_down": "Accounting employee definition, payroll and workforce programme outcomes."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed pp132–133 notes3(a),(d)",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-15",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "technology/dependencies",
+      "classification": "issuer-reported fact",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "FY26 audited intangible asset note shows usable software net book value £326m vs £270m; assets in course £125m vs £199m; total £451m vs £469m. Software amortisation £115m vs £84m. Financial statement class is not evidence that specific systems are deployed or bought. Total contracted future capital commitments £64m vs £28m, including £56m/£27m under one year.",
+      "metrics": [
+        {
+          "metric": "software net book value",
+          "values": {
+            "FY25": 270,
+            "FY26": 326
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "asset in course NBV",
+          "values": {
+            "FY25": 199,
+            "FY26": 125
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "intangible NBV",
+          "values": {
+            "FY25": 469,
+            "FY26": 451
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "software amortisation",
+          "values": {
+            "FY25": 84,
+            "FY26": 115
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "future contracted capex commitments",
+          "values": {
+            "FY25": 28,
+            "FY26": 64
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "under one year (subset)",
+          "values": {
+            "FY25": 27,
+            "FY26": 56
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-annual26",
+          "locator": "PDF/printed p138 note8 asset roll-forward; p150 note19 commitments"
+        }
+      ],
+      "reporting_period": "FY25–FY26 YE March",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "NBV and commitments not spend, addressable market, purchase intentions or measure of estate maturity; specific capex supplier unidentified.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Software asset composition bar plus financial commitments table; not stack with cash purchases",
+        "wording": "Accounting software assets changed; commitments indicate already contracted expenditure, not open procurement.",
+        "drill_down": "Note8 roll-forward and Note19; link to actual deployed technology only with evidence."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed p138 note8 asset roll-forward; p150 note19 commitments",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-16",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "technology/dependencies",
+      "classification": "issuer-disclosed dated plan/forecast; not actual",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "NESO1 published planned shift to a unified Open Balancing Platform (OBP) by March 2027, planned operationalisation of Network Control Management System and OBP by March 2028, plus operational model embedding target Sept 2026. Forecasting capability transformation and enhanced data/tool integration by March 2028 are plan commitments, not independently confirmed actual milestones.",
+      "metrics": [],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-business_plan",
+          "locator": "PDF/printed p24, Operating an Intelligent, Real-Time Grid continued"
+        },
+        {
+          "source_id": "D12-NESO-S-bp1_landing",
+          "locator": "Publication and delivery start chronology"
+        }
+      ],
+      "reporting_period": "NESO1 plan November 2025; April 2026–March 2028",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Target dates not actuals; past Sept 2026 target status cannot be inferred. Need programme-specific outcome and revision, no named integrator assumed.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Inside / Forces",
+        "graphic": "Timeline separate planned dates from observed outcomes; no progress score",
+        "wording": "Modern balancing and control capabilities planned, with dated targets.",
+        "drill_down": "Portfolio plan, original and revised milestone evidence and operational owner."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-business_plan",
+          "identity": "DOT12-S-1d00628640f73f7b9819",
+          "exact_locator": "PDF/printed p24, Operating an Intelligent, Real-Time Grid continued",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-bp1_landing",
+          "identity": "DOT12-S-2a4721f66fbfbd72eb15",
+          "exact_locator": "Publication and delivery start chronology",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-17",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "supplier/customer/contract",
+      "classification": "issuer-reported fact",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "NESO’s 8 September 2026 statement confirms interim extension of the inherited Palantir contract (original NGESO March 2023; transferred Oct 2024); supports continuity of connections and skip-rate work while longer-term solution is developed through a competitive route. No award of longer-term supplier, no contract value or expiry disclosed.",
+      "metrics": [],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-palantir",
+          "locator": "Update on Palantir contract, complete body"
+        }
+      ],
+      "reporting_period": "March 2023 original; Oct 2024 transfer; Sept 2026 interim extension",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Explicit continuity relationship, not active open tender/contract value or buyer intention; competitive process stage/notice not established. Product, systems or geography beyond declared work held.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Inside / Forces",
+        "graphic": "Dated contract state timeline (original, transfer, interim extension; long-term route intent only)",
+        "wording": "Palantir supports existing connections and skip-rate services under interim extension.",
+        "drill_down": "Original statement; locate official procurement record/award identifier, term, value, owner and security assurance."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-palantir",
+          "identity": "DOT12-S-169bfc3a7d1ec25da447",
+          "exact_locator": "Update on Palantir contract, complete body",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-18",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "supplier/customer/contract",
+      "classification": "issuer-reported fact",
+      "novelty": "material enrichment of prior candidate; repeated anchors excluded from net-new measure count",
+      "observation": "FY26 related-party note reports a connections agreement with Network Rail (public entity outside DESNZ departmental group). Ofgem is regulator, not related party; regulator licence fees £53m and £44m FY26/FY25. Pre-Oct 2024 disclosed prior group flows include £17m NGED charge and £45m NG interconnector-joint venture cap/floor, £11m balancing service from joint venture interconnectors, and £1,106m TNUoS collection for NGET. The latter are historical only.",
+      "metrics": [
+        {
+          "metric": "Ofgem licence fee",
+          "values": {
+            "FY25": 44,
+            "FY26": 53
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "prior group flows",
+          "values": {
+            "FY25 pre-transfer NGED": 17,
+            "FY25 pre-transfer interconnector charge": 45,
+            "FY25 pre-transfer balancing service": 11,
+            "FY25 pre-transfer NGET collection": 1106
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-annual26",
+          "locator": "PDF/printed pp150–151 note20 related-party transactions, table footnotes1–2"
+        }
+      ],
+      "reporting_period": "FY25 pre-Oct 2024 vs FY26; Network Rail agreement disclosed FY26",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Network Rail agreement no value/expiry/license conditions; regulator fee not supplier spend; historical National Grid flows cannot be treated as ongoing. NG agent/principal edge counted once (cross-reference D12-NG-07).",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Relationship table with explicit role/state and historical flag; no broad network centrality",
+        "wording": "Network Rail is disclosed connections counterparty; Ofgem regulates; former group transactions are historical.",
+        "drill_down": "Related-party accounting, legal entity map and agreement source; contract state details held."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "dedup_cross_strand": "D12-NG-07 NGET/NESO network-owner/agent edge is corroboration and must not be counted twice; this record adds distinct financial, historical and other counterparty detail only",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed pp150–151 note20 related-party transactions, table footnotes1–2",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "deduplication_note": "Named Network Rail agreement and Ofgem fee, historical flows distinct; D12-NG-07 shared current edge not recounted.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-19",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "supplier/customer/contract",
+      "classification": "issuer-reported fact",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "NESO is a minority owner of Coreso SA, Belgian electricity regional coordination centre; holds 16% inherited through ESO business purchase from NGET May 2019. This is an associate investment, not a procurement contract, and not part of GB revenue claim.",
+      "metrics": [
+        {
+          "metric": "share in Coreso SA",
+          "values": {
+            "FY26": 16
+          },
+          "unit": "percent equity holding",
+          "basis": "reported"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-annual26",
+          "locator": "PDF/printed p153 note23"
+        }
+      ],
+      "reporting_period": "from 2019-05-03; FY26 statutory disclosure",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Associate legal scope; no supplier/customer classification or active service exchange inferred; no cross-border revenue allocation.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Separate associate/equity relationship; no supplier network edge",
+        "wording": "NESO holds a minority coordination-centre stake.",
+        "drill_down": "Note23 holding, separate legal perimeter and governance."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed p153 note23",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-20",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "economics/reconciliation",
+      "classification": "issuer-reported fact",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "Under CUSC credit rules NESO held £1,685m of counterparty security March 2026 vs £1,500m March 2025, cash subset 420m vs 456m. Customer cash collateral remains customer property and is excluded from NESO balance sheet; guarantees, bonds and letters of credit make up remainder. This is not NESO liquidity and cannot be added to balance-sheet cash.",
+      "metrics": [
+        {
+          "metric": "total securities held",
+          "values": {
+            "FY25": 1500,
+            "FY26": 1685
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "metric": "cash security subset off balance sheet",
+          "values": {
+            "FY25": 456,
+            "FY26": 420
+          },
+          "unit": "GBP million",
+          "basis": "reported"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-annual26",
+          "locator": "PDF/printed pp152–153 note21 wholesale credit risk"
+        }
+      ],
+      "reporting_period": "FY25–FY26 year end",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Disclosure shows mitigation not current credit incident, counterparty names or adverse scores. No availability to fund own expenditure.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Landscape / Inside",
+        "graphic": "Two-period security vs cash subset bar, separate from cash",
+        "wording": "Counterparty collateral supports credit protection; it is not owned cash.",
+        "drill_down": "CUSC collateral rule, ownership and accounting note; counterparty credit concentration unknown."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed pp152–153 note21 wholesale credit risk",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-21",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "strategy/forces/outcomes",
+      "classification": "issuer-reported metric/observation; independent performance review not passed",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "FY26 End-Scheme Report (May 2026) shows PSA stage 5 combined monthly skip rate 42% April 2025 to 30% March 2026; Jan–Mar 2026 mean 30% vs 40% comparator. Jan–Jun 2026 target 30% average; report does not cover Apr–Jun target period. Battery skip rate 49% to 38% Jan-Mar comparative, with dispatched battery volume roughly 400→900 GWh. Source describes skip metric constrained by dispatch realities; not a generic efficiency score.",
+      "metrics": [
+        {
+          "metric": "PSA stage5 combined skip rate",
+          "values": {
+            "2025-04": 42,
+            "2026-03": 30,
+            "Jan–Mar 2025": 40,
+            "Jan–Mar 2026": 30
+          },
+          "unit": "percent",
+          "basis": "reported"
+        },
+        {
+          "metric": "battery skip rate",
+          "values": {
+            "Jan–Mar 2025": 49,
+            "Jan–Mar 2026": 38
+          },
+          "unit": "percent",
+          "basis": "reported"
+        },
+        {
+          "metric": "battery dispatch approximate",
+          "values": {
+            "Jan–Mar 2025": 400,
+            "Jan–Mar 2026": 900
+          },
+          "unit": "GWh",
+          "basis": "reported approximate"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-performance26",
+          "locator": "PDF pp37–40, Reported Metric 4 definition, monthly table and comparative commentary"
+        }
+      ],
+      "reporting_period": "Apr 2025–Mar 2026; Jan–Mar comparison",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Self-reported mechanism outcome; cannot claim full Jan–Jun target or causal effects from particular IT supplier, nor Ofgem score. Different methodology to All BM skip rates.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Inside / Forces",
+        "graphic": "Metric trend (stage5 only), annotate target period not fully observed",
+        "wording": "Reported skip rates fell; technology-specific volumes and unavoidable constraints matter.",
+        "drill_down": "Metric definition/models, monthly data, absolute/relative asset basis, period and independent review."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-performance26",
+          "identity": "DOT12-S-8850354d5d94bd222790",
+          "exact_locator": "PDF pp37–40, Reported Metric 4 definition, monthly table and comparative commentary",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "deduplication_note": "Issuer PSA stage 5 / Jan–Mar results, not GOV-NES11 H1 joint report or regulatory performance judgement.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-22",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "strategy/forces/outcomes",
+      "classification": "issuer-reported metric/observation; independent performance review not passed",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "End-Scheme Report day-ahead or nearer procurement covered 87%, 92%, 94%, 97% across FY26 quarters; full-year 92.5% reported. Metric based on contracted MW, selected services (mandatory and tendered); derogation 30% threshold stated; historical 80% reference not Ofgem performance grade.",
+      "metrics": [
+        {
+          "metric": "day-ahead procurement share",
+          "values": {
+            "Q1 FY26": 87,
+            "Q2 FY26": 92,
+            "Q3 FY26": 94,
+            "Q4 FY26": 97,
+            "FY26": 92.5
+          },
+          "unit": "percent",
+          "basis": "reported",
+          "denominator": "MW of contracted selected balancing services"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-performance26",
+          "locator": "PDF pp63–64, Reported Metric 11 scope and table"
+        }
+      ],
+      "reporting_period": "FY26",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Not spend share, universal supplier count or volume MWh; no Ofgem score. Legal requirement should be corroborated by regulator.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Quarterly procurement share with definition; no regulatory grade marker",
+        "wording": "Share of selected balancing services procured day-ahead or nearer rose.",
+        "drill_down": "Product inclusion, derogation source, procurement results and competition basis."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-performance26",
+          "identity": "DOT12-S-8850354d5d94bd222790",
+          "exact_locator": "PDF pp63–64, Reported Metric 11 scope and table",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-23",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "strategy/forces/outcomes",
+      "classification": "issuer-reported metric/observation; independent performance review not passed",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "FY26 End-Scheme Report wind-forecast error (BMU wind forecast APE) 4.58% over BP3 vs previous five-year average 4.71%; March 2026 4.20% vs 5.18% benchmark. BP3 reports comparator is not Ofgem performance threshold. These forecast values are for the defined BMU wind population, not nationwide all-wind actuals.",
+      "metrics": [
+        {
+          "metric": "BMU wind forecast APE",
+          "values": {
+            "BP3 actual": 4.58,
+            "five-year reference": 4.71,
+            "March 2026 actual": 4.2,
+            "March five-year reference": 5.18
+          },
+          "unit": "percent",
+          "basis": "reported"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-performance26",
+          "locator": "PDF pp33–34, Reported Metric 3 methods, monthly table and commentary"
+        }
+      ],
+      "reporting_period": "FY26 and previous five years",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Self-reported forecast accuracy; comparator method specific; no implication for whole dispatch or revenue; no grade.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Two comparison rows, same metric denominator; no mixed-demand absolute error graphic",
+        "wording": "Forecast accuracy is measured for a specified wind-unit population.",
+        "drill_down": "Metric definition, prior benchmark and revision; independent source review."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-performance26",
+          "identity": "DOT12-S-8850354d5d94bd222790",
+          "exact_locator": "PDF pp33–34, Reported Metric 3 methods, monthly table and commentary",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-24",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "strategy/forces/outcomes",
+      "classification": "issuer-reported cost outturn; attributed drivers are issuer analysis, not independently validated causal force",
+      "novelty": "material enrichment of prior candidate; repeated anchors excluded from net-new measure count",
+      "observation": "Issuer balancing outturn explains FY26 annual thermal 2.0bn (+15%), voltage 366m (+23%), reserve 375m (-7%), response 267m (+36%), restoration 66m (+75%), inertia 41m (+1%), other 33m; volume/requirements and competition explain cost movement per issuer, not independently causal. The statutory note and C9 narrower report have distinct measures.",
+      "metrics": [
+        {
+          "metric": "balancing cost components",
+          "values": {
+            "thermal": 2000,
+            "voltage": 366,
+            "reserve": 375,
+            "response": 267,
+            "restoration": 66,
+            "inertia": 41,
+            "other": 33
+          },
+          "unit": "GBP million",
+          "basis": "reported rounded"
+        },
+        {
+          "metric": "annual change",
+          "values": {
+            "thermal": 15,
+            "voltage": 23,
+            "reserve": -7,
+            "response": 36,
+            "restoration": 75,
+            "inertia": 1
+          },
+          "unit": "percent",
+          "basis": "reported"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-outturn",
+          "locator": "PDF p6 cost component, annual change and drivers; p8 price vs volume analysis"
+        },
+        {
+          "source_id": "D12-NESO-S-annual26",
+          "locator": "PDF/printed p132 note3 statutory total; scope comparator only"
+        }
+      ],
+      "reporting_period": "FY26 vs FY25",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Rounded cost components sum 3,148m, not exactly 3,131m statutory; no forced reconciliation. Drivers are issuer interpretation, not verified causality/PESTLE. C9 spend narrower.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Forces / Landscape",
+        "graphic": "Cost-component table with rounding; not pie without common exact denominator",
+        "wording": "Higher requirements and balancing volumes drove reported costs; reserve costs fell.",
+        "drill_down": "Outturn definitions, methodology, financial scope and independent comparator."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-outturn",
+          "identity": "DOT12-S-6b3b7b37a69975c13c81",
+          "exact_locator": "PDF p6 cost component, annual change and drivers; p8 price vs volume analysis",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed p132 note3 statutory total; scope comparator only",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-25",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "strategy/forces/outcomes",
+      "classification": "issuer quantified modeled benefit/estimate; not booked or independently corroborated",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "FY26 outturn report quantified £891m consumer balancing cost savings from initiatives: £356m TO capability work, £164m inertia-requirement change, £128m Network Services, £37m reserve/flex markets, £207m trading. Listed amounts total £892m (reported rounded), report £430m thermal-constraint subset. Treat as issuer-estimated counterfactual benefit, not actual booked savings, GVA or revenue.",
+      "metrics": [
+        {
+          "metric": "headline quantified savings",
+          "values": {
+            "FY26": 891
+          },
+          "unit": "GBP million",
+          "basis": "issuer quantified modeled benefit"
+        },
+        {
+          "metric": "reported component estimates",
+          "values": {
+            "TO work": 356,
+            "inertia": 164,
+            "network services": 128,
+            "reserve/flex": 37,
+            "trading": 207
+          },
+          "unit": "GBP million",
+          "basis": "reported rounded quantified modeled benefit"
+        },
+        {
+          "metric": "thermal subset",
+          "values": {
+            "FY26": 430
+          },
+          "unit": "GBP million",
+          "basis": "issuer modeled subset; not additive"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-outturn",
+          "locator": "PDF p4 quantified savings graphic and note; p3 executive summary"
+        }
+      ],
+      "reporting_period": "FY26",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Method-specific counterfactual, independently unvalidated; rounding 1m; no claim cash or realized investor gain. Avoid combining annual £891m with separately planned benefits.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "Table of modeled savings vs rounded headline with basis flag; no additive headline",
+        "wording": "NESO estimates avoided cost from specified interventions; these are not cash flows.",
+        "drill_down": "Counterfactual method and individual programme evaluation; independent corroboration."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-outturn",
+          "identity": "DOT12-S-6b3b7b37a69975c13c81",
+          "exact_locator": "PDF p4 quantified savings graphic and note; p3 executive summary",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-26",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "supplier/customer/contract",
+      "classification": "issuer-reported fact",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "C9 v2 report distinguishes stability procurement phases: Jan 2020 Phase1 all contracts commenced, two expired at FY26 end; Phase2 awarded Feb 2022, 10 contracts/4 commercial providers, 7 live as reported; Phase3 concluded Nov 2022, service not yet commenced. The intended Phase2/3 service horizons differ, and physical inertia/short circuit quantities must not be summed across unlike units.",
+      "metrics": [
+        {
+          "metric": "phase2 contracts awarded/live",
+          "values": {
+            "awarded": 10,
+            "live at report": 7
+          },
+          "unit": "contracts",
+          "basis": "reported"
+        },
+        {
+          "metric": "phase2 providers",
+          "values": {
+            "award": 4
+          },
+          "unit": "providers",
+          "basis": "reported"
+        },
+        {
+          "metric": "phase1 expired",
+          "values": {
+            "at FY26 end": 2
+          },
+          "unit": "contracts",
+          "basis": "reported"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-balance26",
+          "locator": "PDF/printed p50 section7 Stability"
+        }
+      ],
+      "reporting_period": "January 2020, February/November 2022 awards; status report 27 Oct 2026",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "No live status for remainder or phase3 date beyond report. No supplier names from this section; no sum with mid-term rounds.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Award/commenced/expired timeline with phase labels, no site details",
+        "wording": "Stability contracts have separate delivery stages; awards are not live capacity.",
+        "drill_down": "C9 status and later contract-specific confirmation; verify which legal providers and terms."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-balance26",
+          "identity": "DOT12-S-12325293c92884d0fbb5",
+          "exact_locator": "PDF/printed p50 section7 Stability",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-27",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "supplier/customer/contract",
+      "classification": "issuer award/results factual disclosure; future estimates, service start and delivery state separate",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "Y-1 stability market Round 2 awarded five contracts across four providers, declared 7.3 GVA.s inertia, estimated total cost £10.3m and projected consumer savings up to £44.4m, delivery window Oct 2026–Sep 2027. Award table selects named commercial legal entities RWE Generation UK PLC, Statkraft UK Limited, Uniper UK Limited (two selections) and VPI Immingham B Limited. Different start dates in October 2026/April 2027, not guaranteed live status.",
+      "metrics": [
+        {
+          "metric": "round2 awards",
+          "values": {
+            "round2": 5
+          },
+          "unit": "contracts",
+          "basis": "reported"
+        },
+        {
+          "metric": "round2 providers",
+          "values": {
+            "round2": 4
+          },
+          "unit": "providers",
+          "basis": "reported"
+        },
+        {
+          "metric": "inertia",
+          "values": {
+            "round2": 7.3
+          },
+          "unit": "GVA.s",
+          "basis": "reported"
+        },
+        {
+          "metric": "estimated contract cost",
+          "values": {
+            "round2": 10.3
+          },
+          "unit": "GBP million",
+          "basis": "aggregate estimated"
+        },
+        {
+          "metric": "projected savings ceiling",
+          "values": {
+            "round2": 44.4
+          },
+          "unit": "GBP million",
+          "basis": "estimated upper bound"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-stability",
+          "locator": "24 Feb 2026 award article, first paragraph"
+        },
+        {
+          "source_id": "D12-NESO-S-stability_round2",
+          "locator": "Main Table cells B14,N14; B16,N16; B27,N27; B30,N30; B34,N34; G rows start dates; Option Selected"
+        },
+        {
+          "source_id": "D12-NESO-S-stability_mid",
+          "locator": "Round2 delivery year and published results index"
+        }
+      ],
+      "reporting_period": "award 2026-02-24; delivery Oct 2026–Sep 2027",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Published tender selections not signed contract texts or verified supplied service; no contract prices by provider or current operation; group mapping hold.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Inside / Forces",
+        "graphic": "Contract cohort table, aggregate only with status Awarded/planned delivery",
+        "wording": "Four named provider entities, five selections; future savings are estimated.",
+        "drill_down": "Award rows and later service-status/contract documents; no pipeline or inferred sales lead."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-stability",
+          "identity": "DOT12-S-357b55616431d6c2d0fb",
+          "exact_locator": "24 Feb 2026 award article, first paragraph",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-stability_round2",
+          "identity": "DOT12-S-dc25e3ea2075e9b53900",
+          "exact_locator": "Main Table cells B14,N14; B16,N16; B27,N27; B30,N30; B34,N34; G rows start dates; Option Selected",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-stability_mid",
+          "identity": "DOT12-S-7247ea54b5ae49e069da",
+          "exact_locator": "Round2 delivery year and published results index",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-28",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "supplier/customer/contract",
+      "classification": "issuer award/results factual disclosure; future estimates, service start and delivery state separate",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "Round3 Y-1 award table publication 27 Nov 2026; issuer landing reports 15 contracts across nine providers, estimated total £31.0m, 18.1 GVA.s inertia, five grid-forming battery awards, projected benefits up to £112.6m, delivery from 1 Oct 2027. Table shows 15 selected rows, including Uniper UK Ltd twice (rows19–20), Lakeside Energy Storage Ltd (10), PIVOTED POWER LLP (15), and three distinct Zenobe legal names (22–24). Provider-group count nine cannot be replicated by distinct legal-name count; keep nine issuer group/provider count and legal names as disclosed without invented mapping.",
+      "metrics": [
+        {
+          "metric": "award contracts",
+          "values": {
+            "round3": 15
+          },
+          "unit": "contracts",
+          "basis": "reported"
+        },
+        {
+          "metric": "issuer provider count",
+          "values": {
+            "round3": 9
+          },
+          "unit": "providers; issuer grouping",
+          "basis": "reported"
+        },
+        {
+          "metric": "battery contracts",
+          "values": {
+            "round3": 5
+          },
+          "unit": "contracts",
+          "basis": "reported"
+        },
+        {
+          "metric": "inertia",
+          "values": {
+            "round3": 18.1
+          },
+          "unit": "GVA.s",
+          "basis": "reported"
+        },
+        {
+          "metric": "estimated contract total",
+          "values": {
+            "round3": 31.0
+          },
+          "unit": "GBP million",
+          "basis": "estimated aggregate"
+        },
+        {
+          "metric": "consumer benefit ceiling",
+          "values": {
+            "round3": 112.6
+          },
+          "unit": "GBP million",
+          "basis": "estimated upper bound"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-stability_mid",
+          "locator": "Round3 Step4 and dated Round3 Results Table 27 Nov 2026"
+        },
+        {
+          "source_id": "D12-NESO-S-stability_round3",
+          "locator": "Assessment Outcome [trailing space]; selected rows3,6,7,10,11,14–17,19–24; column A name, O outcome, G start date; limited named examples"
+        }
+      ],
+      "reporting_period": "announced Nov 2026; delivery from 2027-10-01",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "No live delivery/actual savings; do not infer group parent or tender winner beyond specified selections. Legal/provider grouping discrepancy held. No full workbook copied.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Inside / Forces",
+        "graphic": "Cohort rows aggregate and selected legal names, keep provider grouping caveat",
+        "wording": "Round3 awards include first battery contracts, with service scheduled for 2027.",
+        "drill_down": "Tender result and legal entity verification; provider grouping/source eligibility and later contract states."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-stability_mid",
+          "identity": "DOT12-S-7247ea54b5ae49e069da",
+          "exact_locator": "Round3 Step4 and dated Round3 Results Table 27 Nov 2026",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-stability_round3",
+          "identity": "DOT12-S-6f6f18882dd53e0947b7",
+          "exact_locator": "Assessment Outcome [trailing space]; selected rows3,6,7,10,11,14–17,19–24; column A name, O outcome, G start date; limited named examples",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "hold_boundary": "Award headline and named selected legal parties are bounded facts; provider-group reconciliation held.",
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D12-NESO-29",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "strategy/forces/outcomes",
+      "classification": "issuer-disclosed dated plan/forecast; not actual",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "Issuer’s first NESO1 plan is effective April 2026–March 2028; May 2026 republished cost narrative says detailed FY27 forecast aligns to November £762m envelope, with £16m additional forecast spend for previously excluded uncertain programmes. The republished narrative describes Board approval as baseline; this is a revised forecast, not actual statutory cost.",
+      "metrics": [
+        {
+          "metric": "original FY27 cost envelope",
+          "values": {
+            "Nov 2025 plan": 762
+          },
+          "unit": "GBP million",
+          "basis": "issuer forecast envelope"
+        },
+        {
+          "metric": "additional forecast spend",
+          "values": {
+            "May 2026": 16
+          },
+          "unit": "GBP million",
+          "basis": "issuer plan revision"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-bp1_landing",
+          "locator": "publication index May 29 2026 republished Annex6"
+        },
+        {
+          "source_id": "D12-NESO-S-cost_narrative_repub",
+          "locator": "PDF pp1,4, NESO1 Plan Cost Overview"
+        }
+      ],
+      "reporting_period": "FY27 forecast; Nov 2025 and May 2026 revisions",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Do not add to balancing/outturn or treat as new spend/authority; verify latest Ofgem allowance, cost template and mid-year outturn independently.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Forces / Landscape",
+        "graphic": "Revision timeline; not actual-vs-budget without matched definitions",
+        "wording": "NESO1 cost plan revised as uncertain programme timing clarified.",
+        "drill_down": "Revised Annex6, latest funding decision and like-for-like actual reporting."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-bp1_landing",
+          "identity": "DOT12-S-2a4721f66fbfbd72eb15",
+          "exact_locator": "publication index May 29 2026 republished Annex6",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-cost_narrative_repub",
+          "identity": "DOT12-S-1b43b35c3f7af8260115",
+          "exact_locator": "PDF pp1,4, NESO1 Plan Cost Overview",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NESO-30",
+      "enterprise": "NESO",
+      "existing_route": "energy/neso",
+      "field": "strategy/forces/outcomes",
+      "classification": "issuer-reported metric/observation; independent performance review not passed",
+      "novelty": "new candidate group; deduped against Wave04 NESO observations",
+      "observation": "FY26 annual report reports 59% of stakeholder survey respondents said NESO had met or exceeded their expectations, identified as disappointing, reflecting challenges where delivery depends on wider reform. Board oversight of full transitional/operational agreements exit from National Grid remained FY27 priority. These are reported stakeholder perception and planned management action, not independently measured service success, contract expiry or PESTLE force.",
+      "metrics": [
+        {
+          "metric": "stakeholder Customer Trust Index: met or exceeded expectations",
+          "values": {
+            "FY26": 59
+          },
+          "unit": "percent of respondents",
+          "basis": "issuer-reported survey result"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "D12-NESO-S-annual26",
+          "locator": "PDF/printed p21 stakeholder feedback paragraph; p71 FY27 priorities"
+        }
+      ],
+      "reporting_period": "FY26 and FY27 plan",
+      "scope": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "limitations": "Survey question exact denominator/respondent profile not established; no benchmark grade or causal claim. Agreements’ exact dates, owners/values and termination not disclosed.",
+      "source_status": "candidate/not admitted; owner lifecycle and exact claim review required",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "No chart until denominator/full question established; dated observation and plan separate",
+        "wording": "Stakeholder confidence and full separation remain tracked challenges.",
+        "drill_down": "Survey methodology, FY27 separation delivery progress and operational-services agreement evidence."
+      },
+      "claim_use": "research only; not for runtime projection or commercial intent",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed p21 stakeholder feedback paragraph; p71 FY27 priorities",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    }
+  ],
+  "qa": {
+    "stated_claim_groups": 30,
+    "new_material_candidate_groups": 30,
+    "qualification": "30 reviewed groups, each materially extends retained NESO coverage; no count of individual repeated metric anchors; novelty after all-PR/pilot dedup still subject to parent review; seven fields materially researched, no certified closures of completeness or rendered coverage.",
+    "original_capture_count": 37,
+    "http200_count": 37,
+    "clean_direct_no_query_count": 37,
+    "claim_source_count": 21,
+    "context_only_sources": 16,
+    "admissions": 0,
+    "canonical_writes": 0,
+    "new_enterprise_names": 0,
+    "full_twins": 0,
+    "strengthened_existing_partial_profiles": 1,
+    "retained_claim_reuse": "6 prior candidate EN04-NES01..06 reviewed and used as dedup/reconciliation anchors; p59-neso-remit conditional pointer context only; no owner-approved eligible observations established. Exact re-used prior original bytes: annual26 and balance26 (matched SHA). No claim that new material was previously eligible.",
+    "checks": [
+      "37 original clean captures, 37 HTTP200, request and final URLs without query strings; sha256 actual bytes, retrieval timestamps recorded; raw documents are NOT artefact contents.",
+      "All 30 IDs unique and linked to used source IDs; dates named where document/official index provides them; undated live page or unidentified revision explicitly held.",
+      "FY25 RFRP allowed–collected 3308.2–2820.2=488.0; profit bridge -291 plus listed adjustments = -0.1 rounded; expenditure bridge 3519 to469.7 exactly reported precision.",
+      "FY25/FY26 statutory before-exception cost stack 3327/3945 and cash flow 25/4 reconcile; assets minus liabilities and payroll/intangible components independently checked.",
+      "BSUoS concentration: 1499/2820=53.16%, 1958/3720=52.63%, rounded; disclosed customer identity remains anonymous.",
+      "Quantified modeled saving components sum £892m vs £891m headline (rounded), thermal subset nonadditive; outturn component rounded sum differs from statutory note.",
+      "Round2 tender table selects 5 rows, 4 named entities; Round3 15 selected rows, issuer reports nine provider groups, legal-name mapping not inferred. No signed contracts or service-live claims from tender selection.",
+      "Cross-strand NGET role D12-NG-07 corroborated not duplicate new edge; DESNZ and Ofgem authority/assessment not repeated.",
+      "P6.1: statutory revenue and gross tariff pass-through are not GVA. Public operator/planner role distinct from transmission owners, generator, supplier/network; no SIC or official partition asserted; preserve query-bearing ONS workbook hold.",
+      "Production Contract v1 integrated; v2 schedule is proposed obligation checklist and no authority to promote. Research-only material; no canonical/runtime/Source changes or commercial Opportunity."
+    ]
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "run_index": 98,
+  "wave": 7,
+  "slot_local": "2027-01-01T06:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "369c107328d929f87b54e06462b434cf61c15a22",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only candidate; no Source admission, eligible operation expansion, canonical/model/served change, certification, integration, release or deployment.",
+  "P6.1": {
+    "current_host": "SIC 2007 K64 financial service activities, K65 insurance and pensions, K66 financial/insurance auxiliaries; related N roles. 2024 candidate UK output weights are not current-price GVA, not allocation to bank rows. No P6.1 runtime update. Retained current P6 broad roles & unweighted banking splits; held query-bearing ONS workbook remains untouched.",
+    "partitions": [
+      {
+        "role": "Bank/group/legal subsidiary/card payment and securitisation funding",
+        "qualification": "Separate MBNA entity, legal parent, internal treasury and receivable vehicle; avoid double counting consolidated and subsidiary, fees/stock vs output."
+      },
+      {
+        "role": "Fund client/authorized manager/depositary/custodian/delegated provider",
+        "qualification": "Different roles and reporting subjects, not ownership or realised income; keep legal entity and appointment state."
+      },
+      {
+        "role": "Wider UK financial services enabling, infrastructure and consumer/guarantee roles",
+        "qualification": "Role census and activity distinct from SIC; balance/volume/capital/debt/guarantee exposure not output, GDP, or GVA. No narrower additive candidate value."
+      }
+    ]
+  },
+  "P6.2": {
+    "native_existing": "Landscape/Inside/Forces; exact route scopes from R92; independent original/source/semantic/model/HUS QA before any served change. No new routes or visuals rendered.",
+    "presentation_links": [
+      {
+        "strand": "LBG",
+        "id": "R98-LBG-C09",
+        "kind": "presentation",
+        "classification": "recommendation",
+        "record": {
+          "artifact": "2027-01-01-run-98-banking-certification-lloyds-context.json",
+          "json_pointer": "$.context_items[8]"
+        },
+        "source_refs": [],
+        "requirement_ids": [
+          "R74-LBG-F01",
+          "R74-LBG-F02",
+          "R74-LBG-F05",
+          "R74-LBG-F06",
+          "R74-LBG-F08",
+          "R74-LBG-F21",
+          "R74-LBG-M05",
+          "R74-LBG-M20",
+          "R74-LBG-P01",
+          "R74-LBG-P02",
+          "R74-LBG-P03",
+          "R74-LBG-P05"
+        ],
+        "group_ids": [
+          "R98-LBG-2022-flow",
+          "R98-LBG-2023-flow",
+          "R98-LBG-2024-flow",
+          "R98-LBG-2025-flow",
+          "R98-LBG-2023-flow-reval",
+          "R98-LBG-2024-flow-reval",
+          "R98-LBG-2025-flow-reval",
+          "R98-LBG-2022-balance",
+          "R98-LBG-2023-balance",
+          "R98-LBG-2024-balance",
+          "R98-LBG-2025-balance",
+          "R98-LBG-2022-credit",
+          "R98-LBG-2023-credit",
+          "R98-LBG-2024-credit",
+          "R98-LBG-2025-credit",
+          "R98-LBG-2023-credit-reval",
+          "R98-LBG-2024-credit-reval",
+          "R98-LBG-2025-credit-reval",
+          "R98-LBG-2022-exposure",
+          "R98-LBG-2023-exposure",
+          "R98-LBG-2024-exposure",
+          "R98-LBG-2025-exposure",
+          "R98-LBG-2022-dividend",
+          "R98-LBG-2023-dividend",
+          "R98-LBG-2024-dividend",
+          "R98-LBG-2025-dividend",
+          "R98-LBG-2024-funding-reval",
+          "R98-LBG-2025-funding-reval"
+        ]
+      },
+      {
+        "strand": "NWG",
+        "id": "R98-NWG-C14",
+        "kind": "presentation",
+        "classification": "recommendation",
+        "record": {
+          "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+          "json_pointer": "$.context_items[13]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R98-NWG-S-PSC",
+            "location": "Persons with significant control: active NatWest Group plc entry; ceased Royal Bank of Scotland International (Holdings) Limited entry; ceased NatWest Group plc entry"
+          },
+          {
+            "source_id": "R98-NWG-S-FILE",
+            "location": "Company results: rows 2 Dec 2026 AP01/TM01; 12 Oct 2026 TM01; 18 Jun 2026 PSC05; 13 May 2026 PSC02/PSC07; 19 Dec 2025 SH20/SH19/CAP-SS/RESOLUTIONS"
+          },
+          {
+            "source_id": "R98-NWG-S-LIF1",
+            "location": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 6 Jan 2026; withdrawn prior statements"
+          },
+          {
+            "source_id": "R98-NWG-S-LIF2",
+            "location": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 5 Jan 2026; withdrawn prior statements"
+          },
+          {
+            "source_id": "R98-NWG-S-LGOVER",
+            "location": "Overview: Company status/type; Accounts; Nature of business (SIC); Previous company names"
+          }
+        ],
+        "requirement_ids": [
+          "R74-NWG-F01",
+          "R74-NWG-F02",
+          "R74-NWG-F08",
+          "R74-NWG-F10",
+          "R74-NWG-F22",
+          "R74-NWG-F29",
+          "R74-NWG-F30",
+          "R74-NWG-P01",
+          "R74-NWG-P05",
+          "R74-NWG-M02",
+          "R74-NWG-M03",
+          "R74-NWG-M20"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "UKB",
+        "id": "R98-UKB-C22",
+        "kind": "presentation",
+        "classification": "recommendation",
+        "record": {
+          "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+          "json_pointer": "$.context_items[21]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R98-UKB-S-HMT202526D",
+            "location": "Table2.G fn9; Table3.A; Table3.O; paras1.8–1.15"
+          },
+          {
+            "source_id": "R98-UKB-S-REFORM2026OUT",
+            "location": "ch2; ch9–11 policy response"
+          }
+        ],
+        "requirement_ids": [
+          "UKB-03",
+          "UKB-04",
+          "UKB-05",
+          "UKB-06",
+          "UKB-07",
+          "UKB-09",
+          "UKB-11",
+          "UKB-12",
+          "UKB-15",
+          "UKB-17",
+          "UKB-18",
+          "UKB-19",
+          "UKB-21",
+          "UKB-22",
+          "UKB-23"
+        ],
+        "group_ids": []
+      }
+    ],
+    "restrictions": "Do not imply target or contracted quote achieved result, payment cash revenue, lender role customer ownership, or unverified current status."
+  }
+}

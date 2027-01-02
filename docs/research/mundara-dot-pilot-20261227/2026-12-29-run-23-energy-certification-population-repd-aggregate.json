@@ -1,0 +1,3797 @@
+{
+  "population_scope": "UK renewable/storage planning records, not legal entity or project ownership census",
+  "source_ids": [
+    "R23-UKE-REPDCSV",
+    "R23-UKE-REPDXLSX"
+  ],
+  "method": "CSV cp1252 exact header; trim surrounding whitespace for categorical aggregation, exact duplicate Ref ID once only. Capacity coercion numeric, blank/non-numeric excluded from sum, missing preserved; XLSX ID multiplicities independently confirmed. Sum within categories only; no multi-status grand total, no overlaps corrected absent owner reconciliation.",
+  "raw_lines": 14968,
+  "unique_ids": 14967,
+  "duplicate_id": "7679",
+  "duplicate_csv_physical_lines": [
+    7112,
+    7113
+  ],
+  "xlsx_id_multiplicity_matches_csv": true,
+  "missing_capacity_rows": 1367,
+  "missing_country_ids": [
+    "1613"
+  ],
+  "literal_operator_labels_raw": 7020,
+  "literal_operator_labels_trimmed": 6925,
+  "technology_types": 25,
+  "short_statuses": 15,
+  "nonempty_reapplication_new_ref": 862,
+  "nonempty_reapplication_old_ref": 691,
+  "nonempty_colocation_ref": 1577,
+  "status_summary": [
+    {
+      "Development Status (short)": "Abandoned",
+      "unique_ref_ids": 390,
+      "known_capacity_rows": 371,
+      "missing_capacity_rows": 19,
+      "sum_reported_MWelec_known_capacity": 7764.93
+    },
+    {
+      "Development Status (short)": "Appeal Lodged",
+      "unique_ref_ids": 7,
+      "known_capacity_rows": 6,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 451.8
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "unique_ref_ids": 317,
+      "known_capacity_rows": 313,
+      "missing_capacity_rows": 4,
+      "sum_reported_MWelec_known_capacity": 5527.1
+    },
+    {
+      "Development Status (short)": "Appeal Withdrawn",
+      "unique_ref_ids": 49,
+      "known_capacity_rows": 49,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 883.7
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "unique_ref_ids": 965,
+      "known_capacity_rows": 896,
+      "missing_capacity_rows": 69,
+      "sum_reported_MWelec_known_capacity": 20630.6
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "unique_ref_ids": 1456,
+      "known_capacity_rows": 1206,
+      "missing_capacity_rows": 250,
+      "sum_reported_MWelec_known_capacity": 91264.76
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "unique_ref_ids": 687,
+      "known_capacity_rows": 637,
+      "missing_capacity_rows": 50,
+      "sum_reported_MWelec_known_capacity": 14238.75
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "unique_ref_ids": 6243,
+      "known_capacity_rows": 5480,
+      "missing_capacity_rows": 763,
+      "sum_reported_MWelec_known_capacity": 155492.69
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "unique_ref_ids": 33,
+      "known_capacity_rows": 33,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1259.2
+    },
+    {
+      "Development Status (short)": "No Application Made",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "No Application Required",
+      "unique_ref_ids": 15,
+      "known_capacity_rows": 5,
+      "missing_capacity_rows": 10,
+      "sum_reported_MWelec_known_capacity": 62.6
+    },
+    {
+      "Development Status (short)": "Operational",
+      "unique_ref_ids": 3162,
+      "known_capacity_rows": 3107,
+      "missing_capacity_rows": 55,
+      "sum_reported_MWelec_known_capacity": 59203.06
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "unique_ref_ids": 332,
+      "known_capacity_rows": 316,
+      "missing_capacity_rows": 16,
+      "sum_reported_MWelec_known_capacity": 4531.0
+    },
+    {
+      "Development Status (short)": "Revised",
+      "unique_ref_ids": 839,
+      "known_capacity_rows": 768,
+      "missing_capacity_rows": 71,
+      "sum_reported_MWelec_known_capacity": 16751.36
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "unique_ref_ids": 471,
+      "known_capacity_rows": 413,
+      "missing_capacity_rows": 58,
+      "sum_reported_MWelec_known_capacity": 29321.59
+    }
+  ],
+  "status_technology_country_summary": [
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "England",
+      "unique_ref_ids": 26,
+      "known_capacity_rows": 25,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 329.3
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 3.0
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2.9
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 18.3
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "England",
+      "unique_ref_ids": 28,
+      "known_capacity_rows": 26,
+      "missing_capacity_rows": 2,
+      "sum_reported_MWelec_known_capacity": 76.2
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2.5
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Battery",
+      "Country": "England",
+      "unique_ref_ids": 32,
+      "known_capacity_rows": 28,
+      "missing_capacity_rows": 4,
+      "sum_reported_MWelec_known_capacity": 1162.09
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Battery",
+      "Country": "Scotland",
+      "unique_ref_ids": 11,
+      "known_capacity_rows": 10,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 236.8
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Battery",
+      "Country": "Wales",
+      "unique_ref_ids": 4,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 4,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "England",
+      "unique_ref_ids": 45,
+      "known_capacity_rows": 45,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2429.16
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2.0
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Scotland",
+      "unique_ref_ids": 9,
+      "known_capacity_rows": 9,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 100.7
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Wales",
+      "unique_ref_ids": 8,
+      "known_capacity_rows": 8,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 460.4
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "EfW Incineration",
+      "Country": "England",
+      "unique_ref_ids": 11,
+      "known_capacity_rows": 9,
+      "missing_capacity_rows": 2,
+      "sum_reported_MWelec_known_capacity": 133.1
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Hydrogen",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 105.0
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Hydrogen",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Hydrogen",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Landfill Gas",
+      "Country": "England",
+      "unique_ref_ids": 4,
+      "known_capacity_rows": 4,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 8.4
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Landfill Gas",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2.0
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Large Hydro",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 7.5
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Shoreline Wave",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 4.0
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Small Hydro",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.0
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Small Hydro",
+      "Country": "Scotland",
+      "unique_ref_ids": 7,
+      "known_capacity_rows": 7,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 13.1
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "England",
+      "unique_ref_ids": 94,
+      "known_capacity_rows": 94,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 561.83
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 4,
+      "known_capacity_rows": 4,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 38.5
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Scotland",
+      "unique_ref_ids": 16,
+      "known_capacity_rows": 15,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 91.0
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Wales",
+      "unique_ref_ids": 17,
+      "known_capacity_rows": 17,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 101.95
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Tidal Stream",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.2
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Tidal Stream",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2.5
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Tidal Stream",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 10.0
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Wind Offshore",
+      "Country": "England",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 348.0
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Wind Onshore",
+      "Country": "England",
+      "unique_ref_ids": 21,
+      "known_capacity_rows": 21,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 194.2
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Wind Onshore",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 5,
+      "known_capacity_rows": 5,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 48.5
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Wind Onshore",
+      "Country": "Scotland",
+      "unique_ref_ids": 23,
+      "known_capacity_rows": 23,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1164.3
+    },
+    {
+      "Development Status (short)": "Abandoned",
+      "Technology Type": "Wind Onshore",
+      "Country": "Wales",
+      "unique_ref_ids": 5,
+      "known_capacity_rows": 5,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 105.5
+    },
+    {
+      "Development Status (short)": "Appeal Lodged",
+      "Technology Type": "Battery",
+      "Country": "England",
+      "unique_ref_ids": 3,
+      "known_capacity_rows": 3,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 211.8
+    },
+    {
+      "Development Status (short)": "Appeal Lodged",
+      "Technology Type": "Battery",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Appeal Lodged",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 40.0
+    },
+    {
+      "Development Status (short)": "Appeal Lodged",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 200.0
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "Scotland",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 28.0
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "England",
+      "unique_ref_ids": 4,
+      "known_capacity_rows": 4,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 5.5
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.0
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "Battery",
+      "Country": "England",
+      "unique_ref_ids": 5,
+      "known_capacity_rows": 3,
+      "missing_capacity_rows": 2,
+      "sum_reported_MWelec_known_capacity": 154.9
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "Battery",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "Battery",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 38.0
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "England",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 31.0
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 80.9
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "EfW Incineration",
+      "Country": "England",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 50.5
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "EfW Incineration",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 4.0
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "Fuel Cell (Hydrogen)",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2.0
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "Small Hydro",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2.0
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "England",
+      "unique_ref_ids": 82,
+      "known_capacity_rows": 82,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 836.2
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 6.2
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Scotland",
+      "unique_ref_ids": 4,
+      "known_capacity_rows": 4,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 34.8
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Wales",
+      "unique_ref_ids": 5,
+      "known_capacity_rows": 5,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 18.4
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "Wind Onshore",
+      "Country": "England",
+      "unique_ref_ids": 65,
+      "known_capacity_rows": 65,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 900.3
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "Wind Onshore",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 13,
+      "known_capacity_rows": 13,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 189.0
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "Wind Onshore",
+      "Country": "Scotland",
+      "unique_ref_ids": 108,
+      "known_capacity_rows": 107,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 2839.2
+    },
+    {
+      "Development Status (short)": "Appeal Refused",
+      "Technology Type": "Wind Onshore",
+      "Country": "Wales",
+      "unique_ref_ids": 16,
+      "known_capacity_rows": 16,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 305.2
+    },
+    {
+      "Development Status (short)": "Appeal Withdrawn",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "England",
+      "unique_ref_ids": 3,
+      "known_capacity_rows": 3,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 58.0
+    },
+    {
+      "Development Status (short)": "Appeal Withdrawn",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 18.0
+    },
+    {
+      "Development Status (short)": "Appeal Withdrawn",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "England",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 5.0
+    },
+    {
+      "Development Status (short)": "Appeal Withdrawn",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 40.0
+    },
+    {
+      "Development Status (short)": "Appeal Withdrawn",
+      "Technology Type": "EfW Incineration",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 5.0
+    },
+    {
+      "Development Status (short)": "Appeal Withdrawn",
+      "Technology Type": "EfW Incineration",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 49.0
+    },
+    {
+      "Development Status (short)": "Appeal Withdrawn",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "England",
+      "unique_ref_ids": 7,
+      "known_capacity_rows": 7,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 61.3
+    },
+    {
+      "Development Status (short)": "Appeal Withdrawn",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 5.0
+    },
+    {
+      "Development Status (short)": "Appeal Withdrawn",
+      "Technology Type": "Wind Onshore",
+      "Country": "England",
+      "unique_ref_ids": 15,
+      "known_capacity_rows": 15,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 204.0
+    },
+    {
+      "Development Status (short)": "Appeal Withdrawn",
+      "Technology Type": "Wind Onshore",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 7,
+      "known_capacity_rows": 7,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 112.4
+    },
+    {
+      "Development Status (short)": "Appeal Withdrawn",
+      "Technology Type": "Wind Onshore",
+      "Country": "Scotland",
+      "unique_ref_ids": 6,
+      "known_capacity_rows": 6,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 252.0
+    },
+    {
+      "Development Status (short)": "Appeal Withdrawn",
+      "Technology Type": "Wind Onshore",
+      "Country": "Wales",
+      "unique_ref_ids": 3,
+      "known_capacity_rows": 3,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 74.0
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "England",
+      "unique_ref_ids": 5,
+      "known_capacity_rows": 5,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 45.5
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 61.9
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "England",
+      "unique_ref_ids": 27,
+      "known_capacity_rows": 22,
+      "missing_capacity_rows": 5,
+      "sum_reported_MWelec_known_capacity": 54.0
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 4.6
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 5.4
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Battery",
+      "Country": "England",
+      "unique_ref_ids": 124,
+      "known_capacity_rows": 99,
+      "missing_capacity_rows": 25,
+      "sum_reported_MWelec_known_capacity": 5448.55
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Battery",
+      "Country": "Scotland",
+      "unique_ref_ids": 34,
+      "known_capacity_rows": 28,
+      "missing_capacity_rows": 6,
+      "sum_reported_MWelec_known_capacity": 1134.29
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Battery",
+      "Country": "Wales",
+      "unique_ref_ids": 10,
+      "known_capacity_rows": 7,
+      "missing_capacity_rows": 3,
+      "sum_reported_MWelec_known_capacity": 150.9
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "England",
+      "unique_ref_ids": 11,
+      "known_capacity_rows": 11,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 167.5
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 30.0
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Scotland",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 8.0
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "EfW Incineration",
+      "Country": "England",
+      "unique_ref_ids": 20,
+      "known_capacity_rows": 20,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 410.5
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "EfW Incineration",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 3,
+      "known_capacity_rows": 3,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 33.1
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "EfW Incineration",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 12.0
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "EfW Incineration",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 27.8
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Landfill Gas",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2.0
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Large Hydro",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 5.0
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Small Hydro",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 0.3
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Small Hydro",
+      "Country": "Scotland",
+      "unique_ref_ids": 6,
+      "known_capacity_rows": 6,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 13.9
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Small Hydro",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 0.6
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "England",
+      "unique_ref_ids": 291,
+      "known_capacity_rows": 273,
+      "missing_capacity_rows": 18,
+      "sum_reported_MWelec_known_capacity": 2998.09
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 4.1
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Scotland",
+      "unique_ref_ids": 8,
+      "known_capacity_rows": 7,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 256.6
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Wales",
+      "unique_ref_ids": 12,
+      "known_capacity_rows": 11,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 195.49
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Wind Offshore",
+      "Country": "England",
+      "unique_ref_ids": 3,
+      "known_capacity_rows": 3,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1850.0
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Wind Onshore",
+      "Country": "England",
+      "unique_ref_ids": 166,
+      "known_capacity_rows": 164,
+      "missing_capacity_rows": 2,
+      "sum_reported_MWelec_known_capacity": 1680.0
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Wind Onshore",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 18,
+      "known_capacity_rows": 17,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 251.25
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Wind Onshore",
+      "Country": "Scotland",
+      "unique_ref_ids": 166,
+      "known_capacity_rows": 161,
+      "missing_capacity_rows": 5,
+      "sum_reported_MWelec_known_capacity": 5128.62
+    },
+    {
+      "Development Status (short)": "Application Refused",
+      "Technology Type": "Wind Onshore",
+      "Country": "Wales",
+      "unique_ref_ids": 42,
+      "known_capacity_rows": 42,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 650.61
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "England",
+      "unique_ref_ids": 25,
+      "known_capacity_rows": 4,
+      "missing_capacity_rows": 21,
+      "sum_reported_MWelec_known_capacity": 12.7
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 4,
+      "known_capacity_rows": 3,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 1.5
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Battery",
+      "Country": "England",
+      "unique_ref_ids": 284,
+      "known_capacity_rows": 210,
+      "missing_capacity_rows": 74,
+      "sum_reported_MWelec_known_capacity": 24895.38
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Battery",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 16,
+      "known_capacity_rows": 11,
+      "missing_capacity_rows": 5,
+      "sum_reported_MWelec_known_capacity": 1069.7
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Battery",
+      "Country": "Scotland",
+      "unique_ref_ids": 130,
+      "known_capacity_rows": 120,
+      "missing_capacity_rows": 10,
+      "sum_reported_MWelec_known_capacity": 9687.0
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Battery",
+      "Country": "Wales",
+      "unique_ref_ids": 31,
+      "known_capacity_rows": 25,
+      "missing_capacity_rows": 6,
+      "sum_reported_MWelec_known_capacity": 1773.6
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Scotland",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 267.0
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "EfW Incineration",
+      "Country": "England",
+      "unique_ref_ids": 5,
+      "known_capacity_rows": 4,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 39.53
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "EfW Incineration",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 12.0
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Geothermal",
+      "Country": "England",
+      "unique_ref_ids": 3,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 2,
+      "sum_reported_MWelec_known_capacity": 5.0
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Hydrogen",
+      "Country": "England",
+      "unique_ref_ids": 9,
+      "known_capacity_rows": 8,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 449.0
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Hydrogen",
+      "Country": "Scotland",
+      "unique_ref_ids": 4,
+      "known_capacity_rows": 3,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 250.2
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Hydrogen",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Landfill Gas",
+      "Country": "England",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2.17
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Pumped Storage Hydroelectricity",
+      "Country": "Scotland",
+      "unique_ref_ids": 5,
+      "known_capacity_rows": 5,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 6000.0
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Shoreline Wave",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 20.0
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Shoreline Wave",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 7.0
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Small Hydro",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 0.2
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Small Hydro",
+      "Country": "Scotland",
+      "unique_ref_ids": 3,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 2,
+      "sum_reported_MWelec_known_capacity": 0.55
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Small Hydro",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 0.75
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "England",
+      "unique_ref_ids": 525,
+      "known_capacity_rows": 470,
+      "missing_capacity_rows": 55,
+      "sum_reported_MWelec_known_capacity": 14140.53
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 13,
+      "known_capacity_rows": 10,
+      "missing_capacity_rows": 3,
+      "sum_reported_MWelec_known_capacity": 103.14
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Scotland",
+      "unique_ref_ids": 50,
+      "known_capacity_rows": 43,
+      "missing_capacity_rows": 7,
+      "sum_reported_MWelec_known_capacity": 1089.46
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Wales",
+      "unique_ref_ids": 32,
+      "known_capacity_rows": 28,
+      "missing_capacity_rows": 4,
+      "sum_reported_MWelec_known_capacity": 439.24
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Tidal Stream",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 100.0
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Tidal Stream",
+      "Country": "Scotland",
+      "unique_ref_ids": 3,
+      "known_capacity_rows": 3,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 207.2
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Wind Offshore",
+      "Country": "Scotland",
+      "unique_ref_ids": 13,
+      "known_capacity_rows": 13,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 19658.0
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Wind Onshore",
+      "Country": "England",
+      "unique_ref_ids": 36,
+      "known_capacity_rows": 27,
+      "missing_capacity_rows": 9,
+      "sum_reported_MWelec_known_capacity": 281.22
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Wind Onshore",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 76,
+      "known_capacity_rows": 44,
+      "missing_capacity_rows": 32,
+      "sum_reported_MWelec_known_capacity": 309.13
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Wind Onshore",
+      "Country": "Scotland",
+      "unique_ref_ids": 150,
+      "known_capacity_rows": 140,
+      "missing_capacity_rows": 10,
+      "sum_reported_MWelec_known_capacity": 9616.31
+    },
+    {
+      "Development Status (short)": "Application Submitted",
+      "Technology Type": "Wind Onshore",
+      "Country": "Wales",
+      "unique_ref_ids": 25,
+      "known_capacity_rows": 22,
+      "missing_capacity_rows": 3,
+      "sum_reported_MWelec_known_capacity": 827.25
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "England",
+      "unique_ref_ids": 6,
+      "known_capacity_rows": 6,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 240.8
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 15.0
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "England",
+      "unique_ref_ids": 19,
+      "known_capacity_rows": 11,
+      "missing_capacity_rows": 8,
+      "sum_reported_MWelec_known_capacity": 29.3
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 3.0
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Scotland",
+      "unique_ref_ids": 3,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 2,
+      "sum_reported_MWelec_known_capacity": 1.0
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2.3
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Battery",
+      "Country": "England",
+      "unique_ref_ids": 100,
+      "known_capacity_rows": 81,
+      "missing_capacity_rows": 19,
+      "sum_reported_MWelec_known_capacity": 3322.9
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Battery",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 82.0
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Battery",
+      "Country": "Scotland",
+      "unique_ref_ids": 14,
+      "known_capacity_rows": 13,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 447.1
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Battery",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 249.0
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Biomass (co-firing)",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 170.0
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "England",
+      "unique_ref_ids": 15,
+      "known_capacity_rows": 15,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 295.9
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Scotland",
+      "unique_ref_ids": 4,
+      "known_capacity_rows": 4,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 247.5
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 15.0
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "EfW Incineration",
+      "Country": "England",
+      "unique_ref_ids": 10,
+      "known_capacity_rows": 10,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 150.9
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "EfW Incineration",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 14.7
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "EfW Incineration",
+      "Country": "Wales",
+      "unique_ref_ids": 4,
+      "known_capacity_rows": 4,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 94.4
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Hydrogen",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2.0
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Hydrogen",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 3.8
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Landfill Gas",
+      "Country": "England",
+      "unique_ref_ids": 5,
+      "known_capacity_rows": 5,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 9.4
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Large Hydro",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 10.7
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Large Hydro",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 5.0
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Shoreline Wave",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 3.0
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Small Hydro",
+      "Country": "England",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.8
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Small Hydro",
+      "Country": "Scotland",
+      "unique_ref_ids": 9,
+      "known_capacity_rows": 9,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 13.9
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Small Hydro",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.0
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "England",
+      "unique_ref_ids": 167,
+      "known_capacity_rows": 156,
+      "missing_capacity_rows": 11,
+      "sum_reported_MWelec_known_capacity": 1006.74
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 15.8
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Scotland",
+      "unique_ref_ids": 9,
+      "known_capacity_rows": 8,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 47.65
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Wales",
+      "unique_ref_ids": 11,
+      "known_capacity_rows": 10,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 40.59
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Tidal Stream",
+      "Country": "Scotland",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 9.2
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Unknown",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 4.0
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Wind Offshore",
+      "Country": "England",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1484.0
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Wind Offshore",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 108.0
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Wind Onshore",
+      "Country": "England",
+      "unique_ref_ids": 100,
+      "known_capacity_rows": 100,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1105.9
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Wind Onshore",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 36,
+      "known_capacity_rows": 32,
+      "missing_capacity_rows": 4,
+      "sum_reported_MWelec_known_capacity": 380.38
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Wind Onshore",
+      "Country": "Scotland",
+      "unique_ref_ids": 131,
+      "known_capacity_rows": 129,
+      "missing_capacity_rows": 2,
+      "sum_reported_MWelec_known_capacity": 4202.89
+    },
+    {
+      "Development Status (short)": "Application Withdrawn",
+      "Technology Type": "Wind Onshore",
+      "Country": "Wales",
+      "unique_ref_ids": 18,
+      "known_capacity_rows": 18,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 402.2
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "England",
+      "unique_ref_ids": 8,
+      "known_capacity_rows": 7,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 154.2
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 4.6
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "England",
+      "unique_ref_ids": 41,
+      "known_capacity_rows": 12,
+      "missing_capacity_rows": 29,
+      "sum_reported_MWelec_known_capacity": 63.1
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 5,
+      "known_capacity_rows": 4,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 21.7
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Scotland",
+      "unique_ref_ids": 13,
+      "known_capacity_rows": 8,
+      "missing_capacity_rows": 5,
+      "sum_reported_MWelec_known_capacity": 41.0
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 0.25
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Battery",
+      "Country": "England",
+      "unique_ref_ids": 1019,
+      "known_capacity_rows": 758,
+      "missing_capacity_rows": 261,
+      "sum_reported_MWelec_known_capacity": 53803.22
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Battery",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 28,
+      "known_capacity_rows": 21,
+      "missing_capacity_rows": 7,
+      "sum_reported_MWelec_known_capacity": 1087.0
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Battery",
+      "Country": "Scotland",
+      "unique_ref_ids": 262,
+      "known_capacity_rows": 227,
+      "missing_capacity_rows": 35,
+      "sum_reported_MWelec_known_capacity": 20588.31
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Battery",
+      "Country": "Wales",
+      "unique_ref_ids": 91,
+      "known_capacity_rows": 70,
+      "missing_capacity_rows": 21,
+      "sum_reported_MWelec_known_capacity": 4284.55
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "England",
+      "unique_ref_ids": 45,
+      "known_capacity_rows": 39,
+      "missing_capacity_rows": 6,
+      "sum_reported_MWelec_known_capacity": 79.26
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Scotland",
+      "unique_ref_ids": 14,
+      "known_capacity_rows": 13,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 4.09
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Wales",
+      "unique_ref_ids": 9,
+      "known_capacity_rows": 8,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 3.44
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Compressed Air Energy Storage",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 5.0
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "EfW Incineration",
+      "Country": "England",
+      "unique_ref_ids": 32,
+      "known_capacity_rows": 27,
+      "missing_capacity_rows": 5,
+      "sum_reported_MWelec_known_capacity": 943.05
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "EfW Incineration",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 35.0
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "EfW Incineration",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 2.5
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Fuel Cell (Hydrogen)",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Geothermal",
+      "Country": "England",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 49.0
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Hydrogen",
+      "Country": "England",
+      "unique_ref_ids": 23,
+      "known_capacity_rows": 14,
+      "missing_capacity_rows": 9,
+      "sum_reported_MWelec_known_capacity": 354.7
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Hydrogen",
+      "Country": "Scotland",
+      "unique_ref_ids": 10,
+      "known_capacity_rows": 3,
+      "missing_capacity_rows": 7,
+      "sum_reported_MWelec_known_capacity": 3022.5
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Hydrogen",
+      "Country": "Wales",
+      "unique_ref_ids": 5,
+      "known_capacity_rows": 5,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 146.5
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Landfill Gas",
+      "Country": "England",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 8.5
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Landfill Gas",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 22.5
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Large Hydro",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Large Hydro",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 53.2
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Liquid Air Energy Storage",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 49.9
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Pumped Storage Hydroelectricity",
+      "Country": "Scotland",
+      "unique_ref_ids": 6,
+      "known_capacity_rows": 6,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 4790.0
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Pumped Storage Hydroelectricity",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 100.2
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Small Hydro",
+      "Country": "England",
+      "unique_ref_ids": 7,
+      "known_capacity_rows": 7,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2.09
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Small Hydro",
+      "Country": "Scotland",
+      "unique_ref_ids": 13,
+      "known_capacity_rows": 12,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 11.44
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Small Hydro",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 0.2
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "England",
+      "unique_ref_ids": 3711,
+      "known_capacity_rows": 3417,
+      "missing_capacity_rows": 294,
+      "sum_reported_MWelec_known_capacity": 25508.74
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 17,
+      "known_capacity_rows": 11,
+      "missing_capacity_rows": 6,
+      "sum_reported_MWelec_known_capacity": 105.8
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Scotland",
+      "unique_ref_ids": 303,
+      "known_capacity_rows": 284,
+      "missing_capacity_rows": 19,
+      "sum_reported_MWelec_known_capacity": 2271.1
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Wales",
+      "unique_ref_ids": 123,
+      "known_capacity_rows": 112,
+      "missing_capacity_rows": 11,
+      "sum_reported_MWelec_known_capacity": 936.07
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Tidal Stream",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 30.0
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Tidal Stream",
+      "Country": "Scotland",
+      "unique_ref_ids": 5,
+      "known_capacity_rows": 5,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 85.0
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Unknown",
+      "Country": "England",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 2,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Wind Offshore",
+      "Country": "England",
+      "unique_ref_ids": 19,
+      "known_capacity_rows": 19,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 19029.4
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Wind Offshore",
+      "Country": "Scotland",
+      "unique_ref_ids": 9,
+      "known_capacity_rows": 9,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 9323.0
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Wind Offshore",
+      "Country": "Wales",
+      "unique_ref_ids": 3,
+      "known_capacity_rows": 3,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 975.0
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Wind Onshore",
+      "Country": "England",
+      "unique_ref_ids": 78,
+      "known_capacity_rows": 71,
+      "missing_capacity_rows": 7,
+      "sum_reported_MWelec_known_capacity": 83.16
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Wind Onshore",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 125,
+      "known_capacity_rows": 109,
+      "missing_capacity_rows": 16,
+      "sum_reported_MWelec_known_capacity": 458.0
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Wind Onshore",
+      "Country": "Scotland",
+      "unique_ref_ids": 170,
+      "known_capacity_rows": 160,
+      "missing_capacity_rows": 10,
+      "sum_reported_MWelec_known_capacity": 6312.52
+    },
+    {
+      "Development Status (short)": "Awaiting Construction",
+      "Technology Type": "Wind Onshore",
+      "Country": "Wales",
+      "unique_ref_ids": 27,
+      "known_capacity_rows": 24,
+      "missing_capacity_rows": 3,
+      "sum_reported_MWelec_known_capacity": 643.9
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.0
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 7.2
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.0
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "Technology Type": "Battery",
+      "Country": "England",
+      "unique_ref_ids": 7,
+      "known_capacity_rows": 7,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 6.7
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "Technology Type": "Battery",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 0.1
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "Technology Type": "Biomass (co-firing)",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 35.0
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 740.0
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "Technology Type": "EfW Incineration",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2.5
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "Technology Type": "Flywheels",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 400.0
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "Technology Type": "Landfill Gas",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2.0
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "Technology Type": "Landfill Gas",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.0
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "Technology Type": "Liquid Air Energy Storage",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 0.4
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "Technology Type": "Shoreline Wave",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.0
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "Technology Type": "Tidal Stream",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.2
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "Technology Type": "Tidal Stream",
+      "Country": "Scotland",
+      "unique_ref_ids": 5,
+      "known_capacity_rows": 5,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 5.0
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "Technology Type": "Wind Offshore",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 4.0
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "Technology Type": "Wind Onshore",
+      "Country": "England",
+      "unique_ref_ids": 5,
+      "known_capacity_rows": 5,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 27.1
+    },
+    {
+      "Development Status (short)": "Decommissioned",
+      "Technology Type": "Wind Onshore",
+      "Country": "Scotland",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 24.0
+    },
+    {
+      "Development Status (short)": "No Application Made",
+      "Technology Type": "Battery",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "No Application Required",
+      "Technology Type": "Battery",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "No Application Required",
+      "Technology Type": "EfW Incineration",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 27.8
+    },
+    {
+      "Development Status (short)": "No Application Required",
+      "Technology Type": "Hydrogen",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 20.0
+    },
+    {
+      "Development Status (short)": "No Application Required",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "England",
+      "unique_ref_ids": 6,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 5,
+      "sum_reported_MWelec_known_capacity": 0.3
+    },
+    {
+      "Development Status (short)": "No Application Required",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.3
+    },
+    {
+      "Development Status (short)": "No Application Required",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Wales",
+      "unique_ref_ids": 3,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 3,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "No Application Required",
+      "Technology Type": "Wind Onshore",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "No Application Required",
+      "Technology Type": "Wind Onshore",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 13.2
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "England",
+      "unique_ref_ids": 12,
+      "known_capacity_rows": 12,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 145.6
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2.0
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "Scotland",
+      "unique_ref_ids": 5,
+      "known_capacity_rows": 5,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 51.5
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 30.0
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "England",
+      "unique_ref_ids": 124,
+      "known_capacity_rows": 123,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 287.6
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 8,
+      "known_capacity_rows": 8,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 13.4
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Scotland",
+      "unique_ref_ids": 14,
+      "known_capacity_rows": 14,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 26.9
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Wales",
+      "unique_ref_ids": 5,
+      "known_capacity_rows": 5,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 8.4
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Battery",
+      "Country": "England",
+      "unique_ref_ids": 151,
+      "known_capacity_rows": 131,
+      "missing_capacity_rows": 20,
+      "sum_reported_MWelec_known_capacity": 4134.9
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Battery",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 10.0
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Battery",
+      "Country": "Scotland",
+      "unique_ref_ids": 31,
+      "known_capacity_rows": 23,
+      "missing_capacity_rows": 8,
+      "sum_reported_MWelec_known_capacity": 1562.28
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Battery",
+      "Country": "Wales",
+      "unique_ref_ids": 6,
+      "known_capacity_rows": 4,
+      "missing_capacity_rows": 2,
+      "sum_reported_MWelec_known_capacity": 83.76
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Biomass (co-firing)",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 645.0
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Biomass (co-firing)",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 18.0
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "England",
+      "unique_ref_ids": 56,
+      "known_capacity_rows": 55,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 3138.6
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 3,
+      "known_capacity_rows": 3,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 19.6
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Scotland",
+      "unique_ref_ids": 16,
+      "known_capacity_rows": 16,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 237.8
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Wales",
+      "unique_ref_ids": 6,
+      "known_capacity_rows": 6,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 70.19
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Compressed Air Energy Storage",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "EfW Incineration",
+      "Country": "England",
+      "unique_ref_ids": 54,
+      "known_capacity_rows": 54,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1431.7
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "EfW Incineration",
+      "Country": "Scotland",
+      "unique_ref_ids": 5,
+      "known_capacity_rows": 4,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 57.5
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "EfW Incineration",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 46.0
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Geothermal",
+      "Country": "England",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 3.0
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Hydrogen",
+      "Country": "England",
+      "unique_ref_ids": 4,
+      "known_capacity_rows": 4,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 15.9
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Hydrogen",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 0.8
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Hydrogen",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2.5
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Landfill Gas",
+      "Country": "England",
+      "unique_ref_ids": 224,
+      "known_capacity_rows": 224,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 627.4
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Landfill Gas",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 4.2
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Landfill Gas",
+      "Country": "Scotland",
+      "unique_ref_ids": 30,
+      "known_capacity_rows": 30,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 85.0
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Landfill Gas",
+      "Country": "Wales",
+      "unique_ref_ids": 14,
+      "known_capacity_rows": 14,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 38.1
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Large Hydro",
+      "Country": "England",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 16.1
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Large Hydro",
+      "Country": "Scotland",
+      "unique_ref_ids": 21,
+      "known_capacity_rows": 21,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 462.6
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Large Hydro",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 41.9
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Liquid Air Energy Storage",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 5.0
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Pumped Storage Hydroelectricity",
+      "Country": "Scotland",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 740.0
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Pumped Storage Hydroelectricity",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2088.0
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Sewage Sludge Digestion",
+      "Country": "England",
+      "unique_ref_ids": 11,
+      "known_capacity_rows": 11,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 44.7
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Sewage Sludge Digestion",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 5.5
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Shoreline Wave",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 23.0
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Shoreline Wave",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.0
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Small Hydro",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.7
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Small Hydro",
+      "Country": "Scotland",
+      "unique_ref_ids": 67,
+      "known_capacity_rows": 66,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 134.3
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Small Hydro",
+      "Country": "Wales",
+      "unique_ref_ids": 4,
+      "known_capacity_rows": 4,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 12.9
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 16.0
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "England",
+      "unique_ref_ids": 1226,
+      "known_capacity_rows": 1213,
+      "missing_capacity_rows": 13,
+      "sum_reported_MWelec_known_capacity": 10041.14
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 21,
+      "known_capacity_rows": 21,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 209.3
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Scotland",
+      "unique_ref_ids": 48,
+      "known_capacity_rows": 44,
+      "missing_capacity_rows": 4,
+      "sum_reported_MWelec_known_capacity": 123.3
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Wales",
+      "unique_ref_ids": 128,
+      "known_capacity_rows": 126,
+      "missing_capacity_rows": 2,
+      "sum_reported_MWelec_known_capacity": 908.04
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Tidal Stream",
+      "Country": "Scotland",
+      "unique_ref_ids": 5,
+      "known_capacity_rows": 5,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 11.9
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Wind Offshore",
+      "Country": "England",
+      "unique_ref_ids": 34,
+      "known_capacity_rows": 34,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 10972.7
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Wind Offshore",
+      "Country": "Scotland",
+      "unique_ref_ids": 12,
+      "known_capacity_rows": 12,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 4312.3
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Wind Offshore",
+      "Country": "Wales",
+      "unique_ref_ids": 3,
+      "known_capacity_rows": 3,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 726.0
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Wind Onshore",
+      "Country": "England",
+      "unique_ref_ids": 282,
+      "known_capacity_rows": 282,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2871.15
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Wind Onshore",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 83,
+      "known_capacity_rows": 83,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1215.7
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Wind Onshore",
+      "Country": "Scotland",
+      "unique_ref_ids": 348,
+      "known_capacity_rows": 348,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 10201.5
+    },
+    {
+      "Development Status (short)": "Operational",
+      "Technology Type": "Wind Onshore",
+      "Country": "Wales",
+      "unique_ref_ids": 72,
+      "known_capacity_rows": 72,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1219.7
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "England",
+      "unique_ref_ids": 18,
+      "known_capacity_rows": 18,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 285.0
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 7.0
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "Scotland",
+      "unique_ref_ids": 4,
+      "known_capacity_rows": 4,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 25.5
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "England",
+      "unique_ref_ids": 14,
+      "known_capacity_rows": 11,
+      "missing_capacity_rows": 3,
+      "sum_reported_MWelec_known_capacity": 43.0
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 5.0
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.0
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Battery",
+      "Country": "England",
+      "unique_ref_ids": 53,
+      "known_capacity_rows": 42,
+      "missing_capacity_rows": 11,
+      "sum_reported_MWelec_known_capacity": 864.1
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Battery",
+      "Country": "Scotland",
+      "unique_ref_ids": 7,
+      "known_capacity_rows": 6,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 94.9
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Battery",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 5.5
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "England",
+      "unique_ref_ids": 7,
+      "known_capacity_rows": 7,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 439.9
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2.5
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Scotland",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 205.0
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Wales",
+      "unique_ref_ids": 3,
+      "known_capacity_rows": 3,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 333.5
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "EfW Incineration",
+      "Country": "England",
+      "unique_ref_ids": 10,
+      "known_capacity_rows": 10,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 116.8
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "EfW Incineration",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 3.0
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "EfW Incineration",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 21.0
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "EfW Incineration",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 12.0
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Hydrogen",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Landfill Gas",
+      "Country": "England",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 3.0
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Landfill Gas",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.3
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Shoreline Wave",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 50.0
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Small Hydro",
+      "Country": "England",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.4
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Small Hydro",
+      "Country": "Scotland",
+      "unique_ref_ids": 4,
+      "known_capacity_rows": 4,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 6.6
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "England",
+      "unique_ref_ids": 98,
+      "known_capacity_rows": 98,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 860.0
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 4,
+      "known_capacity_rows": 4,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 13.1
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Scotland",
+      "unique_ref_ids": 16,
+      "known_capacity_rows": 16,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 104.9
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Wales",
+      "unique_ref_ids": 16,
+      "known_capacity_rows": 16,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 88.5
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Tidal Lagoon",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 320.0
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Tidal Stream",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 2.0
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Tidal Stream",
+      "Country": "Scotland",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 33.0
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Wind Onshore",
+      "Country": "England",
+      "unique_ref_ids": 9,
+      "known_capacity_rows": 9,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 87.8
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Wind Onshore",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 10,
+      "known_capacity_rows": 10,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 52.1
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Wind Onshore",
+      "Country": "Scotland",
+      "unique_ref_ids": 35,
+      "known_capacity_rows": 35,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 418.1
+    },
+    {
+      "Development Status (short)": "Planning Permission Expired",
+      "Technology Type": "Wind Onshore",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 24.5
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "England",
+      "unique_ref_ids": 14,
+      "known_capacity_rows": 14,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 190.1
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "England",
+      "unique_ref_ids": 15,
+      "known_capacity_rows": 14,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 49.4
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Scotland",
+      "unique_ref_ids": 6,
+      "known_capacity_rows": 5,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 10.2
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.5
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Battery",
+      "Country": "England",
+      "unique_ref_ids": 145,
+      "known_capacity_rows": 108,
+      "missing_capacity_rows": 37,
+      "sum_reported_MWelec_known_capacity": 5765.54
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Battery",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 48.0
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Battery",
+      "Country": "Scotland",
+      "unique_ref_ids": 23,
+      "known_capacity_rows": 21,
+      "missing_capacity_rows": 2,
+      "sum_reported_MWelec_known_capacity": 703.2
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Battery",
+      "Country": "Wales",
+      "unique_ref_ids": 6,
+      "known_capacity_rows": 6,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 192.4
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "England",
+      "unique_ref_ids": 8,
+      "known_capacity_rows": 8,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 159.0
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "Wales",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 18.0
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "EfW Incineration",
+      "Country": "England",
+      "unique_ref_ids": 16,
+      "known_capacity_rows": 16,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 483.5
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "EfW Incineration",
+      "Country": "Scotland",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 7.5
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Geothermal",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Hydrogen",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 20.0
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Hydrogen",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Landfill Gas",
+      "Country": "England",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 24.5
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Large Hydro",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 9.0
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Liquid Air Energy Storage",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 49.9
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Pumped Storage Hydroelectricity",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 600.0
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Pumped Storage Hydroelectricity",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 49.9
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Small Hydro",
+      "Country": "England",
+      "unique_ref_ids": 3,
+      "known_capacity_rows": 3,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 0.58
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Small Hydro",
+      "Country": "Scotland",
+      "unique_ref_ids": 7,
+      "known_capacity_rows": 5,
+      "missing_capacity_rows": 2,
+      "sum_reported_MWelec_known_capacity": 9.8
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "England",
+      "unique_ref_ids": 314,
+      "known_capacity_rows": 295,
+      "missing_capacity_rows": 19,
+      "sum_reported_MWelec_known_capacity": 2659.09
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 25.0
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Scotland",
+      "unique_ref_ids": 16,
+      "known_capacity_rows": 14,
+      "missing_capacity_rows": 2,
+      "sum_reported_MWelec_known_capacity": 141.4
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Wales",
+      "unique_ref_ids": 10,
+      "known_capacity_rows": 9,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 120.03
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Tidal Stream",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 30.0
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Wind Offshore",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Wind Onshore",
+      "Country": "England",
+      "unique_ref_ids": 71,
+      "known_capacity_rows": 71,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 906.45
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Wind Onshore",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 12,
+      "known_capacity_rows": 12,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 155.7
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Wind Onshore",
+      "Country": "Scotland",
+      "unique_ref_ids": 138,
+      "known_capacity_rows": 136,
+      "missing_capacity_rows": 2,
+      "sum_reported_MWelec_known_capacity": 3854.65
+    },
+    {
+      "Development Status (short)": "Revised",
+      "Technology Type": "Wind Onshore",
+      "Country": "Wales",
+      "unique_ref_ids": 17,
+      "known_capacity_rows": 17,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 467.02
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "England",
+      "unique_ref_ids": 8,
+      "known_capacity_rows": 8,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 105.0
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Advanced Conversion Technologies",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 25.0
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "England",
+      "unique_ref_ids": 10,
+      "known_capacity_rows": 5,
+      "missing_capacity_rows": 5,
+      "sum_reported_MWelec_known_capacity": 11.0
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Scotland",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 3.5
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Anaerobic Digestion",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.0
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Battery",
+      "Country": "England",
+      "unique_ref_ids": 82,
+      "known_capacity_rows": 62,
+      "missing_capacity_rows": 20,
+      "sum_reported_MWelec_known_capacity": 5423.04
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Battery",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 3,
+      "known_capacity_rows": 3,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 200.0
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Battery",
+      "Country": "Scotland",
+      "unique_ref_ids": 34,
+      "known_capacity_rows": 30,
+      "missing_capacity_rows": 4,
+      "sum_reported_MWelec_known_capacity": 4514.5
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Battery",
+      "Country": "Wales",
+      "unique_ref_ids": 7,
+      "known_capacity_rows": 6,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 453.08
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Biomass (dedicated)",
+      "Country": "England",
+      "unique_ref_ids": 8,
+      "known_capacity_rows": 6,
+      "missing_capacity_rows": 2,
+      "sum_reported_MWelec_known_capacity": 80.6
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "EfW Incineration",
+      "Country": "England",
+      "unique_ref_ids": 13,
+      "known_capacity_rows": 13,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 505.6
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "EfW Incineration",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 14.9
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "EfW Incineration",
+      "Country": "Scotland",
+      "unique_ref_ids": 6,
+      "known_capacity_rows": 6,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 124.5
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Fuel Cell (Hydrogen)",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 0.11
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Hot Dry Rocks (HDR)",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 7.0
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Hydrogen",
+      "Country": "England",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 42.5
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Hydrogen",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Hydrogen",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 20.0
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Large Hydro",
+      "Country": "Scotland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 0,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": null
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Small Hydro",
+      "Country": "England",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 0.2
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Small Hydro",
+      "Country": "Scotland",
+      "unique_ref_ids": 9,
+      "known_capacity_rows": 8,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 8.4
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Small Hydro",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1.8
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "England",
+      "unique_ref_ids": 197,
+      "known_capacity_rows": 176,
+      "missing_capacity_rows": 21,
+      "sum_reported_MWelec_known_capacity": 3211.12
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Scotland",
+      "unique_ref_ids": 22,
+      "known_capacity_rows": 21,
+      "missing_capacity_rows": 1,
+      "sum_reported_MWelec_known_capacity": 199.61
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Solar Photovoltaics",
+      "Country": "Wales",
+      "unique_ref_ids": 12,
+      "known_capacity_rows": 12,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 244.83
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Tidal Stream",
+      "Country": "Wales",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 240.0
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Wind Offshore",
+      "Country": "England",
+      "unique_ref_ids": 6,
+      "known_capacity_rows": 6,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 10755.0
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Wind Offshore",
+      "Country": "Scotland",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1090.0
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Wind Onshore",
+      "Country": "England",
+      "unique_ref_ids": 2,
+      "known_capacity_rows": 2,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 5.2
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Wind Onshore",
+      "Country": "Northern Ireland",
+      "unique_ref_ids": 1,
+      "known_capacity_rows": 1,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 27.0
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Wind Onshore",
+      "Country": "Scotland",
+      "unique_ref_ids": 31,
+      "known_capacity_rows": 31,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 1976.8
+    },
+    {
+      "Development Status (short)": "Under Construction",
+      "Technology Type": "Wind Onshore",
+      "Country": "Wales",
+      "unique_ref_ids": 3,
+      "known_capacity_rows": 3,
+      "missing_capacity_rows": 0,
+      "sum_reported_MWelec_known_capacity": 30.3
+    }
+  ],
+  "operator_label_review": {
+    "method": "case-insensitive literal label candidate regex, no current legal identity or unambiguous ownership",
+    "SSE_matched_records": 144,
+    "National_Grid_matched_records": 0,
+    "SSE_label_frequency": {
+      "Scottish and Southern Energy (SSE)": 84,
+      "SSE Renewables": 12,
+      "SSE Energy Solutions": 6,
+      "SSE Enterprise Contracting": 4,
+      "Scottish Enterprise/SSE": 3,
+      "SSE/Equinor (formerly Statoil, formerly Forewind)": 2,
+      "Stark Energy & SSE Renewables": 2,
+      "Scottish Hydroelectric Power Distribution (SHEPD)": 2,
+      "SSE & Seagreen Wind Energy Ltd": 2,
+      "SSE Renewables Wind Farms UK Ltd": 2,
+      "Scottish & Southern Energy Scottish Hydro Electric": 2,
+      "Scottish & Southern (SSE)": 2,
+      "Greencoat (formerly Infinis/SSE)": 1,
+      "DCNS OpenHydro/SSE Renewables": 1,
+      "Scottish & Southern Energy (SSE) & Repsol & CIP": 1,
+      "Multifuel Energy (SSE & Wheelabrator)": 1,
+      "Viking Energy & Scottish and Southern": 1,
+      "Fleet BESS Limited & SSE Energy Solutions Limited": 1,
+      "SSE Enterprise (SSE PLC)": 1,
+      "SSE Enterprise": 1,
+      "Scottish and Southern Energy (SSE)& Greencoat UK Wind": 1,
+      "Scottish and Southern Energy (SSE)& GIB": 1,
+      "RWE Generation UK Plc & SSE Renewables (Ireland)": 1,
+      "Scottish & Southern Energy": 1,
+      "SSE Battery Storage Limited": 1,
+      "Scottish and Southern Energy (SSE) & William Tracey Ltd": 1,
+      "Scottish & Southern Energy Renewables": 1,
+      "SSE Renewables Ireland Limited": 1,
+      "Scottish Hydro-Electric plc": 1,
+      "SSE Daines BESS Limited": 1,
+      "Fearna PSH Limited (SSE Renewables)": 1,
+      "Border Wind & Scottish and Southern (SSE)": 1,
+      "SSE Renewables Services": 1
+    },
+    "National_Grid_label_frequency": {},
+    "note": "Do not count labels or joint/historic/applicant rows as entities; reconcile exact legal party/project role and current state before binding."
+  },
+  "limit": "No raw rows or locations persisted. Not complete energy/water/waste industry census; threshold and reapplication/co-location revisions limit comparability. No connection, financing, contracts, GVA or ownership inferred."
+}

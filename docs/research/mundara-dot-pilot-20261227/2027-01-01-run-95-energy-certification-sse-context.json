@@ -1,0 +1,676 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R95-SSE",
+  "group_links": [
+    {
+      "group_id": "R95-SSE-G-GG-LEGAL",
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-P01"
+      ]
+    },
+    {
+      "group_id": "R95-SSE-G-NF-LEGAL",
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-P04"
+      ]
+    },
+    {
+      "group_id": "R95-SSE-G-NF-H-LEGAL",
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-P04"
+      ]
+    },
+    {
+      "group_id": "R95-SSE-G-GG-OPERATING",
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F21",
+        "R77-SSE-P04"
+      ]
+    },
+    {
+      "group_id": "R95-SSE-G-NF-SSE-STAKE",
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F09",
+        "R77-SSE-P04"
+      ]
+    },
+    {
+      "group_id": "R95-SSE-G-GG-EIB-CAB",
+      "requirement_ids": [
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F09",
+        "R77-SSE-F08",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R95-SSE-C-IDENTITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R95-SSE-G-GG-LEGAL",
+        "R95-SSE-G-NF-LEGAL",
+        "R95-SSE-G-NF-H-LEGAL",
+        "R95-SSE-G-GG-OPERATING",
+        "R95-SSE-G-NF-SSE-STAKE"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-P01",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-GG-REG",
+          "location": "Overview: incorporation, type, SIC 35110"
+        },
+        {
+          "source_id": "R95-SSE-S-GG-PSC",
+          "location": "Two active PSC records; control type/bands"
+        },
+        {
+          "source_id": "R95-SSE-S-NF-REG",
+          "location": "Overview: incorporation and SIC 43120"
+        },
+        {
+          "source_id": "R95-SSE-S-NF-H-REG",
+          "location": "Overview: incorporation, previous name, SIC 64209"
+        },
+        {
+          "source_id": "R95-SSE-S-NF-PSC",
+          "location": "Active Holdco PSC, ceased historic PSCs"
+        },
+        {
+          "source_id": "R95-SSE-S-NF-H-PSC",
+          "location": "Two active PSCs, notification dates, control bands"
+        }
+      ],
+      "text": "Reported facts: GGOWL is an active private company incorporated 2003-12-05, SIC 35110 (electricity production). Active registered direct PSCs are SSE Renewables Offshore Windfarm Holdings Limited SC436251 (notified 2021-07-16) and RWE Renewables UK Swindon Limited 02550622 (2016-04-06); each has share/vote bands >25% and ≤50%, not exact equity from the register. North Falls applicant 12435947 is active, incorporated 2020-01-31, SIC 43120 (site preparation). Holdco 12430982 is active, incorporated 2020-01-29, SIC 64209 (holding companies), formerly named Greater Gabbard Extension Wind Farm Holdco Limited. Applicant lists Holdco as sole active registered PSC (shares/votes ≥75%); historical direct SSE/RWE significant-influence entries ceased 2020-01-31. Holdco has two active registered corporate PSCs, SC436251 and 02550622 (both notified 2020-01-29, >25% and ≤50% share/vote bands). Do not substitute voting bands for exact economic ownership. Legal objects and project roles are separate candidate bindings, no new Twin or official industry allocation."
+    },
+    {
+      "id": "R95-SSE-C-ACCOUNTS",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F21",
+        "R77-SSE-P04",
+        "R77-SSE-P06",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-GG-FIL",
+          "location": "AA full-account records for FY24–26"
+        },
+        {
+          "source_id": "R95-SSE-S-NF-FIL",
+          "location": "AA records CY23–25"
+        },
+        {
+          "source_id": "R95-SSE-S-GG-REG",
+          "location": "Latest accounts and reporting period"
+        },
+        {
+          "source_id": "R95-SSE-S-NF-H-REG",
+          "location": "Latest accounts date"
+        }
+      ],
+      "text": "HOLD: GGOWL registry shows FY24 ended 2024-03-31 filed 2024-09-24, FY25 ended 2025-03-31 filed 2025-12-02, FY26 ended 2026-03-31 filed 2026-12-08. North Falls applicant CY23 filed 2024-07-18, CY24 small-company accounts filed 2025-07-21, CY25 full accounts filed 2026-09-25. Holdco last accounts CY25. Underlying signed document objects were not opened; inherited accounts query/access control remains. Latest applicable interim, FY24–26 GGOWL and CY23–25 applicant/Holdco legal income, balance, cash, segment reconciliation, offtake price and net debt not verified. Exact next action: source owner supply approved stable signed revisions plus consolidated perimeter bridge and applicable interim. No absence/N/A or post-deadline failure inferred."
+    },
+    {
+      "id": "R95-SSE-C-BOARD",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F10",
+        "R77-SSE-F13",
+        "R77-SSE-F22",
+        "R77-SSE-F01",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-GG-BOARD",
+          "location": "Current officer roster, active list, appointment dates"
+        },
+        {
+          "source_id": "R95-SSE-S-NF-BOARD",
+          "location": "Current officer roster, active list, appointment dates"
+        }
+      ],
+      "text": "Reported facts as registered on 2027-01-01: GGOWL four active directors Sam Peter Baneke (2020-07-01), Kerry Stacey Berry (2025-11-17), Stuart Peter Hood (2025-11-17), Daniel Stephen Wain (2022-01-01) and secretary Bernard Michael O’Connor (2026-06-24). North Falls applicant four active directors Maxime Bergot (2025-03-10), Richard Peter Escott (2026-04-14), Benedict John Andrew Osborne (2023-12-01), Maria Ryan (2022-11-04) and secretary Penelope Anne Sainsbury (2020-01-31). Board lists neither establish delegated responsibilities nor imply direct parent roles; governance mandate/shareholder consent rights held."
+    },
+    {
+      "id": "R95-SSE-C-ASSET",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R95-SSE-G-GG-OPERATING"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F20",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-GG-ASSET",
+          "location": "Operating asset overview, commissioning and Lowestoft base"
+        },
+        {
+          "source_id": "R95-SSE-S-GG-ANN",
+          "location": "2022 anniversary, operational history"
+        }
+      ],
+      "text": "Reported facts: operating project commissioned its 140 turbines by 2012, offshore Suffolk, with operating and maintenance base at Lowestoft. SSE operates on behalf of equal SSE/RWE partners. Crown Estate development rights in 2003, planning permission in 2007 and onshore construction beginning 2008 are historical lifecycle events. Generation flows through separate offshore transmission assets; asset gross capacity does not equal SSE attributable operating output. No installed 2027 project-life schedule inferred."
+    },
+    {
+      "id": "R95-SSE-C-OUTCOME",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F13",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F20",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-GG-ANN",
+          "location": "2022 opening and workforce paragraphs, attribution to Operations Manager"
+        }
+      ],
+      "text": "Historical reported bounds/approximations, not exact closed rows: SSE said cumulative generation was over 17,487 GWh by 2022-09-07, workforce growth around 100 operations jobs, 95% of those recruited locally, 10 apprentices engaged since operations began and over 120 base team members. These are separately described cohorts and do not constitute latest annual generation or an enterprise employee count. Glynn Fereday was Operations Manager in the dated disclosure, not verified current."
+    },
+    {
+      "id": "R95-SSE-C-SERVICE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F22",
+        "R77-SSE-F26",
+        "R77-SSE-F31",
+        "R77-SSE-P03",
+        "R77-SSE-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-GG-RWE-MAINT",
+          "location": "PDF p1 award, tender and operator statements"
+        }
+      ],
+      "text": "Reported supplier event: on 2022-06-20 RWE announced success in GGOWL’s competitive tender for turbine service/maintenance covering 140 Siemens Gamesa 3.6MW units, ten-year agreement announced to start early 2023. SSE remained the operator; RWE was both co-owner and selected turbine-service provider. RWE offshore operations director Thomas Michel was the dated speaker. This source confirms award/intended duration, not present performance, price, SLA, signed variations, actual commencement or expiry."
+    },
+    {
+      "id": "R95-SSE-C-TAX",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F22",
+        "R77-SSE-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-GG-TAX",
+          "location": "PDF pp1–3 tax governance and risk"
+        }
+      ],
+      "text": "FY23 governance disclosure identifies the Management Services Deed under which SSE plc tax function carried out GGOWL day-to-day tax activity. The GGOWL Senior Accounting Officer retained responsibility, SSE Head of Tax managed tax compliance with specialists and RWE tax function consulted on major issues. This is a dated operating mechanism, not named current incumbent, full service inventory or current commercial terms."
+    },
+    {
+      "id": "R95-SSE-C-OFTO-LICENSE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-F30",
+        "R77-SSE-P01",
+        "R77-SSE-P02",
+        "R77-SSE-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-OFTO-GRANT",
+          "location": "Decision notice and 25 Nov grant statement"
+        },
+        {
+          "source_id": "R95-SSE-S-OFTO-PR",
+          "location": "26 Nov release, tender and transfer"
+        },
+        {
+          "source_id": "R95-SSE-S-OFTO-COST",
+          "location": "PDF p1 overview and p13 transfer assessment history"
+        }
+      ],
+      "text": "Historic external role: Ofgem’s decision page says licence granted to Greater Gabbard OFTO plc on 2013-11-25; its 2013-11-26 release describes grant on publication day and takeover of link ownership from GGOWL after competitive tender. Assessment identifies historic consortium Balfour Beatty Investments, Equitix and AMP Capital Investors. This is external transmission ownership, not SSE-owned generation or a new Twin. Exact grant-effective date/current OFTO ownership must be reviewed independently."
+    },
+    {
+      "id": "R95-SSE-C-OFTO-ECON",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F08",
+        "R77-SSE-F24",
+        "R77-SSE-P02",
+        "R77-SSE-P03",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-OFTO-COST",
+          "location": "PDF p4 Table 1; pp5,13,26 final assessment"
+        },
+        {
+          "source_id": "R95-SSE-S-OFTO-NEWS",
+          "location": "PDF p4 tender-round progress table"
+        },
+        {
+          "source_id": "R95-SSE-S-EIB-OFTO",
+          "location": "Opening bond closing and credit enhancement paragraphs"
+        }
+      ],
+      "text": "Regulator’s July 2009 initial £343.7m, Sept 2009 indicative £316.6m and final assessed £317.1m in Nov 2013 (table labels assessed April 2013) concern transfer of external transmission assets, not annual investment. Final components £241.4m CAPEX, £34.3m development, £39.3m interest during construction, £2.1m transaction costs; sum £317.1m. Feb 2014 tender table reports £24.8m annual revenue bid, not paid revenue. EIB 2013-12-02 disclosed £305m issued OFTO bonds and £45.8m credit support, maturity 2032 stated at issuance; no common basis with transfer value, current liability or SSE loan. Historic price/financing context only."
+    },
+    {
+      "id": "R95-SSE-C-GEN-FIN",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R95-SSE-G-GG-EIB-CAB"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F08",
+        "R77-SSE-F09",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-EIB-GEN",
+          "location": "Summary and Signature(s): amount, date and currency"
+        },
+        {
+          "source_id": "R95-SSE-S-EIB-CAB",
+          "location": "PDF pp2–3 project and allocation table"
+        }
+      ],
+      "text": "Generation funding, not OFTO: EIB project 20100228 public register shows signature 2013-09-20 with EUR 409,860,062.08 signature representation (EUR 409.86006208m); separate proposed finance up to GBP500m and approximate total project cost GBP1,387.50m are proposals. EIB H1-2015 newsletter describes GBP500m loan and historical roughly 36% investment-cost funding, with EUR466m CAB portfolio allocation for H1 2015. Do not translate or aggregate these different dates/currencies/bases; no SSE current liability, actual disbursement or UK GVA asserted."
+    },
+    {
+      "id": "R95-SSE-C-LEASE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R95-SSE-G-NF-SSE-STAKE"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F08",
+        "R77-SSE-F09",
+        "R77-SSE-F20",
+        "R77-SSE-F30",
+        "R77-SSE-F24",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-NF-LEASE",
+          "location": "2020-09-28 agreement and opening scope"
+        },
+        {
+          "source_id": "R95-SSE-S-NF-SSE",
+          "location": "2026-05-15 consent and conditions"
+        }
+      ],
+      "text": "2020-09-28 SSE disclosed signed Crown Estate Agreement for Lease securing a development option; equal development venture. Dated 2026-05-15 announcement confirms current-as-at-date 50:50 venture and consent, with delivery conditional on route to market and final investment decisions under shareholder return criteria. Lease option and consent are not FID, CfD, construction award or project operating state."
+    },
+    {
+      "id": "R95-SSE-C-DCO",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F09",
+        "R77-SSE-F20",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-F30",
+        "R77-SSE-P03",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-NF-DEC",
+          "location": "PDF pp1–4 §§1.1-1.7, 2.1; p21 environmental harm discussion"
+        },
+        {
+          "source_id": "R95-SSE-S-NF-DCO",
+          "location": "Schedule 1 pp38–39 and pp52–53 requirements"
+        }
+      ],
+      "text": "DESNZ decision dated 2026-05-14 followed application 2024-07-26, acceptance 2024-08-22, examination Jan–Jul 2025 and examining recommendation 2025-10-28. Authorised development envelope includes up to 57 turbines, two offshore substations and converter option; inter-array/export cables, potential onshore substation and interface with NGET proposed East Anglian Connection Node. Decision sets three grid connection options: standalone onshore, shared onshore, or third-party offshore; selected route and actual contract held. Statutory habitats compensation/mitigation, including seasonal controls and ratification conditions, are compliance obligations, not evidence of delivered works."
+    },
+    {
+      "id": "R95-SSE-C-NF-CAP-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F09",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F24",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-NF-SSE",
+          "location": "Third paragraph: 90 km², 1GW maximum export, 900MW installed potential"
+        },
+        {
+          "source_id": "R95-SSE-S-NF-RWE",
+          "location": "Project description: approximate 1GW installed"
+        },
+        {
+          "source_id": "R95-SSE-S-NF-WEB",
+          "location": "Undated project description: 95km² and up to 1GW installed"
+        },
+        {
+          "source_id": "R95-SSE-S-NF-LEASE",
+          "location": "2020 historical development scope"
+        }
+      ],
+      "text": "HOLD: dated 2026 SSE release distinguishes consent envelope: 90 km², up-to-1GW maximum export and potential 900MW installed; RWE announcement calls installed capacity approximately 1GW; undated project page reports 95 km² and up to 1GW installed. Historical lease source reported a broader area/options, older asset page historical 504MW extension. Do not equate these or promote to actual capacity; obtain current DCO schedule, signed lease capacity amendment, selected route, CfD/FID and engineering design. No operating-versus-proposed sum."
+    },
+    {
+      "id": "R95-SSE-C-SURVEYS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F11",
+        "R77-SSE-F16",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F24",
+        "R77-SSE-F31",
+        "R77-SSE-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-NF-FUGRO",
+          "location": "2021-05-20 first survey release"
+        },
+        {
+          "source_id": "R95-SSE-S-NF-METO",
+          "location": "PDF p1 survey tasks and dates, p3 role labels"
+        }
+      ],
+      "text": "Named project-enabling roles: Fugro reported as contractor conducting initial environmental/geophysical surveys in May 2021; survey data intended to support EIA and cable design. First 2026-02-04 Notice to Mariners identifies Partrac as metocean survey provider, two seabed sensor frames with acoustic Doppler current profilers and temperature/water-level/turbidity sensing, intended mobilisation on/after 2026-02-18 and 12–18 months planned duration. No confirmation of completion, data architecture, live surveillance, supplier terms or current commercial state. Avoid implying that either vendor supplies SSE corporate systems."
+    },
+    {
+      "id": "R95-SSE-C-MODEL",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M05",
+        "R77-SSE-M08",
+        "R77-SSE-M13",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-F05",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F29",
+        "R77-SSE-P01",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-GG-PSC",
+          "location": "Two active corporate PSCs"
+        },
+        {
+          "source_id": "R95-SSE-S-OFTO-COST",
+          "location": "PDF pp4,13: assessed transfer"
+        },
+        {
+          "source_id": "R95-SSE-S-EIB-CAB",
+          "location": "PDF pp2–3 gross allocation"
+        },
+        {
+          "source_id": "R95-SSE-S-GG-RWE-MAINT",
+          "location": "PDF p1 owner/service/operator boundaries"
+        },
+        {
+          "source_id": "R95-SSE-S-NF-DEC",
+          "location": "PDF pp2–3 three grid approaches"
+        }
+      ],
+      "text": "Candidate inference: useful material role population is project generator vs co-owners/offtakers vs SSE operator/RWE turbine-maintenance role vs independent licensed export owner and EIB financing roles; North Falls remains a separate applicant and Holdco with proposed grid dependencies. Model separate legal and economic scopes, no doubling JV gross and owner shares, no inference of offtake contract/current group accounting until Source-owner approved exact legal and group data. No model accepted or score assigned."
+    },
+    {
+      "id": "R95-SSE-C-FORCES",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-M06",
+        "R77-SSE-M07",
+        "R77-SSE-M10",
+        "R77-SSE-M11",
+        "R77-SSE-M13",
+        "R77-SSE-M14",
+        "R77-SSE-M15",
+        "R77-SSE-M16",
+        "R77-SSE-M18",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F26",
+        "R77-SSE-F27",
+        "R77-SSE-F29",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-NF-DEC",
+          "location": "Decision §§1–2, environmental harm/compensation"
+        },
+        {
+          "source_id": "R95-SSE-S-NF-SSE",
+          "location": "Route-to-market and investment decision condition"
+        },
+        {
+          "source_id": "R95-SSE-S-GG-RWE-MAINT",
+          "location": "Historical service procurement award"
+        }
+      ],
+      "text": "Proposed independent analytical hypothesis inputs: consent milestones and habitat obligations can affect sequencing/capital requirements, CfD/route-to-market and FID dependencies can affect development conversion, long-term service award plus export owner may affect operating resilience. These are scenario inputs, not observed forces, returns, commercial opportunities or quantified risks. Require measured outcomes, current agreements and counter-evidence before any PESTLE/SWOT/force model."
+    },
+    {
+      "id": "R95-SSE-C-P61",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F25",
+        "R77-SSE-F29",
+        "R77-SSE-M05",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P02",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-GG-REG",
+          "location": "SIC 35110"
+        },
+        {
+          "source_id": "R95-SSE-S-NF-REG",
+          "location": "SIC 43120"
+        },
+        {
+          "source_id": "R95-SSE-S-NF-H-REG",
+          "location": "SIC 64209"
+        },
+        {
+          "source_id": "R95-SSE-S-OFTO-COST",
+          "location": "PDF pp4,11: transmission assets"
+        }
+      ],
+      "text": "P6.1 handoff: generator 35110, development applicant registered 43120 and Holdco 64209 are registered SIC facts, distinct from operating functions and economic classification. Role-map generation, third-party licensed transmission, marine survey/engineering, turbines/service and financiers independently. Do not count EIB funding, regulatory transfer values, gross MW, ownership interests or registered SIC as UK GVA. No numeric UK value-added partition without production/intermediate-consumption and legal/geographic boundary evidence; workbook hold unchanged."
+    },
+    {
+      "id": "R95-SSE-C-P62",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F09",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F24",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-P03",
+        "R77-SSE-P05",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-NF-SSE",
+          "location": "Operating asset and conditional development distinction"
+        },
+        {
+          "source_id": "R95-SSE-S-GG-PSC",
+          "location": "Registered control bands"
+        },
+        {
+          "source_id": "R95-SSE-S-NF-PSC",
+          "location": "Direct Holdco control"
+        },
+        {
+          "source_id": "R95-SSE-S-OFTO-COST",
+          "location": "Table 1 assessed external transfer"
+        },
+        {
+          "source_id": "R95-SSE-S-GG-RWE-MAINT",
+          "location": "Historic turbine maintenance award"
+        }
+      ],
+      "text": "P6.2 native proposal only: Landscape separate operating 504MW gross Greater Gabbard and North Falls consent/route-to-market gate, no summed capacity; Inside role flow SSE operator → GGOWL project → external OFTO export, RWE servicing/ownership as separate edges; Forces dated development timeline with pending CfD/FID and habitat conditions clearly qualified. Show categorical status and exact evidence drill-down; no annual economics chart unless signed comparable accounts and owner-scope bridge available. Use native evidence view with date, scope, issuer and basis; not rendered."
+    },
+    {
+      "id": "R95-SSE-C-RESIDUAL",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F07",
+        "R77-SSE-F12",
+        "R77-SSE-F13",
+        "R77-SSE-F14",
+        "R77-SSE-F15",
+        "R77-SSE-F16",
+        "R77-SSE-F17",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-F27",
+        "R77-SSE-F28",
+        "R77-SSE-F31",
+        "R77-SSE-M07",
+        "R77-SSE-M09",
+        "R77-SSE-M10",
+        "R77-SSE-M11",
+        "R77-SSE-M12",
+        "R77-SSE-M13",
+        "R77-SSE-M14",
+        "R77-SSE-M15",
+        "R77-SSE-M16",
+        "R77-SSE-M17",
+        "R77-SSE-M18",
+        "R77-SSE-P05",
+        "R77-SSE-P06",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [],
+      "text": "HOLD: no verified latest annual/interim legal or SSE Group reconciliation for this scope, offtake party named contract and price/tenor, current wind generation/availability/cost/output, asset financing/current OFTO and operating counterpart lifecycle, technology/application estate, hosting/cyber, workforce/skills/current accountability, named suppliers/customers and complete contract population, competitive/substitution/AI evidence. No operational currentness or full completeness determination. Secure approved originals and independent source, model, identity and served review before any certification."
+    },
+    {
+      "id": "R95-SSE-C-ACCESS",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F06",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F24",
+        "R77-SSE-P04",
+        "R77-SSE-P05",
+        "R77-SSE-P06",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [],
+      "text": "HOLD access: historic Siemens Gamesa service page redirected to query/fragment and was not followed; RWE Factbook returned 404; RWE annual report 2024 HTTP 503; third-party OFTO FY25 compliance report initial fetch failed. No factual reliance. Current SSE FY26 signed statements and current H1 statement matched inherited no-repeat/held comparator paths; not reopened or substituted. Earlier SSE FY25–26 accounts holds preserved, no query-bearing or temporary document URLs retained. No new candidate row sourced from those attempts. Seek Source-owner-approved stable revised lawfully eligible originals only."
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R129-UKA-gap",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R129-UKA-C01",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-07",
+        "UKA-09",
+        "UKA-11"
+      ],
+      "source_refs": [],
+      "text": "Border Force is a Home Office command with immigration and customs control duties for people and goods, and states a public remit across 140 sea and air ports in the UK and overseas. Not 140 UK airports or independent legal entities. As-retrieved description; no aviation-only complete census, airport throughput or spend. Detailed held discovery IDs (not an atomic source reference): R129-UKA-D06. See 2027-01-02-run-129-aviation-certification-industry-source-manifest.json."
+    },
+    {
+      "id": "R129-UKA-C02",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-11",
+        "UKA-12",
+        "UKA-15"
+      ],
+      "source_refs": [],
+      "text": "Carrier guidance §1.5 distinguishes the carrier's boarding/document decision from the Border Force admission decision. This establishes a role boundary, not an outsourced contract, specific supplier or individual case. Source-purpose and legal perimeter review remain separate; no legal advice. Detailed held discovery IDs (not an atomic source reference): R129-UKA-D07. See 2027-01-02-run-129-aviation-certification-industry-source-manifest.json."
+    },
+    {
+      "id": "R129-UKA-C03",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-06",
+        "UKA-13",
+        "UKA-22"
+      ],
+      "source_refs": [],
+      "text": "YE 2025-10-01/2026-09-30: source displays 137.1 million arrivals across covered routes, modal shares 88% air, 7% rail and 4% sea (rounded whole percentages, sum 99%). Air arrivals were 11% above ending December 2019. No multiplication into inferred exact counts. Border interactions exclude some routes (including CTA); not unique individuals, airport throughput or domestic aviation. Air-only comparator across methodological break. Detailed held discovery IDs (not an atomic source reference): R129-UKA-D01. See 2027-01-02-run-129-aviation-certification-industry-source-manifest.json."
+    },
+    {
+      "id": "R129-UKA-C04",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-13",
+        "UKA-22"
+      ],
+      "source_refs": [],
+      "text": "CY2025 2025-01-01/2025-12-31: source displays 136.6 million total covered arrivals, 3% above prior year; modal mix 88% air, 7% rail, 5% sea; air arrivals 10% above pre-pandemic comparator. Original workbook cells and exact raw units unverified; not an additive period with rolling YE. Detailed held discovery IDs (not an atomic source reference): R129-UKA-D02. See 2027-01-02-run-129-aviation-certification-industry-source-manifest.json."
+    },
+    {
+      "id": "R129-UKA-C05",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-13",
+        "UKA-22"
+      ],
+      "source_refs": [],
+      "text": "CY2024 2024-01-01/2024-12-31: source displays 132.3 million total covered arrivals, 7% above prior year, shares 88% air, 7% rail, 5% sea; air 7% above pre-pandemic comparator. Separate vintage; rounded modal proportions cannot manufacture precise air counts. Detailed held discovery IDs (not an atomic source reference): R129-UKA-D03. See 2027-01-02-run-129-aviation-certification-industry-source-manifest.json."
+    },
+    {
+      "id": "R129-UKA-C06",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-06",
+        "UKA-22"
+      ],
+      "source_refs": [],
+      "text": "Earlier CY2023 publication shows 132 million arrivals from outside CTA and CY2022 109 million, a reported 23% rise and 10% below 2019. Later CY2024 total and stated 7% rise do not reconcile to old 132 million CY2023 vintage. The method changed. Retrieve current Arr_01/Arr_02 and compare exact vintage; do not resolve using reverse-calculated rounded counts. Source revises method/basis; hold time series pending independent reconciliation. No invented revalidation atom. Detailed held discovery IDs (not an atomic source reference): R129-UKA-D03, R129-UKA-D04, R129-UKA-D05. See 2027-01-02-run-129-aviation-certification-industry-source-manifest.json."
+    },
+    {
+      "id": "R129-UKA-C07",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-04",
+        "UKA-06",
+        "UKA-11",
+        "UKA-22"
+      ],
+      "source_refs": [],
+      "text": "BITD-based border interaction counts from 2022 differ from earlier air-only API and earlier administrative estimates. Covered movements are not unique people; repeated arrivals and excluded routes matter. Do not conflate with CAA passengers passing terminals or UK commercial production. Exact scope and release definitions must be reviewed; no airline share, industry GVA or value-add implication. Detailed held discovery IDs (not an atomic source reference): R129-UKA-D01, R129-UKA-D05. See 2027-01-02-run-129-aviation-certification-industry-source-manifest.json."
+    },
+    {
+      "id": "R129-UKA-C08",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-07",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-17",
+        "UKA-19"
+      ],
+      "source_refs": [],
+      "text": "6 October 2026 announcement identifies initial contactless upgrade at East Midlands Airport and wider rollout planned by early 2027. Trial stated up to 25% faster than conventional use, not average realised queue reduction. Announcement named 13 airports with existing generic service availability: Birmingham, Bristol, Cardiff, East Midlands, Edinburgh, Gatwick, Glasgow, Heathrow, London City, Luton, Manchester, Newcastle, Stansted. No equipment positioning, provider, procurement or realised performance. Public airport-level coverage not complete operational census. Detailed held discovery IDs (not an atomic source reference): R129-UKA-D08. See 2027-01-02-run-129-aviation-certification-industry-source-manifest.json."
+    },
+    {
+      "id": "R129-UKA-C09",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-07",
+        "UKA-12",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "source_refs": [],
+      "text": "Public dated update log adds Birmingham (20 Oct), Gatwick/Manchester (4 Dec), Heathrow/London City/Luton (11 Dec), Bristol/Cardiff/Edinburgh/Glasgow/Newcastle (18 Dec). Together with initial launch announcement, 12 named sites in reported update pathway, not a complete current census or evidence that an unlisted site lacks service. Later actual rollout or completion not verified on 2 January; named public sites only. Detailed held discovery IDs (not an atomic source reference): R129-UKA-D09. See 2027-01-02-run-129-aviation-certification-industry-source-manifest.json."
+    },
+    {
+      "id": "R129-UKA-C10",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-13",
+        "UKA-15",
+        "UKA-17",
+        "UKA-19"
+      ],
+      "source_refs": [],
+      "text": "8 July 2026 announcement describes a lower-age eligibility change and forecasts 1.5 million additionally eligible children in the following year using 2025 arrivals. This is prospective eligibility, not realised travellers, unique airline customers, usage or revenue. No actual volume or growth claimed. Detailed held discovery IDs (not an atomic source reference): R129-UKA-D10. See 2027-01-02-run-129-aviation-certification-industry-source-manifest.json."
+    },
+    {
+      "id": "R129-UKA-C11",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-12",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "source_refs": [],
+      "text": "Home Office ARA printed p37, CY2025 Q4 (2025-10-01/12-31): prose displays 99% of sampled wait-time measurements meeting service standard and chart 99.1%. Same quarter with different displayed precision; preserve both exact published forms, not a contradiction or individually measured airport-clearance performance. National cross-mode basis. Sample denominator/target and graph precision distinct; no graph interpolation or causal conclusion. Detailed held discovery IDs (not an atomic source reference): R129-UKA-D11. See 2027-01-02-run-129-aviation-certification-industry-source-manifest.json."
+    },
+    {
+      "id": "R129-UKA-C12",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-22",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "Two official clean ODS links identified; raw bytes, tab rows cells, integer/display units, SHA and exact scope could not be acquired. Inspect actual release and the workbook's rights at next permitted byte acquisition; do not assume airport-only service/cost or allocate costs to industry GVA. No closed records or new source-index entries; not eligible reuse. Detailed held discovery IDs (not an atomic source reference): R129-UKA-D12, R129-UKA-D13. See 2027-01-02-run-129-aviation-certification-industry-source-manifest.json."
+    },
+    {
+      "id": "R129-UKA-C13",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "Existing industry role route gains a distinct border facilitation candidate, separate from departure security, air navigation, airport operator, airline, airworthiness and commercial suppliers. Distinguish Home Office national service scope and airport market scope; the route backlog finds 14 existing whole literal catalogue+policy matches, 1 policy-only selector gap, 2 source-bound axis review groups and 36 outside the finite category. Neither research route nor catalogue match establishes live acceptance. Retained rows unchanged; exact independent current denominator remains unknown."
+    },
+    {
+      "id": "R129-UKA-C14",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-04",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "Proposed Inside role boundary diagram: carrier → airport arrival → public admission control → onward travel; no security internals. Landscape series only after precise comparable table and scope; label excluded routes and break, modal shares separately; Forces timeline separates policy, public programme launch, dated reported change and observed outcomes. Evidence drill-down to specific dated publication and exact selectors after review. No native served rendering claim, no calculated chart until exact comparable series. Detailed held discovery IDs (not an atomic source reference): R129-UKA-D01, R129-UKA-D05, R129-UKA-D06, R129-UKA-D07, R129-UKA-D08, R129-UKA-D09, R129-UKA-D11. See 2027-01-02-run-129-aviation-certification-industry-source-manifest.json."
+    },
+    {
+      "id": "R129-UKA-C15",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-15",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "Obtain exact original ODS bytes and check current/withdrawal, definitions and whole displayed integers, not estimated counts. Seek independent source category/semantic plan for Home Office role and industry statistics; maintain existing #809 and #829 boundaries; actual industry economic/GVA, role census, supplier and operating model denominators remain unapproved. Model/readback, served experience and independent assessment required; no self-authorisation. Detailed held discovery IDs (not an atomic source reference): R129-UKA-D12, R129-UKA-D13. See 2027-01-02-run-129-aviation-certification-industry-source-manifest.json."
+    }
+  ]
+}

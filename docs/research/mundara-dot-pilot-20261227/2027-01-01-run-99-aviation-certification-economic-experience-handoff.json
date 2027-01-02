@@ -1,0 +1,300 @@
+{
+  "run_index": 99,
+  "wave": 7,
+  "slot_local": "2027-01-01T07:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only; all candidate and context layers subject to independent review. No Source admission, permission expansion, canonical/model/served mutation, certification, integration, release or deployment.",
+  "P6_1": {
+    "current_taxonomy": "H51 air transport, H52 wider multimodal support; related C/K/N, no official weights for commercial aviation enabling roles. UK scope and corporate group results distinct; no addition of global revenue, turnover, passenger counts, regulator or ADR flows to GVA. Preserve ONS workbook hold.",
+    "role_census": {
+      "historical_audit_ref": {
+        "path": "docs/flora-runtime/mundara-p72/profile-audit.csv",
+        "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+        "tree": 0,
+        "blob": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+        "bytes": 44510,
+        "local": "r99-final/auth/0-docs__flora-runtime__mundara-p72__profile-audit.csv"
+      },
+      "entries": [
+        {
+          "profile": "British Airways",
+          "route": "/mundara/uk/aviation/british-airways",
+          "role": "Airlines",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "Heathrow",
+          "route": "/mundara/uk/aviation/heathrow",
+          "role": "Airports",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "Rolls-Royce Civil Aerospace",
+          "route": "/mundara/uk/aviation/rolls-royce-civil-aerospace",
+          "role": "Aircraft and engine services",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "NATS",
+          "route": "/mundara/uk/aviation/nats",
+          "role": "Air navigation services",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "London Stansted Airport",
+          "route": "/mundara/uk/aviation/london-stansted",
+          "role": "Airports",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "London Luton Airport",
+          "route": "/mundara/uk/aviation/london-luton",
+          "role": "Airports",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "Ryanair Holdings",
+          "route": "/mundara/uk/aviation/ryanair",
+          "role": "Airlines",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "Virgin Atlantic",
+          "route": "/mundara/uk/aviation/virgin-atlantic",
+          "role": "Airlines",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "London Gatwick",
+          "route": "/mundara/uk/aviation/gatwick",
+          "role": "Airports",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "Manchester Airports Group",
+          "route": "/mundara/uk/aviation/mag",
+          "role": "Airport groups",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "Menzies Aviation",
+          "route": "/mundara/uk/aviation/menzies",
+          "role": "Ground handling, cargo and fuel services",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "Civil Aviation Authority",
+          "route": "/mundara/uk/aviation/caa",
+          "role": "Regulation and oversight",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "easyJet",
+          "route": "/mundara/uk/aviation/easyjet",
+          "role": "Native reference/provider",
+          "audit_depth_label": "Detailed"
+        }
+      ],
+      "role_counts": {
+        "Airlines": 3,
+        "Airports": 4,
+        "Aircraft and engine services": 1,
+        "Air navigation services": 1,
+        "Airport groups": 1,
+        "Ground handling, cargo and fuel services": 1,
+        "Regulation and oversight": 1,
+        "Native reference/provider": 1
+      },
+      "qualification": "Historical repository native audit routes only; not current served depth, entire economic universe or official SIC classification. Small enablers and distinct oversight/complaint resolution roles mapped as evidence permits; no new route."
+    },
+    "candidate_source_references": [
+      "R99-UKA-C-DATE",
+      "R99-UKA-C-FY23-COUNTS",
+      "R99-UKA-C-FY23-AWARDS",
+      "R99-UKA-C-FY23-STOCK-HOLD",
+      "R99-UKA-C-FY24-25-REVALIDATION",
+      "R99-UKA-C-REVIEW-ID",
+      "R99-UKA-C-CONTRACTS",
+      "R99-UKA-C-FLOW",
+      "R99-UKA-C-REVIEW-VOLUME-HOLD",
+      "R99-UKA-C-TIMELINESS",
+      "R99-UKA-C-SERVICE-COMPLAINTS",
+      "R99-UKA-C-WORKFORCE",
+      "R99-UKA-C-TECHNOLOGY",
+      "R99-UKA-C-SERVICE-QA",
+      "R99-UKA-C-SATISFACTION",
+      "R99-UKA-C-RECOMMENDATIONS",
+      "R99-UKA-C-AGGREGATION",
+      "R99-UKA-C-PRESENT",
+      "R99-UKA-C-REMAINING"
+    ],
+    "next": "Independent taxonomy/geographic scope, value-added and contribution denominator review."
+  },
+  "P6_2": {
+    "native_targets": "Landscape entity/role and geography, Inside legal reporting scope and operating mechanisms, Forces conditional changes with evidence drill-down. No runtime mutation.",
+    "strand_handoffs": {
+      "EZJ": [
+        "2027-01-01-run-99-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+        "2027-01-01-run-99-aviation-certification-easyjet-handover.md",
+        "2027-01-01-run-99-aviation-certification-easyjet-summary.json"
+      ],
+      "BA": [
+        "2027-01-01-run-99-aviation-certification-british-airways-handover.md",
+        "2027-01-01-run-99-aviation-certification-british-airways-summary.json",
+        "2027-01-01-run-99-aviation-certification-british-airways-requirements-and-field-gap-matrix.json"
+      ],
+      "UKA": [
+        "2027-01-01-run-99-aviation-certification-industry-handover.md",
+        "2027-01-01-run-99-aviation-certification-industry-summary.json",
+        "2027-01-01-run-99-aviation-certification-industry-requirements-and-field-gap-matrix.json"
+      ]
+    },
+    "candidate_visuals": [
+      {
+        "strand": "EZJ",
+        "id": "R99-EZY-C-16",
+        "kind": "presentation",
+        "classification": "recommendation",
+        "record": {
+          "artifact": "2027-01-01-run-99-aviation-certification-easyjet-context.json",
+          "json_pointer": "$.context_items[15]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R99-EZY-S-HOLIDAY24",
+            "location": "Notes 1,10,12 printed pp19–20,28–29 / PDF pp20–21,29–30"
+          },
+          {
+            "source_id": "R99-EZY-S-FINCO24",
+            "location": "Note 9 printed/PDF p21"
+          }
+        ],
+        "requirement_ids": [
+          "R75-EZJ-F04",
+          "R75-EZJ-F05",
+          "R75-EZJ-F06",
+          "R75-EZJ-F08",
+          "R75-EZJ-F10",
+          "R75-EZJ-F12",
+          "R75-EZJ-F18",
+          "R75-EZJ-F19",
+          "R75-EZJ-F21",
+          "R75-EZJ-F24",
+          "R75-EZJ-F29",
+          "R75-EZJ-P03",
+          "R75-EZJ-P04",
+          "R75-EZJ-P05",
+          "R75-EZJ-P07",
+          "R75-EZJ-M02",
+          "R75-EZJ-M03",
+          "R75-EZJ-M05",
+          "R75-EZJ-M13",
+          "R75-EZJ-M20"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "BA",
+        "id": "R99-BA-C26",
+        "kind": "presentation",
+        "classification": "recommendation",
+        "record": {
+          "artifact": "2027-01-01-run-99-aviation-certification-british-airways-context.json",
+          "json_pointer": "$.context_items[25]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R99-BA-S-GPG-BA2025",
+            "location": "§§3–6 snapshot and tables"
+          },
+          {
+            "source_id": "R99-BA-S-GPG-CF2025",
+            "location": "§§3–6 snapshot and tables"
+          },
+          {
+            "source_id": "R99-BA-S-MS24",
+            "location": "PDF p11 ground-handling denominator hold"
+          },
+          {
+            "source_id": "R99-BA-S-MS25",
+            "location": "PDF pp9–10, 12, 18–19 (printed 7–8, 10, 16–17)"
+          }
+        ],
+        "requirement_ids": [
+          "R75-BA-F02",
+          "R75-BA-F05",
+          "R75-BA-F06",
+          "R75-BA-F08",
+          "R75-BA-F10",
+          "R75-BA-F12",
+          "R75-BA-F13",
+          "R75-BA-F18",
+          "R75-BA-F19",
+          "R75-BA-F21",
+          "R75-BA-F22",
+          "R75-BA-F23",
+          "R75-BA-P02",
+          "R75-BA-P04",
+          "R75-BA-P06",
+          "R75-BA-M02",
+          "R75-BA-M03",
+          "R75-BA-M05",
+          "R75-BA-M09",
+          "R75-BA-M13",
+          "R75-BA-M20"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "UKA",
+        "id": "R99-UKA-C-PRESENT",
+        "kind": "presentation",
+        "classification": "recommendation",
+        "record": {
+          "artifact": "2027-01-01-run-99-aviation-certification-industry-context.json",
+          "json_pointer": "$.context_items[17]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R99-UKA-S-FY23",
+            "location": "pp.1–2 scheme subtotal rows"
+          },
+          {
+            "source_id": "R99-UKA-S-review",
+            "location": "printed pp.19–23 and 61–64 roles and remediation"
+          },
+          {
+            "source_id": "R99-UKA-S-reviewland",
+            "location": "Current policy review and initial comments"
+          }
+        ],
+        "requirement_ids": [
+          "UKA-04",
+          "UKA-05",
+          "UKA-06",
+          "UKA-09",
+          "UKA-11",
+          "UKA-12",
+          "UKA-13",
+          "UKA-17",
+          "UKA-18",
+          "UKA-19",
+          "UKA-21",
+          "UKA-22",
+          "UKA-23",
+          "UKA-24"
+        ],
+        "group_ids": [
+          "R99-UKA-G-FY23-CDRL",
+          "R99-UKA-G-FY23-CEDR",
+          "R99-UKA-G-FY23-PACT"
+        ]
+      }
+    ],
+    "boundary": "No automatic source, model, screen, maturity, certification or integration; separate independent HUS and native QA."
+  }
+}

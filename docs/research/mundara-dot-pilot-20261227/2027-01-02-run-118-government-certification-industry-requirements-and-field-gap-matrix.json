@@ -1,0 +1,3248 @@
+{
+  "run_index": 118,
+  "wave": 7,
+  "slot_local": "2027-01-02T02:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only: no Source, canonical/model/served, certification or production mutation; ongoing owner direction.",
+  "scope": "Existing UK Central Government industry role-only enrichment; UKSA statistical production, regulation and cross-government evidence infrastructure; no enterprise addition",
+  "requirements_crosswalk": {
+    "UKG": {
+      "industry_scope": "Statutory UKSA departmental accounts including ONS and OSR; GSS cross-government oversight not consolidation; new candidate role evidence, no new scope",
+      "native_industry_schedule": [
+        {
+          "requirement_id": "UKG-I-01",
+          "name": "Geographic/economic perimeter and exclusions",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[0]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [
+                "R112-UKG-G-FY2024-ACCRUAL",
+                "R112-UKG-G-FY2024-GIA",
+                "R112-UKG-G-FY2024-FTE",
+                "R112-UKG-G-FY2025-ACCRUAL",
+                "R112-UKG-G-FY2025-GIA",
+                "R112-UKG-G-FY2025-FTE",
+                "R112-UKG-G-FY2026-ACCRUAL",
+                "R112-UKG-G-FY2026-GIA",
+                "R112-UKG-G-FY2026-FTE"
+              ],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-REMIT",
+                "R112-UKG-C-FINANCE",
+                "R112-UKG-C-WORKFORCE",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-NEIGHBOURS",
+                "R112-UKG-C-ACCOUNTABILITY",
+                "R112-UKG-C-GAD-LINK"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[0]"
+              },
+              "current": "Reconcile UKGI standalone NDPB with wider non-consolidated portfolio, UK economic geography.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-ACCRUAL",
+              "R118-UKG-G-FY2024-CASH",
+              "R118-UKG-G-FY2024-FTE",
+              "R118-UKG-G-FY2025-ACCRUAL",
+              "R118-UKG-G-FY2025-CASH",
+              "R118-UKG-G-FY2025-FTE",
+              "R118-UKG-G-FY2026-ACCRUAL",
+              "R118-UKG-G-FY2026-CASH",
+              "R118-UKG-G-FY2026-FTE"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-REMIT",
+              "R118-UKG-C-ACCRUAL",
+              "R118-UKG-C-CASH",
+              "R118-UKG-C-WORKFORCE",
+              "R118-UKG-C-CUSTOMER-BOUNDARY",
+              "R118-UKG-C-SEGMENTS",
+              "R118-UKG-C-ACCOUNTABILITY",
+              "R118-UKG-C-REGULATION",
+              "R118-UKG-C-POSITION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[0]"
+            },
+            "current": "Verify UKSA statutory department, ONS/OSR, and separately GSS UK/devolved network extent; no new enterprise scope.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-02",
+          "name": "Official classifications and overlap",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[1]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [
+                "R112-UKG-G-FY2024-ACCRUAL",
+                "R112-UKG-G-FY2025-ACCRUAL",
+                "R112-UKG-G-FY2026-ACCRUAL"
+              ],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-REMIT",
+                "R112-UKG-C-FINANCE",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-NEIGHBOURS",
+                "R112-UKG-C-GAD-LINK"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[1]"
+              },
+              "current": "Verify institutional classification and role vs official SIC and eliminate overlaps.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-ACCRUAL",
+              "R118-UKG-G-FY2025-ACCRUAL",
+              "R118-UKG-G-FY2026-ACCRUAL"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-REMIT",
+              "R118-UKG-C-ACCRUAL",
+              "R118-UKG-C-CASH",
+              "R118-UKG-C-CUSTOMER-BOUNDARY",
+              "R118-UKG-C-SEGMENTS",
+              "R118-UKG-C-POSITION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[1]"
+            },
+            "current": "Reconcile institutional classification and role against official SIC and eliminate overlaps incl devolved government.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-03",
+          "name": "Economic size and contribution",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[2]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [
+                "R112-UKG-G-FY2024-ACCRUAL",
+                "R112-UKG-G-FY2024-GIA",
+                "R112-UKG-G-FY2025-ACCRUAL",
+                "R112-UKG-G-FY2025-GIA",
+                "R112-UKG-G-FY2026-ACCRUAL",
+                "R112-UKG-G-FY2026-GIA"
+              ],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-FINANCE",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-FINANCIAL-RISK",
+                "R112-UKG-C-GAD-LINK"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-ACCOUNTING-HOLD",
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[2]"
+              },
+              "current": "Obtain UK sector economic contributions by accepted method; no portfolio income, assets or advisory expense as UK GVA.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-ACCRUAL",
+              "R118-UKG-G-FY2024-CASH",
+              "R118-UKG-G-FY2024-PROGRAMME",
+              "R118-UKG-G-FY2025-ACCRUAL",
+              "R118-UKG-G-FY2025-CASH",
+              "R118-UKG-G-FY2025-PROGRAMME",
+              "R118-UKG-G-FY2026-ACCRUAL",
+              "R118-UKG-G-FY2026-CASH",
+              "R118-UKG-G-FY2026-PROGRAMME"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-ACCRUAL",
+              "R118-UKG-C-CASH",
+              "R118-UKG-C-PROGRAMMES",
+              "R118-UKG-C-CUSTOMER-BOUNDARY",
+              "R118-UKG-C-SEGMENTS",
+              "R118-UKG-C-POSITION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SOURCE-TYPO-HOLD",
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[2]"
+            },
+            "current": "Obtain accepted UK economic contribution and non-overlapping partitions; no departmental expense or output as UK GVA.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-04",
+          "name": "Demand and activity time series",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[3]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [
+                "R112-UKG-G-FY2024-GIA",
+                "R112-UKG-G-FY2024-FTE",
+                "R112-UKG-G-FY2025-GIA",
+                "R112-UKG-G-FY2025-FTE",
+                "R112-UKG-G-FY2026-GIA",
+                "R112-UKG-G-FY2026-FTE"
+              ],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-WORKFORCE",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-FINANCIAL-RISK"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[3]"
+              },
+              "current": "Seek actual same-perimeter latest FY27 and annual service activity, distinct exposure/commitment metrics.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-CASH",
+              "R118-UKG-G-FY2024-FTE",
+              "R118-UKG-G-FY2025-CASH",
+              "R118-UKG-G-FY2025-FTE",
+              "R118-UKG-G-FY2026-CASH",
+              "R118-UKG-G-FY2026-FTE"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-CASH",
+              "R118-UKG-C-WORKFORCE"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[3]"
+            },
+            "current": "Seek actual FY27 same-perimeter latest reporting and measured statistical service outputs.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-05",
+          "name": "Economic mechanisms by major role",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[4]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [
+                "R112-UKG-G-FY2024-ACCRUAL",
+                "R112-UKG-G-FY2024-GIA",
+                "R112-UKG-G-FY2024-FTE",
+                "R112-UKG-G-FY2025-ACCRUAL",
+                "R112-UKG-G-FY2025-GIA",
+                "R112-UKG-G-FY2025-FTE",
+                "R112-UKG-G-FY2026-ACCRUAL",
+                "R112-UKG-G-FY2026-GIA",
+                "R112-UKG-G-FY2026-FTE"
+              ],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-FINANCE",
+                "R112-UKG-C-WORKFORCE",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-FINANCIAL-RISK",
+                "R112-UKG-C-GAD-LINK"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-ACCOUNTING-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[4]"
+              },
+              "current": "Reconcile accrual cost/credits, funding and internal service recharges cross government.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-ACCRUAL",
+              "R118-UKG-G-FY2024-CASH",
+              "R118-UKG-G-FY2024-FTE",
+              "R118-UKG-G-FY2024-PROGRAMME",
+              "R118-UKG-G-FY2025-ACCRUAL",
+              "R118-UKG-G-FY2025-CASH",
+              "R118-UKG-G-FY2025-FTE",
+              "R118-UKG-G-FY2025-PROGRAMME",
+              "R118-UKG-G-FY2026-ACCRUAL",
+              "R118-UKG-G-FY2026-CASH",
+              "R118-UKG-G-FY2026-FTE",
+              "R118-UKG-G-FY2026-PROGRAMME"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-ACCRUAL",
+              "R118-UKG-C-CASH",
+              "R118-UKG-C-WORKFORCE",
+              "R118-UKG-C-PROGRAMMES",
+              "R118-UKG-C-CUSTOMER-BOUNDARY",
+              "R118-UKG-C-SEGMENTS",
+              "R118-UKG-C-POSITION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SOURCE-TYPO-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[4]"
+            },
+            "current": "Reconcile accrual cost/revenue credit, cash Supply, government interflows, segment-to-statutory and budget reconciliation.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-06",
+          "name": "Historical comparable periods",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[5]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [
+                "R112-UKG-G-FY2024-ACCRUAL",
+                "R112-UKG-G-FY2024-GIA",
+                "R112-UKG-G-FY2024-FTE",
+                "R112-UKG-G-FY2025-ACCRUAL",
+                "R112-UKG-G-FY2025-GIA",
+                "R112-UKG-G-FY2025-FTE",
+                "R112-UKG-G-FY2026-ACCRUAL",
+                "R112-UKG-G-FY2026-GIA",
+                "R112-UKG-G-FY2026-FTE"
+              ],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-FINANCE",
+                "R112-UKG-C-WORKFORCE"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-ACCOUNTING-HOLD",
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[5]"
+              },
+              "current": "Maintain annual FY24–26 actual same entity, FY27 applicable interim missing; FY25 punctuation hold.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-ACCRUAL",
+              "R118-UKG-G-FY2024-CASH",
+              "R118-UKG-G-FY2024-FTE",
+              "R118-UKG-G-FY2024-PROGRAMME",
+              "R118-UKG-G-FY2025-ACCRUAL",
+              "R118-UKG-G-FY2025-CASH",
+              "R118-UKG-G-FY2025-FTE",
+              "R118-UKG-G-FY2025-PROGRAMME",
+              "R118-UKG-G-FY2026-ACCRUAL",
+              "R118-UKG-G-FY2026-CASH",
+              "R118-UKG-G-FY2026-FTE",
+              "R118-UKG-G-FY2026-PROGRAMME"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-ACCRUAL",
+              "R118-UKG-C-CASH",
+              "R118-UKG-C-WORKFORCE",
+              "R118-UKG-C-PROGRAMMES",
+              "R118-UKG-C-CUSTOMER-BOUNDARY",
+              "R118-UKG-C-SEGMENTS",
+              "R118-UKG-C-POSITION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SOURCE-TYPO-HOLD",
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[5]"
+            },
+            "current": "Maintain current FY24–26 actual reporting; later interim as applicable and comparator/header holds.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-07",
+          "name": "Material participant population and tier approvals",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[6]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [
+                "R112-UKG-G-FY2024-FTE",
+                "R112-UKG-G-FY2025-FTE",
+                "R112-UKG-G-FY2026-FTE"
+              ],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-REMIT",
+                "R112-UKG-C-WORKFORCE",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-NEIGHBOURS",
+                "R112-UKG-C-ACCOUNTABILITY",
+                "R112-UKG-C-FINANCIAL-RISK",
+                "R112-UKG-C-GAD-LINK"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[6]"
+              },
+              "current": "Validate current portfolio census by sponsor, legal nature, scope and material population.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-FTE",
+              "R118-UKG-G-FY2025-FTE",
+              "R118-UKG-G-FY2026-FTE"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-REMIT",
+              "R118-UKG-C-WORKFORCE",
+              "R118-UKG-C-CUSTOMER-BOUNDARY",
+              "R118-UKG-C-SEGMENTS",
+              "R118-UKG-C-ACCOUNTABILITY",
+              "R118-UKG-C-REGULATION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[6]"
+            },
+            "current": "Establish complete UK statistical role census incl departmental GSS distribution and distinct statistical regulators.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-08",
+          "name": "Core role profiles",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[7]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [
+                "R112-UKG-G-FY2024-ACCRUAL",
+                "R112-UKG-G-FY2024-FTE",
+                "R112-UKG-G-FY2025-ACCRUAL",
+                "R112-UKG-G-FY2025-FTE",
+                "R112-UKG-G-FY2026-ACCRUAL",
+                "R112-UKG-G-FY2026-FTE"
+              ],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-REMIT",
+                "R112-UKG-C-WORKFORCE",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-NEIGHBOURS",
+                "R112-UKG-C-ACCOUNTABILITY",
+                "R112-UKG-C-FINANCIAL-RISK",
+                "R112-UKG-C-GAD-LINK"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[7]"
+              },
+              "current": "Bind department sponsor and independent public body boards; no profile shell.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-ACCRUAL",
+              "R118-UKG-G-FY2024-FTE",
+              "R118-UKG-G-FY2025-ACCRUAL",
+              "R118-UKG-G-FY2025-FTE",
+              "R118-UKG-G-FY2026-ACCRUAL",
+              "R118-UKG-G-FY2026-FTE"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-REMIT",
+              "R118-UKG-C-WORKFORCE",
+              "R118-UKG-C-CUSTOMER-BOUNDARY",
+              "R118-UKG-C-SEGMENTS",
+              "R118-UKG-C-ACCOUNTABILITY",
+              "R118-UKG-C-REGULATION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[7]"
+            },
+            "current": "Bind legislatures, statutory authority and executive/regulatory arms without implying separate legal entities.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-09",
+          "name": "Enabling and oversight role profiles",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[8]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [
+                "R112-UKG-G-FY2024-ACCRUAL",
+                "R112-UKG-G-FY2024-GIA",
+                "R112-UKG-G-FY2024-FTE",
+                "R112-UKG-G-FY2025-ACCRUAL",
+                "R112-UKG-G-FY2025-GIA",
+                "R112-UKG-G-FY2025-FTE",
+                "R112-UKG-G-FY2026-ACCRUAL",
+                "R112-UKG-G-FY2026-GIA",
+                "R112-UKG-G-FY2026-FTE"
+              ],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-REMIT",
+                "R112-UKG-C-FINANCE",
+                "R112-UKG-C-WORKFORCE",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-NEIGHBOURS",
+                "R112-UKG-C-ACCOUNTABILITY",
+                "R112-UKG-C-FINANCIAL-RISK",
+                "R112-UKG-C-GAD-LINK",
+                "R112-UKG-C-TECH"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-ACCOUNTING-HOLD",
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[8]"
+              },
+              "current": "Verify UKGI/GAD/GIAA representative, actuary and audit roles, exact permission.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-ACCRUAL",
+              "R118-UKG-G-FY2024-CASH",
+              "R118-UKG-G-FY2024-FTE",
+              "R118-UKG-G-FY2024-PROGRAMME",
+              "R118-UKG-G-FY2025-ACCRUAL",
+              "R118-UKG-G-FY2025-CASH",
+              "R118-UKG-G-FY2025-FTE",
+              "R118-UKG-G-FY2025-PROGRAMME",
+              "R118-UKG-G-FY2026-ACCRUAL",
+              "R118-UKG-G-FY2026-CASH",
+              "R118-UKG-G-FY2026-FTE",
+              "R118-UKG-G-FY2026-PROGRAMME"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-REMIT",
+              "R118-UKG-C-ACCRUAL",
+              "R118-UKG-C-CASH",
+              "R118-UKG-C-WORKFORCE",
+              "R118-UKG-C-PROGRAMMES",
+              "R118-UKG-C-CUSTOMER-BOUNDARY",
+              "R118-UKG-C-SEGMENTS",
+              "R118-UKG-C-ACCOUNTABILITY",
+              "R118-UKG-C-TECH",
+              "R118-UKG-C-REGULATION",
+              "R118-UKG-C-POSITION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SOURCE-TYPO-HOLD",
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[8]"
+            },
+            "current": "Verify governance, oversight, statistical production/assurance enabler role and actual Source permission.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Landscape/Inside",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-10",
+          "name": "Competition and structure",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[9]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-REMIT",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-NEIGHBOURS"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[9]"
+              },
+              "current": "Separate government stewardship from commercial market competition, no rankings.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-REMIT",
+              "R118-UKG-C-REGULATION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[9]"
+            },
+            "current": "Separate statistical system service and quality assurance from commercial industry competition.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-11",
+          "name": "Role value chains",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[10]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [
+                "R112-UKG-G-FY2024-ACCRUAL",
+                "R112-UKG-G-FY2024-GIA",
+                "R112-UKG-G-FY2024-FTE",
+                "R112-UKG-G-FY2025-ACCRUAL",
+                "R112-UKG-G-FY2025-GIA",
+                "R112-UKG-G-FY2025-FTE",
+                "R112-UKG-G-FY2026-ACCRUAL",
+                "R112-UKG-G-FY2026-GIA",
+                "R112-UKG-G-FY2026-FTE"
+              ],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-REMIT",
+                "R112-UKG-C-FINANCE",
+                "R112-UKG-C-WORKFORCE",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-NEIGHBOURS",
+                "R112-UKG-C-ACCOUNTABILITY",
+                "R112-UKG-C-FINANCIAL-RISK",
+                "R112-UKG-C-GAD-LINK",
+                "R112-UKG-C-TECH"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-ACCOUNTING-HOLD",
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[10]"
+              },
+              "current": "Evidence value chain from sponsor/owner to representative, boards, operating bodies and risk/assurance.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-ACCRUAL",
+              "R118-UKG-G-FY2024-CASH",
+              "R118-UKG-G-FY2024-FTE",
+              "R118-UKG-G-FY2024-PROGRAMME",
+              "R118-UKG-G-FY2025-ACCRUAL",
+              "R118-UKG-G-FY2025-CASH",
+              "R118-UKG-G-FY2025-FTE",
+              "R118-UKG-G-FY2025-PROGRAMME",
+              "R118-UKG-G-FY2026-ACCRUAL",
+              "R118-UKG-G-FY2026-CASH",
+              "R118-UKG-G-FY2026-FTE",
+              "R118-UKG-G-FY2026-PROGRAMME"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-REMIT",
+              "R118-UKG-C-ACCRUAL",
+              "R118-UKG-C-CASH",
+              "R118-UKG-C-WORKFORCE",
+              "R118-UKG-C-PROGRAMMES",
+              "R118-UKG-C-CUSTOMER-BOUNDARY",
+              "R118-UKG-C-SEGMENTS",
+              "R118-UKG-C-ACCOUNTABILITY",
+              "R118-UKG-C-TECH",
+              "R118-UKG-C-REGULATION",
+              "R118-UKG-C-POSITION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SOURCE-TYPO-HOLD",
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[10]"
+            },
+            "current": "Evidence data production, respondents, dissemination, quality oversight and end users, distinct public accountability.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Inside/Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-12",
+          "name": "Dependencies and control points",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[11]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [
+                "R112-UKG-G-FY2024-ACCRUAL",
+                "R112-UKG-G-FY2024-GIA",
+                "R112-UKG-G-FY2024-FTE",
+                "R112-UKG-G-FY2025-ACCRUAL",
+                "R112-UKG-G-FY2025-GIA",
+                "R112-UKG-G-FY2025-FTE",
+                "R112-UKG-G-FY2026-ACCRUAL",
+                "R112-UKG-G-FY2026-GIA",
+                "R112-UKG-G-FY2026-FTE"
+              ],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-REMIT",
+                "R112-UKG-C-FINANCE",
+                "R112-UKG-C-WORKFORCE",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-NEIGHBOURS",
+                "R112-UKG-C-ACCOUNTABILITY",
+                "R112-UKG-C-FINANCIAL-RISK",
+                "R112-UKG-C-GAD-LINK",
+                "R112-UKG-C-TECH"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-ACCOUNTING-HOLD",
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[11]"
+              },
+              "current": "Identify real control points and actual measured effects; current delegation verification.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-ACCRUAL",
+              "R118-UKG-G-FY2024-CASH",
+              "R118-UKG-G-FY2024-FTE",
+              "R118-UKG-G-FY2024-PROGRAMME",
+              "R118-UKG-G-FY2025-ACCRUAL",
+              "R118-UKG-G-FY2025-CASH",
+              "R118-UKG-G-FY2025-FTE",
+              "R118-UKG-G-FY2025-PROGRAMME",
+              "R118-UKG-G-FY2026-ACCRUAL",
+              "R118-UKG-G-FY2026-CASH",
+              "R118-UKG-G-FY2026-FTE",
+              "R118-UKG-G-FY2026-PROGRAMME"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-REMIT",
+              "R118-UKG-C-ACCRUAL",
+              "R118-UKG-C-CASH",
+              "R118-UKG-C-WORKFORCE",
+              "R118-UKG-C-PROGRAMMES",
+              "R118-UKG-C-CUSTOMER-BOUNDARY",
+              "R118-UKG-C-SEGMENTS",
+              "R118-UKG-C-ACCOUNTABILITY",
+              "R118-UKG-C-TECH",
+              "R118-UKG-C-REGULATION",
+              "R118-UKG-C-POSITION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SOURCE-TYPO-HOLD",
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[11]"
+            },
+            "current": "Verify independent measured quality, material delivery/control and actual operational effects; preserve assurance gaps.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Inside/Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-13",
+          "name": "Customers and demand alternatives",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[12]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [
+                "R112-UKG-G-FY2024-GIA",
+                "R112-UKG-G-FY2025-GIA",
+                "R112-UKG-G-FY2026-GIA"
+              ],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-REMIT",
+                "R112-UKG-C-FINANCE",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-NEIGHBOURS",
+                "R112-UKG-C-FINANCIAL-RISK",
+                "R112-UKG-C-GAD-LINK"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[12]"
+              },
+              "current": "Confirm direct clients, remits, internal recharge and demand scope; no buyer intention.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-CASH",
+              "R118-UKG-G-FY2024-PROGRAMME",
+              "R118-UKG-G-FY2025-CASH",
+              "R118-UKG-G-FY2025-PROGRAMME",
+              "R118-UKG-G-FY2026-CASH",
+              "R118-UKG-G-FY2026-PROGRAMME"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-REMIT",
+              "R118-UKG-C-ACCRUAL",
+              "R118-UKG-C-CASH",
+              "R118-UKG-C-PROGRAMMES",
+              "R118-UKG-C-CUSTOMER-BOUNDARY",
+              "R118-UKG-C-SEGMENTS",
+              "R118-UKG-C-REGULATION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SOURCE-TYPO-HOLD",
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[12]"
+            },
+            "current": "Reconcile external/public service income analysis, grant funding and actual users; no buyer intention.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-14",
+          "name": "Suppliers and inter-industry dependencies",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[13]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [
+                "R112-UKG-G-FY2024-ACCRUAL",
+                "R112-UKG-G-FY2025-ACCRUAL",
+                "R112-UKG-G-FY2026-ACCRUAL"
+              ],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-REMIT",
+                "R112-UKG-C-FINANCE",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-NEIGHBOURS",
+                "R112-UKG-C-ACCOUNTABILITY",
+                "R112-UKG-C-FINANCIAL-RISK",
+                "R112-UKG-C-GAD-LINK",
+                "R112-UKG-C-TECH"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-ACCOUNTING-HOLD",
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[13]"
+              },
+              "current": "Named partner, secondee and actual supplier/contract roles and current terms.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-ACCRUAL",
+              "R118-UKG-G-FY2024-PROGRAMME",
+              "R118-UKG-G-FY2025-ACCRUAL",
+              "R118-UKG-G-FY2025-PROGRAMME",
+              "R118-UKG-G-FY2026-ACCRUAL",
+              "R118-UKG-G-FY2026-PROGRAMME"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-REMIT",
+              "R118-UKG-C-ACCRUAL",
+              "R118-UKG-C-CASH",
+              "R118-UKG-C-PROGRAMMES",
+              "R118-UKG-C-CUSTOMER-BOUNDARY",
+              "R118-UKG-C-SEGMENTS",
+              "R118-UKG-C-ACCOUNTABILITY",
+              "R118-UKG-C-TECH",
+              "R118-UKG-C-REGULATION",
+              "R118-UKG-C-POSITION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SOURCE-TYPO-HOLD",
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[13]"
+            },
+            "current": "Obtain named suppliers/clients/partners and actual dependency/contract scope; category spend not contract proof.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-15",
+          "name": "Regulatory landscape and dated obligations",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[14]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [
+                "R112-UKG-G-FY2024-GIA",
+                "R112-UKG-G-FY2025-GIA",
+                "R112-UKG-G-FY2026-GIA"
+              ],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-REMIT",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-NEIGHBOURS",
+                "R112-UKG-C-ACCOUNTABILITY",
+                "R112-UKG-C-FINANCIAL-RISK",
+                "R112-UKG-C-GAD-LINK",
+                "R112-UKG-C-TECH"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[14]"
+              },
+              "current": "Verify current framework, delegated control terms, statutory governance and regulatory obligations.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-CASH",
+              "R118-UKG-G-FY2025-CASH",
+              "R118-UKG-G-FY2026-CASH"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-REMIT",
+              "R118-UKG-C-CASH",
+              "R118-UKG-C-PROGRAMMES",
+              "R118-UKG-C-CUSTOMER-BOUNDARY",
+              "R118-UKG-C-ACCOUNTABILITY",
+              "R118-UKG-C-TECH",
+              "R118-UKG-C-REGULATION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[14]"
+            },
+            "current": "Verify actual Code, legal oversight, changed leadership and reporting obligations in current original.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-16",
+          "name": "Economic, societal and environmental forces",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[15]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [
+                "R112-UKG-G-FY2024-ACCRUAL",
+                "R112-UKG-G-FY2024-FTE",
+                "R112-UKG-G-FY2025-ACCRUAL",
+                "R112-UKG-G-FY2025-FTE",
+                "R112-UKG-G-FY2026-ACCRUAL",
+                "R112-UKG-G-FY2026-FTE"
+              ],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-WORKFORCE",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-FINANCIAL-RISK",
+                "R112-UKG-C-GAD-LINK",
+                "R112-UKG-C-TECH"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[15]"
+              },
+              "current": "Seek measured changes in economic/social/environmental outcomes, not causal claims.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-ACCRUAL",
+              "R118-UKG-G-FY2024-FTE",
+              "R118-UKG-G-FY2024-PROGRAMME",
+              "R118-UKG-G-FY2025-ACCRUAL",
+              "R118-UKG-G-FY2025-FTE",
+              "R118-UKG-G-FY2025-PROGRAMME",
+              "R118-UKG-G-FY2026-ACCRUAL",
+              "R118-UKG-G-FY2026-FTE",
+              "R118-UKG-G-FY2026-PROGRAMME"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-WORKFORCE",
+              "R118-UKG-C-PROGRAMMES",
+              "R118-UKG-C-SEGMENTS",
+              "R118-UKG-C-TECH",
+              "R118-UKG-C-REGULATION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[15]"
+            },
+            "current": "Seek measured statistical quality, availability, timeliness and public/economic use outcomes, no causal leap.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-17",
+          "name": "Technology and competitive disruption",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[16]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-FINANCIAL-RISK",
+                "R112-UKG-C-GAD-LINK",
+                "R112-UKG-C-TECH"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[16]"
+              },
+              "current": "Seek actual IT/digital/data and supplier info; no inferred systems.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-PROGRAMME",
+              "R118-UKG-G-FY2025-PROGRAMME",
+              "R118-UKG-G-FY2026-PROGRAMME"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-PROGRAMMES",
+              "R118-UKG-C-SEGMENTS",
+              "R118-UKG-C-TECH",
+              "R118-UKG-C-REGULATION",
+              "R118-UKG-C-POSITION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[16]"
+            },
+            "current": "Seek actual analytical platform/data operations, availability, dependencies and named supplier disclosures.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Inside/Forces",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-18",
+          "name": "PESTLE, Five Forces, SWOT synthesis",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[17]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-FINANCIAL-RISK"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[17]"
+              },
+              "current": "Independent model and uncertainty, evidence-led force synthesis, no scores.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-REGULATION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[17]"
+            },
+            "current": "Independent uncertainty/forces assessments and models; no score from research.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-19",
+          "name": "Structural change and programmes",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[18]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [
+                "R112-UKG-G-FY2024-ACCRUAL",
+                "R112-UKG-G-FY2024-FTE",
+                "R112-UKG-G-FY2025-ACCRUAL",
+                "R112-UKG-G-FY2025-FTE",
+                "R112-UKG-G-FY2026-ACCRUAL",
+                "R112-UKG-G-FY2026-FTE"
+              ],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-REMIT",
+                "R112-UKG-C-FINANCE",
+                "R112-UKG-C-WORKFORCE",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-NEIGHBOURS",
+                "R112-UKG-C-ACCOUNTABILITY",
+                "R112-UKG-C-FINANCIAL-RISK",
+                "R112-UKG-C-GAD-LINK",
+                "R112-UKG-C-TECH"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-ACCOUNTING-HOLD",
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[18]"
+              },
+              "current": "Verify actual governance hub, Leeds service and mandate changes/measured outcomes.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-ACCRUAL",
+              "R118-UKG-G-FY2024-FTE",
+              "R118-UKG-G-FY2024-PROGRAMME",
+              "R118-UKG-G-FY2025-ACCRUAL",
+              "R118-UKG-G-FY2025-FTE",
+              "R118-UKG-G-FY2025-PROGRAMME",
+              "R118-UKG-G-FY2026-ACCRUAL",
+              "R118-UKG-G-FY2026-FTE",
+              "R118-UKG-G-FY2026-PROGRAMME"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-REMIT",
+              "R118-UKG-C-ACCRUAL",
+              "R118-UKG-C-CASH",
+              "R118-UKG-C-WORKFORCE",
+              "R118-UKG-C-PROGRAMMES",
+              "R118-UKG-C-CUSTOMER-BOUNDARY",
+              "R118-UKG-C-SEGMENTS",
+              "R118-UKG-C-ACCOUNTABILITY",
+              "R118-UKG-C-TECH",
+              "R118-UKG-C-REGULATION",
+              "R118-UKG-C-POSITION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SOURCE-TYPO-HOLD",
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[18]"
+            },
+            "current": "Reconcile reform/strategy, leadership, platform change and measured outcomes; verify current appointments.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-20",
+          "name": "Disclosed contracts, partnerships and commercial questions",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[19]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-REMIT",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-NEIGHBOURS",
+                "R112-UKG-C-ACCOUNTABILITY",
+                "R112-UKG-C-FINANCIAL-RISK",
+                "R112-UKG-C-GAD-LINK",
+                "R112-UKG-C-TECH"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[19]"
+              },
+              "current": "Verify exact disclosed contracts, legal terms, commercial arrangements, no pipeline.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-PROGRAMME",
+              "R118-UKG-G-FY2025-PROGRAMME",
+              "R118-UKG-G-FY2026-PROGRAMME"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-REMIT",
+              "R118-UKG-C-PROGRAMMES",
+              "R118-UKG-C-CUSTOMER-BOUNDARY",
+              "R118-UKG-C-ACCOUNTABILITY",
+              "R118-UKG-C-TECH"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[19]"
+            },
+            "current": "Verify procurement contract terms, suppliers and service role with primary sources; no pipeline.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-21",
+          "name": "Scenarios and decision triggers",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[20]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-FINANCIAL-RISK",
+                "R112-UKG-C-GAD-LINK"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[20]"
+              },
+              "current": "Research triggers for actual reporting cycle, remit or financial portfolio change.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-REGULATION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[20]"
+            },
+            "current": "Actual cycle reporting triggers, governance changes, Code/asset/segment updates; no maintenance until trusted certification.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-22",
+          "name": "Temporal revision and conflicts",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[21]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [
+                "R112-UKG-G-FY2024-ACCRUAL",
+                "R112-UKG-G-FY2024-GIA",
+                "R112-UKG-G-FY2024-FTE",
+                "R112-UKG-G-FY2025-ACCRUAL",
+                "R112-UKG-G-FY2025-GIA",
+                "R112-UKG-G-FY2025-FTE",
+                "R112-UKG-G-FY2026-ACCRUAL",
+                "R112-UKG-G-FY2026-GIA",
+                "R112-UKG-G-FY2026-FTE"
+              ],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-REMIT",
+                "R112-UKG-C-FINANCE",
+                "R112-UKG-C-WORKFORCE",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-NEIGHBOURS",
+                "R112-UKG-C-ACCOUNTABILITY",
+                "R112-UKG-C-FINANCIAL-RISK",
+                "R112-UKG-C-GAD-LINK",
+                "R112-UKG-C-TECH"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-ACCOUNTING-HOLD",
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[21]"
+              },
+              "current": "Resolve FY25 professional services punctuation and student-loan inclusion, period/definition risks.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-ACCRUAL",
+              "R118-UKG-G-FY2024-CASH",
+              "R118-UKG-G-FY2024-FTE",
+              "R118-UKG-G-FY2024-PROGRAMME",
+              "R118-UKG-G-FY2025-ACCRUAL",
+              "R118-UKG-G-FY2025-CASH",
+              "R118-UKG-G-FY2025-FTE",
+              "R118-UKG-G-FY2025-PROGRAMME",
+              "R118-UKG-G-FY2026-ACCRUAL",
+              "R118-UKG-G-FY2026-CASH",
+              "R118-UKG-G-FY2026-FTE",
+              "R118-UKG-G-FY2026-PROGRAMME"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-REMIT",
+              "R118-UKG-C-ACCRUAL",
+              "R118-UKG-C-CASH",
+              "R118-UKG-C-WORKFORCE",
+              "R118-UKG-C-PROGRAMMES",
+              "R118-UKG-C-CUSTOMER-BOUNDARY",
+              "R118-UKG-C-SEGMENTS",
+              "R118-UKG-C-ACCOUNTABILITY",
+              "R118-UKG-C-TECH",
+              "R118-UKG-C-REGULATION",
+              "R118-UKG-C-POSITION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SOURCE-TYPO-HOLD",
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[21]"
+            },
+            "current": "Resolve FY24 Note5 header, FY26 cash comparative and staff gross/net prose conflict; segment/cloud re-presentation; exact temporal basis.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-23",
+          "name": "Industry user journey and provenance",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[22]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [
+                "R112-UKG-G-FY2024-ACCRUAL",
+                "R112-UKG-G-FY2024-GIA",
+                "R112-UKG-G-FY2024-FTE",
+                "R112-UKG-G-FY2025-ACCRUAL",
+                "R112-UKG-G-FY2025-GIA",
+                "R112-UKG-G-FY2025-FTE",
+                "R112-UKG-G-FY2026-ACCRUAL",
+                "R112-UKG-G-FY2026-GIA",
+                "R112-UKG-G-FY2026-FTE"
+              ],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-REMIT",
+                "R112-UKG-C-FINANCE",
+                "R112-UKG-C-WORKFORCE",
+                "R112-UKG-C-PORTFOLIO",
+                "R112-UKG-C-NEIGHBOURS",
+                "R112-UKG-C-ACCOUNTABILITY",
+                "R112-UKG-C-FINANCIAL-RISK",
+                "R112-UKG-C-GAD-LINK",
+                "R112-UKG-C-TECH"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-ACCOUNTING-HOLD",
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-ANALYSIS",
+                "R112-UKG-C-PRESENTATION",
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[22]"
+              },
+              "current": "Independent precise native explanations and original drilldown; suppress unsupported visuals.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R118-UKG-G-FY2024-ACCRUAL",
+              "R118-UKG-G-FY2024-CASH",
+              "R118-UKG-G-FY2024-FTE",
+              "R118-UKG-G-FY2024-PROGRAMME",
+              "R118-UKG-G-FY2025-ACCRUAL",
+              "R118-UKG-G-FY2025-CASH",
+              "R118-UKG-G-FY2025-FTE",
+              "R118-UKG-G-FY2025-PROGRAMME",
+              "R118-UKG-G-FY2026-ACCRUAL",
+              "R118-UKG-G-FY2026-CASH",
+              "R118-UKG-G-FY2026-FTE",
+              "R118-UKG-G-FY2026-PROGRAMME"
+            ],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-REMIT",
+              "R118-UKG-C-ACCRUAL",
+              "R118-UKG-C-CASH",
+              "R118-UKG-C-WORKFORCE",
+              "R118-UKG-C-PROGRAMMES",
+              "R118-UKG-C-CUSTOMER-BOUNDARY",
+              "R118-UKG-C-SEGMENTS",
+              "R118-UKG-C-ACCOUNTABILITY",
+              "R118-UKG-C-TECH",
+              "R118-UKG-C-REGULATION",
+              "R118-UKG-C-POSITION"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SOURCE-TYPO-HOLD",
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-ANALYSIS",
+              "R118-UKG-C-PRESENTATION",
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[22]"
+            },
+            "current": "Independent precise native explanation and source drilldown; do not show unsupported GVA or held comparators.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-24",
+          "name": "Scope and independent release review",
+          "schedule_tier": "industry",
+          "prior_exact_R112_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+            "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[23]"
+          },
+          "applicability": "Applicable proposed planning obligation; no independent exclusion/closure",
+          "before": {
+            "R112_after": {
+              "new_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R112-UKG-C-REMIT",
+                "R112-UKG-C-ACCOUNTABILITY"
+              ],
+              "held_exception_refs": [
+                "R112-UKG-C-POPULATION-HOLD"
+              ],
+              "analysis_context_refs": [
+                "R112-UKG-C-NEXT"
+              ]
+            },
+            "R112_remaining_action": {
+              "prior_exact": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-industry-requirements-and-field-gap-matrix.json",
+                "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+                "blob": "6d4b031db129d6d6f385d28a81526a06bde8c9b1",
+                "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[23]"
+              },
+              "current": "Trusted current independent assessment absent, all applicable obligations preserved.",
+              "independent": {
+                "independent_original_review": "open exact original scope, units, reporting dates, conflict and novelty/currentness",
+                "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+                "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+                "model_acceptance": "open scoped economics/forces proof, reconciliation",
+                "served_coverage": "unchanged/unverified HUS and exact drilldown",
+                "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+              }
+            }
+          },
+          "after": {
+            "new_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R118-UKG-C-REMIT",
+              "R118-UKG-C-ACCOUNTABILITY"
+            ],
+            "held_exception_refs": [
+              "R118-UKG-C-SCOPE-HOLD"
+            ],
+            "analysis_context_refs": [
+              "R118-UKG-C-NEXT"
+            ]
+          },
+          "disposition": "New bounded candidate/context/hold link only; all stages independent",
+          "remaining_action": {
+            "prior_exact": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+              "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+              "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+              "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[23]"
+            },
+            "current": "Trusted current independent assessment absent, all applicable obligations preserved.",
+            "independent": {
+              "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+              "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+              "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+              "model_acceptance": "open scoped economics/forces proof, reconciliation",
+              "served_coverage": "unchanged/unverified HUS and exact drilldown",
+              "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+            }
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+            "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+            "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+            "model_acceptance": "open scoped economics/forces proof, reconciliation",
+            "served_coverage": "unchanged/unverified HUS and exact drilldown",
+            "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+          }
+        }
+      ]
+    }
+  },
+  "industry_before_after_fields": [
+    {
+      "field": "Identity and legal/reporting perimeter",
+      "domain": "Identity and legal/reporting perimeter",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+        "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+        "json_pointer": "$.industry_before_after_fields[0]"
+      },
+      "before": {
+        "R112_after": "Bounded new UKGI enabling role evidence or unresolved context, no independent closure",
+        "R112_remaining_action": [
+          "Reconcile UKGI standalone NDPB with wider non-consolidated portfolio, UK economic geography.",
+          "Verify institutional classification and role vs official SIC and eliminate overlaps.",
+          "Validate current portfolio census by sponsor, legal nature, scope and material population.",
+          "Bind department sponsor and independent public body boards; no profile shell.",
+          "Verify UKGI/GAD/GIAA representative, actuary and audit roles, exact permission.",
+          "Verify current framework, delegated control terms, statutory governance and regulatory obligations."
+        ]
+      },
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-15"
+      ],
+      "after_candidate": "Bounded new UKSA statistical evidence/assurance enabling role candidates and unresolved context, no independent closure",
+      "linked_evidence": [
+        "R118-UKG-G-FY2024-ACCRUAL",
+        "R118-UKG-G-FY2024-CASH",
+        "R118-UKG-G-FY2024-FTE",
+        "R118-UKG-G-FY2024-PROGRAMME",
+        "R118-UKG-G-FY2025-ACCRUAL",
+        "R118-UKG-G-FY2025-CASH",
+        "R118-UKG-G-FY2025-FTE",
+        "R118-UKG-G-FY2025-PROGRAMME",
+        "R118-UKG-G-FY2026-ACCRUAL",
+        "R118-UKG-G-FY2026-CASH",
+        "R118-UKG-G-FY2026-FTE",
+        "R118-UKG-G-FY2026-PROGRAMME",
+        "R118-UKG-C-REMIT",
+        "R118-UKG-C-ACCRUAL",
+        "R118-UKG-C-CASH",
+        "R118-UKG-C-WORKFORCE",
+        "R118-UKG-C-PROGRAMMES",
+        "R118-UKG-C-CUSTOMER-BOUNDARY",
+        "R118-UKG-C-SEGMENTS",
+        "R118-UKG-C-ACCOUNTABILITY",
+        "R118-UKG-C-TECH",
+        "R118-UKG-C-REGULATION",
+        "R118-UKG-C-POSITION",
+        "R118-UKG-C-SOURCE-TYPO-HOLD",
+        "R118-UKG-C-SCOPE-HOLD",
+        "R118-UKG-C-ANALYSIS",
+        "R118-UKG-C-PRESENTATION",
+        "R118-UKG-C-NEXT"
+      ],
+      "applicability": "Applicable; no independently approved exclusion",
+      "target_native_view": "Landscape/Evidence",
+      "potential_accurate_graphic_or_reason": "Role map four legislatures, production vs regulation, GSS non-consolidated network",
+      "explanatory_wording_and_drill_down": "Exact source and original period/unit/scope; candidate only; see contextual presentation",
+      "remaining_action": [
+        "Verify UKSA statutory department, ONS/OSR, and separately GSS UK/devolved network extent; no new enterprise scope.",
+        "Reconcile institutional classification and role against official SIC and eliminate overlaps incl devolved government.",
+        "Establish complete UK statistical role census incl departmental GSS distribution and distinct statistical regulators.",
+        "Bind legislatures, statutory authority and executive/regulatory arms without implying separate legal entities.",
+        "Verify governance, oversight, statistical production/assurance enabler role and actual Source permission.",
+        "Verify actual Code, legal oversight, changed leadership and reporting obligations in current original."
+      ],
+      "stages": {
+        "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+        "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+        "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+        "model_acceptance": "open scoped economics/forces proof, reconciliation",
+        "served_coverage": "unchanged/unverified HUS and exact drilldown",
+        "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+      }
+    },
+    {
+      "field": "Multi-period economics and reconciliation",
+      "domain": "Multi-period economics and reconciliation",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+        "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+        "json_pointer": "$.industry_before_after_fields[1]"
+      },
+      "before": {
+        "R112_after": "Bounded new UKGI enabling role evidence or unresolved context, no independent closure",
+        "R112_remaining_action": [
+          "Obtain UK sector economic contributions by accepted method; no portfolio income, assets or advisory expense as UK GVA.",
+          "Seek actual same-perimeter latest FY27 and annual service activity, distinct exposure/commitment metrics.",
+          "Reconcile accrual cost/credits, funding and internal service recharges cross government.",
+          "Maintain annual FY24–26 actual same entity, FY27 applicable interim missing; FY25 punctuation hold.",
+          "Resolve FY25 professional services punctuation and student-loan inclusion, period/definition risks."
+        ]
+      },
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-22"
+      ],
+      "after_candidate": "Bounded new UKSA statistical evidence/assurance enabling role candidates and unresolved context, no independent closure",
+      "linked_evidence": [
+        "R118-UKG-G-FY2024-ACCRUAL",
+        "R118-UKG-G-FY2024-CASH",
+        "R118-UKG-G-FY2024-FTE",
+        "R118-UKG-G-FY2024-PROGRAMME",
+        "R118-UKG-G-FY2025-ACCRUAL",
+        "R118-UKG-G-FY2025-CASH",
+        "R118-UKG-G-FY2025-FTE",
+        "R118-UKG-G-FY2025-PROGRAMME",
+        "R118-UKG-G-FY2026-ACCRUAL",
+        "R118-UKG-G-FY2026-CASH",
+        "R118-UKG-G-FY2026-FTE",
+        "R118-UKG-G-FY2026-PROGRAMME",
+        "R118-UKG-C-REMIT",
+        "R118-UKG-C-ACCRUAL",
+        "R118-UKG-C-CASH",
+        "R118-UKG-C-WORKFORCE",
+        "R118-UKG-C-PROGRAMMES",
+        "R118-UKG-C-CUSTOMER-BOUNDARY",
+        "R118-UKG-C-SEGMENTS",
+        "R118-UKG-C-ACCOUNTABILITY",
+        "R118-UKG-C-TECH",
+        "R118-UKG-C-REGULATION",
+        "R118-UKG-C-POSITION",
+        "R118-UKG-C-SOURCE-TYPO-HOLD",
+        "R118-UKG-C-SCOPE-HOLD",
+        "R118-UKG-C-ANALYSIS",
+        "R118-UKG-C-PRESENTATION",
+        "R118-UKG-C-NEXT"
+      ],
+      "applicability": "Applicable; no independently approved exclusion",
+      "target_native_view": "Inside/Evidence",
+      "potential_accurate_graphic_or_reason": "Three-year gross/net expense bridge; separate cash, FTE and cost notes, held comparators suppressed",
+      "explanatory_wording_and_drill_down": "Exact source and original period/unit/scope; candidate only; see contextual presentation",
+      "remaining_action": [
+        "Obtain accepted UK economic contribution and non-overlapping partitions; no departmental expense or output as UK GVA.",
+        "Seek actual FY27 same-perimeter latest reporting and measured statistical service outputs.",
+        "Reconcile accrual cost/revenue credit, cash Supply, government interflows, segment-to-statutory and budget reconciliation.",
+        "Maintain current FY24–26 actual reporting; later interim as applicable and comparator/header holds.",
+        "Resolve FY24 Note5 header, FY26 cash comparative and staff gross/net prose conflict; segment/cloud re-presentation; exact temporal basis."
+      ],
+      "stages": {
+        "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+        "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+        "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+        "model_acceptance": "open scoped economics/forces proof, reconciliation",
+        "served_coverage": "unchanged/unverified HUS and exact drilldown",
+        "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+      }
+    },
+    {
+      "field": "Functions/customer and service flows",
+      "domain": "Functions/customer and service flows",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+        "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+        "json_pointer": "$.industry_before_after_fields[2]"
+      },
+      "before": {
+        "R112_after": "Bounded new UKGI enabling role evidence or unresolved context, no independent closure",
+        "R112_remaining_action": [
+          "Bind department sponsor and independent public body boards; no profile shell.",
+          "Verify UKGI/GAD/GIAA representative, actuary and audit roles, exact permission.",
+          "Evidence value chain from sponsor/owner to representative, boards, operating bodies and risk/assurance.",
+          "Identify real control points and actual measured effects; current delegation verification.",
+          "Confirm direct clients, remits, internal recharge and demand scope; no buyer intention."
+        ]
+      },
+      "requirement_ids": [
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13"
+      ],
+      "after_candidate": "Bounded new UKSA statistical evidence/assurance enabling role candidates and unresolved context, no independent closure",
+      "linked_evidence": [
+        "R118-UKG-G-FY2024-ACCRUAL",
+        "R118-UKG-G-FY2024-CASH",
+        "R118-UKG-G-FY2024-FTE",
+        "R118-UKG-G-FY2024-PROGRAMME",
+        "R118-UKG-G-FY2025-ACCRUAL",
+        "R118-UKG-G-FY2025-CASH",
+        "R118-UKG-G-FY2025-FTE",
+        "R118-UKG-G-FY2025-PROGRAMME",
+        "R118-UKG-G-FY2026-ACCRUAL",
+        "R118-UKG-G-FY2026-CASH",
+        "R118-UKG-G-FY2026-FTE",
+        "R118-UKG-G-FY2026-PROGRAMME",
+        "R118-UKG-C-REMIT",
+        "R118-UKG-C-ACCRUAL",
+        "R118-UKG-C-CASH",
+        "R118-UKG-C-WORKFORCE",
+        "R118-UKG-C-PROGRAMMES",
+        "R118-UKG-C-CUSTOMER-BOUNDARY",
+        "R118-UKG-C-SEGMENTS",
+        "R118-UKG-C-ACCOUNTABILITY",
+        "R118-UKG-C-TECH",
+        "R118-UKG-C-REGULATION",
+        "R118-UKG-C-POSITION",
+        "R118-UKG-C-SOURCE-TYPO-HOLD",
+        "R118-UKG-C-SCOPE-HOLD",
+        "R118-UKG-C-ANALYSIS",
+        "R118-UKG-C-PRESENTATION",
+        "R118-UKG-C-NEXT"
+      ],
+      "applicability": "Applicable; no independently approved exclusion",
+      "target_native_view": "Landscape/Inside/Evidence",
+      "potential_accurate_graphic_or_reason": "Directional statistical production, quality approval and public use role paths only",
+      "explanatory_wording_and_drill_down": "Exact source and original period/unit/scope; candidate only; see contextual presentation",
+      "remaining_action": [
+        "Bind legislatures, statutory authority and executive/regulatory arms without implying separate legal entities.",
+        "Verify governance, oversight, statistical production/assurance enabler role and actual Source permission.",
+        "Evidence data production, respondents, dissemination, quality oversight and end users, distinct public accountability.",
+        "Verify independent measured quality, material delivery/control and actual operational effects; preserve assurance gaps.",
+        "Reconcile external/public service income analysis, grant funding and actual users; no buyer intention."
+      ],
+      "stages": {
+        "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+        "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+        "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+        "model_acceptance": "open scoped economics/forces proof, reconciliation",
+        "served_coverage": "unchanged/unverified HUS and exact drilldown",
+        "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+      }
+    },
+    {
+      "field": "Leadership and accountability",
+      "domain": "Leadership and accountability",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+        "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+        "json_pointer": "$.industry_before_after_fields[3]"
+      },
+      "before": {
+        "R112_after": "Bounded new UKGI enabling role evidence or unresolved context, no independent closure",
+        "R112_remaining_action": [
+          "Validate current portfolio census by sponsor, legal nature, scope and material population.",
+          "Verify UKGI/GAD/GIAA representative, actuary and audit roles, exact permission.",
+          "Identify real control points and actual measured effects; current delegation verification.",
+          "Verify current framework, delegated control terms, statutory governance and regulatory obligations.",
+          "Trusted current independent assessment absent, all applicable obligations preserved."
+        ]
+      },
+      "requirement_ids": [
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-12",
+        "UKG-I-15",
+        "UKG-I-24"
+      ],
+      "after_candidate": "Bounded new UKSA statistical evidence/assurance enabling role candidates and unresolved context, no independent closure",
+      "linked_evidence": [
+        "R118-UKG-G-FY2024-ACCRUAL",
+        "R118-UKG-G-FY2024-CASH",
+        "R118-UKG-G-FY2024-FTE",
+        "R118-UKG-G-FY2024-PROGRAMME",
+        "R118-UKG-G-FY2025-ACCRUAL",
+        "R118-UKG-G-FY2025-CASH",
+        "R118-UKG-G-FY2025-FTE",
+        "R118-UKG-G-FY2025-PROGRAMME",
+        "R118-UKG-G-FY2026-ACCRUAL",
+        "R118-UKG-G-FY2026-CASH",
+        "R118-UKG-G-FY2026-FTE",
+        "R118-UKG-G-FY2026-PROGRAMME",
+        "R118-UKG-C-REMIT",
+        "R118-UKG-C-ACCRUAL",
+        "R118-UKG-C-CASH",
+        "R118-UKG-C-WORKFORCE",
+        "R118-UKG-C-PROGRAMMES",
+        "R118-UKG-C-CUSTOMER-BOUNDARY",
+        "R118-UKG-C-SEGMENTS",
+        "R118-UKG-C-ACCOUNTABILITY",
+        "R118-UKG-C-TECH",
+        "R118-UKG-C-REGULATION",
+        "R118-UKG-C-POSITION",
+        "R118-UKG-C-SOURCE-TYPO-HOLD",
+        "R118-UKG-C-SCOPE-HOLD",
+        "R118-UKG-C-ANALYSIS",
+        "R118-UKG-C-PRESENTATION",
+        "R118-UKG-C-NEXT"
+      ],
+      "applicability": "Applicable; no independently approved exclusion",
+      "target_native_view": "Inside/Evidence",
+      "potential_accurate_graphic_or_reason": "Dated governance timelines; current post and independent outcomes remain unverified",
+      "explanatory_wording_and_drill_down": "Exact source and original period/unit/scope; candidate only; see contextual presentation",
+      "remaining_action": [
+        "Establish complete UK statistical role census incl departmental GSS distribution and distinct statistical regulators.",
+        "Verify governance, oversight, statistical production/assurance enabler role and actual Source permission.",
+        "Verify independent measured quality, material delivery/control and actual operational effects; preserve assurance gaps.",
+        "Verify actual Code, legal oversight, changed leadership and reporting obligations in current original.",
+        "Trusted current independent assessment absent, all applicable obligations preserved."
+      ],
+      "stages": {
+        "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+        "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+        "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+        "model_acceptance": "open scoped economics/forces proof, reconciliation",
+        "served_coverage": "unchanged/unverified HUS and exact drilldown",
+        "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+      }
+    },
+    {
+      "field": "Technology and dependencies",
+      "domain": "Technology and dependencies",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+        "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+        "json_pointer": "$.industry_before_after_fields[4]"
+      },
+      "before": {
+        "R112_after": "Bounded new UKGI enabling role evidence or unresolved context, no independent closure",
+        "R112_remaining_action": [
+          "Identify real control points and actual measured effects; current delegation verification.",
+          "Named partner, secondee and actual supplier/contract roles and current terms.",
+          "Seek actual IT/digital/data and supplier info; no inferred systems.",
+          "Verify actual governance hub, Leeds service and mandate changes/measured outcomes."
+        ]
+      },
+      "requirement_ids": [
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-17",
+        "UKG-I-19"
+      ],
+      "after_candidate": "Bounded new UKSA statistical evidence/assurance enabling role candidates and unresolved context, no independent closure",
+      "linked_evidence": [
+        "R118-UKG-G-FY2024-ACCRUAL",
+        "R118-UKG-G-FY2024-CASH",
+        "R118-UKG-G-FY2024-FTE",
+        "R118-UKG-G-FY2024-PROGRAMME",
+        "R118-UKG-G-FY2025-ACCRUAL",
+        "R118-UKG-G-FY2025-CASH",
+        "R118-UKG-G-FY2025-FTE",
+        "R118-UKG-G-FY2025-PROGRAMME",
+        "R118-UKG-G-FY2026-ACCRUAL",
+        "R118-UKG-G-FY2026-CASH",
+        "R118-UKG-G-FY2026-FTE",
+        "R118-UKG-G-FY2026-PROGRAMME",
+        "R118-UKG-C-REMIT",
+        "R118-UKG-C-ACCRUAL",
+        "R118-UKG-C-CASH",
+        "R118-UKG-C-WORKFORCE",
+        "R118-UKG-C-PROGRAMMES",
+        "R118-UKG-C-CUSTOMER-BOUNDARY",
+        "R118-UKG-C-SEGMENTS",
+        "R118-UKG-C-ACCOUNTABILITY",
+        "R118-UKG-C-TECH",
+        "R118-UKG-C-REGULATION",
+        "R118-UKG-C-POSITION",
+        "R118-UKG-C-SOURCE-TYPO-HOLD",
+        "R118-UKG-C-SCOPE-HOLD",
+        "R118-UKG-C-ANALYSIS",
+        "R118-UKG-C-PRESENTATION",
+        "R118-UKG-C-NEXT"
+      ],
+      "applicability": "Applicable; no independently approved exclusion",
+      "target_native_view": "Inside/Forces/Evidence",
+      "potential_accurate_graphic_or_reason": "Selected cost bars nonadditive; dated asset re-presentation; no inferred supplier stack",
+      "explanatory_wording_and_drill_down": "Exact source and original period/unit/scope; candidate only; see contextual presentation",
+      "remaining_action": [
+        "Verify independent measured quality, material delivery/control and actual operational effects; preserve assurance gaps.",
+        "Obtain named suppliers/clients/partners and actual dependency/contract scope; category spend not contract proof.",
+        "Seek actual analytical platform/data operations, availability, dependencies and named supplier disclosures.",
+        "Reconcile reform/strategy, leadership, platform change and measured outcomes; verify current appointments."
+      ],
+      "stages": {
+        "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+        "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+        "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+        "model_acceptance": "open scoped economics/forces proof, reconciliation",
+        "served_coverage": "unchanged/unverified HUS and exact drilldown",
+        "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+      }
+    },
+    {
+      "field": "Suppliers, customers, contracts and state",
+      "domain": "Suppliers, customers, contracts and state",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+        "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+        "json_pointer": "$.industry_before_after_fields[5]"
+      },
+      "before": {
+        "R112_after": "Bounded new UKGI enabling role evidence or unresolved context, no independent closure",
+        "R112_remaining_action": [
+          "Confirm direct clients, remits, internal recharge and demand scope; no buyer intention.",
+          "Named partner, secondee and actual supplier/contract roles and current terms.",
+          "Verify exact disclosed contracts, legal terms, commercial arrangements, no pipeline."
+        ]
+      },
+      "requirement_ids": [
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-20"
+      ],
+      "after_candidate": "Bounded new UKSA statistical evidence/assurance enabling role candidates and unresolved context, no independent closure",
+      "linked_evidence": [
+        "R118-UKG-G-FY2024-ACCRUAL",
+        "R118-UKG-G-FY2024-CASH",
+        "R118-UKG-G-FY2024-PROGRAMME",
+        "R118-UKG-G-FY2025-ACCRUAL",
+        "R118-UKG-G-FY2025-CASH",
+        "R118-UKG-G-FY2025-PROGRAMME",
+        "R118-UKG-G-FY2026-ACCRUAL",
+        "R118-UKG-G-FY2026-CASH",
+        "R118-UKG-G-FY2026-PROGRAMME",
+        "R118-UKG-C-REMIT",
+        "R118-UKG-C-ACCRUAL",
+        "R118-UKG-C-CASH",
+        "R118-UKG-C-PROGRAMMES",
+        "R118-UKG-C-CUSTOMER-BOUNDARY",
+        "R118-UKG-C-SEGMENTS",
+        "R118-UKG-C-ACCOUNTABILITY",
+        "R118-UKG-C-TECH",
+        "R118-UKG-C-REGULATION",
+        "R118-UKG-C-POSITION",
+        "R118-UKG-C-SOURCE-TYPO-HOLD",
+        "R118-UKG-C-SCOPE-HOLD",
+        "R118-UKG-C-ANALYSIS",
+        "R118-UKG-C-PRESENTATION",
+        "R118-UKG-C-NEXT"
+      ],
+      "applicability": "Applicable; no independently approved exclusion",
+      "target_native_view": "Inside/Evidence",
+      "potential_accurate_graphic_or_reason": "Public/external income category comparison FY25/26 only; grant subset and missing counterparties; no contract graphic",
+      "explanatory_wording_and_drill_down": "Exact source and original period/unit/scope; candidate only; see contextual presentation",
+      "remaining_action": [
+        "Reconcile external/public service income analysis, grant funding and actual users; no buyer intention.",
+        "Obtain named suppliers/clients/partners and actual dependency/contract scope; category spend not contract proof.",
+        "Verify procurement contract terms, suppliers and service role with primary sources; no pipeline."
+      ],
+      "stages": {
+        "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+        "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+        "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+        "model_acceptance": "open scoped economics/forces proof, reconciliation",
+        "served_coverage": "unchanged/unverified HUS and exact drilldown",
+        "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+      }
+    },
+    {
+      "field": "Dated strategy, forces, mechanisms/outcomes and uncertainty",
+      "domain": "Dated strategy, forces, mechanisms/outcomes and uncertainty",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+        "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+        "json_pointer": "$.industry_before_after_fields[6]"
+      },
+      "before": {
+        "R112_after": "Bounded new UKGI enabling role evidence or unresolved context, no independent closure",
+        "R112_remaining_action": [
+          "Separate government stewardship from commercial market competition, no rankings.",
+          "Verify current framework, delegated control terms, statutory governance and regulatory obligations.",
+          "Seek measured changes in economic/social/environmental outcomes, not causal claims.",
+          "Seek actual IT/digital/data and supplier info; no inferred systems.",
+          "Independent model and uncertainty, evidence-led force synthesis, no scores.",
+          "Verify actual governance hub, Leeds service and mandate changes/measured outcomes.",
+          "Research triggers for actual reporting cycle, remit or financial portfolio change.",
+          "Resolve FY25 professional services punctuation and student-loan inclusion, period/definition risks.",
+          "Independent precise native explanations and original drilldown; suppress unsupported visuals.",
+          "Trusted current independent assessment absent, all applicable obligations preserved."
+        ]
+      },
+      "requirement_ids": [
+        "UKG-I-10",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-18",
+        "UKG-I-19",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "after_candidate": "Bounded new UKSA statistical evidence/assurance enabling role candidates and unresolved context, no independent closure",
+      "linked_evidence": [
+        "R118-UKG-G-FY2024-ACCRUAL",
+        "R118-UKG-G-FY2024-CASH",
+        "R118-UKG-G-FY2024-FTE",
+        "R118-UKG-G-FY2024-PROGRAMME",
+        "R118-UKG-G-FY2025-ACCRUAL",
+        "R118-UKG-G-FY2025-CASH",
+        "R118-UKG-G-FY2025-FTE",
+        "R118-UKG-G-FY2025-PROGRAMME",
+        "R118-UKG-G-FY2026-ACCRUAL",
+        "R118-UKG-G-FY2026-CASH",
+        "R118-UKG-G-FY2026-FTE",
+        "R118-UKG-G-FY2026-PROGRAMME",
+        "R118-UKG-C-REMIT",
+        "R118-UKG-C-ACCRUAL",
+        "R118-UKG-C-CASH",
+        "R118-UKG-C-WORKFORCE",
+        "R118-UKG-C-PROGRAMMES",
+        "R118-UKG-C-CUSTOMER-BOUNDARY",
+        "R118-UKG-C-SEGMENTS",
+        "R118-UKG-C-ACCOUNTABILITY",
+        "R118-UKG-C-TECH",
+        "R118-UKG-C-REGULATION",
+        "R118-UKG-C-POSITION",
+        "R118-UKG-C-SOURCE-TYPO-HOLD",
+        "R118-UKG-C-SCOPE-HOLD",
+        "R118-UKG-C-ANALYSIS",
+        "R118-UKG-C-PRESENTATION",
+        "R118-UKG-C-NEXT"
+      ],
+      "applicability": "Applicable; no independently approved exclusion",
+      "target_native_view": "Forces/Evidence",
+      "potential_accurate_graphic_or_reason": "Dated role/reform/Code changes with original drilldown; no unverified performance score",
+      "explanatory_wording_and_drill_down": "Exact source and original period/unit/scope; candidate only; see contextual presentation",
+      "remaining_action": [
+        "Separate statistical system service and quality assurance from commercial industry competition.",
+        "Verify actual Code, legal oversight, changed leadership and reporting obligations in current original.",
+        "Seek measured statistical quality, availability, timeliness and public/economic use outcomes, no causal leap.",
+        "Seek actual analytical platform/data operations, availability, dependencies and named supplier disclosures.",
+        "Independent uncertainty/forces assessments and models; no score from research.",
+        "Reconcile reform/strategy, leadership, platform change and measured outcomes; verify current appointments.",
+        "Actual cycle reporting triggers, governance changes, Code/asset/segment updates; no maintenance until trusted certification.",
+        "Resolve FY24 Note5 header, FY26 cash comparative and staff gross/net prose conflict; segment/cloud re-presentation; exact temporal basis.",
+        "Independent precise native explanation and source drilldown; do not show unsupported GVA or held comparators.",
+        "Trusted current independent assessment absent, all applicable obligations preserved."
+      ],
+      "stages": {
+        "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+        "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+        "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+        "model_acceptance": "open scoped economics/forces proof, reconciliation",
+        "served_coverage": "unchanged/unverified HUS and exact drilldown",
+        "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+      }
+    }
+  ],
+  "industry_role_census": {
+    "prior_exact": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+      "ref": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+      "blob": "1f745b9e42daee96e84831d49e6ed36b03a85875",
+      "json_pointer": "$.industry_role_census"
+    },
+    "candidate_role": "UKSA statutory oversight, ONS production, OSR statutory regulation, GSS professional network, legislatures and users, actual departmental costs and public/external service income; no complete role census or SIC mapping",
+    "context_refs": [
+      "R118-UKG-C-REMIT",
+      "R118-UKG-C-ACCRUAL",
+      "R118-UKG-C-CASH",
+      "R118-UKG-C-WORKFORCE",
+      "R118-UKG-C-PROGRAMMES",
+      "R118-UKG-C-CUSTOMER-BOUNDARY",
+      "R118-UKG-C-SEGMENTS",
+      "R118-UKG-C-ACCOUNTABILITY",
+      "R118-UKG-C-TECH",
+      "R118-UKG-C-REGULATION",
+      "R118-UKG-C-POSITION",
+      "R118-UKG-C-SOURCE-TYPO-HOLD",
+      "R118-UKG-C-SCOPE-HOLD",
+      "R118-UKG-C-ANALYSIS",
+      "R118-UKG-C-PRESENTATION",
+      "R118-UKG-C-NEXT"
+    ]
+  },
+  "stages": {
+    "independent_original_review": "open exact original scope, units, reporting dates, conflicts and novelty/currentness",
+    "source_admission": "open independent rights/operation/purpose/audience, lifecycle",
+    "canonical_binding": "open exact identity, reporting/role perimeter and overlaps",
+    "model_acceptance": "open scoped economics/forces proof, reconciliation",
+    "served_coverage": "unchanged/unverified HUS and exact drilldown",
+    "certification_review": "trusted current assessment unavailable; no seal; all material prior obligations retained"
+  },
+  "counts": {
+    "candidate_groups": 12,
+    "metric_positions": 81,
+    "context_items": 16,
+    "context_kinds": {
+      "fact_requiring_other_route": 11,
+      "exception": 2,
+      "analysis": 1,
+      "presentation": 1,
+      "recommendation": 1
+    },
+    "requirement_rows": 24,
+    "field_domains": 7
+  },
+  "handoff": "P6.1 nonadditive role overlay only; separate economic measures and statutory accounting. P6.2 candidate native financial and role explanations only."
+}

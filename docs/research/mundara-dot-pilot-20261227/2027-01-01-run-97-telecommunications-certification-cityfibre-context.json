@@ -1,0 +1,573 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R97-CF",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R97-CF-C-CONTRACT",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F08",
+        "R55-CITY-F10",
+        "R55-CITY-F19",
+        "R55-CITY-F22",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-P01",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-CF-S-REGISTER",
+          "location": "PDF p.8, DN228938, all table columns"
+        },
+        {
+          "source_id": "R97-CF-S-REGINDEX",
+          "location": "Corporate Contract Register link"
+        }
+      ],
+      "text": "Reported counterparty fact. Southend-on-Sea City Council’s contracts register records DN228938 as provision of dark-fibre circuits and associated services for its Strategy & Change department, supplier Cityfibre Ltd. It lists start 2016-03-16, original term end 2026-03-15, extensions field 2029-03-15 and Value GBP 3,240,000. The register field has no contract instrument, extension invocation, live service acceptance, VAT basis, payment schedule or value basis beyond the displayed header. Treat supplier role and register fields as reported candidate context, not a new won contract, current contractual end, verified contractual value, enterprise revenue or financial metric. Exact legal party/group binding remains independent."
+    },
+    {
+      "id": "R97-CF-C-METHOD",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F31",
+        "R55-CITY-P02",
+        "R55-CITY-P06",
+        "R55-CITY-M05",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-CF-S-SPENDGUIDE",
+          "location": "Data format; Suppliers; Personally identifiable data"
+        },
+        {
+          "source_id": "R97-CF-S-SPENDINDEX",
+          "location": "January–October 2026 publication links"
+        },
+        {
+          "source_id": "R97-CF-S-TERMS",
+          "location": "Disclaimer and copyright statement"
+        }
+      ],
+      "text": "Reported methodology. Council publishes monthly records for expenditure above its threshold, with CSV for analysis and metadata explaining columns; misidentified suppliers or unrecognised payments can be raised with council procurement/accounts teams. The capture contains Jan–Oct 2026 only. General site copyright/currentness notice applies; specific monthly metadata declares OGL. This mission extracts only named corporate-payee cell facts and their exact locator from the intentionally published data, no whole datasets or personal data. These records cannot establish supplier-side accrual revenue, total spend or a complete contract/payment population."
+    },
+    {
+      "id": "R97-CF-C-M01-LEDGER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F31",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-CF-S-M01CSV",
+          "location": "CSV: Supplier name field normalized only for case and spaces, CityFibre match; payment date, transaction number, net amount, directorate, service category code, purpose. Physical lines 3019, 3020, 3021, 3022, 3023, 3024, 3025, 3026."
+        },
+        {
+          "source_id": "R97-CF-S-M01META",
+          "location": "Text attributes; transaction threshold, date range, net amount and licence"
+        }
+      ],
+      "text": "Reported council ledger facts for 2026-01-01/2026-01-31, corporate payee (G) CITYFIBRE LIMITED, spending for Internet, ED Strategy & Change, Central Services. 8 published amount lines (1 distinct buyer ledger transaction references), GBP net of VAT: 2026-01-30, ledger ref 12077552, service category 7130: GBP 762.80 (line 3019), GBP 762.80 (line 3020), GBP 552.80 (line 3021), GBP 552.80 (line 3022), GBP 788.37 (line 3023), GBP 975.58 (line 3024), GBP 1,425.58 (line 3025), GBP 762.80 (line 3026). Same-reference rows remain separate as published; multiple equal amounts or same reference may be allocations or duplicated data; do not sum or deduplicate into a cash total. Threshold coverage and exact supplier identity, project/contract ID, invoice/service dates, settlement and acceptance remain unverified. Buyer expenditure not CityFibre recognised revenue; no assertion that the entries are DN228938 invoices."
+    },
+    {
+      "id": "R97-CF-C-M02-LEDGER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F31",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-CF-S-M02CSV",
+          "location": "CSV: Supplier name field normalized only for case and spaces, CityFibre match; payment date, transaction number, net amount, directorate, service category code, purpose. Physical lines 598, 2625."
+        },
+        {
+          "source_id": "R97-CF-S-M02META",
+          "location": "Text attributes; transaction threshold, date range, net amount and licence"
+        }
+      ],
+      "text": "Reported council ledger facts for 2026-02-01/2026-02-28, corporate payee (G) CITYFIBRE LIMITED, spending for Internet, ED Strategy & Change, Central Services. 2 published amount lines (2 distinct buyer ledger transaction references), GBP net of VAT: 2026-02-10, ledger ref 12077590, service category 7130: GBP 81,619.60 (line 598); 2026-02-27, ledger ref 12077639, service category 7132: GBP 762.80 (line 2625). Same-reference rows remain separate as published; multiple equal amounts or same reference may be allocations or duplicated data; do not sum or deduplicate into a cash total. Threshold coverage and exact supplier identity, project/contract ID, invoice/service dates, settlement and acceptance remain unverified. Buyer expenditure not CityFibre recognised revenue; no assertion that the entries are DN228938 invoices."
+    },
+    {
+      "id": "R97-CF-C-M03-ABSENCE",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F31",
+        "R55-CITY-P02",
+        "R55-CITY-P06",
+        "R55-CITY-M05",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-CF-S-M03CSV",
+          "location": "CSV: Supplier name field normalized only for case and spaces, CityFibre match; payment date, transaction number, net amount, directorate, service category code, purpose. All 3467 nonblank supplier-name lines; no match under bounded literal filter."
+        },
+        {
+          "source_id": "R97-CF-S-M03META",
+          "location": "Text attributes; transaction threshold, date range, net amount and licence"
+        }
+      ],
+      "text": "Bounded search/exception, not an actual zero. In published 2026-03-01/2026-03-31 CSV, searched 3467 nonblank supplier-name rows with case/space-normalised substring cityfibre; no matching row. This cannot establish no spend, no contract, no service or zero CityFibre revenue: threshold, alternate legal/payee name, date shifts, suppressed data, missing/revised entries and population remain possible. Keep missing or held, never impute zero or use in a monthly total."
+    },
+    {
+      "id": "R97-CF-C-M04-ABSENCE",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F31",
+        "R55-CITY-P02",
+        "R55-CITY-P06",
+        "R55-CITY-M05",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-CF-S-M04CSV",
+          "location": "CSV: Supplier name field normalized only for case and spaces, CityFibre match; payment date, transaction number, net amount, directorate, service category code, purpose. All 3121 nonblank supplier-name lines; no match under bounded literal filter."
+        },
+        {
+          "source_id": "R97-CF-S-M04META",
+          "location": "Text attributes; transaction threshold, date range, net amount and licence"
+        }
+      ],
+      "text": "Bounded search/exception, not an actual zero. In published 2026-04-01/2026-04-30 CSV, searched 3121 nonblank supplier-name rows with case/space-normalised substring cityfibre; no matching row. This cannot establish no spend, no contract, no service or zero CityFibre revenue: threshold, alternate legal/payee name, date shifts, suppressed data, missing/revised entries and population remain possible. Keep missing or held, never impute zero or use in a monthly total."
+    },
+    {
+      "id": "R97-CF-C-M05-LEDGER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F31",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-CF-S-M05CSV",
+          "location": "CSV: Supplier name field normalized only for case and spaces, CityFibre match; payment date, transaction number, net amount, directorate, service category code, purpose. Physical lines 290, 2857, 2858."
+        },
+        {
+          "source_id": "R97-CF-S-M05META",
+          "location": "Text attributes; transaction threshold, date range, net amount and licence"
+        }
+      ],
+      "text": "Reported council ledger facts for 2026-05-01/2026-05-31, corporate payee (G) CITYFIBRE LIMITED, spending for Internet, ED Strategy & Change, Central Services. 3 published amount lines (2 distinct buyer ledger transaction references), GBP net of VAT: 2026-05-05, ledger ref 12078193, service category 7130: GBP 32,615.87 (line 290); 2026-05-29, ledger ref 12078280, service category 7130: GBP 659.73 (line 2857), GBP 32,615.87 (line 2858). Same-reference rows remain separate as published; multiple equal amounts or same reference may be allocations or duplicated data; do not sum or deduplicate into a cash total. Threshold coverage and exact supplier identity, project/contract ID, invoice/service dates, settlement and acceptance remain unverified. Buyer expenditure not CityFibre recognised revenue; no assertion that the entries are DN228938 invoices."
+    },
+    {
+      "id": "R97-CF-C-M06-LEDGER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F31",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-CF-S-M06CSV",
+          "location": "CSV: Supplier name field normalized only for case and spaces, CityFibre match; payment date, transaction number, net amount, directorate, service category code, purpose. Physical lines 2435, 2436."
+        },
+        {
+          "source_id": "R97-CF-S-M06META",
+          "location": "Text attributes; transaction threshold, date range, net amount and licence"
+        }
+      ],
+      "text": "Reported council ledger facts for 2026-06-01/2026-06-30, corporate payee (G) CITYFIBRE LIMITED, spending for Internet, ED Strategy & Change, Central Services. 2 published amount lines (1 distinct buyer ledger transaction references), GBP net of VAT: 2026-06-26, ledger ref 12078355, service category 7130: GBP 860.41 (line 2435), GBP 32,966.27 (line 2436). Same-reference rows remain separate as published; multiple equal amounts or same reference may be allocations or duplicated data; do not sum or deduplicate into a cash total. Threshold coverage and exact supplier identity, project/contract ID, invoice/service dates, settlement and acceptance remain unverified. Buyer expenditure not CityFibre recognised revenue; no assertion that the entries are DN228938 invoices."
+    },
+    {
+      "id": "R97-CF-C-M07-LEDGER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F31",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-CF-S-M07CSV",
+          "location": "CSV: Supplier name field normalized only for case and spaces, CityFibre match; payment date, transaction number, net amount, directorate, service category code, purpose. Physical lines 2970, 2971."
+        },
+        {
+          "source_id": "R97-CF-S-M07META",
+          "location": "Text attributes; transaction threshold, date range, net amount and licence"
+        }
+      ],
+      "text": "Reported council ledger facts for 2026-07-01/2026-07-31, corporate payee (G) CITYFIBRE LIMITED, spending for Internet, ED Strategy & Change, Central Services. 2 published amount lines (1 distinct buyer ledger transaction references), GBP net of VAT: 2026-07-29, ledger ref 12078469, service category 7130: GBP 860.41 (line 2970), GBP 32,615.87 (line 2971). Same-reference rows remain separate as published; multiple equal amounts or same reference may be allocations or duplicated data; do not sum or deduplicate into a cash total. Threshold coverage and exact supplier identity, project/contract ID, invoice/service dates, settlement and acceptance remain unverified. Buyer expenditure not CityFibre recognised revenue; no assertion that the entries are DN228938 invoices."
+    },
+    {
+      "id": "R97-CF-C-M08-LEDGER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F31",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-CF-S-M08CSV",
+          "location": "CSV: Supplier name field normalized only for case and spaces, CityFibre match; payment date, transaction number, net amount, directorate, service category code, purpose. Physical lines 2539, 2540."
+        },
+        {
+          "source_id": "R97-CF-S-M08META",
+          "location": "Text attributes; transaction threshold, date range, net amount and licence"
+        }
+      ],
+      "text": "Reported council ledger facts for 2026-08-01/2026-08-31, corporate payee (G) CITYFIBRE LIMITED, spending for Internet, ED Strategy & Change, Central Services. 2 published amount lines (1 distinct buyer ledger transaction references), GBP net of VAT: 2026-08-28, ledger ref 12078568, service category 7130: GBP 601.87 (line 2539), GBP 32,966.27 (line 2540). Same-reference rows remain separate as published; multiple equal amounts or same reference may be allocations or duplicated data; do not sum or deduplicate into a cash total. Threshold coverage and exact supplier identity, project/contract ID, invoice/service dates, settlement and acceptance remain unverified. Buyer expenditure not CityFibre recognised revenue; no assertion that the entries are DN228938 invoices."
+    },
+    {
+      "id": "R97-CF-C-M09-LEDGER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F31",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-CF-S-M09CSV",
+          "location": "CSV: Supplier name field normalized only for case and spaces, CityFibre match; payment date, transaction number, net amount, directorate, service category code, purpose. Physical lines 76, 77, 2498, 2499, 2500, 2501."
+        },
+        {
+          "source_id": "R97-CF-S-M09META",
+          "location": "Text attributes; transaction threshold, date range, net amount and licence"
+        }
+      ],
+      "text": "Reported council ledger facts for 2026-09-01/2026-09-30, corporate payee (G) CITYFIBRE LIMITED, spending for Internet, ED Strategy & Change, Central Services. 6 published amount lines (2 distinct buyer ledger transaction references), GBP net of VAT: 2026-09-02, ledger ref 12078596, service category 7130: GBP 1,425.60 (line 76), GBP 975.58 (line 77); 2026-09-25, ledger ref 12078639, service category 7130: GBP 4,996.57 (line 2498), GBP 676.89 (line 2499), GBP 877.49 (line 2500), GBP 27,715.43 (line 2501). Same-reference rows remain separate as published; multiple equal amounts or same reference may be allocations or duplicated data; do not sum or deduplicate into a cash total. Threshold coverage and exact supplier identity, project/contract ID, invoice/service dates, settlement and acceptance remain unverified. Buyer expenditure not CityFibre recognised revenue; no assertion that the entries are DN228938 invoices."
+    },
+    {
+      "id": "R97-CF-C-M10-ABSENCE",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F31",
+        "R55-CITY-P02",
+        "R55-CITY-P06",
+        "R55-CITY-M05",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-CF-S-M10CSV",
+          "location": "CSV: Supplier name field normalized only for case and spaces, CityFibre match; payment date, transaction number, net amount, directorate, service category code, purpose. All 3438 nonblank supplier-name lines; no match under bounded literal filter."
+        },
+        {
+          "source_id": "R97-CF-S-M10META",
+          "location": "Text attributes; transaction threshold, date range, net amount and licence"
+        }
+      ],
+      "text": "Bounded search/exception, not an actual zero. In published 2026-10-01/2026-10-31 CSV, searched 3438 nonblank supplier-name rows with case/space-normalised substring cityfibre; no matching row. This cannot establish no spend, no contract, no service or zero CityFibre revenue: threshold, alternate legal/payee name, date shifts, suppressed data, missing/revised entries and population remain possible. Keep missing or held, never impute zero or use in a monthly total."
+    },
+    {
+      "id": "R97-CF-C-CONTRACT-STATE",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F04",
+        "R55-CITY-F08",
+        "R55-CITY-F10",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F26",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-CF-S-REGISTER",
+          "location": "PDF p.8 DN228938"
+        },
+        {
+          "source_id": "R97-CF-S-M05CSV",
+          "location": "CSV lines 290,2857–2858"
+        },
+        {
+          "source_id": "R97-CF-S-M06CSV",
+          "location": "CSV lines 2435–2436"
+        },
+        {
+          "source_id": "R97-CF-S-M07CSV",
+          "location": "CSV lines 2970–2971"
+        },
+        {
+          "source_id": "R97-CF-S-M08CSV",
+          "location": "CSV lines 2539–2540"
+        },
+        {
+          "source_id": "R97-CF-S-M09CSV",
+          "location": "CSV lines 76–77,2498–2501"
+        }
+      ],
+      "text": "Observation/inference boundary. A named public buyer’s 15 CityFibre-labelled payment lines dated May–September 2026 continue past the register’s 15 March 2026 original-term end. They corroborate a buyer/payee trail, but payment date is not service date; ledger lacks contract ID and contract register lacks invoice references. Independently examine contract extension decision, instrument, exact dates and value, service delivery/invoice reference, successor procurement, and reconciliation with repeated ledger allocations before linking them. Extension field = 15 March 2029 is a reported register value, not a verified operative term, exercise, forecast, binding award or commercial opportunity. No spend trend, transfer to another legal party or PESTLE/SWOT force inferred."
+    },
+    {
+      "id": "R97-CF-C-PROCUREMENT-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F22",
+        "R55-CITY-F26",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-P01",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-CF-S-REGISTER",
+          "location": "PDF p.8 DN228938: extension and dates"
+        }
+      ],
+      "text": "Source-governance hold. Council ModernGov discovery surfaced an extension decision and supporting material via query/fragment-bearing links (including potentially confidential/restricted underlying report); no such URL requested, resolved, stripped or used as evidence. Search snippets were not used. Obtain a clean, public, authorised and non-confidential decision/instrument directly from owner. FTS Nynet notice lead 044625-2026 direct original HTML/PDF access returned HTTP 403; no facts captured or used and no alternate host/rights workaround. CityFibre own site remains restricted from prior run; no use or fetch. Query-bearing Companies House accounts links remain held; no underlying accounts sought."
+    },
+    {
+      "id": "R97-CF-C-PRESENT",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F04",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-M02",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-CF-S-REGISTER",
+          "location": "PDF p.8 DN228938"
+        },
+        {
+          "source_id": "R97-CF-S-SPENDINDEX",
+          "location": "January–October 2026 CSV/TXT listing"
+        }
+      ],
+      "text": "Proposed, not rendered. Native Landscape: labelled core dark-fibre provider to distinct public-estate institutional buyer role; annotate reporting boundary / exact party unbound. Inside: a contract-state timeline with separately marked 2016 start, 2026 original end and 2029 register extension field shown in dashed style labelled unverified exercise; independent payment-evidence track with exact month and transaction-reference drill-down (not a continuous series, cash sum, £3.24m received, monthly zero or date-of-delivery chart). Forces: no force/scoring chip; show a procurement event evidence view only after independent review of original decision, extension, service and mechanism. Display separate evidence count availability and caveat threshold/excluded rows. No visual inference of digital customer base, licence or UK value flow."
+    },
+    {
+      "id": "R97-CF-C-INDUSTRY",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F29",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-M09"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-CF-S-REGISTER",
+          "location": "PDF p.8 DN228938"
+        },
+        {
+          "source_id": "R97-CF-S-M01META",
+          "location": "Text data perimeter and supplier/net amount attributes"
+        }
+      ],
+      "text": "Industry interpretation only. Institutional dark-fibre public-estate circuits and wholesale FTTP access are distinct commercial relationship/role partitions; retail users, access provider, enterprise network buyer and upstream infrastructure operator are not official SIC categories. Council ledger expenditure and contract register values are cross-industry purchasing/intermediate-use evidence, not additive provider revenue or production/value added; no contribution amount or UK GVA inferred, no source admission or ONS query workbook use. P6.1 may independently review role classification and avoid double counting public-service input and telecom output; P6.2 may review proposed scope/evidence view without modification."
+    },
+    {
+      "id": "R97-CF-C-REMAIN",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F11",
+        "R55-CITY-F12",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P04",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-CF-S-REGISTER",
+          "location": "PDF p.8 DN228938"
+        }
+      ],
+      "text": "Retain R55/R79/R85/R91 exact worklist and comparative-history limits. Obtain clean signed/authorised current contract/variation, exact supplier legal ID and independently bind council buyer record, service/invoice/ledger crosswalk, allocations and scope. Preserve latest applicable interim and three annual comparable-period group and separate operating/legal economic evidence distinct from customer ledger; if inaccessible carry HOLD, never N/A. Seek measured service uptime, incidents/SLA, circuit/endpoints, pricing terms, operational accountability and transformation outcomes; avoid unsupported role-wide conclusions. Independent Source owner rights/purpose/audience and revision/withdrawal review, canonical perimeter and relation binding, source truth/novelty, accounting/model and native QA plus separate certification stages remain open."
+    }
+  ]
+}

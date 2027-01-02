@@ -1,0 +1,695 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R121-V3",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R121-V3-C-IDENTITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F18",
+        "R73-V3-P01",
+        "R73-V3-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-ORG",
+          "location": "$.organisationListItem; $.country; $.postcode; $.type; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "text": "Official GTR v3 organisation detail returns the name Vodafone UK Limited, organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df, country United Kingdom, South East region, postcode RG14 2FN and type Company, lastPublishedUpdateDate 2026-08-13T09:53:57Z and lastDataRefreshDate 2026-12-02. This is a public funder administration name and internal identifier, not a Companies House company number or exact proof of current Vodafone Limited 01471587 identity, VodafoneThree consolidated scope, registered address/ownership or legal contract assignment. Route new links to the existing VodafoneThree research subject for independent legal matching; no new enterprise identity."
+    },
+    {
+      "id": "R121-V3-C-P28C58240",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-P28C58240",
+          "location": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText"
+        }
+      ],
+      "text": "UKRI GTR award 28c58240-cb37-4b38-8a94-2a5228aaae35 (grant UKRI13724 / finance award EP/Z531315/1) reports Active; 2024-09-01/2029-08-31; funder EPSRC; lead University of Bristol; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[1]. The totalGrantValue raw JSON number is 6780954.038 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-12-01T11:36:22Z; GTR data refresh 2026-12-02. The application describes a research programme on secure composition and resilience of large interconnected infrastructure, including predictive assurance, ongoing assurance and incident response. It explicitly concerns research, not measured resilience of VodafoneThree or service deployment. The partner array also includes NCSC, RISE Research Institutes of Sweden and British Telecommunications Plc (exact linked funder names)."
+    },
+    {
+      "id": "R121-V3-C-PD78F4D8F",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PD78F4D8F",
+          "location": "$.awardListItem; $.links[6]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText"
+        }
+      ],
+      "text": "UKRI GTR award d78f4d8f-206a-48be-afb4-5a5d91c101f0 (grant EP/Y035313/1 / finance award EP/Y035313/1) reports Active; 2024-04-01/2032-09-30; funder EPSRC; lead University of Bristol; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[6]. The totalGrantValue raw JSON number is 9055232.51 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-08-13T09:59:44Z; GTR data refresh 2026-12-02. The funding application describes multidisciplinary doctoral training on resilience of interlinked and boundary-blurred infrastructures; the stated aim of at least 50 new doctoral-level graduates is a programme target, not measured completions or Vodafone workforce count. Named peer partners include ARM Limited, Ofcom, Siemens and Cybsafe Limited as listed; no supplier/customer relationship inferred."
+    },
+    {
+      "id": "R121-V3-C-P8C605DE0",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-P8C605DE0",
+          "location": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText"
+        }
+      ],
+      "text": "UKRI GTR award 8c605de0-dadc-463b-a47e-fd2c43492a92 (grant UKRI11913 / finance award AH/Y001079/1) reports Active; 2023-10-01/2029-03-31; funder Infrastructure Fund; lead University of York; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[1]. The totalGrantValue raw JSON number is 4856864.01 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-12-01T11:36:22Z; GTR data refresh 2026-12-02. Application metadata describes the University of York-led immersive/interactive live performance and virtual-production facility at Production Park (West Yorkshire), working with Screen Yorkshire, Wakefield Council and Vodafone; other listed partners include Sony Interactive Entertainment Europe Limited. This is a research/creative-industry collaboration mechanism, not a sold mobile-service or 5G deployment contract."
+    },
+    {
+      "id": "R121-V3-C-PA1F3ADE7",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PA1F3ADE7",
+          "location": "$.awardListItem; $.links[3]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText"
+        }
+      ],
+      "text": "UKRI GTR award a1f3ade7-30c7-4930-a8f9-2c82610d044b (grant EP/S021817/1 / finance award EP/S021817/1) reports Active; 2019-10-01/2028-03-31; funder EPSRC; lead Royal Holloway University of London; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[3]. The totalGrantValue raw JSON number is 6326763.1 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-11-02T05:32:23Z; GTR data refresh 2026-12-02. Application metadata describes doctoral education combining technical security with user/social aspects in everyday digital systems. Named linked partners include IBM (United Kingdom), Microsoft Research Ltd, Mastercard and Cloudflare. These are co-listed participants, not counterparties in a contract with Vodafone."
+    },
+    {
+      "id": "R121-V3-C-PAAF0686F",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PAAF0686F",
+          "location": "$.awardListItem; $.links[3]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText"
+        }
+      ],
+      "text": "UKRI GTR award aaf0686f-b0e4-4fea-8dfb-806907a29849 (grant UKRI13567 / finance award EP/S022465/1) reports Active; 2019-04-01/2027-09-30; funder EPSRC; lead University of Bristol; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[3]. The totalGrantValue raw JSON number is 6589374.34 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-12-01T11:36:22Z; GTR data refresh 2026-12-02. Application metadata describes doctoral training on trust, identity, privacy and security in large connected infrastructures. Co-listed organisations include Science and Technology Facilities Council, IBM (United Kingdom), Babcock International Group and Thales UK Limited; no actual student placements or project outputs attributable to Vodafone are established."
+    },
+    {
+      "id": "R121-V3-C-PDCD26799",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F08",
+        "R73-V3-F11",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M04",
+        "R73-V3-P01",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PDCD26799",
+          "location": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "text": "UKRI GTR award dcd26799-4d4e-4a41-a3e3-a82a3e4052ab (grant 2133814) reports Closed; 2018-04-08/2022-04-07; funder EPSRC; lead King's College London; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[1]. The totalGrantValue field is absent; do not infer zero. The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-12-02T10:45:05Z; GTR data refresh 2026-12-02. The title concerns radiopharmaceuticals and selective tumour-cell killing and appears anomalous in a telecom operator research inventory; exact name match is not proof of relevance or a correct partner link. Hold this link entirely pending funder/legal validation, do not infer any healthcare capability or dependency."
+    },
+    {
+      "id": "R121-V3-C-P98D94F3B",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-P98D94F3B",
+          "location": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "text": "UKRI GTR award 98d94f3b-6244-433b-845c-d8727fca79cd (grant EP/P003486/1 / finance award EP/P003486/1) reports Closed; 2017-01-23/2020-10-07; funder EPSRC; lead King's College London; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[2]. The totalGrantValue raw JSON number is 557683.11 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-11-02T05:32:18Z; GTR data refresh 2026-12-02. Closed project status describes funder metadata, not successful completion, ongoing dependence or realised technology benefit. The project topic and lead institution establish only this historic partner-list association. "
+    },
+    {
+      "id": "R121-V3-C-P88271B23",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-P88271B23",
+          "location": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "text": "UKRI GTR award 88271b23-df63-4a44-87fe-f528b5d6c153 (grant EP/M028216/1 / finance award EP/M028216/1) reports Closed; 2015-04-01/2016-03-31; funder EPSRC; lead University of Bristol; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[1]. The totalGrantValue raw JSON number is 1104000 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-11-02T05:32:25Z; GTR data refresh 2026-12-02. Closed project status describes funder metadata, not successful completion, ongoing dependence or realised technology benefit. The project topic and lead institution establish only this historic partner-list association. "
+    },
+    {
+      "id": "R121-V3-C-PB6CA30E0",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PB6CA30E0",
+          "location": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "text": "UKRI GTR award b6ca30e0-2594-46d6-ae22-1379f95e9f50 (grant EP/L026147/1 / finance award EP/L026147/1) reports Closed; 2015-01-01/2018-12-31; funder EPSRC; lead University of Edinburgh; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[1]. The totalGrantValue raw JSON number is 853379.088 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-11-02T05:33:00Z; GTR data refresh 2026-12-02. Closed project status describes funder metadata, not successful completion, ongoing dependence or realised technology benefit. The project topic and lead institution establish only this historic partner-list association. "
+    },
+    {
+      "id": "R121-V3-C-P4C699370",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-P4C699370",
+          "location": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "text": "UKRI GTR award 4c699370-a91c-4ded-ac69-21742c1ff8ea (grant EP/M008193/1 / finance award EP/M008193/1) reports Closed; 2014-12-22/2015-12-21; funder EPSRC; lead Imperial College London; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[1]. The totalGrantValue raw JSON number is 98411.384 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-11-02T05:32:21Z; GTR data refresh 2026-12-02. Closed project status describes funder metadata, not successful completion, ongoing dependence or realised technology benefit. The project topic and lead institution establish only this historic partner-list association. "
+    },
+    {
+      "id": "R121-V3-C-PE4148AEE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PE4148AEE",
+          "location": "$.awardListItem; $.links[5]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "text": "UKRI GTR award e4148aee-c0e0-4d14-a960-baa2ce3f30b7 (grant EP/G034303/1 / finance award EP/G034303/1) reports Closed; 2009-03-01/2015-03-31; funder EPSRC; lead Queen's University Belfast; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[5]. The totalGrantValue raw JSON number is 4569565.71 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-08-13T09:59:30Z; GTR data refresh 2026-12-02. Closed project status describes funder metadata, not successful completion, ongoing dependence or realised technology benefit. The project topic and lead institution establish only this historic partner-list association. "
+    },
+    {
+      "id": "R121-V3-C-PBBE7BD8B",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PBBE7BD8B",
+          "location": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "text": "UKRI GTR award bbe7bd8b-1d7f-4e6b-b3e3-c43461cff714 (grant EP/G033730/1 / finance award EP/G033730/1) reports Closed; 2008-11-01/2010-10-31; funder EPSRC; lead University of Bristol; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[2]. The totalGrantValue raw JSON number is 119141.01 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-08-13T09:59:39Z; GTR data refresh 2026-12-02. Closed project status describes funder metadata, not successful completion, ongoing dependence or realised technology benefit. The project topic and lead institution establish only this historic partner-list association. "
+    },
+    {
+      "id": "R121-V3-C-P152B9F25",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-P152B9F25",
+          "location": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "text": "UKRI GTR award 152b9f25-a3a1-4854-9d3f-3160f65d2c00 (grant EP/F067135/1 / finance award EP/F067135/1) reports Closed; 2008-04-01/2009-03-31; funder EPSRC; lead Imperial College London; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[1]. The totalGrantValue raw JSON number is 123385.4 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-08-13T09:59:31Z; GTR data refresh 2026-12-02. Closed project status describes funder metadata, not successful completion, ongoing dependence or realised technology benefit. The project topic and lead institution establish only this historic partner-list association. "
+    },
+    {
+      "id": "R121-V3-C-PDFC11883",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PDFC11883",
+          "location": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "text": "UKRI GTR award dfc11883-00e3-4962-b0f0-4db6cedc0825 (grant EP/G002002/1 / finance award EP/G002002/1) reports Closed; 2008-04-01/2009-06-30; funder EPSRC; lead Imperial College London; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[2]. The totalGrantValue raw JSON number is 271190.49 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-08-13T09:59:31Z; GTR data refresh 2026-12-02. Closed project status describes funder metadata, not successful completion, ongoing dependence or realised technology benefit. The project topic and lead institution establish only this historic partner-list association. "
+    },
+    {
+      "id": "R121-V3-C-PDFA73CB8",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PDFA73CB8",
+          "location": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "text": "UKRI GTR award dfa73cb8-6fce-458a-97d7-ea6e9faacd32 (grant EP/C547705/1 / finance award EP/C547705/1) reports Closed; 2006-01-01/2009-09-30; funder EPSRC; lead Imperial College London; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[2]. The totalGrantValue raw JSON number is 265595.38 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-12-02T10:43:56Z; GTR data refresh 2026-12-02. Closed project status describes funder metadata, not successful completion, ongoing dependence or realised technology benefit. The project topic and lead institution establish only this historic partner-list association. "
+    },
+    {
+      "id": "R121-V3-C-RIGHTS",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F08",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-M04",
+        "R73-V3-P01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-RIGHTS",
+          "location": "PDF physical pp 2–3, §3 project partners, award value and OGL paragraphs"
+        }
+      ],
+      "text": "UKRI principles of use p2–3 defines project partners as collaborating organisations contributing project resources; GTR may show whole award value and duration and funded-research metadata. It explicitly permits GTR data reuse under OGL except where otherwise stated. The December 2026 current terms page separately displays OGL v3.0 for information and metadata, with source acknowledgement, exception and restrictions on publication of documents/graphics and logos; both terms captures’ exact bytes differ, so the current terms HTML revision is held; the stable UKRI principles PDF supplies independent research-rights context only. No artefact/raw document redistribution, no Source grant and no original research output IP acquisition. Independent rights/operation/lifecycle review is compulsory."
+    },
+    {
+      "id": "R121-V3-C-SCHEMA",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F13",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-M04",
+        "R73-V3-M05",
+        "R73-V3-P02",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-SCHEMA",
+          "location": "components.schemas.participantValues; components.schemas.awardListItem.properties.totalGrantValue"
+        }
+      ],
+      "text": "The exact GTR API v3 OpenAPI schema defines totalGrantValue as whole grant/award value and participantValues as a separate array that can include participant grantOffer and projectCost. All 15 selected award detail responses display empty participantValues; no Vodafone-specific grant amount or cost has been captured. Preserve raw numeric lexemes of totalGrantValue for context; schema does not specify currency alongside totalGrantValue and no valid period accounting basis for Vodafone exists. Do not convert to company GBP million, expenditure, revenue, funding drawn or an actual workforce metric. The schema SHA matches retained R114 metadata source exactly; only planning/research metadata reused, no admitted claim."
+    },
+    {
+      "id": "R121-V3-C-DISCOVERY_HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F08",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-P01",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [],
+      "text": "The organisation project-list HTML discovered 15 award IDs, but successive exact raw HTML bytes differ. The list is used for discovery only and not indexed as a claim original; 15 individual clean, direct award detail JSON originals subsequently captured twice and verified with exact IDs and roles. Five Active and ten Closed are counts solely of this bounded captured set, not guaranteed exhaustive participation. Dynamic terms/API/data-use HTML captures are held even where visible main text agrees. Legacy API endpoints returned HTTP 410; no stale API or query-bearing original used. Current exact terms revision/admission remains independent."
+    },
+    {
+      "id": "R121-V3-C-SCOPE_HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F24",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M05",
+        "R73-V3-M13",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [],
+      "text": "No source-admitted consolidated VodafoneThree statutory/interim group economics, legal match from GTR directory name, complete operating supplier/customer register, actual contribution level or outcomes, current signed award/partner resource obligations, employee numbers, programme owner in the company, technology implementation dates or regulatory assurance evidenced. Current independent assessment readback unavailable. Missing source/admission, canonical identity, factual novelty, model, served/native coverage and certification remain open; missing is not N/A."
+    },
+    {
+      "id": "R121-V3-C-GRANT_HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F09",
+        "R73-V3-F13",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-M05",
+        "R73-V3-M13",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [],
+      "text": "All direct API participantValues arrays are empty and totalGrantValue describes full project grant metadata, not Vodafone financial information. Project dates for five active awards extend beyond retrieval; no reported actual period or cash basis is present. Neither project partner relationship nor award metadata can be coerced into supported ordinary closed facts/monetary predicates. All facts retained in context with original selectors, no qualifying closed groups. The anomalous radiopharmaceutical link is excluded from any capability inference."
+    },
+    {
+      "id": "R121-V3-C-MECHANISM",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F29",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "source_refs": [],
+      "text": "Candidate Inside/Forces mechanism: research collaboration and doctoral training could lower capability uncertainty in cyber resilience of interlinked infrastructures; the live-performance collaboration could explore uses of immersive networks across creative sectors. Research partner evidence demonstrates a named cooperation role at project metadata level only, not actual R&D, training uptake, internal capabilities, recognised income, risk mitigation or commercial opportunity. Test independent current company strategy and achieved technology/workforce outcomes before rendering or scoring."
+    },
+    {
+      "id": "R121-V3-C-INDUSTRY",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-M04",
+        "R73-V3-M08",
+        "R73-V3-M09",
+        "R73-V3-P04",
+        "R73-V3-P06"
+      ],
+      "source_refs": [],
+      "text": "P6.1: project partner, funder, lead university, research-sector enablement and telecom operation are distinct economic roles. Co-listed organisations are not suppliers or customers by inference. Project total grant is not telecom operator output, GVA, market share, organisation revenue or research spend, and must not be summed as Vodafone funding, sector contribution, or double-counted across partners. No new independent sector partition proposed."
+    },
+    {
+      "id": "R121-V3-C-NATIVE",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "source_refs": [],
+      "text": "Inside proposal: university-led collaboration timeline with 5 active award metadata statuses separately from 9 relevant closed historic award records; place anomalous radiopharmaceutical record in exception drilldown, not capability plot. Label project roles and dates, and show source metadata update/refresh, exact UUID and scope in evidence view. No financial chart, no actual performance trend, no inferred supplier/customer edge. Landscape should distinguish lead institution from telecom partner; Forces may describe uncertainty/hypothesis only."
+    },
+    {
+      "id": "R121-V3-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M05",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [],
+      "text": "Independent source and legal-scope review needed: Vodafone UK Limited GTR ID-to-Companies House mapping; actual partner agreements, resource commitments and company grant allocations, programme accountabilities, trained staff and adoption/operational outcomes, latest applicable interim plus 3 comparable annual scopes. Keep unchanged R115 DWP/MoJ expenditure and R109 industrial evidence and R103 regulated metering contract facts/holds. No inferred match among collaboration, vendor, public buyer and legal entity roles. Read trusted current certification separately before changing gap-led priorities."
+    }
+  ]
+}

@@ -1,0 +1,721 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R114-UKT-UKBDS-data-adoption",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R114-UKT-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-landing",
+          "location": "Publication details and Documents"
+        },
+        {
+          "source_id": "R114-UKT-S-report",
+          "location": "Introduction, methodology, sample and sector"
+        },
+        {
+          "source_id": "R114-UKT-S-technical",
+          "location": "2 Sample design; 2.1 sample frame; 4 Fieldwork; 6 data processing and weighting"
+        }
+      ],
+      "text": "DSIT/DCMS published UK Business Data Survey 2026 on 18 June 2026, DSIT 2026/013. Ipsos delivered 4,450 mainstage interviews (plus 64 pilot); mixed phone/online; overall fieldwork 10 Oct 2025–28 Jan 2026 including pilot. Random iterative weighting by employment band and SIC sector corrects disproportionate sampling and nonresponse where possible. Market Location supplied the B2B sample frame, including non-VAT/PAYE businesses. Survey estimates, not an economic census or audited outcomes."
+    },
+    {
+      "id": "R114-UKT-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "T2 A1/A4, headers row 8; rows 9,12,13,14,24, columns E; exact cells in detailed selectors"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "2_lcl/_ucl rows 9,12,13,14,24 cols E; Notes 21–23"
+        },
+        {
+          "source_id": "R114-UKT-S-report",
+          "location": "Sections 1.1, 9.1 and Figure 45"
+        },
+        {
+          "source_id": "R114-UKT-S-previous",
+          "location": "Executive summary, 2.1, section 9 comparison and Figure 39 (2024 release)"
+        }
+      ],
+      "text": "Across all UK businesses, reported digitised data handling 86% (4,450 rounded unweighted base); 96% among large businesses and 99% among small and medium. This is respondent behaviour, not revenue, data volumes or readiness. The reported comparable series 81% (2020–21), 85% (2021–22), 77% (2023–24), 86% (2025–26) is four survey waves, not annual measured outputs. The 2024 report corroborates the earlier three estimates. The first wave was telephone-only; later waves mixed mode, and 2024 may reflect variation. Independent wave-specific original data and CIs required before any claim of long-run trend."
+    },
+    {
+      "id": "R114-UKT-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-13",
+        "UKT-14",
+        "UKT-20",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "T6 rows 9,14,24, columns B; T8 rows 9,14,24, columns B; T5 rows 9, columns B; T20 rows 9, columns B"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "6_lcl/_ucl rows 9,14,24 cols B; Notes 21–23; 8_lcl/_ucl rows 9,14,24 cols B; Notes 21–23; 5_lcl/_ucl rows 9 cols B; Notes 21–23; 20_lcl/_ucl rows 9 cols B; Notes 21–23"
+        }
+      ],
+      "text": "Data purchasing and open-data acquisition among all UK businesses in the prior 12 months were 4% and 15% respectively; among digitised-data handlers the purchasing numerator is 5%, not comparable on the same denominator. These report buyer activity only; no spend, transaction volume or vendor allocation. Data sale is displayed as 0% in Table 20 but stored fraction is nonzero; rounded zero is not zero activity."
+    },
+    {
+      "id": "R114-UKT-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-17"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "T17 A1/A4, headers row 8; rows 9,14,24, columns B; exact cells in detailed selectors; T28 A1/A4, headers row 8; rows 9,14,24, columns B; exact cells in detailed selectors"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "17_lcl/_ucl rows 9,14,24 cols B; Notes 21–23; 28_lcl/_ucl rows 9,14,24 cols B; Notes 21–23"
+        }
+      ],
+      "text": "Of UK businesses handling digitised data, 14% reported sharing data externally and 25% using analysis to generate insights; 40% and 69% for large businesses (different actions and overlapping populations). No inference of data sales or vendor relationships."
+    },
+    {
+      "id": "R114-UKT-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-13",
+        "UKT-14"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "T37 A1/A4, headers row 8; rows 9,24, columns B,C; exact cells in detailed selectors; T38 A1/A4, headers row 8; rows 9,14,24, columns B; exact cells in detailed selectors"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "37_lcl/_ucl rows 9,24 cols B,C; Notes 21–23; 38_lcl/_ucl rows 9,14,24 cols B; Notes 21–23"
+        }
+      ],
+      "text": "Among all UK companies (not all businesses), 3% identify providing data/analytics products or services as their main activity, 7% as supporting, with combined 10%; in SIC J the analogous 10%, 23%, 33%. This captures supplier-role evidence rather than only primary SIC; company sample base 3,860 (SIC J 250). Not provider census, unique firms, GVA or market share. R96 software vendor/reseller classification remains independent."
+    },
+    {
+      "id": "R114-UKT-C06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-17",
+        "UKT-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "T32 A1/A4, headers row 8; rows 9,14,24, columns B,C,D; exact cells in detailed selectors"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "32_lcl/_ucl rows 9,14,24 cols B,C,D; Notes 21–23"
+        }
+      ],
+      "text": "Of website-having UK businesses, 44% report all-in-house management, 24% outsourced entirely to external developer/platform, 29% mixed. Illustrates platform and service role, not a measured named vendor or contract."
+    },
+    {
+      "id": "R114-UKT-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-13",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "T41 A1/A4, headers row 8; rows 9,14,24, columns J; exact cells in detailed selectors; T42 A1/A4, headers row 8; rows 9,14,24, columns J; exact cells in detailed selectors"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "41_lcl/_ucl rows 9,14,24 cols J; Notes 21–23; 42_lcl/_ucl rows 9,14,24 cols J; Notes 21–23"
+        }
+      ],
+      "text": "AI use for at least one listed purpose: 41% of digitised-data-handling businesses (82% large; 62% SIC J) versus 35% of all UK businesses (78% large; 58% SIC J). Different bases, not contradictory or successive waves. Do not compare as supplier market shares or AI revenues."
+    },
+    {
+      "id": "R114-UKT-C08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "T41 A1/A4, headers row 8; rows 9,24, columns C,D,E,F,H; exact cells in detailed selectors"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "41_lcl/_ucl rows 9,24 cols C,D,E,F,H; Notes 21–23"
+        }
+      ],
+      "text": "Among digitised-data handlers in SIC J, AI use for coding 33%, information research 47%, analysing data/building models 16%, chatbots 17%, cybersecurity 13%; overall corresponding 6%, 28%, 7%, 5%, 4%. Multi-select, not additive, no use-case outcome or product attribution."
+    },
+    {
+      "id": "R114-UKT-C09",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-17",
+        "UKT-19",
+        "UKT-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "T48 A1/A4, headers row 8; rows 9,14,24, columns B; exact cells in detailed selectors; Notes row 12 note 8 (example of integrated tools)"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "48_lcl/_ucl rows 9,14,24 cols B; Notes 21–23"
+        }
+      ],
+      "text": "Among AI-using businesses, 21% report tools integrated into systems (57% large, 39% SIC J). Examples in note 8 illustrate possible integration via productivity/CRM/finance/workflow platforms. Named Microsoft Copilot example is questionnaire wording only, not provider uptake or usage proof."
+    },
+    {
+      "id": "R114-UKT-C10",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-08",
+        "UKT-12",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "T49 A1/A4, headers row 8; rows 9,14,24, columns B,C,D; exact cells in detailed selectors; T50 A1/A4, headers row 8; rows 9,14,24, columns B,C; exact cells in detailed selectors"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "49_lcl/_ucl rows 9,14,24 cols B,C,D; Notes 21–23; 50_lcl/_ucl rows 9,14,24 cols B,C; Notes 21–23"
+        },
+        {
+          "source_id": "R114-UKT-S-report",
+          "location": "Executive summary AI key findings vs section 3.4 governance of AI and Figure 18"
+        }
+      ],
+      "text": "Table 49 reports 5% formal written policy, 12% informal, 82% no policy among AI-using UK businesses; Table 50 17% yes, 82% no. Large 56% formal, 68% any; SIC J 32% any. The headline summary reverses the 17% interpretation, stating no policy, whereas section on AI-related policy and both exact tables identify it as yes. Treat conflict as a hold/revalidation of contextual interpretation; do not silently correct source publication or issue a canonical row."
+    },
+    {
+      "id": "R114-UKT-C11",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-08",
+        "UKT-12",
+        "UKT-13",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "T51 A1/A4, headers row 8; rows 9,14,24, columns B; exact cells in detailed selectors; T52 A1/A4, headers row 8; rows 9,14,24, columns B,C,D; exact cells in detailed selectors"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "51_lcl/_ucl rows 9,14,24 cols B; Notes 21–23; 52_lcl/_ucl rows 9,14,24 cols B,C,D; Notes 21–23"
+        }
+      ],
+      "text": "Among businesses with AI policy/guidance, 62% report policy addresses AI access to data/files (68% SIC J); of all AI users, awareness is 10% aware with understanding, 43% heard but unsure; survey responses are not regulatory compliance or independent audit."
+    },
+    {
+      "id": "R114-UKT-C12",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-08",
+        "UKT-09",
+        "UKT-13",
+        "UKT-16",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "T56 A1/A4, headers row 8; rows 9,14,24, columns B; exact cells in detailed selectors; T58 A1/A4, headers row 8; rows 9,14,24, columns B; exact cells in detailed selectors"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "56_lcl/_ucl rows 9,14,24 cols B; Notes 21–23; 58_lcl/_ucl rows 9,14,24 cols B; Notes 21–23"
+        }
+      ],
+      "text": "Among digitised-data handlers, respondents reporting more efficient internal processes always/most/sometimes from data acquisition, collection or analysis 26% overall and 39% SIC J; corresponding innovation/new functions 21% and 38%. Perceived frequency, not verified productivity gains, profit or causal estimates."
+    },
+    {
+      "id": "R114-UKT-C13",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-17",
+        "UKT-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "T65 A1/A4, headers row 8; rows 9,14,24, columns B,C,D,E,F,G,H,I; exact cells in detailed selectors; Notes row 13 note 9, row 24 note 20"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "65_lcl/_ucl rows 9,14,24 cols B,C,D,E,F,G,H,I; Notes 21–23"
+        }
+      ],
+      "text": "Module B digitised-data handlers reported public cloud 31%, private cloud 19%, own premise/owned data centre 27%, rented centre own servers 6%, outsourced IT servers 6%, third-party app/web 22%. In SIC J public cloud 42%, private 23%, rented own-server 23%; multi-select, note 9 defines distinct external/enterprise/ambiguous categories. Names AWS, Azure, Google Cloud, Fujitsu and Capgemini are survey illustrative labels only, not verified actual customer/supplier or provider shares."
+    },
+    {
+      "id": "R114-UKT-C14",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-08",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "T67 A1/A4, headers row 8; rows 9,14,24, columns B; exact cells in detailed selectors"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "67_lcl/_ucl rows 9,14,24 cols B; Notes 21–23"
+        }
+      ],
+      "text": "Among UK digitised-data-handling businesses storing data away from their premises (random Module B), 20% reported server/cloud downtime impact during past year; large 58% and SIC J 39%. Rounded bases 1,330, 40, 100 respectively; preserve confidence intervals, especially small subgroups. Not downtime duration, SLA breaches, supplier failure rate or causal cyber event."
+    },
+    {
+      "id": "R114-UKT-C15",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-12",
+        "UKT-14",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "T73 A1/A4, headers row 8; rows 9,14,24, columns B; exact cells in detailed selectors; T76 A1/A4, headers row 8; rows 9,14,24, columns B,C; exact cells in detailed selectors"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "73_lcl/_ucl rows 9,14,24 cols B; Notes 21–23; 76_lcl/_ucl rows 9,14,24 cols B,C; Notes 21–23"
+        }
+      ],
+      "text": "Data-protection roles: 56% of eligible personal-data employers report a role leading compliance; 29% employed or outsourced specialist staff and 11% trained existing staff in prior year. SIC J 74%, 34%, 14%. No number of DPOs, FTEs, named providers, actual compliant status or contract inferred."
+    },
+    {
+      "id": "R114-UKT-C16",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-08",
+        "UKT-12",
+        "UKT-15",
+        "UKT-16",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "T70 A1/A4, headers row 8; rows 9,14,24, columns B,D; exact cells in detailed selectors; T80 A1/A4, headers row 8; rows 9,14,24, columns B,C,D; exact cells in detailed selectors"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "70_lcl/_ucl rows 9,14,24 cols B,D; Notes 21–23; 80_lcl/_ucl rows 9,14,24 cols B,C,D; Notes 21–23"
+        }
+      ],
+      "text": "Among personal-data handlers, 46% agreed ICO guidance was clear (61% SIC J), 19% reported increased burden, 76% same, 1% decreased. Past-year subjective burden, not cost, hours, causal regulatory effect or legal opinion."
+    },
+    {
+      "id": "R114-UKT-C17",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-17",
+        "UKT-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "T81 A1/A4, headers row 8; rows 9,14,24, columns B; exact cells in detailed selectors; T82 A1/A4, headers row 8; rows 9,14,24, columns B; exact cells in detailed selectors; T91 A1/A4, headers row 8; rows 9,24, columns E,G,I; exact cells in detailed selectors"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "81_lcl/_ucl rows 9,14,24 cols B; Notes 21–23; 82_lcl/_ucl rows 9,14,24 cols B; Notes 21–23; 91_lcl/_ucl rows 9,24 cols E,G,I; Notes 21–23"
+        }
+      ],
+      "text": "International transfer data: 10% of digitised-data handlers (16% SIC J) versus 8% all businesses (15% SIC J). Among businesses actually transferring data internationally, survey respondent businesses report delivery/receipt of goods/services/products (64% overall, 85% SIC J), supply chain/logistics (31%, 49%), R&D (31%, 43%); multiple responses. Table 91 overall base 480, SIC J 50. No cross-border trade value, location of actual data, country-specific legal advice or vendor contract."
+    },
+    {
+      "id": "R114-UKT-C18",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-report",
+          "location": "9.2 Tables 3 and 6, exact rows and wave-column headers"
+        },
+        {
+          "source_id": "R114-UKT-S-previous",
+          "location": "9 Comparison, historic method and population"
+        }
+      ],
+      "text": "Historical comparable prior-current all-business personal data excluding employees 65%, 63%, 58%, 67%; non-personal 50%, 52%, 47%, 56% across waves 2020–21/2021–22/2023–24/2025–26. Analysis among handlers 26%, not asked, 21%, 25%. Section 9 only compares consistent wording and indicates significant moves with arrows; 2021 CATI break. Data protection training among eligible employers 29%, 23%, 11% from 2021–22, no 2020–21 observation. Not annual series, no filled missing periods."
+    },
+    {
+      "id": "R114-UKT-C19",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-08",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-report",
+          "location": "Sections 3,4,5,6 and 9"
+        },
+        {
+          "source_id": "R114-UKT-S-technical",
+          "location": "Section 6 weighting and confidence intervals"
+        }
+      ],
+      "text": "Evidence of breadth versus operating maturity: survey use, systems integration, policy and data role are separate denominators and cannot be multiplied to manufacture a share of all enterprises, nor inferred to cause productivity. Independent model may use reported uncertainty, measured control design and customer service flows; preserve prior R96 and R108 distinct scopes."
+    },
+    {
+      "id": "R114-UKT-C20",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-13",
+        "UKT-14"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "Tables 6,8,20,32,37,38,65; Notes 1,9"
+        },
+        {
+          "source_id": "R114-UKT-S-report",
+          "location": "Introduction methodology sector grouping"
+        }
+      ],
+      "text": "For P6.1, data-analytics products provided as main versus supporting business roles, website developers/platform support, outsourced IT, infrastructure ownership/colocation and external public/private cloud are distinct ecosystem functions; user sectors include SIC J but also K/M and other end markets. No economic reallocation, UK GVA, vendor share, supported role census or double-counting of survey participation. Data buyer and seller behaviour is broader than a technology-coded enterprise."
+    },
+    {
+      "id": "R114-UKT-C21",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-02",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-15",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "Cover_sheet A1/A5/A7; Table 49/50"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "Cover_sheet A1/A5/A7; 50_lcl/50_ucl"
+        },
+        {
+          "source_id": "R114-UKT-S-landing",
+          "location": "Published date, DSIT 2026/013"
+        },
+        {
+          "source_id": "R114-UKT-S-report",
+          "location": "Executive summary, section 3.4 and Figure 45"
+        },
+        {
+          "source_id": "R114-UKT-S-previous",
+          "location": "Figure comparison base 5,086"
+        }
+      ],
+      "text": "Two explicit source discrepancies: both ODS Cover_sheet A5 state originally published 18 June 2024, while their title A1, reference and official listing/report indicate 18 June 2026. Preserve both exact byte revisions; do not rewrite the metadata. Executive AI governance bullet reverses yes/no at 17%, see item C10 and confidence limits. Independent publisher confirmation/revision/lifecycle check required; no closed candidate group. Historical 2022 rounded base 5,090 in 2026 report vs 5,086 in 2024 report; rounded not contradictory until independent exact wave review."
+    },
+    {
+      "id": "R114-UKT-C22",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-09",
+        "UKT-10",
+        "UKT-13",
+        "UKT-14",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "Notes 1–5, 9, 19–20; Table 20 displayed zero and stored nonzero"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "Notes 21–23"
+        },
+        {
+          "source_id": "R114-UKT-S-technical",
+          "location": "Sampling, weighting and confidence intervals"
+        }
+      ],
+      "text": "Survey estimates cannot be promoted as actual national output, causal productivity, procurement, supplier/customer relationship, implemented legal safeguard, or whole-sector role census. No exact latest interim wave, actual expenditures, contractual population, full SIC economic bridge or individual enterprise actual outcomes in these sources. Suppressed c and not-asked z retained distinctly, never zero. Existing ONS query-bearing workbook remains on hold. No independent current assessment readback."
+    },
+    {
+      "id": "R114-UKT-C23",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-08",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-tables",
+          "location": "Tables 41/42/48/49/50/65/67/73/80"
+        },
+        {
+          "source_id": "R114-UKT-S-confidence",
+          "location": "Corresponding 95% bound tables"
+        },
+        {
+          "source_id": "R114-UKT-S-report",
+          "location": "Headline vs policy section conflict"
+        }
+      ],
+      "text": "Native Landscape: paired survey panels “all UK businesses” (35% AI use) and “digitised-data handlers” (41%) and separate integration/policy panels among AI users, with denominators and 95% bounds, date and uncertainty. An independent reviewer must resolve the policy wording conflict before display. Inside: user → data acquisition/analytics → internal+external platform/cloud operation → compliance roles; no fabricated flow thickness or supplier assignments. Forces: separately labelled reported outage impact and subjective burden, no scores or prediction."
+    },
+    {
+      "id": "R114-UKT-C24",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-09",
+        "UKT-10",
+        "UKT-14",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R114-UKT-S-landing",
+          "location": "Documents and official statistics practice"
+        },
+        {
+          "source_id": "R114-UKT-S-report",
+          "location": "9 inter-year comparisons"
+        },
+        {
+          "source_id": "R114-UKT-S-technical",
+          "location": "6 weighting and confidence intervals"
+        }
+      ],
+      "text": "Next: review clean source original wave tables for 2021/22/24 and any actual later release, exact data role and claims bindings, distinct SIC and data-driven supplier role census, contracts and actual expenditure/controls/outcomes; independent Source owner original provenance and use, analytical model, native served and certification. No researcher-generated independent proof. No source lifecycle permissions assumed despite official publication OGL."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "records": [
+    {
+      "id": "R120-MS-G-MO23",
+      "enterprise": "Microsoft",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "reported_buyer_contract_prepayments",
+          "scope": "Met Office Trading Fund; named Microsoft contract milestone prepayments included in buyer receivables; financial year-end stock, not consolidated Microsoft",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Buyer statutory accounts, reported prepayment carrying amount at reporting date, full GBP in Note 10 prose; not payment flow or supplier revenue",
+          "unit": "GBP million",
+          "value": "11.629"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-MS-S-MO23-PDF",
+          "location": "PDF physical p94, Note 10 Trade and other receivables, prose immediately after fair-value sentence; Prepayments includes £11,629,000 of milestone payments under the Met Office contract with Microsoft; comparator 2021/22 - nil. Full GBP, not table £000."
+        }
+      ]
+    },
+    {
+      "id": "R120-MS-G-MO24",
+      "enterprise": "Microsoft",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "reported_buyer_contract_prepayments",
+          "scope": "Met Office Trading Fund; named Microsoft contract milestone prepayments included in buyer receivables; financial year-end stock, not consolidated Microsoft",
+          "period": "2023-04-01/2024-03-31",
+          "basis": "Buyer statutory accounts, reported prepayment carrying amount at reporting date, full GBP in Note 10 prose; not payment flow or supplier revenue",
+          "unit": "GBP million",
+          "value": "11.629"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-MS-S-MO24-PDF",
+          "location": "PDF physical p94, Note 10 Trade and other receivables, prose immediately after fair-value sentence; Prepayments includes £11,629,000 of milestone payments under the Met Office contract with Microsoft; comparator 2022/23 - £11,629,000. Full GBP, not table £000."
+        }
+      ]
+    },
+    {
+      "id": "R120-MS-G-MO25",
+      "enterprise": "Microsoft",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "reported_buyer_contract_prepayments",
+          "scope": "Met Office Trading Fund; named Microsoft contract milestone prepayments included in buyer receivables; financial year-end stock, not consolidated Microsoft",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "Buyer statutory accounts, reported prepayment carrying amount at reporting date, full GBP in Note 10 prose; not payment flow or supplier revenue",
+          "unit": "GBP million",
+          "value": "57.625"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-MS-S-MO25-PDF",
+          "location": "PDF physical p61, Note 10 Trade and other receivables, prose immediately after fair-value sentence; Prepayments includes £57,625,000 of milestone payments under the Met Office contract with Microsoft; comparator 2023/24 - £11,629,000. Full GBP, not table £000."
+        }
+      ]
+    },
+    {
+      "id": "R120-MS-G-COAST",
+      "enterprise": "Microsoft",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "published_buyer_expenditure_transaction",
+          "scope": "UK buyer COASTLINE HOUSING LIMITED CH 03284666; supplier MICROSOFT LIMITED CH 01624297; Coastline Microsoft licensing renewal, OCID ocds-h6vhtk-06bda7 contract 1; payment 2026-07-29",
+          "period": "2026-07-01/2026-09-30",
+          "basis": "Buyer-reported single contract payment value excluding VAT under statutory quarterly payment transparency; exact original paid-date 2026-07-29; not quarter total",
+          "unit": "GBP million",
+          "value": "0.10227427"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R120-MS-S-COAST-HTML",
+          "location": "Payment heading: Payment date 29 July 2026; Payment value excluding VAT £102,274.27. Procurement: OCID ocds-h6vhtk-06bda7, contract 1. Supplier: MICROSOFT LIMITED, Companies House 01624297; buyer: COASTLINE HOUSING LIMITED. Displayed GBP."
+        }
+      ]
+    }
+  ]
+}

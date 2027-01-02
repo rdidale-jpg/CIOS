@@ -1,0 +1,2063 @@
+{
+  "run_index": 95,
+  "wave": "7 (certification-led six-industry rotation)",
+  "slot_local": "2027-01-01T03:00:00+00:00 Europe/London",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "owner_authoring_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only candidate gap closure; no Source, scope, certification, runtime, policy or integration authority.",
+  "scope": "UK Energy & Utilities (existing industry subject; nonadditive BUS overlay only)",
+  "requirements_crosswalk": {
+    "UKE": [
+      {
+        "requirement_id": "UKE-01",
+        "name": "Geographic/economic perimeter and exclusions",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Approve UK ecosystem perimeter: D electricity/gas/steam, E water/sewerage/waste/remediation plus clearly adjacent B extraction, C equipment, F construction, J digital, M professional; preserve geographic and roles boundary.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[0]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-01",
+          "R83-UKE-05",
+          "R77-UKE-08",
+          "R77-UKE-12",
+          "R77-UKE-14",
+          "R89-UKE-2022-CR",
+          "R89-UKE-2022-PP",
+          "R89-UKE-2023-CR",
+          "R89-UKE-2023-PP",
+          "R89-UKE-2024-CR",
+          "R89-UKE-2024-PP",
+          "R89-UKE-2025-CR",
+          "R89-UKE-2025-PP",
+          "R89-UKE-C01",
+          "R89-UKE-C02",
+          "R89-UKE-C03",
+          "R89-UKE-C04",
+          "R89-UKE-C08",
+          "R89-UKE-C13"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C11"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [
+          "R95-UKE-F2023-GP",
+          "R95-UKE-F2024-GP",
+          "R95-UKE-F2026-GP",
+          "R95-UKE-Q2023-GP",
+          "R95-UKE-Q2024-GP",
+          "R95-UKE-Q2025-GP",
+          "R95-UKE-Q2026-GP"
+        ],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C01",
+          "R95-UKE-C04"
+        ],
+        "after_held_claim_refs": [],
+        "after_inference_claim_refs": [
+          "R95-UKE-C13",
+          "R95-UKE-C16"
+        ],
+        "after_revalidation_claim_refs": [
+          "R95-UKE-F2025-GP"
+        ],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Independent approved UK scope, keep BUS England/Wales narrower and nonadmissive."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Landscape with bounded grant/demand series and exact evidence drilldown",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-02",
+        "name": "Official classifications and overlap",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Retain exact SIC 2007 D35.1/D35.2–3/E36–39 output weights on release basis; distinguish activities and roles; test adjacent contributions rather than aggregate overlapping names.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[1]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-01",
+          "R83-UKE-02",
+          "R83-UKE-05",
+          "R83-UKE-08",
+          "R89-UKE-2022-CR",
+          "R89-UKE-2022-PP",
+          "R89-UKE-2023-CR",
+          "R89-UKE-2023-PP",
+          "R89-UKE-2024-CR",
+          "R89-UKE-2024-PP",
+          "R89-UKE-2025-CR",
+          "R89-UKE-2025-PP",
+          "R89-UKE-C01",
+          "R89-UKE-C02"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C11",
+          "R89-UKE-C15"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [],
+        "after_contextual_candidate_refs": [],
+        "after_held_claim_refs": [
+          "R95-UKE-C17"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C13",
+          "R95-UKE-C16"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_disposition": "Context/exception/recommendation only or unchanged; no accepted gap closure or implied non-applicability",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Actual establishment primary activity weights, SIC D/E and non-core partition; ONS workbook unchanged."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Landscape with bounded grant/demand series and exact evidence drilldown",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-03",
+        "name": "Economic size and contribution",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Obtain independently admitted official money-basis GVA/output measures, correct geography, period, units and valuation; workbook hold intact; physical GWh, MW and revenue not output GVA.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[2]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-06",
+          "R77-UKE-04",
+          "R77-UKE-09",
+          "R77-UKE-11",
+          "R89-UKE-2022-CR",
+          "R89-UKE-2022-PP",
+          "R89-UKE-2023-CR",
+          "R89-UKE-2023-PP",
+          "R89-UKE-2024-CR",
+          "R89-UKE-2024-PP",
+          "R89-UKE-2025-CR",
+          "R89-UKE-2025-PP",
+          "R89-UKE-C01",
+          "R89-UKE-C02",
+          "R89-UKE-C08",
+          "R89-UKE-C13"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C11",
+          "R89-UKE-C15"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C05"
+        ],
+        "after_held_claim_refs": [
+          "R95-UKE-C14",
+          "R95-UKE-C17"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C13",
+          "R95-UKE-C16",
+          "R95-UKE-C18"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Official economic measures and GVA bridge; grant and median not GVA."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Landscape with bounded grant/demand series and exact evidence drilldown",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-04",
+        "name": "Demand and activity time series",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Measure electricity, gas, water and waste physical throughput/service volume, role-specific demand, customers and outcomes on harmonised basis, preserving region/period.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[3]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-01",
+          "R83-UKE-03",
+          "R83-UKE-06",
+          "R77-UKE-01",
+          "R77-UKE-02",
+          "R77-UKE-04",
+          "R77-UKE-06",
+          "R77-UKE-09",
+          "R77-UKE-11",
+          "R89-UKE-2022-CR",
+          "R89-UKE-2022-PP",
+          "R89-UKE-2023-CR",
+          "R89-UKE-2023-PP",
+          "R89-UKE-2024-CR",
+          "R89-UKE-2024-PP",
+          "R89-UKE-2025-CR",
+          "R89-UKE-2025-PP",
+          "R89-UKE-C03",
+          "R89-UKE-C04",
+          "R89-UKE-C05",
+          "R89-UKE-C06",
+          "R89-UKE-C07",
+          "R89-UKE-C08",
+          "R89-UKE-C13",
+          "R89-UKE-C16"
+        ],
+        "before_held_claim_refs": [],
+        "before_inference_claim_refs": [],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [
+          "R95-UKE-F2023-GP",
+          "R95-UKE-F2024-GP",
+          "R95-UKE-F2026-GP",
+          "R95-UKE-Q2023-GP",
+          "R95-UKE-Q2024-GP",
+          "R95-UKE-Q2025-GP",
+          "R95-UKE-Q2026-GP",
+          "R95-UKE-F2026-VI"
+        ],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C01",
+          "R95-UKE-C02",
+          "R95-UKE-C03",
+          "R95-UKE-C04",
+          "R95-UKE-C07",
+          "R95-UKE-C09",
+          "R95-UKE-C12"
+        ],
+        "after_held_claim_refs": [
+          "R95-UKE-C14",
+          "R95-UKE-C19"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C16",
+          "R95-UKE-C18"
+        ],
+        "after_revalidation_claim_refs": [
+          "R95-UKE-F2025-GP"
+        ],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Validate time basis of gross vs net vouchers; whole UK demand / performance denominator."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Landscape with bounded grant/demand series and exact evidence drilldown",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-05",
+        "name": "Economic mechanisms by major role",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Trace regulated/network remuneration, generation market settlements, supply retail, water/sewerage/waste service funding and payer, no group sum or turnover substitution.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[4]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-01",
+          "R83-UKE-02",
+          "R83-UKE-08",
+          "R77-UKE-02",
+          "R77-UKE-04",
+          "R77-UKE-05",
+          "R77-UKE-06",
+          "R77-UKE-07",
+          "R77-UKE-09",
+          "R77-UKE-11",
+          "R89-UKE-2022-CR",
+          "R89-UKE-2022-PP",
+          "R89-UKE-2023-CR",
+          "R89-UKE-2023-PP",
+          "R89-UKE-2024-CR",
+          "R89-UKE-2024-PP",
+          "R89-UKE-2025-CR",
+          "R89-UKE-2025-PP",
+          "R89-UKE-C03",
+          "R89-UKE-C04",
+          "R89-UKE-C05",
+          "R89-UKE-C06",
+          "R89-UKE-C07",
+          "R89-UKE-C08",
+          "R89-UKE-C13"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C11",
+          "R89-UKE-C12"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [
+          "R95-UKE-F2023-GP",
+          "R95-UKE-F2024-GP",
+          "R95-UKE-F2026-GP",
+          "R95-UKE-Q2023-GP",
+          "R95-UKE-Q2024-GP",
+          "R95-UKE-Q2025-GP",
+          "R95-UKE-Q2026-GP",
+          "R95-UKE-F2026-VI"
+        ],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C01",
+          "R95-UKE-C02",
+          "R95-UKE-C03",
+          "R95-UKE-C05",
+          "R95-UKE-C07",
+          "R95-UKE-C09",
+          "R95-UKE-C10",
+          "R95-UKE-C11"
+        ],
+        "after_held_claim_refs": [
+          "R95-UKE-C14",
+          "R95-UKE-C19"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C13",
+          "R95-UKE-C16"
+        ],
+        "after_revalidation_claim_refs": [
+          "R95-UKE-F2025-GP"
+        ],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Separate funding transfer, quote, labour, goods and operating economics; verified independent accounting."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Inside role/process evidence with no invented commercial connections",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-06",
+        "name": "Historical comparable periods",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Seek three compatible annual periods and latest applicable interim across D/E role scopes, preserve fuel/storage/supplier/price basis revision and breaks.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[5]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-01",
+          "R83-UKE-02",
+          "R83-UKE-03",
+          "R83-UKE-05",
+          "R83-UKE-06",
+          "R83-UKE-08",
+          "R77-UKE-01",
+          "R77-UKE-02",
+          "R77-UKE-04",
+          "R77-UKE-09",
+          "R77-UKE-11",
+          "R89-UKE-2022-CR",
+          "R89-UKE-2022-PP",
+          "R89-UKE-2023-CR",
+          "R89-UKE-2023-PP",
+          "R89-UKE-2024-CR",
+          "R89-UKE-2024-PP",
+          "R89-UKE-2025-CR",
+          "R89-UKE-2025-PP",
+          "R89-UKE-C01",
+          "R89-UKE-C02",
+          "R89-UKE-C03",
+          "R89-UKE-C04",
+          "R89-UKE-C05",
+          "R89-UKE-C06",
+          "R89-UKE-C07",
+          "R89-UKE-C08",
+          "R89-UKE-C13"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C15"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [
+          "R95-UKE-F2023-GP",
+          "R95-UKE-F2024-GP",
+          "R95-UKE-F2026-GP",
+          "R95-UKE-Q2023-GP",
+          "R95-UKE-Q2024-GP",
+          "R95-UKE-Q2025-GP",
+          "R95-UKE-Q2026-GP",
+          "R95-UKE-F2026-VI"
+        ],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C02",
+          "R95-UKE-C03",
+          "R95-UKE-C05",
+          "R95-UKE-C06",
+          "R95-UKE-C09",
+          "R95-UKE-C10",
+          "R95-UKE-C12"
+        ],
+        "after_held_claim_refs": [
+          "R95-UKE-C14",
+          "R95-UKE-C19"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C16",
+          "R95-UKE-C18"
+        ],
+        "after_revalidation_claim_refs": [
+          "R95-UKE-F2025-GP"
+        ],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Latest monetary fiscal interim YTD not found; no quarter subtraction; reconcile annual and November source revisions."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Landscape with bounded grant/demand series and exact evidence drilldown",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-07",
+        "name": "Material participant population and tier approvals",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Approve material participant/asset/licence population, thresholds and roles; REPD planning population is partial; compare operator/regulator registers and water/waste, no route count denominator.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[6]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-01",
+          "R83-UKE-02",
+          "R83-UKE-03",
+          "R83-UKE-06",
+          "R83-UKE-08",
+          "R77-UKE-01",
+          "R77-UKE-06",
+          "R77-UKE-08",
+          "R77-UKE-10",
+          "R77-UKE-12",
+          "R77-UKE-13",
+          "R77-UKE-14",
+          "R89-UKE-C09"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C11",
+          "R89-UKE-C15"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C06"
+        ],
+        "after_held_claim_refs": [
+          "R95-UKE-C17"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C13",
+          "R95-UKE-C18"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Independent named participant census/thresholds and legal identity; no new profile shell."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Landscape with bounded grant/demand series and exact evidence drilldown",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-08",
+        "name": "Core role profiles",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Identify core generators, regulated network operators, suppliers, water/sewerage/waste, statutory/market operators and minimum role obligations; do not certify profiles by role inclusion.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[7]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-01",
+          "R83-UKE-02",
+          "R83-UKE-03",
+          "R83-UKE-05",
+          "R83-UKE-06",
+          "R83-UKE-08",
+          "R77-UKE-01",
+          "R77-UKE-12",
+          "R77-UKE-14",
+          "R89-UKE-C09"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C11",
+          "R89-UKE-C15"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C04"
+        ],
+        "after_held_claim_refs": [
+          "R95-UKE-C17"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C13"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Core utility roles and obligations unchanged, link BUS activity only as demand overlay if approved."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Landscape with bounded grant/demand series and exact evidence drilldown",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-09",
+        "name": "Enabling and oversight role profiles",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Bind regulators, system operator, equipment/engineering, interconnectors, DCC/meter service providers, infrastructure, data and specialist services; independently verify material role membership.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[8]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-01",
+          "R83-UKE-02",
+          "R83-UKE-03",
+          "R83-UKE-05",
+          "R83-UKE-06",
+          "R83-UKE-08",
+          "R77-UKE-07",
+          "R77-UKE-08",
+          "R77-UKE-10",
+          "R77-UKE-12",
+          "R77-UKE-14",
+          "R89-UKE-C09",
+          "R89-UKE-C10"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C11",
+          "R89-UKE-C15"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C01",
+          "R95-UKE-C04",
+          "R95-UKE-C06",
+          "R95-UKE-C08",
+          "R95-UKE-C11"
+        ],
+        "after_held_claim_refs": [
+          "R95-UKE-C17"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C13",
+          "R95-UKE-C16",
+          "R95-UKE-C18"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Bind DESNZ/Ofgem/MCS/consumer-code and installer roles to existing entities; no supplier invention."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Inside role/process evidence with no invented commercial connections",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-10",
+        "name": "Competition and structure",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Assess separately competitive generation, supply, flexibility, equipment and contracting markets vs regulated network monopolies; denominators compatible.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[9]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-01",
+          "R83-UKE-02",
+          "R83-UKE-05",
+          "R83-UKE-08",
+          "R77-UKE-01",
+          "R77-UKE-11",
+          "R77-UKE-12",
+          "R89-UKE-C04",
+          "R89-UKE-C05",
+          "R89-UKE-C09",
+          "R89-UKE-C16"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C11",
+          "R89-UKE-C12"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C06"
+        ],
+        "after_held_claim_refs": [
+          "R95-UKE-C17"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C15",
+          "R95-UKE-C16",
+          "R95-UKE-C18"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Current all-market installer denominator, group consolidation and population; top-k BUS application share only."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Landscape with bounded grant/demand series and exact evidence drilldown",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-11",
+        "name": "Role value chains",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Trace directional physical and service flows from generation, balancing, transmission/distribution, supplier/metering to demand; water/waste separate chains; geography net transfers not contractual ownership.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[10]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-01",
+          "R83-UKE-02",
+          "R83-UKE-03",
+          "R83-UKE-05",
+          "R83-UKE-08",
+          "R77-UKE-01",
+          "R77-UKE-02",
+          "R77-UKE-04",
+          "R77-UKE-05",
+          "R77-UKE-06",
+          "R77-UKE-07",
+          "R77-UKE-08",
+          "R77-UKE-10",
+          "R77-UKE-12",
+          "R77-UKE-13",
+          "R77-UKE-14",
+          "R89-UKE-2022-CR",
+          "R89-UKE-2022-PP",
+          "R89-UKE-2023-CR",
+          "R89-UKE-2023-PP",
+          "R89-UKE-2024-CR",
+          "R89-UKE-2024-PP",
+          "R89-UKE-2025-CR",
+          "R89-UKE-2025-PP",
+          "R89-UKE-C01",
+          "R89-UKE-C03",
+          "R89-UKE-C04",
+          "R89-UKE-C05",
+          "R89-UKE-C06",
+          "R89-UKE-C07",
+          "R89-UKE-C08",
+          "R89-UKE-C09",
+          "R89-UKE-C10",
+          "R89-UKE-C13",
+          "R89-UKE-C16"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C11",
+          "R89-UKE-C12"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [
+          "R95-UKE-F2026-VI"
+        ],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C01",
+          "R95-UKE-C02",
+          "R95-UKE-C04",
+          "R95-UKE-C08",
+          "R95-UKE-C09",
+          "R95-UKE-C11"
+        ],
+        "after_held_claim_refs": [
+          "R95-UKE-C14"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C13",
+          "R95-UKE-C15",
+          "R95-UKE-C16"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Test exact legal value chain and physical flows; no grant as electricity sale."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Inside role/process evidence with no invented commercial connections",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-12",
+        "name": "Dependencies and control points",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Identify actual control points, operator, infrastructure, communications, connection, rehabilitation, resilience, project dependency and state.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[11]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-02",
+          "R83-UKE-03",
+          "R83-UKE-08",
+          "R77-UKE-02",
+          "R77-UKE-04",
+          "R77-UKE-05",
+          "R77-UKE-06",
+          "R77-UKE-07",
+          "R77-UKE-08",
+          "R77-UKE-10",
+          "R77-UKE-13",
+          "R77-UKE-14",
+          "R89-UKE-C03",
+          "R89-UKE-C04",
+          "R89-UKE-C05",
+          "R89-UKE-C06",
+          "R89-UKE-C07",
+          "R89-UKE-C09",
+          "R89-UKE-C10",
+          "R89-UKE-C13",
+          "R89-UKE-C16"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C12",
+          "R89-UKE-C15"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [
+          "R95-UKE-F2026-VI"
+        ],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C01",
+          "R95-UKE-C06",
+          "R95-UKE-C07",
+          "R95-UKE-C08",
+          "R95-UKE-C09",
+          "R95-UKE-C10",
+          "R95-UKE-C11"
+        ],
+        "after_held_claim_refs": [
+          "R95-UKE-C17"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C15",
+          "R95-UKE-C16",
+          "R95-UKE-C18"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Actual current control operation and service performance; technology/suppliers absent."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Inside role/process evidence with no invented commercial connections",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-13",
+        "name": "Customers and demand alternatives",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Determine customers, ultimate payer, channels/customer types and demand/switching alternatives, meter cohort, service outcomes, no billpayer count from meters.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[12]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-02",
+          "R83-UKE-03",
+          "R83-UKE-04",
+          "R83-UKE-05",
+          "R83-UKE-06",
+          "R83-UKE-07",
+          "R83-UKE-08",
+          "R83-UKE-09",
+          "R77-UKE-01",
+          "R77-UKE-04",
+          "R77-UKE-06",
+          "R77-UKE-12",
+          "R77-UKE-13",
+          "R89-UKE-2022-CR",
+          "R89-UKE-2022-PP",
+          "R89-UKE-2023-CR",
+          "R89-UKE-2023-PP",
+          "R89-UKE-2024-CR",
+          "R89-UKE-2024-PP",
+          "R89-UKE-2025-CR",
+          "R89-UKE-2025-PP",
+          "R89-UKE-C04",
+          "R89-UKE-C05",
+          "R89-UKE-C07",
+          "R89-UKE-C08",
+          "R89-UKE-C13"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C11",
+          "R89-UKE-C12"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C01",
+          "R95-UKE-C02",
+          "R95-UKE-C03",
+          "R95-UKE-C04",
+          "R95-UKE-C05",
+          "R95-UKE-C06",
+          "R95-UKE-C11",
+          "R95-UKE-C12"
+        ],
+        "after_held_claim_refs": [],
+        "after_inference_claim_refs": [
+          "R95-UKE-C13",
+          "R95-UKE-C15",
+          "R95-UKE-C16"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Map legal customers/suppliers and demand alternatives; aggregate grant recipients not named customers."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Landscape with bounded grant/demand series and exact evidence drilldown",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-14",
+        "name": "Suppliers and inter-industry dependencies",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Named suppliers, counterparties, regulated roles and contractual terms with current actual roles; no identity binding from REPD labels.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[13]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-04",
+          "R83-UKE-05",
+          "R83-UKE-06",
+          "R83-UKE-07",
+          "R83-UKE-09",
+          "R77-UKE-07",
+          "R77-UKE-08",
+          "R77-UKE-10",
+          "R77-UKE-12",
+          "R77-UKE-13",
+          "R77-UKE-14",
+          "R89-UKE-2022-CR",
+          "R89-UKE-2022-PP",
+          "R89-UKE-2023-CR",
+          "R89-UKE-2023-PP",
+          "R89-UKE-2024-CR",
+          "R89-UKE-2024-PP",
+          "R89-UKE-2025-CR",
+          "R89-UKE-2025-PP",
+          "R89-UKE-C03",
+          "R89-UKE-C04",
+          "R89-UKE-C05",
+          "R89-UKE-C06",
+          "R89-UKE-C07",
+          "R89-UKE-C08",
+          "R89-UKE-C09",
+          "R89-UKE-C10",
+          "R89-UKE-C13",
+          "R89-UKE-C16"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C11",
+          "R89-UKE-C12",
+          "R89-UKE-C15"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C06",
+          "R95-UKE-C11"
+        ],
+        "after_held_claim_refs": [
+          "R95-UKE-C17"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C13",
+          "R95-UKE-C18"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Named current supply/contract evidence and counterparty state still not established."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Inside role/process evidence with no invented commercial connections",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-15",
+        "name": "Regulatory landscape and dated obligations",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Current regulatory framework, Ofgem licences, NESO codes, connection application phases, water/waste counterparts; distinguish requests, consultations and final requirements.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[14]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-04",
+          "R83-UKE-05",
+          "R83-UKE-06",
+          "R83-UKE-07",
+          "R83-UKE-09",
+          "R77-UKE-02",
+          "R77-UKE-05",
+          "R77-UKE-06",
+          "R77-UKE-07",
+          "R77-UKE-08",
+          "R77-UKE-10",
+          "R77-UKE-14",
+          "R77-UKE-15",
+          "R89-UKE-C09",
+          "R89-UKE-C10"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C15"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [
+          "R95-UKE-F2026-VI"
+        ],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C01",
+          "R95-UKE-C07",
+          "R95-UKE-C08",
+          "R95-UKE-C09",
+          "R95-UKE-C10",
+          "R95-UKE-C11",
+          "R95-UKE-C12"
+        ],
+        "after_held_claim_refs": [
+          "R95-UKE-C14"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C15",
+          "R95-UKE-C16",
+          "R95-UKE-C18"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Independent verify applicable current law/rights and changes after source dates; no inferred regulatory compliance."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Forces evidence timeline, no causal score or certification display",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-16",
+        "name": "Economic, societal and environmental forces",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Evidence mechanisms of decarbonisation, capacity/demand, affordability/planning and environmental pressures; company exposure only proven scope.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[15]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-03",
+          "R83-UKE-04",
+          "R83-UKE-06",
+          "R83-UKE-07",
+          "R83-UKE-09",
+          "R77-UKE-09",
+          "R77-UKE-15",
+          "R89-UKE-2022-CR",
+          "R89-UKE-2022-PP",
+          "R89-UKE-2023-CR",
+          "R89-UKE-2023-PP",
+          "R89-UKE-2024-CR",
+          "R89-UKE-2024-PP",
+          "R89-UKE-2025-CR",
+          "R89-UKE-2025-PP",
+          "R89-UKE-C03",
+          "R89-UKE-C04",
+          "R89-UKE-C05",
+          "R89-UKE-C06",
+          "R89-UKE-C07",
+          "R89-UKE-C08",
+          "R89-UKE-C09",
+          "R89-UKE-C10",
+          "R89-UKE-C16"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C12"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [
+          "R95-UKE-F2023-GP",
+          "R95-UKE-F2024-GP",
+          "R95-UKE-F2026-GP",
+          "R95-UKE-Q2023-GP",
+          "R95-UKE-Q2024-GP",
+          "R95-UKE-Q2025-GP",
+          "R95-UKE-Q2026-GP"
+        ],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C04",
+          "R95-UKE-C05",
+          "R95-UKE-C07",
+          "R95-UKE-C09",
+          "R95-UKE-C12"
+        ],
+        "after_held_claim_refs": [],
+        "after_inference_claim_refs": [
+          "R95-UKE-C13",
+          "R95-UKE-C15",
+          "R95-UKE-C16"
+        ],
+        "after_revalidation_claim_refs": [
+          "R95-UKE-F2025-GP"
+        ],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Validate causal effects, market/current adoption and actual energy/carbon outcomes."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Forces evidence timeline, no causal score or certification display",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-17",
+        "name": "Technology and competitive disruption",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Actual deployed storage/meter/networks, digital/AI enabling roles and adoption, measured outcomes and competing options; distinguish development stage.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[16]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-04",
+          "R83-UKE-05",
+          "R83-UKE-06",
+          "R83-UKE-07",
+          "R83-UKE-09",
+          "R77-UKE-05",
+          "R77-UKE-06",
+          "R77-UKE-07",
+          "R77-UKE-08",
+          "R77-UKE-10",
+          "R77-UKE-13",
+          "R77-UKE-15"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C12"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C04",
+          "R95-UKE-C05",
+          "R95-UKE-C08",
+          "R95-UKE-C12"
+        ],
+        "after_held_claim_refs": [],
+        "after_inference_claim_refs": [
+          "R95-UKE-C15",
+          "R95-UKE-C16"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Verify technology stack, installer/manufacturer/security dependencies and load impacts, no causal claim."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Forces evidence timeline, no causal score or certification display",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-18",
+        "name": "PESTLE, Five Forces, SWOT synthesis",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Independent PESTLE, Five Forces, SWOT only on eligible causal inputs and role-/market-specific tests; no unsupported scores.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[17]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-04",
+          "R83-UKE-06",
+          "R83-UKE-07",
+          "R83-UKE-09",
+          "R77-UKE-15",
+          "R89-UKE-C10",
+          "R89-UKE-C16"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C12"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [],
+        "after_contextual_candidate_refs": [],
+        "after_held_claim_refs": [
+          "R95-UKE-C17"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C15"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_disposition": "Context/exception/recommendation only or unchanged; no accepted gap closure or implied non-applicability",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Independent eligible causal inputs, PESTLE/Five Forces/SWOT and counterevidence not completed."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Forces evidence timeline, no causal score or certification display",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-19",
+        "name": "Structural change and programmes",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Dated structural change, grid connections, planning projects, investment and technology stages, measured delivery separately from targets.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[18]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-05",
+          "R83-UKE-06",
+          "R83-UKE-07",
+          "R83-UKE-09",
+          "R77-UKE-01",
+          "R77-UKE-02",
+          "R77-UKE-04",
+          "R77-UKE-05",
+          "R77-UKE-06",
+          "R77-UKE-08",
+          "R77-UKE-09",
+          "R77-UKE-10",
+          "R77-UKE-11",
+          "R77-UKE-14",
+          "R77-UKE-15",
+          "R89-UKE-2022-CR",
+          "R89-UKE-2022-PP",
+          "R89-UKE-2023-CR",
+          "R89-UKE-2023-PP",
+          "R89-UKE-2024-CR",
+          "R89-UKE-2024-PP",
+          "R89-UKE-2025-CR",
+          "R89-UKE-2025-PP",
+          "R89-UKE-C03",
+          "R89-UKE-C04",
+          "R89-UKE-C05",
+          "R89-UKE-C06",
+          "R89-UKE-C07",
+          "R89-UKE-C09",
+          "R89-UKE-C10",
+          "R89-UKE-C13",
+          "R89-UKE-C16"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C11",
+          "R89-UKE-C12",
+          "R89-UKE-C15"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [
+          "R95-UKE-F2023-GP",
+          "R95-UKE-F2024-GP",
+          "R95-UKE-F2026-GP",
+          "R95-UKE-Q2023-GP",
+          "R95-UKE-Q2024-GP",
+          "R95-UKE-Q2025-GP",
+          "R95-UKE-Q2026-GP",
+          "R95-UKE-F2026-VI"
+        ],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C01",
+          "R95-UKE-C03",
+          "R95-UKE-C05",
+          "R95-UKE-C07",
+          "R95-UKE-C08",
+          "R95-UKE-C09",
+          "R95-UKE-C10",
+          "R95-UKE-C11",
+          "R95-UKE-C12"
+        ],
+        "after_held_claim_refs": [
+          "R95-UKE-C14",
+          "R95-UKE-C19"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C15",
+          "R95-UKE-C16",
+          "R95-UKE-C18"
+        ],
+        "after_revalidation_claim_refs": [
+          "R95-UKE-F2025-GP"
+        ],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Independently reconcile dated programmes, actual payment/installation results and currentness."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Forces evidence timeline, no causal score or certification display",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-20",
+        "name": "Disclosed contracts, partnerships and commercial questions",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Actual supplier, contract/project awards, licence terms, partnerships and commercial state; no capacity as contract/intent or project labels as ownership.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[19]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-04",
+          "R83-UKE-06",
+          "R83-UKE-07",
+          "R83-UKE-09",
+          "R77-UKE-07",
+          "R77-UKE-10",
+          "R77-UKE-12",
+          "R77-UKE-13",
+          "R89-UKE-C09",
+          "R89-UKE-C10"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C15"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C06",
+          "R95-UKE-C11"
+        ],
+        "after_held_claim_refs": [
+          "R95-UKE-C17"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C18"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Actual legal contracts/partnerships and state not evidenced; no fabricated opportunity."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Inside role/process evidence with no invented commercial connections",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-21",
+        "name": "Scenarios and decision triggers",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Scenarios require evidence-backed conditional triggers, independent model, uncertainties/counterevidence, no implied outcomes.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[20]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-03",
+          "R83-UKE-04",
+          "R83-UKE-06",
+          "R83-UKE-07",
+          "R83-UKE-09",
+          "R77-UKE-09",
+          "R77-UKE-15",
+          "R89-UKE-C10",
+          "R89-UKE-C16"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C12"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [],
+        "after_contextual_candidate_refs": [],
+        "after_held_claim_refs": [
+          "R95-UKE-C17"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C15",
+          "R95-UKE-C18"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_disposition": "Context/exception/recommendation only or unchanged; no accepted gap closure or implied non-applicability",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Independent conditional models and sensitivity; no scenario outcomes inferred."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Forces evidence timeline, no causal score or certification display",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-22",
+        "name": "Temporal revision and conflicts",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Temporal source identity, revisions, historical baseline/current, explicit discrepancies, suppression and withdrawals/eligibility; held workbook unchanged.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[21]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R83-UKE-04",
+          "R83-UKE-07",
+          "R83-UKE-09",
+          "R77-UKE-02",
+          "R77-UKE-04",
+          "R77-UKE-05",
+          "R77-UKE-06",
+          "R77-UKE-07",
+          "R77-UKE-08",
+          "R77-UKE-09",
+          "R77-UKE-10",
+          "R77-UKE-11",
+          "R77-UKE-12",
+          "R77-UKE-14",
+          "R77-UKE-15",
+          "R89-UKE-2022-CR",
+          "R89-UKE-2022-PP",
+          "R89-UKE-2023-CR",
+          "R89-UKE-2023-PP",
+          "R89-UKE-2024-CR",
+          "R89-UKE-2024-PP",
+          "R89-UKE-2025-CR",
+          "R89-UKE-2025-PP",
+          "R89-UKE-C01",
+          "R89-UKE-C02",
+          "R89-UKE-C03",
+          "R89-UKE-C04",
+          "R89-UKE-C05",
+          "R89-UKE-C06",
+          "R89-UKE-C07",
+          "R89-UKE-C08",
+          "R89-UKE-C09",
+          "R89-UKE-C10",
+          "R89-UKE-C13",
+          "R89-UKE-C16"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C12",
+          "R89-UKE-C15"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [
+          "R95-UKE-F2023-GP",
+          "R95-UKE-F2024-GP",
+          "R95-UKE-F2026-GP",
+          "R95-UKE-Q2023-GP",
+          "R95-UKE-Q2024-GP",
+          "R95-UKE-Q2025-GP",
+          "R95-UKE-Q2026-GP",
+          "R95-UKE-F2026-VI"
+        ],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C02",
+          "R95-UKE-C03",
+          "R95-UKE-C05",
+          "R95-UKE-C07",
+          "R95-UKE-C09",
+          "R95-UKE-C10",
+          "R95-UKE-C12"
+        ],
+        "after_held_claim_refs": [
+          "R95-UKE-C14",
+          "R95-UKE-C17",
+          "R95-UKE-C19"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C16",
+          "R95-UKE-C18"
+        ],
+        "after_revalidation_claim_refs": [
+          "R95-UKE-F2025-GP"
+        ],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Resolve explicit DESNZ/Ofgem cutoff, revocation basis and annual revisions; lifecycle review."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Landscape with bounded grant/demand series and exact evidence drilldown",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-23",
+        "name": "Industry user journey and provenance",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Existing native Landscape, Inside, Forces, role/enterprise drill-down and evidence with accurate scope/denominator; actual served/access review independent.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[22]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R77-UKE-11",
+          "R89-UKE-2022-CR",
+          "R89-UKE-2022-PP",
+          "R89-UKE-2023-CR",
+          "R89-UKE-2023-PP",
+          "R89-UKE-2024-CR",
+          "R89-UKE-2024-PP",
+          "R89-UKE-2025-CR",
+          "R89-UKE-2025-PP",
+          "R89-UKE-C01",
+          "R89-UKE-C02",
+          "R89-UKE-C04",
+          "R89-UKE-C05",
+          "R89-UKE-C06",
+          "R89-UKE-C07",
+          "R89-UKE-C08",
+          "R89-UKE-C09",
+          "R89-UKE-C10",
+          "R89-UKE-C13",
+          "R89-UKE-C16"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C11",
+          "R89-UKE-C12"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [
+          "R95-UKE-F2023-GP",
+          "R95-UKE-F2024-GP",
+          "R95-UKE-F2026-GP",
+          "R95-UKE-Q2023-GP",
+          "R95-UKE-Q2024-GP",
+          "R95-UKE-Q2025-GP",
+          "R95-UKE-Q2026-GP",
+          "R95-UKE-F2026-VI"
+        ],
+        "after_contextual_candidate_refs": [
+          "R95-UKE-C02"
+        ],
+        "after_held_claim_refs": [
+          "R95-UKE-C17",
+          "R95-UKE-C19"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C13",
+          "R95-UKE-C16",
+          "R95-UKE-C18"
+        ],
+        "after_revalidation_claim_refs": [
+          "R95-UKE-F2025-GP"
+        ],
+        "after_disposition": "Incremental gap-led candidate research linked; all previous evidence and holds remain, no accepted gap closure",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Independent native workflow, access and evidence drill-down; proposed visuals only."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Landscape with bounded grant/demand series and exact evidence drilldown",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      },
+      {
+        "requirement_id": "UKE-24",
+        "name": "Scope and independent release review",
+        "section": null,
+        "schedule_tier": "industry",
+        "requirement_detail": "Approve atomic industry/role population, independent owner assessment on exact evidence, model, projection and access; no certificate.",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-requirements-and-field-gap-matrix.json",
+          "blob": "8077c455b417fb853f8b87042635d89432280876",
+          "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "json_pointer": "$.requirements_crosswalk.UKE[23]"
+        },
+        "applicability": "proposed applicable, no approved exclusions",
+        "before_candidate_claim_refs": [
+          "R89-UKE-C13"
+        ],
+        "before_held_claim_refs": [
+          "R89-UKE-C14"
+        ],
+        "before_inference_claim_refs": [
+          "R89-UKE-C11",
+          "R89-UKE-C15"
+        ],
+        "before_revalidation_claim_refs": [],
+        "after_candidate_claim_refs": [],
+        "after_contextual_candidate_refs": [],
+        "after_held_claim_refs": [
+          "R95-UKE-C17"
+        ],
+        "after_inference_claim_refs": [
+          "R95-UKE-C18"
+        ],
+        "after_revalidation_claim_refs": [],
+        "after_disposition": "Context/exception/recommendation only or unchanged; no accepted gap closure or implied non-applicability",
+        "remaining_action": {
+          "prior": "Carry full prior worklist/holds through exact R89 row; no earlier requirement erased, resolved or downgraded.",
+          "current": [
+            "Independent scope/material population admission binding modelling serving and certification review still OPEN."
+          ],
+          "independent": "Open: original/novelty/rights/admission; authenticated scope, legal identity and canonical binding; model and served QA; independent review only."
+        },
+        "target_native_view": "Forces evidence timeline, no causal score or certification display",
+        "independent_stages": {
+          "original_and_novelty_review": "OPEN",
+          "source_admission": "OPEN; purpose/audience/rights and lifecycle not established",
+          "canonical_binding": "OPEN existing identity and scope approval",
+          "model_acceptance": "OPEN",
+          "served_coverage": "unchanged/unverified",
+          "certification_review": "OPEN; researcher cannot issue"
+        }
+      }
+    ]
+  },
+  "field_gap_matrix": {
+    "UKE": [
+      {
+        "field_domain": "Identity, perimeter and population",
+        "requirement_ids": [
+          "UKE-01",
+          "UKE-02",
+          "UKE-07",
+          "UKE-08",
+          "UKE-09"
+        ],
+        "before": "Prior R89 exact rows; all prior held and candidate positions carry. No independently verified BUS-specific evidence in cumulative lexical/source screening.",
+        "after_research_candidate_refs": [
+          "R95-UKE-C01",
+          "R95-UKE-C06",
+          "R95-UKE-C11",
+          "R95-UKE-C13",
+          "R95-UKE-C17"
+        ],
+        "status": "partial candidate / no accepted change; applicability remains proposed",
+        "native_view_and_graphic": "Landscape role boundary; cross-sector oversight overlay and exact institutional evidence, no enterprise shells.",
+        "remaining": "Independent admission/role binding/model/served/review and specific open actions in referenced requirement rows."
+      },
+      {
+        "field_domain": "Multi-period economics and reconciliations",
+        "requirement_ids": [
+          "UKE-03",
+          "UKE-04",
+          "UKE-05",
+          "UKE-06",
+          "UKE-22"
+        ],
+        "before": "Prior R89 exact rows; all prior held and candidate positions carry. No independently verified BUS-specific evidence in cumulative lexical/source screening.",
+        "after_research_candidate_refs": [
+          "R95-UKE-F2023-GP",
+          "R95-UKE-F2024-GP",
+          "R95-UKE-F2025-GP",
+          "R95-UKE-F2026-GP",
+          "R95-UKE-Q2023-GP",
+          "R95-UKE-Q2024-GP",
+          "R95-UKE-Q2025-GP",
+          "R95-UKE-Q2026-GP",
+          "R95-UKE-F2026-VI",
+          "R95-UKE-C03",
+          "R95-UKE-C05",
+          "R95-UKE-C09",
+          "R95-UKE-C10",
+          "R95-UKE-C14",
+          "R95-UKE-C19"
+        ],
+        "status": "partial candidate / no accepted change; applicability remains proposed",
+        "native_view_and_graphic": "Landscape separate fiscal/quarter monetary panels; context price quantiles with denominators, not GVA.",
+        "remaining": "Independent admission/role binding/model/served/review and specific open actions in referenced requirement rows."
+      },
+      {
+        "field_domain": "Functions, customers and service flows",
+        "requirement_ids": [
+          "UKE-11",
+          "UKE-12",
+          "UKE-13"
+        ],
+        "before": "Prior R89 exact rows; all prior held and candidate positions carry. No independently verified BUS-specific evidence in cumulative lexical/source screening.",
+        "after_research_candidate_refs": [
+          "R95-UKE-C01",
+          "R95-UKE-C02",
+          "R95-UKE-C04",
+          "R95-UKE-C11"
+        ],
+        "status": "partial candidate / no accepted change; applicability remains proposed",
+        "native_view_and_graphic": "Inside directional role/process diagram incl eligibility, MCS and payment; no cohort conversion.",
+        "remaining": "Independent admission/role binding/model/served/review and specific open actions in referenced requirement rows."
+      },
+      {
+        "field_domain": "Leadership and accountability",
+        "requirement_ids": [
+          "UKE-08",
+          "UKE-09",
+          "UKE-12",
+          "UKE-15"
+        ],
+        "before": "Prior R89 exact rows; all prior held and candidate positions carry. No independently verified BUS-specific evidence in cumulative lexical/source screening.",
+        "after_research_candidate_refs": [
+          "R95-UKE-C01",
+          "R95-UKE-C07",
+          "R95-UKE-C11",
+          "R95-UKE-C17"
+        ],
+        "status": "partial candidate / no accepted change; applicability remains proposed",
+        "native_view_and_graphic": "Inside institutional responsibility role labels; individual accountable officers/actual legal organisation scope missing.",
+        "remaining": "Independent admission/role binding/model/served/review and specific open actions in referenced requirement rows."
+      },
+      {
+        "field_domain": "Technology and dependencies",
+        "requirement_ids": [
+          "UKE-12",
+          "UKE-14",
+          "UKE-17"
+        ],
+        "before": "Prior R89 exact rows; all prior held and candidate positions carry. No independently verified BUS-specific evidence in cumulative lexical/source screening.",
+        "after_research_candidate_refs": [
+          "R95-UKE-C04",
+          "R95-UKE-C05",
+          "R95-UKE-C08",
+          "R95-UKE-C11",
+          "R95-UKE-C17"
+        ],
+        "status": "partial candidate / no accepted change; applicability remains proposed",
+        "native_view_and_graphic": "Inside technology mix bar and digital service contextual measure; no stack/vendor claims.",
+        "remaining": "Independent admission/role binding/model/served/review and specific open actions in referenced requirement rows."
+      },
+      {
+        "field_domain": "Supplier/customer/contract role and state",
+        "requirement_ids": [
+          "UKE-07",
+          "UKE-10",
+          "UKE-13",
+          "UKE-14",
+          "UKE-20"
+        ],
+        "before": "Prior R89 exact rows; all prior held and candidate positions carry. No independently verified BUS-specific evidence in cumulative lexical/source screening.",
+        "after_research_candidate_refs": [
+          "R95-UKE-C06",
+          "R95-UKE-C11",
+          "R95-UKE-C15",
+          "R95-UKE-C17"
+        ],
+        "status": "partial candidate / no accepted change; applicability remains proposed",
+        "native_view_and_graphic": "Landscape top-k application concentration only; named legal suppliers/customers/contracts unresolved, no network graph.",
+        "remaining": "Independent admission/role binding/model/served/review and specific open actions in referenced requirement rows."
+      },
+      {
+        "field_domain": "Dated strategy, forces, mechanisms and measured outcomes",
+        "requirement_ids": [
+          "UKE-15",
+          "UKE-16",
+          "UKE-18",
+          "UKE-19",
+          "UKE-21",
+          "UKE-22",
+          "UKE-23",
+          "UKE-24"
+        ],
+        "before": "Prior R89 exact rows; all prior held and candidate positions carry. No independently verified BUS-specific evidence in cumulative lexical/source screening.",
+        "after_research_candidate_refs": [
+          "R95-UKE-C07",
+          "R95-UKE-C08",
+          "R95-UKE-C09",
+          "R95-UKE-C10",
+          "R95-UKE-C12",
+          "R95-UKE-C14",
+          "R95-UKE-C15",
+          "R95-UKE-C16",
+          "R95-UKE-C18"
+        ],
+        "status": "partial candidate / no accepted change; applicability remains proposed",
+        "native_view_and_graphic": "Forces dated policy and observed stage activity; separate inference, ambiguity flag, no causal score or certificate.",
+        "remaining": "Independent admission/role binding/model/served/review and specific open actions in referenced requirement rows."
+      }
+    ]
+  },
+  "calibration_note": "24 industry requirements retained from exact latest R89 worklist; no seed conversion, new ID or final denominator; #829 proposed only. Industry schedule separate from enterprise factual 31/analytical 20 families.",
+  "candidate_counts": {
+    "factual_groups": 9,
+    "measure_positions": 9,
+    "context_items": 19,
+    "industry_profiles_strengthened_partial_candidate": 1,
+    "enterprise_profiles_strengthened": 0
+  },
+  "held_and_missing": [
+    "R95-UKE-C14",
+    "R95-UKE-C17",
+    "R95-UKE-C18",
+    "R95-UKE-C19"
+  ],
+  "worked_up_findings_not_live_integration": true
+}

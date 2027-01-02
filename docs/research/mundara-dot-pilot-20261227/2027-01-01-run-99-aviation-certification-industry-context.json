@@ -1,0 +1,549 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R99-UKA-adjudication-role-gap",
+  "group_links": [
+    {
+      "group_id": "R99-UKA-G-FY23-CDRL",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-13",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R99-UKA-G-FY23-CEDR",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-13",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R99-UKA-G-FY23-PACT",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-13",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R99-UKA-G-FY25-CEDR-SERVICE",
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-22",
+        "UKA-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R99-UKA-C-DATE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-06",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-Y2023",
+          "location": "Complaints statistics for 2023; FY23 PDF and historical data update note"
+        },
+        {
+          "source_id": "R99-UKA-S-Y2024",
+          "location": "Complaints statistics for 2024; FY24 PDF and historical data update note"
+        }
+      ],
+      "text": "Reported metadata only: official CAA landing pages expressly label FY23 Q2 2022–Q1 2023 and FY24 Q2 2023–Q1 2024. The pages report a revised historical data release on 14 May 2026 covering Q1 2023 to Q4 2025; not a confirmed publication date for each annual PDF. Both current landing revisions differ in digest from retained locators; no same-period factual append from these mutable pages. FY25 is labelled Q2 2024–Q1 2025 on exact retained R27-SRC-faebd13579fdb48ee0f6 source (R93 retained exact pair shard 01 record 325), current digest identical; not reindexed."
+    },
+    {
+      "id": "R99-UKA-C-FY23-COUNTS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R99-UKA-G-FY23-CDRL",
+        "R99-UKA-G-FY23-CEDR",
+        "R99-UKA-G-FY23-PACT"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-13",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-FY23",
+          "location": "p.1 Total CDRL/CEDR rows and p.2 Total PACT row; all distinct subtotal columns"
+        }
+      ],
+      "text": "FY23 (2022-04-01/2023-03-31). For CDRL, CEDR and PACT respectively, reported primary issue counts for Reg 261 = 29,636/5,784/3,172; other = 3,118/382/340; Reg 1107 = 65/69/22; awaiting classification = 2,328/695/0. Sums agree with total opened groups. Separately opened and rejected = 6,880/1,768/85, rejected or discontinued closures = 6,491/1,885/568, and adjudicated = 12,872/4,965/2,460. In ADR-only rows, settled by airline = 2,897/2,963; upheld by adjudicator = 2,472/816; no remedy = 7,503/1,186. PACT consumer-favour/airline-favour views = 1,710/750 and no settlement by airline recorded, but these are not binding outcomes. Counts of case stages, not distinct passengers, not all travel complaints, not fully closed cohorts. Separate period/stock context below."
+    },
+    {
+      "id": "R99-UKA-C-FY23-AWARDS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R99-UKA-G-FY23-CDRL",
+        "R99-UKA-G-FY23-CEDR"
+      ],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-13",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-FY23",
+          "location": "p.1 Total CDRL/CEDR rows; Total awarded and average award columns"
+        }
+      ],
+      "text": "FY23 reported total consumer award amounts CDRL GBP 3,631,397 (GBP 3.631397 million), average GBP 676; CEDR GBP 3,123,530 (GBP 3.123530 million), average GBP 827. Award basis is positive outcomes (settlement or successful adjudication), not verified actual payments, provider revenue, financial loss, or GVA. PACT monetary measure is not reported and not zero. Award figures contextual only because compensation award is not an accepted canonical economic predicate for the industry in current research guidance; no model inference."
+    },
+    {
+      "id": "R99-UKA-C-FY23-STOCK-HOLD",
+      "kind": "exception",
+      "group_ids": [
+        "R99-UKA-G-FY23-CDRL",
+        "R99-UKA-G-FY23-CEDR",
+        "R99-UKA-G-FY23-PACT"
+      ],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-12",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-FY23",
+          "location": "pp.1–2 Total CDRL/CEDR/PACT rows; open cases at START/END, opened, rejected and closed columns"
+        }
+      ],
+      "text": "FY23 reported start/end stocks CDRL 25,747/27,944, CEDR 1,003/2,850, PACT 669/1,717. Using the diagnostic residual end stock minus (start stock + opened + separately rejected − closed), CDRL −20,467, CEDR −1, PACT +457. These are calculated flags, not balancing transactions. Prior R27-UKA-06 already reports FY24–26 residual issues. Hold incident-to-backlog interpretation, churn and productivity from current and prior series; need exact reporting population, revisions and unexplained adjustments. No residual invented as correction."
+    },
+    {
+      "id": "R99-UKA-C-FY24-25-REVALIDATION",
+      "kind": "context",
+      "group_ids": [
+        "R99-UKA-G-FY23-CDRL",
+        "R99-UKA-G-FY23-CEDR",
+        "R99-UKA-G-FY23-PACT"
+      ],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-FY24",
+          "location": "p.1 Total CDRL and CEDR; p.2 Total PACT"
+        },
+        {
+          "source_id": "R99-UKA-S-FY25",
+          "location": "p.1 Total CDRL and CEDR; p.2 Total PACT"
+        }
+      ],
+      "text": "Source-level corroboration only, not new factual rows: FY24 and FY25 independently acquired PDF totals for openings match R27-UKA-01, exact handover 2026-12-29-run-27-aviation-certification-handover.md blob 3e39d6a70c6a197146edaa027c7b39593ac7866a at current parent. Retain those exact existing candidate axes and R27-UKA-02–07 stage, redress, stock-flow and temporal cautions; no reassertion or duplication. FY23 adds earlier comparable period only; FY24/25 PDF revisions serve as second primary format corroboration; independent review must decide actual novelty and reconcile every measure before use. FY26/Q2/Q3 2026 originals already retained from R10, see source manifest pointer ledger; not fetched again. Latest applicable interim remains linked retained candidate only, not independent current eligible evidence."
+    },
+    {
+      "id": "R99-UKA-C-REVIEW-ID",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-07",
+        "UKA-09",
+        "UKA-15",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-reviewland",
+          "location": "Version metadata; Purpose of the review; CAA initial comments"
+        },
+        {
+          "source_id": "R99-UKA-S-review",
+          "location": "cover; printed pp.11,15–17 methodology Tables 1–3"
+        }
+      ],
+      "text": "CAA commissioned Dr Gavin McBurnie to review both aviation ADR schemes; CAP3211 version 1 dated 10 February 2026. The review examined sampled case stages and 22 interviews across the two providers, not a complete audit, financial comparison or independent CIOS review. Specific case sample AADR 20 initial assessments, 50 determinations, 49 service complaints; CEDR 20 objections upheld, 70 determinations, 25 pre-decision settlements, 15 service complaints per Tables 1–2. Different sampling and nomenclature, not provider complaint population or KPI denominator."
+    },
+    {
+      "id": "R99-UKA-C-CONTRACTS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-05",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-review",
+          "location": "printed pp.19–22 sections 3.1–3.3; Scheme Rules/scope"
+        }
+      ],
+      "text": "Reported historic contractual structure from independent reviewer (Feb 2026): AviationADR is a scheme run by Consumer Dispute Resolution Ltd (non-profit; founded 2014, multi-sector); contracts with 20 airlines and 2 airports at review. CEDR founded 1990, wider mediation/training/consultancy/ADR activity; 4 airline and 6 airport contracts at review. Service fees agreed between scheme and aviation body; membership contractual and can end with notice; no fee value, named counterparty, current membership, renewal or contractual intentions obtained. AADR scheme value ceiling GBP25,000; CEDR GBP10,000, historic scheme terms. AADR no consumer charge; CEDR scheme rules allowed GBP25 if wholly unsuccessful except reduced-mobility passengers, reviewer informed not charged in recent years. Verify current scheme rules and post-DMCCA status independently. Distinguish consumer as service recipient from paying aviation body. Not official SIC or provider financial perimeter."
+    },
+    {
+      "id": "R99-UKA-C-FLOW",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-05",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-15",
+        "UKA-17",
+        "UKA-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-review",
+          "location": "printed pp.8–9 executive summary; pp.26–33 sections 4.2.1–4.2.3"
+        },
+        {
+          "source_id": "R99-UKA-S-process",
+          "location": "Important information for airlines and airports; escalation procedure"
+        },
+        {
+          "source_id": "R99-UKA-S-consumer",
+          "location": "Complaint escalation routes; Claims agencies"
+        }
+      ],
+      "text": "Distinct service flow: airline/airport first resolves complaint; expired/internal deadlock or 8-week nonresponse route to appointed ADR; provider performs scope assessment, aviation body can settle/defend, consumer can comment, adjudicator evaluates completed file, consumer acceptance makes decision binding under reviewed contractual route. CAA PACT fallback is advisory/non-binding; consumers may seek legal action. Current CAA guidance expects airline notice of competent ADR name/site and participation choice when internal process is exhausted. Claims agencies are optional consumer-side fee-charging intermediaries, not ADR provider or inferred supplier. No named commercial agency relationship or fee amount. Prior R27-UKA-08 retained baseline; added operational responsibility/participant distinctions and guidance, no duplicated statute assertion."
+    },
+    {
+      "id": "R99-UKA-C-REVIEW-VOLUME-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-12",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-review",
+          "location": "printed pp.19–23 §3.1–3.3 Tables 4–7 & notes 7–12"
+        },
+        {
+          "source_id": "R99-UKA-S-FY25",
+          "location": "pp.1–2 annual scheme totals"
+        }
+      ],
+      "text": "Do not harmonise unlike FY25 denominators. CAP3211 §3.1 says 36,094 AADR and 11,423 CEDR cases handled, whereas Table 4/6 closure-type totals are 35,390/9,603 (include out-of-scope; cross-period caveat). Separate FY25 CAA statistical PDF opened totals 34,011/9,227 and closures 45,646/11,905. Reviewer Table 4 reports 22,810 decisions vs 1,263 pre-decision settlements (4,720 discontinued; 6,597 out of scope), CEDR 2,687 decisions vs 6,331 settlements (421 discontinued, 159 out of scope). CEDR displayed parts add to 9,598, 5 short of reported 9,603; hold reconciliation. Reviewer tables 5/7 decision-only partial-inclusive consumer upheld rates 29%/47%; CAA statistical headline uses settlement plus favourable adjudication, not same basis. No contradiction resolution, supplier performance ranking, causal inference, rate trend or new same-period factual append."
+    },
+    {
+      "id": "R99-UKA-C-TIMELINESS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-review",
+          "location": "printed p.49 Table 9; pp.42–48 figures 5–14 and section 6"
+        }
+      ],
+      "text": "Review Table 9 reported average elapsed days AADR 44 from receipt and 39 from complete case file (CCF); CEDR 118 from receipt and 16 from CCF, FY2024/25 comparator context. Reviewer notes the difference in process stage timing, not a matched pair or controlled productivity comparison. Table 10 labels <30/<60/<90/>90 with non-monotonic proportions (AADR 31/64/5/1%, CEDR 22/21/15/41%); no cumulative closure-rate graphic or interpretation until exact bin meanings and rounding confirmed. 90-day target historically applies to CCF-to-decision under 2015 regime, not whole journey; April 2026 policy review status means current legal deadline not assumed. No new target declared achieved."
+    },
+    {
+      "id": "R99-UKA-C-SERVICE-COMPLAINTS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R99-UKA-G-FY25-CEDR-SERVICE"
+      ],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-review",
+          "location": "printed pp.60–64 Tables 11–12; service complaints processes"
+        }
+      ],
+      "text": "Separate own-service complaints, not passenger cases against an aviation body. Reviewer Table 11 AADR 240 service tickets termed service complaints, 134 out-of-scope, 101 in-scope, 3 escalations to independent assessor, with 5 unexplained difference between total and in/out categorisation. Many ticket topics are general queries; revised ticketing system being introduced at review, no implementation proof. CEDR Table 12 reports 24 own-service complaints, 14 rejected, 10 accepted, 1 escalated. Different schema and population; no comparative failure rates. AADR data remain context due ticket ambiguity. CEDR group counts 24 only."
+    },
+    {
+      "id": "R99-UKA-C-WORKFORCE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-07",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-17",
+        "UKA-19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-review",
+          "location": "printed pp.51–55 §§7.1–7.2 skills and training; pp.56–59 quality assurance"
+        }
+      ],
+      "text": "Independent reviewer describes AADR employed adjudicators (competency test rather than mandatory law degree), 12-week academy, phased case exposure, ten accepted cases then eleventh senior-reviewed, refresher programme across 52 areas and competency review. CEDR recruits legal-background adjudicators on contract for service, distinct caseload/quality approach and five-case annual sample per reviewer. Lead Review Adjudicator, Quality Assurance, Subject Area Expert / Principal Adjudicator roles evidenced; no named role holder, headcount, remuneration, current staffing, procurement supplier or quality score. Different employment relationship must not be counted as equivalent payroll or FTE."
+    },
+    {
+      "id": "R99-UKA-C-TECHNOLOGY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-17",
+        "UKA-19",
+        "UKA-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-review",
+          "location": "printed pp.8–9 executive summary; pp.37–41 accessibility/customer views; pp.54–55 Basecamp; p.61 revised ticketing"
+        }
+      ],
+      "text": "Reviewer reports predominantly online adjudication with reasonable adjustment route; AADR revised consumer portal and proposed revised service-ticket system, CEDR in-house Basecamp knowledge portal for guidance/casework; both schemes invest in online process. Actual production status beyond review, platform software vendor, interfaces, data control, hosting, resilience, cost, contract and measured benefits absent. Do not infer Basecamp branded commercial vendor from name."
+    },
+    {
+      "id": "R99-UKA-C-SERVICE-QA",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-19",
+        "UKA-20",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-review",
+          "location": "printed pp.61–64 §9.1/9.2 service complaints, error remediation; pp.66–67 independent assessors"
+        }
+      ],
+      "text": "Reviewer records AADR operational two-stage handling (formal policy three); initial Chief Adjudicator scope review, service vs decision path, independent assessor escalation. Where a favourable consumer decision is overturned because of AADR error, AADR pays/reimburses affected compensation itself; reverse error expects aviation body to fund; CEDR pays correction from its own funds regardless of direction. These are described controls and financial responsibility mechanisms, not verified realised payments, current contract clauses or supplier opportunity. Reviewer proposes reconsideration, not adopted policy."
+    },
+    {
+      "id": "R99-UKA-C-SATISFACTION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-09",
+        "UKA-12",
+        "UKA-13",
+        "UKA-16",
+        "UKA-18",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-review",
+          "location": "printed pp.40–41 §5 customer satisfaction; CEDR survey"
+        }
+      ],
+      "text": "Reviewer reports CEDR Jul–Sep 2025 survey only 55 responses, 60% satisfaction among favourable outcome respondents, 15% among unfavourable; overall 22% satisfied, 71% dissatisfied. AADR prompted external public reviews rather than direct consumer survey at review; non-comparable self-selection. Small survey and outcomes bias mean no score, industry customer satisfaction rate, comparative ranking or causal assertion. No raw review text or protected participant records accessed."
+    },
+    {
+      "id": "R99-UKA-C-RECOMMENDATIONS",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-review",
+          "location": "printed pp.9–10 recommendations 1–10; p.50 timing discussion"
+        },
+        {
+          "source_id": "R99-UKA-S-reviewland",
+          "location": "Recommendations; CAA initial comments; note on 6 April 2026 DMCCA"
+        }
+      ],
+      "text": "Reviewer recommends evidence collection improvements, simultaneous issue of decisions to consumer and aviation body, revised 90 calendar day overall target with stage durations, payment target 28 days, revised goodwill/error compensation, direct independent assessor escalation and public reports. CAA initial commentary welcomes some AADR system/process actions and is considering other recommendations; not proof that any particular proposal adopted. Policy review after 6 April 2026 continues as described by the page. Treat as dated potential mechanism/trigger; independently confirm actual legal and process status and measured outcomes."
+    },
+    {
+      "id": "R99-UKA-C-AGGREGATION",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-13",
+        "UKA-14",
+        "UKA-20",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-review",
+          "location": "printed pp.19–23 provider contract and role descriptions"
+        },
+        {
+          "source_id": "R99-UKA-S-consumer",
+          "location": "Claims agencies and escalation routes"
+        }
+      ],
+      "text": "P6.1 role-overlay only: regulator CAA, non-binding PACT, two independent ADR providers (multi-sector enterprises separated from aviation scheme operations), direct airline/airport resolution, passenger and optional claims intermediary/court route. Compensation awarded is transfer/redress, not aviation domestic value added or provider turnover; service fees not disclosed. Contract population as at review is not approved census or SIC code and may change. No GVA add, no ONS workbook request, no new entity or customer shell; resolve actual legal identities and overlaps with official classification and Source-owner path."
+    },
+    {
+      "id": "R99-UKA-C-PRESENT",
+      "kind": "presentation",
+      "group_ids": [
+        "R99-UKA-G-FY23-CDRL",
+        "R99-UKA-G-FY23-CEDR",
+        "R99-UKA-G-FY23-PACT"
+      ],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-FY23",
+          "location": "pp.1–2 scheme subtotal rows"
+        },
+        {
+          "source_id": "R99-UKA-S-review",
+          "location": "printed pp.19–23 and 61–64 roles and remediation"
+        },
+        {
+          "source_id": "R99-UKA-S-reviewland",
+          "location": "Current policy review and initial comments"
+        }
+      ],
+      "text": "Native candidate after independent approval only: Landscape layered redress mechanism, clearly label provider service contractor vs regulator and non-binding fallback; Inside separate annual counts per scheme with opening/closure panels and caveat differing cohorts, attach R27 retained FY24–26/Q3 figures as prior evidence; do not stack or infer backlog from residual. Evidence view shows exact revision/scope/period and independent controls. Forces dated regulatory change and reviewer recommendations, distinguish proposal from actual; no score or buyer intent. No graph based on Table 10 or reconciled stock until resolved."
+    },
+    {
+      "id": "R99-UKA-C-REMAINING",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "Outstanding independent action: obtain exact permitted current CIOS source rights/lifecycle review and canonical role binding; current provider contract/member list and accountable legal entities, actual fee income/costs/headcount, current 2026 policy adoption and compensation controls, service/operating outcomes on comparable cohorts, reconcile FY23 stock residuals and CAP3211 denominator conflicts, latest annual/interim prior source purposes. Carry all R93 AAIB/MOR, cross-sector scope and ONS workbook holds unchanged and R27 CAA-use-only source and no-repeat queries; prior accessibility landing held untouched. No assertion of current rendered or accepted evidence, maturity or certification."
+    }
+  ]
+}

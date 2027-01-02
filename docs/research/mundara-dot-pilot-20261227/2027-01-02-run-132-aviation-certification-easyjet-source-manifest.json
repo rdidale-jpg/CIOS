@@ -1,0 +1,2062 @@
+{
+  "schema": "R132-contextual-source-provenance",
+  "mission_id": "R132-EZJ-gap",
+  "subject": "easyJet plc",
+  "retrieval_date": "2027-01-02",
+  "sources": [
+    {
+      "source_id": "R132-EZJ-S01",
+      "url": "https://www.gleif.org/en/meta/lei-data-terms-of-use",
+      "sha256": "db3d129a120c75057c29142c6b8e7e044c9d8752d402be98d1dd2c1ff26b9d2b",
+      "original_bytes": 198694,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://www.gleif.org/en/meta/lei-data-terms-of-use",
+      "mime_type": "text/html; charset=UTF-8",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:08:58+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "LEI Data Terms of Use",
+      "publisher": "Global Legal Entity Identifier Foundation (GLEIF)",
+      "document_date": null,
+      "scope": "Legal terms for LEI data",
+      "precise_locator": "II Access Service, IV Conditions, V Disclaimers",
+      "rights_and_lifecycle": "GLEIF LEI Data Terms II CC0 1.0 for LEI/LE-RD; IV conditions/no endorsement/no access bypass, V as-is/third-party data. No third-party mapping values used. Independent CIOS Source/category/operation pending; rolling golden-copy URL no guaranteed future hash.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "db3d129a120c75057c29142c6b8e7e044c9d8752d402be98d1dd2c1ff26b9d2b",
+          "matches_exact_original": true,
+          "date_http": "Sat, 02 Jan 2027 16:09:04 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "identical successful repeat",
+      "limitations": "Policy, not entity metric"
+    },
+    {
+      "source_id": "R132-EZJ-S02",
+      "url": "https://api.gleif.org/api/v1/lei-records/2138001S47XKWIB7TH90",
+      "sha256": "a127eca198c3e74f8cf64adfb7181512ec3acb4364d4d5fb07992548b334f416",
+      "original_bytes": 3073,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://api.gleif.org/api/v1/lei-records/2138001S47XKWIB7TH90",
+      "mime_type": "application/vnd.api+json",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:08:41+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "EASYJET PLC golden-copy LEI",
+      "publisher": "Global Legal Entity Identifier Foundation (GLEIF)",
+      "document_date": "2027-01-02T08:00:00Z",
+      "scope": "Listed legal company 03959649 not Group",
+      "precise_locator": "JSON $.meta.goldenCopy.publishDate; $.data.id; $.data.attributes.entity.{legalName.name,registeredAs,registeredAt.id,status,jurisdiction,legalForm.id}; $.data.attributes.registration.{status,validatedAs,corroborationLevel,lastUpdateDate,nextRenewalDate}",
+      "rights_and_lifecycle": "GLEIF LEI Data Terms II CC0 1.0 for LEI/LE-RD; IV conditions/no endorsement/no access bypass, V as-is/third-party data. No third-party mapping values used. Independent CIOS Source/category/operation pending; rolling golden-copy URL no guaranteed future hash.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "a127eca198c3e74f8cf64adfb7181512ec3acb4364d4d5fb07992548b334f416",
+          "matches_exact_original": true,
+          "date_http": "Sat, 02 Jan 2027 16:08:46 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "identical successful repeat",
+      "limitations": "Exact direct JSON, last record update not snapshot date"
+    },
+    {
+      "source_id": "R132-EZJ-S03",
+      "url": "https://api.gleif.org/api/v1/lei-records/213800QMTDYZ56UF6Y43",
+      "sha256": "01118b846d8a80952e10044ea90d4a0e8270964556cd0d09e1343ec3e06ff6bc",
+      "original_bytes": 2495,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://api.gleif.org/api/v1/lei-records/213800QMTDYZ56UF6Y43",
+      "mime_type": "application/vnd.api+json",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:08:41+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "EASYJET AIRLINE COMPANY LIMITED golden-copy LEI",
+      "publisher": "Global Legal Entity Identifier Foundation (GLEIF)",
+      "document_date": "2027-01-02T08:00:00Z",
+      "scope": "Separate legal company 03034606",
+      "precise_locator": "JSON $.meta.goldenCopy.publishDate; $.data.id; $.data.attributes.entity.{legalName.name,registeredAs,registeredAt.id,status,jurisdiction,legalForm.id}; $.data.attributes.registration.{status,validatedAs,corroborationLevel,lastUpdateDate,nextRenewalDate}",
+      "rights_and_lifecycle": "GLEIF LEI Data Terms II CC0 1.0 for LEI/LE-RD; IV conditions/no endorsement/no access bypass, V as-is/third-party data. No third-party mapping values used. Independent CIOS Source/category/operation pending; rolling golden-copy URL no guaranteed future hash.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "01118b846d8a80952e10044ea90d4a0e8270964556cd0d09e1343ec3e06ff6bc",
+          "matches_exact_original": true,
+          "date_http": "Sat, 02 Jan 2027 16:08:46 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "identical successful repeat",
+      "limitations": "Distinct legal ID not proof of Group or AOC ownership"
+    },
+    {
+      "source_id": "R132-EZJ-S04",
+      "url": "https://api.gleif.org/api/v1/lei-records/2138001S47XKWIB7TH90/direct-parent-reporting-exception",
+      "sha256": "bd930ec2aa0a2ec98aff0269fcb60038c7b23f102287557807319e9edf36d2d4",
+      "original_bytes": 531,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://api.gleif.org/api/v1/lei-records/2138001S47XKWIB7TH90/direct-parent-reporting-exception",
+      "mime_type": "application/vnd.api+json",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:09:29+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "GLEIF plc direct-parent reporting exception",
+      "publisher": "Global Legal Entity Identifier Foundation (GLEIF)",
+      "document_date": "2027-01-02T08:00:00Z",
+      "scope": "2138001S47XKWIB7TH90",
+      "precise_locator": "$.data.attributes.{lei,category,reason,validFrom,validTo}; $.meta.goldenCopy.publishDate",
+      "rights_and_lifecycle": "GLEIF LEI Data Terms II CC0 1.0 for LEI/LE-RD; IV conditions/no endorsement/no access bypass, V as-is/third-party data. No third-party mapping values used. Independent CIOS Source/category/operation pending; rolling golden-copy URL no guaranteed future hash.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 503,
+          "body_sha256": "4dc259c6b598cc194255ee5bd4566fa85fcce887296d64b64a7e549522cbc108",
+          "matches_exact_original": false,
+          "date_http": "Sat, 02 Jan 2027 16:09:34 GMT"
+        },
+        {
+          "http_status": 200,
+          "body_sha256": "bd930ec2aa0a2ec98aff0269fcb60038c7b23f102287557807319e9edf36d2d4",
+          "matches_exact_original": true,
+          "date_http": "Sat, 02 Jan 2027 16:13:03 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "identical successful repeat",
+      "limitations": "Exception is not legal ownership/actual accounting relationship"
+    },
+    {
+      "source_id": "R132-EZJ-S05",
+      "url": "https://api.gleif.org/api/v1/lei-records/2138001S47XKWIB7TH90/ultimate-parent-reporting-exception",
+      "sha256": "bc7ad31f924b03d7754ad99a98ae0bfa1d9e02a948e1cb6de7cb27e4f2e8fc17",
+      "original_bytes": 535,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://api.gleif.org/api/v1/lei-records/2138001S47XKWIB7TH90/ultimate-parent-reporting-exception",
+      "mime_type": "application/vnd.api+json",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:09:29+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "GLEIF plc ultimate-parent reporting exception",
+      "publisher": "Global Legal Entity Identifier Foundation (GLEIF)",
+      "document_date": "2027-01-02T08:00:00Z",
+      "scope": "2138001S47XKWIB7TH90",
+      "precise_locator": "$.data.attributes.{lei,category,reason,validFrom,validTo}; $.meta.goldenCopy.publishDate",
+      "rights_and_lifecycle": "GLEIF LEI Data Terms II CC0 1.0 for LEI/LE-RD; IV conditions/no endorsement/no access bypass, V as-is/third-party data. No third-party mapping values used. Independent CIOS Source/category/operation pending; rolling golden-copy URL no guaranteed future hash.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 503,
+          "body_sha256": "4dc259c6b598cc194255ee5bd4566fa85fcce887296d64b64a7e549522cbc108",
+          "matches_exact_original": false,
+          "date_http": "Sat, 02 Jan 2027 16:09:34 GMT"
+        },
+        {
+          "http_status": 200,
+          "body_sha256": "bc7ad31f924b03d7754ad99a98ae0bfa1d9e02a948e1cb6de7cb27e4f2e8fc17",
+          "matches_exact_original": true,
+          "date_http": "Sat, 02 Jan 2027 16:13:08 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "identical successful repeat",
+      "limitations": "Exception is not legal ownership/actual accounting relationship"
+    },
+    {
+      "source_id": "R132-EZJ-S06",
+      "url": "https://api.gleif.org/api/v1/lei-records/213800QMTDYZ56UF6Y43/direct-parent-reporting-exception",
+      "sha256": "e0e6f5f99abe434736617add0b4c23728a2521675b38c44db79b77f4a35c8bf4",
+      "original_bytes": 533,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://api.gleif.org/api/v1/lei-records/213800QMTDYZ56UF6Y43/direct-parent-reporting-exception",
+      "mime_type": "application/vnd.api+json",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:09:45+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "GLEIF airline direct-parent reporting exception",
+      "publisher": "Global Legal Entity Identifier Foundation (GLEIF)",
+      "document_date": "2027-01-02T08:00:00Z",
+      "scope": "213800QMTDYZ56UF6Y43",
+      "precise_locator": "$.data.attributes.{lei,category,reason,validFrom,validTo}; $.meta.goldenCopy.publishDate",
+      "rights_and_lifecycle": "GLEIF LEI Data Terms II CC0 1.0 for LEI/LE-RD; IV conditions/no endorsement/no access bypass, V as-is/third-party data. No third-party mapping values used. Independent CIOS Source/category/operation pending; rolling golden-copy URL no guaranteed future hash.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "e0e6f5f99abe434736617add0b4c23728a2521675b38c44db79b77f4a35c8bf4",
+          "matches_exact_original": true,
+          "date_http": "Sat, 02 Jan 2027 16:09:53 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "identical successful repeat",
+      "limitations": "Exception is not legal ownership/actual accounting relationship"
+    },
+    {
+      "source_id": "R132-EZJ-S07",
+      "url": "https://api.gleif.org/api/v1/lei-records/213800QMTDYZ56UF6Y43/ultimate-parent-reporting-exception",
+      "sha256": "c3135823fb0685a2afcaba50de9990c182017482cb9cccd00a34685c3b9bdf22",
+      "original_bytes": 537,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://api.gleif.org/api/v1/lei-records/213800QMTDYZ56UF6Y43/ultimate-parent-reporting-exception",
+      "mime_type": "application/vnd.api+json",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:09:45+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "GLEIF airline ultimate-parent reporting exception",
+      "publisher": "Global Legal Entity Identifier Foundation (GLEIF)",
+      "document_date": "2027-01-02T08:00:00Z",
+      "scope": "213800QMTDYZ56UF6Y43",
+      "precise_locator": "$.data.attributes.{lei,category,reason,validFrom,validTo}; $.meta.goldenCopy.publishDate",
+      "rights_and_lifecycle": "GLEIF LEI Data Terms II CC0 1.0 for LEI/LE-RD; IV conditions/no endorsement/no access bypass, V as-is/third-party data. No third-party mapping values used. Independent CIOS Source/category/operation pending; rolling golden-copy URL no guaranteed future hash.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "c3135823fb0685a2afcaba50de9990c182017482cb9cccd00a34685c3b9bdf22",
+          "matches_exact_original": true,
+          "date_http": "Sat, 02 Jan 2027 16:09:53 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "identical successful repeat",
+      "limitations": "Exception is not legal ownership/actual accounting relationship"
+    },
+    {
+      "source_id": "R132-EZJ-S08",
+      "url": "https://api.gleif.org/api/v1/lei-records/2138001S47XKWIB7TH90/direct-child-relationships",
+      "sha256": "e55edb2941ab190f4da8e9fdb72cd06652fb015a6859fb2d1bb8339695022989",
+      "original_bytes": 1702,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://api.gleif.org/api/v1/lei-records/2138001S47XKWIB7TH90/direct-child-relationships",
+      "mime_type": "application/vnd.api+json",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:09:29+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "GLEIF EASYJET PLC direct-children relationship records",
+      "publisher": "Global Legal Entity Identifier Foundation (GLEIF)",
+      "document_date": "2027-01-02T08:00:00Z",
+      "scope": "Declared accounting consolidation relationships only",
+      "precise_locator": "$.meta.pagination.{total,lastPage}; $.data[0].attributes.{validFrom,relationship,registration}",
+      "rights_and_lifecycle": "GLEIF LEI Data Terms II CC0 1.0 for LEI/LE-RD; IV conditions/no endorsement/no access bypass, V as-is/third-party data. No third-party mapping values used. Independent CIOS Source/category/operation pending; rolling golden-copy URL no guaranteed future hash.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 503,
+          "body_sha256": "4dc259c6b598cc194255ee5bd4566fa85fcce887296d64b64a7e549522cbc108",
+          "matches_exact_original": false,
+          "date_http": "Sat, 02 Jan 2027 16:09:34 GMT"
+        },
+        {
+          "http_status": 200,
+          "body_sha256": "e55edb2941ab190f4da8e9fdb72cd06652fb015a6859fb2d1bb8339695022989",
+          "matches_exact_original": true,
+          "date_http": "Sat, 02 Jan 2027 16:12:42 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "identical successful repeat",
+      "limitations": "First valid exact body retained; ultimate-child repeat 503 no stable refresh; incomplete census"
+    },
+    {
+      "source_id": "R132-EZJ-S09",
+      "url": "https://api.gleif.org/api/v1/lei-records/2138001S47XKWIB7TH90/ultimate-child-relationships",
+      "sha256": "9e643126c551ff138c01d64a94266ca1a9f85f27eb732fdd88bd6170802ed109",
+      "original_bytes": 1710,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://api.gleif.org/api/v1/lei-records/2138001S47XKWIB7TH90/ultimate-child-relationships",
+      "mime_type": "application/vnd.api+json",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:09:29+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "GLEIF EASYJET PLC ultimate-children relationship records",
+      "publisher": "Global Legal Entity Identifier Foundation (GLEIF)",
+      "document_date": "2027-01-02T08:00:00Z",
+      "scope": "Declared accounting consolidation relationships only",
+      "precise_locator": "$.meta.pagination.{total,lastPage}; $.data[0].attributes.{validFrom,relationship,registration}",
+      "rights_and_lifecycle": "GLEIF LEI Data Terms II CC0 1.0 for LEI/LE-RD; IV conditions/no endorsement/no access bypass, V as-is/third-party data. No third-party mapping values used. Independent CIOS Source/category/operation pending; rolling golden-copy URL no guaranteed future hash.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 503,
+          "body_sha256": "4dc259c6b598cc194255ee5bd4566fa85fcce887296d64b64a7e549522cbc108",
+          "matches_exact_original": false,
+          "date_http": "Sat, 02 Jan 2027 16:09:34 GMT"
+        },
+        {
+          "http_status": 503,
+          "body_sha256": "4dc259c6b598cc194255ee5bd4566fa85fcce887296d64b64a7e549522cbc108",
+          "matches_exact_original": false,
+          "date_http": "Sat, 02 Jan 2027 16:12:53 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "not byte-identical successful repeat",
+      "limitations": "First valid exact body retained; ultimate-child repeat 503 no stable refresh; incomplete census"
+    },
+    {
+      "source_id": "R132-EZJ-S10",
+      "url": "https://api.gleif.org/api/v1/lei-records/2138001S47XKWIB7TH90/direct-children",
+      "sha256": "9f6cfc967efa08322a875c7049a7ef42673b030b15fef645bdbdfcba26d7d339",
+      "original_bytes": 2993,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://api.gleif.org/api/v1/lei-records/2138001S47XKWIB7TH90/direct-children",
+      "mime_type": "application/vnd.api+json",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:09:29+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "GLEIF EASYJET PLC direct child identity",
+      "publisher": "Global Legal Entity Identifier Foundation (GLEIF)",
+      "document_date": "2027-01-02T08:00:00Z",
+      "scope": "EASYJET FINCO B.V. declared LEI identity",
+      "precise_locator": "$.meta.pagination.total; $.data[0].attributes.entity; $.data[0].attributes.registration",
+      "rights_and_lifecycle": "GLEIF LEI Data Terms II CC0 1.0 for LEI/LE-RD; IV conditions/no endorsement/no access bypass, V as-is/third-party data. No third-party mapping values used. Independent CIOS Source/category/operation pending; rolling golden-copy URL no guaranteed future hash.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 503,
+          "body_sha256": "4dc259c6b598cc194255ee5bd4566fa85fcce887296d64b64a7e549522cbc108",
+          "matches_exact_original": false,
+          "date_http": "Sat, 02 Jan 2027 16:09:34 GMT"
+        },
+        {
+          "http_status": 200,
+          "body_sha256": "9f6cfc967efa08322a875c7049a7ef42673b030b15fef645bdbdfcba26d7d339",
+          "matches_exact_original": true,
+          "date_http": "Sat, 02 Jan 2027 16:12:48 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "identical successful repeat",
+      "limitations": "Not full Group population"
+    },
+    {
+      "source_id": "R132-EZJ-S11",
+      "url": "https://api.gleif.org/api/v1/lei-records/213800QMTDYZ56UF6Y43/field-modifications",
+      "sha256": "dfcb778645238ed00b64e5f8513cbea14032817924086ad83d66e78d7110906e",
+      "original_bytes": 6109,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://api.gleif.org/api/v1/lei-records/213800QMTDYZ56UF6Y43/field-modifications",
+      "mime_type": "application/vnd.api+json",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:09:45+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "Airline company LEI field modifications page 1",
+      "publisher": "Global Legal Entity Identifier Foundation (GLEIF)",
+      "document_date": "2027-01-02T08:00:00Z",
+      "scope": "LEI revision history only",
+      "precise_locator": "$.meta.pagination; $.data[0,1,3,5].attributes.{field,date,valueOld,valueNew}",
+      "rights_and_lifecycle": "GLEIF LEI Data Terms II CC0 1.0 for LEI/LE-RD; IV conditions/no endorsement/no access bypass, V as-is/third-party data. No third-party mapping values used. Independent CIOS Source/category/operation pending; rolling golden-copy URL no guaranteed future hash.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "dfcb778645238ed00b64e5f8513cbea14032817924086ad83d66e78d7110906e",
+          "matches_exact_original": true,
+          "date_http": "Sat, 02 Jan 2027 16:09:53 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "identical successful repeat",
+      "limitations": "First of six pages, 15 of 87, not exhaustive"
+    },
+    {
+      "source_id": "R132-EZJ-S12",
+      "url": "https://www.gov.uk/government/publications/business-payment-practices-and-performance-reporting-requirements/duty-to-report-guidance-to-reporting-on-payment-practices-and-performance",
+      "sha256": "25a6ecb996583cfdcc3fce0fe659cca4c3caeb1dfecb38e792ff44aa59c1be59",
+      "original_bytes": 282631,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://www.gov.uk/government/publications/business-payment-practices-and-performance-reporting-requirements/duty-to-report-guidance-to-reporting-on-payment-practices-and-performance",
+      "mime_type": "text/html; charset=utf-8",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:06:01+00:00",
+      "etag": "W/\"25a6ecb996583cfdcc3fce0fe659cca4\"",
+      "last_modified_http": null,
+      "title": "Duty to report: guidance to reporting on payment practices and performance",
+      "publisher": "UK DBT",
+      "document_date": "2026-11-18",
+      "scope": "Statutory reporting guidance; first published 2024-10-30",
+      "precise_locator": "HTML The reporting requirement; Qualifying contracts; average payment time; payment sum/count breakdowns; sum/proportion due-not-paid; Recording intercompany payments",
+      "rights_and_lifecycle": "GOV.UK OGL v3.0 except where otherwise stated (footer). Business-submitted reports may contain third-party material; factual extracts only, current independent CIOS Source/category/lifecycle/semantic decision pending.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "25a6ecb996583cfdcc3fce0fe659cca4c3caeb1dfecb38e792ff44aa59c1be59",
+          "matches_exact_original": true,
+          "date_http": "Sat, 02 Jan 2027 16:06:10 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "identical successful repeat",
+      "limitations": "Guidance only, not company facts"
+    },
+    {
+      "source_id": "R132-EZJ-S13",
+      "url": "https://check-payment-practices.service.gov.uk/report/117776/",
+      "sha256": "8867e9e06594a176bcf6eda1dd9336fcdb0e7bb4a03e1c1e0ed617240a53cf6c",
+      "original_bytes": 22314,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://check-payment-practices.service.gov.uk/report/117776/",
+      "mime_type": "text/html; charset=utf-8",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:05:43+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "EASYJET AIRLINE COMPANY LIMITED statutory report 117776",
+      "publisher": "UK Department for Business and Trade; business-submitted",
+      "document_date": "2026-10-26",
+      "scope": "EASYJET AIRLINE COMPANY LIMITED 03034606 qualifying contracts individual entity 2026-04-01/2026-09-30",
+      "precise_locator": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information",
+      "rights_and_lifecycle": "GOV.UK OGL v3.0 except where otherwise stated (footer). Business-submitted reports may contain third-party material; factual extracts only, current independent CIOS Source/category/lifecycle/semantic decision pending.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "9b51094557689b2d0cfced40775bde842c6e8f427f742dac1c4436bc564b5850",
+          "matches_exact_original": false,
+          "date_http": "Sat, 02 Jan 2027 16:05:52 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "not byte-identical successful repeat",
+      "limitations": "Both original body hashes differ only script nonce, identical visible main; no immutable numeric original or current approved payment metric/binding."
+    },
+    {
+      "source_id": "R132-EZJ-S14",
+      "url": "https://check-payment-practices.service.gov.uk/report/110870/",
+      "sha256": "fb7169f036bf25fefff41121286ca2ae77a8e7591af5aca3121e0eb8d3d63df6",
+      "original_bytes": 22262,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://check-payment-practices.service.gov.uk/report/110870/",
+      "mime_type": "text/html; charset=utf-8",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:05:43+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "EASYJET AIRLINE COMPANY LIMITED statutory report 110870",
+      "publisher": "UK Department for Business and Trade; business-submitted",
+      "document_date": "2026-04-27",
+      "scope": "EASYJET AIRLINE COMPANY LIMITED 03034606 qualifying contracts individual entity 2025-10-01/2026-03-31",
+      "precise_locator": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information",
+      "rights_and_lifecycle": "GOV.UK OGL v3.0 except where otherwise stated (footer). Business-submitted reports may contain third-party material; factual extracts only, current independent CIOS Source/category/lifecycle/semantic decision pending.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "2dc7b21fc3d49034238924e05a85793c3f71ecaa35cd29e3c4c9328b54e13434",
+          "matches_exact_original": false,
+          "date_http": "Sat, 02 Jan 2027 16:05:52 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "not byte-identical successful repeat",
+      "limitations": "Both original body hashes differ only script nonce, identical visible main; no immutable numeric original or current approved payment metric/binding."
+    },
+    {
+      "source_id": "R132-EZJ-S15",
+      "url": "https://check-payment-practices.service.gov.uk/report/104202/",
+      "sha256": "c65d9ac5a00226b928f97bf42a51ab490504fe6f6042be18f97582bad1470319",
+      "original_bytes": 21066,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://check-payment-practices.service.gov.uk/report/104202/",
+      "mime_type": "text/html; charset=utf-8",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:05:43+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "EASYJET AIRLINE COMPANY LIMITED statutory report 104202",
+      "publisher": "UK Department for Business and Trade; business-submitted",
+      "document_date": "2025-10-29",
+      "scope": "EASYJET AIRLINE COMPANY LIMITED 03034606 qualifying contracts individual entity 2025-04-01/2025-09-30",
+      "precise_locator": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information",
+      "rights_and_lifecycle": "GOV.UK OGL v3.0 except where otherwise stated (footer). Business-submitted reports may contain third-party material; factual extracts only, current independent CIOS Source/category/lifecycle/semantic decision pending.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "c23931d42e7fb401bfa46401fbc4b300535382a62f69500854f8ac4d57b9044b",
+          "matches_exact_original": false,
+          "date_http": "Sat, 02 Jan 2027 16:05:52 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "not byte-identical successful repeat",
+      "limitations": "Both original body hashes differ only script nonce, identical visible main; no immutable numeric original or current approved payment metric/binding."
+    },
+    {
+      "source_id": "R132-EZJ-S16",
+      "url": "https://check-payment-practices.service.gov.uk/report/117778/",
+      "sha256": "1b049475ff2918c28cdbe967e9e398bf73dc44f1b96b531b8e74c7fa6507cd74",
+      "original_bytes": 22287,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://check-payment-practices.service.gov.uk/report/117778/",
+      "mime_type": "text/html; charset=utf-8",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:05:43+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "EASYJET UK LIMITED statutory report 117778",
+      "publisher": "UK Department for Business and Trade; business-submitted",
+      "document_date": "2026-10-26",
+      "scope": "EASYJET UK LIMITED 10886978 qualifying contracts individual entity 2026-04-01/2026-09-30",
+      "precise_locator": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information",
+      "rights_and_lifecycle": "GOV.UK OGL v3.0 except where otherwise stated (footer). Business-submitted reports may contain third-party material; factual extracts only, current independent CIOS Source/category/lifecycle/semantic decision pending.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "851124fcd16f5145d56ab8457dc282cb14b29bbb49c3770b166a085daf1a6e39",
+          "matches_exact_original": false,
+          "date_http": "Sat, 02 Jan 2027 16:05:52 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "not byte-identical successful repeat",
+      "limitations": "Both original body hashes differ only script nonce, identical visible main; no immutable numeric original or current approved payment metric/binding."
+    },
+    {
+      "source_id": "R132-EZJ-S17",
+      "url": "https://check-payment-practices.service.gov.uk/report/110875/",
+      "sha256": "f44b01c9cd79422ef4546ba496d6dfd7bc28c9c86417c11b98e1163071490c0c",
+      "original_bytes": 22235,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://check-payment-practices.service.gov.uk/report/110875/",
+      "mime_type": "text/html; charset=utf-8",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:05:43+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "EASYJET UK LIMITED statutory report 110875",
+      "publisher": "UK Department for Business and Trade; business-submitted",
+      "document_date": "2026-04-27",
+      "scope": "EASYJET UK LIMITED 10886978 qualifying contracts individual entity 2025-10-01/2026-03-31",
+      "precise_locator": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information",
+      "rights_and_lifecycle": "GOV.UK OGL v3.0 except where otherwise stated (footer). Business-submitted reports may contain third-party material; factual extracts only, current independent CIOS Source/category/lifecycle/semantic decision pending.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "057b55cb5e3d4330b7a5ed25a15aea9b6c8395b3d356930bba9fb47bfee71e4a",
+          "matches_exact_original": false,
+          "date_http": "Sat, 02 Jan 2027 16:05:52 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "not byte-identical successful repeat",
+      "limitations": "Both original body hashes differ only script nonce, identical visible main; no immutable numeric original or current approved payment metric/binding."
+    },
+    {
+      "source_id": "R132-EZJ-S18",
+      "url": "https://check-payment-practices.service.gov.uk/report/104224/",
+      "sha256": "ae147f4cfe928a9c5a6aa9274c364f4cd45252fc67c839cfdf8ddaa3699368f3",
+      "original_bytes": 21040,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://check-payment-practices.service.gov.uk/report/104224/",
+      "mime_type": "text/html; charset=utf-8",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:05:43+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "EASYJET UK LIMITED statutory report 104224",
+      "publisher": "UK Department for Business and Trade; business-submitted",
+      "document_date": "2025-10-29",
+      "scope": "EASYJET UK LIMITED 10886978 qualifying contracts individual entity 2025-04-01/2025-09-30",
+      "precise_locator": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information",
+      "rights_and_lifecycle": "GOV.UK OGL v3.0 except where otherwise stated (footer). Business-submitted reports may contain third-party material; factual extracts only, current independent CIOS Source/category/lifecycle/semantic decision pending.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "71a757044f164aaa566d73fc7967b82d5824eb99864a95359ef8aebe63093b45",
+          "matches_exact_original": false,
+          "date_http": "Sat, 02 Jan 2027 16:05:52 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "not byte-identical successful repeat",
+      "limitations": "Both original body hashes differ only script nonce, identical visible main; no immutable numeric original or current approved payment metric/binding."
+    },
+    {
+      "source_id": "R132-EZJ-S19",
+      "url": "https://check-payment-practices.service.gov.uk/report/117525/",
+      "sha256": "62e13915384285cbb2f0af17170e8da63144e0a9b686f491bafb072712e9870e",
+      "original_bytes": 22415,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://check-payment-practices.service.gov.uk/report/117525/",
+      "mime_type": "text/html; charset=utf-8",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:05:43+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "EASYJET HOLIDAYS LIMITED statutory report 117525",
+      "publisher": "UK Department for Business and Trade; business-submitted",
+      "document_date": "2026-10-20",
+      "scope": "EASYJET HOLIDAYS LIMITED 11927917 qualifying contracts individual entity 2026-04-01/2026-09-30",
+      "precise_locator": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information",
+      "rights_and_lifecycle": "GOV.UK OGL v3.0 except where otherwise stated (footer). Business-submitted reports may contain third-party material; factual extracts only, current independent CIOS Source/category/lifecycle/semantic decision pending.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "3a17adb08a447a64651031a41273492081cbed7e696029dc9cc331ec9a72487a",
+          "matches_exact_original": false,
+          "date_http": "Sat, 02 Jan 2027 16:05:52 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "not byte-identical successful repeat",
+      "limitations": "Both original body hashes differ only script nonce, identical visible main; no immutable numeric original or current approved payment metric/binding."
+    },
+    {
+      "source_id": "R132-EZJ-S20",
+      "url": "https://check-payment-practices.service.gov.uk/report/111064/",
+      "sha256": "155d2e6249f35e7a9c5c40b0db728c271f813563b6e98fedf59e23f594d96a51",
+      "original_bytes": 22406,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://check-payment-practices.service.gov.uk/report/111064/",
+      "mime_type": "text/html; charset=utf-8",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:05:43+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "EASYJET HOLIDAYS LIMITED statutory report 111064",
+      "publisher": "UK Department for Business and Trade; business-submitted",
+      "document_date": "2026-04-28",
+      "scope": "EASYJET HOLIDAYS LIMITED 11927917 qualifying contracts individual entity 2025-10-01/2026-03-31",
+      "precise_locator": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information",
+      "rights_and_lifecycle": "GOV.UK OGL v3.0 except where otherwise stated (footer). Business-submitted reports may contain third-party material; factual extracts only, current independent CIOS Source/category/lifecycle/semantic decision pending.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "f66a96d3940403d6f3fbab507d1e71b9fa6e40feb4196e471635c54a2b357cba",
+          "matches_exact_original": false,
+          "date_http": "Sat, 02 Jan 2027 16:05:52 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "not byte-identical successful repeat",
+      "limitations": "Both original body hashes differ only script nonce, identical visible main; no immutable numeric original or current approved payment metric/binding."
+    },
+    {
+      "source_id": "R132-EZJ-S21",
+      "url": "https://check-payment-practices.service.gov.uk/report/103764/",
+      "sha256": "d0953dd01cf97a565a181000d884b9f4707fe47bd7e54529b8999d80b595415f",
+      "original_bytes": 21143,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://check-payment-practices.service.gov.uk/report/103764/",
+      "mime_type": "text/html; charset=utf-8",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:05:43+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "EASYJET HOLIDAYS LIMITED statutory report 103764",
+      "publisher": "UK Department for Business and Trade; business-submitted",
+      "document_date": "2025-10-22",
+      "scope": "EASYJET HOLIDAYS LIMITED 11927917 qualifying contracts individual entity 2025-04-01/2025-09-30",
+      "precise_locator": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information",
+      "rights_and_lifecycle": "GOV.UK OGL v3.0 except where otherwise stated (footer). Business-submitted reports may contain third-party material; factual extracts only, current independent CIOS Source/category/lifecycle/semantic decision pending.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "e9746c41276657f9e7ec7d7098111fe93f9703578fa3f0fc8e743e1f43b55c50",
+          "matches_exact_original": false,
+          "date_http": "Sat, 02 Jan 2027 16:05:52 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "not byte-identical successful repeat",
+      "limitations": "Both original body hashes differ only script nonce, identical visible main; no immutable numeric original or current approved payment metric/binding."
+    },
+    {
+      "source_id": "R132-EZJ-S22",
+      "url": "https://check-payment-practices.service.gov.uk/report/117526/",
+      "sha256": "abd5defee0d846bf655744644fb014de8ec55bb7368956a3dee86e51bf12d2c8",
+      "original_bytes": 22505,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://check-payment-practices.service.gov.uk/report/117526/",
+      "mime_type": "text/html; charset=utf-8",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:05:43+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "EASYJET HOLIDAYS TRANSPORT LIMITED statutory report 117526",
+      "publisher": "UK Department for Business and Trade; business-submitted",
+      "document_date": "2026-10-20",
+      "scope": "EASYJET HOLIDAYS TRANSPORT LIMITED 11931011 qualifying contracts individual entity 2026-04-01/2026-09-30",
+      "precise_locator": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information",
+      "rights_and_lifecycle": "GOV.UK OGL v3.0 except where otherwise stated (footer). Business-submitted reports may contain third-party material; factual extracts only, current independent CIOS Source/category/lifecycle/semantic decision pending.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "d5872d45341fcc71d7e0f049a3f93530d7a189ed58fe2f9578561048401943a0",
+          "matches_exact_original": false,
+          "date_http": "Sat, 02 Jan 2027 16:05:52 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "not byte-identical successful repeat",
+      "limitations": "Both original body hashes differ only script nonce, identical visible main; no immutable numeric original or current approved payment metric/binding."
+    },
+    {
+      "source_id": "R132-EZJ-S23",
+      "url": "https://check-payment-practices.service.gov.uk/report/111083/",
+      "sha256": "5751d24ea21dd7c73209082815b1e61607acd5ee2a99d5e779f46bff22b73c23",
+      "original_bytes": 22483,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://check-payment-practices.service.gov.uk/report/111083/",
+      "mime_type": "text/html; charset=utf-8",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:05:43+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "EASYJET HOLIDAYS TRANSPORT LIMITED statutory report 111083",
+      "publisher": "UK Department for Business and Trade; business-submitted",
+      "document_date": "2026-04-28",
+      "scope": "EASYJET HOLIDAYS TRANSPORT LIMITED 11931011 qualifying contracts individual entity 2025-10-01/2026-03-31",
+      "precise_locator": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information",
+      "rights_and_lifecycle": "GOV.UK OGL v3.0 except where otherwise stated (footer). Business-submitted reports may contain third-party material; factual extracts only, current independent CIOS Source/category/lifecycle/semantic decision pending.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "cdf9f35a8eaacd8f08b59c756ab2157ed286bbfab3ee687592885ac7ee0a9623",
+          "matches_exact_original": false,
+          "date_http": "Sat, 02 Jan 2027 16:05:52 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "not byte-identical successful repeat",
+      "limitations": "Both original body hashes differ only script nonce, identical visible main; no immutable numeric original or current approved payment metric/binding."
+    },
+    {
+      "source_id": "R132-EZJ-S24",
+      "url": "https://check-payment-practices.service.gov.uk/report/104245/",
+      "sha256": "2483daf538881c8a2a588e0bfa81fb6345eae2b22e39969470c14801dd44b65a",
+      "original_bytes": 21252,
+      "original_bytes_verified": true,
+      "http_status": 200,
+      "final_url": "https://check-payment-practices.service.gov.uk/report/104245/",
+      "mime_type": "text/html; charset=utf-8",
+      "retrieval_date": "2027-01-02",
+      "retrieval_timestamp": "2027-01-02T16:05:43+00:00",
+      "etag": null,
+      "last_modified_http": null,
+      "title": "EASYJET HOLIDAYS TRANSPORT LIMITED statutory report 104245",
+      "publisher": "UK Department for Business and Trade; business-submitted",
+      "document_date": "2025-10-29",
+      "scope": "EASYJET HOLIDAYS TRANSPORT LIMITED 11931011 qualifying contracts individual entity 2025-04-01/2025-09-30",
+      "precise_locator": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information",
+      "rights_and_lifecycle": "GOV.UK OGL v3.0 except where otherwise stated (footer). Business-submitted reports may contain third-party material; factual extracts only, current independent CIOS Source/category/lifecycle/semantic decision pending.",
+      "source_status": "candidate/not admitted; independent Source/semantic decision unobserved",
+      "operation": "research-only bounded facts/context and exact original hash; no raw source retention in branch, publication or grant",
+      "repeat_checks": [
+        {
+          "http_status": 200,
+          "body_sha256": "4fa77946ea49ec40b14a4c660007604ac143d669bdb4c2be4064d136b2813bb1",
+          "matches_exact_original": false,
+          "date_http": "Sat, 02 Jan 2027 16:05:52 GMT"
+        }
+      ],
+      "repeat_original_hash_status": "not byte-identical successful repeat",
+      "limitations": "Both original body hashes differ only script nonce, identical visible main; no immutable numeric original or current approved payment metric/binding."
+    }
+  ],
+  "discovery_holds": [
+    {
+      "url": "https://ulc.gov.pl/_download/statystyki/2025/q4_en/by_carriers_scheduled_q42025.pdf",
+      "sha256": null,
+      "original_verified": false,
+      "observed_http_status": 200,
+      "observed_mime": "text/html",
+      "status": "HOLD access-challenge HTML not original; no values or licence established. No bypass."
+    },
+    {
+      "url": "https://ulc.gov.pl/_download/statystyki/2025/q4_en/by_carriers_outbound_sch_q42025.pdf",
+      "sha256": null,
+      "original_verified": false,
+      "observed_http_status": 200,
+      "observed_mime": "text/html",
+      "status": "HOLD access-challenge HTML not original; no values or licence established. No bypass."
+    },
+    {
+      "url": "https://ulc.gov.pl/_download/2026/statystyki_2026/_en/by_carriers_scheduled_int_q12026.pdf",
+      "sha256": null,
+      "original_verified": false,
+      "observed_http_status": 200,
+      "observed_mime": "text/html",
+      "status": "HOLD access-challenge HTML not original; no values or licence established. No bypass."
+    },
+    {
+      "url": "https://ulc.gov.pl/_download/2026/statystyki_2026/_pl/wg_przew_out_regularne_int_1kw2026.pdf",
+      "sha256": null,
+      "original_verified": false,
+      "observed_http_status": 200,
+      "observed_mime": "text/html",
+      "status": "HOLD access-challenge HTML not original; no values or licence established. No bypass."
+    },
+    {
+      "url": "https://ulc.gov.pl/en/market-regulation/statictics-and-analysis-of-air-transport-market/statistics-by-carriers",
+      "sha256": null,
+      "original_verified": false,
+      "observed_http_status": 200,
+      "observed_mime": "text/html",
+      "status": "HOLD access-challenge HTML not original; no values or licence established. No bypass."
+    },
+    {
+      "url": "https://ulc.gov.pl/en/market-regulation/statictics-and-analysis-of-air-transport-market/statistics-by-carriers-departures",
+      "sha256": null,
+      "original_verified": false,
+      "observed_http_status": 200,
+      "observed_mime": "text/html",
+      "status": "HOLD access-challenge HTML not original; no values or licence established. No bypass."
+    },
+    {
+      "url": "https://ulc.gov.pl/publikacje/wiadomosci/informacja-dotyczaca-korzystania-z-materialow-publikowanych-na-stronie-internetowej-ulc",
+      "sha256": null,
+      "original_verified": false,
+      "observed_http_status": 200,
+      "observed_mime": "text/html",
+      "status": "HOLD access-challenge HTML not original; no values or licence established. No bypass."
+    },
+    {
+      "url": "https://check-payment-practices.service.gov.uk/export/csv/",
+      "sha256": null,
+      "original_verified": false,
+      "status": "Advertised all reports CSV discovered; original not captured, mutable snapshot unknown; no substitute or permission."
+    }
+  ],
+  "held_contextual_positions_nonatomic": [
+    {
+      "hold_id": "R132-EZJ-H01",
+      "scope": "Listed EASYJET PLC legal entity 03959649 only",
+      "period": "2027-01-02",
+      "source_id": "R132-EZJ-S02",
+      "context_id": "R132-EZJ-C01",
+      "proposed_axes_not_emitted": [
+        {
+          "predicate": "registered_company_number",
+          "selector": [
+            "data",
+            "attributes",
+            "entity",
+            "registeredAs"
+          ],
+          "original_displayed_value": "03959649",
+          "original_unit": "Identifier string, no explicit unit token",
+          "canonical_unit": "company_number",
+          "status": "HOLD required original displayed source unit token absent"
+        },
+        {
+          "predicate": "legal_entity_status",
+          "selector": [
+            "data",
+            "attributes",
+            "entity",
+            "status"
+          ],
+          "original_displayed_value": "ACTIVE",
+          "original_unit": "enum, no unit token",
+          "canonical_unit": "status",
+          "status": "HOLD exact case mismatch: canonical active versus original ACTIVE"
+        }
+      ],
+      "source_context_selectors": {
+        "name": [
+          "data",
+          "attributes",
+          "entity",
+          "legalName",
+          "name"
+        ],
+        "publication": [
+          "meta",
+          "goldenCopy",
+          "publishDate"
+        ],
+        "authority": [
+          "data",
+          "attributes",
+          "entity",
+          "registeredAt",
+          "id"
+        ]
+      },
+      "status": "Research revalidation context, exact semantic/source review pending; no typed group."
+    },
+    {
+      "hold_id": "R132-EZJ-P01",
+      "subject": "EASYJET AIRLINE COMPANY LIMITED",
+      "legal_company_number": "03034606",
+      "candidate_parent_research_subject": "easyJet plc",
+      "period": "2026-04-01/2026-09-30",
+      "filing_date": "2026-10-26",
+      "scope": "Individual company qualifying contracts, not Group",
+      "source_id": "R132-EZJ-S13",
+      "context_id": "R132-EZJ-C06",
+      "measures": [
+        {
+          "source_label": "Average time taken to pay invoices",
+          "original_displayed_value": "32 days",
+          "original_unit": "days",
+          "basis": "Mean paid-payment time",
+          "location": "//main//p[contains(.,\"Average time taken to pay invoices\")]/strong"
+        },
+        {
+          "source_label": "Total value paid: within 30 days:",
+          "original_displayed_value": "£3,236,303,507 (82%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Total value paid: in 31 to 60 days:",
+          "original_displayed_value": "£612,404,989 (16%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Total value paid: in 61 days or more:",
+          "original_displayed_value": "£75,608,507 (2%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Invoices paid: within 30 days:",
+          "original_displayed_value": "68%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 31 to 60 days:",
+          "original_displayed_value": "28%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 61 days or more:",
+          "original_displayed_value": "4%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Late and disputed: total value of payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "£241,838,556",
+          "original_unit": "GBP whole pounds",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Late and disputed: payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "8%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Late and disputed: not made in the reporting period due to a dispute:",
+          "original_displayed_value": "0%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Shortest standard payment periods",
+          "original_displayed_value": "7 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Shortest standard payment periods\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Longest standard payment period",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Longest standard payment period\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Maximum contractual payment period agreed",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Maximum contractual payment period agreed\"]/following-sibling::p[1]"
+        }
+      ],
+      "status": "HOLD original HTML hash drift; no payment semantics/perimeter binding, no normalization of <1%"
+    },
+    {
+      "hold_id": "R132-EZJ-P02",
+      "subject": "EASYJET AIRLINE COMPANY LIMITED",
+      "legal_company_number": "03034606",
+      "candidate_parent_research_subject": "easyJet plc",
+      "period": "2025-10-01/2026-03-31",
+      "filing_date": "2026-04-27",
+      "scope": "Individual company qualifying contracts, not Group",
+      "source_id": "R132-EZJ-S14",
+      "context_id": "R132-EZJ-C07",
+      "measures": [
+        {
+          "source_label": "Average time taken to pay invoices",
+          "original_displayed_value": "29 days",
+          "original_unit": "days",
+          "basis": "Mean paid-payment time",
+          "location": "//main//p[contains(.,\"Average time taken to pay invoices\")]/strong"
+        },
+        {
+          "source_label": "Total value paid: within 30 days:",
+          "original_displayed_value": "£2,088,617,922 (80%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Total value paid: in 31 to 60 days:",
+          "original_displayed_value": "£463,914,798 (18%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Total value paid: in 61 days or more:",
+          "original_displayed_value": "£45,631,686 (2%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Invoices paid: within 30 days:",
+          "original_displayed_value": "72%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 31 to 60 days:",
+          "original_displayed_value": "25%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 61 days or more:",
+          "original_displayed_value": "3%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Late and disputed: total value of payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "£187,158,649",
+          "original_unit": "GBP whole pounds",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Late and disputed: payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "9%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Late and disputed: not made in the reporting period due to a dispute:",
+          "original_displayed_value": "0%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Shortest standard payment periods",
+          "original_displayed_value": "7 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Shortest standard payment periods\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Longest standard payment period",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Longest standard payment period\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Maximum contractual payment period agreed",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Maximum contractual payment period agreed\"]/following-sibling::p[1]"
+        }
+      ],
+      "status": "HOLD original HTML hash drift; no payment semantics/perimeter binding, no normalization of <1%"
+    },
+    {
+      "hold_id": "R132-EZJ-P03",
+      "subject": "EASYJET AIRLINE COMPANY LIMITED",
+      "legal_company_number": "03034606",
+      "candidate_parent_research_subject": "easyJet plc",
+      "period": "2025-04-01/2025-09-30",
+      "filing_date": "2025-10-29",
+      "scope": "Individual company qualifying contracts, not Group",
+      "source_id": "R132-EZJ-S15",
+      "context_id": "R132-EZJ-C08",
+      "measures": [
+        {
+          "source_label": "Average time taken to pay invoices",
+          "original_displayed_value": "33 days",
+          "original_unit": "days",
+          "basis": "Mean paid-payment time",
+          "location": "//main//p[contains(.,\"Average time taken to pay invoices\")]/strong"
+        },
+        {
+          "source_label": "Invoices paid: within 30 days:",
+          "original_displayed_value": "70%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 31 to 60 days:",
+          "original_displayed_value": "26%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 61 days or more:",
+          "original_displayed_value": "4%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Late and disputed: payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "9%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Shortest standard payment periods",
+          "original_displayed_value": "7 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Shortest standard payment periods\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Longest standard payment period",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Longest standard payment period\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Maximum contractual payment period agreed",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Maximum contractual payment period agreed\"]/following-sibling::p[1]"
+        }
+      ],
+      "status": "HOLD original HTML hash drift; no payment semantics/perimeter binding, no normalization of <1%"
+    },
+    {
+      "hold_id": "R132-EZJ-P04",
+      "subject": "EASYJET UK LIMITED",
+      "legal_company_number": "10886978",
+      "candidate_parent_research_subject": "easyJet plc",
+      "period": "2026-04-01/2026-09-30",
+      "filing_date": "2026-10-26",
+      "scope": "Individual company qualifying contracts, not Group",
+      "source_id": "R132-EZJ-S16",
+      "context_id": "R132-EZJ-C09",
+      "measures": [
+        {
+          "source_label": "Average time taken to pay invoices",
+          "original_displayed_value": "30 days",
+          "original_unit": "days",
+          "basis": "Mean paid-payment time",
+          "location": "//main//p[contains(.,\"Average time taken to pay invoices\")]/strong"
+        },
+        {
+          "source_label": "Total value paid: within 30 days:",
+          "original_displayed_value": "£190,014,029 (100%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Total value paid: in 31 to 60 days:",
+          "original_displayed_value": "£425,301 (< 1%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Total value paid: in 61 days or more:",
+          "original_displayed_value": "£127,204 (< 1%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Invoices paid: within 30 days:",
+          "original_displayed_value": "71%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 31 to 60 days:",
+          "original_displayed_value": "25%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 61 days or more:",
+          "original_displayed_value": "4%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Late and disputed: total value of payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "£4,251,547",
+          "original_unit": "GBP whole pounds",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Late and disputed: payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "9%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Late and disputed: not made in the reporting period due to a dispute:",
+          "original_displayed_value": "0%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Shortest standard payment periods",
+          "original_displayed_value": "7 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Shortest standard payment periods\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Longest standard payment period",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Longest standard payment period\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Maximum contractual payment period agreed",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Maximum contractual payment period agreed\"]/following-sibling::p[1]"
+        }
+      ],
+      "status": "HOLD original HTML hash drift; no payment semantics/perimeter binding, no normalization of <1%"
+    },
+    {
+      "hold_id": "R132-EZJ-P05",
+      "subject": "EASYJET UK LIMITED",
+      "legal_company_number": "10886978",
+      "candidate_parent_research_subject": "easyJet plc",
+      "period": "2025-10-01/2026-03-31",
+      "filing_date": "2026-04-27",
+      "scope": "Individual company qualifying contracts, not Group",
+      "source_id": "R132-EZJ-S17",
+      "context_id": "R132-EZJ-C10",
+      "measures": [
+        {
+          "source_label": "Average time taken to pay invoices",
+          "original_displayed_value": "34 days",
+          "original_unit": "days",
+          "basis": "Mean paid-payment time",
+          "location": "//main//p[contains(.,\"Average time taken to pay invoices\")]/strong"
+        },
+        {
+          "source_label": "Total value paid: within 30 days:",
+          "original_displayed_value": "£177,944,281 (100%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Total value paid: in 31 to 60 days:",
+          "original_displayed_value": "£384,696 (< 1%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Total value paid: in 61 days or more:",
+          "original_displayed_value": "£22,431 (< 1%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Invoices paid: within 30 days:",
+          "original_displayed_value": "77%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 31 to 60 days:",
+          "original_displayed_value": "20%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 61 days or more:",
+          "original_displayed_value": "3%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Late and disputed: total value of payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "£1,816,952",
+          "original_unit": "GBP whole pounds",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Late and disputed: payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "10%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Late and disputed: not made in the reporting period due to a dispute:",
+          "original_displayed_value": "0%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Shortest standard payment periods",
+          "original_displayed_value": "7 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Shortest standard payment periods\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Longest standard payment period",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Longest standard payment period\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Maximum contractual payment period agreed",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Maximum contractual payment period agreed\"]/following-sibling::p[1]"
+        }
+      ],
+      "status": "HOLD original HTML hash drift; no payment semantics/perimeter binding, no normalization of <1%"
+    },
+    {
+      "hold_id": "R132-EZJ-P06",
+      "subject": "EASYJET UK LIMITED",
+      "legal_company_number": "10886978",
+      "candidate_parent_research_subject": "easyJet plc",
+      "period": "2025-04-01/2025-09-30",
+      "filing_date": "2025-10-29",
+      "scope": "Individual company qualifying contracts, not Group",
+      "source_id": "R132-EZJ-S18",
+      "context_id": "R132-EZJ-C11",
+      "measures": [
+        {
+          "source_label": "Average time taken to pay invoices",
+          "original_displayed_value": "41 days",
+          "original_unit": "days",
+          "basis": "Mean paid-payment time",
+          "location": "//main//p[contains(.,\"Average time taken to pay invoices\")]/strong"
+        },
+        {
+          "source_label": "Invoices paid: within 30 days:",
+          "original_displayed_value": "60%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 31 to 60 days:",
+          "original_displayed_value": "34%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 61 days or more:",
+          "original_displayed_value": "6%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Late and disputed: payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "4%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Shortest standard payment periods",
+          "original_displayed_value": "7 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Shortest standard payment periods\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Longest standard payment period",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Longest standard payment period\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Maximum contractual payment period agreed",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Maximum contractual payment period agreed\"]/following-sibling::p[1]"
+        }
+      ],
+      "status": "HOLD original HTML hash drift; no payment semantics/perimeter binding, no normalization of <1%"
+    },
+    {
+      "hold_id": "R132-EZJ-P07",
+      "subject": "EASYJET HOLIDAYS LIMITED",
+      "legal_company_number": "11927917",
+      "candidate_parent_research_subject": "easyJet plc",
+      "period": "2026-04-01/2026-09-30",
+      "filing_date": "2026-10-20",
+      "scope": "Individual company qualifying contracts, not Group",
+      "source_id": "R132-EZJ-S19",
+      "context_id": "R132-EZJ-C12",
+      "measures": [
+        {
+          "source_label": "Average time taken to pay invoices",
+          "original_displayed_value": "24 days",
+          "original_unit": "days",
+          "basis": "Mean paid-payment time",
+          "location": "//main//p[contains(.,\"Average time taken to pay invoices\")]/strong"
+        },
+        {
+          "source_label": "Total value paid: within 30 days:",
+          "original_displayed_value": "£937,514,666 (81%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Total value paid: in 31 to 60 days:",
+          "original_displayed_value": "£219,195,625 (19%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Total value paid: in 61 days or more:",
+          "original_displayed_value": "£7,333,582 (< 1%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Invoices paid: within 30 days:",
+          "original_displayed_value": "78%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 31 to 60 days:",
+          "original_displayed_value": "21%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 61 days or more:",
+          "original_displayed_value": "1%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Late and disputed: total value of payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "£108,447,148",
+          "original_unit": "GBP whole pounds",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Late and disputed: payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "5%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Late and disputed: not made in the reporting period due to a dispute:",
+          "original_displayed_value": "0%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Shortest standard payment periods",
+          "original_displayed_value": "30 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Shortest standard payment periods\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Longest standard payment period",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Longest standard payment period\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Maximum contractual payment period agreed",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Maximum contractual payment period agreed\"]/following-sibling::p[1]"
+        }
+      ],
+      "status": "HOLD original HTML hash drift; no payment semantics/perimeter binding, no normalization of <1%"
+    },
+    {
+      "hold_id": "R132-EZJ-P08",
+      "subject": "EASYJET HOLIDAYS LIMITED",
+      "legal_company_number": "11927917",
+      "candidate_parent_research_subject": "easyJet plc",
+      "period": "2025-10-01/2026-03-31",
+      "filing_date": "2026-04-28",
+      "scope": "Individual company qualifying contracts, not Group",
+      "source_id": "R132-EZJ-S20",
+      "context_id": "R132-EZJ-C13",
+      "measures": [
+        {
+          "source_label": "Average time taken to pay invoices",
+          "original_displayed_value": "21 days",
+          "original_unit": "days",
+          "basis": "Mean paid-payment time",
+          "location": "//main//p[contains(.,\"Average time taken to pay invoices\")]/strong"
+        },
+        {
+          "source_label": "Total value paid: within 30 days:",
+          "original_displayed_value": "£839,065,871 (89%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Total value paid: in 31 to 60 days:",
+          "original_displayed_value": "£81,443,637 (9%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Total value paid: in 61 days or more:",
+          "original_displayed_value": "£21,417,691 (2%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Invoices paid: within 30 days:",
+          "original_displayed_value": "93%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 31 to 60 days:",
+          "original_displayed_value": "5%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 61 days or more:",
+          "original_displayed_value": "2%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Late and disputed: total value of payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "£57,899,033",
+          "original_unit": "GBP whole pounds",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Late and disputed: payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "6%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Late and disputed: not made in the reporting period due to a dispute:",
+          "original_displayed_value": "0%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Shortest standard payment periods",
+          "original_displayed_value": "30 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Shortest standard payment periods\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Longest standard payment period",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Longest standard payment period\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Maximum contractual payment period agreed",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Maximum contractual payment period agreed\"]/following-sibling::p[1]"
+        }
+      ],
+      "status": "HOLD original HTML hash drift; no payment semantics/perimeter binding, no normalization of <1%"
+    },
+    {
+      "hold_id": "R132-EZJ-P09",
+      "subject": "EASYJET HOLIDAYS LIMITED",
+      "legal_company_number": "11927917",
+      "candidate_parent_research_subject": "easyJet plc",
+      "period": "2025-04-01/2025-09-30",
+      "filing_date": "2025-10-22",
+      "scope": "Individual company qualifying contracts, not Group",
+      "source_id": "R132-EZJ-S21",
+      "context_id": "R132-EZJ-C14",
+      "measures": [
+        {
+          "source_label": "Average time taken to pay invoices",
+          "original_displayed_value": "21 days",
+          "original_unit": "days",
+          "basis": "Mean paid-payment time",
+          "location": "//main//p[contains(.,\"Average time taken to pay invoices\")]/strong"
+        },
+        {
+          "source_label": "Invoices paid: within 30 days:",
+          "original_displayed_value": "94%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 31 to 60 days:",
+          "original_displayed_value": "4%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 61 days or more:",
+          "original_displayed_value": "2%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Late and disputed: payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "6%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Shortest standard payment periods",
+          "original_displayed_value": "30 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Shortest standard payment periods\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Longest standard payment period",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Longest standard payment period\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Maximum contractual payment period agreed",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Maximum contractual payment period agreed\"]/following-sibling::p[1]"
+        }
+      ],
+      "status": "HOLD original HTML hash drift; no payment semantics/perimeter binding, no normalization of <1%"
+    },
+    {
+      "hold_id": "R132-EZJ-P10",
+      "subject": "EASYJET HOLIDAYS TRANSPORT LIMITED",
+      "legal_company_number": "11931011",
+      "candidate_parent_research_subject": "easyJet plc",
+      "period": "2026-04-01/2026-09-30",
+      "filing_date": "2026-10-20",
+      "scope": "Individual company qualifying contracts, not Group",
+      "source_id": "R132-EZJ-S22",
+      "context_id": "R132-EZJ-C15",
+      "measures": [
+        {
+          "source_label": "Average time taken to pay invoices",
+          "original_displayed_value": "30 days",
+          "original_unit": "days",
+          "basis": "Mean paid-payment time",
+          "location": "//main//p[contains(.,\"Average time taken to pay invoices\")]/strong"
+        },
+        {
+          "source_label": "Total value paid: within 30 days:",
+          "original_displayed_value": "£239,947,765 (66%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Total value paid: in 31 to 60 days:",
+          "original_displayed_value": "£124,434,450 (34%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Total value paid: in 61 days or more:",
+          "original_displayed_value": "£142,833 (< 1%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Invoices paid: within 30 days:",
+          "original_displayed_value": "63%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 31 to 60 days:",
+          "original_displayed_value": "37%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 61 days or more:",
+          "original_displayed_value": "0%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Late and disputed: total value of payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "£274,049",
+          "original_unit": "GBP whole pounds",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Late and disputed: payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "0%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Late and disputed: not made in the reporting period due to a dispute:",
+          "original_displayed_value": "0%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Shortest standard payment periods",
+          "original_displayed_value": "30 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Shortest standard payment periods\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Longest standard payment period",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Longest standard payment period\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Maximum contractual payment period agreed",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Maximum contractual payment period agreed\"]/following-sibling::p[1]"
+        }
+      ],
+      "status": "HOLD original HTML hash drift; no payment semantics/perimeter binding, no normalization of <1%"
+    },
+    {
+      "hold_id": "R132-EZJ-P11",
+      "subject": "EASYJET HOLIDAYS TRANSPORT LIMITED",
+      "legal_company_number": "11931011",
+      "candidate_parent_research_subject": "easyJet plc",
+      "period": "2025-10-01/2026-03-31",
+      "filing_date": "2026-04-28",
+      "scope": "Individual company qualifying contracts, not Group",
+      "source_id": "R132-EZJ-S23",
+      "context_id": "R132-EZJ-C16",
+      "measures": [
+        {
+          "source_label": "Average time taken to pay invoices",
+          "original_displayed_value": "19 days",
+          "original_unit": "days",
+          "basis": "Mean paid-payment time",
+          "location": "//main//p[contains(.,\"Average time taken to pay invoices\")]/strong"
+        },
+        {
+          "source_label": "Total value paid: within 30 days:",
+          "original_displayed_value": "£350,144,940 (100%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Total value paid: in 31 to 60 days:",
+          "original_displayed_value": "£0 (0%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Total value paid: in 61 days or more:",
+          "original_displayed_value": "£830 (< 1%)",
+          "original_unit": "GBP whole pounds plus percent of value",
+          "basis": "Payments made; value bands by time",
+          "location": "//main//h3[normalize-space()=\"Total value paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Invoices paid: within 30 days:",
+          "original_displayed_value": "100%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 31 to 60 days:",
+          "original_displayed_value": "0%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 61 days or more:",
+          "original_displayed_value": "0%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Late and disputed: total value of payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "£830",
+          "original_unit": "GBP whole pounds",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Late and disputed: payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "0%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Late and disputed: not made in the reporting period due to a dispute:",
+          "original_displayed_value": "0%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Shortest standard payment periods",
+          "original_displayed_value": "30 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Shortest standard payment periods\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Longest standard payment period",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Longest standard payment period\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Maximum contractual payment period agreed",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Maximum contractual payment period agreed\"]/following-sibling::p[1]"
+        }
+      ],
+      "status": "HOLD original HTML hash drift; no payment semantics/perimeter binding, no normalization of <1%"
+    },
+    {
+      "hold_id": "R132-EZJ-P12",
+      "subject": "EASYJET HOLIDAYS TRANSPORT LIMITED",
+      "legal_company_number": "11931011",
+      "candidate_parent_research_subject": "easyJet plc",
+      "period": "2025-04-01/2025-09-30",
+      "filing_date": "2025-10-29",
+      "scope": "Individual company qualifying contracts, not Group",
+      "source_id": "R132-EZJ-S24",
+      "context_id": "R132-EZJ-C17",
+      "measures": [
+        {
+          "source_label": "Average time taken to pay invoices",
+          "original_displayed_value": "20 days",
+          "original_unit": "days",
+          "basis": "Mean paid-payment time",
+          "location": "//main//p[contains(.,\"Average time taken to pay invoices\")]/strong"
+        },
+        {
+          "source_label": "Invoices paid: within 30 days:",
+          "original_displayed_value": "100%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 31 to 60 days:",
+          "original_displayed_value": "0%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[2]/strong"
+        },
+        {
+          "source_label": "Invoices paid: in 61 days or more:",
+          "original_displayed_value": "0%",
+          "original_unit": "percent by number",
+          "basis": "Number paid; time bucket shares",
+          "location": "//main//h3[normalize-space()=\"Invoices paid:\"]/following-sibling::ul[1]/li[3]/strong"
+        },
+        {
+          "source_label": "Late and disputed: payments due in the reporting period which have not been paid within the agreed period:",
+          "original_displayed_value": "0%",
+          "original_unit": "percent by number",
+          "basis": "Due during period; separate cohort",
+          "location": "//main//h3[normalize-space()=\"Late and disputed:\"]/following-sibling::ul[1]/li[1]/strong"
+        },
+        {
+          "source_label": "Shortest standard payment periods",
+          "original_displayed_value": "30 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Shortest standard payment periods\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Longest standard payment period",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Longest standard payment period\"]/following-sibling::p[1]"
+        },
+        {
+          "source_label": "Maximum contractual payment period agreed",
+          "original_displayed_value": "60 days",
+          "original_unit": "days",
+          "basis": "Declared terms not actual timing",
+          "location": "//main//h3[normalize-space()=\"Maximum contractual payment period agreed\"]/following-sibling::p[1]"
+        }
+      ],
+      "status": "HOLD original HTML hash drift; no payment semantics/perimeter binding, no normalization of <1%"
+    }
+  ],
+  "retained_research": {
+    "branch_head": "a5a333a590203325f110d6c7c39330a73e5d0725",
+    "prior_R131_matrix": {
+      "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+      "blob": "4f24fb1951c7eb8da241030cbd62194f8347a4b3"
+    },
+    "historical_aviation_manifests_screened": 32,
+    "historical_literal_url_positions": 1508,
+    "historical_unique_url_strings": 1270,
+    "qualification": "Bounded historical literal URL screen; one early artifact potentially truncated 102400 chars, not canonical novelty. Prior CH parent identity; no prior GLEIF or individual payment report/ULC URLs found. No prior record rewrite."
+  },
+  "route": "Context-only; no typed original, grant, catalogue, rebind or write."
+}

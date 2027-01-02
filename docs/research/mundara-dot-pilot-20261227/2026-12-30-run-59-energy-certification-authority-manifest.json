@@ -1,0 +1,654 @@
+{
+  "run_index": 59,
+  "wave": 7,
+  "slot_local": "2026-12-30T15:00:00+00:00",
+  "retrieval_date": "2026-12-30",
+  "main": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+  "exact_expected_parent": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authority": "Research only; no certification gate, Source admission, canonical/model/served acceptance or deployment.",
+  "exact_main_tree": "883d20d0656729ab06b44f654c8fbb3e860d85d2",
+  "exact_parent_tree": "c7c3d5f7648cdd1cf1b8953246b21627be9f230a",
+  "exact_calibration_tree": "66ef75e63edff50dbb667986a9291e7b693748b9",
+  "initial_pilot_base": "e89114b9fd070b0e9c2da1db265705203b56ea67",
+  "initial_scope_check": "Complete nontruncated base to exact prior head trees: 940 changed blob paths all directory scope, prospective/post-write verification required.",
+  "source_documents_verified": [
+    {
+      "path": "docs/architecture/enterprise-twin-production/README.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "tree_blob": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/analytical-models.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "tree_blob": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "cios/applications/flora/integration_control.py",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "65cf122f4bff4afd6d33d01360c3452cd96c8d93",
+      "tree_blob": "65cf122f4bff4afd6d33d01360c3452cd96c8d93",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p61_economic_evidence.py",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "834244ad67a2031b5a18ca455f1f853e94395edd",
+      "tree_blob": "834244ad67a2031b5a18ca455f1f853e94395edd",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "architecture/reference-architecture/CIOS-Design-Doctrine.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "c762456b5fd921d06f390bbcb6caa08fc3955484",
+      "tree_blob": "c762456b5fd921d06f390bbcb6caa08fc3955484",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p6_taxonomy.py",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "5dd04642d50cf1954b55c77d6f826253cee1890e",
+      "tree_blob": "5dd04642d50cf1954b55c77d6f826253cee1890e",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "tree_blob": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p62_enterprise_plans.py",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "8bdb95bcd3fdcdb3d8e99586a8e417e3ecf9eb3c",
+      "tree_blob": "8bdb95bcd3fdcdb3d8e99586a8e417e3ecf9eb3c",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/technology-commercial-intelligence.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "d4e4ae25eec70adecf9c529172f5922a081bf0bf",
+      "tree_blob": "d4e4ae25eec70adecf9c529172f5922a081bf0bf",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/presentation-and-quality.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "tree_blob": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/authority-and-factual-use.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "tree_blob": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "tree_blob": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/industry-schedules.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "tree_blob": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p74-p75/DOT-enrichment.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "e133c981f6825668ded3487f89ed81284a9ba3f8",
+      "tree_blob": "e133c981f6825668ded3487f89ed81284a9ba3f8",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/enterprise-intelligence-standard-v2.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "tree_blob": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/lloyds-reference.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d",
+      "tree_blob": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/groe-twin-factory/README.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "33f3d1a5b05fd34f79944d3181b451020bec656d",
+      "tree_blob": "33f3d1a5b05fd34f79944d3181b451020bec656d",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/groe-twin-factory/Self-Review-and-Template-Led-Production.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "e844922155787871c5c46c0019e2f3cdb8155c37",
+      "tree_blob": "e844922155787871c5c46c0019e2f3cdb8155c37",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p74-p75/Implementation-01.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "b8aee714e032316097dc118ea8a793a670b5f0bd",
+      "tree_blob": "b8aee714e032316097dc118ea8a793a670b5f0bd",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/groe-twin-factory/Native-Quality-Refresh.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "e24170fa9b91ddc91d8f0135da5130fd1d57f98a",
+      "tree_blob": "e24170fa9b91ddc91d8f0135da5130fd1d57f98a",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc/Certification-Standard-v0.1.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "f73012364b3defb5e0601e9e7e5f6cde841408e8",
+      "tree_blob": "f73012364b3defb5e0601e9e7e5f6cde841408e8",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/groe-twin-factory/Native-Twin-Quality-Standard.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "10600c49b37565bdc0181ab8c31ef0823b4ae2cc",
+      "tree_blob": "10600c49b37565bdc0181ab8c31ef0823b4ae2cc",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/groe-twin-factory/II-1-industry-intelligence.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "dbd625cc3af76890d88156ad3ffd6a7e5f7acd9d",
+      "tree_blob": "dbd625cc3af76890d88156ad3ffd6a7e5f7acd9d",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p74-p75/README.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "efb269f7ee405318dd0d9eeb361eb0a037c84edd",
+      "tree_blob": "efb269f7ee405318dd0d9eeb361eb0a037c84edd",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p58/README.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7",
+      "tree_blob": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/README.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "ee0cd28d3ad20bb5870e16cad4912180395b32c7",
+      "tree_blob": "ee0cd28d3ad20bb5870e16cad4912180395b32c7",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p61/README.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "f157e8c4e17a4f592a91668086f40b7b9fc04021",
+      "tree_blob": "f157e8c4e17a4f592a91668086f40b7b9fc04021",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p59/README.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "be6af1288962d3602714cf2faf68f0f071cd76e8",
+      "tree_blob": "be6af1288962d3602714cf2faf68f0f071cd76e8",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p72/README.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "629614390b3e58f70b21e25726e77f727e366567",
+      "tree_blob": "629614390b3e58f70b21e25726e77f727e366567",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/government-energy-audit.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "dbf68c9c2158354b1838b5b272926b96a5d22bff",
+      "tree_blob": "dbf68c9c2158354b1838b5b272926b96a5d22bff",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/groe-twin-factory/TD-1-design-studio.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "a7692f3f262c38fc81e7c83b42bc5a952a7667be",
+      "tree_blob": "a7692f3f262c38fc81e7c83b42bc5a952a7667be",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/industry-twins/uk-central-government/Candidate-UK-Central-Government-Industry-Twin-Handover.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "81e850462a039701d0900e8697327aad8d2e41bc",
+      "tree_blob": "81e850462a039701d0900e8697327aad8d2e41bc",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/industry-twins/uk-central-government/UKCG-CDT-00-Delivery-and-Input-Manifest-v1.0.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "1facf2dca9bf573459234b3de77f435460caf953",
+      "tree_blob": "1facf2dca9bf573459234b3de77f435460caf953",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/EasyJet-FY26-review-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "81c64aa7c8904daf81e7647f1b2ed31a5abec933",
+      "tree_blob": "81c64aa7c8904daf81e7647f1b2ed31a5abec933",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Industry-population-calibration-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "4a658c8b7d2ce16babe0f961783b08e40bdf1d6f",
+      "tree_blob": "4a658c8b7d2ce16babe0f961783b08e40bdf1d6f",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Calibration-inventories-v0.1.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "4fac140545e0b883d15a9239c8286a2179c67cdc",
+      "tree_blob": "4fac140545e0b883d15a9239c8286a2179c67cdc",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "knowledge-packs/researcher/missions/UK-Central-Government-Industry-Twin-Mission.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "37a20dee5ade2422936441541907f459555b58a0",
+      "tree_blob": "37a20dee5ade2422936441541907f459555b58a0",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Live-evidence-reconciliation-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "69dd10f8fcfd66190d975a74f648789ab4f22e37",
+      "tree_blob": "69dd10f8fcfd66190d975a74f648789ab4f22e37",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "a2efc8d10fd50876086c967cd733e0703fa86071",
+      "tree_blob": "a2efc8d10fd50876086c967cd733e0703fa86071",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/product/flora-delivery-acceleration/Human-Understanding-Standard-v1.0.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "92a8c6084e0f1aad4b1ca39e91aecac52dd9c522",
+      "tree_blob": "92a8c6084e0f1aad4b1ca39e91aecac52dd9c522",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Lloyds-Q326-reuse-review-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "6e4c4510bd59f9dfcc6e65896ec3badd5ecaff9a",
+      "tree_blob": "6e4c4510bd59f9dfcc6e65896ec3badd5ecaff9a",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "cc877272ae5b558bc4362543d50428a4c082c3ed",
+      "tree_blob": "cc877272ae5b558bc4362543d50428a4c082c3ed",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p59.py",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "e6c381d568df437f16c4b56496748e2292e859dd",
+      "tree_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p58.py",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+      "tree_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p53.py",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "97b3c9356e69fa91cf062706af73c06aaaeb4301",
+      "tree_blob": "97b3c9356e69fa91cf062706af73c06aaaeb4301",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p6_enterprises.py",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "9580c6308662cb4c0d949586ff55a8c44a4c2edf",
+      "tree_blob": "9580c6308662cb4c0d949586ff55a8c44a4c2edf",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/mundara_public_revisions.json",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "9461f04a000c4e00094a9b2179533cc58a01d74c",
+      "tree_blob": "9461f04a000c4e00094a9b2179533cc58a01d74c",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/public-facts-policy/README.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "3216af1465f556f8c703bcd2c98898886df4e6af",
+      "tree_blob": "3216af1465f556f8c703bcd2c98898886df4e6af",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/source_lifecycle.py",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "bd8917a09cb0d55f72ba6d4ef94b80ea96fc092c",
+      "tree_blob": "bd8917a09cb0d55f72ba6d4ef94b80ea96fc092c",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/product/flora-delivery-acceleration/README.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "9ab767b87ec239388a8dd2e067d5483d55d63dfa",
+      "tree_blob": "9ab767b87ec239388a8dd2e067d5483d55d63dfa",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/product/flora-delivery-acceleration/Assessment-and-Validation.md",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "143ba704ae95a0e7b00af7aaa46a5a0441a05b5a",
+      "tree_blob": "143ba704ae95a0e7b00af7aaa46a5a0441a05b5a",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/flora-runtime/f3-646/Source-Use-Register.json",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "3359f9ff71f7671db0f4844d62e357af2b59beb2",
+      "tree_blob": "3359f9ff71f7671db0f4844d62e357af2b59beb2",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    },
+    {
+      "path": "docs/research/mundara-r4/source-captures.json",
+      "ref": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+      "sha": "c9ec5d48efb91fe12d4df8e55a7a3cdd2e05faed",
+      "tree_blob": "c9ec5d48efb91fe12d4df8e55a7a3cdd2e05faed",
+      "verified": true,
+      "method": "exact unchanged blob; locally rehashed"
+    }
+  ],
+  "prior_research_verified": [
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-economic-handoff.md",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "e007b51d480d8b0c21af2996b4d75fd466ca67e6",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "e007b51d480d8b0c21af2996b4d75fd466ca67e6"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-economic-reconciliation.json",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "198f4116ce59b0dad835c1bcf683caa3633f3228",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "198f4116ce59b0dad835c1bcf683caa3633f3228"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "3543891a1c22012ee9d1573e426b9bd11d32c058",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "3543891a1c22012ee9d1573e426b9bd11d32c058"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-handover.md",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "207381cbaea966238669d14dfcba4ed871f61e1f",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "207381cbaea966238669d14dfcba4ed871f61e1f"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "6d28c103ff504d83e91eb6f8640210540e3148ef",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "6d28c103ff504d83e91eb6f8640210540e3148ef"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-retained-inventory.json",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "03e02db6dc98396c4fbef5b354394d5cd9fa0e0e",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "03e02db6dc98396c4fbef5b354394d5cd9fa0e0e"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "d3d75c8a6feabc6eef972c1fc839b6f0e000d018",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "d3d75c8a6feabc6eef972c1fc839b6f0e000d018"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-23-energy-certification-handover.md",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "10890ce93230a31d01fb2c138b35560b5ddbdcea",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "10890ce93230a31d01fb2c138b35560b5ddbdcea"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-29-energy-certification-handover.md",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "d1df415904760184424346f6b595f8f1af16b3b0",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "d1df415904760184424346f6b595f8f1af16b3b0"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-29-energy-certification-industry-observations.json",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "d66f9f643238343c4eef711ff92494ed4a0e4646",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "d66f9f643238343c4eef711ff92494ed4a0e4646"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-35-energy-certification-handover.md",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "0d9f1264a2e1d8dcb18aa221f29f0bcfbf3b91ed",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "0d9f1264a2e1d8dcb18aa221f29f0bcfbf3b91ed"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-35-energy-certification-industry-observations.json",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "efbd1ce425a1ff561d6c8d2365a44706c9a01e05",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "efbd1ce425a1ff561d6c8d2365a44706c9a01e05"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-41-energy-certification-handover.md",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "5b905390269629828a06ffd9b5de29399052147a",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "5b905390269629828a06ffd9b5de29399052147a"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-41-energy-certification-industry-observations.json",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "2a6d41bfaec111cc1f321945b6544ebe6ade2558",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "2a6d41bfaec111cc1f321945b6544ebe6ade2558"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-47-energy-certification-handover.md",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "fd9937fcdc75327f52b2555cb77478ab4f7a34bb",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "fd9937fcdc75327f52b2555cb77478ab4f7a34bb"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-47-energy-certification-industry-observations.json",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "64158fbe4ab89fa907188611a6a376266e3bc04a",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "64158fbe4ab89fa907188611a6a376266e3bc04a"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-53-energy-certification-deduplicated-delta.json",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "ec8f9baa0c019cdf83fa6cc328f78bd95387900e",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "ec8f9baa0c019cdf83fa6cc328f78bd95387900e"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-53-energy-certification-handover.md",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "3922f4b159478bfeb781bafa153bc5dd3e11374f",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "3922f4b159478bfeb781bafa153bc5dd3e11374f"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-53-energy-certification-industry-observations.json",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "9c97ec268572a4f812331528c1c3fc7a40fa6bc3",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "9c97ec268572a4f812331528c1c3fc7a40fa6bc3"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-53-energy-certification-national-grid-observations.json",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "cecc2beb5463c5a42e29df50cba25998a882cd94",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "cecc2beb5463c5a42e29df50cba25998a882cd94"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-53-energy-certification-requirements-and-field-gap-matrix.json",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "ff3898212f52c00548f917772329727b44546650",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "ff3898212f52c00548f917772329727b44546650"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-53-energy-certification-source-manifest.json",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "9dfcdb21b69fad0bf161a0a99142ec9fda0da7e0",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "9dfcdb21b69fad0bf161a0a99142ec9fda0da7e0"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-53-energy-certification-sse-observations.json",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "cccf9312b85208e09964681f0d75db118d013541",
+      "verified": true,
+      "method": "connector exact ref bytes rehashed",
+      "returned": "cccf9312b85208e09964681f0d75db118d013541"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/README.md",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "cc5cb253fedb4b169a367e95a13bb8824ba29247",
+      "verified": true,
+      "method": "rehashed local exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/wave-register.json",
+      "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+      "tree_blob": "9dc0fa00a834dcbef67fdac6ed52f1c2606fd216",
+      "verified": true,
+      "method": "rehashed local exact blob"
+    }
+  ],
+  "accepted_policy": "Exact main CIOS architecture, Product Delivery Doctrine/HUS, accepted Enterprise Twin production contract factual/analytical/industry schedules, P7.5, public facts, Source use/lifecycle, Certification Standard v0.1 and native quality. #829 160 seeds planning only; not a definitive denominator.",
+  "prior_pr_context": "#808/#816/#817 context only; no unmerged authority or change to any other PR.",
+  "previous_register": {
+    "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+    "path": "docs/research/mundara-dot-pilot-20261227/wave-register.json",
+    "blob": "9dc0fa00a834dcbef67fdac6ed52f1c2606fd216"
+  },
+  "previous_README": {
+    "ref": "ff5e6ef408b874a1b2623d7a392f0730aa1a284d",
+    "path": "docs/research/mundara-dot-pilot-20261227/README.md",
+    "blob": "cc5cb253fedb4b169a367e95a13bb8824ba29247"
+  },
+  "current_slot_preflight": "14:00 completed 2026-12-30T14:27:51.199280+00:00; current 15:00 only active at start; no earlier collision exposed; exact head lease."
+}

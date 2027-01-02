@@ -1,0 +1,121 @@
+{
+  "run_index": 128,
+  "wave": 7,
+  "scheduled_slot_local": "2027-01-02T12:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+  "exact_expected_parent": "a51a866d9e6b204fdb08377ccea5dcca2159f1cc",
+  "proposed_calibration_only": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research candidates only. No independent current Source decision, semantic acceptance, canonical/model readback, served coverage, certification, production or schedule mutation.",
+  "factual_groups": 6,
+  "new_candidate_groups": 6,
+  "revalidation_candidate_groups": 0,
+  "metric_positions": 14,
+  "measure_positions": 14,
+  "context_items": 19,
+  "source_pairs": 11,
+  "exact_factual_sources": 3,
+  "held_gaps": 6,
+  "other_route_facts": 9,
+  "industry_profiles_strengthened_partial_candidate": 1,
+  "enterprise_profiles_strengthened": 0,
+  "eligible_retained_reused": 0,
+  "retained_exact_candidate_original_reused_context_only": 1,
+  "prior_source_pairs_newly_typed": 0,
+  "prior_annual_class_comparison_rows_not_duplicated": 6,
+  "held_literal_dash_positions": 1,
+  "held_HMRC_context_positions": 18,
+  "unstable_or_prior_drift_discovery_attempts": 9,
+  "current_independent_requirement_closures_verified": 0,
+  "subject": "UK Banking",
+  "scope": [
+    "United Kingdom; Financial Services Compensation Scheme statutory PRA Deposits funding class SA01 (covered deposit takers including credit unions); class fund movements, not bank issuer or deposit stock",
+    "United Kingdom; Financial Services Compensation Scheme FCA Home Finance Intermediation funding class CLHFI1; home-finance intermediation consumer-protection class, not bank-only or mortgage lender balance sheet"
+  ],
+  "identity_scope": {
+    "exact_native_subject": "UK Banking",
+    "existing_route": "/mundara/uk/banking",
+    "existing_asset": "BK-IND-002",
+    "prior_native_exact": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-113-banking-native-identity-calibration-observations.json",
+      "blob": "6cfe7dadf06cb98b01f52851984a27689d6060a9",
+      "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+      "json_pointer": "$.records"
+    },
+    "legacy_wider_subject": {
+      "name": "UK Banking and wider Financial Services",
+      "historical_receipts_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+        "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+        "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+        "json_pointer": "$.records"
+      },
+      "qualification": "Historical legacy subject and exact groups retained unchanged; no current new identity or relabelled records."
+    },
+    "candidate_scope": [
+      "United Kingdom; Financial Services Compensation Scheme statutory PRA Deposits funding class SA01 (covered deposit takers including credit unions); class fund movements, not bank issuer or deposit stock",
+      "United Kingdom; Financial Services Compensation Scheme FCA Home Finance Intermediation funding class CLHFI1; home-finance intermediation consumer-protection class, not bank-only or mortgage lender balance sheet"
+    ],
+    "principal_classification_limitation": "HMRC population potentially within surcharge eligibility; not a SIC-only, core bank-only, or exact firm identity census. Mixed group activities retained with scope caveat.",
+    "exact_current_planning_identity": {
+      "evidence_sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+      "evidence_url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+      "name": "UK Banking",
+      "public_subject_id": "groe-industry-gb-banking",
+      "scope": "Deposit-taking/credit/payment intermediation; excludes whole SIC K insurance/pensions/asset management and distinguishes UK-regulated entity from global Group.",
+      "type": "industry"
+    },
+    "qualification": "Existing research route only, approved complete role census and exact canonical/readback absent. HMRC whole SIC K held outside strict core perimeter."
+  },
+  "counts": {
+    "factual_groups": 6,
+    "new_candidate_groups": 6,
+    "revalidation_candidate_groups": 0,
+    "metric_positions": 14,
+    "measure_positions": 14,
+    "context_items": 19,
+    "source_pairs": 11,
+    "exact_factual_sources": 3,
+    "held_gaps": 6,
+    "other_route_facts": 9,
+    "industry_profiles_strengthened_partial_candidate": 1,
+    "enterprise_profiles_strengthened": 0,
+    "eligible_retained_reused": 0,
+    "retained_exact_candidate_original_reused_context_only": 1,
+    "prior_source_pairs_newly_typed": 0,
+    "prior_annual_class_comparison_rows_not_duplicated": 6,
+    "held_literal_dash_positions": 1,
+    "held_HMRC_context_positions": 18,
+    "unstable_or_prior_drift_discovery_attempts": 9,
+    "current_independent_requirement_closures_verified": 0
+  },
+  "context_kinds": {
+    "fact_requiring_other_route": 9,
+    "exception": 6,
+    "context": 3,
+    "presentation": 1
+  },
+  "independent_stages": {
+    "source_discovery": "Three annual exact Parliamentary PDFs plus fourth historical comparator, rights and attachment notices verified; 6 whole class-year groups with 14 printed actual signed monetary positions independently assessable by original revision/locator. HMRC same exact revision but inappropriate core scope held; BoE original bytes unstable.",
+    "source_admission": "HOLD current FSCS original prefixes and axes outside finite #861/#862 bank plan; independent exact rights/purpose/audience/operation, source/withdrawal and semantic adjudication required.",
+    "canonical_binding": "Exact research subject UK Banking; #861 startup aggregate HOLD exact_current_twin_inventory_unavailable; #862 current main merged not observed live. Exact current subject/model and canonical novelty not verified.",
+    "model_acceptance": "Independent actual class/perimeter and financial recognition basis review, approved role census and accepted semantic mapping absent.",
+    "served_coverage": "Current evidence-bound native Landscape/Inside/Forces scope and audience/access/withdrawal readback not observed.",
+    "certification_review": "Approved target scope, materiality, exact accepted atomic denominator and current independent assessment not observed; no requirement or certificate completion."
+  },
+  "source_screens": {
+    "counts": {
+      "pairs": 5392,
+      "banking": 989,
+      "cross": 34196,
+      "holds": 37614
+    },
+    "historical_typed_axes": 7961,
+    "prior_distinct_FSCS_semantic_matches": 36,
+    "typed_duplicate_axes": 0,
+    "current_prefix_fit_groups": 0,
+    "literal_semantic_axis_fit_groups": 0
+  },
+  "no_authority": "No new Source grant, semantic acceptance, actual canonical novelty, public-use decision, merge/deploy, production or schedule change."
+}

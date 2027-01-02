@@ -1,0 +1,204 @@
+{
+  "run_index": 96,
+  "wave": 7,
+  "slot_local": "2027-01-01T04:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "5689d3153b90c2a291e551ad8c74be0f74843e52",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only candidate; no Source admission, eligible use extension, canonical/model/served change, certification, integration, release or deployment.",
+  "P6_1": {
+    "accepted_context": "Current main P6 economic-composition: Technology J, related C/M/G, retained DSIT 2024 provisional Digital Sector current-price GVA subgroup shares. Different perimeter from technology providers; J61 components overlap telecom. SIC 2007. Existing held ONS workbook remains held; no new GVA attribution.",
+    "role_partitions": [
+      {
+        "role": "IP licensing vs HPC CPU design/foundry and infrastructure integration/operation",
+        "scope": "Existing Arm route, issuer worldwide IP licensor distinct from SiPearl designer, Bull/Eviden integrator, foundry and EuroHPC/Jülich HPC owner/operator. Separate CPU cluster vs accelerator booster, product announcement, samples, acceptance and actual deployment. No Arm revenue/UK GVA inferred.",
+        "guidance": "Possible J/C/M activity boundaries by establishment, separate EU programme/processor and UK issuer; no inferred SIC/entity UK output or Arm sales from design/programme."
+      },
+      {
+        "role": "Gaming publisher and cloud-enabled platform/content rights",
+        "scope": "Existing Microsoft route; worldwide issuer consolidated gaming segment vs acquired Activision Blizzard perimeter, Xbox products/services and cloud streaming rights separated from Ubisoft licensing scope, geography, competition regulator and contractual state. No UK allocation.",
+        "guidance": "Software publishing, cloud/hosting, retail and IP rights potentially distinct J/G roles. Worldwide acquisition cost and segment gaming revenue never UK host GVA; competition remedy not actual sales."
+      },
+      {
+        "role": "UK software supply and geospatial ecosystem",
+        "scope": "UK Technology ecosystem; official software market source definitions and supplier/product/service role populations, geography, methodology and time windows distinct from SIC J/C/M/G and DSIT Digital Sector GVA. Do not add estimates/non-disjoint role counts or extrapolate.",
+        "guidance": "Software vendor, developer, consultant, distributor, geospatial data owner and user roles may overlap; no sum of overlapping methods/scope, thematic roles versus official SIC. Distinguish estimated turnover, source populations, reported company trading revenue and domestic value added."
+      }
+    ],
+    "additive_candidate_GVA": "none; approved domestic geographic/official classification and exact eligible National Accounts measures needed. No market-share or GVA assumptions."
+  },
+  "P6_2": {
+    "HUS": "Native explanation, precise scope/time/basis, source drill-down and unknowns; preserve existing experience/artwork; no profile shell or production changes.",
+    "existing_routes": {
+      "ARM": "/mundara/uk/technology/arm",
+      "MS": "/mundara/uk/technology/microsoft",
+      "UKT": "/mundara/uk/technology"
+    },
+    "mission_linked_presentations": [
+      {
+        "strand": "ARM",
+        "id": "R96-ARM-C-P62",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+          "json_pointer": "$.context_items[23]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R96-ARM-S-LICPDF",
+            "location": "PDF p.1 licence event"
+          },
+          {
+            "source_id": "R96-ARM-S-BULL",
+            "location": "PDF pp.1–2 first customer sample stage"
+          },
+          {
+            "source_id": "R96-ARM-S-JUPTOP",
+            "location": "JUPITER is expanding"
+          },
+          {
+            "source_id": "R96-ARM-S-CEA",
+            "location": "Dedicated Rhea2 scalar partition"
+          },
+          {
+            "source_id": "R96-ARM-S-MOB",
+            "location": "PDF p.2 conditional later roadmap"
+          }
+        ],
+        "requirement_ids": [
+          "R72-ARM-F04",
+          "R72-ARM-F08",
+          "R72-ARM-F09",
+          "R72-ARM-F11",
+          "R72-ARM-F12",
+          "R72-ARM-F18",
+          "R72-ARM-F19",
+          "R72-ARM-F20",
+          "R72-ARM-F21",
+          "R72-ARM-F29",
+          "R72-ARM-F30",
+          "R72-ARM-P03",
+          "R72-ARM-P05",
+          "R72-ARM-P06",
+          "R72-ARM-M02",
+          "R72-ARM-M04",
+          "R72-ARM-M13",
+          "R72-ARM-M19",
+          "R72-ARM-M20"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "MS",
+        "id": "R96-MS-C-PRESENT",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+          "json_pointer": "$.context_items[18]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R96-MS-S-UIL",
+            "location": "Schedule 1, cl2.1 and 8.1"
+          },
+          {
+            "source_id": "R96-MS-S-RESETSEP",
+            "location": "studio updates"
+          },
+          {
+            "source_id": "R96-MS-S-NINJAREG",
+            "location": "company overview"
+          },
+          {
+            "source_id": "R96-MS-S-SEC25Q2",
+            "location": "Note 17 p30"
+          },
+          {
+            "source_id": "R96-MS-S-SEC26RECAST",
+            "location": "Note 18"
+          }
+        ],
+        "requirement_ids": [
+          "R72-MS-F01",
+          "R72-MS-F02",
+          "R72-MS-F03",
+          "R72-MS-F04",
+          "R72-MS-F05",
+          "R72-MS-F06",
+          "R72-MS-F08",
+          "R72-MS-F10",
+          "R72-MS-F18",
+          "R72-MS-F19",
+          "R72-MS-F20",
+          "R72-MS-F21",
+          "R72-MS-F22",
+          "R72-MS-F24",
+          "R72-MS-F30",
+          "R72-MS-M01",
+          "R72-MS-M02",
+          "R72-MS-M03",
+          "R72-MS-M04",
+          "R72-MS-M05",
+          "R72-MS-M18",
+          "R72-MS-M19",
+          "R72-MS-M20",
+          "R72-MS-P01",
+          "R72-MS-P03",
+          "R72-MS-P05",
+          "R72-MS-P06"
+        ],
+        "group_ids": [
+          "R96-MS-G-Q2FY25",
+          "R96-MS-G-Q2FY24",
+          "R96-MS-G-H1FY25",
+          "R96-MS-G-H1FY24"
+        ]
+      },
+      {
+        "strand": "UKT",
+        "id": "R96-UKT-C-OS-PRESENTATION",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+          "json_pointer": "$.context_items[13]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R96-UKT-S-OS26",
+            "location": "Printed pp.115–116 note 1.14; pp.120–121 note 2"
+          },
+          {
+            "source_id": "R96-UKT-S-SW",
+            "location": "Sections 2.1–2.3, Table 1 & Figures 2, 4, 5, 7"
+          },
+          {
+            "source_id": "R96-UKT-S-GEO",
+            "location": "Background, End notes and Annex A"
+          }
+        ],
+        "requirement_ids": [
+          "UKT-03",
+          "UKT-04",
+          "UKT-05",
+          "UKT-06",
+          "UKT-09",
+          "UKT-11",
+          "UKT-12",
+          "UKT-13",
+          "UKT-14",
+          "UKT-19",
+          "UKT-22",
+          "UKT-23"
+        ],
+        "group_ids": []
+      }
+    ],
+    "held_graphics": "No amount graphic for incomparable scopes, forecasts or conflicted sources; no speculative causal claims or unbound contract state. Candidate only until independent admission/model/served QA."
+  },
+  "separate_workstreams": "Research handoff only. No implementation, integration or other PR mutation."
+}

@@ -1,0 +1,3222 @@
+{
+  "scope": "Research only exact primary revisions; current bundled pins not eligibility; held aliases never admitted",
+  "counts": {
+    "exact_original_pairs": 45,
+    "evidence_linked_pairs": 45,
+    "prior_technology_exact_pairs": 4,
+    "not_in_reconciled_technology_pair_index": 41,
+    "same_literal_url_other_historical_digest_pairs_not_proof_of_revision": 6,
+    "bundled_current_pairs_not_proof_of_eligibility": 0,
+    "held_or_unresolved_source_aliases": 0,
+    "explicit_strand_hold_rows": 36,
+    "prior_failed_response_same_url_pairs_not_revision_changes": 0,
+    "capture_exact_retained_pairs_including_evidence_linked": 0,
+    "failed_capture_attempts": 1,
+    "held_before_request_count": 0,
+    "excluded_held_discovery_response_count": 1,
+    "redirect_only_count": 0,
+    "discovery_only_not_relied_on_count": 11
+  },
+  "exact_revision_pairs": [
+    {
+      "revision_key": "R42-SRC-843abdbe8ec5970d119a",
+      "exact_original_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323924000012/arm-20240331.htm",
+      "sha256": "0a3e6454730dd9761505473082ce20b6b0d83029b052343c28bc6ffc3c186dbc",
+      "prior_technology_revision_match": true,
+      "prior_pair_ref": "TECH-RP-272e91f7d6e0d7c0f7358b",
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-sec24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-ARM-04",
+        "R42-ARM-07",
+        "R42-ARM-10",
+        "R42-ARM-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Arm Holdings plc / SEC EDGAR",
+      "title": "Form 20-F fiscal year ended 31 March 2024",
+      "document_date": "2024-05-29",
+      "reporting_period": "FY2024 and stated comparatives",
+      "source_perimeter": "Arm Holdings plc worldwide consolidated group; US GAAP USD nominal; fiscal year ends 31 March; no Arm Limited standalone or UK output attribution",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-sec24",
+          "retrieved_at": "2026-12-29T10:01:24.625534+00:00",
+          "bytes": 3102405,
+          "http_status": "200",
+          "content_type": "text/html",
+          "operation": "Public original factual research only; no approved Source operation, admission, permissions or serving asserted.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Retained exact annual filing revision rehashed; reporting-vintage changes and precision retained. No inferred UK GVA, legal-company consolidation, currently served or authorized eligibility."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-9f7328d4f48ef3be8352",
+      "exact_original_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323925000016/arm-20250331.htm",
+      "sha256": "c5ebb4d478b705af1c92950ac1e935780bda117173e36861e88aec6bb94763de",
+      "prior_technology_revision_match": true,
+      "prior_pair_ref": "TECH-RP-711975429762fea5c0b81f",
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-sec25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-ARM-07",
+        "R42-ARM-08",
+        "R42-ARM-10",
+        "R42-ARM-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Arm Holdings plc / SEC EDGAR",
+      "title": "Form 20-F fiscal year ended 31 March 2025",
+      "document_date": "2025-05-28",
+      "reporting_period": "FY2025 and stated comparatives",
+      "source_perimeter": "Arm Holdings plc worldwide consolidated group; US GAAP USD nominal; fiscal year ends 31 March; no Arm Limited standalone or UK output attribution",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-sec25",
+          "retrieved_at": "2026-12-29T10:01:24.622225+00:00",
+          "bytes": 3080844,
+          "http_status": "200",
+          "content_type": "text/html",
+          "operation": "Public original factual research only; no approved Source operation, admission, permissions or serving asserted.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Retained exact annual filing revision rehashed; reporting-vintage changes and precision retained. No inferred UK GVA, legal-company consolidation, currently served or authorized eligibility."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-e5efb6fcb266511a67a9",
+      "exact_original_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+      "sha256": "3117bfabb1c03b2ff132a59831400ebecc499a3e72eae2acf3935f6d8159db45",
+      "prior_technology_revision_match": true,
+      "prior_pair_ref": "TECH-RP-bba82881016acf00a4a11e",
+      "prior_technology_same_url_other_digests": [
+        "9abc20dd068a1ba97b94ae8b7f3dd083a2954dc9a1a29f41f659351c0b228e36",
+        "a0cb93cb13135e3e305ea1bb8ff281fc78f8886cd3f691719b661616ad2684f0"
+      ],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [
+        {
+          "sha256": "a0cb93cb13135e3e305ea1bb8ff281fc78f8886cd3f691719b661616ad2684f0",
+          "lifecycle": "current"
+        }
+      ],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-sec26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-ARM-01",
+        "R42-ARM-02",
+        "R42-ARM-03",
+        "R42-ARM-04",
+        "R42-ARM-05",
+        "R42-ARM-06",
+        "R42-ARM-07",
+        "R42-ARM-08",
+        "R42-ARM-09",
+        "R42-ARM-10",
+        "R42-ARM-11",
+        "R42-ARM-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Arm Holdings plc / SEC EDGAR",
+      "title": "Form 20-F fiscal year ended 31 March 2026",
+      "document_date": "2026-05-26",
+      "reporting_period": "FY2026 and stated comparatives",
+      "source_perimeter": "Arm Holdings plc worldwide consolidated group; US GAAP USD nominal; fiscal year ends 31 March; no Arm Limited standalone or UK output attribution",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-sec26",
+          "retrieved_at": "2026-12-29T10:00:11.881149+00:00",
+          "bytes": 3137012,
+          "http_status": "200",
+          "content_type": "text/html",
+          "operation": "Public original factual research only; no approved Source operation, admission, permissions or serving asserted.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Retained exact annual filing revision rehashed; reporting-vintage changes and precision retained. No inferred UK GVA, legal-company consolidation, currently served or authorized eligibility."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-35fb443f2c60764f8d4a",
+      "exact_original_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000142/arm-20260930.htm",
+      "sha256": "274f8c2fc8ffdc5c115320998fb4fc534dd958d30c46a6a7af31fc8e178d12c9",
+      "prior_technology_revision_match": true,
+      "prior_pair_ref": "TECH-RP-6f04df280234d2c903fc7b",
+      "prior_technology_same_url_other_digests": [
+        "8e9c72ed09f61d1963697c0e40cc92d01058c3c6fe953b3272647f1762970be7"
+      ],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-h127"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-ARM-03",
+        "R42-ARM-05",
+        "R42-ARM-06",
+        "R42-ARM-07",
+        "R42-ARM-08",
+        "R42-ARM-10"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Arm Holdings plc / SEC EDGAR",
+      "title": "Form 6-K exhibit unaudited condensed consolidated statements to 30 September 2026",
+      "document_date": "2026-11-04",
+      "reporting_period": "H1 FY2027 and H1 FY2026 comparatives",
+      "source_perimeter": "Arm Holdings plc worldwide consolidated group; unaudited US GAAP; six months to 30 September; USD nominal; not annualised",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-h127",
+          "retrieved_at": "2026-12-29T10:01:24.620231+00:00",
+          "bytes": 1397077,
+          "http_status": "200",
+          "content_type": "text/html",
+          "operation": "Public original factual research only; no approved Source operation, admission, permissions or serving asserted.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Retained exact interim original, not new retrieval; not annualised, plan maxima and functional/accounting classifications separate."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-d36c6fb5c18ea10f4a43",
+      "exact_original_url": "https://www.ukri.org/publications/digital-security-by-design-final-impact-evaluation-report/",
+      "sha256": "8cb84bb26dc1aee1eb068f0520f49f0fb66bb7b1796f49ab90958847affcb7c9",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-dsbdlanding"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-ARM-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UKRI",
+      "title": "Digital Security by Design: final impact evaluation report",
+      "document_date": "2025-10-14",
+      "reporting_period": "Publication date; evaluation dated July 2025",
+      "source_perimeter": "Independent programme evaluation locator",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-dsbdlanding",
+          "retrieved_at": "2026-12-29T22:03:20.737250+00:00",
+          "bytes": 66860,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Research factual paraphrase and exact-original revision verification only; no Source-owner approved operation, audience, eligibility or serving independently established; no raw source reproduced.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Landing date and linked exact PDF only; no separate substantive metric."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-dcb8321ee0743bde3d69",
+      "exact_original_url": "https://www.ukri.org/wp-content/uploads/2025/10/IUK-131025-2025-07-04_DSbD-Final-Impact-Evaluation-Report.pdf",
+      "sha256": "2b2663f79ff8f34972c2ea0deb9f2de79279d17ce9a352f60ab34db2c44223c2",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-dsbd"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-ARM-14",
+        "R42-ARM-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Independent evaluator report for UKRI",
+      "title": "Final Impact Evaluation Report: Digital Security by Design Programme",
+      "document_date": "2025-07-04 (report); 2025-10-14 (UKRI publication)",
+      "reporting_period": "2019 programme and findings through 2024/25; separate survey dates",
+      "source_perimeter": "DSbD programme evaluation; Arm-led Technology Platform Prototype, named partners and separately reported TAP cohort experience",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-dsbd",
+          "retrieved_at": "2026-12-29T22:03:41.677224+00:00",
+          "bytes": 1806898,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Research factual paraphrase and exact-original revision verification only; no Source-owner approved operation, audience, eligibility or serving independently established; no raw source reproduced.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Reported co-investment categories, sample observations and evaluator judgments only; no Arm allocation, commercial sales, certified product or GVA. Distinguish Morello from Sonata/RISC-V."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-28e89162778e0ebcfe85",
+      "exact_original_url": "https://www.apcuk.co.uk/impact/funded-projects/jlr-astech",
+      "sha256": "b7626fa74b245402f812097098d275758f54e3932bff55515c7714e32ed299c2",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-astech"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-ARM-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Advanced Propulsion Centre UK",
+      "title": "JLR – AsTech funded projects",
+      "document_date": "undated living project page retrieved 2026-12-29",
+      "reporting_period": "As retrieved; 2026 round corroborated by dated announcement",
+      "source_perimeter": "JLR–Arm–Codethink project consortium; partner roles not contracts",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-astech",
+          "retrieved_at": "2026-12-29T22:03:20.738104+00:00",
+          "bytes": 90252,
+          "http_status": "200",
+          "content_type": "text/html;charset=utf-8",
+          "operation": "Research factual paraphrase and exact-original revision verification only; no Source-owner approved operation, audience, eligibility or serving independently established; no raw source reproduced.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Project planned activities; no award value to Arm, deployment, terms or savings."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-a8f19cb47968d7d0dde1",
+      "exact_original_url": "https://www.apcuk.co.uk/news-events/news/new-collaborative-rd-projects-unveiled/",
+      "sha256": "33861eef74803d38879a7c240d9b78cedabab0a7d831d3fcbc142aebdda8f8db",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-apc"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-ARM-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Advanced Propulsion Centre UK",
+      "title": "New collaborative R&D projects unveiled",
+      "document_date": "2026-04-09",
+      "reporting_period": "Round announced April 2026",
+      "source_perimeter": "Five projects DRIVE35 round incl ASTech",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-apc",
+          "retrieved_at": "2026-12-29T22:03:20.738680+00:00",
+          "bytes": 92809,
+          "http_status": "200",
+          "content_type": "text/html;charset=utf-8",
+          "operation": "Research factual paraphrase and exact-original revision verification only; no Source-owner approved operation, audience, eligibility or serving independently established; no raw source reproduced.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Cohort-level funding not Arm- or ASTech-specific; no allocation."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-1b6c5ab489640b445080",
+      "exact_original_url": "https://www.codethink.co.uk/news/drive35-announcement.html",
+      "sha256": "167b131059447af054b2deca1412ff2d2d95e8cc65de83948d2bfb5cb1dc7e69",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-codethink"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-ARM-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Codethink",
+      "title": "Collaborate in DRIVE35 project ASTech",
+      "document_date": "2026-04-17",
+      "reporting_period": "Announced 17 April 2026",
+      "source_perimeter": "Codethink participant description of roles for JLR ASTech",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-codethink",
+          "retrieved_at": "2026-12-29T22:03:20.739306+00:00",
+          "bytes": 20740,
+          "http_status": "200",
+          "content_type": "text/html",
+          "operation": "Research factual paraphrase and exact-original revision verification only; no Source-owner approved operation, audience, eligibility or serving independently established; no raw source reproduced.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Issuer-described planned programme and history, no procurement intention, commercial contract, delivered vehicle or realised outcome."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-ee9b493aa6c6013e3efc",
+      "exact_original_url": "https://www.aru.ac.uk/news/aru-arm-ai-lab-powers-up-on-cambridge-campus",
+      "sha256": "da6682d1877fe780e22acef5e69ee3409e592415b97fda3017600a82c3866fca",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-aru"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-ARM-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Anglia Ruskin University",
+      "title": "ARU Arm AI Lab powers up on Cambridge campus",
+      "document_date": "2026-03-16",
+      "reporting_period": "Opening reported 16 March 2026",
+      "source_perimeter": "University facility and collaboration with Arm; no Arm-owned internal estate",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-aru",
+          "retrieved_at": "2026-12-29T22:03:20.740139+00:00",
+          "bytes": 105418,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Research factual paraphrase and exact-original revision verification only; no Source-owner approved operation, audience, eligibility or serving independently established; no raw source reproduced.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Donation unspecified, one co-funded doctoral student at date, intended further collaboration not proven realised finances/outcomes."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-c6b696fae5ae84498b4e",
+      "exact_original_url": "https://www.cam.ac.uk/news/arm-donates-ps3-5-million-for-cambridge-phd-students-to-study-computer-architecture-and",
+      "sha256": "46f23c5b20425a2d72b1c5df0afbbfe8e5b8ba4ec7a5e9f6bbe5860c55769c99",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-cam"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-ARM-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "University of Cambridge",
+      "title": "Arm donates £3.5 million for Cambridge PhD students to study computer architecture and semiconductor design",
+      "document_date": "2024-11-20",
+      "reporting_period": "Announcement November 2024; planned five year support from 2025",
+      "source_perimeter": "University CASCADE research centre donor support",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-cam",
+          "retrieved_at": "2026-12-29T22:03:20.744854+00:00",
+          "bytes": 139688,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Research factual paraphrase and exact-original revision verification only; no Source-owner approved operation, audience, eligibility or serving independently established; no raw source reproduced.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Announcement, not cash receipt schedule or recruitment by Arm."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-c5b4beaed895c4740686",
+      "exact_original_url": "https://www.cl.cam.ac.uk/research/cascade/news/2025-10-15-first-students/",
+      "sha256": "11243b6bd212b9f0323368e0d82d58827921be06f42f88e05bd89c850dba556e",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-camfirst"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-ARM-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "University of Cambridge CASCADE",
+      "title": "CASCADE Centre welcomes first PhD students",
+      "document_date": "2025-10-15",
+      "reporting_period": "October 2025 cohort opening",
+      "source_perimeter": "University CASCADE first cohort supported by industrial funding including Arm and AMD",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-camfirst",
+          "retrieved_at": "2026-12-29T22:05:47.460222+00:00",
+          "bytes": 12767,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Research factual paraphrase and exact-original revision verification only; no Source-owner approved operation, audience, eligibility or serving independently established; no raw source reproduced.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Actual centre starts not Arm-only attribution; not workforce hiring by Arm."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-ba07f85e191dbd8bd694",
+      "exact_original_url": "https://www.kcl.ac.uk/news/kings-partners-with-industry-leader-arm-and-uk-electronics-skills-foundation-to-solve-uks-semiconductor-skills-shortage",
+      "sha256": "290bc66db8a57924102a3f4f880853582764f383c03a3def2482503c7ae22a5c",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-kcl"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-ARM-18"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "King’s College London",
+      "title": "King’s partners with industry leader Arm and UK Electronics Skills Foundation to solve UK semiconductor skills shortage",
+      "document_date": "2023-12-07",
+      "reporting_period": "Programme announcement December 2023",
+      "source_perimeter": "University course development partnership, UKRI funding",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-kcl",
+          "retrieved_at": "2026-12-29T22:03:20.746990+00:00",
+          "bytes": 424604,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Research factual paraphrase and exact-original revision verification only; no Source-owner approved operation, audience, eligibility or serving independently established; no raw source reproduced.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Programme-level grant not Arm-specific receipt; delivery and outcomes not independently established by announcement."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-a6bc04be08c875ab68d5",
+      "exact_original_url": "https://www.cs.manchester.ac.uk/arm-coe/",
+      "sha256": "28feee9c812af07056a8b6645e32343c6e50f00a42a52f1b1e072c2fb1b6d269",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-man"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-ARM-19"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "University of Manchester",
+      "title": "Arm Centre of Excellence",
+      "document_date": "undated living page retrieved 2026-12-29",
+      "reporting_period": "Named project/role listing as retrieved",
+      "source_perimeter": "University of Manchester collaboration with Arm R&D team",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D42-ARM-S-man",
+          "retrieved_at": "2026-12-29T22:03:20.750500+00:00",
+          "bytes": 52009,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Research factual paraphrase and exact-original revision verification only; no Source-owner approved operation, audience, eligibility or serving independently established; no raw source reproduced.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Partner research roles not supplier contract or current deployment; no values imputed."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-a47ee658cd3495cbef21",
+      "exact_original_url": "https://democracy.brent.gov.uk/documents/s156951/Individual%20Member%20Decision%20Form.pdf",
+      "sha256": "7aa17983bb6a5226efe9d44f4f14bd0c5713832b1f759600112f452b26712afd",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-brentdec"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-MS-01"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "London Borough of Brent",
+      "title": "Record of Individual Cabinet Member Decision – authority to award Azure services",
+      "document_date": "2026-05-19",
+      "reporting_period": "May 2026 decision; three-year proposed call-off term",
+      "source_perimeter": "Public decision approval only, subject to call-in; not execution, actual expenditure or legal Microsoft seller.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-brentdec",
+          "retrieved_at": "2026-12-29T22:04:10.802211+00:00",
+          "bytes": 323955,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public decision approval only, subject to call-in; not execution, actual expenditure or legal Microsoft seller."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-821750c80ed6cfacd7b5",
+      "exact_original_url": "https://democracy.brent.gov.uk/documents/s156950/Appendix%202%20-%20Evaluation%20Grid.pdf",
+      "sha256": "ca2b991ae232ba8a9d153351980cbb7f39bd905315df471be95b449e7d63e4dd",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-brentgrid"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-MS-02"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "London Borough of Brent",
+      "title": "Appendix 2 – Azure supply/support evaluation grid",
+      "document_date": "2026-05-19 meeting context; May 2025 printed template",
+      "reporting_period": "May 2026 evaluation, anonymised contractors",
+      "source_perimeter": "Published evaluation criteria and scored anonymised bids; no named bidder score assignment, terms or commercial execution.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-brentgrid",
+          "retrieved_at": "2026-12-29T22:04:10.803300+00:00",
+          "bytes": 622679,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Published evaluation criteria and scored anonymised bids; no named bidder score assignment, terms or commercial execution."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-439df4b667a4d09b4488",
+      "exact_original_url": "https://democracy.kent.gov.uk/documents/s137211/26-00012%20-%20Record%20of%20Decision.pdf",
+      "sha256": "fced832b473ee9b8a6d85f1eac76deb1b86e641124ffb71bcb66c6b348541c18",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-kentdec"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-MS-03"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Kent County Council",
+      "title": "Record of Decision 26/00012 – Microsoft 365 Licences Enterprise Agreement and Azure Consumption 2026–2029",
+      "document_date": "2026-05-08 date printed at signature",
+      "reporting_period": "July 2026–June 2029 proposed renewal",
+      "source_perimeter": "Decision and delegation; forecast costs and named incumbent are not proof of executed award, VAT, utilization or vendor revenue.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-kentdec",
+          "retrieved_at": "2026-12-29T22:04:10.804693+00:00",
+          "bytes": 149209,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Decision and delegation; forecast costs and named incumbent are not proof of executed award, VAT, utilization or vendor revenue."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-4426d62d075ad89e9998",
+      "exact_original_url": "https://www.bytesplc.com/media/o4cjo1gw/btg-annual-report-2025-26.pdf",
+      "sha256": "e46f1ba0995e119c53019caa88c9749288993ba601329d96cb433fe95a487518",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-btg26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-MS-04",
+        "R42-MS-05",
+        "R42-MS-07",
+        "R42-MS-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bytes Technology Group plc",
+      "title": "Annual Report and Accounts 2025/26",
+      "document_date": "2026-05-11 annual accounts authorised",
+      "reporting_period": "FY ended 2026-02-28, comparative FY25",
+      "source_perimeter": "Consolidated reseller group, UK and Ireland sales coverage, not legal-entity Microsoft revenue. Rounded summary differs from exact accounts note.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-btg26",
+          "retrieved_at": "2026-12-29T22:04:10.816666+00:00",
+          "bytes": 9928629,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Consolidated reseller group, UK and Ireland sales coverage, not legal-entity Microsoft revenue. Rounded summary differs from exact accounts note."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-adc4e3b11f23acb38aed",
+      "exact_original_url": "https://www.bytesplc.com/media/0rrbrvsh/btg-interim-results-31-aug-26-rns.pdf",
+      "sha256": "2ea1524debb4be1f49a1489b93a1d4935f63beffc4a1de25526102e7a82fcd0b",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-btgint26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-MS-04",
+        "R42-MS-06",
+        "R42-MS-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bytes Technology Group plc",
+      "title": "Results for six months ended 31 August 2026",
+      "document_date": "2026-10-13",
+      "reporting_period": "H1 FY27 ended 2026-08-31; comparator H1 FY26",
+      "source_perimeter": "Unaudited interim group figures; no annualization or Microsoft revenue attribution; October incentives described as future at publication.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-btgint26",
+          "retrieved_at": "2026-12-29T22:06:05.996670+00:00",
+          "bytes": 537896,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Unaudited interim group figures; no annualization or Microsoft revenue attribution; October incentives described as future at publication."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-1cf89ef6eaba706a8834",
+      "exact_original_url": "https://www.bytesplc.com/media/o5kdkuip/btg_annual_report_and_accounts_fy24.pdf",
+      "sha256": "12ed7ebeeebd4ffd6487b9d990538998faa085946724f49112a0df4c3c152087",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-btg24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-MS-05",
+        "R42-MS-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bytes Technology Group plc",
+      "title": "Annual Report and Accounts 2023/24",
+      "document_date": "2024-05-22 annual accounts authorised",
+      "reporting_period": "FY ended 2024-02-29, comparative FY23",
+      "source_perimeter": "Consolidated reseller group; source-specific GII non-IFRS and revenue net/gross IFRS basis. Going concern approximate vendor dependency not revenue by vendor.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-btg24",
+          "retrieved_at": "2026-12-29T22:04:10.809980+00:00",
+          "bytes": 9479819,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Consolidated reseller group; source-specific GII non-IFRS and revenue net/gross IFRS basis. Going concern approximate vendor dependency not revenue by vendor."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-6f8d64bc9d052a962530",
+      "exact_original_url": "https://www.bytesplc.com/media/zwddfhn0/btg_annual_report_2024_25_full-_dynamic.pdf",
+      "sha256": "20f7d6274cddb3fdd699925fe967285b7558aa3774bd049352294627be053b38",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-btg25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-MS-05",
+        "R42-MS-07",
+        "R42-MS-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bytes Technology Group plc",
+      "title": "Annual Report and Accounts 2024/25",
+      "document_date": "2025-05-12 annual accounts authorised",
+      "reporting_period": "FY ended 2025-02-28, comparative FY24",
+      "source_perimeter": "Consolidated reseller group, no Microsoft revenue attribution.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-btg25",
+          "retrieved_at": "2026-12-29T22:04:10.816242+00:00",
+          "bytes": 12163319,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Consolidated reseller group, no Microsoft revenue attribution."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-9d0a6e9df41ed7ff2d0f",
+      "exact_original_url": "https://www.fca.org.uk/firms/critical-third-parties-strengthening-uk-financial-services",
+      "sha256": "183831ec1a78874dad9060bea55465b7c6558c4642921db30ef4f828f0c2188b",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-ctpfca"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-MS-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Conduct Authority",
+      "title": "Critical Third Parties: Strengthening UK Financial Services",
+      "document_date": "2026-07-10 first published; 2026-11-23 last updated",
+      "reporting_period": "Designation list at 23 Nov 2026",
+      "source_perimeter": "Regulatory scope and designation list, no Microsoft-specific service population or compliance outcome.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-ctpfca",
+          "retrieved_at": "2026-12-29T22:04:15.841652+00:00",
+          "bytes": 167824,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulatory scope and designation list, no Microsoft-specific service population or compliance outcome."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-0cc8b58b58a3a5cd3c38",
+      "exact_original_url": "https://www.legislation.gov.uk/uksi/2026/777/2026-07-13/data.html",
+      "sha256": "2b276a4d74297d33f9d260fcce8788ca4deff363ed49194b44f6ae0c66536229",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-ctpreg"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-MS-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK Parliament / HM Treasury, legislation.gov.uk",
+      "title": "Critical Third Parties (Designation) Regulations 2026, SI 2026/777",
+      "document_date": "2026-07-08 made; in force 2026-07-13; dated revision 2026-07-13",
+      "reporting_period": "Designation effective 13 July 2026",
+      "source_perimeter": "Statutory identity and effective date, not product certification, compliance test, UK statutory accounts or customer census.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-ctpreg",
+          "retrieved_at": "2026-12-29T22:04:10.827769+00:00",
+          "bytes": 9710,
+          "http_status": "200",
+          "content_type": "text/html;charset=utf-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Statutory identity and effective date, not product certification, compliance test, UK statutory accounts or customer census."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-529e1431c17e618c8848",
+      "exact_original_url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss624-november-2024.pdf",
+      "sha256": "b34e43a027bf50f84ebed87b627c8af72e501d862a1829f9846d827be04781d0",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-ctpss"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-MS-10"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England, Prudential Regulation Authority, Financial Conduct Authority",
+      "title": "Supervisory Statement SS6/24 – Operational resilience: Critical third parties to the UK financial sector",
+      "document_date": "2024-11-12 published; rules effective 2025-01-01",
+      "reporting_period": "CTP obligations from entity-designation effective date",
+      "source_perimeter": "Regulator requirements and transition timing; no actual Microsoft filing, test or assessment received.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-ctpss",
+          "retrieved_at": "2026-12-29T22:04:17.066827+00:00",
+          "bytes": 1008628,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulator requirements and transition timing; no actual Microsoft filing, test or assessment received."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-b3bd94ff1a9fcd9ed756",
+      "exact_original_url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/financial-services/2026/07/15/microsoft-designated-a-critical-third-party-to-the-uk-financial-sector/",
+      "sha256": "db6edccc8e4598ee8d805863fb80ebdf4cfd68938d5889d63e702c862bc5c17b",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-ctpmicrosoft"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-MS-10",
+        "R42-MS-11",
+        "R42-MS-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Microsoft (Dave Dadoun)",
+      "title": "Microsoft designated a Critical Third Party to the UK financial sector",
+      "document_date": "2026-07-15",
+      "reporting_period": "July 2026 response after designation",
+      "source_perimeter": "Issuer-reported service capabilities and commitments; not implementation, independent assessment, service-wide controls or current certification.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-ctpmicrosoft",
+          "retrieved_at": "2026-12-29T22:04:16.435970+00:00",
+          "bytes": 278301,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Issuer-reported service capabilities and commitments; not implementation, independent assessment, service-wide controls or current certification."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-a10450e74637b993a2bf",
+      "exact_original_url": "https://www.bankofengland.co.uk/-/media/boe/files/financial-stability-report/2026/financial-stability-report-november-2026",
+      "sha256": "8e06b6c8a02d4fafc42cbdc267ab12a671f0ee286d9d11b7da1bebe5220e10c1",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-fsr"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-MS-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "Financial Stability Report – November 2026",
+      "document_date": "November 2026; exact report title/date as published",
+      "reporting_period": "November 2026 global service incident and regulatory reaction; UK financial system",
+      "source_perimeter": "System-level report; no root cause, service SLA, duration, named individual affected financial institution or proof of MIOL as operational incident owner.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-fsr",
+          "retrieved_at": "2026-12-29T22:04:17.216366+00:00",
+          "bytes": 3162395,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "System-level report; no root cause, service SLA, duration, named individual affected financial institution or proof of MIOL as operational incident owner."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-e580138c6d78d1249085",
+      "exact_original_url": "https://eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
+      "sha256": "e8b49c123580231a7176fe60cc42cf8bc4c076344e53999b2d0bd3754d966c35",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-dora26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-MS-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "European Banking Authority, EIOPA and ESMA",
+      "title": "2026 DORA designation of 19 critical ICT third-party providers",
+      "document_date": "2026-12-16",
+      "reporting_period": "Second annual DORA designation with 2027 adjustments for two other entities",
+      "source_perimeter": "EU regime separate from UK CTP designation, provider census not market shares or direct customer numbers.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-dora26",
+          "retrieved_at": "2026-12-29T22:04:19.276037+00:00",
+          "bytes": 56093,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "EU regime separate from UK CTP designation, provider census not market shares or direct customer numbers."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-5ef86523d02c9375c81e",
+      "exact_original_url": "https://www.eba.europa.eu/sites/default/files/2026-12/06450422-44da-4ea2-893a-2326c9797c89/List%20of%20CTPPs.pdf",
+      "sha256": "d430b641e86eb5968bab17fc7c3fa9a18c7dffa440b2908a8a9270c6928f99a7",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-dorapdf"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-MS-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "European Supervisory Authorities (EBA hosted)",
+      "title": "List of designated critical ICT third-party service providers at Union level",
+      "document_date": "2026-12-16 release attachment; date not printed in attachment",
+      "reporting_period": "2026 DORA designation list",
+      "source_perimeter": "Exact entity entry on Union list; no certification/control evidence or UK economic scope.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R42-MS-S-dorapdf",
+          "retrieved_at": "2026-12-29T22:04:19.512436+00:00",
+          "bytes": 96342,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Exact entity entry on Union list; no certification/control evidence or UK economic scope."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-ace9d23557883b7a6d84",
+      "exact_original_url": "https://www.gov.uk/government/publications/semiconductor-sector-study-2026/semiconductor-sector-study-2026",
+      "sha256": "6ba41d917f267af1c3516a582908c765c1922a8184c4c6f6e47906e062286234",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [
+        "f2e83a2a88b2530ef132c839f6d39a412d11378a239a0c6c1f601497246890db"
+      ],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-SEMI26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-UKT-01",
+        "R42-UKT-02",
+        "R42-UKT-03",
+        "R42-UKT-04",
+        "R42-UKT-05",
+        "R42-UKT-06",
+        "R42-UKT-07",
+        "R42-UKT-08",
+        "R42-UKT-12",
+        "R42-UKT-13",
+        "R42-UKT-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Department for Business, Innovation, Science and Trade / DSIT; commissioned Perspective Economics consortium",
+      "title": "Semiconductor sector study 2026",
+      "document_date": "2026-09-02 HTML update (first published 2026-06-08)",
+      "reporting_period": "2022/23 baseline and latest 2024/25 reference observations; later company capture",
+      "source_perimeter": "Dedicated and diversified UK operational company-list study; not an official SIC or national-accounts partition. Third-party underlying data rights not resolved.",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-SEMI26",
+          "retrieved_at": "2026-12-29T22:03:29.729041+00:00",
+          "bytes": 564057,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-fade6a783db65eb4e2df",
+      "exact_original_url": "https://www.gov.uk/government/publications/semiconductor-sector-study/semiconductor-sector-study",
+      "sha256": "16133b214c2b3445cb528fc9009e8baef463248403bc8e282b3daac0dad82bbe",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-SEMI23"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-UKT-01",
+        "R42-UKT-02",
+        "R42-UKT-04",
+        "R42-UKT-05",
+        "R42-UKT-06",
+        "R42-UKT-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DSIT; commissioned Perspective Economics, Glass.ai and consortium",
+      "title": "Semiconductor sector study 2023",
+      "document_date": "2024-09-26 publication, title changed 2026-09-03",
+      "reporting_period": "2022 financial reference, mixed 2023/24 profile sources",
+      "source_perimeter": "Baseline company and activity estimation; not full-year 2023 financial population, no raw provider data.",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-SEMI23",
+          "retrieved_at": "2026-12-29T22:03:29.731127+00:00",
+          "bytes": 302806,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-5b3581848d919781a1ad",
+      "exact_original_url": "https://www.gov.uk/government/publications/semiconductor-sector-study",
+      "sha256": "e4c0af7d170b726f5193e894c48ffce74ccc9541c4420f3fe21cfd5285e4b3b6",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-SEMI23IDX"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-UKT-01"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DSIT / BIST",
+      "title": "Semiconductor sector study 2023 publication record",
+      "document_date": "2026-09-03 title update; first 2024-09-26",
+      "reporting_period": "baseline document lifecycle",
+      "source_perimeter": "No reinterpretation of title as financial-year period.",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-SEMI23IDX",
+          "retrieved_at": "2026-12-29T22:04:30.490714+00:00",
+          "bytes": 72555,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-c5f81f77c79758f9c9a1",
+      "exact_original_url": "https://www.gov.uk/government/publications/semiconductor-sector-study-2026",
+      "sha256": "80d47fa482e42122be573fde301b4887097298d616a5e8d8de833ac337859982",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-SEMI26IDX"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-UKT-01",
+        "R42-UKT-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DSIT / BIST",
+      "title": "Semiconductor sector study 2026 publication record",
+      "document_date": "2026-09-02 update (first 2026-06-08)",
+      "reporting_period": "publication lifecycle",
+      "source_perimeter": "Publisher revision history; obsolete PDF deleted; no reliance on that PDF.",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-SEMI26IDX",
+          "retrieved_at": "2026-12-29T22:03:29.731990+00:00",
+          "bytes": 69290,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-71f4bf9c6f1bbfe3e7bc",
+      "exact_original_url": "https://assets.publishing.service.gov.uk/media/680f671211d566056bcae946/Semiconductor_Workforce_Research_Report_DSIT_F_AC_April_2025.pdf",
+      "sha256": "11cffe400298e4c70ce1b709416e108b478da315b59c19b72b01ec8738ea9eb2",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-WORKPDF"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-UKT-08",
+        "R42-UKT-09",
+        "R42-UKT-10",
+        "R42-UKT-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DSIT; Perspective Economics, UKESF and collaborators",
+      "title": "UK Semiconductor Workforce Study",
+      "document_date": "2025-04-30 publication (April 2025 edition)",
+      "reporting_period": "2025 workforce profile baseline and modeled 2026–30 demand",
+      "source_perimeter": "Dedicated and selected diversified companies; study-estimated role classifications, survey/HESA and modeled supply/demand assumptions.",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-WORKPDF",
+          "retrieved_at": "2026-12-29T22:04:30.489838+00:00",
+          "bytes": 1721698,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-550a762cd62b823fc78c",
+      "exact_original_url": "https://www.gov.uk/government/publications/uk-semiconductor-workforce-study",
+      "sha256": "e5d214be837245926d38fec78f70dbe042a06cbfaa31710d5ddd462d67e1a967",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-WORKIDX"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-UKT-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DSIT",
+      "title": "UK Semiconductor workforce study publication record",
+      "document_date": "2025-04-30",
+      "reporting_period": "publication record",
+      "source_perimeter": "Exact report link; no raw data redistribution.",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-WORKIDX",
+          "retrieved_at": "2026-12-29T22:03:29.733045+00:00",
+          "bytes": 68944,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-202792482134324bd0b9",
+      "exact_original_url": "https://www.gov.uk/government/publications/uk-semiconductor-workforce-study/uk-semiconductor-workforce-study-executive-summary",
+      "sha256": "ee0719757a94d47dbe38b1950803f214fdfd99ae2cde1b198f410abc2e6efe53",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-WORKSUMMARY"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-UKT-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DSIT",
+      "title": "UK Semiconductor workforce study executive summary",
+      "document_date": "2025-04-30",
+      "reporting_period": "2025 report summary",
+      "source_perimeter": "Publisher summary; fuller exact PDF is metric source.",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-WORKSUMMARY",
+          "retrieved_at": "2026-12-29T22:03:29.739816+00:00",
+          "bytes": 80080,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-dbe698aa04c34b16330e",
+      "exact_original_url": "https://uksemicentre.org.uk/news/6-6m-boost-to-uk-semiconductor-infrastructure",
+      "sha256": "e975d526fff256a86f638a99ff8bf7f3cfd4be975b3c255a13e3a71c38088095",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-UKSCINFRA"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-UKT-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK Semiconductor Centre (UKSC)",
+      "title": "Infrastructure investment update",
+      "document_date": "2026-03-19",
+      "reporting_period": "March 2026 announcement",
+      "source_perimeter": "Funding support/research infrastructure and named recipients; award amounts by recipient and live capability not established.",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-UKSCINFRA",
+          "retrieved_at": "2026-12-29T22:03:33.492955+00:00",
+          "bytes": 28443,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-221147324b9b78111eb6",
+      "exact_original_url": "https://uksemicentre.org.uk/news/uksc-translates-uks-1-1bn-ai-hardware-plan-into-action",
+      "sha256": "fa8fc57319f7c33583525d4841dcda0064e66b787c7ca29e6ec5b2655aa61fa2",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-UKSCDEC"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-UKT-15",
+        "R42-UKT-16",
+        "R42-UKT-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK Semiconductor Centre (UKSC)",
+      "title": "UKSC AI Hardware Plan progress",
+      "document_date": "2026-12-08",
+      "reporting_period": "six months after June plan",
+      "source_perimeter": "Publisher-reported progress, funding and facilitation roles; not evidence of contract execution or paid expenditure.",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-UKSCDEC",
+          "retrieved_at": "2026-12-29T22:03:29.750500+00:00",
+          "bytes": 30026,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-9f3a6a9e78041fb2c215",
+      "exact_original_url": "https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware",
+      "sha256": "871f640fe842775dd27f58b70a80fc33d2782672dd5fa1401561a14a86f60bbd",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [
+        "c7bfd68f9449eb5bf2cc9eb0be48b5ca3d0fa915296a49f40daee1d9db13ba89"
+      ],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-PROGRESSDEC"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-UKT-15",
+        "R42-UKT-16",
+        "R42-UKT-18"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Department for Business, Innovation, Science and Trade",
+      "title": "Six months of AI hardware plan delivery",
+      "document_date": "2026-12-08",
+      "reporting_period": "June–December 2026",
+      "source_perimeter": "Announcement including commitments and reported delivery; no cash outturn/independent award terms.",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-PROGRESSDEC",
+          "retrieved_at": "2026-12-29T22:04:30.493497+00:00",
+          "bytes": 94389,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-97b88d19542ab9c82cee",
+      "exact_original_url": "https://www.ukri.org/what-we-do/browse-our-areas-of-investment-and-support/priority-programme-advanced-connectivity-technologies-semiconductors-and-cybersecurity/",
+      "sha256": "f974d82bb9b8f0b77c4b80ce5d91f491c0e03de6a1a79aac26720d9148ecac91",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-UKRIPRIORITY"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-UKT-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK Research and Innovation",
+      "title": "Priority Programme: Advanced Connectivity Technologies, Semiconductors and Cybersecurity",
+      "document_date": "2026-12-17 last updated",
+      "reporting_period": "December 2026 activity/strategy",
+      "source_perimeter": "Programme activities, mapped roles and planned investments; not audited outcomes or sector GVA.",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-UKRIPRIORITY",
+          "retrieved_at": "2026-12-29T22:03:33.647368+00:00",
+          "bytes": 74265,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-67743fe688be164cb81e",
+      "exact_original_url": "https://aria.org.uk/opportunity-spaces/nature-inspired-computation/scaling-compute/scaling-inference-lab",
+      "sha256": "7fa8d3ff8481c1fc7e15a0f486c204ef3cf8f53472eb66fe2b1dd83c82238132",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-ARIA"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-UKT-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Advanced Research and Invention Agency (ARIA)",
+      "title": "Scaling Inference Lab",
+      "document_date": "Undated living project page (retrieved 2026-12-29)",
+      "reporting_period": "project state as published on retrieval",
+      "source_perimeter": "ARIA funder and CommonAI CIC delivery/technology partner lanes; no independently validated benchmark outcome.",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-ARIA",
+          "retrieved_at": "2026-12-29T22:05:08.558617+00:00",
+          "bytes": 76891,
+          "http_status": "200",
+          "content_type": "text/html",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-dbee1b13882268329a14",
+      "exact_original_url": "https://aria.org.uk/insights/2026/futures-we-can-build",
+      "sha256": "0a58db68330505669763fe347d46167b5fd6f323d0b83e330fedd9e79c21f957",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-ARIAINSIGHTS"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-UKT-16",
+        "R42-UKT-18"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Advanced Research and Invention Agency (ARIA)",
+      "title": "Futures we can build",
+      "document_date": "2026-11-30",
+      "reporting_period": "June–November 2026 programme review",
+      "source_perimeter": "Commitment and test mechanism; no completed evaluation output.",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-ARIAINSIGHTS",
+          "retrieved_at": "2026-12-29T22:05:08.559513+00:00",
+          "bytes": 76345,
+          "http_status": "200",
+          "content_type": "text/html",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-faa8bb8a5fb4091ce3b0",
+      "exact_original_url": "https://uksemicentre.org.uk/news/uksc-and-commonai-partner-to-connect-uk-ai-hardware-with-global-partners",
+      "sha256": "3084df868938cd0078cc31228f0493811036f5b4bf87d547dc73b72e2d8ef1cb",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-COMMONAI"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-UKT-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK Semiconductor Centre (UKSC)",
+      "title": "UKSC and CommonAI partnership",
+      "document_date": "2026-12-10",
+      "reporting_period": "December 2026 partnership state",
+      "source_perimeter": "Published role and usage evidence; live funding wording conflicts with government and ARIA.",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-COMMONAI",
+          "retrieved_at": "2026-12-29T22:04:30.496136+00:00",
+          "bytes": 28836,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-dd957bd04c62ee0e5642",
+      "exact_original_url": "https://uksemicentre.org.uk/news/uk-semiconductor-centre-and-rapidus-sign-memorandum-of-understanding-to-improve-uk-access-to-leading-edge-semiconductor-technologies",
+      "sha256": "7906210d1476b22851e6ebbb0a7c231d310c831521d9914f992215ec875ca62f",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-RAPIDUS"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-UKT-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK Semiconductor Centre (UKSC)",
+      "title": "UKSC and Rapidus memorandum",
+      "document_date": "2026-06-15 (announced 14 June)",
+      "reporting_period": "June 2026 collaboration state",
+      "source_perimeter": "MoU to facilitate access; no fabrication contract, named participant customer or guaranteed capacity.",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-RAPIDUS",
+          "retrieved_at": "2026-12-29T22:04:30.493864+00:00",
+          "bytes": 32763,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-5e5ef85ec9028011c54b",
+      "exact_original_url": "https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future",
+      "sha256": "7aa19021bfe50e8c3ec23df5d7908ef62a1cf2fdab2f0e766ff6aedb582ff194",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [
+        "8d1da197e06249a0826313626c32379b7bcbe737ad492a8fd126266226478d24"
+      ],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-AMC"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-UKT-18"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Department for Business, Innovation, Science and Trade",
+      "title": "Advanced Market Commitment announcement",
+      "document_date": "2026-12-07 publication (6 December announcement)",
+      "reporting_period": "6 December 2026 announced contracts",
+      "source_perimeter": "Retained aggregate and vendor names; no exact executed terms, allocations, delivery, payment or realised jobs.",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-AMC",
+          "retrieved_at": "2026-12-29T22:05:08.559882+00:00",
+          "bytes": 80813,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R42-SRC-fa48b83422615dff32e5",
+      "exact_original_url": "https://www.gov.uk/government/publications/uk-ai-hardware-plan/uk-ai-hardware-plan",
+      "sha256": "85c168c2edaba913979bc1b1fcf2fcf6b882c883e009c40196c4ab7180694744",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [
+        "f322f27d9e6090ea634b595281ae5f6883423709a543f0775473eb056fd3e43b"
+      ],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-HARDWARE"
+        }
+      ],
+      "used_by_group_ids": [
+        "R42-UKT-18"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DSIT / BIST",
+      "title": "UK AI Hardware Plan",
+      "document_date": "2026-06-08",
+      "reporting_period": "June 2026 plan",
+      "source_perimeter": "Policy plan; commitments and mechanisms not completed spend or operational outcomes.",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R42-UKT-HARDWARE",
+          "retrieved_at": "2026-12-29T22:04:30.492302+00:00",
+          "bytes": 191648,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    }
+  ],
+  "held_source_aliases": [],
+  "explicit_strand_hold_cases": [
+    {
+      "strand": "ARM",
+      "id": "R30-H-ARM-01",
+      "state": "held unchanged",
+      "reason": "Arm Limited standalone FY24/FY25/FY26 issuer clean original direct URLs reattempted, all HTTP403. R24-ARM-21–23 indexed-reader only evidence and prior signed-query Companies House predecessor remain held, no bypass. Current legal interim missing. No new legal numeric atom counted.",
+      "source_attempt_refs": [
+        "D30-ARM-S-legal24",
+        "D30-ARM-S-legal25",
+        "D30-ARM-S-legal26"
+      ],
+      "prior_claims": [
+        "D15-ARM-40",
+        "R24-ARM-21",
+        "R24-ARM-22",
+        "R24-ARM-23"
+      ],
+      "next_action": "Source owner/issuer-approved clean original exact revisions, hashes, retrieval conditions and permission; separately obtain latest legal interim and consolidation-to-UK activity/establishment boundary."
+    },
+    {
+      "strand": "ARM",
+      "id": "R30-H-ARM-02",
+      "state": "hold current clause/provenance uncertainty",
+      "reason": "IPLA/consulting/governance executed original contract exhibits are redacted; no complete subsequent amendment chain, actual fulfillment, missing commercial SOW terms, rights or active expiry verified. Only public described original provisions with date and current FY26 issuer confirmation are research candidates. Do not extrapolate redactions.",
+      "next_action": "Independently establish lawful amendment/revision currentness and approved role scope before modelling; do not seek confidential data or infer rights."
+    },
+    {
+      "strand": "ARM",
+      "id": "R30-H-ARM-03",
+      "state": "held publisher rights and comparative metrics",
+      "reason": "Arm newsroom informational noncommercial/personal-use limitation preserved; earlier Signal65 commissioned benchmark use conditions remain held (D15-ARM-38). No comparative performance score, commercial serving, new commercial intent or product metric from held benchmark; Arm product factual paraphrase for independent research only.",
+      "next_action": "Independent source-owner rights/operation and benchmark measurement validation, actual delivered deployment data; suppress commercial projection."
+    },
+    {
+      "strand": "ARM",
+      "id": "R30-H-ARM-04",
+      "state": "held unresolved named entities",
+      "reason": "Unnamed agency sales counterparty, October 2026 semiconductor purchaser/supplier/November capacity provider remain unresolved; no guessed names, role conflation or contract state promotion. Parent UK/operations and wider geographic attribution remain open.",
+      "next_action": "Exact lawful counterparty disclosure plus contract state and separate legal endpoints; preserve related-party identity and scope; no GVA inferred."
+    },
+    {
+      "strand": "ARM",
+      "id": "R30-H-ARM-05",
+      "state": "held access attempts, not evidence",
+      "reason": "AWS and Google Cloud Blog primary URLs attempted but HTTP403; prior X9gdz and Axion evidence not duplicated. Google corporate original source captured separately to narrow TPU 8tx host perimeter only. No query-bearing paths followed.",
+      "source_attempt_refs": [
+        "D30-ARM-S-graviton",
+        "D30-ARM-S-gravitonga",
+        "D30-ARM-S-gravitonproduct",
+        "D30-ARM-S-gcloud"
+      ],
+      "next_action": "Use exact lawful primary original access or retained eligible observation if verified; do not substitute query-bearing routes."
+    },
+    {
+      "strand": "ARM",
+      "id": "R30-H-ARM-06",
+      "state": "independent governance open",
+      "reason": "Source admission, current lifecycle/withdrawal, owner-approved operation, audience and scope; P7.5 handoff; canonical identity; actual typed model, served journey and independent review all open. TPC004 integration gate and prior ONS query-bearing workbook hold preserved.",
+      "next_action": "Separate owner, researcher/architect and Source review; no integration task, Source mutation, certification or deployment authorized."
+    },
+    {
+      "strand": "ARM",
+      "id": "R36-H-ARM-01",
+      "state": "held exact product currentness and scope",
+      "reason": "M33 assessment/surveillance outcome not verified; M85 current cancellation/lifecycle and test report not confirmed; FuSa issuer claims lack independent certificates/revision/scope. PSA historic records need independent lifecycle review.",
+      "next_action": "Acquire ordered current official reports, exact versions, integrator safety cases, lawful eligibility; do not infer expiry, renewal, active certification or CIOS seal."
+    },
+    {
+      "strand": "ARM",
+      "id": "R36-H-ARM-02",
+      "state": "held deployment and contract census",
+      "reason": "Actual industry customer and supplier legal relationships, contracting state, reported volumes and payment terms unknown for ST, Winbond, HPE/NVIDIA and downstream user chain; no Arm internal operational estate or measurable control effectiveness obtained.",
+      "next_action": "Exact counterpart/contract and deployment disclosures, actual current customer roles, audit controls and measured outcomes; no pipeline or opportunity invented."
+    },
+    {
+      "strand": "ARM",
+      "id": "R36-H-ARM-03",
+      "state": "held comparative legal economics and system usage",
+      "reason": "No additional comparative statutory/interim original captured; retained UK/GVA and $1m finance-income gap held; Bristol approximate reports near/above 4,000 not reconciled; TOP500 distinct configurations cannot be an Arm comparable-performance series.",
+      "next_action": "Source-owner approved clean Arm Limited accounts and lawful comparable legal economics; use directly comparable operational measures and independently reconcile usage count definitions."
+    },
+    {
+      "strand": "ARM",
+      "id": "R42-H-ARM-01",
+      "state": "held tax geography and UK legal perimeter",
+      "reason": "No direct legal-company clean original or resident establishment attribution re-opened. UK/foreign US GAAP tax jurisdiction partitions, cash taxes and global group economics are not UK GVA. No additive tax/employee/operating component.",
+      "next_action": "Independent owner-approved original statutory history and interim, legal consolidation and UK establishment output/consumption methodology, tax geography reconciliation."
+    },
+    {
+      "strand": "ARM",
+      "id": "R42-H-ARM-02",
+      "state": "held execution/accountability and role census",
+      "reason": "No name inferred for cloud provider; confidential contract schedule and October engineering plan actual outcomes remain missing. Named educational/research project partners are role-level only. No Arm-specific grant/co-investment allocations or named commercial contract binding.",
+      "next_action": "Obtain exact current approved programme and corporate operating/contract disclosure for actual delivery, counterpart and financial attribution; independently assess rights and currentness."
+    },
+    {
+      "strand": "ARM",
+      "id": "R42-H-ARM-03",
+      "state": "held exact use authority / discovery-only pages",
+      "reason": "Qualcomm capture was a marketing metadata stub, not substantive evidence; DSbD outcomes landing no new claim. No reuse/admission or inference from either. Previously held URLs were not fetched.",
+      "next_action": "If required, locate and independently approve substantive original source, preserving query-bearing and previous hold restrictions."
+    },
+    {
+      "strand": "MS",
+      "hold": "Query-bearing ONS workbook remains on hold; no download or use. Source owner admission, purpose, audience, identity and withdrawal state not independently verified; exact public originals are candidates only."
+    },
+    {
+      "strand": "MS",
+      "hold": "Microsoft Limited signed UK accounts FY24–25 and FY26 when published remain held/missing; prior Companies House query-bearing/redirect filing originals not revisited. Group consolidated figures and UK FY23 ESG denominator are not substitutes. Clean Irish corporate annual accounts and regional legal scope still missing."
+    },
+    {
+      "strand": "MS",
+      "hold": "Latest Q1 SEC exact same locator prior digest differs; manifest records both captured identities, no replacement or admission. Independently reconcile byte revision and claim location."
+    },
+    {
+      "strand": "MS",
+      "hold": "NGET report/other primary attachment access blocked (403), nscale page failed (503); use only separately clean Ofgem licence and official notices, no exact inaccessible relation claim."
+    },
+    {
+      "strand": "MS",
+      "hold": "Current role/reporting assignments, actual Metaswitch successor scope, named counterparty legal endpoints, actual delivery/contract commercial lifecycle and UK service outcome coverage unresolved."
+    },
+    {
+      "strand": "MS",
+      "hold": "TPC-004 independent live inventory/two-cycle integration gate open; no Integration Dot, schema, source, runtime, or production alteration."
+    },
+    {
+      "strand": "MS",
+      "hold": "Microsoft signing/UK MCA local LRD registration entity, signed FY24–26 UK company and other UK entity accounts, related parties and exact tax/geography/currency reconciliation remain missing/held. Store channel and billing documentation do not prove statutory scope."
+    },
+    {
+      "strand": "MS",
+      "hold": "Azure public data residency and Cobalt blog direct pages returned 403, so no claim relying on those originals; M365 residency/FAQ clean paths redirected to query-bearing transport and were not followed. UK G-Cloud authenticated assurance report not requested or inspected. Anchor award clean original returned 403; existing payment not repeated. Do not compare contradictory planned expansion counts without both exact sources."
+    },
+    {
+      "strand": "MS",
+      "hold": "Arm Cobalt same locator changed digest vs bundled retained source revision; not replacement or prior eligibility. CMA case and Home Office same-locator bytes differed; not reused factual claims; unchanged original CMA B independently matched and used only for new method atoms."
+    },
+    {
+      "strand": "MS",
+      "hold": "No actual UK cloud incident affected-customer count, availability/SLA, compensation, UK installed compute/site/energy/capex data or tested residency; future remediation and efficiency forecast not actual. No new commercial intent, contract economics or source rights."
+    },
+    {
+      "strand": "MS",
+      "hold": "Current Microsoft UK legal entity accounts remain prior held; no signed/query-bearing access or transport bypass. Actual UK LRD seller, upstream pass-through, group/geography, intercompany, corporation tax and scope unresolved; do not allocate buyer award budgets to Microsoft turnover or GVA."
+    },
+    {
+      "strand": "MS",
+      "hold": "Brent and Kent decision pages query-bearing not accessed; clean reports recommendations only. NAO public OCDS award exact but performance unverified. Haringey anonymised winner and date contradictions in official report not repaired by assumption. Oldham, UKAD (403) and GCA (404) failed; no claims based on these sources. Phoenix G-Cloud 404. No named upstream legal entity or commercial opportunity inferred."
+    },
+    {
+      "strand": "MS",
+      "hold": "Care trusts publisher-reported workflow and pilot outcomes; unknown cohort overlaps with national NHS programme, utilization, contract, control and patient outcome. Registry self-certified, not formal product or Source approval. Barts threshold lack baseline and method. No cross-trust aggregation."
+    },
+    {
+      "strand": "MS",
+      "hold": "Thames Valley Park adjacent authority HTML shell yielded no substantive application record; only clean town-council notices and proposal brochure used. Developer/owner/tenant/power contractor and actual application decision remain held; no attribution to Microsoft based on campus address."
+    },
+    {
+      "strand": "MS",
+      "hold": "Haringey Nov 2026 forward-plan PDF original returned HTTP 503; withheld novation identity, no new claim. Do not retry held original silently; retrieve separately clean public council decision under owner review."
+    },
+    {
+      "strand": "MS",
+      "hold": "BTG GII and IFRS revenue differ; FY26 rounded headline not used as exact value. Independent comparable measure basis, legal customer-seller relation and UK allocation still held. No vendor-specific exact interim concentration/cost or executed award."
+    },
+    {
+      "strand": "MS",
+      "hold": "HM Treasury announcement https://www.gov.uk/government/news/uk-financial-system-strengthened-with-new-safeguards-for-major-technology-providers changed bytes relative to retained TECH-RP-463f82dadb9fc5899de192; held for independent revision review, no affected claims counted. Named person from announcement not advanced."
+    },
+    {
+      "strand": "MS",
+      "hold": "MIOL statutory designation is not actual controls achievement. Service population, mapping, named customers, evidence of assessments/tests, contracts and precise EU/UK distinctions require independent action; actual November incident root cause and individual effects not verified."
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-H01",
+      "hold": "2026 publication index states superseded PDF deleted, never fetch. Current HTML changed byte revision, not proof of semantic change. Third annual comparable and latest interim not available from two-vintage study; methodology/vintage remains distinct."
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-H02",
+      "hold": "295 dedicated vs HQ 209+88=297, revenue Table 4.1 row/total £400m discrepancy, large direct employment share 61 vs 66 and matched concentration vs all companies, baseline total malformed in supply-chain Table 3.2. No imputation or comparable headline chart."
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-H03",
+      "hold": "GVA comparison and earlier adjusted cohort discrepancy conserved; no allocation to official mosaic, no held ONS query-bearing workbook. Study role and company size labels not regulatory SIC. No 2026 SIC migration assumed."
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-H04",
+      "hold": "Workforce 27,245 broader selected company population, not dedicated 16,350; estimates, flow projections and appendix presentation differences remain distinct. No realised vacancy or outcomes inferred."
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-H05",
+      "hold": "SIL £25m additional wording on 10 Dec differs from 8 Dec total £25m up from £20m. Separately ARIA £50m. No payment verification. No aggregate programme money double count; prior TC5-UK01/02 state only revalidation."
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-H06",
+      "hold": "Exact source owner approval, third-party data purpose/audience/rights, Source lifecycle and canonical binding independent review; all current captures candidate-only, not eligibility. Do not use descriptive research for unsourced commercial relationships."
+    }
+  ],
+  "unmatched_group_refs": [],
+  "missing_exact_revision_or_locator_refs": [],
+  "capture_attempts": [
+    {
+      "strand": "ARM",
+      "id": "D42-ARM-S-dsbdlanding",
+      "key": "dsbdlanding",
+      "url": "https://www.ukri.org/publications/digital-security-by-design-final-impact-evaluation-report/",
+      "retrieved_at": "2026-12-29T22:03:20.737250+00:00",
+      "final_url": "https://www.ukri.org/publications/digital-security-by-design-final-impact-evaluation-report/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 66860,
+      "sha256": "8cb84bb26dc1aee1eb068f0520f49f0fb66bb7b1796f49ab90958847affcb7c9",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ukri.org/publications/digital-security-by-design-final-impact-evaluation-report/",
+          "status": 200
+        }
+      ],
+      "title": "Digital Security by Design: final impact evaluation report – UKRI UK Research and Innovation home",
+      "meta_date": [],
+      "used_in_observations": true,
+      "raw_retained": false,
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "ARM",
+      "id": "D42-ARM-S-astech",
+      "key": "astech",
+      "url": "https://www.apcuk.co.uk/impact/funded-projects/jlr-astech",
+      "retrieved_at": "2026-12-29T22:03:20.738104+00:00",
+      "final_url": "https://www.apcuk.co.uk/impact/funded-projects/jlr-astech",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 90252,
+      "sha256": "b7626fa74b245402f812097098d275758f54e3932bff55515c7714e32ed299c2",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.apcuk.co.uk/impact/funded-projects/jlr-astech",
+          "status": 200
+        }
+      ],
+      "title": "JLR - AsTech - APC",
+      "meta_date": [],
+      "used_in_observations": true,
+      "raw_retained": false,
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "ARM",
+      "id": "D42-ARM-S-apc",
+      "key": "apc",
+      "url": "https://www.apcuk.co.uk/news-events/news/new-collaborative-rd-projects-unveiled/",
+      "retrieved_at": "2026-12-29T22:03:20.738680+00:00",
+      "final_url": "https://www.apcuk.co.uk/latest/articles/new-collaborative-rd-projects-unveiled/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 92809,
+      "sha256": "33861eef74803d38879a7c240d9b78cedabab0a7d831d3fcbc142aebdda8f8db",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.apcuk.co.uk/news-events/news/new-collaborative-rd-projects-unveiled/",
+          "status": 301
+        },
+        {
+          "url": "https://www.apcuk.co.uk/latest/articles/new-collaborative-rd-projects-unveiled/",
+          "status": 200
+        }
+      ],
+      "title": "New collaborative R&D projects unveiled - APC",
+      "meta_date": [],
+      "used_in_observations": true,
+      "raw_retained": false,
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "ARM",
+      "id": "D42-ARM-S-codethink",
+      "key": "codethink",
+      "url": "https://www.codethink.co.uk/news/drive35-announcement.html",
+      "retrieved_at": "2026-12-29T22:03:20.739306+00:00",
+      "final_url": "https://www.codethink.co.uk/news/drive35-announcement.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 20740,
+      "sha256": "167b131059447af054b2deca1412ff2d2d95e8cc65de83948d2bfb5cb1dc7e69",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.codethink.co.uk/news/drive35-announcement.html",
+          "status": 200
+        }
+      ],
+      "title": "Codethink Collaborate in DRIVE35 Project ASTech Software Defined Vehicle Technologies | Codethink",
+      "meta_date": [],
+      "used_in_observations": true,
+      "raw_retained": false,
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "ARM",
+      "id": "D42-ARM-S-aru",
+      "key": "aru",
+      "url": "https://www.aru.ac.uk/news/aru-arm-ai-lab-powers-up-on-cambridge-campus",
+      "retrieved_at": "2026-12-29T22:03:20.740139+00:00",
+      "final_url": "https://www.aru.ac.uk/news/aru-arm-ai-lab-powers-up-on-cambridge-campus",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 105418,
+      "sha256": "da6682d1877fe780e22acef5e69ee3409e592415b97fda3017600a82c3866fca",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.aru.ac.uk/news/aru-arm-ai-lab-powers-up-on-cambridge-campus",
+          "status": 200
+        }
+      ],
+      "title": "ARU Arm AI Lab powers up on Cambridge campus - ARU",
+      "meta_date": [],
+      "used_in_observations": true,
+      "raw_retained": false,
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "ARM",
+      "id": "D42-ARM-S-cam",
+      "key": "cam",
+      "url": "https://www.cam.ac.uk/news/arm-donates-ps3-5-million-for-cambridge-phd-students-to-study-computer-architecture-and",
+      "retrieved_at": "2026-12-29T22:03:20.744854+00:00",
+      "final_url": "https://www.cam.ac.uk/news/arm-donates-ps3-5-million-for-cambridge-phd-students-to-study-computer-architecture-and",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 139688,
+      "sha256": "46f23c5b20425a2d72b1c5df0afbbfe8e5b8ba4ec7a5e9f6bbe5860c55769c99",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.cam.ac.uk/news/arm-donates-ps3-5-million-for-cambridge-phd-students-to-study-computer-architecture-and",
+          "status": 200
+        }
+      ],
+      "title": "Arm donates £3.5 million for Cambridge PhD students to study computer architecture and semiconductor design | University of Cambridge",
+      "meta_date": [],
+      "used_in_observations": true,
+      "raw_retained": false,
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "ARM",
+      "id": "D42-ARM-S-kcl",
+      "key": "kcl",
+      "url": "https://www.kcl.ac.uk/news/kings-partners-with-industry-leader-arm-and-uk-electronics-skills-foundation-to-solve-uks-semiconductor-skills-shortage",
+      "retrieved_at": "2026-12-29T22:03:20.746990+00:00",
+      "final_url": "https://www.kcl.ac.uk/news/kings-partners-with-industry-leader-arm-and-uk-electronics-skills-foundation-to-solve-uks-semiconductor-skills-shortage",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 424604,
+      "sha256": "290bc66db8a57924102a3f4f880853582764f383c03a3def2482503c7ae22a5c",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.kcl.ac.uk/news/kings-partners-with-industry-leader-arm-and-uk-electronics-skills-foundation-to-solve-uks-semiconductor-skills-shortage",
+          "status": 200
+        }
+      ],
+      "title": "King's partners with industry leader Arm and UK Electronics Skills Foundation to solve UK's semiconductor skills shortage | King's College London",
+      "meta_date": [],
+      "used_in_observations": true,
+      "raw_retained": false,
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "ARM",
+      "id": "D42-ARM-S-man",
+      "key": "man",
+      "url": "https://www.cs.manchester.ac.uk/arm-coe/",
+      "retrieved_at": "2026-12-29T22:03:20.750500+00:00",
+      "final_url": "https://www.cs.manchester.ac.uk/arm-coe/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 52009,
+      "sha256": "28feee9c812af07056a8b6645e32343c6e50f00a42a52f1b1e072c2fb1b6d269",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.cs.manchester.ac.uk/arm-coe/",
+          "status": 200
+        }
+      ],
+      "title": "Arm Centre of Excellence - Department of Computer Science - The University of Manchester",
+      "meta_date": [],
+      "used_in_observations": true,
+      "raw_retained": false,
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "ARM",
+      "id": "D42-ARM-S-qual",
+      "key": "qual",
+      "url": "https://www.qualcomm.com/news/releases/2026/01/qualcomm-s-ie_iot-expansion-is-complete--edge-ai-unleashed-for-d",
+      "retrieved_at": "2026-12-29T22:03:20.752723+00:00",
+      "final_url": "https://www.qualcomm.com/news/releases/2026/01/qualcomm-s-ie_iot-expansion-is-complete--edge-ai-unleashed-for-d",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 12613,
+      "sha256": "a5e79d399ab068b0e65416eb38545c9e29a08b205d66bf14d311f737ba8f3c3c",
+      "source_status": "discovery only; not evidence",
+      "redirect_chain": [
+        {
+          "url": "https://www.qualcomm.com/news/releases/2026/01/qualcomm-s-ie_iot-expansion-is-complete--edge-ai-unleashed-for-d",
+          "status": 200
+        }
+      ],
+      "title": "Qualcomm’s IE‑IoT Expansion Is Complete: Edge AI Unleashed for Developers, Enterprises & OEMs | Qualcomm",
+      "meta_date": [],
+      "used_in_observations": false,
+      "raw_retained": false,
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "ARM",
+      "id": "D42-ARM-S-dsbd",
+      "key": "dsbd",
+      "url": "https://www.ukri.org/wp-content/uploads/2025/10/IUK-131025-2025-07-04_DSbD-Final-Impact-Evaluation-Report.pdf",
+      "retrieved_at": "2026-12-29T22:03:41.677224+00:00",
+      "final_url": "https://www.ukri.org/wp-content/uploads/2025/10/IUK-131025-2025-07-04_DSbD-Final-Impact-Evaluation-Report.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1806898,
+      "sha256": "2b2663f79ff8f34972c2ea0deb9f2de79279d17ce9a352f60ab34db2c44223c2",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ukri.org/wp-content/uploads/2025/10/IUK-131025-2025-07-04_DSbD-Final-Impact-Evaluation-Report.pdf",
+          "status": 200
+        }
+      ],
+      "used_in_observations": true,
+      "raw_retained": false,
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "ARM",
+      "id": "D42-ARM-S-dsbdoutcome",
+      "key": "dsbdoutcome",
+      "url": "https://www.ukri.org/publications/digital-security-by-design-dsbd-programme-outcomes/",
+      "retrieved_at": "2026-12-29T22:03:41.678266+00:00",
+      "final_url": "https://www.ukri.org/publications/digital-security-by-design-dsbd-programme-outcomes/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 66728,
+      "sha256": "c241433e3a6fb736a3a46ced7410d8e942f1a6522a44f070474ece74c4ea12d6",
+      "source_status": "discovery only; not evidence",
+      "redirect_chain": [
+        {
+          "url": "https://www.ukri.org/publications/digital-security-by-design-dsbd-programme-outcomes/",
+          "status": 200
+        }
+      ],
+      "title": "Digital Security by Design (DSbD) programme outcomes – UKRI UK Research and Innovation home",
+      "meta_date": [],
+      "used_in_observations": false,
+      "raw_retained": false,
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "ARM",
+      "id": "D42-ARM-S-camfirst",
+      "key": "camfirst",
+      "url": "https://www.cl.cam.ac.uk/research/cascade/news/2025-10-15-first-students/",
+      "retrieved_at": "2026-12-29T22:05:47.460222+00:00",
+      "final_url": "https://www.cl.cam.ac.uk/research/cascade/news/2025-10-15-first-students/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 12767,
+      "sha256": "11243b6bd212b9f0323368e0d82d58827921be06f42f88e05bd89c850dba556e",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.cl.cam.ac.uk/research/cascade/news/2025-10-15-first-students/",
+          "status": 200
+        }
+      ],
+      "title": "CASCADE Centre welcomes first PhD students | CASCADE",
+      "meta_date": [],
+      "used_in_observations": true,
+      "raw_retained": false,
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-brentdec",
+      "key": "brentdec",
+      "url": "https://democracy.brent.gov.uk/documents/s156951/Individual%20Member%20Decision%20Form.pdf",
+      "retrieved_at": "2026-12-29T22:04:10.802211+00:00",
+      "final_url": "https://democracy.brent.gov.uk/documents/s156951/Individual%20Member%20Decision%20Form.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 323955,
+      "sha256": "7aa17983bb6a5226efe9d44f4f14bd0c5713832b1f759600112f452b26712afd",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://democracy.brent.gov.uk/documents/s156951/Individual%20Member%20Decision%20Form.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-brentgrid",
+      "key": "brentgrid",
+      "url": "https://democracy.brent.gov.uk/documents/s156950/Appendix%202%20-%20Evaluation%20Grid.pdf",
+      "retrieved_at": "2026-12-29T22:04:10.803300+00:00",
+      "final_url": "https://democracy.brent.gov.uk/documents/s156950/Appendix%202%20-%20Evaluation%20Grid.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 622679,
+      "sha256": "ca2b991ae232ba8a9d153351980cbb7f39bd905315df471be95b449e7d63e4dd",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://democracy.brent.gov.uk/documents/s156950/Appendix%202%20-%20Evaluation%20Grid.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-kentdec",
+      "key": "kentdec",
+      "url": "https://democracy.kent.gov.uk/documents/s137211/26-00012%20-%20Record%20of%20Decision.pdf",
+      "retrieved_at": "2026-12-29T22:04:10.804693+00:00",
+      "final_url": "https://democracy.kent.gov.uk/documents/s137211/26-00012%20-%20Record%20of%20Decision.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 149209,
+      "sha256": "fced832b473ee9b8a6d85f1eac76deb1b86e641124ffb71bcb66c6b348541c18",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://democracy.kent.gov.uk/documents/s137211/26-00012%20-%20Record%20of%20Decision.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-kentrept",
+      "key": "kentrept",
+      "url": "https://democracy.kent.gov.uk/documents/s137212/26-00012%20-%20Decision%20Report.pdf",
+      "retrieved_at": "2026-12-29T22:04:10.807275+00:00",
+      "final_url": "https://democracy.kent.gov.uk/documents/s137212/26-00012%20-%20Decision%20Report.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 104588,
+      "sha256": "54d808e6d101776dee58cc892fa561f4b0389c1f69fe472b3833f7ef5ea9f1ca",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://democracy.kent.gov.uk/documents/s137212/26-00012%20-%20Decision%20Report.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-haringnov",
+      "key": "haringnov",
+      "url": "https://www.minutes.haringey.gov.uk/documents/s161701/APPENDIX%20B%20-%204%20November%202026%20-%2028%20February%202027%20-%20Statutory%20Forward%20Plan%20-%20Version%206%20Leader%20of%20the.pdf",
+      "retrieved_at": "2026-12-29T22:04:10.808316+00:00",
+      "final_url": "https://www.minutes.haringey.gov.uk/documents/s161701/APPENDIX%20B%20-%204%20November%202026%20-%2028%20February%202027%20-%20Statutory%20Forward%20Plan%20-%20Version%206%20Leader%20of%20the.pdf",
+      "http_status": 503,
+      "content_type": "",
+      "bytes": 62,
+      "sha256": null,
+      "source_status": "held/not admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.minutes.haringey.gov.uk/documents/s161701/APPENDIX%20B%20-%204%20November%202026%20-%2028%20February%202027%20-%20Statutory%20Forward%20Plan%20-%20Version%206%20Leader%20of%20the.pdf",
+          "status": 503
+        }
+      ],
+      "normalized_http_status": "503",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-btg24",
+      "key": "btg24",
+      "url": "https://www.bytesplc.com/media/o5kdkuip/btg_annual_report_and_accounts_fy24.pdf",
+      "retrieved_at": "2026-12-29T22:04:10.809980+00:00",
+      "final_url": "https://www.bytesplc.com/media/o5kdkuip/btg_annual_report_and_accounts_fy24.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 9479819,
+      "sha256": "12ed7ebeeebd4ffd6487b9d990538998faa085946724f49112a0df4c3c152087",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.bytesplc.com/media/o5kdkuip/btg_annual_report_and_accounts_fy24.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-btg25",
+      "key": "btg25",
+      "url": "https://www.bytesplc.com/media/zwddfhn0/btg_annual_report_2024_25_full-_dynamic.pdf",
+      "retrieved_at": "2026-12-29T22:04:10.816242+00:00",
+      "final_url": "https://www.bytesplc.com/media/zwddfhn0/btg_annual_report_2024_25_full-_dynamic.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 12163319,
+      "sha256": "20f7d6274cddb3fdd699925fe967285b7558aa3774bd049352294627be053b38",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.bytesplc.com/media/zwddfhn0/btg_annual_report_2024_25_full-_dynamic.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-btg26",
+      "key": "btg26",
+      "url": "https://www.bytesplc.com/media/o4cjo1gw/btg-annual-report-2025-26.pdf",
+      "retrieved_at": "2026-12-29T22:04:10.816666+00:00",
+      "final_url": "https://www.bytesplc.com/media/o4cjo1gw/btg-annual-report-2025-26.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 9928629,
+      "sha256": "e46f1ba0995e119c53019caa88c9749288993ba601329d96cb433fe95a487518",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.bytesplc.com/media/o4cjo1gw/btg-annual-report-2025-26.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-btgindex",
+      "key": "btgindex",
+      "url": "https://www.bytesplc.com/investors/results-and-reports/",
+      "retrieved_at": "2026-12-29T22:04:10.826110+00:00",
+      "final_url": "https://www.bytesplc.com/investors/results-and-reports/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 137769,
+      "sha256": "73207db5ffbd88a516d54a73198bc8f22242ac967a2230080cc711d59aed469b",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.bytesplc.com/investors/results-and-reports/",
+          "status": 200
+        }
+      ],
+      "title": "Results and reports ",
+      "meta_date": [],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-ctpreg",
+      "key": "ctpreg",
+      "url": "https://www.legislation.gov.uk/uksi/2026/777/2026-07-13/data.html",
+      "retrieved_at": "2026-12-29T22:04:10.827769+00:00",
+      "final_url": "https://www.legislation.gov.uk/uksi/2026/777/2026-07-13/data.html",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 9710,
+      "sha256": "2b276a4d74297d33f9d260fcce8788ca4deff363ed49194b44f6ae0c66536229",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.legislation.gov.uk/uksi/2026/777/2026-07-13/data.html",
+          "status": 200
+        }
+      ],
+      "title": "The Critical Third Parties (Designation) Regulations 2026",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-ctpfca",
+      "key": "ctpfca",
+      "url": "https://www.fca.org.uk/firms/critical-third-parties-strengthening-uk-financial-services",
+      "retrieved_at": "2026-12-29T22:04:15.841652+00:00",
+      "final_url": "https://www.fca.org.uk/firms/critical-third-parties-strengthening-uk-financial-services",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 167824,
+      "sha256": "183831ec1a78874dad9060bea55465b7c6558c4642921db30ef4f828f0c2188b",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.fca.org.uk/firms/critical-third-parties-strengthening-uk-financial-services",
+          "status": 200
+        }
+      ],
+      "title": "Critical Third Parties: Strengthening UK Financial Services | FCA",
+      "meta_date": [
+        "2026-07-10T08:52:26+01:00"
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-ctphmt",
+      "key": "ctphmt",
+      "url": "https://www.gov.uk/government/news/uk-financial-system-strengthened-with-new-safeguards-for-major-technology-providers",
+      "retrieved_at": "2026-12-29T22:04:16.387414+00:00",
+      "final_url": "https://www.gov.uk/government/news/uk-financial-system-strengthened-with-new-safeguards-for-major-technology-providers",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 80925,
+      "sha256": "ff34a8df94ab8e0ce74f74d6ec74698dcff17afa87d5618984042040646bb55d",
+      "source_status": "held/not admitted – same locator prior digest differs",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/government/news/uk-financial-system-strengthened-with-new-safeguards-for-major-technology-providers",
+          "status": 200
+        }
+      ],
+      "title": "UK financial system strengthened with new safeguards for major technology providers - GOV.UK GOV.UK",
+      "meta_date": [
+        "2026-07-10T11:06:00+01:00",
+        "2026-12-29T15:42:43+00:00"
+      ],
+      "prior_revision_conflicts": [
+        {
+          "source_pair_ref": "TECH-RP-463f82dadb9fc5899de192",
+          "original_url": "https://www.gov.uk/government/news/uk-financial-system-strengthened-with-new-safeguards-for-major-technology-providers",
+          "sha256": "e929d8f3158e9161b9eb186411cc9a2a93ea71d415b1806a5ff0467ce576edf2",
+          "trace_refs": [
+            {
+              "ledger_id": "L218",
+              "pointer": "$.sources.ctp-designation",
+              "id": null,
+              "recorded_status": [
+                "Historical_technology_or_cross_context"
+              ],
+              "prior_inventory_pointer": "$.prior_exact_source_pair_index[324].trace_refs[0]",
+              "qualification": "Historical_technology_or_cross_context",
+              "prior_pair_ref": "RP-463f82dadb9fc5899de19299",
+              "retained_R30_inventory_pointer": {
+                "ledger_id": "L299",
+                "pointer": "$.exact_revision_pairs[318].trace_refs[0]"
+              },
+              "retained_R36_inventory_pointer": {
+                "ledger_id": "L343",
+                "pointer": "$.records[40].trace_refs[0]",
+                "inventory_manifest_ledger_id": "L345",
+                "assembling_member": "exact_revision_pairs",
+                "assembled_record_index": 386
+              }
+            },
+            {
+              "ledger_id": "L222",
+              "pointer": "$.sources.IND-CTP-Press",
+              "id": "IND-CTP-Press",
+              "recorded_status": [
+                "Historical_technology_or_cross_context"
+              ],
+              "prior_inventory_pointer": "$.prior_exact_source_pair_index[324].trace_refs[1]",
+              "qualification": "Historical_technology_or_cross_context",
+              "prior_pair_ref": "RP-463f82dadb9fc5899de19299",
+              "retained_R30_inventory_pointer": {
+                "ledger_id": "L299",
+                "pointer": "$.exact_revision_pairs[318].trace_refs[1]"
+              },
+              "retained_R36_inventory_pointer": {
+                "ledger_id": "L343",
+                "pointer": "$.records[40].trace_refs[1]",
+                "inventory_manifest_ledger_id": "L345",
+                "assembling_member": "exact_revision_pairs",
+                "assembled_record_index": 386
+              }
+            }
+          ],
+          "recorded_lifecycle": "not_listed"
+        }
+      ],
+      "limitations": "Current and retained digests differ. Do not replace, admit, or rely on changed revision; dated named Freddy Dezeure role from this capture requires independent adjudication.",
+      "normalized_http_status": "200",
+      "research_disposition": "held_discovery_response; captured without claim reliance; not an admitted or eligible original"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-ctpmicrosoft",
+      "key": "ctpmicrosoft",
+      "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/financial-services/2026/07/15/microsoft-designated-a-critical-third-party-to-the-uk-financial-sector/",
+      "retrieved_at": "2026-12-29T22:04:16.435970+00:00",
+      "final_url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/financial-services/2026/07/15/microsoft-designated-a-critical-third-party-to-the-uk-financial-sector/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 278301,
+      "sha256": "db6edccc8e4598ee8d805863fb80ebdf4cfd68938d5889d63e702c862bc5c17b",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/financial-services/2026/07/15/microsoft-designated-a-critical-third-party-to-the-uk-financial-sector/",
+          "status": 200
+        }
+      ],
+      "title": "Microsoft designated a Critical Third Party to the UK financial sector | The Microsoft Cloud Blog Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-ctpover",
+      "key": "ctpover",
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/approach/critical-third-parties-approach-2024.pdf",
+      "retrieved_at": "2026-12-29T22:04:16.499751+00:00",
+      "final_url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/approach/critical-third-parties-approach-2024.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 518047,
+      "sha256": "04816531921b9e2d399a7f5b2525ee92526d0e404393daa2a2ccc3d8c739a50f",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/approach/critical-third-parties-approach-2024.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-ctpss",
+      "key": "ctpss",
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss624-november-2024.pdf",
+      "retrieved_at": "2026-12-29T22:04:17.066827+00:00",
+      "final_url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss624-november-2024.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1008628,
+      "sha256": "b34e43a027bf50f84ebed87b627c8af72e501d862a1829f9846d827be04781d0",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss624-november-2024.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-fsr",
+      "key": "fsr",
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/financial-stability-report/2026/financial-stability-report-november-2026",
+      "retrieved_at": "2026-12-29T22:04:17.216366+00:00",
+      "final_url": "https://www.bankofengland.co.uk/-/media/boe/files/financial-stability-report/2026/financial-stability-report-november-2026",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 3162395,
+      "sha256": "8e06b6c8a02d4fafc42cbdc267ab12a671f0ee286d9d11b7da1bebe5220e10c1",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.bankofengland.co.uk/-/media/boe/files/financial-stability-report/2026/financial-stability-report-november-2026",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-pra26",
+      "key": "pra26",
+      "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/low-impact-amendments-finalisation-december-2026",
+      "retrieved_at": "2026-12-29T22:04:17.257775+00:00",
+      "final_url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/low-impact-amendments-finalisation-december-2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 108848,
+      "sha256": "904e9fe84bf499bddb6fb69073eb33813e95ca436823be5e60c8ff5d58627f65",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/low-impact-amendments-finalisation-december-2026",
+          "status": 200
+        }
+      ],
+      "title": "LIAF03/26 – Low Impact Amendments Finalisation December 2026 | Bank of England – the UK's central bank",
+      "meta_date": [],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-dora26",
+      "key": "dora26",
+      "url": "https://eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
+      "retrieved_at": "2026-12-29T22:04:19.276037+00:00",
+      "final_url": "https://eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 56093,
+      "sha256": "e8b49c123580231a7176fe60cc42cf8bc4c076344e53999b2d0bd3754d966c35",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
+          "status": 200
+        }
+      ],
+      "title": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process | European Banking Authority",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-dorapdf",
+      "key": "dorapdf",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-12/06450422-44da-4ea2-893a-2326c9797c89/List%20of%20CTPPs.pdf",
+      "retrieved_at": "2026-12-29T22:04:19.512436+00:00",
+      "final_url": "https://www.eba.europa.eu/sites/default/files/2026-12/06450422-44da-4ea2-893a-2326c9797c89/List%20of%20CTPPs.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 96342,
+      "sha256": "d430b641e86eb5968bab17fc7c3fa9a18c7dffa440b2908a8a9270c6928f99a7",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.eba.europa.eu/sites/default/files/2026-12/06450422-44da-4ea2-893a-2326c9797c89/List%20of%20CTPPs.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-btg26results",
+      "key": "btg26results",
+      "url": "https://www.bytesplc.com/media/02yhwyqg/btg-fy26-results-rns.pdf",
+      "retrieved_at": "2026-12-29T22:04:20.299583+00:00",
+      "final_url": "https://www.bytesplc.com/media/02yhwyqg/btg-fy26-results-rns.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1003384,
+      "sha256": "3982601c48cb3e53043e90f9cd8431f6f2b6f72b104959f1b1f287937f637b9a",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.bytesplc.com/media/02yhwyqg/btg-fy26-results-rns.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-btgint26",
+      "key": "btgint26",
+      "url": "https://www.bytesplc.com/media/0rrbrvsh/btg-interim-results-31-aug-26-rns.pdf",
+      "retrieved_at": "2026-12-29T22:06:05.996670+00:00",
+      "final_url": "https://www.bytesplc.com/media/0rrbrvsh/btg-interim-results-31-aug-26-rns.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 537896,
+      "sha256": "2ea1524debb4be1f49a1489b93a1d4935f63beffc4a1de25526102e7a82fcd0b",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.bytesplc.com/media/0rrbrvsh/btg-interim-results-31-aug-26-rns.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-SEMI26",
+      "url": "https://www.gov.uk/government/publications/semiconductor-sector-study-2026/semiconductor-sector-study-2026",
+      "retrieved_at": "2026-12-29T22:03:29.729041+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 564057,
+      "sha256": "6ba41d917f267af1c3516a582908c765c1922a8184c4c6f6e47906e062286234",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-SEMI23",
+      "url": "https://www.gov.uk/government/publications/semiconductor-sector-study/semiconductor-sector-study",
+      "retrieved_at": "2026-12-29T22:03:29.731127+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 302806,
+      "sha256": "16133b214c2b3445cb528fc9009e8baef463248403bc8e282b3daac0dad82bbe",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-SEMI26IDX",
+      "url": "https://www.gov.uk/government/publications/semiconductor-sector-study-2026",
+      "retrieved_at": "2026-12-29T22:03:29.731990+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 69290,
+      "sha256": "80d47fa482e42122be573fde301b4887097298d616a5e8d8de833ac337859982",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-WORKIDX",
+      "url": "https://www.gov.uk/government/publications/uk-semiconductor-workforce-study",
+      "retrieved_at": "2026-12-29T22:03:29.733045+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 68944,
+      "sha256": "e5d214be837245926d38fec78f70dbe042a06cbfaa31710d5ddd462d67e1a967",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-WORKSUMMARY",
+      "url": "https://www.gov.uk/government/publications/uk-semiconductor-workforce-study/uk-semiconductor-workforce-study-executive-summary",
+      "retrieved_at": "2026-12-29T22:03:29.739816+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 80080,
+      "sha256": "ee0719757a94d47dbe38b1950803f214fdfd99ae2cde1b198f410abc2e6efe53",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-UKSCDEC",
+      "url": "https://uksemicentre.org.uk/news/uksc-translates-uks-1-1bn-ai-hardware-plan-into-action",
+      "retrieved_at": "2026-12-29T22:03:29.750500+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 30026,
+      "sha256": "fa8fc57319f7c33583525d4841dcda0064e66b787c7ca29e6ec5b2655aa61fa2",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-UKSCINFRA",
+      "url": "https://uksemicentre.org.uk/news/6-6m-boost-to-uk-semiconductor-infrastructure",
+      "retrieved_at": "2026-12-29T22:03:33.492955+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 28443,
+      "sha256": "e975d526fff256a86f638a99ff8bf7f3cfd4be975b3c255a13e3a71c38088095",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-UKRIPRIORITY",
+      "url": "https://www.ukri.org/what-we-do/browse-our-areas-of-investment-and-support/priority-programme-advanced-connectivity-technologies-semiconductors-and-cybersecurity/",
+      "retrieved_at": "2026-12-29T22:03:33.647368+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 74265,
+      "sha256": "f974d82bb9b8f0b77c4b80ce5d91f491c0e03de6a1a79aac26720d9148ecac91",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-HARDWAREIDX",
+      "url": "https://www.gov.uk/government/publications/uk-ai-hardware-plan",
+      "retrieved_at": "2026-12-29T22:03:33.928685+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 70369,
+      "sha256": "fa95d039e74cf173a253f0ff8671087b82e0704e0286826a07ed51fc3bb5c778",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-YEARONE",
+      "url": "https://www.gov.uk/government/publications/digital-and-technologies-sector-plan-year-one-update/digital-and-technologies-sector-plan-year-one-update",
+      "retrieved_at": "2026-12-29T22:03:34.269054+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 370185,
+      "sha256": "78310f2d5b5add4799d93fbfb71eaf31aff5579d30a7474c83c3944f66addd3a",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-JOBSPLAN",
+      "url": "https://www.gov.uk/government/publications/digital-and-technologies-jobs-plan/digital-and-technologies-jobs-plan",
+      "retrieved_at": "2026-12-29T22:03:34.467074+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 827880,
+      "sha256": "39ea20b0fad440effe47a7dbf2591ee75007c4cd4dcdbd7ead039e4f8264c0e8",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-MICRO",
+      "url": "https://www.gov.uk/government/news/national-microgravity-research-centre-opens-in-swansea",
+      "retrieved_at": "2026-12-29T22:03:34.496770+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 73672,
+      "sha256": "f5157bd055b38b3c4c2fbbb1bc8243d3079ace9d5e6f7fc3841eafb01fed5a0a",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-WORKPDF",
+      "url": "https://assets.publishing.service.gov.uk/media/680f671211d566056bcae946/Semiconductor_Workforce_Research_Report_DSIT_F_AC_April_2025.pdf",
+      "retrieved_at": "2026-12-29T22:04:30.489838+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 1721698,
+      "sha256": "11cffe400298e4c70ce1b709416e108b478da315b59c19b72b01ec8738ea9eb2",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-SEMI23IDX",
+      "url": "https://www.gov.uk/government/publications/semiconductor-sector-study",
+      "retrieved_at": "2026-12-29T22:04:30.490714+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 72555,
+      "sha256": "e4c0af7d170b726f5193e894c48ffce74ccc9541c4420f3fe21cfd5285e4b3b6",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-HARDWARE",
+      "url": "https://www.gov.uk/government/publications/uk-ai-hardware-plan/uk-ai-hardware-plan",
+      "retrieved_at": "2026-12-29T22:04:30.492302+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 191648,
+      "sha256": "85c168c2edaba913979bc1b1fcf2fcf6b882c883e009c40196c4ab7180694744",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-PROGRESSDEC",
+      "url": "https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware",
+      "retrieved_at": "2026-12-29T22:04:30.493497+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 94389,
+      "sha256": "871f640fe842775dd27f58b70a80fc33d2782672dd5fa1401561a14a86f60bbd",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-RAPIDUS",
+      "url": "https://uksemicentre.org.uk/news/uk-semiconductor-centre-and-rapidus-sign-memorandum-of-understanding-to-improve-uk-access-to-leading-edge-semiconductor-technologies",
+      "retrieved_at": "2026-12-29T22:04:30.493864+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 32763,
+      "sha256": "7906210d1476b22851e6ebbb0a7c231d310c831521d9914f992215ec875ca62f",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-COMMONAI",
+      "url": "https://uksemicentre.org.uk/news/uksc-and-commonai-partner-to-connect-uk-ai-hardware-with-global-partners",
+      "retrieved_at": "2026-12-29T22:04:30.496136+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 28836,
+      "sha256": "3084df868938cd0078cc31228f0493811036f5b4bf87d547dc73b72e2d8ef1cb",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-ARIA",
+      "url": "https://aria.org.uk/opportunity-spaces/nature-inspired-computation/scaling-compute/scaling-inference-lab",
+      "retrieved_at": "2026-12-29T22:05:08.558617+00:00",
+      "status": "200",
+      "content_type": "text/html",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 76891,
+      "sha256": "7fa8d3ff8481c1fc7e15a0f486c204ef3cf8f53472eb66fe2b1dd83c82238132",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-ARIAINSIGHTS",
+      "url": "https://aria.org.uk/insights/2026/futures-we-can-build",
+      "retrieved_at": "2026-12-29T22:05:08.559513+00:00",
+      "status": "200",
+      "content_type": "text/html",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 76345,
+      "sha256": "0a58db68330505669763fe347d46167b5fd6f323d0b83e330fedd9e79c21f957",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-AMC",
+      "url": "https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future",
+      "retrieved_at": "2026-12-29T22:05:08.559882+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 80813,
+      "sha256": "7aa19021bfe50e8c3ec23df5d7908ef62a1cf2fdab2f0e766ff6aedb582ff194",
+      "normalized_http_status": "200"
+    }
+  ],
+  "failed_capture_holds": [
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-haringnov",
+      "url": "https://www.minutes.haringey.gov.uk/documents/s161701/APPENDIX%20B%20-%204%20November%202026%20-%2028%20February%202027%20-%20Statutory%20Forward%20Plan%20-%20Version%206%20Leader%20of%20the.pdf",
+      "http_status": "503",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    }
+  ],
+  "held_before_request": [],
+  "redirect_only_captures": [],
+  "discovery_only_not_relied_on_captures": [
+    {
+      "strand": "ARM",
+      "id": "D42-ARM-S-qual",
+      "url": "https://www.qualcomm.com/news/releases/2026/01/qualcomm-s-ie_iot-expansion-is-complete--edge-ai-unleashed-for-d",
+      "http_status": "200"
+    },
+    {
+      "strand": "ARM",
+      "id": "D42-ARM-S-dsbdoutcome",
+      "url": "https://www.ukri.org/publications/digital-security-by-design-dsbd-programme-outcomes/",
+      "http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-kentrept",
+      "url": "https://democracy.kent.gov.uk/documents/s137212/26-00012%20-%20Decision%20Report.pdf",
+      "http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-btgindex",
+      "url": "https://www.bytesplc.com/investors/results-and-reports/",
+      "http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-ctpover",
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/approach/critical-third-parties-approach-2024.pdf",
+      "http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-pra26",
+      "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/low-impact-amendments-finalisation-december-2026",
+      "http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-btg26results",
+      "url": "https://www.bytesplc.com/media/02yhwyqg/btg-fy26-results-rns.pdf",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-HARDWAREIDX",
+      "url": "https://www.gov.uk/government/publications/uk-ai-hardware-plan",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-YEARONE",
+      "url": "https://www.gov.uk/government/publications/digital-and-technologies-sector-plan-year-one-update/digital-and-technologies-sector-plan-year-one-update",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-JOBSPLAN",
+      "url": "https://www.gov.uk/government/publications/digital-and-technologies-jobs-plan/digital-and-technologies-jobs-plan",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R42-UKT-MICRO",
+      "url": "https://www.gov.uk/government/news/national-microgravity-research-centre-opens-in-swansea",
+      "http_status": "200"
+    }
+  ],
+  "excluded_held_discovery_responses": [
+    {
+      "strand": "MS",
+      "id": "R42-MS-S-ctphmt",
+      "url": "https://www.gov.uk/government/news/uk-financial-system-strengthened-with-new-safeguards-for-major-technology-providers",
+      "http_status": "200",
+      "action": "Maintain source/semantic hold; no claims rely on captured response."
+    }
+  ],
+  "retained_capture_matches": [],
+  "query_bearing_ons_workbook": "original hold remains; no access, no stripping/reconstruction"
+}

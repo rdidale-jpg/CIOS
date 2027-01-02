@@ -1,0 +1,555 @@
+{
+  "schema": "R132_research_only_current_requirement_crosswalk",
+  "subject": "easyJet plc",
+  "mission_id": "R132-EZJ-gap",
+  "proposed_perimeter": "Listed easyJet plc distinct from legal payer companies, airline operator and declared FINCO accounting relation. Exact accepted full object population missing.",
+  "authoritative_scope_approved": null,
+  "accepted_atomic_denominator": null,
+  "assessment": null,
+  "standard": {
+    "ref": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+    "path": "docs/flora-runtime/groe-p8-tc/Certification-Standard-v0.1.md",
+    "blob": "f73012364b3defb5e0601e9e7e5f6cde841408e8"
+  },
+  "calibration": {
+    "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+    "path": "docs/flora-runtime/groe-p8-tc2/Calibration-inventories-v0.1.md",
+    "blob": "4fac140545e0b883d15a9239c8286a2179c67cdc"
+  },
+  "prior_worklist": {
+    "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+    "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+    "blob": "4f24fb1951c7eb8da241030cbd62194f8347a4b3"
+  },
+  "prior_critical_path": {
+    "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+    "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-energy-and-aviation-certification-critical-path-worklist.json",
+    "blob": "679d47b41160db4e8b44c7a17909cfa45eca198a"
+  },
+  "qualifications": "Proposed E families and #829 links planning only. FY26 73 atoms, 84 comparator axes, 12 nonfinancial items no accepted denominator. Current independent Source/semantic, canonical/model, served and assessment hold. No certificate or promotion.",
+  "families": [
+    {
+      "family": "E01",
+      "label": "Identity and perimeter",
+      "proposed_seed_links": [
+        "EZJ-F-01",
+        "EZJ-F-02",
+        "EZJ-F-03",
+        "EZJ-F-13",
+        "EZJ-M-03",
+        "EZJ-X01"
+      ],
+      "prior_pointer": {
+        "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+        "blob": "4f24fb1951c7eb8da241030cbd62194f8347a4b3",
+        "json_pointer": "$.families[0]"
+      },
+      "before": "Exact official Regulation 2026/784 signed English OJ PDF now acquired; three distinct CRCO operator names/authority scope verified; no exact plc legal link, actual current AOC/perimeter acceptance.",
+      "after_research": "New GLEIF listed and separate airline IDs, parent exception/FINCO accounting relation; four distinct payer IDs; complete perimeter not accepted",
+      "context_ids": [
+        "R132-EZJ-C01",
+        "R132-EZJ-C02",
+        "R132-EZJ-C03",
+        "R132-EZJ-C04",
+        "R132-EZJ-C06",
+        "R132-EZJ-C07",
+        "R132-EZJ-C08",
+        "R132-EZJ-C09",
+        "R132-EZJ-C10",
+        "R132-EZJ-C11",
+        "R132-EZJ-C12",
+        "R132-EZJ-C13",
+        "R132-EZJ-C14",
+        "R132-EZJ-C15",
+        "R132-EZJ-C16",
+        "R132-EZJ-C17"
+      ],
+      "factual_groups_new": [],
+      "source_discovery": "Exact new GLEIF and DBT contextual originals; ULC original access/rights hold.",
+      "source_semantic": "HOLD independent Source/category/lifecycle/operation and exact semantics (GLEIF unit/status encoding, DBT nonce drift and payment predicates/perimeter); no self-review.",
+      "canonical_model": "HOLD current authoritative scope/object denominator and independently accepted canonical/model requirement readback.",
+      "served": "HOLD current served scope and audience/withdrawal/currentness readback.",
+      "independent_assessment": "HOLD accepted atomic denominator and current assessment; zero independently verified closures this strand.",
+      "next_action": "Independent exact source/semantic and scope/model/served assessment. Refer specific newly captured evidence/remaining blocker above; preserve exact earlier worklist.",
+      "target_native_view": "Landscape (proposal only)",
+      "graphic": "Proposed individual identity/supplier drilldown only, no served assertion or aggregated chart.",
+      "factual_groups_revalidation": []
+    },
+    {
+      "family": "E02",
+      "label": "Economics",
+      "proposed_seed_links": [
+        "EZJ-F-05",
+        "EZJ-F-06",
+        "EZJ-F-21",
+        "EZJ-M-05",
+        "EZJ-M-09"
+      ],
+      "prior_pointer": {
+        "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+        "blob": "4f24fb1951c7eb8da241030cbd62194f8347a4b3",
+        "json_pointer": "$.families[1]"
+      },
+      "before": "Swiss allowance basis and separate EU eligible-fuel support evidence identified; not currency/cost amount, actual compliance, balance sheet, recognised grant or UK GVA. Financial worklist unchanged.",
+      "after_research": "12 statutory company half-years, exact paid and late value cohorts, do not conflate with FY26 group statements",
+      "context_ids": [
+        "R132-EZJ-C05",
+        "R132-EZJ-C19",
+        "R132-EZJ-C06",
+        "R132-EZJ-C07",
+        "R132-EZJ-C08",
+        "R132-EZJ-C09",
+        "R132-EZJ-C10",
+        "R132-EZJ-C11",
+        "R132-EZJ-C12",
+        "R132-EZJ-C13",
+        "R132-EZJ-C14",
+        "R132-EZJ-C15",
+        "R132-EZJ-C16",
+        "R132-EZJ-C17"
+      ],
+      "factual_groups_new": [],
+      "source_discovery": "Exact new GLEIF and DBT contextual originals; ULC original access/rights hold.",
+      "source_semantic": "HOLD independent Source/category/lifecycle/operation and exact semantics (GLEIF unit/status encoding, DBT nonce drift and payment predicates/perimeter); no self-review.",
+      "canonical_model": "HOLD current authoritative scope/object denominator and independently accepted canonical/model requirement readback.",
+      "served": "HOLD current served scope and audience/withdrawal/currentness readback.",
+      "independent_assessment": "HOLD accepted atomic denominator and current assessment; zero independently verified closures this strand.",
+      "next_action": "Independent exact source/semantic and scope/model/served assessment. Refer specific newly captured evidence/remaining blocker above; preserve exact earlier worklist.",
+      "target_native_view": "Landscape (proposal only)",
+      "graphic": "Proposed individual identity/supplier drilldown only, no served assertion or aggregated chart.",
+      "factual_groups_revalidation": []
+    },
+    {
+      "family": "E03",
+      "label": "Markets and customers",
+      "proposed_seed_links": [
+        "EZJ-F-03",
+        "EZJ-F-04",
+        "EZJ-F-07",
+        "EZJ-F-12",
+        "EZJ-F-25",
+        "EZJ-F-26",
+        "EZJ-F-27",
+        "EZJ-M-07",
+        "EZJ-M-08",
+        "EZJ-M-09"
+      ],
+      "prior_pointer": {
+        "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+        "blob": "4f24fb1951c7eb8da241030cbd62194f8347a4b3",
+        "json_pointer": "$.families[2]"
+      },
+      "before": "New regulatory covered-route split clarifies jurisdiction scope; no carrier demand counts, market shares or named customer relationships. Unverified Portugal/Eurocontrol route terms remain held.",
+      "after_research": "Polish ULC original access/rights blocked; no market facts added",
+      "context_ids": [
+        "R132-EZJ-C20"
+      ],
+      "factual_groups_new": [],
+      "source_discovery": "Exact new GLEIF and DBT contextual originals; ULC original access/rights hold.",
+      "source_semantic": "HOLD independent Source/category/lifecycle/operation and exact semantics (GLEIF unit/status encoding, DBT nonce drift and payment predicates/perimeter); no self-review.",
+      "canonical_model": "HOLD current authoritative scope/object denominator and independently accepted canonical/model requirement readback.",
+      "served": "HOLD current served scope and audience/withdrawal/currentness readback.",
+      "independent_assessment": "HOLD accepted atomic denominator and current assessment; zero independently verified closures this strand.",
+      "next_action": "Independent exact source/semantic and scope/model/served assessment. Refer specific newly captured evidence/remaining blocker above; preserve exact earlier worklist.",
+      "target_native_view": "Landscape (proposal only)",
+      "graphic": "Proposed individual identity/supplier drilldown only, no served assertion or aggregated chart.",
+      "factual_groups_revalidation": []
+    },
+    {
+      "family": "E04",
+      "label": "Value creation and operating model",
+      "proposed_seed_links": [
+        "EZJ-F-08",
+        "EZJ-F-10",
+        "EZJ-F-11",
+        "EZJ-F-12",
+        "EZJ-F-13",
+        "EZJ-F-21",
+        "EZJ-M-01",
+        "EZJ-M-02",
+        "EZJ-M-03",
+        "EZJ-M-20"
+      ],
+      "prior_pointer": {
+        "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+        "blob": "4f24fb1951c7eb8da241030cbd62194f8347a4b3",
+        "json_pointer": "$.families[3]"
+      },
+      "before": "Dated operator-level EU/Swiss attribution and one-stop-shop rule add concrete regulatory operating roles separate from group operation. No current AOC/actual airport operator/holiday functions established.",
+      "after_research": "Distinct supplier payment workflows, financing, relation and timing, no complete operating model",
+      "context_ids": [
+        "R132-EZJ-C03",
+        "R132-EZJ-C18",
+        "R132-EZJ-C05"
+      ],
+      "factual_groups_new": [],
+      "source_discovery": "Exact new GLEIF and DBT contextual originals; ULC original access/rights hold.",
+      "source_semantic": "HOLD independent Source/category/lifecycle/operation and exact semantics (GLEIF unit/status encoding, DBT nonce drift and payment predicates/perimeter); no self-review.",
+      "canonical_model": "HOLD current authoritative scope/object denominator and independently accepted canonical/model requirement readback.",
+      "served": "HOLD current served scope and audience/withdrawal/currentness readback.",
+      "independent_assessment": "HOLD accepted atomic denominator and current assessment; zero independently verified closures this strand.",
+      "next_action": "Independent exact source/semantic and scope/model/served assessment. Refer specific newly captured evidence/remaining blocker above; preserve exact earlier worklist.",
+      "target_native_view": "Inside (subject to model and served review)",
+      "graphic": "Proposed individual identity/supplier drilldown only, no served assertion or aggregated chart.",
+      "factual_groups_revalidation": []
+    },
+    {
+      "family": "E05",
+      "label": "Leadership and accountability",
+      "proposed_seed_links": [
+        "EZJ-F-13",
+        "EZJ-F-22",
+        "EZJ-M-03"
+      ],
+      "prior_pointer": {
+        "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+        "blob": "4f24fb1951c7eb8da241030cbd62194f8347a4b3",
+        "json_pointer": "$.families[4]"
+      },
+      "before": "Regulatory reporting authority and one-stop-shop clarified; no executive appointment, delegated authority or accountable individual at easyJet proven.",
+      "after_research": "Approver names and report date, no executive role proof",
+      "context_ids": [
+        "R132-EZJ-C06",
+        "R132-EZJ-C07",
+        "R132-EZJ-C08",
+        "R132-EZJ-C09",
+        "R132-EZJ-C10",
+        "R132-EZJ-C11",
+        "R132-EZJ-C12",
+        "R132-EZJ-C13",
+        "R132-EZJ-C14",
+        "R132-EZJ-C15",
+        "R132-EZJ-C16",
+        "R132-EZJ-C17"
+      ],
+      "factual_groups_new": [],
+      "source_discovery": "Exact new GLEIF and DBT contextual originals; ULC original access/rights hold.",
+      "source_semantic": "HOLD independent Source/category/lifecycle/operation and exact semantics (GLEIF unit/status encoding, DBT nonce drift and payment predicates/perimeter); no self-review.",
+      "canonical_model": "HOLD current authoritative scope/object denominator and independently accepted canonical/model requirement readback.",
+      "served": "HOLD current served scope and audience/withdrawal/currentness readback.",
+      "independent_assessment": "HOLD accepted atomic denominator and current assessment; zero independently verified closures this strand.",
+      "next_action": "Independent exact source/semantic and scope/model/served assessment. Refer specific newly captured evidence/remaining blocker above; preserve exact earlier worklist.",
+      "target_native_view": "Inside (subject to model and served review)",
+      "graphic": "Proposed individual identity/supplier drilldown only, no served assertion or aggregated chart.",
+      "factual_groups_revalidation": []
+    },
+    {
+      "family": "E06",
+      "label": "Technology and capabilities",
+      "proposed_seed_links": [
+        "EZJ-F-14",
+        "EZJ-F-15",
+        "EZJ-F-16",
+        "EZJ-F-17",
+        "EZJ-F-24",
+        "EZJ-M-04",
+        "EZJ-M-12",
+        "EZJ-M-16"
+      ],
+      "prior_pointer": {
+        "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+        "blob": "4f24fb1951c7eb8da241030cbd62194f8347a4b3",
+        "json_pointer": "$.families[5]"
+      },
+      "before": "No new technology/dependency evidence; eligible-fuel support demonstrates allocation decision, not actual fuel blend, fleet type or capability.",
+      "after_research": "E-invoicing response yes three scopes/no Holidays Transport; no technology platform or outcome",
+      "context_ids": [
+        "R132-EZJ-C18"
+      ],
+      "factual_groups_new": [],
+      "source_discovery": "Exact new GLEIF and DBT contextual originals; ULC original access/rights hold.",
+      "source_semantic": "HOLD independent Source/category/lifecycle/operation and exact semantics (GLEIF unit/status encoding, DBT nonce drift and payment predicates/perimeter); no self-review.",
+      "canonical_model": "HOLD current authoritative scope/object denominator and independently accepted canonical/model requirement readback.",
+      "served": "HOLD current served scope and audience/withdrawal/currentness readback.",
+      "independent_assessment": "HOLD accepted atomic denominator and current assessment; zero independently verified closures this strand.",
+      "next_action": "Independent exact source/semantic and scope/model/served assessment. Refer specific newly captured evidence/remaining blocker above; preserve exact earlier worklist.",
+      "target_native_view": "Inside (subject to model and served review)",
+      "graphic": "Proposed individual identity/supplier drilldown only, no served assertion or aggregated chart.",
+      "factual_groups_revalidation": []
+    },
+    {
+      "family": "E07",
+      "label": "Suppliers and relationships",
+      "proposed_seed_links": [
+        "EZJ-F-08",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-F-26",
+        "EZJ-F-29",
+        "EZJ-M-04",
+        "EZJ-M-20"
+      ],
+      "prior_pointer": {
+        "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+        "blob": "4f24fb1951c7eb8da241030cbd62194f8347a4b3",
+        "json_pointer": "$.families[6]"
+      },
+      "before": "No supplier named or contractual status supported by allocation decisions. Preserve prior worklists, no association-based commercial inference.",
+      "after_research": "Supplier payment terms and performance by four companies three periods; no actual named suppliers or contracts",
+      "context_ids": [
+        "R132-EZJ-C18",
+        "R132-EZJ-C19",
+        "R132-EZJ-C05",
+        "R132-EZJ-C06",
+        "R132-EZJ-C07",
+        "R132-EZJ-C08",
+        "R132-EZJ-C09",
+        "R132-EZJ-C10",
+        "R132-EZJ-C11",
+        "R132-EZJ-C12",
+        "R132-EZJ-C13",
+        "R132-EZJ-C14",
+        "R132-EZJ-C15",
+        "R132-EZJ-C16",
+        "R132-EZJ-C17"
+      ],
+      "factual_groups_new": [],
+      "source_discovery": "Exact new GLEIF and DBT contextual originals; ULC original access/rights hold.",
+      "source_semantic": "HOLD independent Source/category/lifecycle/operation and exact semantics (GLEIF unit/status encoding, DBT nonce drift and payment predicates/perimeter); no self-review.",
+      "canonical_model": "HOLD current authoritative scope/object denominator and independently accepted canonical/model requirement readback.",
+      "served": "HOLD current served scope and audience/withdrawal/currentness readback.",
+      "independent_assessment": "HOLD accepted atomic denominator and current assessment; zero independently verified closures this strand.",
+      "next_action": "Independent exact source/semantic and scope/model/served assessment. Refer specific newly captured evidence/remaining blocker above; preserve exact earlier worklist.",
+      "target_native_view": "Inside (subject to model and served review)",
+      "graphic": "Proposed individual identity/supplier drilldown only, no served assertion or aggregated chart.",
+      "factual_groups_revalidation": []
+    },
+    {
+      "family": "E08",
+      "label": "Forces and strategy",
+      "proposed_seed_links": [
+        "EZJ-F-07",
+        "EZJ-F-09",
+        "EZJ-F-21",
+        "EZJ-F-23",
+        "EZJ-F-24",
+        "EZJ-F-25",
+        "EZJ-F-26",
+        "EZJ-F-27",
+        "EZJ-F-28",
+        "EZJ-F-29",
+        "EZJ-M-06",
+        "EZJ-M-07",
+        "EZJ-M-08",
+        "EZJ-M-10",
+        "EZJ-M-11",
+        "EZJ-M-13",
+        "EZJ-M-14",
+        "EZJ-M-15",
+        "EZJ-M-17",
+        "EZJ-M-18"
+      ],
+      "prior_pointer": {
+        "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+        "blob": "4f24fb1951c7eb8da241030cbd62194f8347a4b3",
+        "json_pointer": "$.families[7]"
+      },
+      "before": "Three EU legal allocation positions and nine Swiss contextual allocation positions across 2023–2025 located. Rule basis, ordinary auction transition 2026 and outermost-region exception separately identified. No self-approved analysis or source use.",
+      "after_research": "Scoped supplier payment observations; no approved causal strategic forces",
+      "context_ids": [
+        "R132-EZJ-C18",
+        "R132-EZJ-C19"
+      ],
+      "factual_groups_new": [],
+      "source_discovery": "Exact new GLEIF and DBT contextual originals; ULC original access/rights hold.",
+      "source_semantic": "HOLD independent Source/category/lifecycle/operation and exact semantics (GLEIF unit/status encoding, DBT nonce drift and payment predicates/perimeter); no self-review.",
+      "canonical_model": "HOLD current authoritative scope/object denominator and independently accepted canonical/model requirement readback.",
+      "served": "HOLD current served scope and audience/withdrawal/currentness readback.",
+      "independent_assessment": "HOLD accepted atomic denominator and current assessment; zero independently verified closures this strand.",
+      "next_action": "Independent exact source/semantic and scope/model/served assessment. Refer specific newly captured evidence/remaining blocker above; preserve exact earlier worklist.",
+      "target_native_view": "Forces (proposal only)",
+      "graphic": "Proposed individual identity/supplier drilldown only, no served assertion or aggregated chart.",
+      "factual_groups_revalidation": []
+    },
+    {
+      "family": "E09",
+      "label": "Transformation",
+      "proposed_seed_links": [
+        "EZJ-F-09",
+        "EZJ-F-20",
+        "EZJ-F-21",
+        "EZJ-F-30",
+        "EZJ-M-15",
+        "EZJ-M-16",
+        "EZJ-M-19"
+      ],
+      "prior_pointer": {
+        "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+        "blob": "4f24fb1951c7eb8da241030cbd62194f8347a4b3",
+        "json_pointer": "$.families[8]"
+      },
+      "before": "Policy transition/basis of eligible fuel support and ordinary Swiss free allowances evidenced; no transformation project delivered, measured company change or actual 2026 individual allocation established.",
+      "after_research": "No transformation program or measured causal outcome evidenced",
+      "context_ids": [
+        "R132-EZJ-C19",
+        "R132-EZJ-C18"
+      ],
+      "factual_groups_new": [],
+      "source_discovery": "Exact new GLEIF and DBT contextual originals; ULC original access/rights hold.",
+      "source_semantic": "HOLD independent Source/category/lifecycle/operation and exact semantics (GLEIF unit/status encoding, DBT nonce drift and payment predicates/perimeter); no self-review.",
+      "canonical_model": "HOLD current authoritative scope/object denominator and independently accepted canonical/model requirement readback.",
+      "served": "HOLD current served scope and audience/withdrawal/currentness readback.",
+      "independent_assessment": "HOLD accepted atomic denominator and current assessment; zero independently verified closures this strand.",
+      "next_action": "Independent exact source/semantic and scope/model/served assessment. Refer specific newly captured evidence/remaining blocker above; preserve exact earlier worklist.",
+      "target_native_view": "Inside (subject to model and served review)",
+      "graphic": "Proposed individual identity/supplier drilldown only, no served assertion or aggregated chart.",
+      "factual_groups_revalidation": []
+    },
+    {
+      "family": "E10",
+      "label": "Commercial relevance",
+      "proposed_seed_links": [
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-F-26",
+        "EZJ-F-31",
+        "EZJ-M-11",
+        "EZJ-M-15"
+      ],
+      "prior_pointer": {
+        "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+        "blob": "4f24fb1951c7eb8da241030cbd62194f8347a4b3",
+        "json_pointer": "$.families[9]"
+      },
+      "before": "Regulatory policy and allocation contains no buying intent, offer or tender; retain commercial relevance as gap.",
+      "after_research": "Supplier policy only not purchase intent or commercial opportunity",
+      "context_ids": [
+        "R132-EZJ-C18"
+      ],
+      "factual_groups_new": [],
+      "source_discovery": "Exact new GLEIF and DBT contextual originals; ULC original access/rights hold.",
+      "source_semantic": "HOLD independent Source/category/lifecycle/operation and exact semantics (GLEIF unit/status encoding, DBT nonce drift and payment predicates/perimeter); no self-review.",
+      "canonical_model": "HOLD current authoritative scope/object denominator and independently accepted canonical/model requirement readback.",
+      "served": "HOLD current served scope and audience/withdrawal/currentness readback.",
+      "independent_assessment": "HOLD accepted atomic denominator and current assessment; zero independently verified closures this strand.",
+      "next_action": "Independent exact source/semantic and scope/model/served assessment. Refer specific newly captured evidence/remaining blocker above; preserve exact earlier worklist.",
+      "target_native_view": "Landscape (proposal only)",
+      "graphic": "Proposed individual identity/supplier drilldown only, no served assertion or aggregated chart.",
+      "factual_groups_revalidation": []
+    },
+    {
+      "family": "E11",
+      "label": "Temporal intelligence and conflicts",
+      "proposed_seed_links": [
+        "EZJ-F-06",
+        "EZJ-F-21",
+        "EZJ-F-30",
+        "EZJ-M-18",
+        "EZJ-M-19",
+        "EZJ-X02"
+      ],
+      "prior_pointer": {
+        "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+        "blob": "4f24fb1951c7eb8da241030cbd62194f8347a4b3",
+        "json_pointer": "$.families[10]"
+      },
+      "before": "R27 exact source acquisition resolved; three Swiss annual PDFs have repeated byte-stable revisions and original displayed units, 2024 decimal formatting retained; differing 2025 EU support basis, blank EU 2024 cells, Swiss ordinary 2026 policy and exception must remain distinct.",
+      "after_research": "GLEIF revision and registry lifecycle separate; DBT cohort changes, nonce drift, original bounded display and exact periods",
+      "context_ids": [
+        "R132-EZJ-C04",
+        "R132-EZJ-C01",
+        "R132-EZJ-C03",
+        "R132-EZJ-C05",
+        "R132-EZJ-C19",
+        "R132-EZJ-C20",
+        "R132-EZJ-C06",
+        "R132-EZJ-C07",
+        "R132-EZJ-C08",
+        "R132-EZJ-C09",
+        "R132-EZJ-C10",
+        "R132-EZJ-C11",
+        "R132-EZJ-C12",
+        "R132-EZJ-C13",
+        "R132-EZJ-C14",
+        "R132-EZJ-C15",
+        "R132-EZJ-C16",
+        "R132-EZJ-C17"
+      ],
+      "factual_groups_new": [],
+      "source_discovery": "Exact new GLEIF and DBT contextual originals; ULC original access/rights hold.",
+      "source_semantic": "HOLD independent Source/category/lifecycle/operation and exact semantics (GLEIF unit/status encoding, DBT nonce drift and payment predicates/perimeter); no self-review.",
+      "canonical_model": "HOLD current authoritative scope/object denominator and independently accepted canonical/model requirement readback.",
+      "served": "HOLD current served scope and audience/withdrawal/currentness readback.",
+      "independent_assessment": "HOLD accepted atomic denominator and current assessment; zero independently verified closures this strand.",
+      "next_action": "Independent exact source/semantic and scope/model/served assessment. Refer specific newly captured evidence/remaining blocker above; preserve exact earlier worklist.",
+      "target_native_view": "Landscape (proposal only)",
+      "graphic": "Proposed individual identity/supplier drilldown only, no served assertion or aggregated chart.",
+      "factual_groups_revalidation": []
+    },
+    {
+      "family": "E12",
+      "label": "Operational experience",
+      "proposed_seed_links": [
+        "EZJ-X03",
+        "EZJ-X04",
+        "EZJ-X05"
+      ],
+      "prior_pointer": {
+        "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+        "blob": "4f24fb1951c7eb8da241030cbd62194f8347a4b3",
+        "json_pointer": "$.families[11]"
+      },
+      "before": "Propose text/role drill-down only; graphic withheld until lawful source, semantic and model-bound approval. No actual served requirement evidence.",
+      "after_research": "Proposed drilldown only; no served readback or assessment",
+      "context_ids": [
+        "R132-EZJ-C21",
+        "R132-EZJ-C22"
+      ],
+      "factual_groups_new": [],
+      "source_discovery": "Exact new GLEIF and DBT contextual originals; ULC original access/rights hold.",
+      "source_semantic": "HOLD independent Source/category/lifecycle/operation and exact semantics (GLEIF unit/status encoding, DBT nonce drift and payment predicates/perimeter); no self-review.",
+      "canonical_model": "HOLD current authoritative scope/object denominator and independently accepted canonical/model requirement readback.",
+      "served": "HOLD current served scope and audience/withdrawal/currentness readback.",
+      "independent_assessment": "HOLD accepted atomic denominator and current assessment; zero independently verified closures this strand.",
+      "next_action": "Independent exact source/semantic and scope/model/served assessment. Refer specific newly captured evidence/remaining blocker above; preserve exact earlier worklist.",
+      "target_native_view": "Evidence / Landscape / Inside / Forces (proposed only)",
+      "graphic": "Proposed individual identity/supplier drilldown only, no served assertion or aggregated chart.",
+      "factual_groups_revalidation": []
+    }
+  ],
+  "retained_worklists": {
+    "FY26_retained_review_navigation": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+      "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+      "ref": "a51a866d9e6b204fdb08377ccea5dcca2159f1cc",
+      "json_pointer": "$.easyjet.FY26_retained_review_navigation"
+    },
+    "comparative_reconciled_navigation": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+      "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+      "ref": "a51a866d9e6b204fdb08377ccea5dcca2159f1cc",
+      "json_pointer": "$.easyjet.comparative_reconciled_navigation"
+    },
+    "comparative_scope_split_holds": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+      "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+      "ref": "a51a866d9e6b204fdb08377ccea5dcca2159f1cc",
+      "json_pointer": "$.easyjet.comparative_scope_split_holds"
+    },
+    "nonfinancial_navigation": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+      "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+      "ref": "a51a866d9e6b204fdb08377ccea5dcca2159f1cc",
+      "json_pointer": "$.easyjet.nonfinancial_navigation"
+    }
+  },
+  "retained_counts_unchanged": {
+    "FY26_retained_candidate_atoms": 73,
+    "comparative_axes": 84,
+    "nonfinancial_worklist": 12,
+    "additional_FY24_cost_scope_holds": 3,
+    "qualification": "Overlapping candidate navigation, not admitted or accepted denominator. Exact #829 planning and R126–R130 worklists retained unchanged."
+  }
+}

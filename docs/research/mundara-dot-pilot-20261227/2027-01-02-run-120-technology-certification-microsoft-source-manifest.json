@@ -1,0 +1,836 @@
+{
+  "run_index": 120,
+  "wave": 7,
+  "slot_local": "2027-01-02T04:00:00+00:00",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "retrieval_date": "2027-01-02",
+  "authority": "Research-only; no Source grant, canonical binding, served coverage, independent acceptance, certificate, integration or publication. #829 calibration only.",
+  "sources": [
+    {
+      "source_id": "R120-MS-S-COAST-HTML",
+      "url": "https://payments-transparency-register.supplier-information.find-tender.service.gov.uk/Home/Details/930f3f68-d8a1-4bf6-b4d4-b9e006abe84c",
+      "sha256": "82b8a0c61eaf95590f5826c4345839a583aa273e12d05e3b8c41fa2f754042de",
+      "bytes": 19132,
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "capture_status": "HTTP 200; exact clean path, no query/fragment; two byte-identical full original responses, SHA-256 verified; no raw redistribution",
+      "operation": "Bounded public original reading for research candidate or exception only; no live/prod use",
+      "rights_lifecycle": "Official GOV.UK OGL v3 footer except where otherwise stated; source-specific third-party rights and lifecycle require independent review. No CIOS grant.",
+      "publisher": "Cabinet Office Payments Transparency Register / Coastline Housing Limited (reporting buyer)",
+      "title": "Coastline Microsoft licensing renewal — Payment details",
+      "document_date": "2026-10-15 (published)",
+      "reporting_period": "2026-07-01/2026-09-30",
+      "scope": "Single payment by named UK buyer to named legal supplier",
+      "exact_locator": "Payment heading: Payment date 29 July 2026; Payment value excluding VAT £102,274.27. Procurement: OCID ocds-h6vhtk-06bda7, contract 1. Supplier: MICROSOFT LIMITED, Companies House 01624297; buyer: COASTLINE HOUSING LIMITED. Displayed GBP. Contract gross value £325,206.00; excluding VAT contract value No data. Published on 15 October 2026; OGL footer.",
+      "limitations": "Payment disclosed, not company revenue; no full agreement scope, delivery, all payments or net award value inferred.",
+      "selectors": [
+        {
+          "section": "Payment",
+          "field": "Payment value excluding VAT",
+          "display": "£102,274.27",
+          "display_unit": "GBP",
+          "value_gbp": "102274.27",
+          "date_display": "29 July 2026",
+          "date_iso": "2026-07-29",
+          "published": "15 October 2026",
+          "buyer": "COASTLINE HOUSING LIMITED",
+          "buyer_ch": "03284666",
+          "buyer_ppon": "PHYP-7343-GBBP",
+          "supplier": "MICROSOFT LIMITED",
+          "supplier_ch": "01624297",
+          "supplier_ppon": "PGYN-4242-JRRY",
+          "ocid": "ocds-h6vhtk-06bda7",
+          "contract": "1",
+          "scope": "One payment only",
+          "period_basis": "Reporting quarter from Cabinet Office section 70 guidance paragraphs 18–20"
+        }
+      ]
+    },
+    {
+      "source_id": "R120-MS-S-SCW26-RECORD-JSON",
+      "url": "https://www.contractsfinder.service.gov.uk/Published/Notice/records/ocds-b5fd17-52d8b7d0-2305-4045-92a0-4b471ef42f04.json",
+      "sha256": "3b7eedd551993f87f2ba125c646954c87de277386412dc58727b9fa707e441d8",
+      "bytes": 58035,
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "capture_status": "HTTP 200; exact clean path, no query/fragment; two byte-identical full original responses, SHA-256 verified; no raw redistribution",
+      "operation": "Bounded public original reading for research candidate or exception only; no live/prod use",
+      "rights_lifecycle": "OCDS package explicitly declares http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/; official published buyer notice data. Research-only; independent rights and lifecycle verification required.",
+      "publisher": "Cabinet Office Contracts Finder / NHS South, Central and West Commissioning Support Unit (reporting buyer)",
+      "title": "Microsoft Unified Support",
+      "document_date": "2026-03-06T09:03:04Z record package publishedDate",
+      "reporting_period": "{'startDate': '2026-02-27T00:00:00Z', 'endDate': '2027-02-26T23:59:59Z'}",
+      "scope": "ocds-b5fd17-52d8b7d0-2305-4045-92a0-4b471ef42f04 compiled buyer award notice",
+      "exact_locator": "JSON $.license; $.records[0].compiledRelease.buyer; .tender.title and .tender.procurementMethodDetails; .awards[0].date, .value.amount, .value.currency, .suppliers[0].name and id, .contractPeriod; $.records[0].releases revision history.",
+      "limitations": "Notice award and stated term only; not signed legal agreement, cash outflow, provider revenue or current delivery.",
+      "selectors": [
+        {
+          "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "ocid": "ocds-b5fd17-52d8b7d0-2305-4045-92a0-4b471ef42f04",
+          "json_pointer": "$.records[0].compiledRelease.awards[0]",
+          "buyer": "NHS SOUTH, CENTRAL AND WEST COMMISSIONING SUPPORT UNIT",
+          "buyer_id": "GB-SRS-sid4gov.cabinetoffice.gov.uk/FDEK7nf7",
+          "supplier": "Microsoft Limited",
+          "supplier_id": "GB-COH-01624297",
+          "award_date": "2026-02-18T00:00:00Z",
+          "award_value": "91746.72",
+          "award_currency": "GBP",
+          "contract_period": {
+            "startDate": "2026-02-27T00:00:00Z",
+            "endDate": "2027-02-26T23:59:59Z"
+          },
+          "tender_title": "Microsoft Unified Support",
+          "procurement_method_details": "Call-off from a framework agreement"
+        }
+      ]
+    },
+    {
+      "source_id": "R120-MS-S-SCW25-RECORD-JSON",
+      "url": "https://www.contractsfinder.service.gov.uk/Published/Notice/records/ocds-b5fd17-4c2a29a7-db2e-4500-a733-3e8d5313e174.json",
+      "sha256": "e29b3258ec307d442cf78f3f983655d5ea37366fe1f6c393c741120441e93322",
+      "bytes": 56394,
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "capture_status": "HTTP 200; exact clean path, no query/fragment; two byte-identical full original responses, SHA-256 verified; no raw redistribution",
+      "operation": "Bounded public original reading for research candidate or exception only; no live/prod use",
+      "rights_lifecycle": "OCDS package explicitly declares http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/; official published buyer notice data. Research-only; independent rights and lifecycle verification required.",
+      "publisher": "Cabinet Office Contracts Finder / NHS South, Central and West Commissioning Support Unit (reporting buyer)",
+      "title": "Microsoft Unified Support",
+      "document_date": "2025-08-07T15:10:41+01:00 record package publishedDate",
+      "reporting_period": "{'startDate': '2025-02-27T00:00:00Z', 'endDate': '2026-02-26T23:59:59Z'}",
+      "scope": "ocds-b5fd17-4c2a29a7-db2e-4500-a733-3e8d5313e174 compiled buyer award notice",
+      "exact_locator": "JSON $.license; $.records[0].compiledRelease.buyer; .tender.title and .tender.procurementMethodDetails; .awards[0].date, .value.amount, .value.currency, .suppliers[0].name and id, .contractPeriod; $.records[0].releases revision history.",
+      "limitations": "Notice award and stated term only; not signed legal agreement, cash outflow, provider revenue or current delivery.",
+      "selectors": [
+        {
+          "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "ocid": "ocds-b5fd17-4c2a29a7-db2e-4500-a733-3e8d5313e174",
+          "json_pointer": "$.records[0].compiledRelease.awards[0]",
+          "buyer": "NHS SOUTH, CENTRAL AND WEST COMMISSIONING SUPPORT UNIT",
+          "buyer_id": "GB-SRS-sid4gov.cabinetoffice.gov.uk/FDEK7nf7",
+          "supplier": "Microsoft Limited",
+          "supplier_id": "GB-COH-01624297",
+          "award_date": "2025-02-26T00:00:00Z",
+          "award_value": "91736.87",
+          "award_currency": "GBP",
+          "contract_period": {
+            "startDate": "2025-02-27T00:00:00Z",
+            "endDate": "2026-02-26T23:59:59Z"
+          },
+          "tender_title": "Microsoft Unified Support",
+          "procurement_method_details": "Call-off from a framework agreement"
+        }
+      ]
+    },
+    {
+      "source_id": "R120-MS-S-OPEN-CONTRACTING-HTML",
+      "url": "https://www.gov.uk/government/publications/open-contracting",
+      "sha256": "0009a246bd1c67a105d4e3d868623e50303add1cf1199d0010de26b651e88f6e",
+      "bytes": 100915,
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "capture_status": "HTTP 200; exact clean path, no query/fragment; two byte-identical full original responses, SHA-256 verified; no raw redistribution",
+      "operation": "Bounded public original reading for research candidate or exception only; no live/prod use",
+      "rights_lifecycle": "Official GOV.UK OGL v3 footer except where otherwise stated; source-specific third-party rights and lifecycle require independent review. No CIOS grant.",
+      "publisher": "Cabinet Office",
+      "title": "Open Contracting",
+      "document_date": "2021-01-01 public updated",
+      "reporting_period": "Policy as retrieved",
+      "scope": "UK public Contracts Finder OCDS record publication",
+      "exact_locator": "Details: Open Contracting Data Standard and Contracts Finder publication guide; OGL footer.",
+      "limitations": "Record publication guidance only, not an awarded contract or signed agreement."
+    },
+    {
+      "source_id": "R120-MS-S-MO24-PDF",
+      "url": "https://assets.publishing.service.gov.uk/media/66b1e094a3c2a28abb50dd28/Met_Office_annual_report_and_accounts_2023_2024.pdf",
+      "sha256": "27877567d1e2426d7ba76794ca3a44a85fab1d8174fb002f7a8d6bb43e2e054d",
+      "bytes": 7564750,
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "capture_status": "HTTP 200; exact clean path, no query/fragment; two byte-identical full original responses, SHA-256 verified; no raw redistribution",
+      "operation": "Bounded public original reading for research candidate or exception only; no live/prod use",
+      "rights_lifecycle": "Crown copyright; PDF physical p4 explicitly states OGL v3 except otherwise stated/third-party rights. Official annual report original read as bounded candidate; not a CIOS grant.",
+      "publisher": "Met Office / ordered by House of Commons",
+      "title": "Met Office annual report and accounts 2023/24",
+      "document_date": "2024-07-25 (ordered to be printed)",
+      "reporting_period": "2023-04-01/2024-03-31",
+      "scope": "Met Office buyer-side statutory annual accounts; financial note explicitly names Microsoft contract",
+      "exact_locator": "PDF physical p94, Note 10 Trade and other receivables, prose immediately after fair-value sentence; Prepayments includes £11,629,000 of milestone payments under the Met Office contract with Microsoft; comparator 2022/23 - £11,629,000. Full GBP, not table £000. Also physical p100 Note 21 other financial commitments; p4 OGL notice.",
+      "limitations": "Not enterprise income, cash paid in each year, complete customer contract balance nor all Met Office receivables; supplier company binding not established.",
+      "selectors": [
+        {
+          "pdf_physical_page": 94,
+          "note": "10 Trade and other receivables",
+          "paragraph_anchor": "The carrying amount of receivables and current assets",
+          "display": "£11,629,000",
+          "display_unit": "GBP (full pounds in prose, not £000 table)",
+          "comparison_display": "2022/23 - £11,629,000",
+          "exact_gbp": "11629000",
+          "period": "2023-04-01/2024-03-31",
+          "scope": "Named contract subset of Met Office buyer prepayments at year end",
+          "basis": "Annual accounts; buyer accounting balance, no cash movement or supplier receipt inferred"
+        }
+      ]
+    },
+    {
+      "source_id": "R120-MS-S-MO25-PDF",
+      "url": "https://assets.publishing.service.gov.uk/media/68778df27ea20916863637ea/Met_Office_annual_report_and_accounts_2024_2025_WEB.pdf",
+      "sha256": "3a2f9c5ae1289ae5871c87a6fbfb3ed0ff426cb1e824a1e201a1772d054607bc",
+      "bytes": 7876980,
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "capture_status": "HTTP 200; exact clean path, no query/fragment; two byte-identical full original responses, SHA-256 verified; no raw redistribution",
+      "operation": "Bounded public original reading for research candidate or exception only; no live/prod use",
+      "rights_lifecycle": "Crown copyright; PDF physical p3 explicitly states OGL v3 except otherwise stated/third-party rights. Official annual report original read as bounded candidate; not a CIOS grant.",
+      "publisher": "Met Office / ordered by House of Commons",
+      "title": "Met Office annual report and accounts 2024/25",
+      "document_date": "2025-07-16 (ordered to be printed)",
+      "reporting_period": "2024-04-01/2025-03-31",
+      "scope": "Met Office buyer-side statutory annual accounts; financial note explicitly names Microsoft contract",
+      "exact_locator": "PDF physical p61, Note 10 Trade and other receivables, prose immediately after fair-value sentence; Prepayments includes £57,625,000 of milestone payments under the Met Office contract with Microsoft; comparator 2023/24 - £11,629,000. Full GBP, not table £000. Also physical p64 Note 21 other financial commitments; p3 OGL notice.",
+      "limitations": "Not enterprise income, cash paid in each year, complete customer contract balance nor all Met Office receivables; supplier company binding not established.",
+      "selectors": [
+        {
+          "pdf_physical_page": 61,
+          "note": "10 Trade and other receivables",
+          "paragraph_anchor": "The carrying amount of receivables and current assets",
+          "display": "£57,625,000",
+          "display_unit": "GBP (full pounds in prose, not £000 table)",
+          "comparison_display": "2023/24 - £11,629,000",
+          "exact_gbp": "57625000",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Named contract subset of Met Office buyer prepayments at year end",
+          "basis": "Annual accounts; buyer accounting balance, no cash movement or supplier receipt inferred"
+        }
+      ]
+    },
+    {
+      "source_id": "R120-MS-S-MO23-PDF",
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1172878/met_office_annual_report_2022_2023.pdf",
+      "sha256": "fe1225e336d64c9590bd8c1e8a1ecbaf725576e60440613135a1505ca0c9f472",
+      "bytes": 4941865,
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "capture_status": "HTTP 200; exact clean path, no query/fragment; two byte-identical full original responses, SHA-256 verified; no raw redistribution",
+      "operation": "Bounded public original reading for research candidate or exception only; no live/prod use",
+      "rights_lifecycle": "Crown copyright; PDF physical p4 explicitly states OGL v3 except otherwise stated/third-party rights. Official annual report original read as bounded candidate; not a CIOS grant.",
+      "publisher": "Met Office / ordered by House of Commons",
+      "title": "Met Office annual report and accounts 2022/23",
+      "document_date": "2023-07-19 (ordered to be printed)",
+      "reporting_period": "2022-04-01/2023-03-31",
+      "scope": "Met Office buyer-side statutory annual accounts; financial note explicitly names Microsoft contract",
+      "exact_locator": "PDF physical p94, Note 10 Trade and other receivables, prose immediately after fair-value sentence; Prepayments includes £11,629,000 of milestone payments under the Met Office contract with Microsoft; comparator 2021/22 - nil. Full GBP, not table £000. Also physical p100 Note 21 other financial commitments; p4 OGL notice.",
+      "limitations": "Not enterprise income, cash paid in each year, complete customer contract balance nor all Met Office receivables; supplier company binding not established.",
+      "selectors": [
+        {
+          "pdf_physical_page": 94,
+          "note": "10 Trade and other receivables",
+          "paragraph_anchor": "The carrying amount of receivables and current assets",
+          "display": "£11,629,000",
+          "display_unit": "GBP (full pounds in prose, not £000 table)",
+          "comparison_display": "2021/22 - nil",
+          "exact_gbp": "11629000",
+          "period": "2022-04-01/2023-03-31",
+          "scope": "Named contract subset of Met Office buyer prepayments at year end",
+          "basis": "Annual accounts; buyer accounting balance, no cash movement or supplier receipt inferred"
+        }
+      ]
+    },
+    {
+      "source_id": "R120-MS-S-METBLOG-HTML",
+      "url": "https://www.metoffice.gov.uk/blog/2026/met-office-completes-world-first-cloud-supercomputing-transformation",
+      "sha256": "3bc46fbf4bd38c983b42f9f0d5fb2a3b5268eec1b4038fdb2afa1a0d3e828019",
+      "bytes": 97966,
+      "retrieval_date": "2027-01-02",
+      "source_status": "held_not_admitted",
+      "capture_status": "HTTP 200; exact clean path, no query/fragment; two byte-identical full original responses, SHA-256 verified; no raw redistribution",
+      "operation": "Bounded public original reading for research candidate or exception only; no live/prod use",
+      "rights_lifecycle": "HOLD — Met Office website terms restrict automated monitoring/copying and include specific OGL/third-party exceptions. Public read does not establish permission for onward use or a fresh automated operation. Hold only; no recapture/grant.",
+      "publisher": "Met Office",
+      "title": "Met Office completes world-first cloud supercomputing transformation",
+      "document_date": "2026-11-03",
+      "reporting_period": "Milestone announcement 2026-11-03",
+      "scope": "Met Office operational outcome account; Microsoft infrastructure partner",
+      "exact_locator": "Article heading; Delivering value across the UK; More resilient and energy efficient; Supporting weather and climate science.",
+      "limitations": "Operator official public statement, not independent performance audit; approximate measures contextual; operation permission held."
+    },
+    {
+      "source_id": "R120-MS-S-METTERMS-HTML",
+      "url": "https://www.metoffice.gov.uk/policies/tandc",
+      "sha256": "94182d12deff1e0566cd44d9e7f801de5768822a685254f5b9bfc8e04a7c6094",
+      "bytes": 112587,
+      "retrieval_date": "2027-01-02",
+      "source_status": "held_not_admitted",
+      "capture_status": "HTTP 200; exact clean path, no query/fragment; two byte-identical full original responses, SHA-256 verified; no raw redistribution",
+      "operation": "Bounded public original reading for research candidate or exception only; no live/prod use",
+      "rights_lifecycle": "HOLD — review specific operation restrictions and source rights before reuse; not source grant.",
+      "publisher": "Met Office",
+      "title": "Website terms of use",
+      "document_date": "Not stated on captured page",
+      "reporting_period": "Terms as retrieved",
+      "scope": "Website operation and content rights",
+      "exact_locator": "Website terms; automated process/monitor/copy terms, copyright and OGL provisions.",
+      "limitations": "General terms require precise source operation/rights determination."
+    },
+    {
+      "source_id": "R120-MS-S-METAOA-HTML",
+      "url": "https://www.gov.uk/government/publications/beis-government-major-projects-portfolio-accounting-officer-assessments/met-office-supercomputing-2020-programme-accounting-officer-assessment-2022-html",
+      "sha256": "84f1405293c88659abcd64377673d51731b99aa70b8dd41b09ed5ab6a3204577",
+      "bytes": 100762,
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "capture_status": "HTTP 200; exact clean path, no query/fragment; two byte-identical full original responses, SHA-256 verified; no raw redistribution",
+      "operation": "Bounded public original reading for research candidate or exception only; no live/prod use",
+      "rights_lifecycle": "Official GOV.UK OGL v3 footer except where otherwise stated; source-specific third-party rights and lifecycle require independent review. No CIOS grant.",
+      "publisher": "Department for Business, Energy & Industrial Strategy",
+      "title": "Met Office Supercomputing 2020+ Programme: Accounting officer assessment 2022 (HTML)",
+      "document_date": "2022-09-02 approved; public revision 2023-06-12",
+      "reporting_period": "FBC approval as at 2022-09-02",
+      "scope": "Public accounting officer original assessment of programme procurement and investment",
+      "exact_locator": "Background; Assessment against Accounting Officer standards — Value for money and Feasibility; Conclusion approval date; OGL footer.",
+      "limitations": "Original award-stage decision and risk position, not realised benefits, latest contract terms, supplier earnings or current spend."
+    },
+    {
+      "source_id": "R120-MS-S-SCW23-RECORD-JSON",
+      "url": "https://www.contractsfinder.service.gov.uk/Published/Notice/records/ocds-b5fd17-de001917-6146-42f4-926e-d259e212da6d.json",
+      "sha256": "6bab60780b1cdf4f4de7d9ae29e4bd7a11526717d8bb48bc138ac558bdb9d0b9",
+      "bytes": 42729,
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "capture_status": "HTTP 200; exact clean path, no query/fragment; two byte-identical full original responses, SHA-256 verified; no raw redistribution",
+      "operation": "Bounded public original reading for research candidate or exception only; no live/prod use",
+      "rights_lifecycle": "OCDS package explicitly declares http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/; official published buyer notice data. Research-only; independent rights and lifecycle verification required.",
+      "publisher": "Cabinet Office Contracts Finder / NHS South, Central and West Commissioning Support Unit (reporting buyer)",
+      "title": "Microsoft Unified Support",
+      "document_date": "2023-03-10T12:59:31Z record package publishedDate",
+      "reporting_period": "{'startDate': '2023-02-27T00:00:00Z', 'endDate': '2024-02-26T23:59:59Z'}",
+      "scope": "ocds-b5fd17-de001917-6146-42f4-926e-d259e212da6d compiled buyer award notice",
+      "exact_locator": "JSON $.license; $.records[0].compiledRelease.buyer; .tender.title and .tender.procurementMethodDetails; .awards[0].date, .value.amount, .value.currency, .suppliers[0].name and id, .contractPeriod; $.records[0].releases revision history.",
+      "limitations": "Notice award and stated term only; not signed legal agreement, cash outflow, provider revenue or current delivery. 2023 supplier identifier conflicts with later published legal identifier.",
+      "selectors": [
+        {
+          "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "ocid": "ocds-b5fd17-de001917-6146-42f4-926e-d259e212da6d",
+          "json_pointer": "$.records[0].compiledRelease.awards[0]",
+          "buyer": "NHS SOUTH, CENTRAL AND WEST COMMISSIONING SUPPORT UNIT",
+          "buyer_id": "GB-SRS-sid4gov.cabinetoffice.gov.uk/FDEK7nf7",
+          "supplier": "MICROSOFT LIMITED",
+          "supplier_id": "GB-COH-NF004188",
+          "award_date": "2023-02-27T00:00:00Z",
+          "award_value": "99603",
+          "award_currency": "GBP",
+          "contract_period": {
+            "startDate": "2023-02-27T00:00:00Z",
+            "endDate": "2024-02-26T23:59:59Z"
+          },
+          "tender_title": "Microsoft Unified Support",
+          "procurement_method_details": "Call-off from a framework agreement"
+        }
+      ]
+    },
+    {
+      "source_id": "R120-MS-S-SCW24-RECORD-JSON",
+      "url": "https://www.contractsfinder.service.gov.uk/Published/Notice/records/ocds-b5fd17-a0307b93-27d4-4dba-88eb-5251b8ceda79.json",
+      "sha256": "05984828f41404aea869c45e09c28bc83bcdbd94412ec7004db67d86d4709de3",
+      "bytes": 55651,
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "capture_status": "HTTP 200; exact clean path, no query/fragment; two byte-identical full original responses, SHA-256 verified; no raw redistribution",
+      "operation": "Bounded public original reading for research candidate or exception only; no live/prod use",
+      "rights_lifecycle": "OCDS package explicitly declares http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/; official published buyer notice data. Research-only; independent rights and lifecycle verification required.",
+      "publisher": "Cabinet Office Contracts Finder / NHS South, Central and West Commissioning Support Unit (reporting buyer)",
+      "title": "Microsoft Unified Enterprise Agreement 2024-25",
+      "document_date": "2024-11-14T14:20:16Z record package publishedDate",
+      "reporting_period": "{'startDate': '2024-02-27T00:00:00Z', 'endDate': '2025-02-26T23:59:59Z'}",
+      "scope": "ocds-b5fd17-a0307b93-27d4-4dba-88eb-5251b8ceda79 compiled buyer award notice",
+      "exact_locator": "JSON $.license; $.records[0].compiledRelease.buyer; .tender.title and .tender.procurementMethodDetails; .awards[0].date, .value.amount, .value.currency, .suppliers[0].name and id, .contractPeriod; $.records[0].releases revision history.",
+      "limitations": "Notice award and stated term only; not signed legal agreement, cash outflow, provider revenue or current delivery.",
+      "selectors": [
+        {
+          "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "ocid": "ocds-b5fd17-a0307b93-27d4-4dba-88eb-5251b8ceda79",
+          "json_pointer": "$.records[0].compiledRelease.awards[0]",
+          "buyer": "NHS SOUTH, CENTRAL AND WEST COMMISSIONING SUPPORT UNIT",
+          "buyer_id": "GB-SRS-sid4gov.cabinetoffice.gov.uk/FDEK7nf7",
+          "supplier": "Microsoft Limited",
+          "supplier_id": "GB-COH-01624297",
+          "award_date": "2024-02-23T00:00:00Z",
+          "award_value": "72031",
+          "award_currency": "GBP",
+          "contract_period": {
+            "startDate": "2024-02-27T00:00:00Z",
+            "endDate": "2025-02-26T23:59:59Z"
+          },
+          "tender_title": "Microsoft Unified Enterprise Agreement 2024-25",
+          "procurement_method_details": "Call-off from a framework agreement"
+        }
+      ]
+    },
+    {
+      "source_id": "R120-MS-S-PAYMENTS-GUIDANCE-HTML",
+      "url": "https://www.gov.uk/government/publications/procurement-act-2023-short-guides/new-legislative-requirements-under-the-procurement-act-2023-html",
+      "sha256": "f23b2837ee71aa9249a66759b5669267205891e46f730c3668caf9dd6e4596b9",
+      "bytes": 138277,
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "capture_status": "HTTP 200; exact clean path, no query/fragment; two byte-identical full original responses, SHA-256 verified; no raw redistribution",
+      "operation": "Bounded public original reading for research candidate or exception only; no live/prod use",
+      "rights_lifecycle": "Official GOV.UK OGL v3 footer except where otherwise stated; source-specific third-party rights and lifecycle require independent review. No CIOS grant.",
+      "publisher": "Cabinet Office",
+      "title": "New legislative requirements under the Procurement Act 2023 (HTML)",
+      "document_date": "2026-10-21 public updated",
+      "reporting_period": "Guidance as retrieved",
+      "scope": "Section 70 quarterly statutory payments transparency",
+      "exact_locator": "Heading Section 70 - Information about payments under public contracts, paragraphs 18–20, 26, 29–30; OGL footer.",
+      "limitations": "Explains quarterly return and threshold; does not establish individual transaction or coverage of every payment."
+    }
+  ],
+  "capture_attempts": {
+    "fca-jul.html": {
+      "url": "https://payments-transparency-register.supplier-information.find-tender.service.gov.uk/Home/Details/f40d9257-1140-41e2-9c89-d79d5847bb11",
+      "state": "prior source comparator HOLD",
+      "matches": [
+        [
+          "cross",
+          null,
+          null,
+          "Historical reported/captured candidate pair only. Exact Source owner identity, purpose, audience, operation, legal scope, lifecycle and eligibility not independently established; no admission inferred from capture or lifecycle metadata."
+        ],
+        [
+          "cross",
+          null,
+          null,
+          "Historical reported/captured candidate pair only. Exact Source owner identity, purpose, audience, operation, legal scope, lifecycle and eligibility not independently established; no admission inferred from capture or lifecycle metadata."
+        ],
+        [
+          "cross",
+          null,
+          null,
+          "Historical reported/captured candidate pair only. Exact Source owner identity, purpose, audience, operation, legal scope, lifecycle and eligibility not independently established; no admission inferred from capture or lifecycle metadata."
+        ]
+      ],
+      "match_count": 5
+    },
+    "fca-aug.html": {
+      "url": "https://payments-transparency-register.supplier-information.find-tender.service.gov.uk/Home/Details/6abd22c8-2cb5-4a1a-b66e-7571983488b3",
+      "state": "prior source comparator HOLD",
+      "matches": [
+        [
+          "cross",
+          null,
+          null,
+          "Historical reported/captured candidate pair only. Exact Source owner identity, purpose, audience, operation, legal scope, lifecycle and eligibility not independently established; no admission inferred from capture or lifecycle metadata."
+        ],
+        [
+          "cross",
+          null,
+          null,
+          "Historical reported/captured candidate pair only. Exact Source owner identity, purpose, audience, operation, legal scope, lifecycle and eligibility not independently established; no admission inferred from capture or lifecycle metadata."
+        ],
+        [
+          "cross",
+          null,
+          null,
+          "Historical reported/captured candidate pair only. Exact Source owner identity, purpose, audience, operation, legal scope, lifecycle and eligibility not independently established; no admission inferred from capture or lifecycle metadata."
+        ]
+      ],
+      "match_count": 5
+    },
+    "nh.html": {
+      "url": "https://payments-transparency-register.supplier-information.find-tender.service.gov.uk/Home/Details/f916ad2f-a1a7-428b-b564-b9360f87ef86",
+      "state": "prior source comparator HOLD",
+      "matches": [
+        [
+          "cross",
+          null,
+          null,
+          "Historical reported/captured candidate pair only. Exact Source owner identity, purpose, audience, operation, legal scope, lifecycle and eligibility not independently established; no admission inferred from capture or lifecycle metadata."
+        ],
+        [
+          "cross",
+          null,
+          null,
+          "Historical reported/captured candidate pair only. Exact Source owner identity, purpose, audience, operation, legal scope, lifecycle and eligibility not independently established; no admission inferred from capture or lifecycle metadata."
+        ],
+        [
+          "cross",
+          null,
+          null,
+          "Historical reported/captured candidate pair only. Exact Source owner identity, purpose, audience, operation, legal scope, lifecycle and eligibility not independently established; no admission inferred from capture or lifecycle metadata."
+        ]
+      ],
+      "match_count": 5
+    },
+    "anchor.html": {
+      "url": "https://payments-transparency-register.supplier-information.find-tender.service.gov.uk/Home/Details/bad5d6da-45f2-4768-abc8-f0ef881c8aae",
+      "state": "prior source comparator HOLD",
+      "matches": [
+        [
+          "cross",
+          null,
+          null,
+          "Historical reported/captured candidate pair only. Exact Source owner identity, purpose, audience, operation, legal scope, lifecycle and eligibility not independently established; no admission inferred from capture or lifecycle metadata."
+        ],
+        [
+          "cross",
+          null,
+          null,
+          "Historical reported/captured candidate pair only. Exact Source owner identity, purpose, audience, operation, legal scope, lifecycle and eligibility not independently established; no admission inferred from capture or lifecycle metadata."
+        ],
+        [
+          "cross",
+          null,
+          null,
+          "Historical reported/captured candidate pair only. Exact Source owner identity, purpose, audience, operation, legal scope, lifecycle and eligibility not independently established; no admission inferred from capture or lifecycle metadata."
+        ]
+      ],
+      "match_count": 5
+    },
+    "coast.html": {
+      "url": "https://payments-transparency-register.supplier-information.find-tender.service.gov.uk/Home/Details/930f3f68-d8a1-4bf6-b4d4-b9e006abe84c",
+      "effective": "https://payments-transparency-register.supplier-information.find-tender.service.gov.uk/Home/Details/930f3f68-d8a1-4bf6-b4d4-b9e006abe84c",
+      "state": "captured",
+      "sha256": "82b8a0c61eaf95590f5826c4345839a583aa273e12d05e3b8c41fa2f754042de",
+      "bytes": 19132,
+      "double_capture_verified": true,
+      "document_last_modified": null,
+      "content_type": null
+    },
+    "register.html": {
+      "url": "https://payments-transparency-register.supplier-information.find-tender.service.gov.uk/",
+      "effective": "https://payments-transparency-register.supplier-information.find-tender.service.gov.uk/",
+      "state": "captured",
+      "sha256": "55d7d14f1258c8c26479c070f9bceb50b26297e49575427cc67df7ee0a54f716",
+      "bytes": 78119,
+      "double_capture_verified": true,
+      "document_last_modified": null,
+      "content_type": null
+    },
+    "anchor-uk7.pdf": {
+      "url": "https://www.find-tender.service.gov.uk/Notice/060539-2026/PDF",
+      "state": "http 403"
+    },
+    "anchor-uk6.pdf": {
+      "url": "https://www.find-tender.service.gov.uk/Notice/056474-2026/PDF",
+      "state": "http 403"
+    },
+    "anchor-uk5.pdf": {
+      "url": "https://www.find-tender.service.gov.uk/Notice/056439-2026/PDF",
+      "state": "http 403"
+    },
+    "nh-uk5.pdf": {
+      "url": "https://www.find-tender.service.gov.uk/Notice/078384-2026/PDF",
+      "state": "http 403"
+    },
+    "coast-proc.html": {
+      "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06bda7",
+      "effective": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06bda7",
+      "state": "digest drift HOLD",
+      "sha1": "c6f0a515de887c6ab3ef2e20a0ad36888cf3c486927a9c2c8f6b68fb89de616c",
+      "sha2": "963bd3e3ae646cf2ec2a4400be17dbdb0ddf6fb41fd1d598b83e45807f8335ae",
+      "status2": 200
+    },
+    "scw.pdf": {
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/4c081554-eb8e-49e3-8da3-1de409ae5b00",
+      "state": "prior source comparator HOLD",
+      "matches": [
+        [
+          "holds",
+          null,
+          null,
+          null
+        ],
+        [
+          "holds",
+          null,
+          null,
+          null
+        ],
+        [
+          "holds",
+          null,
+          null,
+          null
+        ]
+      ],
+      "match_count": 18
+    },
+    "fts-data.html": {
+      "url": "https://www.find-tender.service.gov.uk/Home/Data",
+      "state": "http 404"
+    },
+    "fts-terms.html": {
+      "url": "https://www.find-tender.service.gov.uk/Home/TermsAndConditions",
+      "effective": "https://www.find-tender.service.gov.uk/Home/TermsAndConditions",
+      "state": "digest drift HOLD",
+      "sha1": "88bf779397987713fdb25981da0a6d50e3077ffebe2a8d5109423914173c8b6f",
+      "sha2": "1c0a6b3ee3908c1345b0e37e5430b9da061a2acdf9d5704eaabef5dc2d18c919",
+      "status2": 200
+    },
+    "fts-api.html": {
+      "url": "https://www.find-tender.service.gov.uk/Home/Data",
+      "state": "http 404"
+    },
+    "coast-details.html": {
+      "url": "https://www.find-tender.service.gov.uk/Notice/066634-2026",
+      "state": "http 403"
+    },
+    "coast-details.pdf": {
+      "url": "https://www.find-tender.service.gov.uk/Notice/066634-2026/PDF",
+      "state": "http 403"
+    },
+    "coast-award.html": {
+      "url": "https://www.find-tender.service.gov.uk/Notice/060113-2026",
+      "state": "http 403"
+    },
+    "coast-award.pdf": {
+      "url": "https://www.find-tender.service.gov.uk/Notice/060113-2026/PDF",
+      "state": "http 403"
+    },
+    "scw26-record.json": {
+      "url": "https://www.contractsfinder.service.gov.uk/Published/Notice/records/ocds-b5fd17-52d8b7d0-2305-4045-92a0-4b471ef42f04.json",
+      "effective": "https://www.contractsfinder.service.gov.uk/Published/Notice/records/ocds-b5fd17-52d8b7d0-2305-4045-92a0-4b471ef42f04.json",
+      "state": "captured",
+      "sha256": "3b7eedd551993f87f2ba125c646954c87de277386412dc58727b9fa707e441d8",
+      "bytes": 58035,
+      "double_capture_verified": true,
+      "document_last_modified": null,
+      "content_type": null
+    },
+    "scw25-record.json": {
+      "url": "https://www.contractsfinder.service.gov.uk/Published/Notice/records/ocds-b5fd17-4c2a29a7-db2e-4500-a733-3e8d5313e174.json",
+      "effective": "https://www.contractsfinder.service.gov.uk/Published/Notice/records/ocds-b5fd17-4c2a29a7-db2e-4500-a733-3e8d5313e174.json",
+      "state": "captured",
+      "sha256": "e29b3258ec307d442cf78f3f983655d5ea37366fe1f6c393c741120441e93322",
+      "bytes": 56394,
+      "double_capture_verified": true,
+      "document_last_modified": null,
+      "content_type": null
+    },
+    "cdp.html": {
+      "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-procure-phase/guidance-central-digital-platform-and-publication-of-information-html",
+      "effective": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-procure-phase/guidance-central-digital-platform-and-publication-of-information-html",
+      "state": "captured",
+      "sha256": "a1bd7958a53c25c1ef2bf84a63e84db9d33e4dab56b6484185e70c395f2da64f",
+      "bytes": 154344,
+      "double_capture_verified": true,
+      "document_last_modified": null,
+      "content_type": null
+    },
+    "open-contracting.html": {
+      "url": "https://www.gov.uk/government/publications/open-contracting",
+      "effective": "https://www.gov.uk/government/publications/open-contracting",
+      "state": "captured",
+      "sha256": "0009a246bd1c67a105d4e3d868623e50303add1cf1199d0010de26b651e88f6e",
+      "bytes": 100915,
+      "double_capture_verified": true,
+      "document_last_modified": null,
+      "content_type": null
+    },
+    "mo24.pdf": {
+      "url": "https://assets.publishing.service.gov.uk/media/66b1e094a3c2a28abb50dd28/Met_Office_annual_report_and_accounts_2023_2024.pdf",
+      "effective": "https://assets.publishing.service.gov.uk/media/66b1e094a3c2a28abb50dd28/Met_Office_annual_report_and_accounts_2023_2024.pdf",
+      "state": "captured",
+      "sha256": "27877567d1e2426d7ba76794ca3a44a85fab1d8174fb002f7a8d6bb43e2e054d",
+      "bytes": 7564750,
+      "double_capture_verified": true,
+      "document_last_modified": null,
+      "content_type": null
+    },
+    "mo25.pdf": {
+      "url": "https://assets.publishing.service.gov.uk/media/68778df27ea20916863637ea/Met_Office_annual_report_and_accounts_2024_2025_WEB.pdf",
+      "effective": "https://assets.publishing.service.gov.uk/media/68778df27ea20916863637ea/Met_Office_annual_report_and_accounts_2024_2025_WEB.pdf",
+      "state": "captured",
+      "sha256": "3a2f9c5ae1289ae5871c87a6fbfb3ed0ff426cb1e824a1e201a1772d054607bc",
+      "bytes": 7876980,
+      "double_capture_verified": true,
+      "document_last_modified": null,
+      "content_type": null
+    },
+    "mo26.pdf": {
+      "url": "https://assets.publishing.service.gov.uk/media/6ae378e2976f73ef5cfb687d/met-office-annual-report-and-accounts-2025-2026-web-optimised.pdf",
+      "state": "prior source comparator HOLD",
+      "matches": [
+        [
+          "cross",
+          null,
+          "CG-RP-93a267bd656c162ac1d46a",
+          "retained_candidate_not_admitted_or_live_verified"
+        ],
+        [
+          "cross",
+          null,
+          null,
+          "retained_candidate_not_admitted_or_live_verified"
+        ],
+        [
+          "cross",
+          null,
+          null,
+          ""
+        ]
+      ],
+      "match_count": 30
+    },
+    "mo23.pdf": {
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1172878/met_office_annual_report_2022_2023.pdf",
+      "effective": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1172878/met_office_annual_report_2022_2023.pdf",
+      "state": "captured",
+      "sha256": "fe1225e336d64c9590bd8c1e8a1ecbaf725576e60440613135a1505ca0c9f472",
+      "bytes": 4941865,
+      "double_capture_verified": true,
+      "document_last_modified": null,
+      "content_type": null
+    },
+    "metblog.html": {
+      "url": "https://www.metoffice.gov.uk/blog/2026/met-office-completes-world-first-cloud-supercomputing-transformation",
+      "effective": "https://www.metoffice.gov.uk/blog/2026/met-office-completes-world-first-cloud-supercomputing-transformation",
+      "state": "captured",
+      "sha256": "3bc46fbf4bd38c983b42f9f0d5fb2a3b5268eec1b4038fdb2afa1a0d3e828019",
+      "bytes": 97966,
+      "double_capture_verified": true,
+      "document_last_modified": null,
+      "content_type": null
+    },
+    "metterms.html": {
+      "url": "https://www.metoffice.gov.uk/policies/tandc",
+      "effective": "https://www.metoffice.gov.uk/policies/tandc",
+      "state": "captured",
+      "sha256": "94182d12deff1e0566cd44d9e7f801de5768822a685254f5b9bfc8e04a7c6094",
+      "bytes": 112587,
+      "double_capture_verified": true,
+      "document_last_modified": null,
+      "content_type": null
+    },
+    "metaoa.html": {
+      "url": "https://www.gov.uk/government/publications/beis-government-major-projects-portfolio-accounting-officer-assessments/met-office-supercomputing-2020-programme-accounting-officer-assessment-2022-html",
+      "effective": "https://www.gov.uk/government/publications/beis-government-major-projects-portfolio-accounting-officer-assessments/met-office-supercomputing-2020-programme-accounting-officer-assessment-2022-html",
+      "state": "captured",
+      "sha256": "84f1405293c88659abcd64377673d51731b99aa70b8dd41b09ed5ab6a3204577",
+      "bytes": 100762,
+      "double_capture_verified": true,
+      "document_last_modified": null,
+      "content_type": null
+    },
+    "scw23-record.json": {
+      "url": "https://www.contractsfinder.service.gov.uk/Published/Notice/records/ocds-b5fd17-de001917-6146-42f4-926e-d259e212da6d.json",
+      "effective": "https://www.contractsfinder.service.gov.uk/Published/Notice/records/ocds-b5fd17-de001917-6146-42f4-926e-d259e212da6d.json",
+      "state": "captured",
+      "sha256": "6bab60780b1cdf4f4de7d9ae29e4bd7a11526717d8bb48bc138ac558bdb9d0b9",
+      "bytes": 42729,
+      "double_capture_verified": true,
+      "document_last_modified": null,
+      "content_type": null
+    },
+    "scw24-record.json": {
+      "url": "https://www.contractsfinder.service.gov.uk/Published/Notice/records/ocds-b5fd17-a0307b93-27d4-4dba-88eb-5251b8ceda79.json",
+      "effective": "https://www.contractsfinder.service.gov.uk/Published/Notice/records/ocds-b5fd17-a0307b93-27d4-4dba-88eb-5251b8ceda79.json",
+      "state": "captured",
+      "sha256": "05984828f41404aea869c45e09c28bc83bcdbd94412ec7004db67d86d4709de3",
+      "bytes": 55651,
+      "double_capture_verified": true,
+      "document_last_modified": null,
+      "content_type": null
+    },
+    "payments-guidance.html": {
+      "url": "https://www.gov.uk/government/publications/procurement-act-2023-short-guides/new-legislative-requirements-under-the-procurement-act-2023-html",
+      "effective": "https://www.gov.uk/government/publications/procurement-act-2023-short-guides/new-legislative-requirements-under-the-procurement-act-2023-html",
+      "state": "captured",
+      "sha256": "f23b2837ee71aa9249a66759b5669267205891e46f730c3668caf9dd6e4596b9",
+      "bytes": 138277,
+      "double_capture_verified": true,
+      "document_last_modified": null,
+      "content_type": null
+    },
+    "section70.html": {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/70",
+      "state": "http 503"
+    }
+  },
+  "retained_semantic_reconciliation": {
+    "prior_R114": "R114 buyer transactions retained. Government CG03-O050 partnership and D15-MS-27 blocked signed SCW agreement are not repeated or reopened. New exact source annual balances and independently published SCW notice award terms distinct from retained generic partnership and blocked contract. Current assessment unavailable.",
+    "prior_direct_research_read_ledger": [
+      {
+        "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-microsoft-atomic-index-source-manifest.json",
+        "blob": "f5454671ec013737353cb4767d7f4ad878b84566"
+      },
+      {
+        "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-microsoft-context.json",
+        "blob": "d470799cb6652f54a50b853feac1cf008dd05675"
+      },
+      {
+        "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-microsoft-observations.json",
+        "blob": "ed4748bdbac89f4703cd989eb7cf490fda5e70dc"
+      },
+      {
+        "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-microsoft-requirements-and-field-gap-matrix.json",
+        "blob": "2c66df4a001af4f287f7b8fb1be79f1220331d4f"
+      },
+      {
+        "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-microsoft-source-manifest.json",
+        "blob": "c7285b9232ba7274a84b032e3a2517b93aaad017"
+      }
+    ],
+    "selected_historical_pointers": [
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-microsoft-observations.json",
+        "blob": "ed4748bdbac89f4703cd989eb7cf490fda5e70dc",
+        "pointer": "$.records[0]",
+        "group_id": "R114-MS-G-1142533",
+        "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-microsoft-observations.json",
+        "blob": "ed4748bdbac89f4703cd989eb7cf490fda5e70dc",
+        "pointer": "$.records[5]",
+        "group_id": "R114-MS-G-2020829738",
+        "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f"
+      }
+    ],
+    "historical_observation_files_read": 50,
+    "historical_metric_positions_read": 3210,
+    "exact_text_matches": {
+      "Met Office": [
+        "2026-12-28-run-15-technology-depth-microsoft-observations.json"
+      ],
+      "Coastline Housing": [],
+      "11629000": [],
+      "11,629,000": [],
+      "57625000": [],
+      "57,625,000": [],
+      "102274.27": [],
+      "102,274.27": [],
+      "ocds-h6vhtk-06bda7": [],
+      "de001917": [],
+      "a0307b93": [],
+      "4c2a29a7": [],
+      "52d8b7d0": [],
+      "NHS South, Central and West": [
+        "2026-12-28-run-15-technology-depth-microsoft-observations.json"
+      ]
+    },
+    "novelty": "Four distinct actual buyer accounting/payment groups newly captured as tentative candidate novelty. No eligible retained reuse established; independent overlap and identity review needed."
+  },
+  "screen": {
+    "technology_exact_pairs": 1301,
+    "cross_sector_comparator_positions": 33619,
+    "overlapping_hold_positions": 37215,
+    "direct_new_source_exact_URL_or_SHA_matches": 0,
+    "qualification": "Exact normalized URL and SHA comparison, no definitive novelty/admission; held known originals not recaptured. Drift/blocked captures held. No raw docs embedded."
+  },
+  "holds": [
+    "No trusted independent assessment/readback, UK statutory originals/group reconciliation and current corporate interim still held",
+    "Met Office FY26 original exact prior comparator HOLD; no actual FY26 balance or cash movement inferred; exact legal contract counterparty scope and operational source-specific permission held",
+    "Commitments and SCW nominal awards context only, signed legal contract status and actual service/delivery unknown; 2023 supplier identifier conflict; D15 attachment HOLD preserved",
+    "Coastline contract/award originals blocked 403 and combined source digest drift HOLD; precise licence terms, company accounting, contract balance and independently accepted binding open",
+    "Prior Cafcass/MoJ and EA conditional licence exceptions, restricted issuer/unstable revision/query-bearing ONS workbook, retained without alteration"
+  ]
+}

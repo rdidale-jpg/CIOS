@@ -1,0 +1,882 @@
+{
+  "date": "2026-12-28",
+  "run_index": 16,
+  "verified_main": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+  "expected_parent": "eacbf62f201a5e70e2bf9cc3687d678af48c029b",
+  "pr_809": {
+    "head": "codex/mundara-dot-pilot-20261227",
+    "head_sha": "eacbf62f201a5e70e2bf9cc3687d678af48c029b",
+    "base": "main",
+    "draft": true,
+    "state": "open",
+    "merged": false
+  },
+  "previous_run_completed": "2026-12-28T14:20:08.310432Z",
+  "repo_refs": [
+    {
+      "n": "contract",
+      "path": "docs/architecture/enterprise-twin-production/README.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "prior_sha": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "standard",
+      "path": "docs/architecture/enterprise-twin-production/enterprise-intelligence-standard-v2.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "prior_sha": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "root",
+      "path": "README.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "dc41335353a9f91a6e254e4c26eb0a39bccdce2b",
+      "prior_sha": "dc41335353a9f91a6e254e4c26eb0a39bccdce2b",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "doctrine",
+      "path": "architecture/reference-architecture/CIOS-Design-Doctrine.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "c762456b5fd921d06f390bbcb6caa08fc3955484",
+      "prior_sha": "c762456b5fd921d06f390bbcb6caa08fc3955484",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "AI",
+      "path": "CIOS-AI.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "ce768853335c2e8edb15f1d6077e767353487486",
+      "prior_sha": "ce768853335c2e8edb15f1d6077e767353487486",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "authority",
+      "path": "docs/architecture/enterprise-twin-production/authority-and-factual-use.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "prior_sha": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "models",
+      "path": "docs/architecture/enterprise-twin-production/analytical-models.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "prior_sha": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "schedules",
+      "path": "docs/architecture/enterprise-twin-production/industry-schedules.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "prior_sha": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "factual",
+      "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "prior_sha": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "tech",
+      "path": "docs/architecture/enterprise-twin-production/technology-commercial-intelligence.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "d4e4ae25eec70adecf9c529172f5922a081bf0bf",
+      "prior_sha": "d4e4ae25eec70adecf9c529172f5922a081bf0bf",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "sourcepolicy",
+      "path": "docs/flora-runtime/f3-646/Source-Use-Policy.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "f4a44944055fab3ac4c8824cdbff1040b116e636",
+      "prior_sha": "f4a44944055fab3ac4c8824cdbff1040b116e636",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "lloyds",
+      "path": "docs/architecture/enterprise-twin-production/lloyds-reference.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d",
+      "prior_sha": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "presentation",
+      "path": "docs/architecture/enterprise-twin-production/presentation-and-quality.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "prior_sha": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "delivery",
+      "path": "docs/product/flora-delivery-acceleration/README.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "6190395335c1f5c2bdce44c6396785131a7b8dc0",
+      "prior_sha": "6190395335c1f5c2bdce44c6396785131a7b8dc0",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "experience",
+      "path": "docs/product/flora-experience/FLORA-Experience-Contract-v1.0.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "0d99bf4ff6d25b066c2b7d7eccc6e63f745c5419",
+      "prior_sha": "0d99bf4ff6d25b066c2b7d7eccc6e63f745c5419",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p59doc",
+      "path": "docs/flora-runtime/mundara-p59/README.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "be6af1288962d3602714cf2faf68f0f071cd76e8",
+      "prior_sha": "be6af1288962d3602714cf2faf68f0f071cd76e8",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "revisions",
+      "path": "cios/applications/flora/research_intelligence/mundara_public_revisions.json",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "9461f04a000c4e00094a9b2179533cc58a01d74c",
+      "prior_sha": "9461f04a000c4e00094a9b2179533cc58a01d74c",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p59",
+      "path": "cios/applications/flora/mundara_p59_evidence.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "efef18af3f9c3a1398a7513407d56ef81dfbd2c6",
+      "prior_sha": "efef18af3f9c3a1398a7513407d56ef81dfbd2c6",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p58",
+      "path": "cios/applications/flora/mundara_p58.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+      "prior_sha": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "lifecycle",
+      "path": "cios/applications/flora/research_intelligence/source_lifecycle.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "bd8917a09cb0d55f72ba6d4ef94b80ea96fc092c",
+      "prior_sha": "07bd044c49d41105fc21cc440cb21fd0f93f9e50",
+      "method": "exact ref direct blob fetch",
+      "match": true
+    },
+    {
+      "n": "p61doc",
+      "path": "docs/flora-runtime/mundara-p61/README.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "f157e8c4e17a4f592a91668086f40b7b9fc04021",
+      "prior_sha": "f157e8c4e17a4f592a91668086f40b7b9fc04021",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p58doc",
+      "path": "docs/flora-runtime/mundara-p58/README.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7",
+      "prior_sha": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p6doc",
+      "path": "docs/flora-runtime/mundara-p6/README.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "71905fbeb2af5a8894dee258da11b9be24cf494d",
+      "prior_sha": "71905fbeb2af5a8894dee258da11b9be24cf494d",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p62doc",
+      "path": "docs/flora-runtime/mundara-p62/README.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "ee0cd28d3ad20bb5870e16cad4912180395b32c7",
+      "prior_sha": "ee0cd28d3ad20bb5870e16cad4912180395b32c7",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p6evidence",
+      "path": "cios/applications/flora/mundara_p6_enterprise_evidence.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "3c62e4fb0eebefd4e9819d8c6711cf983a3cdc13",
+      "prior_sha": "3c62e4fb0eebefd4e9819d8c6711cf983a3cdc13",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p61e",
+      "path": "cios/applications/flora/mundara_p61_economics.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "8aa0d1a89ec664e38844983a69626d79b100cf47",
+      "prior_sha": "8aa0d1a89ec664e38844983a69626d79b100cf47",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p6tax",
+      "path": "cios/applications/flora/mundara_p6_taxonomy.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "5dd04642d50cf1954b55c77d6f826253cee1890e",
+      "prior_sha": "5dd04642d50cf1954b55c77d6f826253cee1890e",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p6enterprise",
+      "path": "cios/applications/flora/mundara_p6_enterprises.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "9580c6308662cb4c0d949586ff55a8c44a4c2edf",
+      "prior_sha": "9580c6308662cb4c0d949586ff55a8c44a4c2edf",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p61evidence",
+      "path": "cios/applications/flora/mundara_p61_economic_evidence.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "834244ad67a2031b5a18ca455f1f853e94395edd",
+      "prior_sha": "834244ad67a2031b5a18ca455f1f853e94395edd",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "r2",
+      "path": "cios/applications/flora/mundara_r2.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "3933b6993f68d74a4989ab97a85dbdbda224821f",
+      "prior_sha": "3933b6993f68d74a4989ab97a85dbdbda224821f",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "r2customers",
+      "path": "cios/applications/flora/mundara_r2_customers.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "a6dd2323cbe620fe52a2b95192654cc1bd205f5b",
+      "prior_sha": "a6dd2323cbe620fe52a2b95192654cc1bd205f5b",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "r2services",
+      "path": "cios/applications/flora/mundara_r2_services.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "9306b1ca81bae306d9a64779e4e04745a4179125",
+      "prior_sha": "9306b1ca81bae306d9a64779e4e04745a4179125",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "r2platforms",
+      "path": "cios/applications/flora/mundara_r2_platforms.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "ee64a41bbd0c173762249d461f93b8e09e27f1b3",
+      "prior_sha": "ee64a41bbd0c173762249d461f93b8e09e27f1b3",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "r2economics",
+      "path": "cios/applications/flora/mundara_r2_economics.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "dc6cfb3e9e04a05602bae9ff3a401fe53bd7fce0",
+      "prior_sha": "dc6cfb3e9e04a05602bae9ff3a401fe53bd7fce0",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p71",
+      "path": "docs/flora-runtime/mundara-p71/README.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "186a673d968f5c082d0d097b65b8053c34d2cb3c",
+      "prior_sha": "186a673d968f5c082d0d097b65b8053c34d2cb3c",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "arch",
+      "path": "ARCHITECTURE.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "prior_sha": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "breadth",
+      "path": "cios/applications/flora/mundara_r2_breadth.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "62bcdf0a88dc8fcff67b64df6b333f3d0043a289",
+      "prior_sha": "62bcdf0a88dc8fcff67b64df6b333f3d0043a289",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "researchguide",
+      "path": "architecture/research/Commercial-Digital-Twin-Research-Agent-Guide.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "2fe098b72fba77dd3a5c92506b7ba8165d70f633",
+      "prior_sha": "2fe098b72fba77dd3a5c92506b7ba8165d70f633",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p70",
+      "path": "docs/flora-runtime/mundara-p70/dot-candidate-source-reconciliation.json",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "37fb0ec83165781befd550bc336b3a2494356065",
+      "prior_sha": "37fb0ec83165781befd550bc336b3a2494356065",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "r22",
+      "path": "cios/applications/flora/mundara_r22.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "f0a2e336df64bba67815fdd43d489eb7853a15d4",
+      "prior_sha": "f0a2e336df64bba67815fdd43d489eb7853a15d4",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p510",
+      "path": "cios/applications/flora/mundara_p510_evidence.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "b4747db072ccec19fc51e9f0dfb1f6171ffc15e8",
+      "prior_sha": "b4747db072ccec19fc51e9f0dfb1f6171ffc15e8",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p510doc",
+      "path": "docs/flora-runtime/mundara-p510/README.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "c85cfd820718df14aba4c4021e1b41fa5ec6f205",
+      "prior_sha": "c85cfd820718df14aba4c4021e1b41fa5ec6f205",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p71coverage",
+      "path": "cios/applications/flora/mundara_p71_coverage.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "514448bdd2d1b374bcadffdf6fa9d1fdd9d3d9bc",
+      "prior_sha": "514448bdd2d1b374bcadffdf6fa9d1fdd9d3d9bc",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "public",
+      "path": "cios/applications/flora/mundara_public_evidence.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "b75d47871f2862ba0412cc08930402e7fbafb95b",
+      "prior_sha": "b75d47871f2862ba0412cc08930402e7fbafb95b",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p71trace",
+      "path": "docs/flora-runtime/mundara-p71/calibration-trace.json",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "d846eabf49d6bce9ce85ee8f736f2eaeb0f97896",
+      "prior_sha": "d846eabf49d6bce9ce85ee8f736f2eaeb0f97896",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "sectorplaybook",
+      "path": "docs/CBOK/Playbooks/SECTOR_PLAYBOOK_ENERGY.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "4bfc71a88579257b749d20ba9e5d83411081b484",
+      "prior_sha": "4bfc71a88579257b749d20ba9e5d83411081b484",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "hfcontract",
+      "path": "architecture/specifications/industry-twins/High-Fidelity-Twin-Completeness-Contract.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "db79897a2aa7026e29246ddd0eff7c97cdabebf8",
+      "prior_sha": "db79897a2aa7026e29246ddd0eff7c97cdabebf8",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p62audit",
+      "path": "docs/flora-runtime/mundara-p62/government-energy-audit.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "dbf68c9c2158354b1838b5b272926b96a5d22bff",
+      "prior_sha": "dbf68c9c2158354b1838b5b272926b96a5d22bff",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p62plan",
+      "path": "cios/applications/flora/mundara_p62_enterprise_plans.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "8bdb95bcd3fdcdb3d8e99586a8e417e3ecf9eb3c",
+      "prior_sha": "8bdb95bcd3fdcdb3d8e99586a8e417e3ecf9eb3c",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p70profiles",
+      "path": "docs/flora-runtime/mundara-p70/dot-profile-reconciliation.json",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "18456a38fcf1d200a64fb97d887346cccf8f428a",
+      "prior_sha": "18456a38fcf1d200a64fb97d887346cccf8f428a",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p73",
+      "path": "docs/flora-runtime/mundara-p73/README.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "b7f3ef963d33aed62ee8438dc2cbaffb51bb55bc",
+      "prior_sha": "b7f3ef963d33aed62ee8438dc2cbaffb51bb55bc",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p72",
+      "path": "docs/flora-runtime/mundara-p72/README.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "629614390b3e58f70b21e25726e77f727e366567",
+      "prior_sha": "629614390b3e58f70b21e25726e77f727e366567",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p72csv",
+      "path": "docs/flora-runtime/mundara-p72/profile-audit.csv",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+      "prior_sha": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p72snapshot",
+      "path": "docs/flora-runtime/mundara-p72/audit-snapshot.json",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "fee608d1c78d6c57a630cef63813f082d5b991e6",
+      "prior_sha": "fee608d1c78d6c57a630cef63813f082d5b991e6",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p6experience",
+      "path": "cios/applications/flora/mundara_p6_experience.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "0034ca55dfd04c34fe143c0f1a9a627ec0e92d0b",
+      "prior_sha": "0034ca55dfd04c34fe143c0f1a9a627ec0e92d0b",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p74commission",
+      "path": "docs/flora-runtime/groe-p74-p75/Codex-commission.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "ee199634821b41c44f884ff090636dcbc5c66c64",
+      "prior_sha": "ee199634821b41c44f884ff090636dcbc5c66c64",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p72visual",
+      "path": "docs/flora-runtime/mundara-p72/live-visual-sample.json",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "b6ebb49fa7bf608136b35c6ad83d5a37067b7de2",
+      "prior_sha": "b6ebb49fa7bf608136b35c6ad83d5a37067b7de2",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p74dot",
+      "path": "docs/flora-runtime/groe-p74-p75/DOT-enrichment.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "e133c981f6825668ded3487f89ed81284a9ba3f8",
+      "prior_sha": "e133c981f6825668ded3487f89ed81284a9ba3f8",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p74readme",
+      "path": "docs/flora-runtime/groe-p74-p75/README.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "efb269f7ee405318dd0d9eeb361eb0a037c84edd",
+      "prior_sha": "efb269f7ee405318dd0d9eeb361eb0a037c84edd",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p74implementation",
+      "path": "docs/flora-runtime/groe-p74-p75/Implementation-01.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "b8aee714e032316097dc118ea8a793a670b5f0bd",
+      "prior_sha": "b8aee714e032316097dc118ea8a793a670b5f0bd",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p62techaudit",
+      "path": "docs/flora-runtime/mundara-p62/technology-telecom-audit.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "afd9c611ec3fa6655b3f3fa69e9b5ed6d9a5ea82",
+      "prior_sha": "afd9c611ec3fa6655b3f3fa69e9b5ed6d9a5ea82",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p73depth",
+      "path": "cios/applications/flora/mundara_p73_depth.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "3f4120288f9f4c7d169905210511e3aa5f14546c",
+      "prior_sha": "3f4120288f9f4c7d169905210511e3aa5f14546c",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p74routes",
+      "path": "docs/flora-runtime/groe-p74-p75/Route-declarations.csv",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "e84a2ff8435bb4eb1ec87bb4b8ec09ade13a6a3d",
+      "prior_sha": "e84a2ff8435bb4eb1ec87bb4b8ec09ade13a6a3d",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "p54",
+      "path": "cios/applications/flora/mundara_p54.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "61df99f7a6af8581bbb500bf002795841c40eed0",
+      "prior_sha": "61df99f7a6af8581bbb500bf002795841c40eed0",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "atlas",
+      "path": "cios/applications/flora/mundara_atlas.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "6c536cd13193a4e079ea8096a5b22d45487913dd",
+      "prior_sha": "6c536cd13193a4e079ea8096a5b22d45487913dd",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "ukcgmission",
+      "path": "knowledge-packs/researcher/missions/UK-Central-Government-Industry-Twin-Mission.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "37a20dee5ade2422936441541907f459555b58a0",
+      "method": "exact ref direct blob fetch",
+      "match": true
+    },
+    {
+      "n": "suppliercheck",
+      "path": "knowledge-packs/researcher/operating-guidance/Supplier-Contract-Procurement-Checklist.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "c915938e45b7e2d9f51f576d03d0b6ca3d79dbdb",
+      "method": "exact ref direct blob fetch",
+      "match": true
+    },
+    {
+      "n": "ukcgmanifest",
+      "path": "docs/industry-twins/uk-central-government/UKCG-CDT-00-Delivery-and-Input-Manifest-v1.0.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "1facf2dca9bf573459234b3de77f435460caf953",
+      "method": "exact ref direct blob fetch",
+      "match": true
+    },
+    {
+      "n": "r4-README.md",
+      "path": "docs/research/mundara-r4/README.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "487c30ccfe5c88db108fd832878cdee5e56f6a8a",
+      "method": "exact ref direct blob fetch",
+      "match": true
+    },
+    {
+      "n": "ukcghandover",
+      "path": "docs/industry-twins/uk-central-government/Candidate-UK-Central-Government-Industry-Twin-Handover.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "81e850462a039701d0900e8697327aad8d2e41bc",
+      "method": "exact ref direct blob fetch",
+      "match": true
+    },
+    {
+      "n": "r4-departmental-economics.json",
+      "path": "docs/research/mundara-r4/departmental-economics.json",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "1a2a5db5f4c46a2d1df1b6ba27e3c7f9603cc161",
+      "method": "exact ref direct blob fetch",
+      "match": true
+    },
+    {
+      "n": "r4-contract-supplier-register.json",
+      "path": "docs/research/mundara-r4/contract-supplier-register.json",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "8949e4cb8bf4b1d5be8d35f67054d635a37f59a1",
+      "method": "exact ref direct blob fetch",
+      "match": true
+    },
+    {
+      "n": "r4-intake.md",
+      "path": "docs/research/mundara-r4/intake.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "c0a2cffbf3f450d3f5d86ecefe196b444c592f08",
+      "method": "exact ref direct blob fetch",
+      "match": true
+    },
+    {
+      "n": "r4-commercial-programme-screen.json",
+      "path": "docs/research/mundara-r4/commercial-programme-screen.json",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "c7bdba3db142843a29272480740fa84c5722f3c0",
+      "method": "exact ref direct blob fetch",
+      "match": true
+    },
+    {
+      "n": "r4-agency-foundations.json",
+      "path": "docs/research/mundara-r4/agency-foundations.json",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "1be06c5ef886b3a911978166b0e0e84064a10592",
+      "method": "exact ref direct blob fetch",
+      "match": true
+    },
+    {
+      "n": "r4-priority-profile-seeds.json",
+      "path": "docs/research/mundara-r4/priority-profile-seeds.json",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "907270ef17cfe69d8dafa5e1696e3f4ccb9b1907",
+      "method": "exact ref direct blob fetch",
+      "match": true
+    },
+    {
+      "n": "r4-priority-profiles.json",
+      "path": "docs/research/mundara-r4/priority-profiles.json",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "8e5b1d04d530041e7178c3da065c680d9ecc72c4",
+      "method": "exact ref direct blob fetch",
+      "match": true
+    },
+    {
+      "n": "r4-organisation-census.json",
+      "path": "docs/research/mundara-r4/organisation-census.json",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "c92ca783d161fad30d623dc9a98e3844442a5da9",
+      "method": "exact ref direct blob fetch",
+      "match": true
+    },
+    {
+      "n": "r4-notice-research.json",
+      "path": "docs/research/mundara-r4/notice-research.json",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "8c6b3685b6994b10df0dc02faa63035682bfb523",
+      "method": "exact ref direct blob fetch",
+      "match": true
+    },
+    {
+      "n": "r4-programme-census.json",
+      "path": "docs/research/mundara-r4/programme-census.json",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "090ecbba6069fc01feb288210e22a4cc96b749e0",
+      "method": "exact ref direct blob fetch",
+      "match": true
+    },
+    {
+      "n": "r4-source-captures.json",
+      "path": "docs/research/mundara-r4/source-captures.json",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "c9ec5d48efb91fe12d4df8e55a7a3cdd2e05faed",
+      "method": "exact ref direct blob fetch",
+      "match": true
+    },
+    {
+      "n": "p73draft",
+      "path": "docs/flora-runtime/mundara-p73/README.md",
+      "ref": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7",
+      "sha": "50e6c26dbfeb9289b248120ae9cb1165f7c5059a",
+      "method": "exact current tree blob matches rehashed local copy",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-03-government-economic-handoff.md",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-03-government-economic-handoff.md",
+      "sha": "c6b72c393d4be60e6e13bc498f1829c80406fb45",
+      "ref": "eacbf62f201a5e70e2bf9cc3687d678af48c029b",
+      "method": "direct exact head blob verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-03-government-economic-reconciliation.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-03-government-economic-reconciliation.json",
+      "sha": "778ed23a82de1123e6fd07bd67405ed8d1011fe4",
+      "ref": "eacbf62f201a5e70e2bf9cc3687d678af48c029b",
+      "method": "direct exact head blob verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-03-government-enterprise-gaps.json",
+      "sha": "f44e1f483e25bef93dd451d0ea0dc3ce8bed9b50",
+      "ref": "eacbf62f201a5e70e2bf9cc3687d678af48c029b",
+      "method": "direct exact head blob verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-03-government-handover.md",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-03-government-handover.md",
+      "sha": "c1a9ba2e70427c3e457fea8f85d79dc6964b6aae",
+      "ref": "eacbf62f201a5e70e2bf9cc3687d678af48c029b",
+      "method": "direct exact head blob verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-03-government-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-03-government-observations.json",
+      "sha": "2726349f357bd9cafc62fc9ecefa5c4872802c73",
+      "ref": "eacbf62f201a5e70e2bf9cc3687d678af48c029b",
+      "method": "direct exact head blob verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-03-government-retained-inventory.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-03-government-retained-inventory.json",
+      "sha": "c873b2a197d5effe1552726eae2c595d66e320b2",
+      "ref": "eacbf62f201a5e70e2bf9cc3687d678af48c029b",
+      "method": "direct exact head blob verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-03-government-source-manifest.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-03-government-source-manifest.json",
+      "sha": "6952bf291ccc27c4d4dc022717b1fbc127b761c4",
+      "ref": "eacbf62f201a5e70e2bf9cc3687d678af48c029b",
+      "method": "direct exact head blob verified",
+      "match": true
+    },
+    {
+      "n": "README.md",
+      "path": "docs/research/mundara-dot-pilot-20261227/README.md",
+      "ref": "eacbf62f201a5e70e2bf9cc3687d678af48c029b",
+      "sha": "e26776d85f457cec714b156a59aa6a780c467335",
+      "method": "exact head direct read verified",
+      "match": true
+    },
+    {
+      "n": "wave-register.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/wave-register.json",
+      "ref": "eacbf62f201a5e70e2bf9cc3687d678af48c029b",
+      "sha": "0e657a2d543acae84d3dcebd04dd0577c33c83d4",
+      "method": "exact head direct read verified",
+      "match": true
+    },
+    {
+      "n": "tpc002",
+      "path": "docs/flora-runtime/tpc002/README.md",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "123ac764330b4c22c6e3f9186070f1938d189c18",
+      "method": "direct exact current main blob",
+      "match": true
+    },
+    {
+      "n": "tpc002receipt",
+      "path": "docs/flora-runtime/tpc002/fixture-receipt.json",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "88619373ee7113d33841110f84f3a24bc1bafc4f",
+      "method": "direct exact current main blob",
+      "match": true
+    },
+    {
+      "n": "statement_sources",
+      "path": "cios/applications/flora/research_intelligence/statement_sources.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "aa08e7640d6fcb9f46653f95852c5b56ef2b6fea",
+      "method": "direct exact current main blob",
+      "match": true
+    },
+    {
+      "n": "factual_twin",
+      "path": "cios/applications/flora/memory/factual_twin.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "1b7d00efec4541ecda2f93641acd888df152b261",
+      "method": "direct exact current main blob",
+      "match": true
+    },
+    {
+      "n": "twin_inventory",
+      "path": "cios/applications/flora/memory/twin_inventory.py",
+      "ref": "8b71fbfa6377867c6dee45a2d0a1d3b1ab2b664b",
+      "sha": "3ae3e78a43fc000c06cddf4c1c802f23f4098ffe",
+      "method": "direct exact current main blob",
+      "match": true
+    }
+  ],
+  "context_pulls": [
+    {
+      "number": 808,
+      "head": "f143f8ac7682df6d6e63a209866a5045f3cf477c",
+      "base": "e89114b9fd070b0e9c2da1db265705203b56ea67",
+      "draft": false,
+      "state": "closed",
+      "merged": true,
+      "title": "Mundara P6 — Understanding the world of business"
+    },
+    {
+      "number": 816,
+      "head": "68994445737d9bab4ba73ff5d7ef60bc71f696f7",
+      "base": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "draft": false,
+      "state": "closed",
+      "merged": true,
+      "title": "Groe P7.2 — Atlas map coverage, screen branding and benchmark audit"
+    },
+    {
+      "number": 817,
+      "head": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7",
+      "base": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "draft": true,
+      "state": "open",
+      "merged": false,
+      "title": "Mundara P7.3 — Banking and Aviation role-specific enterprise depth"
+    }
+  ],
+  "prior_paths": 131,
+  "scope_checked": true,
+  "instructions": "No applicable AGENTS.md in current main recursive tree; accepted doctrine, Production Contract v1.0, factual authority, source and route policies control; v2 schedules review only. PR #808/#816 historical context as merged; #817 verify exact current state, if unmerged context only. Research-only; no lifecycle or runtime changes. Current main adds owner Dot-lineage exact single-current revision checks, explicit inactive-state suppression and TPC002 support; positive preflight not a use grant. No inference of rendered eligibility; current main inspected only."
+}

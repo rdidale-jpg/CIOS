@@ -1,0 +1,1344 @@
+{
+  "run": 3,
+  "existing_partial_count": 22,
+  "existing_deep_partial_subset": 9,
+  "nonroute_partial_count": 2,
+  "historical_crosswalk_role_only_count": 1,
+  "full_twin_qualifying": 0,
+  "profiles": [
+    {
+      "profile_key": "defra",
+      "name": "Defra",
+      "existing_route_suffix": "central-government/defra",
+      "research_maturity": "deep partial; priority full-standard review",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Ministerial policy and group sponsor; DDTS services six bodies, not a legal identity for each",
+      "leadership_as_reported_not_current_verified": "Paul Kissack, Permanent Secretary, 01 PDF p9",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O001",
+        "CG03-O002",
+        "CG03-O003",
+        "CG03-O004"
+      ],
+      "source_ids": [
+        "CG03-S01",
+        "CG03-S45"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-01",
+          "source_revision": "95b32ab98981b7bad6d18bd1f4661251dc592e23bd285cbc7ada292fbe491945",
+          "locator": "PDF page 36, performance report",
+          "additional_evidence_locator": "PDF pages 46 and 67",
+          "programme_refs": [
+            "DEFRA_0015_2122-Q1",
+            "DEFRA_0587_2526-Q3",
+            "DEFRA_0348_2324-Q4",
+            "DEFRA_0008_2021-Q1",
+            "DEFRA_0007_2021-Q1",
+            "march-2026-source-line-182",
+            "DEFRA_0014_2021-Q4",
+            "DEFRA_0236_2324-Q1",
+            "DEFRA_0040_2122-Q3",
+            "DEFRA_0190_2223-Q3",
+            "DEFRA_0013_2021-Q4",
+            "DEFRA_0349_2324-Q4"
+          ],
+          "contract_refs": [
+            "defra-fhas",
+            "defra-adms"
+          ],
+          "treasury_group_refs": [
+            {
+              "group": "Environment, Food and Rural Affairs",
+              "source_locator": "L1239",
+              "fy25_26_july_outturn_gbp_m": 7313,
+              "fy26_27_july_plan_gbp_m": 7577,
+              "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+            }
+          ]
+        }
+      ],
+      "retained_r2_role_ids": [
+        "r2-platform-snow-defra-hr-programme",
+        "r2-platform-snow-defra-training-programme",
+        "r2-kainos-defra-ipaffs",
+        "r2-kainos-defra-adms"
+      ],
+      "outstanding_evidence": "Finance: reconcile group DEL vs Treasury DEL, agency transfer/consolidation. Map DDTS workflow, estates, FTE, RPA and EA delegated authority; obtain IBM signed schedules and current ServiceNow/Kainos workshare; validated baselines and risks.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "dwp",
+      "name": "Department for Work and Pensions",
+      "existing_route_suffix": "central-government/dwp",
+      "research_maturity": "deep partial; priority full-standard review",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Welfare policy, benefits administration and shared service cluster; DWP Digital internal delivery",
+      "leadership_as_reported_not_current_verified": "Sir Peter Schofield, accounting officer 2 Jul 2026, final report; 02 pp11,163",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O005",
+        "CG03-O006",
+        "CG03-O007",
+        "CG03-O008",
+        "CG03-O057"
+      ],
+      "source_ids": [
+        "CG03-S02",
+        "CG03-S42",
+        "CG03-S43",
+        "CG03-S26"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-02",
+          "source_revision": "129acf333db1a90022d1b6528e89dc61b4d8402a0f5c8c4dbec35593b48fd817",
+          "locator": "PDF page 27, Commercial savings; Contact Centre Modernisation Programme",
+          "additional_evidence_locator": "PDF pages 27 and 139",
+          "programme_refs": [
+            "DWP_0028_1819-Q3",
+            "DWP_0013_2122-Q2",
+            "DWP_0217_2223-Q4",
+            "DWP_0029_2021-Q4",
+            "DWP_0304_2324-Q3",
+            "DFE_0017_2021-Q3",
+            "DWP_0042_2122-Q3"
+          ],
+          "contract_refs": [
+            "synergy-shared-services",
+            "dwp-future-debt",
+            "dwp-conversational-ai"
+          ],
+          "treasury_group_refs": [
+            {
+              "group": "Work and Pensions",
+              "source_locator": "L1241",
+              "fy25_26_july_outturn_gbp_m": 14759,
+              "fy26_27_july_plan_gbp_m": 14890,
+              "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+            }
+          ]
+        }
+      ],
+      "retained_r2_role_ids": [
+        "dwp-hpe"
+      ],
+      "outstanding_evidence": "Current successor and mandates, AME vs DEL, UC volumes/denominator and estate; Future Debt UK7 not retrieved, GenAI terminated, Gov.Voice remit uncertain; SSCL and HPE scope/contract separately verify.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "hmrc",
+      "name": "HM Revenue & Customs",
+      "existing_route_suffix": "central-government/hmrc",
+      "research_maturity": "partial; commercial hold",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Non-ministerial tax administration, separate Trust vs resource accounts",
+      "leadership_as_reported_not_current_verified": "John-Paul Marks, First Permanent Secretary/CEO, 22 Chief Executive performance signature",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O009",
+        "CG03-O010",
+        "CG03-O011"
+      ],
+      "source_ids": [
+        "CG03-S03",
+        "CG03-S22",
+        "CG03-S44"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-03",
+          "source_revision": "46736d788a41b3ab627b153b959610642f7e19dc579ed0f2a94064775a169e00",
+          "locator": "Accounts annex, revenue losses and insolvency discussion",
+          "additional_evidence_locator": "Accounts annex, Note 1.2 and Note 8",
+          "programme_refs": [
+            "HMRC_0292_2324-Q3",
+            "HMRC_0543_2526-Q2",
+            "HMRC_0031_2122-Q3",
+            "HMRC_0164_2223-Q3",
+            "HMRC_0017_1617-Q2",
+            "HMRC_0015_1617-Q1",
+            "HMRC_0544_2526-Q2"
+          ],
+          "contract_refs": [
+            "hmrc-crm",
+            "hmrc-ccaas"
+          ],
+          "treasury_group_refs": [
+            {
+              "group": "HM Revenue and Customs",
+              "source_locator": "L1242",
+              "fy25_26_july_outturn_gbp_m": 6727,
+              "fy26_27_july_plan_gbp_m": 7611,
+              "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+            }
+          ]
+        }
+      ],
+      "retained_r2_role_ids": [
+        "r2-equal-experts-hmrc"
+      ],
+      "outstanding_evidence": "Named validator hold remains; reconcile Trust restatement and resource accounts, digital channel economics and process owner; CCaaS signed notices not admission, product/workshare and implementation unknown.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "home-office",
+      "name": "Home Office",
+      "existing_route_suffix": "central-government/home-office",
+      "research_maturity": "partial",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Immigration, policing/security policy and delivery; police forces and border bodies not identical accounting units",
+      "leadership_as_reported_not_current_verified": "Gareth Davies, Permanent Secretary from April 2026; 04 p9",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O012",
+        "CG03-O013",
+        "CG03-O014"
+      ],
+      "source_ids": [
+        "CG03-S04",
+        "CG03-S46"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-04",
+          "source_revision": "c8cda7ee5f28700b4a2174b3889cb203c410503c60222e6a03102d92642c1350",
+          "locator": "PDF page 16, policing and security performance",
+          "additional_evidence_locator": "PDF page 217, SoCNE reconciliation",
+          "programme_refs": [
+            "HO_0332_2324-Q4",
+            "HO_0150_2223-Q2",
+            "HO_0373_2425-Q1",
+            "HO_0183_2223-Q3",
+            "HO_0045_2122-Q1",
+            "HO_0047_2122-Q1",
+            "HO_0286_2324-Q2",
+            "HO_0330_2324-Q4",
+            "HO_0036_1617-Q2",
+            "HO_0331_2324-Q4",
+            "HO_0016_1213-Q1",
+            "HO_0042_2021-Q3",
+            "HO_0228_2223-Q4",
+            "HO_0039_1920-Q4",
+            "HO_0033_1415-Q3",
+            "HO_0149_2223-Q2"
+          ],
+          "contract_refs": [
+            "ho-ctb-siam",
+            "ho-protective-monitoring-exit"
+          ],
+          "treasury_group_refs": [
+            {
+              "group": "Home Office",
+              "source_locator": "L1227",
+              "fy25_26_july_outturn_gbp_m": 19622,
+              "fy26_27_july_plan_gbp_m": 22099,
+              "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+            }
+          ]
+        }
+      ],
+      "retained_r2_role_ids": [],
+      "outstanding_evidence": "Police and Home Office allocation and service process denominators; CtB contract successor stage unresolved; eVisa supplier and transition scope, leadership subunits, estate and comparable outcomes.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "ministry-of-defence",
+      "name": "Ministry of Defence",
+      "existing_route_suffix": "central-government/ministry-of-defence",
+      "research_maturity": "partial",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Policy owner, accountable corporate procurement/support and operating groups; avoid sensitive operational detail",
+      "leadership_as_reported_not_current_verified": "Jeremy Pocklington, Permanent Secretary, 05 p10",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O015",
+        "CG03-O016"
+      ],
+      "source_ids": [
+        "CG03-S05"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-05",
+          "source_revision": "4d1a1f186c6915563b3be8bd7409f4871e2e8b44ecdcd4efee32ae0233dd8eb6",
+          "locator": "PDF page 18, resource expenditure",
+          "additional_evidence_locator": "PDF pages 8 and 18, operating model and expenditure",
+          "programme_refs": [
+            "MOD_0139_2122-Q1",
+            "MOD_0110_1718-Q1",
+            "MOD_0107_1617-Q1",
+            "MOD_0320_2324-Q3",
+            "MOD_0479_2425-Q4",
+            "MOD_0121_2021-Q4",
+            "MOD_0055_1112-Q1",
+            "MOD_0118_1718-Q3",
+            "MOD_0076_1213-Q1",
+            "MOD_0100_1516-Q1",
+            "MOD_0080_1213-Q1",
+            "MOD_0141_2122-Q1",
+            "MOD_0134_2122-Q1",
+            "MOD_0011_2122-Q2",
+            "MOD_0047_1112-Q1",
+            "MOD_0132_2122-Q1",
+            "MOD_0119_1920-Q2",
+            "MOD_0104_1617-Q1",
+            "MOD_0126_2021-Q4",
+            "MOD_0247_2324-Q1",
+            "MOD_0105_1617-Q1",
+            "MOD_0114_1718-Q1",
+            "MOD_0033_1112-Q1",
+            "MOD_0140_2122-Q1",
+            "MOD_0007_2122-Q2",
+            "MOD_0078_1213-Q1",
+            "MOD_0109_1617-Q2",
+            "MOD_0527_2526-Q1",
+            "MOD_0116_1718-Q2",
+            "MOD_0091_1415-Q3",
+            "MOD_0137_2122-Q1",
+            "MOD_0120_2021-Q2",
+            "MOD_0056_2122-Q3",
+            "MOD_0009_2122-Q2",
+            "MOD_0079_1213-Q1",
+            "MOD_0124_2021-Q4",
+            "MOD_0122_2021-Q4",
+            "MOD_0112_1718-Q1",
+            "MOD_0144_2122-Q1",
+            "MOD_0111_1718-Q1",
+            "MOD_0136_2122-Q1",
+            "MOD_0125_2021-Q4",
+            "MOD_0135_2122-Q1",
+            "MOD_0115_1718-Q2"
+          ],
+          "contract_refs": [
+            "mod-enterprise-analytics"
+          ],
+          "treasury_group_refs": [
+            {
+              "group": "Defence",
+              "source_locator": "L1230",
+              "fy25_26_july_outturn_gbp_m": 61994,
+              "fy26_27_july_plan_gbp_m": 65106,
+              "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+            }
+          ]
+        }
+      ],
+      "retained_r2_role_ids": [],
+      "outstanding_evidence": "Public corporate spend, workforce/skills dates & non-sensitive supplier work packages, armaments group governance effective dates and public digital progress; no procurement/buyer inference from reform.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "ministry-of-justice",
+      "name": "Ministry of Justice",
+      "existing_route_suffix": "central-government/ministry-of-justice",
+      "research_maturity": "partial",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Justice policy group; HMCTS/LAA/HMPPS and Cafcass delivery boundaries",
+      "leadership_as_reported_not_current_verified": "Jo Farrar, Permanent Secretary & accounting officer, 06 p19",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O017",
+        "CG03-O018",
+        "CG03-O019"
+      ],
+      "source_ids": [
+        "CG03-S06",
+        "CG03-S24"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-06",
+          "source_revision": "be4c501749b6509da1ef4673b4d351ecab26c19c9681488798b4fdc0789fd352",
+          "locator": "PDF pages 26, 156 and 169, capital and SoCNE reconciliation",
+          "additional_evidence_locator": "PDF page 26, spending review and finance",
+          "programme_refs": [
+            "MOJ_0144_2223-Q2",
+            "MOJ_0113_2122-Q2",
+            "MOJ_0058_2122-Q1",
+            "MOJ_0050_2122-Q3",
+            "MOJ_0537_2526-Q1",
+            "MOJ_0061_2122-Q3",
+            "MOJ_0062_2122-Q3",
+            "MOJ_0064_2122-Q3",
+            "MOJ_0057_2122-Q1",
+            "MOJ_0220_2223-Q4",
+            "MOJ_0049_2122-Q3",
+            "MOJ_0050_2021-Q1",
+            "MOJ_0060_2122-Q3",
+            "MOJ_0259_2324-Q1",
+            "MOJ_0111_2122-Q2",
+            "MOJ_0539_2526-Q2",
+            "MOJ_0053_2021-Q4",
+            "MOJ_0365_2425-Q1"
+          ],
+          "contract_refs": [
+            "synergy-shared-services"
+          ],
+          "treasury_group_refs": [
+            {
+              "group": "Justice",
+              "source_locator": "L1228",
+              "fy25_26_july_outturn_gbp_m": 14071,
+              "fy26_27_july_plan_gbp_m": 15056,
+              "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+            }
+          ]
+        }
+      ],
+      "retained_r2_role_ids": [],
+      "outstanding_evidence": "County/court denominators, digital asset ownership and named providers incl LAA only from original award; reconcile caseload and funded sitting days and agency scope.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "department-for-transport",
+      "name": "Department for Transport",
+      "existing_route_suffix": "central-government/department-for-transport",
+      "research_maturity": "partial",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Transport policy; National Highways, DVLA, rail operators and reform distinct",
+      "leadership_as_reported_not_current_verified": "Jo Shanmugalingam, Permanent Secretary, 07 foreword",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O020",
+        "CG03-O021"
+      ],
+      "source_ids": [
+        "CG03-S07"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-07",
+          "source_revision": "d67206ad14ed80910a6ca2800e07f226b74b78a6b5b8339b4327d0c632badce8",
+          "locator": "Online report, workforce development and major programmes",
+          "additional_evidence_locator": "Online report, governance statement, non-executive members’ contribution",
+          "programme_refs": [
+            "DFT_0040_2021-Q1",
+            "DFT_0048_2021-Q3",
+            "DFT_0046_2021-Q2",
+            "DFT_0139_2223-Q1",
+            "DFT_0038_1920-Q4",
+            "DFT_0033_1819-Q1",
+            "DFT_0022_1415-Q4",
+            "DFT_0141_2223-Q1",
+            "DFT_0031_1819-Q1",
+            "DFT_0413_2425-Q2",
+            "DFT_0439_2425-Q3",
+            "DFT_0047_2021-Q3",
+            "DFT_0052_2122-Q1",
+            "DFT_0044_2021-Q2",
+            "DFT_0043_2021-Q2",
+            "DFT_0037_1920-Q3"
+          ],
+          "contract_refs": [
+            "dft-attune"
+          ],
+          "treasury_group_refs": [
+            {
+              "group": "Transport",
+              "source_locator": "L1237",
+              "fy25_26_july_outturn_gbp_m": 28974,
+              "fy26_27_july_plan_gbp_m": 30188,
+              "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+            }
+          ]
+        }
+      ],
+      "retained_r2_role_ids": [
+        "r2-kainos-dft-street-manager"
+      ],
+      "outstanding_evidence": "Programme allocation, rail operating-company authority changes, current Street Manager role, road capital delivery breakdown and paid supplier work.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "dhsc",
+      "name": "Department of Health and Social Care",
+      "existing_route_suffix": "central-government/dhsc",
+      "research_maturity": "partial",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "England health policy and consolidated group; NHS England commissioning/delivery body not equal to group",
+      "leadership_as_reported_not_current_verified": "Samantha Jones, Permanent Secretary, 08 p10",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O022",
+        "CG03-O023"
+      ],
+      "source_ids": [
+        "CG03-S08"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-08",
+          "source_revision": "a2a6459adc66628bb2d5504f3fc78715183936331a92bbbe60b4fe957bfc3978",
+          "locator": "Corrected PDF, elective care and Figure 4",
+          "additional_evidence_locator": "Corrected PDF pages 97–98, digital transformation",
+          "programme_refs": [
+            "DOH_0017_1112-Q1",
+            "DHSC_0071_2122-Q1",
+            "DHSC_0069_2021-Q4",
+            "DHSC_0041_2122-Q3",
+            "DHSC_0243_2324-Q1",
+            "DHSC_0066_2021-Q2",
+            "DHSC_0067_2021-Q3",
+            "DHSC_0252_2324-Q1"
+          ],
+          "contract_refs": [
+            "nhse-fdp"
+          ],
+          "treasury_group_refs": [
+            {
+              "group": "Health and Social Care",
+              "source_locator": "L1225",
+              "fy25_26_july_outturn_gbp_m": 217409,
+              "fy26_27_july_plan_gbp_m": 226238,
+              "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+            }
+          ]
+        }
+      ],
+      "retained_r2_role_ids": [],
+      "outstanding_evidence": "Group vs NHS own financial/operational overlap; service metrics periods, provider footprint, leadership transition and DHSC programme contracts; no duplicate FDP/App numbers.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "nhs-england",
+      "name": "NHS England",
+      "existing_route_suffix": "central-government/nhs-england",
+      "research_maturity": "deep partial; additional full-standard review priority",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "England NHS commissioning/enabling body; ICB/trust boundaries and transition require specific dates",
+      "leadership_as_reported_not_current_verified": "Sir James Mackey, CEO, 09 p11",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O024",
+        "CG03-O025",
+        "CG03-O026"
+      ],
+      "source_ids": [
+        "CG03-S09",
+        "CG03-S41"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-09",
+          "source_revision": "9373fcef1ae303ae2e683269fc1703924c837e0edb81411e56a27e6fc9b4d22e",
+          "locator": "Annual report, elective recovery chapter",
+          "additional_evidence_locator": "PDF pages 14 and 23, performance",
+          "programme_refs": [],
+          "contract_refs": [
+            "nhse-fdp"
+          ],
+          "treasury_group_refs": []
+        }
+      ],
+      "retained_r2_role_ids": [
+        "r2-kainos-nhs-uec"
+      ],
+      "outstanding_evidence": "NHS England status/legislative transfer timeline, FY26 accounts vs DHSC, FDP original contract and current named consortium scope, EPR comparability, process accountability and budget attribution.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "cabinet-office",
+      "name": "Cabinet Office",
+      "existing_route_suffix": "central-government/cabinet-office",
+      "research_maturity": "deep partial",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Centre of government, cross-government functions; GCA not consolidated, OneGov future delivery agency",
+      "leadership_as_reported_not_current_verified": "Catherine Little, COO Civil Service, Permanent Secretary and accounting officer, 10 p10; Antonia Romeo Cabinet Secretary p73",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O027",
+        "CG03-O028"
+      ],
+      "source_ids": [
+        "CG03-S10"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-10",
+          "source_revision": "f9c6fc2bf92b488cb81832eb68ae707fa12581d08e7fda01b4c9a70746365f03",
+          "locator": "PDF pages 14 and 22, performance overview",
+          "additional_evidence_locator": "PDF page 22, Government Property",
+          "programme_refs": [
+            "CO_0176_2223-Q3",
+            "CO_0438_2425-Q3",
+            "CO_0027_2021-Q4",
+            "CO_0120_2223-Q1"
+          ],
+          "contract_refs": [],
+          "treasury_group_refs": [
+            {
+              "group": "Cabinet Office",
+              "source_locator": "L1244",
+              "fy25_26_july_outturn_gbp_m": 1134,
+              "fy26_27_july_plan_gbp_m": 1777,
+              "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+            }
+          ]
+        }
+      ],
+      "retained_r2_role_ids": [],
+      "outstanding_evidence": "Reconcile Cabinet Office net vs DEL, current OneGov service transfer effective dates incl pensions, contracts and outcomes; GCA predecessor perimeter not combined.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "department-for-education",
+      "name": "Department for Education",
+      "existing_route_suffix": "central-government/department-for-education",
+      "research_maturity": "partial",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Education and skills policy/funding; separate institutions and local delivery",
+      "leadership_as_reported_not_current_verified": "Susan Acland-Hood signed 9 Nov 2026; Simon Ridley incoming identified, 13 pp11–13",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O029"
+      ],
+      "source_ids": [
+        "CG03-S13"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-13",
+          "source_revision": "3e482bf0526c752d5dc99aac8d727609ddef754859cf0bd5b6ea2545ee76733d",
+          "locator": "PDF page 62 and SoCNE reconciliation",
+          "additional_evidence_locator": "PDF financial performance, five-year spending narrative",
+          "programme_refs": [
+            "DFE_0010_1819-Q1",
+            "DFT_0498_2526-Q2",
+            "DFE_0018_2021-Q3",
+            "DFE_0496_2526-Q1",
+            "DFE_0272_2324-Q2",
+            "DFE_0495_2526-Q1",
+            "DFE_0015_2021-Q3",
+            "DFE_0109_2223-Q1",
+            "march-2026-source-line-437"
+          ],
+          "contract_refs": [],
+          "treasury_group_refs": [
+            {
+              "group": "Education",
+              "source_locator": "L1226",
+              "fy25_26_july_outturn_gbp_m": 97262,
+              "fy26_27_july_plan_gbp_m": 102398,
+              "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+            }
+          ]
+        }
+      ],
+      "retained_r2_role_ids": [],
+      "outstanding_evidence": "Current effective date and board structure, funding vs institutional expenditures, education workforce and supplier procurement, service outcomes and geography; school and academy remit.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "desnz",
+      "name": "Department for Energy Security and Net Zero",
+      "existing_route_suffix": "central-government/desnz",
+      "research_maturity": "partial",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Energy policy, grants/sponsorship, not operator or network owner",
+      "leadership_as_reported_not_current_verified": "Jonathan Brearley, Permanent Secretary/accounting officer 14 statement",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O030",
+        "CG03-O031"
+      ],
+      "source_ids": [
+        "CG03-S14"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-14",
+          "source_revision": "87282893179ffc30d10828d0563b9510fd96e569cf1b5a8bfac420a3ada6c68d",
+          "locator": "Online performance report, affordability and scheme assurance",
+          "additional_evidence_locator": "Online performance report, offshore wind cooperation",
+          "programme_refs": [
+            "DESNZ_0375_2425-Q1",
+            "BEIS_0014_2021-Q4",
+            "BEIS_0008_2021-Q3",
+            "DESNZ_0542_2526-Q2",
+            "DESNZ_0333_2324-Q4",
+            "BEIS_0115_2223-Q1",
+            "DESNZ_0457_2425-Q3",
+            "DESNZ_0472_2425-Q4",
+            "BEIS_0233_2223-Q4",
+            "DECC_0005_1112-Q1",
+            "BEIS_0019_2122-Q1",
+            "DESNZ_0334_2324-Q3",
+            "DESNZ_0458_2425-Q3",
+            "BEIS_0013_2021-Q4",
+            "BEIS_0241_2324-Q1",
+            "DESNZ_0397_2425-Q2",
+            "BEIS_0153_2223-Q2",
+            "DESNZ_0471_2425-Q4",
+            "BEIS_0009_2021-Q3",
+            "DECC_0010_1112-Q1"
+          ],
+          "contract_refs": [],
+          "treasury_group_refs": [
+            {
+              "group": "Energy Security and Net Zero",
+              "source_locator": "L1238",
+              "fy25_26_july_outturn_gbp_m": 13299,
+              "fy26_27_july_plan_gbp_m": 10568,
+              "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+            }
+          ]
+        }
+      ],
+      "retained_r2_role_ids": [],
+      "outstanding_evidence": "Settlement vs spent, grant pass-through vs operator revenues, NESO/GBE/GBE-N roles; auction data and programme stage, not market share; coordinate Energy wave.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "hm-treasury",
+      "name": "HM Treasury",
+      "existing_route_suffix": "central-government/hm-treasury",
+      "research_maturity": "partial",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Fiscal policy, spending control; NWF and NISTA distinct",
+      "leadership_as_reported_not_current_verified": "James Bowler, Permanent Secretary, 15 p10",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O032"
+      ],
+      "source_ids": [
+        "CG03-S15"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-15",
+          "source_revision": "bc61f2cc3eb3456bd87e0a5458af2d7cee95825043e8bcbc1e6cb182cbacaf3b",
+          "locator": "PDF page 53 and SoCNE reconciliation",
+          "additional_evidence_locator": "PDF pages 11 and 14, governance and group structure",
+          "programme_refs": [
+            "HMT_0004_2021-Q2"
+          ],
+          "contract_refs": [],
+          "treasury_group_refs": [
+            {
+              "group": "HM Treasury",
+              "source_locator": "L1243",
+              "fy25_26_july_outturn_gbp_m": 1195,
+              "fy26_27_july_plan_gbp_m": 1259,
+              "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+            }
+          ]
+        }
+      ],
+      "retained_r2_role_ids": [],
+      "outstanding_evidence": "Comparable consolidated financial volatility incl fair-value effects; NWF capital vs investments; NISTA governance, operating budgets, allocations and public tech/provider relationships.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "mhclg",
+      "name": "Ministry of Housing, Communities and Local Government",
+      "existing_route_suffix": "central-government/mhclg",
+      "research_maturity": "partial",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Housing and local-government policy; local authorities, Homes England/Housing providers not ministry subsidiaries by default",
+      "leadership_as_reported_not_current_verified": "Sarah Healey, Permanent Secretary, 16 p7",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O033",
+        "CG03-O034"
+      ],
+      "source_ids": [
+        "CG03-S16"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-16",
+          "source_revision": "d28808c9637757a395704f39c7aa352f6cb1c212ee2197430c4e6550d45cb162",
+          "locator": "PDF pages 13 and 21, housing and place delivery",
+          "additional_evidence_locator": "PDF pages 17 and 20, private rented sector reform",
+          "programme_refs": [
+            "DLUHC_0135_2223-Q1",
+            "MHCLG_0001_1920-Q3",
+            "MHCLG_0004_2021-Q4",
+            "DLUHC_0364_2324-Q4",
+            "DLUHC_0181_2223-Q3",
+            "DLUHC_0250_2324-Q1",
+            "MHCLG_0008_2122-Q1",
+            "MHCLG_0005_2021-Q4",
+            "DLUHC_0138_2223-Q1"
+          ],
+          "contract_refs": [],
+          "treasury_group_refs": [
+            {
+              "group": "MHCLG - Local Government",
+              "source_locator": "L1233",
+              "fy25_26_july_outturn_gbp_m": 13813,
+              "fy26_27_july_plan_gbp_m": 18401,
+              "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+            },
+            {
+              "group": "MHCLG - Housing and Communities",
+              "source_locator": "L1234",
+              "fy25_26_july_outturn_gbp_m": 13020,
+              "fy26_27_july_plan_gbp_m": 14500,
+              "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+            }
+          ]
+        }
+      ],
+      "retained_r2_role_ids": [],
+      "outstanding_evidence": "MoG local growth/No10 North changes, grant vs construction and local spending, homes completions and need, verified delivery suppliers, current geography and strategy.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "dvla",
+      "name": "Driver and Vehicle Licensing Agency",
+      "existing_route_suffix": "central-government/dvla",
+      "research_maturity": "deep partial",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "DfT executive agency; licensing/tax collection and service channels; Business and Trust accounts distinct",
+      "leadership_as_reported_not_current_verified": "Tim Moss, CEO/accounting officer, 17 p7 8 Jul 2026",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O035",
+        "CG03-O036"
+      ],
+      "source_ids": [
+        "CG03-S17"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-17",
+          "source_revision": "abe20f7f5987819c396800777e294e34dc175daa34781054c0de7873f9b338d4",
+          "locator": "PDF page 20 and business plan measure 2.4",
+          "additional_evidence_locator": "PDF page 11, measure 2.4 and footnote",
+          "programme_refs": [],
+          "contract_refs": [],
+          "treasury_group_refs": []
+        }
+      ],
+      "retained_r2_role_ids": [],
+      "outstanding_evidence": "Matched cost/service/target series across channels and processes; tax collection vs business income; digital licence deployment status, GDS service terms, supplier and data controls.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "environment-agency",
+      "name": "Environment Agency",
+      "existing_route_suffix": "central-government/environment-agency",
+      "research_maturity": "partial",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "England environmental regulation and flood resilience; Defra sponsorship, separately governed agency",
+      "leadership_as_reported_not_current_verified": "Philip Duffy, CEO/accounting officer; 18 p8 6 Jul 2026",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O037",
+        "CG03-O038"
+      ],
+      "source_ids": [
+        "CG03-S18"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-18",
+          "source_revision": "17013ae59ec76e7de2b8408cda4cb41bd321e23f46afd8b236aae8691df4e263",
+          "locator": "PDF page 58, drainage board programme",
+          "additional_evidence_locator": "PDF page 58, internal drainage board fund",
+          "programme_refs": [],
+          "contract_refs": [
+            "ea-telemetry"
+          ],
+          "treasury_group_refs": []
+        }
+      ],
+      "retained_r2_role_ids": [],
+      "outstanding_evidence": "Exact runtime URL defect on drainage, agency accounts vs group, inspection vs water outcomes; regulator jurisdictions and provider roles; named contracts, data estate, and actual programme outcome.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "rural-payments-agency",
+      "name": "Rural Payments Agency",
+      "existing_route_suffix": "central-government/rural-payments-agency",
+      "research_maturity": "deep partial",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Defra executive agency, scheme administration not farm businesses; grants via CS/SFI etc",
+      "leadership_as_reported_not_current_verified": "Oliver Munn, CEO/accounting officer, 19 statement 7 Jul 2026",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O039",
+        "CG03-O040"
+      ],
+      "source_ids": [
+        "CG03-S19"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-19",
+          "source_revision": "e3c7f71b823cb3dc5488c60113800bfd0e1d1d15e291e96273e1da1a4d9fd273",
+          "locator": "Online annual report, mapping and geospatial services; inspections",
+          "additional_evidence_locator": "Online annual report, Complaints table",
+          "programme_refs": [],
+          "contract_refs": [],
+          "treasury_group_refs": []
+        }
+      ],
+      "retained_r2_role_ids": [],
+      "outstanding_evidence": "Audit qualification and irregularity bases; grant vs agency operating expense; geospatial/control tool evidence, case ownership, supplier roles and scheme condition journey; P6 retained controls exact owner review.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "companies-house",
+      "name": "Companies House",
+      "existing_route_suffix": "central-government/companies-house",
+      "research_maturity": "partial",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Registrar and UK company register; ACSP/Post Office/GOV.UK identity route not legal register operators",
+      "leadership_as_reported_not_current_verified": "Andy King, CEO and registrar England/Wales, 20 introduction 6 Jul 2026",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O041",
+        "CG03-O042"
+      ],
+      "source_ids": [
+        "CG03-S20"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-20",
+          "source_revision": "d4df49b67bc6fced05d4b2221aa269ba2536539fb61644728e3bff82eba004fe",
+          "locator": "Online annual report, cash flow narrative and identity verification",
+          "additional_evidence_locator": "Online annual report, Consolidated Fund cash flow and Trust Statement",
+          "programme_refs": [],
+          "contract_refs": [],
+          "treasury_group_refs": []
+        }
+      ],
+      "retained_r2_role_ids": [],
+      "outstanding_evidence": "November 2026 identity verification actual against projection; business fees and Trust transfers, sponsor MoG, ACSP governance, platform supplier scope and effective dates.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "national-highways",
+      "name": "National Highways",
+      "existing_route_suffix": "central-government/national-highways",
+      "research_maturity": "deep partial",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Strategic road network operator England, DfT sponsor; funding and corporate operations distinct",
+      "leadership_as_reported_not_current_verified": "Nick Joyce, interim CEO from 1 Apr 2026, 27 pp11,14,101",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O043",
+        "CG03-O044"
+      ],
+      "source_ids": [
+        "CG03-S27"
+      ],
+      "retained_profile_links": [],
+      "retained_r2_role_ids": [
+        "r2-version1-national-highways",
+        "r2-kainos-national-highways-lab"
+      ],
+      "outstanding_evidence": "Current CEO, funding controls, assets and renewals versus target, current Version 1/Kainos/Arup scope, contracts and performance baselines; distinguish national road from local roads.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "cafcass",
+      "name": "Cafcass",
+      "existing_route_suffix": "central-government/cafcass",
+      "research_maturity": "deep partial",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Independent statutory family court advisory service in England; specialist MoJ arm's-length body, not Cafcass Cymru",
+      "leadership_as_reported_not_current_verified": "Jacky Tiotto, CEO at report, 28 p5",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O045",
+        "CG03-O046"
+      ],
+      "source_ids": [
+        "CG03-S28"
+      ],
+      "retained_profile_links": [],
+      "retained_r2_role_ids": [
+        "r2-version1-cafcass-case"
+      ],
+      "outstanding_evidence": "Court workflow and active cases, grant and supplier spend allocation, SME methodology, current Version 1 proof-of-concept outcome, staffing and safeguarding/quality evidence.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "acas",
+      "name": "Acas",
+      "existing_route_suffix": "central-government/acas",
+      "research_maturity": "partial",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "GB employment conciliation/advice body; CAC and Certification Office statutorily independent although funded via Acas",
+      "leadership_as_reported_not_current_verified": "Niall Mackenzie, CEO; 29 pp10,13",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O047",
+        "CG03-O048"
+      ],
+      "source_ids": [
+        "CG03-S29"
+      ],
+      "retained_profile_links": [],
+      "retained_r2_role_ids": [
+        "r2-node4-acas-case"
+      ],
+      "outstanding_evidence": "FY26 net resource and chargeable services, matched outcomes, customer resolution denominator, Node4 and historical contracts current scope, Copilot evaluation not live, sponsor after MoG.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "met-office",
+      "name": "Met Office",
+      "existing_route_suffix": "central-government/met-office",
+      "research_maturity": "deep partial; additional full-standard review priority",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Trading fund public weather services and international commercial science; BIST ownership from MoG; DSIT FY26",
+      "leadership_as_reported_not_current_verified": "Penny Endersby, CEO, 30 pp23,109",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O049",
+        "CG03-O050",
+        "CG03-O051",
+        "CG03-O058"
+      ],
+      "source_ids": [
+        "CG03-S30"
+      ],
+      "retained_profile_links": [],
+      "retained_r2_role_ids": [],
+      "outstanding_evidence": "Current sponsor and ownership identity, matched sector revenue vs statement rounding, research and public service funding, Microsoft precise agreement/terms, customer role/contract separation and international scope.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "gca",
+      "name": "Government Commercial Agency / predecessor CCS",
+      "existing_route_suffix": null,
+      "research_maturity": "deep partial non-route candidate",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "GCA combined CCS and selected Cabinet Office commercial teams 1 Apr 2026; FY26 predecessor trading fund",
+      "leadership_as_reported_not_current_verified": "Sam Ulyatt, CEO as reported July 2026, 21 chair statement",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O052",
+        "CG03-O053",
+        "CG03-O059"
+      ],
+      "source_ids": [
+        "CG03-S21",
+        "CG03-S23"
+      ],
+      "retained_profile_links": [],
+      "retained_r2_role_ids": [],
+      "outstanding_evidence": "Full legal/sponsor identity and own FY26 predecessor income/resources vs £42bn facilitated flow; current combined profile, framework calloffs and unique sector buyers, staff and delivery controls.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "nista",
+      "name": "National Infrastructure and Service Transformation Authority",
+      "existing_route_suffix": null,
+      "research_maturity": "partial non-route candidate",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Joint Cabinet Office/HMT assurance unit; 31 March and refocused April portfolio distinct",
+      "leadership_as_reported_not_current_verified": "CEO role retained R4; current named incumbent not independently validated",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O054",
+        "CG03-O055"
+      ],
+      "source_ids": [
+        "CG03-S32",
+        "CG03-S15"
+      ],
+      "retained_profile_links": [],
+      "retained_r2_role_ids": [],
+      "outstanding_evidence": "Bind exact programme IDs, two missing and April unmatched quarantine; separate sponsor vs programme owner; NISTA own cost/service, senior leadership and evaluation methods.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "historical-dsit-dbt",
+      "name": "Former DSIT / DBT, successor MoG crosswalk",
+      "existing_route_suffix": null,
+      "research_maturity": "historical role-only/held (not current profile)",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Do not transfer historic accounts or relationships from former DSIT/DBT; successor DDCMS, Cabinet Office, BIST partition",
+      "leadership_as_reported_not_current_verified": "No current leadership mapping asserted",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O056"
+      ],
+      "source_ids": [
+        "CG03-S31"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-11",
+          "source_revision": "cdb717abc82d934c8de32f528a32808ed68c059c2cc59baabb61bce3f3f61847",
+          "locator": "Online report, digital inclusion section",
+          "additional_evidence_locator": "Online report, strategy and investment",
+          "programme_refs": [
+            "BEIS_0005_1920-Q4",
+            "CO_0033_2122-Q1",
+            "DCMS_0019_2021-Q4",
+            "DCMS_0020_2122-Q1",
+            "BEIS_0079_2122-Q4"
+          ],
+          "contract_refs": [
+            "dsit-dvs-register"
+          ],
+          "treasury_group_refs": [
+            {
+              "group": "Science, Innovation and Technology",
+              "source_locator": "L1236",
+              "fy25_26_july_outturn_gbp_m": 14970,
+              "fy26_27_july_plan_gbp_m": 16127,
+              "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+            }
+          ]
+        },
+        {
+          "r4_id": "r4-priority-12",
+          "source_revision": "a6ff1425f619b274bf2a3d83c9ba48f6d09ded04f02165a4cff0962980744eb5",
+          "locator": "PDF page 8, Secretary of State overview",
+          "additional_evidence_locator": "PDF page 30, financial performance",
+          "programme_refs": [
+            "DBT_0293_2324-Q3",
+            "DBT_0295_2526-Q2",
+            "BEIS_0090_2122-Q4",
+            "DBT_0296_2526-Q2"
+          ],
+          "contract_refs": [],
+          "treasury_group_refs": [
+            {
+              "group": "Business and Trade",
+              "source_locator": "L1240",
+              "fy25_26_july_outturn_gbp_m": 3413,
+              "fy26_27_july_plan_gbp_m": 3210,
+              "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+            }
+          ]
+        }
+      ],
+      "retained_r2_role_ids": [
+        "dsit-deepmind"
+      ],
+      "outstanding_evidence": "Exact legal transfer/estimates, shared contracts, source and architect sign-off. OneGov prospective role mapped but not current Twin. ",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    }
+  ],
+  "role_only_retained_not_counted": [
+    {
+      "name": "DWP Digital",
+      "reason": "internal delivery unit, retained R2 HPE case; no distinct new operating profile counted"
+    },
+    {
+      "name": "NHS SBS",
+      "reason": "retained Oracle finance suite case; no duplicate NHS body profile or customer count"
+    },
+    {
+      "name": "OneGov Delivery Agency",
+      "reason": "future remit planned 1 April 2027; not operating at snapshot"
+    },
+    {
+      "name": "Post Office & ACSPs",
+      "reason": "Companies House identity channels, not renamed government bodies; separate private/public ownership and SIC review"
+    },
+    {
+      "name": "FCDO, VOA, HM Land Registry, NCA, Companies House ACSPs, healthcare/local delivery bodies",
+      "reason": "R4 census/agency remits retained; further scoped profile work before claim"
+    }
+  ],
+  "provider_relationship_only_updates": [
+    {
+      "name": "IBM United Kingdom Limited",
+      "source": "CG03-S45",
+      "role": "signed FHAS contract; identified legal ID; candidate not admitted"
+    },
+    {
+      "name": "Netcompany UK Limited",
+      "source": "CG03-S42",
+      "role": "pending intended DWP Future Debt award, no signature proved"
+    },
+    {
+      "name": "Palantir Technologies UK Limited",
+      "source": "CG03-S41",
+      "role": "NHS FDP consortium lead and processor; extension through March 2029 as reported"
+    },
+    {
+      "name": "Capgemini UK PLC",
+      "source": "CG03-S44",
+      "role": "single signed original notice, specific HMRC commercial/identity hold; isolated candidate"
+    }
+  ]
+}

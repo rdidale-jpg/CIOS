@@ -1,0 +1,184 @@
+{
+  "run_index": 75,
+  "wave": 7,
+  "slot_local": "2026-12-31T07:00:00+00:00",
+  "retrieval_date": "2026-12-31",
+  "main": "5583a76ebb1e33e96caa565690aacbe2184bae06",
+  "exact_expected_parent": "56a1ff14322f97003af133d42403bce4e70f4f3b",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authority": "Research only; no certification gate, Source admission, canonical/model/served acceptance or deployment.",
+  "group_counts": {
+    "new_or_materially_extended_candidate": 61,
+    "held_whole_group": 1,
+    "analytical_inference_candidate": 1
+  },
+  "by_sector": {
+    "EZJ": {
+      "new_or_materially_extended_candidate": 18,
+      "held_whole_group": 1
+    },
+    "BA": {
+      "new_or_materially_extended_candidate": 21
+    },
+    "UKA": {
+      "new_or_materially_extended_candidate": 22,
+      "analytical_inference_candidate": 1
+    }
+  },
+  "typed_pointers": {
+    "candidate_only": 152,
+    "revised_precision_candidate": 3
+  },
+  "total_metric_pointers": 155,
+  "retained_counts": {
+    "R69_inherited_exact_candidate_revision_pairs": 694,
+    "R69_manifest_exact_revision_pairs": 48,
+    "R69_exact_pair_matches": 0,
+    "R69_exact_new_revision_pairs": 48,
+    "exact_retained_revision_pair_count": 742,
+    "retained_exact_revision_pair_count": 742,
+    "same_literal_url_other_digest_pair_count": 54,
+    "same_digest_other_literal_url_pair_count": 6,
+    "current_main_bundled_pair_lifecycle_counts": {
+      "not_listed": 721,
+      "current": 21
+    },
+    "current_main_all_bundled_source_lifecycle_counts": {
+      "current": 301,
+      "superseded": 3
+    },
+    "prior_group_records": 598,
+    "prior_group_records_total": 598,
+    "prior_group_records_by_run": {
+      "2": 71,
+      "8": 51,
+      "9": 25,
+      "10": 72,
+      "21": 54,
+      "27": 46,
+      "33": 52,
+      "39": 39,
+      "45": 42,
+      "51": 36,
+      "57": 37,
+      "63": 33,
+      "69": 40
+    },
+    "historical_group_without_resolved_pair_refs": 43,
+    "prior_typed_metric_pointer_count": 2204,
+    "total_typed_metric_pointers": 2204,
+    "distinct_prior_typed_metric_pointer_ids": 2204,
+    "historical_typed_pointer_with_source_pair_ref": 2204,
+    "historical_typed_pointer_unmapped": 0,
+    "prior_requirement_trace_rows": 1710,
+    "R69_added_native_requirement_trace_rows": 150,
+    "R69_added_typed_metric_pointers": 124,
+    "R69_prior_aviation_artifact_paths_same_current_parent": 161,
+    "prior_aviation_artifact_paths_exact_parent_tree": 172,
+    "R75_current_local_repository_blob_reads": 68,
+    "R69_previous_download_ledger_nonmutable_rows_current_match": 66,
+    "R75_current_authority_rehash_rows": 127,
+    "R75_main_change_full_delta_paths": 10,
+    "R75_earlier_main_authority_unchanged": 81,
+    "R75_earlier_main_authority_changed_exact_read": 4,
+    "R69_74_capture_attempts_accounted_for": 556,
+    "all_prior_hold_or_nonreliance_pointer_rows": 5301,
+    "hold_comparator_rows_all": 5301,
+    "held_literal_urls_distinct": 1906,
+    "hold_comparator_classes": {
+      "held_or_nonclaim_no_reopen_pending_exact_review": 4356,
+      "no_repeat_or_reliance_comparator": 248,
+      "hard_lifecycle_hold": 3,
+      "carried_R61_telecom_older_hold_no_repeat_or_reliance_pending_exact_scope_review": 694
+    },
+    "hold_exact_pair_matches": 45,
+    "hold_exact_pair_no_repeat_matches": 16,
+    "hold_exact_pair_held_or_nonclaim_review_matches": 29,
+    "hold_literal_url_or_digest_matches": 199,
+    "intervening_R70_74_cross_sector_groups_screened": 280,
+    "intervening_R70_74_cross_sector_typed_pointers_screened": 1014,
+    "intervening_R70_74_cross_sector_revision_rows_screened": 345,
+    "all_R52_74_except_R57_R63_R69_cross_sector_groups_screened": 973,
+    "all_R52_74_except_R57_R63_R69_cross_sector_pointer_rows_screened": 4542,
+    "all_R52_74_except_R57_R63_R69_cross_sector_revision_rows_screened": 1032,
+    "cross_sector_exact_pair_or_literal_url_or_digest_overlap": 0,
+    "cross_sector_related_context_group_rows": 7,
+    "R70_74_related_context_group_rows": 0,
+    "live_eligibility_verified": 0,
+    "source_admissions": 0,
+    "new_claims_captured_this_strand": 0
+  },
+  "source_counts": {
+    "source_pairs_context_or_discovery_only": 0,
+    "source_pairs_held_even_if_no_prior_alias": 0,
+    "unique_exact_original_url_sha256_pairs": 58,
+    "exact_retained_revalidated_pairs": 0,
+    "not_in_prior_pair_index": 58,
+    "same_literal_url_changed_revision_pairs": 0,
+    "held_source_alias_matches_in_evidence_linked_pairs": 0,
+    "exact_current_bundled_matches_not_eligibility": 0,
+    "source_pairs_with_candidate_group": 57,
+    "capture_attempt_rows": 87,
+    "http_200": 75,
+    "http_other_or_unopened": 12
+  },
+  "requirements_counts": {
+    "field_domains": 14,
+    "native_worklist_by_enterprise": {
+      "EZJ": 58,
+      "BA": 58
+    },
+    "common_factual_families_each": 31,
+    "common_analytical_models_each": 20,
+    "role_overlays_each": 7,
+    "industry_schedule_rows": 24,
+    "assurance_rows_by_subject": {
+      "EZJ": 5,
+      "BA": 5,
+      "UKA": 5
+    },
+    "total_planning_rows_not_denominator": 155
+  },
+  "checks": {
+    "all_original_sha256_rehashed": true,
+    "all_groups_unique": true,
+    "all_group_requirement_refs_resolve": true,
+    "all_140_native_requirement_rows_resolve": true,
+    "typed_metric_pointer_ids_unique": true,
+    "typed_metric_scope_period_value_basis_signatures_unique": true,
+    "every_group_and_metric_source_ref_resolves": true,
+    "exact_retained_and_cross_sector_source_screen": true,
+    "historical_hold_and_no_repeat_screen": "5301 historical controls and 1032 cross-sector revisions screened; no prior matches in claim-used pairs.",
+    "exact_bundled_lifecycle_screen": true,
+    "no_raw_originals_in_deliverables": true,
+    "no_eligible_reuse_inferred": true,
+    "no_held_group_candidate_credit": true,
+    "no_source_admission": true,
+    "dedup_semantic": "742 retained pairs, 598 groups, 2204 typed pointers and 1710 requirement traces inventoried. Novelty at scoped candidate-group level not canonical atomic identity; revised subsets distinguish BA parent plan and supplier-global context, no prior timing repeat. DMC and trade counts have scope conflict held. Licence stocks and application flows not the same; category/reporting breaks retained.",
+    "annual_and_interim_floor": "Previously unresolved enterprise legal-perimeter comparability and applicable interim remain open. Industry 2023–25 category stocks and Oct 2026 broader aggregates separate; unbridged 2023–24 coverage change, no falsely comparable current interim.",
+    "requirement_completeness": "31 factual +20 analytical +7 role each, 24 industry schedule, 15 assurance planning rows; no denominator or gate result.",
+    "native_quality": "Independent Intelligence/Design/Experience/Impact remain open. No unsupported scores or publication.",
+    "gates": {
+      "source_admission": "open; exact revision, subject, lifecycle, permitted operation, purpose and audience approval required",
+      "canonical_binding": "open; bind existing IDs and material population with owner; no new shell",
+      "model_acceptance": "open; independent factual/analytical evidence and reconciliation; no inferred analytical completion",
+      "served_coverage": "unchanged/unverified; no publication or renderer change",
+      "independent_review": "open; independent researcher/architect, HUS and certification review",
+      "native_QA": "Intelligence, Design, Experience and Impact all open on same eligible version; no research-only gate pass"
+    },
+    "final_main_delta_and_authority_rehashed": "Main advanced during R75 to merged #847 portfolio integration code. Exact new full tree diff has 19 changed blobs (no deletion); all 19 retrieved and rehashed. 85 earlier main ledger rows unchanged, six replaced; earlier 127 exact reads remain valid at start ref. Accepted production contract, certification/schedules, pilot lineage and bundled public revision inventory did not change. The new code supports separately approved standing Source registration under pinned authority, verified exact group dependencies and scope, but expressly requires actual independent production decisions and delivery proof. No evidence of activation, new Source eligibility, permissions, live canonical writes or research authority. Existing pilot controls and TPC-004 remain open; no operations invoked."
+  },
+  "profile_counts": {
+    "existing_revisited": 2,
+    "distinct_new_profiles": 0,
+    "deep_partial_research_candidates_strengthened": 2,
+    "role_only_upgrades": 0,
+    "full_twin_candidates_claimed": 0,
+    "source_admissions": 0,
+    "accepted_new_claims": 0,
+    "new_served_coverage": 0
+  },
+  "limitations": "Source identity, permitted use, rights, canonical IDs, served/live inventory, materiality and completeness gates not established. No reliable usage/cost measurement.",
+  "research_start_main": "7dc4f660da4cb0215de103ab1f606dd59e6e18d1",
+  "final_main_change_review": "Main advanced during R75 to merged #847 portfolio integration code. Exact new full tree diff has 19 changed blobs (no deletion); all 19 retrieved and rehashed. 85 earlier main ledger rows unchanged, six replaced; earlier 127 exact reads remain valid at start ref. Accepted production contract, certification/schedules, pilot lineage and bundled public revision inventory did not change. The new code supports separately approved standing Source registration under pinned authority, verified exact group dependencies and scope, but expressly requires actual independent production decisions and delivery proof. No evidence of activation, new Source eligibility, permissions, live canonical writes or research authority. Existing pilot controls and TPC-004 remain open; no operations invoked."
+}

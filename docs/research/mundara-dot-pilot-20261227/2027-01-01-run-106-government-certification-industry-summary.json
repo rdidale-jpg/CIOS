@@ -1,0 +1,71 @@
+{
+  "run_index": 106,
+  "wave": 7,
+  "slot_local": "2027-01-01T14:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+  "exact_expected_parent": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only; #829 proposed calibration only, no independent approval, no Source/canonical/model/served/production/certification or integration action. Ongoing owner direction.",
+  "counts": {
+    "groups": 30,
+    "new_candidate_groups": 30,
+    "revalidation_candidate_groups": 0,
+    "measure_positions": 191,
+    "context_items": 18,
+    "reported_fact_context_items": 9,
+    "exception_context_items": 4,
+    "exact_source_revisions": 4,
+    "requirements": 24,
+    "fields": 7,
+    "eligible_exact_reuse": 0,
+    "role_level_industry_enrichment_candidates": 1,
+    "new_enterprise_profiles": 0
+  },
+  "subject": "UK Central Government",
+  "role": "The National Archives, UK non-ministerial official public-record custody, publication and archive-sector leadership enabling role; existing industry only",
+  "prior_exact_matrix_blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+  "screen_counts": {
+    "pairs": 1179,
+    "cross": 31953,
+    "holds": 36522
+  },
+  "sources": [
+    {
+      "source_id": "R106-UKG-S-tna24",
+      "url": "https://assets.publishing.service.gov.uk/media/66a11d5049b9c0597fdb0443/The_National_Archives_Annual_Report_and_Accounts_2023-24_Web_Accessible.pdf",
+      "sha256": "dde3ee171167559d3f402b436546b2aac5e37a89dd0e901b9801759b5b90725b"
+    },
+    {
+      "source_id": "R106-UKG-S-tna25",
+      "url": "https://assets.publishing.service.gov.uk/media/687a5dc25f0f5104b9806ba9/annual-report-and-accounts-2024-25__1_.pdf",
+      "sha256": "df104a371fb769a835a75811b5d1721d097e3150962bcf6002db5a124eb8c709"
+    },
+    {
+      "source_id": "R106-UKG-S-tna26",
+      "url": "https://assets.publishing.service.gov.uk/media/6a58d7b4908b618a53702f07/The_National_Archives_Annual_report_and_accounts_2025-26.pdf",
+      "sha256": "4ef5569999686abbc343ee88178c88cfba877a9c22b36352aa41805c6bf07ffc"
+    },
+    {
+      "source_id": "R106-UKG-S-framework",
+      "url": "https://www.gov.uk/government/publications/the-national-archives-framework-document-2026-to-2029/the-national-archives-framework-document-2026-to-2029",
+      "sha256": "66377a40b7d180cb0fb9395bf24fc22475740525dd8ac9b0fd789e09b4be4cd4"
+    }
+  ],
+  "held_ids": [
+    "R106-UKG-C06",
+    "R106-UKG-C12",
+    "R106-UKG-C13",
+    "R106-UKG-C17"
+  ],
+  "stages": {
+    "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+    "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+    "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+    "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+    "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+    "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+  },
+  "next": "Actual current certification readback unavailable; verify FY27 service/financial current results and exact supplier/contract and taxonomy scope; no premature maintenance switch."
+}

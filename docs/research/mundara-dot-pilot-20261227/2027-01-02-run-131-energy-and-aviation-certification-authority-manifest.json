@@ -1,0 +1,848 @@
+{
+  "refs": {
+    "main": "d2020ec7555f55a96ffe81861b2c459faafb3988",
+    "pr809": {
+      "head": "codex/mundara-dot-pilot-20261227",
+      "head_sha": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+      "base_sha": "e89114b9fd070b0e9c2da1db265705203b56ea67",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed": 2751
+    },
+    "pr829": {
+      "head": "codex/groe-p8-tc-calibration-inventories",
+      "head_sha": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    },
+    "scheduler": [
+      {
+        "id": "6edfe734-25e0-8332-9747-8632b25e926a",
+        "recorded_status": "in_progress",
+        "scheduled_for": "2027-01-02T15:00:00Z",
+        "started_at": "2027-01-02T15:02:54.535871Z",
+        "completed_at": null
+      },
+      {
+        "id": "e9cb2919-f9b4-8332-a679-b35861115433",
+        "recorded_status": "completed",
+        "scheduled_for": "2027-01-02T14:00:00Z",
+        "started_at": "2027-01-02T14:03:17.364679Z",
+        "completed_at": "2027-01-02T14:31:09.731708Z"
+      },
+      {
+        "id": "569cfda8-11b8-8332-948e-59567399788b",
+        "recorded_status": "completed",
+        "scheduled_for": "2027-01-02T13:00:00Z",
+        "started_at": "2027-01-02T12:55:25.431743Z",
+        "completed_at": "2027-01-02T13:21:35.213350Z"
+      },
+      {
+        "id": "3968e206-28ac-8332-9b96-b6a5fad2669a",
+        "recorded_status": "completed",
+        "scheduled_for": "2027-01-02T12:00:00Z",
+        "started_at": "2027-01-02T12:00:39.628424Z",
+        "completed_at": "2027-01-02T12:28:05.016950Z"
+      },
+      {
+        "id": "e2cbdfc7-309c-8332-a70f-59997fc57e69",
+        "recorded_status": "completed",
+        "scheduled_for": "2027-01-02T11:00:00Z",
+        "started_at": "2027-01-02T11:02:42.989798Z",
+        "completed_at": "2027-01-02T11:29:16.102161Z"
+      }
+    ]
+  },
+  "additional_exact_main_verifier_files": [
+    {
+      "path": "tools/research/groe_factory_verify.py",
+      "sha": "ab3fcdb7a5bac1eb7940360c8fee56f0842899e1"
+    },
+    {
+      "path": "tools/research/groe_factory_reviewer.py",
+      "sha": "28bcb42d265e4b6f03c0649b00465e57e5733875"
+    }
+  ],
+  "retained_file_ledger": [
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-easyjet-observations.json",
+      "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275",
+      "sha": "65f9762ede19724a946f171a4d7b37b475159a22",
+      "ok": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+      "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275",
+      "sha": "6bda397fa00b2ce8964fc7e8b24b9e9718b7b826",
+      "ok": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-easyjet-observations.json",
+      "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275",
+      "sha": "730261328dfd95d076b2c02f5acf7e9e1060e004",
+      "ok": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-128-aviation-certification-easyjet-observations.json",
+      "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275",
+      "sha": "afc4de7d10bbd6865b2d999828c654333ebd2c10",
+      "ok": true
+    }
+  ],
+  "deployment": {
+    "id": "dep-dcsgscvb9u1s73dem7bg",
+    "commit": "d2020ec7555f55a96ffe81861b2c459faafb3988",
+    "status": "live",
+    "finishedAt": "2027-01-02T14:50:13.838424Z"
+  },
+  "production_events": {
+    "groe_certification": {
+      "hasMore": false,
+      "logs": []
+    },
+    "groe_portfolio": {
+      "hasMore": false,
+      "logs": []
+    },
+    "groe_native": {
+      "hasMore": false,
+      "logs": [
+        {
+          "id": "451c89aa-9f7d-44c6-998c-603d0eac6657",
+          "timestamp": "2027-01-02T14:51:31.255873483Z",
+          "event": "groe_native_twin_commission",
+          "adopted": 7,
+          "created": 0,
+          "canonical_fact_writes": 0,
+          "routing_ready": true
+        }
+      ]
+    },
+    "groe_release_operator": {
+      "hasMore": false,
+      "logs": [
+        {
+          "id": "082d4235-d125-4e61-b1f3-a829b275ee4e",
+          "timestamp": "2027-01-02T14:50:12.442648587Z",
+          "event": "groe_release_operator_commission",
+          "state": "armed",
+          "canonical_mutations": 0,
+          "bindings": 7
+        }
+      ]
+    },
+    "groe_standing": {
+      "hasMore": false,
+      "logs": [
+        {
+          "id": "9bdb6007-c9ac-4e68-80c7-22cce5ba53b9",
+          "timestamp": "2027-01-02T14:50:12.253424646Z",
+          "event": "groe_standing_source_transition",
+          "state": "transitioned",
+          "source_revision_writes": 0,
+          "registration_authority_pointers_carried": 6,
+          "policy_sha256": "08de27f929fc74c0f1509cd3d9b009cd14d0a3513e5a7bf419fdef1aa836010b",
+          "commit": "d2020ec7555f55a96ffe81861b2c459faafb3988"
+        }
+      ]
+    },
+    "groe_public": {
+      "hasMore": false,
+      "logs": []
+    },
+    "groe_independent": {
+      "hasMore": false,
+      "logs": []
+    },
+    "groe_governed": {
+      "hasMore": false,
+      "logs": []
+    }
+  },
+  "independent_review_job_readback": [
+    {
+      "run_id": 53313249942,
+      "jobs": [
+        {
+          "id": 165104964448,
+          "name": "on-demand-portfolio / review",
+          "status": "completed",
+          "conclusion": "failure",
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "name": "Resolve immutable reusable workflow revision directly from workload issuer",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "name": "Fetch only trusted reviewer and exact candidate data (never execute research branch)",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "name": "Install reviewed hash-pinned binary wheels only",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "name": "Verify all issuer facts; optionally deliver only when expressly authorised",
+              "conclusion": "skipped",
+              "status": "completed"
+            },
+            {
+              "name": "Portfolio independent complete-group review (aggregate results only)",
+              "conclusion": "failure",
+              "status": "completed"
+            },
+            {
+              "name": "Complete job",
+              "conclusion": "success",
+              "status": "completed"
+            }
+          ]
+        },
+        {
+          "id": 165104965677,
+          "name": "review",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 165104965886,
+          "name": "identity-proof",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 165104966038,
+          "name": "scheduled-portfolio",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 165104966095,
+          "name": "on-demand-portfolio / identity-proof",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 165105025401,
+          "name": "portfolio",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    {
+      "run_id": 53313762515,
+      "jobs": [
+        {
+          "id": 165106572995,
+          "name": "on-demand-portfolio / review",
+          "status": "completed",
+          "conclusion": "failure",
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "name": "Resolve immutable reusable workflow revision directly from workload issuer",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "name": "Fetch only trusted reviewer and exact candidate data (never execute research branch)",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "name": "Install reviewed hash-pinned binary wheels only",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "name": "Verify all issuer facts; optionally deliver only when expressly authorised",
+              "conclusion": "skipped",
+              "status": "completed"
+            },
+            {
+              "name": "Portfolio independent complete-group review (aggregate results only)",
+              "conclusion": "failure",
+              "status": "completed"
+            },
+            {
+              "name": "Complete job",
+              "conclusion": "success",
+              "status": "completed"
+            }
+          ]
+        },
+        {
+          "id": 165106573971,
+          "name": "identity-proof",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 165106574127,
+          "name": "portfolio",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 165106574194,
+          "name": "scheduled-portfolio",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 165106574383,
+          "name": "review",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 165106574761,
+          "name": "on-demand-portfolio / identity-proof",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    {
+      "run_id": 53314562957,
+      "jobs": [
+        {
+          "id": 165109072277,
+          "name": "on-demand-portfolio",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 165109072642,
+          "name": "identity-proof",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 165109117962,
+          "name": "review",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 165109128111,
+          "name": "scheduled-portfolio",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 165109132852,
+          "name": "portfolio",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ]
+    }
+  ],
+  "independent_review_exact_aggregate_rows": [
+    {
+      "id": 165104964448,
+      "row": {
+        "attempted": 7,
+        "authority": "independent review only; existing server decides",
+        "outcomes": {
+          "held_or_revalidation": 2513,
+          "hold_or_denied": 6,
+          "independent_review_hold": 1,
+          "no_independent_semantic_plan": 3342,
+          "not_designated_proof": 26
+        },
+        "sectors": {
+          "aviation": {
+            "held_or_revalidation": 368,
+            "hold_or_denied": 1,
+            "independent_review_hold": 1,
+            "no_independent_semantic_plan": 404,
+            "not_designated_proof": 16
+          },
+          "banking": {
+            "held_or_revalidation": 303,
+            "hold_or_denied": 1,
+            "no_independent_semantic_plan": 460,
+            "not_designated_proof": 2
+          },
+          "energy": {
+            "held_or_revalidation": 489,
+            "hold_or_denied": 1,
+            "no_independent_semantic_plan": 718,
+            "not_designated_proof": 5
+          },
+          "government": {
+            "held_or_revalidation": 478,
+            "hold_or_denied": 1,
+            "no_independent_semantic_plan": 728
+          },
+          "technology": {
+            "held_or_revalidation": 422,
+            "hold_or_denied": 1,
+            "no_independent_semantic_plan": 533,
+            "not_designated_proof": 2
+          },
+          "telecommunications": {
+            "held_or_revalidation": 453,
+            "hold_or_denied": 1,
+            "no_independent_semantic_plan": 499,
+            "not_designated_proof": 1
+          }
+        }
+      }
+    },
+    {
+      "id": 165106572995,
+      "row": {
+        "attempted": 7,
+        "authority": "independent review only; existing server decides",
+        "outcomes": {
+          "held_or_revalidation": 2513,
+          "hold_or_denied": 6,
+          "independent_review_hold": 1,
+          "no_independent_semantic_plan": 3342,
+          "not_designated_proof": 26
+        },
+        "sectors": {
+          "aviation": {
+            "held_or_revalidation": 368,
+            "hold_or_denied": 1,
+            "independent_review_hold": 1,
+            "no_independent_semantic_plan": 404,
+            "not_designated_proof": 16
+          },
+          "banking": {
+            "held_or_revalidation": 303,
+            "hold_or_denied": 1,
+            "no_independent_semantic_plan": 460,
+            "not_designated_proof": 2
+          },
+          "energy": {
+            "held_or_revalidation": 489,
+            "hold_or_denied": 1,
+            "no_independent_semantic_plan": 718,
+            "not_designated_proof": 5
+          },
+          "government": {
+            "held_or_revalidation": 478,
+            "hold_or_denied": 1,
+            "no_independent_semantic_plan": 728
+          },
+          "technology": {
+            "held_or_revalidation": 422,
+            "hold_or_denied": 1,
+            "no_independent_semantic_plan": 533,
+            "not_designated_proof": 2
+          },
+          "telecommunications": {
+            "held_or_revalidation": 453,
+            "hold_or_denied": 1,
+            "no_independent_semantic_plan": 499,
+            "not_designated_proof": 1
+          }
+        }
+      }
+    }
+  ],
+  "at": "2027-01-02T15:06:00Z",
+  "independent_workflow_note": "Read-only actual GitHub aggregate logs for two equivalent failed independent review runs; counts repeated, not additive. No confirmed new canonical write.",
+  "diagnostic": {
+    "pr": 864,
+    "status": "closed unmerged, read-only nonproduction diagnostic",
+    "run_id": 53314129294,
+    "job_id": 165107753672,
+    "unchanged_direct_source_acquisition": "TimeoutError, 15.53s",
+    "direct_publisher_TCP": "TimeoutError, 15.03s",
+    "local_group": "R123-EZY-G-FR-METRO-DIRECT-2022",
+    "local_pdf_sha256": "23191f56c7d9186dd33039669aa56c2919dc465f6279668fdca900c4033d3bbc",
+    "qualification": "Local original bytes and exact independent parser reproduce; hosted runner direct publisher acquisition held. No alternate route authorized. Do not substitute original, rebind, bypass, retry automatically or invent approval."
+  },
+  "operator_record": {
+    "pr": 863,
+    "comment_id": 8309688271,
+    "qualification": "Agent operational record, not a human signature nor this Dot independently observing served requirement content. Operator records /health /deployment /mundara/uk/aviation and /mundara/uk/aviation/easyjet HTTP200. Both review jobs 7 attempted, 6 expected proposal phase HTTP403 in continued lanes and 1 easyJet pre-POST hold, no uncertainty or confirmed new canon append."
+  },
+  "scope_qualification": "Current exact proposal only: authoritative target scope/atomic denominator, per-target independent Source/semantic decision, exact canonical/model and served requirement readback, signed assessment unavailable.",
+  "research_only": true,
+  "preflight_changed_path_scope": {
+    "pr_changed_files": 2751,
+    "changed_outside_research_scope": 0,
+    "deleted": 0,
+    "expected_parent": "9b8bdb5d945d4235fbaeee572fa3185822732bc1"
+  },
+  "current_existing_easyjet_catalogue_bindings": [
+    {
+      "sector": "aviation",
+      "subject": "easyJet plc",
+      "field": "direct_passenger_market_share",
+      "scope": "DGAC grouped easyJet UK, easyJet Switzerland and easyJet Europe economic carrier; direct passenger traffic within metropolitan France only",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Reported Table 11 market share; literal EASYJET, displayed 24,4%; grouping per Annex III.2, not UK legal entity alone; denominator: all filtered DGAC direct passenger traffic in Métropole, displayed 21,4 million passengers",
+      "unit": "percent",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2022_V-11-25.pdf",
+      "sha256": "23191f56c7d9186dd33039669aa56c2919dc465f6279668fdca900c4033d3bbc",
+      "format": "pdf",
+      "locator": "p20 Table 11 Métropole row 2 EASYJET; Parts de marché 24,4%; Trafic total 21,4 M Passagers; Annex III.2 p33: one grouped economic carrier (easyJet UK, easyJet Switzerland, easyJet Europe).",
+      "review_ref": "r123-independent-original-review-20270102"
+    },
+    {
+      "sector": "aviation",
+      "subject": "easyJet plc",
+      "field": "direct_passenger_market_share",
+      "scope": "DGAC grouped easyJet UK, easyJet Switzerland and easyJet Europe economic carrier; direct passenger traffic within metropolitan France only",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Reported Table 11 market share; literal EASYJET UK, displayed 23,7%; grouping per Annex III.2, not UK legal entity alone; denominator: all filtered DGAC direct passenger traffic in Métropole, displayed 21,1 million passengers",
+      "unit": "percent",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2023_V-11-25.pdf",
+      "sha256": "ac6873cddba02633a7aa1170f57403741cc4e739f905d7df875942cb429f9dc8",
+      "format": "pdf",
+      "locator": "p19 Table 11 Métropole row 2 EASYJET UK; Parts de marché 23,7%; Trafic total 21,1 M Passagers; Annex III.2 p31: one grouped economic carrier (easyJet UK, easyJet Switzerland, easyJet Europe).",
+      "review_ref": "r123-independent-original-review-20270102"
+    },
+    {
+      "sector": "aviation",
+      "subject": "easyJet plc",
+      "field": "direct_passenger_market_share",
+      "scope": "DGAC grouped easyJet UK, easyJet Switzerland and easyJet Europe economic carrier; direct passenger traffic within metropolitan France only",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported Table 11 market share; literal EASYJET UK, displayed 22%; grouping per Annex III.2, not UK legal entity alone; denominator: all filtered DGAC direct passenger traffic in Métropole, displayed 20,0 million passengers",
+      "unit": "percent",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2024_0.pdf",
+      "sha256": "4ef1b480b3aa4c0e1e98d6d511828b434dae3bae292cf9cb18c563a27a881258",
+      "format": "pdf",
+      "locator": "p16 Table 11 Métropole row 2 EASYJET UK; Parts de marché 22%; Trafic total 20,0 M Passagers; Annex III.2 p27: one grouped economic carrier (easyJet UK, easyJet Switzerland, easyJet Europe).",
+      "review_ref": "r123-independent-original-review-20270102"
+    },
+    {
+      "sector": "aviation",
+      "subject": "easyJet plc",
+      "field": "low_cost_carrier_market_share",
+      "scope": "DGAC Groupe EasyJet (EasyJet UK, EasyJet Europe, EasyJet Suisse); low-cost carrier passenger traffic touching metropolitan France, domestic and international",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported Table 3 Part 2024 for Groupe EasyJet, original decimal percent 32,1%; not all carriers or UK operations; denominator: all TBC passenger traffic touching metropolitan France, 77.4 million displayed.",
+      "unit": "percent",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/eclairages_27_juillet_2025.pdf",
+      "sha256": "bda5e8b5f44ec596c879b3c197de7bfe375efb04f633a2426cc190112a9eae94",
+      "format": "pdf",
+      "locator": "p9 Table 3 row Groupe EasyJet / Part 2024 32,1%; p1 overall TBC traffic 77,4 M passengers; p6 Annex lists EasyJet UK, EasyJet Europe, EasyJet Suisse. Displayed % 32,1, decimal 32.1.",
+      "review_ref": "r123-independent-original-review-20270102"
+    }
+  ],
+  "authority_files_verified_locally": [
+    {
+      "path": "README.md",
+      "ref": "d2020ec7555f55a96ffe81861b2c459faafb3988",
+      "sha": "dc41335353a9f91a6e254e4c26eb0a39bccdce2b",
+      "size": 3778,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "ref": "d2020ec7555f55a96ffe81861b2c459faafb3988",
+      "sha": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "size": 1610,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/authority-and-factual-use.md",
+      "ref": "d2020ec7555f55a96ffe81861b2c459faafb3988",
+      "sha": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "size": 13678,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/enterprise-intelligence-standard-v2.md",
+      "ref": "d2020ec7555f55a96ffe81861b2c459faafb3988",
+      "sha": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "size": 15255,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/README.md",
+      "ref": "d2020ec7555f55a96ffe81861b2c459faafb3988",
+      "sha": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "size": 6019,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+      "ref": "d2020ec7555f55a96ffe81861b2c459faafb3988",
+      "sha": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "size": 19182,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/industry-schedules.md",
+      "ref": "d2020ec7555f55a96ffe81861b2c459faafb3988",
+      "sha": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "size": 7950,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/presentation-and-quality.md",
+      "ref": "d2020ec7555f55a96ffe81861b2c459faafb3988",
+      "sha": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "size": 7823,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/analytical-models.md",
+      "ref": "d2020ec7555f55a96ffe81861b2c459faafb3988",
+      "sha": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "size": 18993,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc/Certification-Standard-v0.1.md",
+      "ref": "d2020ec7555f55a96ffe81861b2c459faafb3988",
+      "sha": "f73012364b3defb5e0601e9e7e5f6cde841408e8",
+      "size": 13871,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "cios/applications/flora/mundara_twin_certification.py",
+      "ref": "d2020ec7555f55a96ffe81861b2c459faafb3988",
+      "sha": "779ba1b5752eddcf86ec971afd9f10b059c1b287",
+      "size": 6288,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Calibration-inventories-v0.1.md",
+      "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "sha": "4fac140545e0b883d15a9239c8286a2179c67cdc",
+      "size": 34456,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "tools/research/groe_public_review_catalogue.json",
+      "ref": "d2020ec7555f55a96ffe81861b2c459faafb3988",
+      "sha": "c28e14b7819be4fe68930761ee51360cd735bf5c",
+      "size": 153633,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Certification-Factory-execution-20270102.md",
+      "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "sha": "49a0993738aff0048c72da3a83338fb9ea8e8fd2",
+      "size": 8142,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/groe-862-operational-inputs.json",
+      "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "sha": "b02a7088fae903b9c2ffdec845ccd66ae7047ce0",
+      "size": 31251,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/easyjet-fy26-review-worklist-20261228.json",
+      "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "sha": "a3f754700a332af0c31c10f77bfe67319dc0f37d",
+      "size": 74698,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.json",
+      "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "sha": "ec831035c311a3db7f8ccd13fea89269d16a34c8",
+      "size": 102114,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "tools/research/groe_atomic_research_handoff.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "sha": "32993b98efaa2b8c5d9d06e428a1fc39f330761a",
+      "size": 12818,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/atomic-research-handoff/README.md",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "sha": "e72195259ec0c11afa9e084a1986fa1f3951baa2",
+      "size": 11902,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Industry-population-calibration-20261228.md",
+      "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "sha": "4a658c8b7d2ce16babe0f961783b08e40bdf1d6f",
+      "size": 12381,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.json",
+      "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "sha": "29769ac8e3551c6da0d54595cfda8b744e8f9273",
+      "size": 32364,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "tools/research/groe_factory_inventory.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "sha": "92199c39956067d21ee090a6894f64ca5467631b",
+      "size": 11606,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "cios/applications/flora/memory/structured_facts.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "sha": "e04a3b4e65f1db309441a35b096820d543b3a29f",
+      "size": 12802,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/groe-863-operational-inputs.json",
+      "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "sha": "5996de6abe7f97f3834e93a3d09d28452886294c",
+      "size": 31462,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/groe-863-render-plan.py",
+      "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "sha": "709b7b3a64c68bbb1b242629acbd3f821cb68ea6",
+      "size": 4193,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/wave-register.json",
+      "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+      "sha": "d2d4c898ac59cb68f9fd0ace5ac0dee47bef0208",
+      "size": 1672812,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/README.md",
+      "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+      "sha": "4dd25986134f9bd3a3bdc2952cc4925502e6cf46",
+      "size": 285868,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-run-counts.json",
+      "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+      "sha": "a0446da6e3288e85ee5f16fe41ab9abf74ebe31d",
+      "size": 13608,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-critical-path-worklist.json",
+      "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+      "sha": "d837a14176308d7171c6d21e1f023a0ff2d003e2",
+      "size": 90370,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-retained-source-currentness.json",
+      "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+      "sha": "04a250530e9d2a1d785ae2f214e05c69ee7ee66b",
+      "size": 67396,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-130-government-and-aviation-certification-source-semantic-route-review.json",
+      "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+      "sha": "685aff380231bae59bddedd17ce4fb9cb04055ca",
+      "size": 9261,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-run-counts.json",
+      "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+      "sha": "b88d972065ea07d6d5b57b4dd2105a794b33e827",
+      "size": 22943,
+      "ok": true,
+      "reused_exact_local": false
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-requirements-and-field-gap-matrix.json",
+      "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+      "sha": "315b18227922e9ad98817198a05f0a8c8ee767b9",
+      "size": 761361,
+      "ok": true,
+      "reused_exact_local": false
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-125-energy-certification-retained-inventory.json",
+      "ref": "9b8bdb5d945d4235fbaeee572fa3185822732bc1",
+      "sha": "9adfa99e0c2a2e41088e50648f5ff263a7d13df9",
+      "size": 726264,
+      "ok": true,
+      "reused_exact_local": false
+    }
+  ],
+  "source_prefix_policy_pins": {
+    "exact_operational_manifest": "08de27f929fc74c0f1509cd3d9b009cd14d0a3513e5a7bf419fdef1aa836010b",
+    "actual_observed_live_transition_pin": "08de27f929fc74c0f1509cd3d9b009cd14d0a3513e5a7bf419fdef1aa836010b",
+    "qualification": "Eight unchanged finite Source categories; seven mappings armed; no arbitrary URL or new private factual use granted by researcher."
+  },
+  "current_static_public_commission_scopes": {
+    "UK Commercial Aviation": {
+      "public_subject_id": "groe-industry-gb-aviation",
+      "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+      "name": "UK Commercial Aviation",
+      "status": "Exact proposed #829 operational manifest corresponding to current main; aggregate adoption does not furnish per-target accepted certification scope/atomic denominator or individual identity/readback"
+    },
+    "UK Energy & Utilities": {
+      "public_subject_id": "groe-industry-gb-energy",
+      "scope": "UK energy and utilities; energy supply, networks, utilities infrastructure, regulators and materially relevant enabling markets and programmes; preserve geography, asset class and distinct adjacent-sector reporting scope.",
+      "name": "UK Energy & Utilities",
+      "status": "Exact proposed #829 operational manifest corresponding to current main; aggregate adoption does not furnish per-target accepted certification scope/atomic denominator or individual identity/readback"
+    },
+    "easyJet plc": {
+      "public_subject_id": "groe-enterprise-gb-easyjet-plc",
+      "scope": "Consolidated listed easyJet plc group; separately scoped airline and holidays operating roles, UK-facing and international operations; geographic and reporting perimeters remain explicit.",
+      "name": "easyJet plc",
+      "status": "Exact proposed #829 operational manifest corresponding to current main; aggregate adoption does not furnish per-target accepted certification scope/atomic denominator or individual identity/readback"
+    }
+  },
+  "independently_reviewed_candidate_operations": "none by this research writer; actual independently operated controlled review failed per receipts.",
+  "source_review_qualification": "Review candidates only. Local direct exact re-fetch does not demonstrate hosted review runner access, Source eligibility or semantic/canonical/served acceptance."
+}

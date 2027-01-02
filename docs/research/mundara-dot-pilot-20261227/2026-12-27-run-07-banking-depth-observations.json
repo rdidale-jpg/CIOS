@@ -1,0 +1,2817 @@
+{
+  "scope": "Run 7 iterative Wave 7; Banking depth only, source-candidate research, not accepted intelligence. Each group may contain multiple related facts; no scalar fact count across pilot. New element means not already stated in inspected equivalent prior dossier/ledger, not necessarily new underlying document. Context groups do not inflate new count. Held separate. Lloyds benchmark FCA sample context not counted as an enriched profile.",
+  "counts_by_novelty": {
+    "new_element": 28,
+    "context_revalidation": 4,
+    "held": 3
+  },
+  "records": [
+    {
+      "id": "DOT07-NWG-01",
+      "profile": "NatWest Group",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "L03",
+        "L04",
+        "L05",
+        "I02"
+      ],
+      "scope": "NatWest Group management reporting, consolidated group and reported segments",
+      "period_or_event_date": "9m ended 2026-09-30 vs 2025-09-30",
+      "source_refs": [
+        {
+          "id": "natq",
+          "original_url": "https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/results-center/30102026/nwg-q3-2026-results.pdf",
+          "effective_url": "https://investors.natwestgroup.com/~/media/files/r/rbs-ir-v2/results-center/30102026/nwg-q3-2026-results.pdf",
+          "sha256": "d02169026a2fc1d5b896ddc0dc4626a683308ae671b7bb0d9861a5f460cdac5c",
+          "document_date": "2026-10-30",
+          "publisher": "NatWest Group plc",
+          "retrieved_at": "2026-12-27T22:00:21.177704+00:00",
+          "locator": "Printed pp.11–12 (PDF 12–13), segment performance; income, expenses, impairment and operating profit"
+        }
+      ],
+      "statement": "Commercial & Institutional and Retail account for most operating profit, with Private Banking & Wealth differentiated; allocated central items are retained rather than silently removed.",
+      "measurements": {
+        "series_order": [
+          "Retail Banking",
+          "Private Banking & Wealth Management",
+          "Commercial & Institutional",
+          "Central items & other",
+          "Group total"
+        ],
+        "unit": "GBP m",
+        "basis": "9m reported operating results; same table comparative; segment totals sum including central",
+        "measures": [
+          {
+            "measure": "total income",
+            "unit": "GBP m",
+            "current": [
+              5159,
+              1042,
+              7052,
+              249,
+              13502
+            ],
+            "prior": [
+              4796,
+              823,
+              6497,
+              201,
+              12317
+            ],
+            "basis": null
+          },
+          {
+            "measure": "operating expenses, signed",
+            "unit": "GBP m",
+            "current": [
+              -2107,
+              -664,
+              -3266,
+              -222,
+              -6259
+            ],
+            "prior": [
+              -2138,
+              -532,
+              -3266,
+              -78,
+              -6014
+            ],
+            "basis": null
+          },
+          {
+            "measure": "impairment losses, signed",
+            "unit": "GBP m",
+            "current": [
+              -472,
+              -10,
+              -217,
+              -1,
+              -700
+            ],
+            "prior": [
+              -323,
+              -4,
+              -206,
+              -2,
+              -535
+            ],
+            "basis": null
+          },
+          {
+            "measure": "operating profit",
+            "unit": "GBP m",
+            "current": [
+              2580,
+              368,
+              3569,
+              26,
+              6543
+            ],
+            "prior": [
+              2335,
+              287,
+              3025,
+              121,
+              5768
+            ],
+            "basis": null
+          }
+        ]
+      },
+      "limitations": "Acquisition and internal transfers change mix; not constant perimeter growth. No UK GVA, no legal-bank statutory PBT proxy. Indirect costs net zero at Group; do not treat central negative or positive as external revenue.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Landscape",
+      "retained_predecessor_refs": [
+        "R3TW-F008 rounded Group headline",
+        "core-banks.md §1"
+      ]
+    },
+    {
+      "id": "DOT07-NWG-02",
+      "profile": "NatWest Group",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "L04",
+        "L05",
+        "I03"
+      ],
+      "scope": "Same reporting segments, point-in-time balances and workforce",
+      "period_or_event_date": "2026-09-30 vs 2025-09-30",
+      "source_refs": [
+        {
+          "id": "natq",
+          "original_url": "https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/results-center/30102026/nwg-q3-2026-results.pdf",
+          "effective_url": "https://investors.natwestgroup.com/~/media/files/r/rbs-ir-v2/results-center/30102026/nwg-q3-2026-results.pdf",
+          "sha256": "d02169026a2fc1d5b896ddc0dc4626a683308ae671b7bb0d9861a5f460cdac5c",
+          "document_date": "2026-10-30",
+          "publisher": "NatWest Group plc",
+          "retrieved_at": "2026-12-27T22:00:21.177704+00:00",
+          "locator": "Printed pp.11–12 (PDF 12–13), additional information / employee footnote"
+        }
+      ],
+      "statement": "Segment exposures and staff show why wealth, retail and corporate banking are different operating models.",
+      "measurements": {
+        "series_order": [
+          "Retail Banking",
+          "Private Banking & Wealth Management",
+          "Commercial & Institutional",
+          "Central items & other",
+          "Group total"
+        ],
+        "unit": "GBP bn except FTE thousand",
+        "basis": "as-at Group segment disclosed balances; workforce current includes 2,175 Evelyn FTEs",
+        "measures": [
+          {
+            "measure": "net loans at amortised cost",
+            "unit": "GBP bn",
+            "current": [
+              224.9,
+              19.0,
+              170.4,
+              34.7,
+              449.0
+            ],
+            "prior": [
+              216.0,
+              18.8,
+              149.7,
+              30.8,
+              415.3
+            ],
+            "basis": null
+          },
+          {
+            "measure": "customer deposits",
+            "unit": "GBP bn",
+            "current": [
+              205.3,
+              41.1,
+              207.0,
+              0.9,
+              454.3
+            ],
+            "prior": [
+              195.8,
+              40.6,
+              198.3,
+              0.8,
+              435.5
+            ],
+            "basis": null
+          },
+          {
+            "measure": "employee numbers",
+            "unit": "FTE thousand",
+            "current": [
+              12.8,
+              4.4,
+              12.4,
+              29.9,
+              59.5
+            ],
+            "prior": [
+              11.6,
+              2.1,
+              12.6,
+              32.8,
+              59.1
+            ],
+            "basis": null
+          }
+        ]
+      },
+      "limitations": "Balances not flows; segment management allocations not legal entities. Do not represent FTEs as UK employment. Published one-decimal totals match sums except possible rounding; use exact precision. FTE acquisition dependency not organic growth.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Landscape",
+      "retained_predecessor_refs": [
+        "R3TW-NAT25 statutory Group only"
+      ]
+    },
+    {
+      "id": "DOT07-NWG-03",
+      "profile": "NatWest Group",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "L03",
+        "L05",
+        "L07",
+        "L09",
+        "I11"
+      ],
+      "scope": "Private Banking & Wealth Management management segment; not Evelyn standalone",
+      "period_or_event_date": "Q3 2026 and Q2 2026; Q3 2025 comparative",
+      "source_refs": [
+        {
+          "id": "natq",
+          "original_url": "https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/results-center/30102026/nwg-q3-2026-results.pdf",
+          "effective_url": "https://investors.natwestgroup.com/~/media/files/r/rbs-ir-v2/results-center/30102026/nwg-q3-2026-results.pdf",
+          "sha256": "d02169026a2fc1d5b896ddc0dc4626a683308ae671b7bb0d9861a5f460cdac5c",
+          "document_date": "2026-10-30",
+          "publisher": "NatWest Group plc",
+          "retrieved_at": "2026-12-27T22:00:21.177704+00:00",
+          "locator": "Printed p.8 (PDF 9), Private Banking & Wealth Management Q3 results and AUMA commentary, footnote 3"
+        }
+      ],
+      "statement": "First full quarter after Evelyn acquisition: operating profit improved alongside higher costs. AUMA movement from end-June to end-September can be reconciled separately from acquisition step.",
+      "measurements": [
+        {
+          "measure": "total income",
+          "unit": "GBP m",
+          "current": 447,
+          "prior": 304,
+          "basis": "Q3 vs Q2"
+        },
+        {
+          "measure": "operating expenses, signed",
+          "unit": "GBP m",
+          "current": -287,
+          "prior": -186,
+          "basis": "Q3 vs Q2"
+        },
+        {
+          "measure": "operating profit",
+          "unit": "GBP m",
+          "current": 156,
+          "prior": 118,
+          "basis": "Q3 vs Q2"
+        },
+        {
+          "measure": "quarter impairment",
+          "unit": "GBP m",
+          "current": -4,
+          "prior": 0,
+          "basis": null
+        },
+        {
+          "measure": "AUMA stock",
+          "unit": "GBP bn",
+          "current": 132.4,
+          "prior": 130.6,
+          "basis": "Sep vs Jun; Sep25 58.5"
+        },
+        {
+          "measure": "AUM net inflows",
+          "unit": "GBP bn",
+          "current": 1.0,
+          "prior": null,
+          "basis": "Q3"
+        },
+        {
+          "measure": "market movement",
+          "unit": "GBP bn",
+          "current": 0.4,
+          "prior": null,
+          "basis": "Q3"
+        },
+        {
+          "measure": "AUA net inflows",
+          "unit": "GBP bn",
+          "current": 0.4,
+          "prior": null,
+          "basis": "Q3, reported"
+        }
+      ],
+      "limitations": "AUMA 130.6+1.0+0.4+0.4=132.4. Avoid conflating AUMA with deposits or bank assets. Report attributes changes partly to acquisition and market/deposit dynamics; no deal synergy quantified. Prior source already closed acquisition; new segment outcome.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Landscape",
+      "retained_predecessor_refs": [
+        "R3TW-F006",
+        "R3TW-F007"
+      ]
+    },
+    {
+      "id": "DOT07-NWG-04",
+      "profile": "NatWest Group",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "I01",
+        "I02",
+        "F08"
+      ],
+      "scope": "Group and Evelyn Partners Group Limited, separate legal Board roles",
+      "period_or_event_date": "current roster snapshot 27 Dec; Evelyn roles from 2026-07-01",
+      "source_refs": [
+        {
+          "id": "natlead",
+          "original_url": "https://www.natwestgroup.com/who-we-are/board-and-governance/executive-management-team.html",
+          "effective_url": "https://www.natwestgroup.com/who-we-are/board-and-governance/executive-management-team.html",
+          "sha256": "3b24da3ead47afe9aee949afcde162e9382bdef6e97e219bdb10ae2b7c5c1c4c",
+          "document_date": "undated page snapshot; current at retrieval",
+          "publisher": "NatWest Group",
+          "retrieved_at": "2026-12-27T22:02:54.980782+00:00",
+          "locator": "Executive Management team, roles (current page snapshot)"
+        },
+        {
+          "id": "evelyn",
+          "original_url": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/our-updates/2026/jul/evelyn-partners-board-confirmation.html",
+          "effective_url": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/our-updates/2026/jul/evelyn-partners-board-confirmation.html",
+          "sha256": "4c056cabf8c3b2583fe7f3104294513a8961dd5cb467931d99a2a0b9b8460a5a",
+          "document_date": "2026-07-01",
+          "publisher": "NatWest Group",
+          "retrieved_at": "2026-12-27T22:02:55.000782+00:00",
+          "locator": "Appointment list, Board oversight paragraph, effective 1 July 2026"
+        }
+      ],
+      "statement": "Group roster identifies Paul Thwaite CEO, Katie Murray CFO, Solange Chamberlain Retail CEO, Emma Crystal Private Banking & Wealth Management CEO, Robert Begbie Commercial & Institutional CEO and Scott Marcar CIO. EPGL Board names Chris Kenny CEO, Din Mustaffa CFO; Coutts and Evelyn share Chair Dame Anne Richards and Risk/Audit/Remuneration chairs from 1 July.",
+      "measurements": [],
+      "limitations": "Roles from published roster, not programme expenditure ownership. EPGL separate entity; common chairs do not prove shared technology or integration completed. Dynamic roster needs recheck before publication.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Inside",
+      "retained_predecessor_refs": [
+        "R3TW-F005"
+      ]
+    },
+    {
+      "id": "DOT07-NWG-05",
+      "profile": "NatWest Group",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "I05",
+        "I06",
+        "I11",
+        "I12"
+      ],
+      "scope": "Retail Banking credit-card fraud triage within Cora",
+      "period_or_event_date": "reported in Q3 2026 disclosure",
+      "source_refs": [
+        {
+          "id": "natq",
+          "original_url": "https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/results-center/30102026/nwg-q3-2026-results.pdf",
+          "effective_url": "https://investors.natwestgroup.com/~/media/files/r/rbs-ir-v2/results-center/30102026/nwg-q3-2026-results.pdf",
+          "sha256": "d02169026a2fc1d5b896ddc0dc4626a683308ae671b7bb0d9861a5f460cdac5c",
+          "document_date": "2026-10-30",
+          "publisher": "NatWest Group plc",
+          "retrieved_at": "2026-12-27T22:00:21.177704+00:00",
+          "locator": "Printed p.7 (PDF 8), Retail Banking narrative on Cora"
+        }
+      ],
+      "statement": "Issuer reports that the Cora fraud triage agent supported 52,000 credit-card customer conversations.",
+      "measurements": [
+        {
+          "measure": "supported credit-card conversations",
+          "unit": "count",
+          "current": 52000,
+          "prior": null,
+          "basis": "cumulative as reported at Q3; exact start not given"
+        }
+      ],
+      "limitations": "Conversations not unique people, successful fraud resolutions or prevented losses. No response-time denominator/control false positive measure; supplier of this particular agent unproven. Prior initiative exists; new measured workload.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Inside",
+      "retained_predecessor_refs": [
+        "natwest-fraud",
+        "R3-X03"
+      ]
+    },
+    {
+      "id": "DOT07-NWG-06",
+      "profile": "NatWest Group",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "I06",
+        "I11",
+        "I12"
+      ],
+      "scope": "Retail Banking, Cora / GenAI journeys",
+      "period_or_event_date": "FY2025, page retrieved 2026-12-27",
+      "source_refs": [
+        {
+          "id": "nattech",
+          "original_url": "https://www.natwestgroup.com/who-we-are/about-natwest-group/tech-data-and-AI.html",
+          "effective_url": "https://www.natwestgroup.com/who-we-are/about-natwest-group/tech-data-and-AI.html",
+          "sha256": "af95977184404fda08c4527e982874f7b0722a015c6e679a8f36d147915fec24",
+          "document_date": "undated page snapshot",
+          "publisher": "NatWest Group",
+          "retrieved_at": "2026-12-27T22:00:21.178763+00:00",
+          "locator": "Evolving digital assistant Cora section"
+        }
+      ],
+      "statement": "Issuer says Cora handled 12.9m retail conversations in 2025; GenAI-powered journeys increased from 4 to 21 by end-2025.",
+      "measurements": [
+        {
+          "measure": "retail conversations",
+          "unit": "million",
+          "current": 12.9,
+          "prior": null,
+          "basis": "FY2025"
+        },
+        {
+          "measure": "GenAI-powered journeys",
+          "unit": "count",
+          "current": 21,
+          "prior": 4,
+          "basis": "by end FY2025; initial date not specified on page"
+        }
+      ],
+      "limitations": "Usage/capability not success rate; no attribution to supplier or cost savings. Do not sum with fraud-triage subset or different periods. Exact dynamic revision pending review.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Inside",
+      "retained_predecessor_refs": [
+        "natwest-cora",
+        "natwest-launch"
+      ]
+    },
+    {
+      "id": "DOT07-NWG-07",
+      "profile": "NatWest Group",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "I04",
+        "I05",
+        "I11",
+        "L04"
+      ],
+      "scope": "Mortgage Elsewhere Hub proposition in Retail Banking",
+      "period_or_event_date": "as reported Q3 2026",
+      "source_refs": [
+        {
+          "id": "natq",
+          "original_url": "https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/results-center/30102026/nwg-q3-2026-results.pdf",
+          "effective_url": "https://investors.natwestgroup.com/~/media/files/r/rbs-ir-v2/results-center/30102026/nwg-q3-2026-results.pdf",
+          "sha256": "d02169026a2fc1d5b896ddc0dc4626a683308ae671b7bb0d9861a5f460cdac5c",
+          "document_date": "2026-10-30",
+          "publisher": "NatWest Group plc",
+          "retrieved_at": "2026-12-27T22:00:21.177704+00:00",
+          "locator": "Printed p.7 (PDF 8), Retail Banking segment commentary"
+        }
+      ],
+      "statement": "Mortgage Elsewhere Hub connects customers and balances as a channel expansion indicator.",
+      "measurements": [
+        {
+          "measure": "customers connected",
+          "unit": "count",
+          "current": 36000,
+          "prior": null,
+          "basis": "issuer-reported"
+        },
+        {
+          "measure": "balances connected",
+          "unit": "GBP bn",
+          "current": 6.2,
+          "prior": null,
+          "basis": "issuer-reported at Q3; not owned loan balances"
+        }
+      ],
+      "limitations": "Connected balances are not necessarily NatWest-originated mortgages or market share; no conversion rate. Do not add to segment assets.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Inside",
+      "retained_predecessor_refs": []
+    },
+    {
+      "id": "DOT07-NBS-01",
+      "profile": "Nationwide Building Society",
+      "existing_route": "/mundara/uk/banking/nationwide",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "L03",
+        "L05",
+        "L07"
+      ],
+      "scope": "Nationwide Building Society consolidated Group",
+      "period_or_event_date": "H1 ended Sep 2026 vs H1 ended Sep 2025",
+      "source_refs": [
+        {
+          "id": "nbsint",
+          "original_url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2026-2027/interim-results-september-2026.pdf",
+          "effective_url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2026-2027/interim-results-september-2026.pdf",
+          "sha256": "6b86d334809a935d3881a5283ca99687b6854c9cb82d0ae3369f72611dc38e8f",
+          "document_date": "2026-11-18 (signed results; report period 30 Sep)",
+          "publisher": "Nationwide Building Society",
+          "retrieved_at": "2026-12-27T22:00:21.179185+00:00",
+          "locator": "Printed/PDF p.8, reconciliation of underlying to statutory results and notes i–iv"
+        }
+      ],
+      "statement": "Member reward payments and accounting adjustments explain the gap between underlying and statutory PBT; the improvement is on both bases.",
+      "measurements": [
+        {
+          "measure": "underlying PBT",
+          "unit": "GBP m",
+          "current": 1202,
+          "prior": 977,
+          "basis": null
+        },
+        {
+          "measure": "net interest adjustment",
+          "unit": "GBP m",
+          "current": -6,
+          "prior": -21,
+          "basis": null
+        },
+        {
+          "measure": "other income adjustment",
+          "unit": "GBP m",
+          "current": -27,
+          "prior": 20,
+          "basis": null
+        },
+        {
+          "measure": "administrative expense adjustment",
+          "unit": "GBP m",
+          "current": -56,
+          "prior": -81,
+          "basis": null
+        },
+        {
+          "measure": "member reward payments, signed",
+          "unit": "GBP m",
+          "current": -440,
+          "prior": -409,
+          "basis": null
+        },
+        {
+          "measure": "statutory PBT",
+          "unit": "GBP m",
+          "current": 673,
+          "prior": 486,
+          "basis": null
+        }
+      ],
+      "limitations": "Bridge 1202-6-27-56-440=673; 977-21+20-81-409=486. Accounting adjustments are not all cash, and integration costs are not the adjustment line. Prior statutory total already retained; bridge/adjustments new.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Landscape",
+      "retained_predecessor_refs": [
+        "R3TW-F012",
+        "core-banks.md §2"
+      ]
+    },
+    {
+      "id": "DOT07-NBS-02",
+      "profile": "Nationwide Building Society",
+      "existing_route": "/mundara/uk/banking/nationwide",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "L03",
+        "L04",
+        "L05",
+        "L07",
+        "I11"
+      ],
+      "scope": "Society members; consolidated Group reporting of member value",
+      "period_or_event_date": "H1 ended Sep 2026 vs H1 ended Sep 2025",
+      "source_refs": [
+        {
+          "id": "nbsint",
+          "original_url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2026-2027/interim-results-september-2026.pdf",
+          "effective_url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2026-2027/interim-results-september-2026.pdf",
+          "sha256": "6b86d334809a935d3881a5283ca99687b6854c9cb82d0ae3369f72611dc38e8f",
+          "document_date": "2026-11-18 (signed results; report period 30 Sep)",
+          "publisher": "Nationwide Building Society",
+          "retrieved_at": "2026-12-27T22:00:21.179185+00:00",
+          "locator": "Printed/PDF pp.6–9, member benefit and Fairer Share definitions"
+        }
+      ],
+      "statement": "Member value combines calculated pricing benefit relative to market and cash reward; inclusion of former Virgin Money eligible members changes population.",
+      "measurements": [
+        {
+          "measure": "member financial benefit",
+          "unit": "GBP m",
+          "current": 975,
+          "prior": 780,
+          "basis": "estimated aggregate differential based predominantly on BoE/CACI plus internal calculations"
+        },
+        {
+          "measure": "member reward payment",
+          "unit": "GBP m",
+          "current": 440,
+          "prior": 409,
+          "basis": "cash discretionary reward"
+        },
+        {
+          "measure": "total member value (calculated)",
+          "unit": "GBP m",
+          "current": 1415,
+          "prior": 1189,
+          "basis": "sum derived, issuer rounded to £1.4bn/£1.2bn"
+        }
+      ],
+      "limitations": "This is neither statutory revenue/expense total nor UK GVA; member pricing benefit is counterfactual estimate; individual outcome varies, and prior eligibility population differs. June reward eligibility based on 31 March; do not imply all new Virgin members received it.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Landscape",
+      "retained_predecessor_refs": [
+        "R3TW-F010",
+        "R3TW-F013"
+      ]
+    },
+    {
+      "id": "DOT07-NBS-03",
+      "profile": "Nationwide Building Society",
+      "existing_route": "/mundara/uk/banking/nationwide",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "L07",
+        "L08",
+        "I12"
+      ],
+      "scope": "Nationwide consolidated Group integration cost subset",
+      "period_or_event_date": "H1 ended Sep 2026 vs Sep 2025",
+      "source_refs": [
+        {
+          "id": "nbsint",
+          "original_url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2026-2027/interim-results-september-2026.pdf",
+          "effective_url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2026-2027/interim-results-september-2026.pdf",
+          "sha256": "6b86d334809a935d3881a5283ca99687b6854c9cb82d0ae3369f72611dc38e8f",
+          "document_date": "2026-11-18 (signed results; report period 30 Sep)",
+          "publisher": "Nationwide Building Society",
+          "retrieved_at": "2026-12-27T22:00:21.179185+00:00",
+          "locator": "Printed/PDF pp.7,9, underlying admin expenses and integration spend"
+        }
+      ],
+      "statement": "Costs of combining operations rose while total underlying administrative expenses declined.",
+      "measurements": [
+        {
+          "measure": "integration-related costs",
+          "unit": "GBP m",
+          "current": 78,
+          "prior": 43,
+          "basis": null
+        },
+        {
+          "measure": "underlying admin expenses",
+          "unit": "GBP m",
+          "current": 1910,
+          "prior": 1989,
+          "basis": null
+        }
+      ],
+      "limitations": "Issuer attributes lower admin costs to lower legal/regulatory costs and combining operations; not all improvement is integration benefit. Integration cost is subset, not add-on budget. No supplier allocation or migration success attribution.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Forces",
+      "retained_predecessor_refs": [
+        "R3TW-F011 FY26 prior full-year"
+      ]
+    },
+    {
+      "id": "DOT07-NBS-04",
+      "profile": "Nationwide Building Society",
+      "existing_route": "/mundara/uk/banking/nationwide",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "L03",
+        "L04",
+        "L05",
+        "F07"
+      ],
+      "scope": "Consolidated reporting; gross lending vs balance sheet net separately",
+      "period_or_event_date": "as at 2026-09-30 vs 2026-03-31",
+      "source_refs": [
+        {
+          "id": "nbsint",
+          "original_url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2026-2027/interim-results-september-2026.pdf",
+          "effective_url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2026-2027/interim-results-september-2026.pdf",
+          "sha256": "6b86d334809a935d3881a5283ca99687b6854c9cb82d0ae3369f72611dc38e8f",
+          "document_date": "2026-11-18 (signed results; report period 30 Sep)",
+          "publisher": "Nationwide Building Society",
+          "retrieved_at": "2026-12-27T22:00:21.179185+00:00",
+          "locator": "Printed/PDF pp.6–7, 11, performance summary and balance sheet analysis/notes"
+        }
+      ],
+      "statement": "Member/retail and business deposit funding sits alongside distinct mortgage and business lending, with liquidity and capital ratios.",
+      "measurements": [
+        {
+          "measure": "retail deposits",
+          "unit": "GBP bn",
+          "current": 279.0,
+          "prior": 270.8,
+          "basis": null
+        },
+        {
+          "measure": "business deposits",
+          "unit": "GBP bn",
+          "current": 24.0,
+          "prior": 22.8,
+          "basis": null
+        },
+        {
+          "measure": "gross residential mortgage balances",
+          "unit": "GBP bn",
+          "current": 294.1,
+          "prior": 286.3,
+          "basis": null
+        },
+        {
+          "measure": "gross business loan balances",
+          "unit": "GBP bn",
+          "current": 15.2,
+          "prior": 14.9,
+          "basis": null
+        },
+        {
+          "measure": "CET1 ratio",
+          "unit": "percent",
+          "current": 18.8,
+          "prior": 19.1,
+          "basis": null
+        },
+        {
+          "measure": "LCR",
+          "unit": "percent",
+          "current": 180,
+          "prior": 169,
+          "basis": "simple average of preceding 12 month-end values"
+        }
+      ],
+      "limitations": "Gross loan books are not net balance-sheet lending. LCR 12-month average not same as Starling spot LCR; no ranking. Retail deposits include member and nonmember. Nonmember/eligible Virgin membership classification changed by Part VII. Do not stack ratios or compare incompatible bases.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Landscape",
+      "retained_predecessor_refs": []
+    },
+    {
+      "id": "DOT07-NBS-05",
+      "profile": "Nationwide Building Society",
+      "existing_route": "/mundara/uk/banking/nationwide",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "I01",
+        "I02",
+        "F08"
+      ],
+      "scope": "Nationwide and Virgin Money governance (specific Chair scope)",
+      "period_or_event_date": "Chair appointed Board 1 Apr 2026; chair 16 Jul 2026; roles snapshot at retrieval",
+      "source_refs": [
+        {
+          "id": "nbslead",
+          "original_url": "https://www.nationwide.co.uk/about-us/governance-reports-and-results/board-and-executive-committee",
+          "effective_url": "https://www.nationwide.co.uk/about-us/governance-reports-and-results/board-and-executive-committee",
+          "sha256": "508995a9f210e5037351fd072bf479d3a748a1ac48267639669172b9ac43e89c",
+          "document_date": "undated page snapshot; dated appointments in text",
+          "publisher": "Nationwide Building Society",
+          "retrieved_at": "2026-12-27T22:02:55.001082+00:00",
+          "locator": "Board and executive committee listing, Chair appointment and Group executive roles"
+        }
+      ],
+      "statement": "Published governance lists Mike Rogers Chair for both Nationwide and Virgin Money from 16 July 2026, Dame Debbie Crosbie Group CEO, Muir Mathieson CFO, Suresh Viswanathan COO, Catherine Kehoe Chief Customer Officer and Gavin Smyth CRO.",
+      "measurements": [],
+      "limitations": "Current role roster does not identify current migration workstream owner or contractual delegation; dated Chair appointment not evidence of full legal or operational integration. Recheck roster at admission.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Inside",
+      "retained_predecessor_refs": [
+        "R3TW-F009"
+      ]
+    },
+    {
+      "id": "DOT07-NBS-06",
+      "profile": "Nationwide Building Society",
+      "existing_route": "/mundara/uk/banking/nationwide",
+      "classification": "attributed_reported_fact",
+      "novelty": "context_revalidation",
+      "fields": [
+        "I05",
+        "I06",
+        "I12"
+      ],
+      "scope": "Nationwide legacy systems and Virgin customer/platform integration",
+      "period_or_event_date": "H1 ended Sep 2026",
+      "source_refs": [
+        {
+          "id": "nbsint",
+          "original_url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2026-2027/interim-results-september-2026.pdf",
+          "effective_url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2026-2027/interim-results-september-2026.pdf",
+          "sha256": "6b86d334809a935d3881a5283ca99687b6854c9cb82d0ae3369f72611dc38e8f",
+          "document_date": "2026-11-18 (signed results; report period 30 Sep)",
+          "publisher": "Nationwide Building Society",
+          "retrieved_at": "2026-12-27T22:00:21.179185+00:00",
+          "locator": "Printed/PDF p.4 highlights, p.9 integration commentary"
+        }
+      ],
+      "statement": "Report confirms Virgin-to-Nationwide customer product migrations commenced and selected Virgin branches piloted co-servicing; bank reports modernised Nationwide core and data platforms.",
+      "measurements": [],
+      "limitations": "Exact retained Wave 1 already captured this status and separate legacy 18m accounts; use as contextual boundary, not new evidence, rollout complete or measured service benefit. Preserve query-bearing presentation candidate hold.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Inside",
+      "retained_predecessor_refs": [
+        "DOT-CB-NBS-MIGRATION",
+        "DOT-CB-NBS-SERVICE",
+        "R3TW-NBSINT26"
+      ]
+    },
+    {
+      "id": "DOT07-BUK-01",
+      "profile": "Barclays / Barclays Bank UK PLC",
+      "existing_route": "/mundara/uk/banking/barclays",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "L03",
+        "L04",
+        "L05",
+        "I02"
+      ],
+      "scope": "Barclays Bank UK PLC and subsidiaries; not Barclays UK division management results",
+      "period_or_event_date": "FY 2025 vs FY 2024 as re-presented in FY25 report",
+      "source_refs": [
+        {
+          "id": "barar",
+          "original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-Bank-UK-PLC-Annual-Report-2025.pdf",
+          "effective_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-Bank-UK-PLC-Annual-Report-2025.pdf",
+          "sha256": "09b31bada88fe06a6b243f4dfbb89e4421b7669a06e3388405aac6d9f1008931",
+          "document_date": "2026-02-09 (Strategic Report approval)",
+          "publisher": "Barclays Bank UK PLC",
+          "retrieved_at": "2026-12-27T22:00:24.869066+00:00",
+          "locator": "Printed p.210 (PDF 211), Note 2 segmental reporting, both years and re-presentation note on printed p.2"
+        }
+      ],
+      "statement": "Note 2 provides a legal-group segment bridge on a common re-presented retail/business/central allocation.",
+      "measurements": {
+        "series_order": [
+          "Retail Banking",
+          "Business Banking",
+          "Head Office",
+          "Barclays Bank UK consolidated group"
+        ],
+        "unit": "GBP m",
+        "basis": "FY25 legal-group accounting notes; comparative re-presented following H1 2025 Retail aggregation",
+        "measures": [
+          {
+            "measure": "income",
+            "unit": "GBP m",
+            "current": [
+              6736,
+              2131,
+              -56,
+              8811
+            ],
+            "prior": [
+              6390,
+              2017,
+              16,
+              8423
+            ],
+            "basis": null
+          },
+          {
+            "measure": "operating expenses signed",
+            "unit": "GBP m",
+            "current": [
+              -3988,
+              -1118,
+              13,
+              -5093
+            ],
+            "prior": [
+              -3474,
+              -1053,
+              16,
+              -4511
+            ],
+            "basis": null
+          },
+          {
+            "measure": "impairment signed",
+            "unit": "GBP m",
+            "current": [
+              -354,
+              -39,
+              0,
+              -393
+            ],
+            "prior": [
+              -380,
+              28,
+              0,
+              -352
+            ],
+            "basis": null
+          },
+          {
+            "measure": "PBT",
+            "unit": "GBP m",
+            "current": [
+              2394,
+              974,
+              -43,
+              3325
+            ],
+            "prior": [
+              2536,
+              992,
+              32,
+              3560
+            ],
+            "basis": null
+          },
+          {
+            "measure": "intersegment income/expense",
+            "unit": "GBP m",
+            "current": [
+              -473,
+              473,
+              0,
+              0
+            ],
+            "prior": [
+              -322,
+              322,
+              0,
+              0
+            ],
+            "basis": null
+          }
+        ]
+      },
+      "limitations": "Head Office includes eliminations and positive expense credits; not a third earning business. FY24 includes acquired Tesco business only from 1 Nov 2024; not organic comparison. Legal group totals reconcile. Keep Barclays Partner Finance and global IB separately scoped.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Landscape",
+      "retained_predecessor_refs": [
+        "R3TW-F022",
+        "R3TW-F024",
+        "DOT-CB-BUK-ISSUER"
+      ]
+    },
+    {
+      "id": "DOT07-BUK-02",
+      "profile": "Barclays / Barclays Bank UK PLC",
+      "existing_route": "/mundara/uk/banking/barclays",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "L05",
+        "I03"
+      ],
+      "scope": "Same legal consolidated reporting segments",
+      "period_or_event_date": "as at Dec 2025 vs Dec 2024",
+      "source_refs": [
+        {
+          "id": "barar",
+          "original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-Bank-UK-PLC-Annual-Report-2025.pdf",
+          "effective_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-Bank-UK-PLC-Annual-Report-2025.pdf",
+          "sha256": "09b31bada88fe06a6b243f4dfbb89e4421b7669a06e3388405aac6d9f1008931",
+          "document_date": "2026-02-09 (Strategic Report approval)",
+          "publisher": "Barclays Bank UK PLC",
+          "retrieved_at": "2026-12-27T22:00:24.869066+00:00",
+          "locator": "Printed p.210 (PDF 211), Note 2 assets, liabilities and workforce"
+        }
+      ],
+      "statement": "Previously missing legal-group assets are directly reported with segment stocks and workforce denominators.",
+      "measurements": {
+        "series_order": [
+          "Retail Banking",
+          "Business Banking",
+          "Head Office",
+          "Barclays Bank UK consolidated group"
+        ],
+        "unit": "GBP bn except employees",
+        "basis": "as-at amounts and valid reporting allocations; dash treated as zero for shown arithmetic only",
+        "measures": [
+          {
+            "measure": "total assets",
+            "unit": "GBP bn",
+            "current": [
+              254.1,
+              48.6,
+              0.1,
+              302.8
+            ],
+            "prior": [
+              246.2,
+              57.0,
+              0,
+              303.2
+            ],
+            "basis": null
+          },
+          {
+            "measure": "total liabilities",
+            "unit": "GBP bn",
+            "current": [
+              225.6,
+              56.8,
+              0.1,
+              282.5
+            ],
+            "prior": [
+              225.7,
+              58.7,
+              0.2,
+              284.6
+            ],
+            "basis": null
+          }
+        ],
+        "group_only_staff": [
+          {
+            "measure": "year-end employees",
+            "unit": "FTE",
+            "current": 18000,
+            "prior": null,
+            "basis": "2025"
+          },
+          {
+            "measure": "annual average employees",
+            "unit": "FTE",
+            "current": 18300,
+            "prior": null,
+            "basis": "2025"
+          },
+          {
+            "measure": "annual average employees",
+            "unit": "headcount",
+            "current": 19600,
+            "prior": null,
+            "basis": "2025"
+          }
+        ]
+      },
+      "limitations": "Rounded stocks; do not mix annual average and year-end values. No geography allocation or legal-division splice; prior asset field was explicitly null.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Landscape",
+      "retained_predecessor_refs": []
+    },
+    {
+      "id": "DOT07-BUK-03",
+      "profile": "Barclays / Barclays Bank UK PLC",
+      "existing_route": "/mundara/uk/banking/barclays",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "L01",
+        "I01",
+        "I02",
+        "I10"
+      ],
+      "scope": "Barclays Bank UK PLC legal group and Barclays Execution Services Limited (BX) distinct",
+      "period_or_event_date": "FY2025 report approved 9 Feb 2026",
+      "source_refs": [
+        {
+          "id": "barar",
+          "original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-Bank-UK-PLC-Annual-Report-2025.pdf",
+          "effective_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-Bank-UK-PLC-Annual-Report-2025.pdf",
+          "sha256": "09b31bada88fe06a6b243f4dfbb89e4421b7669a06e3388405aac6d9f1008931",
+          "document_date": "2026-02-09 (Strategic Report approval)",
+          "publisher": "Barclays Bank UK PLC",
+          "retrieved_at": "2026-12-27T22:00:24.869066+00:00",
+          "locator": "Printed pp.2 and 26 (PDF 3,27): group structure and Board committee membership; Note 2 p.210"
+        }
+      ],
+      "statement": "Barclays Bank UK Board report names Vim Maru Chief Executive and Claire Peel CFO. Retail and Business Banking plus Head Office report to the executive resource-allocation structure; BX provides shared technology, operations and functional services.",
+      "measurements": [],
+      "limitations": "BX dependency and segment scope retained from Wave 1; new named legal-group leadership and CODM/segment reporting accountability. Roles as annual report, not yet verified unchanged in Dec. No programme-level budget or procurement, no legal supplier contracts transferred from Group.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Inside",
+      "retained_predecessor_refs": [
+        "DOT-CB-BUK-ISSUER"
+      ]
+    },
+    {
+      "id": "DOT07-BUK-04",
+      "profile": "Barclays / Barclays Bank UK PLC",
+      "existing_route": "/mundara/uk/banking/barclays",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "I04",
+        "I05",
+        "I11"
+      ],
+      "scope": "Barclays Bank UK PLC retail operating report",
+      "period_or_event_date": "FY2025 vs FY2024 where specified",
+      "source_refs": [
+        {
+          "id": "barar",
+          "original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-Bank-UK-PLC-Annual-Report-2025.pdf",
+          "effective_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-Bank-UK-PLC-Annual-Report-2025.pdf",
+          "sha256": "09b31bada88fe06a6b243f4dfbb89e4421b7669a06e3388405aac6d9f1008931",
+          "document_date": "2026-02-09 (Strategic Report approval)",
+          "publisher": "Barclays Bank UK PLC",
+          "retrieved_at": "2026-12-27T22:00:24.869066+00:00",
+          "locator": "Printed p.3 (PDF 4), Year in review, channel and mortgage outcomes"
+        }
+      ],
+      "statement": "Issuer reports mortgage completion volume and branch access changes; tangible customer process measures rather than generic marketing.",
+      "measurements": [
+        {
+          "measure": "mortgage completions",
+          "unit": "count",
+          "current": 146000,
+          "prior": null,
+          "basis": "FY25; issuer states +42% YoY"
+        },
+        {
+          "measure": "March completions",
+          "unit": "count",
+          "current": 14000,
+          "prior": null,
+          "basis": "over; March 2025 ahead of stamp duty change"
+        },
+        {
+          "measure": "branches with extended opening hours",
+          "unit": "count",
+          "current": 86,
+          "prior": null,
+          "basis": "FY25"
+        },
+        {
+          "measure": "additional in-branch availability",
+          "unit": "hours/year",
+          "current": 33500,
+          "prior": null,
+          "basis": "approximately"
+        },
+        {
+          "measure": "branch transactional NPS",
+          "unit": "score",
+          "current": 61,
+          "prior": null,
+          "basis": "issuer +61; retail colleague-led channel"
+        }
+      ],
+      "limitations": "Issuer-reported output, not completion SLA or independently verified service quality; +42% stated without exact prior total here; stamp duty timing explanatory context not causal proof. No extrapolation to all channels.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Inside",
+      "retained_predecessor_refs": []
+    },
+    {
+      "id": "DOT07-BUK-05",
+      "profile": "Barclays / Barclays Bank UK PLC",
+      "existing_route": "/mundara/uk/banking/barclays",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "L04",
+        "L09",
+        "I10",
+        "I12"
+      ],
+      "scope": "Barclays Bank UK legal group, Retail Banking and named co-brand relationships",
+      "period_or_event_date": "2025 report reflecting Tesco acquisition 1 Nov 2024",
+      "source_refs": [
+        {
+          "id": "barar",
+          "original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-Bank-UK-PLC-Annual-Report-2025.pdf",
+          "effective_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-Bank-UK-PLC-Annual-Report-2025.pdf",
+          "sha256": "09b31bada88fe06a6b243f4dfbb89e4421b7669a06e3388405aac6d9f1008931",
+          "document_date": "2026-02-09 (Strategic Report approval)",
+          "publisher": "Barclays Bank UK PLC",
+          "retrieved_at": "2026-12-27T22:00:24.869066+00:00",
+          "locator": "Printed p.3 (PDF 4) Year in review; p.4 (PDF 5) financial commentary; p.210 Note 2"
+        }
+      ],
+      "statement": "Retail portfolio includes Tesco Bank and disclosed co-brand propositions with Amazon and IAG Loyalty. Issuer reports Tesco integration progressing and attributing some costs to run/integration, not completion.",
+      "measurements": [],
+      "limitations": "Wave 1 already documented integration pressure and portfolio; new named co-brand relationship distinction and status as at FY25 publication, not vendor or contract terms, not 2026 current implementation.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Forces",
+      "retained_predecessor_refs": [
+        "R3TW-F023",
+        "DOT-CB-BUK-ISSUER"
+      ]
+    },
+    {
+      "id": "DOT07-BUK-06",
+      "profile": "Barclays / Barclays Bank UK PLC",
+      "existing_route": "/mundara/uk/banking/barclays",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "L03",
+        "I04",
+        "I05"
+      ],
+      "scope": "Barclays Bank UK consolidated legal group",
+      "period_or_event_date": "FY25 vs FY24",
+      "source_refs": [
+        {
+          "id": "barar",
+          "original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-Bank-UK-PLC-Annual-Report-2025.pdf",
+          "effective_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-Bank-UK-PLC-Annual-Report-2025.pdf",
+          "sha256": "09b31bada88fe06a6b243f4dfbb89e4421b7669a06e3388405aac6d9f1008931",
+          "document_date": "2026-02-09 (Strategic Report approval)",
+          "publisher": "Barclays Bank UK PLC",
+          "retrieved_at": "2026-12-27T22:00:24.869066+00:00",
+          "locator": "Printed p.212 (PDF 213), Note 4 IFRS15 fee types and recognition"
+        }
+      ],
+      "statement": "Fee note explains how deposit/cash management/transaction processing and card interchange connect to business model; transactional fee revenue separate from net fee income.",
+      "measurements": [
+        {
+          "measure": "transactional fees",
+          "unit": "GBP m",
+          "current": 1226,
+          "prior": 1150,
+          "basis": "gross disclosed fee types"
+        },
+        {
+          "measure": "total fee and commission income",
+          "unit": "GBP m",
+          "current": 1565,
+          "prior": 1507,
+          "basis": null
+        },
+        {
+          "measure": "fee and commission expense",
+          "unit": "GBP m",
+          "current": -482,
+          "prior": -411,
+          "basis": "signed"
+        },
+        {
+          "measure": "net fee and commission income",
+          "unit": "GBP m",
+          "current": 1083,
+          "prior": 1096,
+          "basis": null
+        }
+      ],
+      "limitations": "No transaction-volume denominator or product attribution beyond note. Not total non-interest income. FY24 acquisition boundary applies.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Landscape",
+      "retained_predecessor_refs": []
+    },
+    {
+      "id": "DOT07-STAR-01",
+      "profile": "Starling Group",
+      "existing_route": "/mundara/uk/banking/starling",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "L01",
+        "L04",
+        "I02",
+        "F02"
+      ],
+      "scope": "Starling Bank Limited and Engine by Starling Limited distinct UK-incorporated entities",
+      "period_or_event_date": "registry snapshot 27 Dec 2026",
+      "source_refs": [
+        {
+          "id": "bankCH",
+          "original_url": "https://find-and-update.company-information.service.gov.uk/company/09092149",
+          "effective_url": "https://find-and-update.company-information.service.gov.uk/company/09092149",
+          "sha256": "f8d1e7339d17361d9054debd4fa07349497dc8095efb59950591e2228fd612f6",
+          "document_date": "dynamic registry snapshot at retrieval",
+          "publisher": "Companies House",
+          "retrieved_at": "2026-12-27T22:05:28.181338+00:00",
+          "locator": "Company overview, identity/date/SIC"
+        },
+        {
+          "id": "engineCH",
+          "original_url": "https://find-and-update.company-information.service.gov.uk/company/13925405",
+          "effective_url": "https://find-and-update.company-information.service.gov.uk/company/13925405",
+          "sha256": "4401cecf84b9b9df7f5ab33cd49ce837c9a0fdce875c3cf2163873dadc5b801e",
+          "document_date": "dynamic registry snapshot at retrieval",
+          "publisher": "Companies House",
+          "retrieved_at": "2026-12-27T22:05:28.180719+00:00",
+          "locator": "Company overview, identity/date/SIC"
+        }
+      ],
+      "statement": "Companies House distinguishes Bank no. 09092149 registered SIC 64191 (banks), incorporated 18 Jun 2014, from Engine no. 13925405 SIC 62090 (other IT service activities), incorporated 18 Feb 2022. Both active with FY2026 accounts filed.",
+      "measurements": [],
+      "limitations": "Classification is register declaration for legal entity; does not allocate Group turnover or UK GVA, nor prove canonical identity or ownership chain. Do not infer two additive industry monetary contributions.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Landscape",
+      "retained_predecessor_refs": [
+        "BK-ENT-005; Starling-Enterprise-Twin.md Group vs operating entity"
+      ]
+    },
+    {
+      "id": "DOT07-STAR-02",
+      "profile": "Starling Group",
+      "existing_route": "/mundara/uk/banking/starling",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "L03",
+        "L05",
+        "L07"
+      ],
+      "scope": "Starling Group Holdings consolidated; revenue method revised",
+      "period_or_event_date": "FY26 vs FY25, year ended Mar 2026",
+      "source_refs": [
+        {
+          "id": "starar",
+          "original_url": "https://www.starlingbank.com/docs/annual-reports/Starling-Group-Annual-Report-2026.pdf",
+          "effective_url": "https://www.starlingbank.com/docs/annual-reports/Starling-Group-Annual-Report-2026.pdf",
+          "sha256": "3246f4d93ede38b0be645dfb3d80bc2f7f3279bef3e5beadf28e05d3c1a3fb44",
+          "document_date": "May 2026 CEO/CFO review; published FY26 results 21 May 2026; PDF creation 1 June 2026",
+          "publisher": "Starling Group Holdings Limited",
+          "retrieved_at": "2026-12-27T22:00:21.180111+00:00",
+          "locator": "PDF p.14 (CFO KPI footnote, original OCR), p.15 CFO commentary; no substitution for audited table"
+        },
+        {
+          "id": "starresults",
+          "original_url": "https://www.starlingbank.com/news/starling-delivers-fifth-year-of-profitability-and-accelerates-global-growth-strategy/",
+          "effective_url": "https://www.starlingbank.com/news/starling-delivers-fifth-year-of-profitability-and-accelerates-global-growth-strategy/",
+          "sha256": "cb56ba9990ee494176c295e0ec142cff2c5f4db450c3eef0cd4c0384b4f420e9",
+          "document_date": "2026-05-21",
+          "publisher": "Starling Group",
+          "retrieved_at": "2026-12-27T22:00:21.180445+00:00",
+          "locator": "FY26 Highlights, revenue current and restated comparative"
+        }
+      ],
+      "statement": "FY26 total revenue presentation no longer deducts interest expense; issuer restated prior comparator. Prior FY25 published revenue £714m is not comparable with FY26 £887.4m without the restated £940m basis.",
+      "measurements": [
+        {
+          "measure": "total revenue on revised basis",
+          "unit": "GBP m",
+          "current": 887.4,
+          "prior": 940.0,
+          "basis": "rounded values confirmed primary results release 21 May; annual report footnote records restatement"
+        },
+        {
+          "measure": "previous FY25 published revenue",
+          "unit": "GBP m",
+          "current": 714,
+          "prior": null,
+          "basis": "old calculation; do not include as same-series point"
+        }
+      ],
+      "limitations": "New basis caveat and explicit restatement, not new headline revenue. Preserve prior original and restated comparative; no gross to net profit bridge without note 3 exact reconciling inputs.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Landscape",
+      "retained_predecessor_refs": [
+        "Starling-Enterprise-Twin.md FY26 headline",
+        "R3TW-F018"
+      ]
+    },
+    {
+      "id": "DOT07-STAR-03",
+      "profile": "Starling Group",
+      "existing_route": "/mundara/uk/banking/starling",
+      "classification": "attributed_reported_fact",
+      "novelty": "context_revalidation",
+      "fields": [
+        "L03",
+        "L05",
+        "L07",
+        "I11"
+      ],
+      "scope": "Engine international SaaS business line, not Bank legal group",
+      "period_or_event_date": "FY26 ended 31 Mar; committed ARR as reported May 2026",
+      "source_refs": [
+        {
+          "id": "starar",
+          "original_url": "https://www.starlingbank.com/docs/annual-reports/Starling-Group-Annual-Report-2026.pdf",
+          "effective_url": "https://www.starlingbank.com/docs/annual-reports/Starling-Group-Annual-Report-2026.pdf",
+          "sha256": "3246f4d93ede38b0be645dfb3d80bc2f7f3279bef3e5beadf28e05d3c1a3fb44",
+          "document_date": "May 2026 CEO/CFO review; published FY26 results 21 May 2026; PDF creation 1 June 2026",
+          "publisher": "Starling Group Holdings Limited",
+          "retrieved_at": "2026-12-27T22:00:21.180111+00:00",
+          "locator": "PDF p.17 CFO review (issuer-indexed original page; direct exact bytes), p.15 OCR CFO review",
+          "indexed_page_locator": "https://www.starlingbank.com/docs/annual-reports/Starling-Group-Annual-Report-2026.pdf#page=17"
+        }
+      ],
+      "statement": "Engine fee revenue and committed ARR are different measures; £19.7m invested by Group. Engine business line reports 1.3m underlying client accounts and £10.9m fee revenue, +24.5% year on year; committed ARR reported £70m.",
+      "measurements": [
+        {
+          "measure": "recognised Engine fee revenue",
+          "unit": "GBP m",
+          "current": 10.9,
+          "prior": null,
+          "basis": "FY26; reported growth 24.5%; do not back-calculate precise prior"
+        },
+        {
+          "measure": "committed ARR",
+          "unit": "GBP m",
+          "current": 70,
+          "prior": null,
+          "basis": "contracted forward run-rate; timing/status as reported at FY26 results"
+        },
+        {
+          "measure": "Group investment in Engine",
+          "unit": "GBP m",
+          "current": 19.7,
+          "prior": null,
+          "basis": "FY26 issuer reported investment; not profit"
+        },
+        {
+          "measure": "client accounts supported",
+          "unit": "million",
+          "current": 1.3,
+          "prior": null,
+          "basis": "Mar 2026, +67.6% YoY"
+        }
+      ],
+      "limitations": "All principal values except investment already stated in prior Twin; reuse context rather than count as new headline. New enforcement of measurement basis, legal accounts held separately. No revenue+ARR summation or ARR implied as actual. Do not call total Group platform accounts UK-bank customers.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Landscape",
+      "retained_predecessor_refs": [
+        "Starling-Enterprise-Twin.md §platform story",
+        "R3TW-F020"
+      ]
+    },
+    {
+      "id": "DOT07-STAR-04",
+      "profile": "Starling Group",
+      "existing_route": "/mundara/uk/banking/starling",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "I05",
+        "I06",
+        "I10",
+        "I12",
+        "L07"
+      ],
+      "scope": "Tangerine Bank Canada business-client offering; Engine platform supplier",
+      "period_or_event_date": "2026-10-05",
+      "source_refs": [
+        {
+          "id": "tangbuyer",
+          "original_url": "https://www.tangerine.ca/en/about-us/press-releases/pr-2026-10-05",
+          "effective_url": "https://www.tangerine.ca/en/about-us/press-releases/pr-2026-10-05",
+          "sha256": "e7fc1fd03c584455803759903021596154a682c6f552d052ae198fa5145f375c",
+          "document_date": "2026-10-05",
+          "publisher": "Tangerine Bank",
+          "retrieved_at": "2026-12-27T22:01:17.866787+00:00",
+          "locator": "5 Oct 2026 announcement, opening two substantive paragraphs and platform attribution"
+        }
+      ],
+      "statement": "Buyer confirms initial Tangerine Business service launch using Engine cloud-native core, then restricted to selected entrepreneurs as first stage of phased rollout.",
+      "measurements": [],
+      "limitations": "New customer-side deployment milestone versus prior signed ten-year agreement. No proof of whole-bank migration or >2m customers live; do not generalise to retail; actual adoption, performance, fees and completion date unknown. Supplier URL 429 so use independent buyer original.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Forces",
+      "retained_predecessor_refs": [
+        "R3TW-F020",
+        "p59-r3tw-f020"
+      ]
+    },
+    {
+      "id": "DOT07-STAR-05",
+      "profile": "Starling Group",
+      "existing_route": "/mundara/uk/banking/starling",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "I06",
+        "I10",
+        "I12",
+        "L09"
+      ],
+      "scope": "SBS Bank NZ core upgrade announcement; Engine supplier; Deloitte implementation participant",
+      "period_or_event_date": "2026-02-23",
+      "source_refs": [
+        {
+          "id": "sbs",
+          "original_url": "https://www.sbsbank.co.nz/assets/PDFs/Media_Press-Release_Public-Notices-PDFs/Press-Release_Engine_SBS-Bank.pdf",
+          "effective_url": "https://www.sbsbank.co.nz/assets/PDFs/Media_Press-Release_Public-Notices-PDFs/Press-Release_Engine_SBS-Bank.pdf",
+          "sha256": "b48b5ee61a52208374d5f33c7cd6d3da0c09cda79f066a5d7f0d8b42014cc05d",
+          "document_date": "2026-02-23",
+          "publisher": "Engine by Starling / SBS Bank",
+          "retrieved_at": "2026-12-27T22:01:17.867548+00:00",
+          "locator": "PDF p.1, joint release opening, upgrade description and delivery partnership"
+        }
+      ],
+      "statement": "SBS Bank hosted joint announcement confirms intended core banking upgrade to Engine and implementation with Deloitte. It identifies SBS as first mutual client of Engine.",
+      "measurements": [],
+      "limitations": "Existing named SBS client is not a new relationship; new named implementation role from buyer-hosted disclosure and stage boundary. No workshare/contract price, current rollout or outcomes proven; planned delivery not a completed migration.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Inside",
+      "retained_predecessor_refs": [
+        "Starling-Enterprise-Twin.md Engine story"
+      ]
+    },
+    {
+      "id": "DOT07-STAR-06",
+      "profile": "Starling Group",
+      "existing_route": "/mundara/uk/banking/starling",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "L03",
+        "L05",
+        "I11",
+        "F07"
+      ],
+      "scope": "Liquidity Group definition in risk report; NOT Group consolidated statutory deposits automatically",
+      "period_or_event_date": "2026-03-31 vs 2025-03-31",
+      "source_refs": [
+        {
+          "id": "starar",
+          "original_url": "https://www.starlingbank.com/docs/annual-reports/Starling-Group-Annual-Report-2026.pdf",
+          "effective_url": "https://www.starlingbank.com/docs/annual-reports/Starling-Group-Annual-Report-2026.pdf",
+          "sha256": "3246f4d93ede38b0be645dfb3d80bc2f7f3279bef3e5beadf28e05d3c1a3fb44",
+          "document_date": "May 2026 CEO/CFO review; published FY26 results 21 May 2026; PDF creation 1 June 2026",
+          "publisher": "Starling Group Holdings Limited",
+          "retrieved_at": "2026-12-27T22:00:21.180111+00:00",
+          "locator": "PDF p.138, liquidity risk / LCR and sources of funding tables (issuer-indexed page, exact original bytes obtained)",
+          "indexed_page_locator": "https://www.starlingbank.com/docs/annual-reports/Starling-Group-Annual-Report-2026.pdf#page=138"
+        }
+      ],
+      "statement": "Reported liquidity differs from consolidated balance-sheet measure; funding mix shows current accounts and savings separately.",
+      "measurements": [
+        {
+          "measure": "liquidity coverage ratio",
+          "unit": "percent",
+          "current": 570.2,
+          "prior": 574.2,
+          "basis": "spot at March end, HQLA/net cash outflows"
+        },
+        {
+          "measure": "net stable funding ratio",
+          "unit": "percent",
+          "current": 221.2,
+          "prior": 245.5,
+          "basis": "spot March end"
+        },
+        {
+          "measure": "liquid assets",
+          "unit": "GBP thousand",
+          "current": 6365924,
+          "prior": 7207863,
+          "basis": "HQLA after LCR haircuts"
+        },
+        {
+          "measure": "net cash outflows magnitude",
+          "unit": "GBP thousand",
+          "current": 1116528,
+          "prior": 1255263,
+          "basis": null
+        },
+        {
+          "measure": "SME current-account funding",
+          "unit": "GBP thousand",
+          "current": 5645060,
+          "prior": 5558783,
+          "basis": null
+        },
+        {
+          "measure": "personal current-account funding",
+          "unit": "GBP thousand",
+          "current": 4320733,
+          "prior": 4584232,
+          "basis": null
+        },
+        {
+          "measure": "savings-account funding",
+          "unit": "GBP thousand",
+          "current": 2598571,
+          "prior": 1790749,
+          "basis": null
+        },
+        {
+          "measure": "payment services account funding",
+          "unit": "GBP thousand",
+          "current": 118894,
+          "prior": 122692,
+          "basis": null
+        },
+        {
+          "measure": "customer deposits on funding-table basis",
+          "unit": "GBP thousand",
+          "current": 12683258,
+          "prior": 12056456,
+          "basis": null
+        },
+        {
+          "measure": "BoE facilities",
+          "unit": "GBP thousand",
+          "current": 2468123,
+          "prior": 2150000,
+          "basis": null
+        },
+        {
+          "measure": "total funding excluding accrued interest",
+          "unit": "GBP thousand",
+          "current": 15151381,
+          "prior": 14206456,
+          "basis": null
+        }
+      ],
+      "limitations": "Funding sum exact, 2026 deposits 12,683,258 differs from consolidated customer deposit carrying amount 12,691,991; stated total funding excludes accrued interest. Do not label residual as reported accrued interest. Spot LCR cannot compare with Nationwide 12-month average. OCR of original p138 not readable; source original web-indexed page and hash; independent image/table reviewer required.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Landscape",
+      "retained_predecessor_refs": [
+        "R3TW-STAR26 group funding carrying amount",
+        "p6-r3-starling-balance"
+      ]
+    },
+    {
+      "id": "DOT07-STAR-07",
+      "profile": "Starling Group",
+      "existing_route": "/mundara/uk/banking/starling",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "I01",
+        "I04",
+        "I11",
+        "L07",
+        "F08"
+      ],
+      "scope": "Starling Group vs UK Bank product measures",
+      "period_or_event_date": "FY26 results released May 2026; April 2026 early growth",
+      "source_refs": [
+        {
+          "id": "starresults",
+          "original_url": "https://www.starlingbank.com/news/starling-delivers-fifth-year-of-profitability-and-accelerates-global-growth-strategy/",
+          "effective_url": "https://www.starlingbank.com/news/starling-delivers-fifth-year-of-profitability-and-accelerates-global-growth-strategy/",
+          "sha256": "cb56ba9990ee494176c295e0ec142cff2c5f4db450c3eef0cd4c0384b4f420e9",
+          "document_date": "2026-05-21",
+          "publisher": "Starling Group",
+          "retrieved_at": "2026-12-27T22:00:21.180445+00:00",
+          "locator": "21 May 2026 release, CEO/CFO statements and expanding UK offer section"
+        }
+      ],
+      "statement": "Group CEO Raman Bhatia and CFO Declan Ferguson identify separate UK bank expansion and Engine global growth. Issuer states SME openings more than tripled April 2026 vs April 2025 following remediation and its acquired Ember enables an HMRC-recognised tax service.",
+      "measurements": [
+        {
+          "measure": "SME openings growth multiple",
+          "unit": "multiple",
+          "current": ">3",
+          "prior": null,
+          "basis": "April 2026 YoY; no absolute volume"
+        }
+      ],
+      "limitations": "Issuer statement not regulator confirmation of all restrictions removed, or proof of successful individual customer outcomes. Prior Twin discusses remediation and Ember; new narrower time-bound growth indicator, roster dated as at disclosure. No programme owners/budget inferred.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Forces",
+      "retained_predecessor_refs": [
+        "Starling-Enterprise-Twin.md remediation/SME discussion",
+        "R3TW-F021"
+      ]
+    },
+    {
+      "id": "DOT07-STAR-08",
+      "profile": "Starling Group",
+      "existing_route": "/mundara/uk/banking/starling",
+      "classification": "attributed_reported_fact",
+      "novelty": "context_revalidation",
+      "fields": [
+        "F07",
+        "F06",
+        "I12"
+      ],
+      "scope": "Starling Bank Limited legal entity",
+      "period_or_event_date": "2024 notice",
+      "source_refs": [
+        {
+          "id": "starfca",
+          "original_url": "https://www.fca.org.uk/publication/final-notices/starling-bank-limited-2024.pdf",
+          "effective_url": "https://www.fca.org.uk/publication/final-notices/starling-bank-limited-2024.pdf",
+          "sha256": "ba8a6abb9ebfbd41ddc63c6b25f55f5b14e91a1f026136acc618dedfa695098b",
+          "document_date": "2024 final notice (dated 27 Sep 2024)",
+          "publisher": "Financial Conduct Authority",
+          "retrieved_at": "2026-12-27T22:00:21.181334+00:00",
+          "locator": "PDF pp.1–3 historical final notice"
+        }
+      ],
+      "statement": "Historical FCA financial crime control finding is a separate historical risk input, not current regulatory status.",
+      "measurements": [
+        {
+          "measure": "financial penalty",
+          "unit": "GBP",
+          "current": 28959426,
+          "prior": null,
+          "basis": "2024 final notice"
+        }
+      ],
+      "limitations": "Known retained R3TW-F021; no new observation, no allegation of continuing same weakness or vendor demand. Need independent current regulator status to distinguish remedial progress.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Forces",
+      "retained_predecessor_refs": [
+        "R3TW-F021"
+      ]
+    },
+    {
+      "id": "DOT07-NWG-FCA",
+      "profile": "NatWest Group",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "I05",
+        "I11",
+        "F07"
+      ],
+      "scope": "NATIONAL WESTMINSTER BANK PUBLIC LIMITED COMPANY legal firm, main return only (not Group)",
+      "period_or_event_date": "2026-01-01 to 2026-06-30",
+      "source_refs": [
+        {
+          "id": "fca2026-h1",
+          "original_url": "https://www.fca.org.uk/publication/data/firm-level-complaints-data-2026-h1.xlsx",
+          "effective_url": "https://www.fca.org.uk/publication/data/firm-level-complaints-data-2026-h1.xlsx",
+          "sha256": "9b5e4fc5ee3a31f28950b46685f57f2c9782805cd86fed0338d12c6241c4969c",
+          "document_date": "2026-10-22",
+          "publisher": "Financial Conduct Authority",
+          "retrieved_at": "2026-12-27T22:04:56.642232+00:00",
+          "locator": "Opened!A142:J142; Closed!A142:J142; Percentage within 3 days!A137:J137; Percentage after 3 days, within!A142:J142; Percentage upheld!A140:J140; firm identified by exact name and non-joint main return."
+        }
+      ],
+      "statement": "FCA main-return complaint counts and resolution/upheld measures provide a bounded legal-entity service control baseline.",
+      "measurements": [
+        {
+          "measure": "opened: banking/credit cards",
+          "unit": "count",
+          "current": 86498,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "opened: all product groups",
+          "unit": "count",
+          "current": 92548,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed: banking/credit cards",
+          "unit": "count",
+          "current": 95241,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed: all product groups",
+          "unit": "count",
+          "current": 101586,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed within 3 days: banking/credit cards",
+          "unit": "percent",
+          "current": 47.99,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed within 3 days: all product groups",
+          "unit": "percent",
+          "current": 48.34,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed after 3 days and within 8 weeks: banking/credit cards",
+          "unit": "percent",
+          "current": 33.42,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed after 3 days and within 8 weeks: all product groups",
+          "unit": "percent",
+          "current": 33.55,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "upheld: banking/credit cards",
+          "unit": "percent",
+          "current": 55.39,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "upheld: all product groups",
+          "unit": "percent",
+          "current": 55.31,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        }
+      ],
+      "limitations": "Different actual six-month reporting periods even within 2026 H1 publication. Closed may include previous-period openings; proportions of closures are not percentage of customers nor service quality rankings. Exclude separate consumer-credit return; no linkage to a migration or AI workflow. 2025 H2 original 503, no new trend calculated. Raw workbook not persisted. Do not use product context denominators until DISP definition reviewed.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Inside",
+      "retained_predecessor_refs": [
+        "legacy twin service controls; updated period"
+      ]
+    },
+    {
+      "id": "DOT07-NBS-FCA",
+      "profile": "Nationwide Building Society",
+      "existing_route": "/mundara/uk/banking/nationwide",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "I05",
+        "I11",
+        "F07"
+      ],
+      "scope": "Nationwide Building Society legal firm, main return only (not Group)",
+      "period_or_event_date": "2025-10-01 to 2026-03-31",
+      "source_refs": [
+        {
+          "id": "fca2026-h1",
+          "original_url": "https://www.fca.org.uk/publication/data/firm-level-complaints-data-2026-h1.xlsx",
+          "effective_url": "https://www.fca.org.uk/publication/data/firm-level-complaints-data-2026-h1.xlsx",
+          "sha256": "9b5e4fc5ee3a31f28950b46685f57f2c9782805cd86fed0338d12c6241c4969c",
+          "document_date": "2026-10-22",
+          "publisher": "Financial Conduct Authority",
+          "retrieved_at": "2026-12-27T22:04:56.642232+00:00",
+          "locator": "Opened!A143:J143; Closed!A143:J143; Percentage within 3 days!A138:J138; Percentage after 3 days, within!A143:J143; Percentage upheld!A141:J141; firm identified by exact name and non-joint main return."
+        }
+      ],
+      "statement": "FCA main-return complaint counts and resolution/upheld measures provide a bounded legal-entity service control baseline.",
+      "measurements": [
+        {
+          "measure": "opened: banking/credit cards",
+          "unit": "count",
+          "current": 93640,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "opened: all product groups",
+          "unit": "count",
+          "current": 100886,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed: banking/credit cards",
+          "unit": "count",
+          "current": 92924,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed: all product groups",
+          "unit": "count",
+          "current": 100156,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed within 3 days: banking/credit cards",
+          "unit": "percent",
+          "current": 54.78,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed within 3 days: all product groups",
+          "unit": "percent",
+          "current": 52.98,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed after 3 days and within 8 weeks: banking/credit cards",
+          "unit": "percent",
+          "current": 44.7,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed after 3 days and within 8 weeks: all product groups",
+          "unit": "percent",
+          "current": 46.47,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "upheld: banking/credit cards",
+          "unit": "percent",
+          "current": 55.13,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "upheld: all product groups",
+          "unit": "percent",
+          "current": 55.2,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        }
+      ],
+      "limitations": "Different actual six-month reporting periods even within 2026 H1 publication. Closed may include previous-period openings; proportions of closures are not percentage of customers nor service quality rankings. Exclude separate consumer-credit return; no linkage to a migration or AI workflow. 2025 H2 original 503, no new trend calculated. Raw workbook not persisted. Do not use product context denominators until DISP definition reviewed.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Inside",
+      "retained_predecessor_refs": [
+        "legacy twin service controls; updated period"
+      ]
+    },
+    {
+      "id": "DOT07-BUK-FCA",
+      "profile": "Barclays / Barclays Bank UK PLC",
+      "existing_route": "/mundara/uk/banking/barclays",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "I05",
+        "I11",
+        "F07"
+      ],
+      "scope": "Barclays Bank UK PLC legal firm, main return only (not Group)",
+      "period_or_event_date": "2026-01-01 to 2026-06-30",
+      "source_refs": [
+        {
+          "id": "fca2026-h1",
+          "original_url": "https://www.fca.org.uk/publication/data/firm-level-complaints-data-2026-h1.xlsx",
+          "effective_url": "https://www.fca.org.uk/publication/data/firm-level-complaints-data-2026-h1.xlsx",
+          "sha256": "9b5e4fc5ee3a31f28950b46685f57f2c9782805cd86fed0338d12c6241c4969c",
+          "document_date": "2026-10-22",
+          "publisher": "Financial Conduct Authority",
+          "retrieved_at": "2026-12-27T22:04:56.642232+00:00",
+          "locator": "Opened!A42:J42; Closed!A42:J42; Percentage within 3 days!A42:J42; Percentage after 3 days, within!A42:J42; Percentage upheld!A42:J42; firm identified by exact name and non-joint main return."
+        }
+      ],
+      "statement": "FCA main-return complaint counts and resolution/upheld measures provide a bounded legal-entity service control baseline.",
+      "measurements": [
+        {
+          "measure": "opened: banking/credit cards",
+          "unit": "count",
+          "current": 85021,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "opened: all product groups",
+          "unit": "count",
+          "current": 90678,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed: banking/credit cards",
+          "unit": "count",
+          "current": 84465,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed: all product groups",
+          "unit": "count",
+          "current": 90156,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed within 3 days: banking/credit cards",
+          "unit": "percent",
+          "current": 56.73,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed within 3 days: all product groups",
+          "unit": "percent",
+          "current": 56.4,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed after 3 days and within 8 weeks: banking/credit cards",
+          "unit": "percent",
+          "current": 42.57,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed after 3 days and within 8 weeks: all product groups",
+          "unit": "percent",
+          "current": 42.85,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "upheld: banking/credit cards",
+          "unit": "percent",
+          "current": 57.24,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "upheld: all product groups",
+          "unit": "percent",
+          "current": 58.06,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        }
+      ],
+      "limitations": "Different actual six-month reporting periods even within 2026 H1 publication. Closed may include previous-period openings; proportions of closures are not percentage of customers nor service quality rankings. Exclude separate consumer-credit return; no linkage to a migration or AI workflow. 2025 H2 original 503, no new trend calculated. Raw workbook not persisted. Do not use product context denominators until DISP definition reviewed.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Inside",
+      "retained_predecessor_refs": [
+        "legacy twin service controls; updated period"
+      ]
+    },
+    {
+      "id": "DOT07-STAR-FCA",
+      "profile": "Starling Group",
+      "existing_route": "/mundara/uk/banking/starling",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_element",
+      "fields": [
+        "I05",
+        "I11",
+        "F07"
+      ],
+      "scope": "Starling Bank Limited legal firm, main return only (not Group)",
+      "period_or_event_date": "2025-10-01 to 2026-03-31",
+      "source_refs": [
+        {
+          "id": "fca2026-h1",
+          "original_url": "https://www.fca.org.uk/publication/data/firm-level-complaints-data-2026-h1.xlsx",
+          "effective_url": "https://www.fca.org.uk/publication/data/firm-level-complaints-data-2026-h1.xlsx",
+          "sha256": "9b5e4fc5ee3a31f28950b46685f57f2c9782805cd86fed0338d12c6241c4969c",
+          "document_date": "2026-10-22",
+          "publisher": "Financial Conduct Authority",
+          "retrieved_at": "2026-12-27T22:04:56.642232+00:00",
+          "locator": "Opened!A191:J191; Closed!A191:J191; Percentage within 3 days!A183:J183; Percentage after 3 days, within!A190:J190; Percentage upheld!A188:J188; firm identified by exact name and non-joint main return."
+        }
+      ],
+      "statement": "FCA main-return complaint counts and resolution/upheld measures provide a bounded legal-entity service control baseline.",
+      "measurements": [
+        {
+          "measure": "opened: banking/credit cards",
+          "unit": "count",
+          "current": 15223,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "opened: all product groups",
+          "unit": "count",
+          "current": 15223,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed: banking/credit cards",
+          "unit": "count",
+          "current": 14362,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed: all product groups",
+          "unit": "count",
+          "current": 14362,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed within 3 days: banking/credit cards",
+          "unit": "percent",
+          "current": 18.76,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed within 3 days: all product groups",
+          "unit": "percent",
+          "current": 18.76,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed after 3 days and within 8 weeks: banking/credit cards",
+          "unit": "percent",
+          "current": 80.77,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed after 3 days and within 8 weeks: all product groups",
+          "unit": "percent",
+          "current": 80.77,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "upheld: banking/credit cards",
+          "unit": "percent",
+          "current": 44.49,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "upheld: all product groups",
+          "unit": "percent",
+          "current": 44.49,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        }
+      ],
+      "limitations": "Different actual six-month reporting periods even within 2026 H1 publication. Closed may include previous-period openings; proportions of closures are not percentage of customers nor service quality rankings. Exclude separate consumer-credit return; no linkage to a migration or AI workflow. 2025 H2 original 503, no new trend calculated. Raw workbook not persisted. Do not use product context denominators until DISP definition reviewed.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Inside",
+      "retained_predecessor_refs": [
+        "legacy twin service controls; updated period"
+      ]
+    },
+    {
+      "id": "DOT07-LBG-FCA",
+      "profile": "Lloyds Banking Group benchmark",
+      "existing_route": "/mundara/uk/banking/lloyds",
+      "classification": "attributed_reported_fact",
+      "novelty": "context_revalidation",
+      "fields": [
+        "I05",
+        "I11",
+        "F07"
+      ],
+      "scope": "Lloyds Bank PLC legal firm, main return only (not Group)",
+      "period_or_event_date": "2026-01-01 to 2026-06-30",
+      "source_refs": [
+        {
+          "id": "fca2026-h1",
+          "original_url": "https://www.fca.org.uk/publication/data/firm-level-complaints-data-2026-h1.xlsx",
+          "effective_url": "https://www.fca.org.uk/publication/data/firm-level-complaints-data-2026-h1.xlsx",
+          "sha256": "9b5e4fc5ee3a31f28950b46685f57f2c9782805cd86fed0338d12c6241c4969c",
+          "document_date": "2026-10-22",
+          "publisher": "Financial Conduct Authority",
+          "retrieved_at": "2026-12-27T22:04:56.642232+00:00",
+          "locator": "Opened!A127:J127; Closed!A127:J127; Percentage within 3 days!A123:J123; Percentage after 3 days, within!A127:J127; Percentage upheld!A125:J125; firm identified by exact name and non-joint main return."
+        }
+      ],
+      "statement": "FCA main-return complaint counts and resolution/upheld measures provide a bounded legal-entity service control baseline.",
+      "measurements": [
+        {
+          "measure": "opened: banking/credit cards",
+          "unit": "count",
+          "current": 115687,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "opened: all product groups",
+          "unit": "count",
+          "current": 118762,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed: banking/credit cards",
+          "unit": "count",
+          "current": 115798,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed: all product groups",
+          "unit": "count",
+          "current": 118861,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed within 3 days: banking/credit cards",
+          "unit": "percent",
+          "current": 55.89,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed within 3 days: all product groups",
+          "unit": "percent",
+          "current": 55.25,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed after 3 days and within 8 weeks: banking/credit cards",
+          "unit": "percent",
+          "current": 30.61,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "closed after 3 days and within 8 weeks: all product groups",
+          "unit": "percent",
+          "current": 31.49,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "upheld: banking/credit cards",
+          "unit": "percent",
+          "current": 66.37,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        },
+        {
+          "measure": "upheld: all product groups",
+          "unit": "percent",
+          "current": 66.12,
+          "prior": null,
+          "basis": "FCA firm submission; percentage denominator closed complaints for relevant product/category; not all customers"
+        }
+      ],
+      "limitations": "Different actual six-month reporting periods even within 2026 H1 publication. Closed may include previous-period openings; proportions of closures are not percentage of customers nor service quality rankings. Exclude separate consumer-credit return; no linkage to a migration or AI workflow. 2025 H2 original 503, no new trend calculated. Raw workbook not persisted. Do not use product context denominators until DISP definition reviewed.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Inside",
+      "retained_predecessor_refs": [
+        "Lloyds benchmark check only"
+      ]
+    },
+    {
+      "id": "DOT07-STAR-H01",
+      "profile": "Starling Group",
+      "existing_route": "/mundara/uk/banking/starling",
+      "classification": "attributed_reported_fact",
+      "novelty": "held",
+      "fields": [
+        "L01",
+        "L03",
+        "I02",
+        "I06",
+        "I10",
+        "F07"
+      ],
+      "scope": "Engine by Starling Limited and subsidiaries; Companies House legal consolidation",
+      "period_or_event_date": "FY ended 31 Mar 2026; reorganisation June 2025",
+      "source_refs": [
+        {
+          "id": "engineFHpdf",
+          "original_url": "https://find-and-update.company-information.service.gov.uk/company/13925405/filing-history/MzUzMDYwNTQ3MWFkaXF6a2N4/document?format=pdf&download=0",
+          "effective_url": "https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/43AxwaXi5b9HZ8YF-17BM2dyhssUSe8Qfjjn_NL4Few/application-pdf?[transient signed query omitted]",
+          "sha256": "a4e41fbf75f8924896a22bb67624dc963de6d16d4a1845129996b09b2e59b1b8",
+          "document_date": "2026-06-26 auditor report signed; filed 2026-07-12",
+          "publisher": "Engine by Starling Limited filing via Companies House",
+          "retrieved_at": "2026-12-27T22:05:30.617909+00:00",
+          "locator": "Printed/PDF pp.3–4 Strategic report: background/financial review and liquidity risk"
+        }
+      ],
+      "statement": "Held issuer filing identifies Engine as a SaaS sales vehicle using platform owned by Starling FS Services Limited (SFSSL), which also powers Starling Bank. Engine is wholly owned by SFSSL, which is wholly owned by Starling Bank Limited; SGHL became ultimate parent in June 2025. UK services subsidiary and indirect US services LLC support delivery. Intercompany facilities from SFSSL fund Engine expansion; as-at drawings increased from £11.2m to £26.1m.",
+      "measurements": [
+        {
+          "measure": "parent intercompany loan drawn",
+          "unit": "GBP m",
+          "current": 26.1,
+          "prior": 11.2,
+          "basis": "March end points"
+        },
+        {
+          "measure": "Engine annual recurring revenue identified in FY revenue",
+          "unit": "GBP m",
+          "current": 6.5,
+          "prior": 3.4,
+          "basis": "strategic report; distinct from £70m committed forward ARR"
+        }
+      ],
+      "limitations": "HOLD: stable Companies House download URL has query; ephemeral signed redirect removed; exact original hash. Source owner review required before any use. Rounded figures from OCR inspected strategic report. Intercompany loans are not external sales/total revenue or separately additive; Bank legal group may itself consolidate Engine. Do not infer identity promotion.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Inside",
+      "retained_predecessor_refs": [
+        "BK-ENT-005",
+        "DOT07-STAR-01",
+        "DOT07-STAR-03"
+      ]
+    },
+    {
+      "id": "DOT07-STAR-H02",
+      "profile": "Starling Group",
+      "existing_route": "/mundara/uk/banking/starling",
+      "classification": "attributed_reported_fact",
+      "novelty": "held",
+      "fields": [
+        "L03",
+        "L05",
+        "L07",
+        "I11"
+      ],
+      "scope": "Engine by Starling Limited consolidated legal group, not holding company Group or single company",
+      "period_or_event_date": "FY ended 31 Mar 2026 vs FY2025",
+      "source_refs": [
+        {
+          "id": "engineFHpdf",
+          "original_url": "https://find-and-update.company-information.service.gov.uk/company/13925405/filing-history/MzUzMDYwNTQ3MWFkaXF6a2N4/document?format=pdf&download=0",
+          "effective_url": "https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/43AxwaXi5b9HZ8YF-17BM2dyhssUSe8Qfjjn_NL4Few/application-pdf?[transient signed query omitted]",
+          "sha256": "a4e41fbf75f8924896a22bb67624dc963de6d16d4a1845129996b09b2e59b1b8",
+          "document_date": "2026-06-26 auditor report signed; filed 2026-07-12",
+          "publisher": "Engine by Starling Limited filing via Companies House",
+          "retrieved_at": "2026-12-27T22:05:30.617909+00:00",
+          "locator": "Printed/PDF p.13, consolidated and company statement of comprehensive income, Group columns; confirmed visually from original scan"
+        }
+      ],
+      "statement": "Held Engine consolidated statutory results show early-stage software economics: revenue growth while cost growth and continued investment produced a wider loss before tax.",
+      "measurements": [
+        {
+          "measure": "revenue",
+          "unit": "GBP thousand",
+          "current": 10860,
+          "prior": 8503,
+          "basis": null
+        },
+        {
+          "measure": "cost of services signed",
+          "unit": "GBP thousand",
+          "current": -7204,
+          "prior": -5429,
+          "basis": null
+        },
+        {
+          "measure": "gross profit",
+          "unit": "GBP thousand",
+          "current": 3656,
+          "prior": 3074,
+          "basis": null
+        },
+        {
+          "measure": "other income",
+          "unit": "GBP thousand",
+          "current": 1798,
+          "prior": 0,
+          "basis": null
+        },
+        {
+          "measure": "intercompany income",
+          "unit": "GBP thousand",
+          "current": 5401,
+          "prior": 0,
+          "basis": null
+        },
+        {
+          "measure": "operating expenses signed",
+          "unit": "GBP thousand",
+          "current": -29626,
+          "prior": -14631,
+          "basis": null
+        },
+        {
+          "measure": "operating loss",
+          "unit": "GBP thousand",
+          "current": -18771,
+          "prior": -11557,
+          "basis": null
+        },
+        {
+          "measure": "interest expense signed",
+          "unit": "GBP thousand",
+          "current": -907,
+          "prior": -524,
+          "basis": null
+        },
+        {
+          "measure": "loss before tax",
+          "unit": "GBP thousand",
+          "current": -19678,
+          "prior": -12081,
+          "basis": null
+        }
+      ],
+      "limitations": "HOLD: query-bearing primary. OCR figure confirmed visually in audited statement; 3,656+1,798+5,401−29,626=−18,771; less 907=−19,678; prior 3,074−14,631−524=−12,081. This is Engine legal group and intercompany income, not a segment reported under SGHL. Computed legal group revenue growth 27.7% differs from 24.5% fee-growth figure in SGHL CFO report. Record measurement/perimeter mismatch; do not restate either. No additional permission, no UK geography allocation.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Landscape",
+      "retained_predecessor_refs": [
+        "DOT07-STAR-03"
+      ]
+    },
+    {
+      "id": "DOT07-STAR-H03",
+      "profile": "Starling Group",
+      "existing_route": "/mundara/uk/banking/starling",
+      "classification": "attributed_reported_fact",
+      "novelty": "held",
+      "fields": [
+        "L01",
+        "L03",
+        "L05",
+        "I02"
+      ],
+      "scope": "Starling Bank Limited INDIVIDUAL COMPANY only; Note 3 section 400 consolidation exemption despite filing history label; ultimate SGHL consolidation separate",
+      "period_or_event_date": "FY ended 31 Mar 2026 vs FY25 re-presented; statements approved 27 May 2026",
+      "source_refs": [
+        {
+          "id": "bankFHpdf",
+          "original_url": "https://find-and-update.company-information.service.gov.uk/company/09092149/filing-history/MzUzMDYwOTgwOGFkaXF6a2N4/document?format=pdf&download=0",
+          "effective_url": "https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/qCNdrUyNJoaxJJlpyAZ1eQyuWHwHR42EQcwcZOVxbNY/application-pdf?[transient signed query omitted]",
+          "sha256": "501a8c8ebd1b576b4a43d1fe0c6e13004adfe502ba0949784ed0cadba46f1c12",
+          "document_date": "2026-05-27 board approval; filed 2026-07-12",
+          "publisher": "Starling Bank Limited filing via Companies House",
+          "retrieved_at": "2026-12-27T22:05:30.618238+00:00",
+          "locator": "Printed/PDF pp.142–143, individual company financial statements; p.146 Notes 2–3, basis and reorganisation (visually verified statement numbers)"
+        }
+      ],
+      "statement": "Despite the Companies House filing index describing group accounts, Note 3 says these financial statements concern the individual company and do not consolidate subsidiaries; subsidiaries consolidate in SGHL. Note 2 identifies June 2025 insertion of SGHL and September transfer to an intermediate holding company (SIHL). Bank standalone statutory profit before tax rose, unlike SGHL consolidated profit. A separate financial basis must be used.",
+      "measurements": [
+        {
+          "measure": "revenue",
+          "unit": "GBP thousand",
+          "current": 861741,
+          "prior": 919013,
+          "basis": "FY25 re-presented"
+        },
+        {
+          "measure": "gross profit",
+          "unit": "GBP thousand",
+          "current": 618683,
+          "prior": 661935,
+          "basis": null
+        },
+        {
+          "measure": "other income/expense signed",
+          "unit": "GBP thousand",
+          "current": 8551,
+          "prior": -8253,
+          "basis": null
+        },
+        {
+          "measure": "intercompany income",
+          "unit": "GBP thousand",
+          "current": 114086,
+          "prior": 88217,
+          "basis": null
+        },
+        {
+          "measure": "operating expenses signed",
+          "unit": "GBP thousand",
+          "current": -507071,
+          "prior": -511613,
+          "basis": null
+        },
+        {
+          "measure": "PBT",
+          "unit": "GBP thousand",
+          "current": 234249,
+          "prior": 230286,
+          "basis": null
+        },
+        {
+          "measure": "total assets",
+          "unit": "GBP thousand",
+          "current": 16686043,
+          "prior": 15690671,
+          "basis": "March end"
+        },
+        {
+          "measure": "customer deposits",
+          "unit": "GBP thousand",
+          "current": 12694931,
+          "prior": 12068667,
+          "basis": "March end"
+        },
+        {
+          "measure": "customer loans carrying amount",
+          "unit": "GBP thousand",
+          "current": 5214605,
+          "prior": 4670567,
+          "basis": "March end"
+        }
+      ],
+      "limitations": "HOLD: query-bearing original; visually checked precisely where OCR misread 507,071 and 8,253; 618,683+8,551+114,086−507,071=234,249; prior 661,935−8,253+88,217−511,613=230,286. No additive chart across parent, standalone Bank and Engine. Intercompany transactions and consolidation eliminations not separately reconciled at SGHL; loans and deposits differ by perimeter. No canonical identity or Source decision.",
+      "status": "research_only; not admitted/connected/rendered; independent review required",
+      "target_view": "Landscape",
+      "retained_predecessor_refs": [
+        "R3TW-STAR26",
+        "DOT07-STAR-H01",
+        "DOT07-STAR-H02"
+      ]
+    }
+  ],
+  "arithmetic_checks": [
+    {
+      "observation_id": "DOT07-NWG-01",
+      "check": "total income current segment sum",
+      "expected": "13502",
+      "actual": "13502",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-NWG-01",
+      "check": "total income prior segment sum",
+      "expected": "12317",
+      "actual": "12317",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-NWG-01",
+      "check": "operating expenses, signed current segment sum",
+      "expected": "-6259",
+      "actual": "-6259",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-NWG-01",
+      "check": "operating expenses, signed prior segment sum",
+      "expected": "-6014",
+      "actual": "-6014",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-NWG-01",
+      "check": "impairment losses, signed current segment sum",
+      "expected": "-700",
+      "actual": "-700",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-NWG-01",
+      "check": "impairment losses, signed prior segment sum",
+      "expected": "-535",
+      "actual": "-535",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-NWG-01",
+      "check": "operating profit current segment sum",
+      "expected": "6543",
+      "actual": "6543",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-NWG-01",
+      "check": "operating profit prior segment sum",
+      "expected": "5768",
+      "actual": "5768",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-NWG-02",
+      "check": "net loans at amortised cost current segment sum",
+      "expected": "449.0",
+      "actual": "449.0",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-NWG-02",
+      "check": "net loans at amortised cost prior segment sum",
+      "expected": "415.3",
+      "actual": "415.3",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-NWG-02",
+      "check": "customer deposits current segment sum",
+      "expected": "454.3",
+      "actual": "454.3",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-NWG-02",
+      "check": "customer deposits prior segment sum",
+      "expected": "435.5",
+      "actual": "435.5",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-NWG-02",
+      "check": "employee numbers current segment sum",
+      "expected": "59.5",
+      "actual": "59.5",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-NWG-02",
+      "check": "employee numbers prior segment sum",
+      "expected": "59.1",
+      "actual": "59.1",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-BUK-01",
+      "check": "income current segment sum",
+      "expected": "8811",
+      "actual": "8811",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-BUK-01",
+      "check": "income prior segment sum",
+      "expected": "8423",
+      "actual": "8423",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-BUK-01",
+      "check": "operating expenses signed current segment sum",
+      "expected": "-5093",
+      "actual": "-5093",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-BUK-01",
+      "check": "operating expenses signed prior segment sum",
+      "expected": "-4511",
+      "actual": "-4511",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-BUK-01",
+      "check": "impairment signed current segment sum",
+      "expected": "-393",
+      "actual": "-393",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-BUK-01",
+      "check": "impairment signed prior segment sum",
+      "expected": "-352",
+      "actual": "-352",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-BUK-01",
+      "check": "PBT current segment sum",
+      "expected": "3325",
+      "actual": "3325",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-BUK-01",
+      "check": "PBT prior segment sum",
+      "expected": "3560",
+      "actual": "3560",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-BUK-01",
+      "check": "intersegment income/expense current segment sum",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-BUK-01",
+      "check": "intersegment income/expense prior segment sum",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-BUK-02",
+      "check": "total assets current segment sum",
+      "expected": "302.8",
+      "actual": "302.8",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-BUK-02",
+      "check": "total assets prior segment sum",
+      "expected": "303.2",
+      "actual": "303.2",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-BUK-02",
+      "check": "total liabilities current segment sum",
+      "expected": "282.5",
+      "actual": "282.5",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-BUK-02",
+      "check": "total liabilities prior segment sum",
+      "expected": "284.6",
+      "actual": "284.6",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-NWG-03",
+      "check": "AUMA Q3 movement",
+      "expected": "132.4",
+      "actual": "132.4",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-NBS-01",
+      "check": "H1 FY27 underlying-to-statutory PBT",
+      "expected": "673",
+      "actual": "673",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-NBS-01",
+      "check": "H1 FY26 underlying-to-statutory PBT",
+      "expected": "486",
+      "actual": "486",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-NBS-02",
+      "check": "2026 member value, calculated",
+      "expected": "1415",
+      "actual": "1415",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-NBS-02",
+      "check": "2025 member value, calculated",
+      "expected": "1189",
+      "actual": "1189",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-BUK-06",
+      "check": "2025 net fees",
+      "expected": "1083",
+      "actual": "1083",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-BUK-06",
+      "check": "2024 net fees",
+      "expected": "1096",
+      "actual": "1096",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-STAR-06",
+      "check": "2026 funding-table customer deposits",
+      "expected": "12683258",
+      "actual": "12683258",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-STAR-06",
+      "check": "2025 funding-table customer deposits",
+      "expected": "12056456",
+      "actual": "12056456",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-STAR-06",
+      "check": "2026 total funding",
+      "expected": "15151381",
+      "actual": "15151381",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-STAR-06",
+      "check": "2025 total funding",
+      "expected": "14206456",
+      "actual": "14206456",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-STAR-H02",
+      "check": "Held Engine FY26 PBT",
+      "expected": "-19678",
+      "actual": "-19678",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-STAR-H02",
+      "check": "Held Engine FY25 PBT",
+      "expected": "-12081",
+      "actual": "-12081",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-STAR-H03",
+      "check": "Held Bank FY26 PBT",
+      "expected": "234249",
+      "actual": "234249",
+      "pass": true
+    },
+    {
+      "observation_id": "DOT07-STAR-H03",
+      "check": "Held Bank FY25 PBT",
+      "expected": "230286",
+      "actual": "230286",
+      "pass": true
+    }
+  ],
+  "counterevidence_and_withdrawal": [
+    "Starling £70m committed ARR not legal £6.5m recurring portion of FY revenue, and different issuer growth rates remain unresolved.",
+    "Starling Bank individual company PBT rises but SGHL consolidated PBT falls, Engine legal group loss widens; no arithmetic addition across perimeters. Company filing index label contradicted by note 3.",
+    "NatWest wealth FY acquisition and one-decimal business movement: cannot label organic. Segment signed expenses include central items.",
+    "Nationwide member pricing benefit model vs cash; legal/member population changed.",
+    "Barclays statutory legal group vs UK management division and 2024 comparative re-presented; global supplier evidence not transferable.",
+    "FCA actual periods differ; complaints closures are not the open cohort, no rank or AI/migration causal claim. Prior comparator original 503.",
+    "Effective Source eligibility not available. Any withdrawal, replacement or uncertainty suppresses dependent observation and derived view; retained same hash on another locator not permission."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "mission_id": "R122-LBG-UK-BBLS-lender-perimeters",
+  "run_index": 122,
+  "subject": "Lloyds Banking Group",
+  "counts": {
+    "closed_groups": 8,
+    "candidate_measure_positions": 8,
+    "context_items": 20,
+    "fact_context_items": 13,
+    "held_exception_items": 3,
+    "exact_candidate_sources": 4,
+    "held_auxiliary_html_revisions": 8,
+    "prior_same_ods_pairs": 4,
+    "eligible_retained_claim_reuse": 0,
+    "existing_partial_profiles_strengthened": 1,
+    "requirement_links": 58,
+    "field_domains": 7
+  },
+  "closed_groups": 8,
+  "candidate_measure_positions": 8,
+  "fact_context_items": 13,
+  "context_items": 20,
+  "exact_sources": 4,
+  "held_attempts": 8,
+  "prior_same_source_revisions": 4,
+  "requirements": 58,
+  "profile_full": 0,
+  "profile_partial": 1,
+  "profile_role_only": 0,
+  "eligible_reused_claims": 0,
+  "retained_reuse": "58 stable requirement rows and 7 field domains; four exact ODS source revisions reused for separate subject/lender scopes (not admitted claims), zero verified eligible retained claim reuse.",
+  "source_owner_admission": "Independent review only; no Source granted",
+  "stages": {
+    "research": "Four exact government statistical ODS originals, re-fetched byte-identical to R116; eight prospective whole-fact BBLS shares from distinct lender/period rows and linked context/holds. Pinned shape validation not independent review.",
+    "original_revision_verification": "Open independent original byte, displayed percentage/denominator, exact legal row, source revisions, novelty/conflicts, scope and period review.",
+    "source_admission": "Open independent Source owner identity, standing category, rights/lifecycle, scope, audience, operation and withdrawal review; eight drifted auxiliary HTML revisions held.",
+    "canonical_binding": "Open independent exact BK-ENT-001 LBG subject and two named lender legal reporting scopes/booking, protected predicate and denominator, actual novelty.",
+    "analytical_model": "Open independent lender ecosystem, reporting lifecycle/role, reconciliation and native analytical review.",
+    "served_coverage": "Unchanged/unverified; independent native Landscape/Inside/Forces experience, audience, lifecycle review.",
+    "certification": "Trusted current accepted assessment readback not exposed. No inferred readiness, closure, seal or admission."
+  }
+}

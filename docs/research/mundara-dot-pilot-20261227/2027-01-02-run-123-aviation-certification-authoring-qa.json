@@ -1,0 +1,538 @@
+{
+  "run_index": 123,
+  "wave": 7,
+  "slot_local": "2027-01-02T07:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "research_start_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "publication_main_verified": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "ca1c379619a4bc1da27e745e8540579ff689f5e6",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "official_linter_sha256": "4f4731328d8c38888fa4d05e9ec2ecc0a949a2228e44495e77e775d0cfeb5cbd",
+  "pinned_dependency_sha256": {
+    "structured_facts": "2ae4bf46375b55f95f2baa957724ba0488292d8a127cff83a3392c699000fa0f",
+    "factory_inventory": "2d57ae1fea24e67012cc7df299502bafb00d1569ae8309c3155a9a178a53e9e2"
+  },
+  "validation_reports": [
+    {
+      "strand": "EZJ",
+      "candidate_factual_groups": 4,
+      "candidate_lanes": {
+        "structured": 4
+      },
+      "candidate_measure_positions": 4,
+      "canonical_mutations": 0,
+      "context_kinds": {
+        "analysis": 1,
+        "exception": 2,
+        "fact_requiring_other_route": 8,
+        "industry_aggregation": 1,
+        "presentation": 1,
+        "recommendation": 1
+      },
+      "exact_candidate_source_pairs": 9,
+      "linked_context_items": 14,
+      "mission_id": "R123-EZY",
+      "mode": "gap_closure",
+      "planned_requirements_addressed_by_candidates": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F13",
+        "R75-EZJ-F17",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-F31",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07"
+      ],
+      "planned_requirements_without_candidate": [
+        "R75-EZJ-F14",
+        "R75-EZJ-F15",
+        "R75-EZJ-F16",
+        "R75-EZJ-F28",
+        "R75-EZJ-M10",
+        "R75-EZJ-M11",
+        "R75-EZJ-M12",
+        "R75-EZJ-M17",
+        "R75-EZJ-M18"
+      ],
+      "production_authority": false,
+      "sector": "aviation",
+      "status": "candidate_handoff_shape_valid_not_reviewed",
+      "verified_gap_closure": false
+    },
+    {
+      "strand": "BA",
+      "candidate_factual_groups": 0,
+      "candidate_lanes": {},
+      "candidate_measure_positions": 0,
+      "canonical_mutations": 0,
+      "context_kinds": {
+        "analysis": 2,
+        "exception": 3,
+        "fact_requiring_other_route": 6,
+        "industry_aggregation": 1,
+        "presentation": 1,
+        "recommendation": 1
+      },
+      "exact_candidate_source_pairs": 8,
+      "linked_context_items": 14,
+      "mission_id": "R123-BA",
+      "mode": "gap_closure",
+      "planned_requirements_addressed_by_candidates": [
+        "R75-BA-F01",
+        "R75-BA-F02",
+        "R75-BA-F03",
+        "R75-BA-F04",
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F07",
+        "R75-BA-F08",
+        "R75-BA-F09",
+        "R75-BA-F10",
+        "R75-BA-F11",
+        "R75-BA-F12",
+        "R75-BA-F13",
+        "R75-BA-F14",
+        "R75-BA-F15",
+        "R75-BA-F16",
+        "R75-BA-F17",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F20",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-F23",
+        "R75-BA-F24",
+        "R75-BA-F25",
+        "R75-BA-F26",
+        "R75-BA-F29",
+        "R75-BA-F30",
+        "R75-BA-F31",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M05",
+        "R75-BA-M06",
+        "R75-BA-M07",
+        "R75-BA-M08",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-M14",
+        "R75-BA-M16",
+        "R75-BA-M18",
+        "R75-BA-M19",
+        "R75-BA-M20",
+        "R75-BA-P01",
+        "R75-BA-P02",
+        "R75-BA-P03",
+        "R75-BA-P04",
+        "R75-BA-P05",
+        "R75-BA-P06",
+        "R75-BA-P07"
+      ],
+      "planned_requirements_without_candidate": [
+        "R75-BA-F27",
+        "R75-BA-F28",
+        "R75-BA-M10",
+        "R75-BA-M11",
+        "R75-BA-M12",
+        "R75-BA-M15",
+        "R75-BA-M17"
+      ],
+      "production_authority": false,
+      "sector": "aviation",
+      "status": "candidate_handoff_shape_valid_not_reviewed",
+      "verified_gap_closure": false
+    },
+    {
+      "strand": "UKA",
+      "candidate_factual_groups": 6,
+      "candidate_lanes": {
+        "monetary": 6
+      },
+      "candidate_measure_positions": 12,
+      "canonical_mutations": 0,
+      "context_kinds": {
+        "exception": 3,
+        "fact_requiring_other_route": 7,
+        "industry_aggregation": 1,
+        "presentation": 1,
+        "recommendation": 1
+      },
+      "exact_candidate_source_pairs": 6,
+      "linked_context_items": 13,
+      "mission_id": "R123-UKA-regional-air-connectivity-public-finance",
+      "mode": "gap_closure",
+      "planned_requirements_addressed_by_candidates": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "planned_requirements_without_candidate": [],
+      "production_authority": false,
+      "sector": "aviation",
+      "status": "candidate_handoff_shape_valid_not_reviewed",
+      "verified_gap_closure": false
+    }
+  ],
+  "raw_exact_revision_aliases_rehashed": 23,
+  "unique_exact_pairs": 23,
+  "unique_group_context_ids": 51,
+  "unique_source_aliases": 23,
+  "unique_typed_metric_axes": 16,
+  "same_axis_revalidation_positions": 0,
+  "qualification": "Pinned local shape validation only; independent source, identity, novelty/model, runtime and certification not assessed. No raw source originals published. Research-author source row spot checks for every current metric position passed separately; not an independent proof or supplied review catalogue.",
+  "research_author_original_row_checks": [
+    {
+      "strand": "EZJ",
+      "group_id": "R123-EZY-G-FR-METRO-DIRECT-2022",
+      "metric": "market_share",
+      "value": "24.4",
+      "unit": "percent",
+      "period": "2022-01-01/2022-12-31",
+      "source_id": "R123-EZY-S-COMP22B",
+      "sha256": "23191f56c7d9186dd33039669aa56c2919dc465f6279668fdca900c4033d3bbc",
+      "research_author_row_check": {
+        "period": "2022",
+        "scope": "Métropole market in Table 11"
+      },
+      "qualification": "Original printed row/column value compared in research author QA only; use source-specific selectors, denominator and scope from the strand. Independent original review and identity/rights required."
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R123-EZY-G-FR-METRO-DIRECT-2023",
+      "metric": "market_share",
+      "value": "23.7",
+      "unit": "percent",
+      "period": "2023-01-01/2023-12-31",
+      "source_id": "R123-EZY-S-COMP23B",
+      "sha256": "ac6873cddba02633a7aa1170f57403741cc4e739f905d7df875942cb429f9dc8",
+      "research_author_row_check": {
+        "period": "2023",
+        "scope": "Métropole market in Table 11"
+      },
+      "qualification": "Original printed row/column value compared in research author QA only; use source-specific selectors, denominator and scope from the strand. Independent original review and identity/rights required."
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R123-EZY-G-FR-METRO-DIRECT-2024",
+      "metric": "market_share",
+      "value": "22",
+      "unit": "percent",
+      "period": "2024-01-01/2024-12-31",
+      "source_id": "R123-EZY-S-COMP24",
+      "sha256": "4ef1b480b3aa4c0e1e98d6d511828b434dae3bae292cf9cb18c563a27a881258",
+      "research_author_row_check": {
+        "period": "2024",
+        "scope": "Métropole market in Table 11"
+      },
+      "qualification": "Original printed row/column value compared in research author QA only; use source-specific selectors, denominator and scope from the strand. Independent original review and identity/rights required."
+    },
+    {
+      "strand": "EZJ",
+      "group_id": "R123-EZY-G-FR-LOWCOST-2024",
+      "metric": "market_share",
+      "value": "32.1",
+      "unit": "percent",
+      "period": "2024-01-01/2024-12-31",
+      "source_id": "R123-EZY-S-LOW24",
+      "sha256": "bda5e8b5f44ec596c879b3c197de7bfe375efb04f633a2426cc190112a9eae94",
+      "research_author_row_check": {
+        "period": "2024",
+        "scope": "DGAC metropolitan France low-cost passenger traffic, Table 3"
+      },
+      "qualification": "Original printed row/column value compared in research author QA only; use source-specific selectors, denominator and scope from the strand. Independent original review and identity/rights required."
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R123-UKA-G-ADS-202425",
+      "metric": "air_discount_scheme_grant_payments",
+      "value": "13.63825759",
+      "unit": "GBP million",
+      "period": "2024-04-01/2025-03-31",
+      "source_id": "R123-UKA-S-section2425",
+      "sha256": "b32099da7373872924047ac3c87dce899fbb9e444093f504db5eb9fa585ec911",
+      "research_author_row_check": {
+        "period_end_year": "2025",
+        "scope": "Air Discount Scheme",
+        "original_GBP_display": "13,638,257.59"
+      },
+      "qualification": "Original printed row/column value compared in research author QA only; use source-specific selectors, denominator and scope from the strand. Independent original review and identity/rights required."
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R123-UKA-G-PSO-202425",
+      "metric": "subsidised_air_services_grant_payments",
+      "value": "8.917706",
+      "unit": "GBP million",
+      "period": "2024-04-01/2025-03-31",
+      "source_id": "R123-UKA-S-section2425",
+      "sha256": "b32099da7373872924047ac3c87dce899fbb9e444093f504db5eb9fa585ec911",
+      "research_author_row_check": {
+        "period_end_year": "2025",
+        "scope": "Subsidised Air Services",
+        "original_GBP_display": "8,917,706.00"
+      },
+      "qualification": "Original printed row/column value compared in research author QA only; use source-specific selectors, denominator and scope from the strand. Independent original review and identity/rights required."
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R123-UKA-G-ADS-202526",
+      "metric": "air_discount_scheme_grant_payments",
+      "value": "14.20525664",
+      "unit": "GBP million",
+      "period": "2025-04-01/2026-03-31",
+      "source_id": "R123-UKA-S-section2526",
+      "sha256": "f3d45bb5e51960eaf9367d114e45b5316989e28dfbad6535e510929514f07e93",
+      "research_author_row_check": {
+        "period_end_year": "2026",
+        "scope": "Air Discount Scheme",
+        "original_GBP_display": "14,205,256.64"
+      },
+      "qualification": "Original printed row/column value compared in research author QA only; use source-specific selectors, denominator and scope from the strand. Independent original review and identity/rights required."
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R123-UKA-G-PSO-202526",
+      "metric": "subsidised_air_services_grant_payments",
+      "value": "9.47742558",
+      "unit": "GBP million",
+      "period": "2025-04-01/2026-03-31",
+      "source_id": "R123-UKA-S-section2526",
+      "sha256": "f3d45bb5e51960eaf9367d114e45b5316989e28dfbad6535e510929514f07e93",
+      "research_author_row_check": {
+        "period_end_year": "2026",
+        "scope": "Subsidised Air Services",
+        "original_GBP_display": "9,477,425.58"
+      },
+      "qualification": "Original printed row/column value compared in research author QA only; use source-specific selectors, denominator and scope from the strand. Independent original review and identity/rights required."
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R123-UKA-G-EIR-COST-202324",
+      "metric": "air_discount_scheme_airline_reimbursements",
+      "value": "12.29364338",
+      "unit": "GBP million",
+      "period": "2023-04-01/2024-03-31",
+      "source_id": "R123-UKA-S-ads2325",
+      "sha256": "9bf1a8960e37ffdabd98d07c4e0b3ff089cd66f66d328734a4889eb99bb45c61",
+      "research_author_row_check": {
+        "period_end_year": "2024",
+        "scope": "Air Discount Scheme EIR cost Reimbursement to airlines",
+        "original_GBP_display": "12,293,643.38"
+      },
+      "qualification": "Original printed row/column value compared in research author QA only; use source-specific selectors, denominator and scope from the strand. Independent original review and identity/rights required."
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R123-UKA-G-EIR-COST-202324",
+      "metric": "air_discount_scheme_administration_cost",
+      "value": "0.36253739",
+      "unit": "GBP million",
+      "period": "2023-04-01/2024-03-31",
+      "source_id": "R123-UKA-S-ads2325",
+      "sha256": "9bf1a8960e37ffdabd98d07c4e0b3ff089cd66f66d328734a4889eb99bb45c61",
+      "research_author_row_check": {
+        "period_end_year": "2024",
+        "scope": "Air Discount Scheme EIR cost Administration",
+        "original_GBP_display": "362,537.39"
+      },
+      "qualification": "Original printed row/column value compared in research author QA only; use source-specific selectors, denominator and scope from the strand. Independent original review and identity/rights required."
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R123-UKA-G-EIR-COST-202324",
+      "metric": "air_discount_scheme_misuse_recoveries",
+      "value": "-0.02673957",
+      "unit": "GBP million",
+      "period": "2023-04-01/2024-03-31",
+      "source_id": "R123-UKA-S-ads2325",
+      "sha256": "9bf1a8960e37ffdabd98d07c4e0b3ff089cd66f66d328734a4889eb99bb45c61",
+      "research_author_row_check": {
+        "period_end_year": "2024",
+        "scope": "Air Discount Scheme EIR cost Sums reclaimed from misuse of scheme",
+        "original_GBP_display": "-26,739.57"
+      },
+      "qualification": "Original printed row/column value compared in research author QA only; use source-specific selectors, denominator and scope from the strand. Independent original review and identity/rights required."
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R123-UKA-G-EIR-COST-202324",
+      "metric": "air_discount_scheme_reported_net_cost",
+      "value": "12.6294412",
+      "unit": "GBP million",
+      "period": "2023-04-01/2024-03-31",
+      "source_id": "R123-UKA-S-ads2325",
+      "sha256": "9bf1a8960e37ffdabd98d07c4e0b3ff089cd66f66d328734a4889eb99bb45c61",
+      "research_author_row_check": {
+        "period_end_year": "2024",
+        "scope": "Air Discount Scheme EIR cost Total",
+        "original_GBP_display": "12,629,441.20"
+      },
+      "qualification": "Original printed row/column value compared in research author QA only; use source-specific selectors, denominator and scope from the strand. Independent original review and identity/rights required."
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R123-UKA-G-EIR-COST-202425",
+      "metric": "air_discount_scheme_airline_reimbursements",
+      "value": "13.17804522",
+      "unit": "GBP million",
+      "period": "2024-04-01/2025-03-31",
+      "source_id": "R123-UKA-S-ads2325",
+      "sha256": "9bf1a8960e37ffdabd98d07c4e0b3ff089cd66f66d328734a4889eb99bb45c61",
+      "research_author_row_check": {
+        "period_end_year": "2025",
+        "scope": "Air Discount Scheme EIR cost Reimbursement to airlines",
+        "original_GBP_display": "13,178,045.22"
+      },
+      "qualification": "Original printed row/column value compared in research author QA only; use source-specific selectors, denominator and scope from the strand. Independent original review and identity/rights required."
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R123-UKA-G-EIR-COST-202425",
+      "metric": "air_discount_scheme_administration_cost",
+      "value": "0.32551583",
+      "unit": "GBP million",
+      "period": "2024-04-01/2025-03-31",
+      "source_id": "R123-UKA-S-ads2325",
+      "sha256": "9bf1a8960e37ffdabd98d07c4e0b3ff089cd66f66d328734a4889eb99bb45c61",
+      "research_author_row_check": {
+        "period_end_year": "2025",
+        "scope": "Air Discount Scheme EIR cost Administration",
+        "original_GBP_display": "325,515.83"
+      },
+      "qualification": "Original printed row/column value compared in research author QA only; use source-specific selectors, denominator and scope from the strand. Independent original review and identity/rights required."
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R123-UKA-G-EIR-COST-202425",
+      "metric": "air_discount_scheme_misuse_recoveries",
+      "value": "-0.02710052",
+      "unit": "GBP million",
+      "period": "2024-04-01/2025-03-31",
+      "source_id": "R123-UKA-S-ads2325",
+      "sha256": "9bf1a8960e37ffdabd98d07c4e0b3ff089cd66f66d328734a4889eb99bb45c61",
+      "research_author_row_check": {
+        "period_end_year": "2025",
+        "scope": "Air Discount Scheme EIR cost Sums reclaimed from misuse of scheme",
+        "original_GBP_display": "-27,100.52"
+      },
+      "qualification": "Original printed row/column value compared in research author QA only; use source-specific selectors, denominator and scope from the strand. Independent original review and identity/rights required."
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R123-UKA-G-EIR-COST-202425",
+      "metric": "air_discount_scheme_reported_net_cost",
+      "value": "13.47646053",
+      "unit": "GBP million",
+      "period": "2024-04-01/2025-03-31",
+      "source_id": "R123-UKA-S-ads2325",
+      "sha256": "9bf1a8960e37ffdabd98d07c4e0b3ff089cd66f66d328734a4889eb99bb45c61",
+      "research_author_row_check": {
+        "period_end_year": "2025",
+        "scope": "Air Discount Scheme EIR cost Total",
+        "original_GBP_display": "13,476,460.53"
+      },
+      "qualification": "Original printed row/column value compared in research author QA only; use source-specific selectors, denominator and scope from the strand. Independent original review and identity/rights required."
+    }
+  ],
+  "research_author_context_checks": [
+    {
+      "strand": "BA",
+      "source_id": "R123-BA-S06",
+      "selector": "CSV physical line 31, ID 1000647, operator literal BRITISH AIRWAYS PLC, CRCO 590; 2021–2025 integer headers",
+      "original_display_values": [
+        "751399",
+        "734496",
+        "741930",
+        "724455",
+        "706979"
+      ],
+      "sha256": "ded371149222b47058521981e67dcd7cd860272aa132b8398319cb79d5a3963b",
+      "qualification": "Context-only entitlement counts, header unit not printed; no assertion of eligible actual emissions, costs or compliance."
+    },
+    {
+      "strand": "BA",
+      "source_ids": [
+        "R123-BA-S02",
+        "R123-BA-S04"
+      ],
+      "selector": "Government-authored arrival/travel paragraphs on each original HTML",
+      "qualification": "Author separately inspected dated charter evidence; not contract, proof of payment, operating legal identity or customer revenue."
+    },
+    {
+      "strand": "EZJ",
+      "qualification": "Direct regulatory grouping methodology resolves literal EASYJET UK as grouped economic carrier for Table 11 only. Source-specific alternative MIDT tables remain outside typed groups; FY2022 Métropole Table 15 reported 4.9 million / 17.6 million and 22.2% are materially inconsistent; do not silently correct or reuse."
+    },
+    {
+      "strand": "UKA",
+      "qualification": "EIR FY22/23 component sum 8,263,473.01 vs original printed total 7,993,473.01 held; FY23/24 and FY24/25 displayed components sum exactly to printed totals. No statutory grant/cash cost merger."
+    }
+  ],
+  "research_author_row_check_count": 16
+}

@@ -1,0 +1,2243 @@
+{
+  "run_index": 15,
+  "date": "2026-12-28",
+  "strand": "Independent regulators and industry context",
+  "disposition": "research-only, no eligible or rendered claim",
+  "observations": [
+    {
+      "id": "D15-REG-C01",
+      "entities": [
+        "Microsoft",
+        "Amazon Web Services"
+      ],
+      "field": "economics",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_cloud1",
+          "locator": "para 2.81, chapter 2 conclusion; footnote to para 1.4 market size"
+        },
+        {
+          "source_id": "D15-REG-S-cma_cloud4",
+          "locator": "D.2–D.3; D.11 table D.3 and methodology"
+        }
+      ],
+      "reporting_period": "CY2024; CAGR 2020–24",
+      "scope": "UK customer spend on public IaaS + PaaS, all suppliers",
+      "observation": "CMA estimated UK public infrastructure-service customer spend at £10.5bn in 2024, with 29% annual average revenue growth during 2020–24.",
+      "metrics": [
+        {
+          "metric": "2024 UK IaaS+PaaS",
+          "value": 10.5,
+          "unit": "GBP bn",
+          "basis": "CMA market revenue estimate"
+        },
+        {
+          "metric": "2020–24 average growth",
+          "value": 29,
+          "unit": "%/year",
+          "basis": "CMA UK revenue series"
+        }
+      ],
+      "limitations": "Not global AWS/Azure revenue, not SaaS or colocated capacity, GVA or entity turnover. Market methodology UK+EEA primary geographic definition; UK-only view informative.",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "single dated market spend and growth annotated; no GVA plot",
+        "wording": "UK public cloud infrastructure spend, historical CMA estimate",
+        "drill_down": "Report para 2.81; scope IaaS/PaaS; D methodology",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "deduplication_note": "£10.5bn retained r2-platform-cma-final-competition, not recounted. Historical growth rate and full-report methodology are new scoped increment.",
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_cloud1",
+          "identity": "DOT15-S-28ef42211d2a11d86485",
+          "exact_locator": "para 2.81, chapter 2 conclusion; footnote to para 1.4 market size",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-REG-S-cma_cloud4",
+          "identity": "DOT15-S-17c4e7cfdc80d2d96150",
+          "exact_locator": "D.2–D.3; D.11 table D.3 and methodology",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not global AWS/Azure revenue, not SaaS or colocated capacity, GVA or entity turnover. Market methodology UK+EEA primary geographic definition; UK-only view informative.",
+      "presentation_candidate": {
+        "screen": "Landscape",
+        "graphic": "single dated market spend and growth annotated; no GVA plot",
+        "wording": "UK public cloud infrastructure spend, historical CMA estimate",
+        "drill_down": "Report para 2.81; scope IaaS/PaaS; D methodology",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-C02",
+      "entities": [
+        "Microsoft",
+        "Amazon Web Services"
+      ],
+      "field": "economics",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_cloud4",
+          "locator": "D.4–D.6, table D.1 pp2–3"
+        }
+      ],
+      "reporting_period": "CY2020 and CY2024",
+      "scope": "UK IaaS supply revenue bands",
+      "observation": "IaaS revenue bands in both 2020 and 2024: AWS 40–50%, Microsoft 30–40%, Google 5–10%, IBM/Oracle each 0–5%, other providers 10–20%; top-two combined 70–90% in 2024.",
+      "metrics": [
+        {
+          "metric": "AWS",
+          "value": [
+            40,
+            50
+          ],
+          "unit": "% band",
+          "basis": "UK IaaS 2024"
+        },
+        {
+          "metric": "Microsoft",
+          "value": [
+            30,
+            40
+          ],
+          "unit": "% band",
+          "basis": "UK IaaS 2024"
+        },
+        {
+          "metric": "combined",
+          "value": [
+            70,
+            90
+          ],
+          "unit": "% band",
+          "basis": "UK IaaS 2024"
+        }
+      ],
+      "limitations": "Redacted bands, not midpoints or additive exact shares; includes inseparable accelerated compute; provider mix not SIC share. Historical final finding, not current 2026 share.",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "interval bars with no midpoint or pie",
+        "wording": "CMA 2024 UK IaaS supplier revenue bands",
+        "drill_down": "Table D.1; compare D.2 and D.3",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_cloud4",
+          "identity": "DOT15-S-17c4e7cfdc80d2d96150",
+          "exact_locator": "D.4–D.6, table D.1 pp2–3",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Redacted bands, not midpoints or additive exact shares; includes inseparable accelerated compute; provider mix not SIC share. Historical final finding, not current 2026 share.",
+      "presentation_candidate": {
+        "screen": "Landscape",
+        "graphic": "interval bars with no midpoint or pie",
+        "wording": "CMA 2024 UK IaaS supplier revenue bands",
+        "drill_down": "Table D.1; compare D.2 and D.3",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-C03",
+      "entities": [
+        "Microsoft",
+        "Amazon Web Services"
+      ],
+      "field": "economics",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_cloud4",
+          "locator": "D.7–D.10, table D.2 p3"
+        }
+      ],
+      "reporting_period": "CY2020–24",
+      "scope": "UK PaaS supply revenue bands",
+      "observation": "Both AWS and Microsoft report CMA-estimated PaaS bands of 20–30% in 2020/24. Other small providers and independent software vendors collectively 30–40%; top-two band 40–60%. Google was 10–20% in 2023 but 5–10% in 2024.",
+      "metrics": [
+        {
+          "metric": "AWS",
+          "value": [
+            20,
+            30
+          ],
+          "unit": "% band",
+          "basis": "UK PaaS 2024"
+        },
+        {
+          "metric": "Microsoft",
+          "value": [
+            20,
+            30
+          ],
+          "unit": "% band",
+          "basis": "UK PaaS 2024"
+        },
+        {
+          "metric": "other",
+          "value": [
+            30,
+            40
+          ],
+          "unit": "% band",
+          "basis": "UK PaaS 2024"
+        }
+      ],
+      "limitations": "Same underlying customers may buy both service types; not sum of shares across categories. Exact shares confidential.",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "separate PaaS interval bars",
+        "wording": "PaaS bands differ from IaaS",
+        "drill_down": "D.2; role of ISVs",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_cloud4",
+          "identity": "DOT15-S-17c4e7cfdc80d2d96150",
+          "exact_locator": "D.7–D.10, table D.2 p3",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Same underlying customers may buy both service types; not sum of shares across categories. Exact shares confidential.",
+      "presentation_candidate": {
+        "screen": "Landscape",
+        "graphic": "separate PaaS interval bars",
+        "wording": "PaaS bands differ from IaaS",
+        "drill_down": "D.2; role of ISVs",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-C04",
+      "entities": [
+        "Microsoft",
+        "Amazon Web Services"
+      ],
+      "field": "economics",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_cloud4",
+          "locator": "D.11–D.13, table D.3 p4"
+        }
+      ],
+      "reporting_period": "CY2020–24",
+      "scope": "UK IaaS and PaaS combined revenue",
+      "observation": "Combined service shares: AWS 30–40% in 2020/24; Microsoft 20–30% in 2020 and 30–40% in 2024; combined top-two 50–70% then 60–80%. Google 5–10% in both, IBM/Oracle 0–5% each.",
+      "metrics": [
+        {
+          "metric": "top-two 2020",
+          "value": [
+            50,
+            70
+          ],
+          "unit": "% band",
+          "basis": "UK IaaS+PaaS"
+        },
+        {
+          "metric": "top-two 2024",
+          "value": [
+            60,
+            80
+          ],
+          "unit": "% band",
+          "basis": "UK IaaS+PaaS"
+        }
+      ],
+      "limitations": "Ranges not exact point; not independent of C02/03. No double count; historical provider-market partition not UK economic weight.",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "small multiple interval plots, independent denominators",
+        "wording": "Historical UK cloud supply by service category",
+        "drill_down": "CMA D.3; not UK market GVA",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_cloud4",
+          "identity": "DOT15-S-17c4e7cfdc80d2d96150",
+          "exact_locator": "D.11–D.13, table D.3 p4",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Ranges not exact point; not independent of C02/03. No double count; historical provider-market partition not UK economic weight.",
+      "presentation_candidate": {
+        "screen": "Landscape",
+        "graphic": "small multiple interval plots, independent denominators",
+        "wording": "Historical UK cloud supply by service category",
+        "drill_down": "CMA D.3; not UK market GVA",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-C05",
+      "entities": [
+        "Microsoft",
+        "Amazon Web Services"
+      ],
+      "field": "functions/customer flows",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_cloud6",
+          "locator": "H.2–H.5, H.6–H.23, Tables H.1/H.2 pp4–5"
+        }
+      ],
+      "reporting_period": "2020→21, 2021→22, 2022→23",
+      "scope": "Three providers matched UK customer spend records above USD1,000 annual threshold",
+      "observation": "CMA full-switch match counts were 41/36,310, 38/42,325 and 41/47,031 for 2020, 2021, 2022 base years; 0.11%, 0.09%, 0.09% of customers. Associated switched revenue shares 0.008%, 0.009%, 0.13%. Definition uses ≥85% spend reduction and reallocation of ≥60% of reduction to another included supplier.",
+      "metrics": [
+        {
+          "metric": "full switch customers",
+          "value": [
+            41,
+            38,
+            41
+          ],
+          "unit": "count",
+          "basis": "matched three providers"
+        },
+        {
+          "metric": "customer percentages",
+          "value": [
+            0.11,
+            0.09,
+            0.09
+          ],
+          "unit": "%",
+          "basis": "eligible matched denominators"
+        },
+        {
+          "metric": "revenue percentages",
+          "value": [
+            0.008,
+            0.009,
+            0.13
+          ],
+          "unit": "%",
+          "basis": "base-year cohort"
+        }
+      ],
+      "limitations": "No partial workload migration capture, excludes other providers, does not identify which entity won; not a churn rate for individual companies. Method sensitive to matching and annual spend thresholds.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "two separate customer and revenue rate series with cohort denominators",
+        "wording": "Historic full-switching among three providers, not churn",
+        "drill_down": "H methodology and tables",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_cloud6",
+          "identity": "DOT15-S-719e97e99b5f1a937b00",
+          "exact_locator": "H.2–H.5, H.6–H.23, Tables H.1/H.2 pp4–5",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No partial workload migration capture, excludes other providers, does not identify which entity won; not a churn rate for individual companies. Method sensitive to matching and annual spend thresholds.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "two separate customer and revenue rate series with cohort denominators",
+        "wording": "Historic full-switching among three providers, not churn",
+        "drill_down": "H methodology and tables",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-C06",
+      "entities": [
+        "Microsoft",
+        "Amazon Web Services"
+      ],
+      "field": "functions/customer flows",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_cloud7",
+          "locator": "I.4–I.14, table I.2 p4; I.15–I.20"
+        }
+      ],
+      "reporting_period": "2020–23",
+      "scope": "CMA multi-cloud sample and adjustments",
+      "observation": "Unweighted multi-cloud prevalence rose 6.8%→7.5%; spend-weighted 37.6%→40.8%. Average observed split for two clouds ~80/20, three ~75/20/5. 2% for sub-$10k users versus about 50–60% for customers spending over $20m.",
+      "metrics": [
+        {
+          "metric": "customer share",
+          "value": [
+            6.8,
+            7.2,
+            7.4,
+            7.5
+          ],
+          "unit": "%",
+          "basis": "2020–23 sample"
+        },
+        {
+          "metric": "revenue-weighted",
+          "value": [
+            37.6,
+            38.5,
+            40,
+            40.8
+          ],
+          "unit": "%",
+          "basis": "2020–23 sample"
+        }
+      ],
+      "limitations": "Regulator cautions approximate not precise, assumes half of other-provider customers multi-cloud, does not distinguish siloed deployments from integrated. Cannot assign customer or migration intent.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "dual panels with identical years but different denominators",
+        "wording": "Multi-cloud is more prevalent among larger spenders",
+        "drill_down": "Appendix I data and caveats",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_cloud7",
+          "identity": "DOT15-S-201b4d7aeda97a9d6731",
+          "exact_locator": "I.4–I.14, table I.2 p4; I.15–I.20",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Regulator cautions approximate not precise, assumes half of other-provider customers multi-cloud, does not distinguish siloed deployments from integrated. Cannot assign customer or migration intent.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "dual panels with identical years but different denominators",
+        "wording": "Multi-cloud is more prevalent among larger spenders",
+        "drill_down": "Appendix I data and caveats",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-C07",
+      "entities": [
+        "Microsoft",
+        "Amazon Web Services"
+      ],
+      "field": "supplier/customer/contract state",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_cloud8",
+          "locator": "K.4–K.7, pp1–2, K.14–K.19 and footnote 8"
+        }
+      ],
+      "reporting_period": "2022/23; CMA July 2025",
+      "scope": "UK public sector G-Cloud hosting route",
+      "observation": "CCS estimated >£350m public-sector spend through G-Cloud Cloud Hosting for 2022/23. CMA said this may represent at least 5% of ~£7bn UK IaaS/PaaS revenue; public sector total cannot be precisely measured from available evidence. Central procurement frameworks/MoUs and department buyer decisions are distinct roles.",
+      "metrics": [
+        {
+          "metric": "G-Cloud hosting 2022/23",
+          "value": 350,
+          "unit": "GBP m lower bound",
+          "basis": "CCS route estimate"
+        },
+        {
+          "metric": "approximate UK market denominator",
+          "value": 7,
+          "unit": "GBP bn",
+          "basis": "historical CMA comparison"
+        }
+      ],
+      "limitations": "Not entire public sector spend, not current framework, no specific awards or guaranteed future procurement. Do not compare directly to 2026 £1bn programme figure.",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "route/context labels, no supplier spending allocation",
+        "wording": "Public sector route significant, share uncertain",
+        "drill_down": "K.6 and procurement roles",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_cloud8",
+          "identity": "DOT15-S-0169a0ca773fd9a3ef66",
+          "exact_locator": "K.4–K.7, pp1–2, K.14–K.19 and footnote 8",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not entire public sector spend, not current framework, no specific awards or guaranteed future procurement. Do not compare directly to 2026 £1bn programme figure.",
+      "presentation_candidate": {
+        "screen": "Landscape",
+        "graphic": "route/context labels, no supplier spending allocation",
+        "wording": "Public sector route significant, share uncertain",
+        "drill_down": "K.6 and procurement roles",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-C08",
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "field": "economics",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_cloud5",
+          "locator": "E.155–E.164 Table E.1 WACC; E.173–E.178 Table E.4; E.185–E.190 Table E.5 sensitivity"
+        }
+      ],
+      "reporting_period": "FY2017–24 historical; July 2025 finding",
+      "scope": "Amazon AWS global segment historical CMA adjusted and reported measures",
+      "observation": "CMA noted reported AWS EBIT margins 25–30% FY2017–23 and 37% FY2024. It estimated benchmark nominal pre-tax WACC range 10–14% for the cloud profitability analysis and considered returns above benchmark across recent years with sensitivities.",
+      "metrics": [
+        {
+          "metric": "AWS 2024 reported EBIT margin",
+          "value": 37,
+          "unit": "%",
+          "basis": "CMA historic analysis"
+        },
+        {
+          "metric": "cloud WACC range",
+          "value": [
+            10,
+            14
+          ],
+          "unit": "%",
+          "basis": "CMA comparative benchmark"
+        }
+      ],
+      "limitations": "Do not treat WACC as AWS UK audited capital cost; useful-life and accounting sensitivity, separate from current SEC margin. Historical margin anchor may match annual data; only regulatory model/sensitivity adds field.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "qualitative scope/basis note; no exact ROCE graph from redacted info",
+        "wording": "Historical regulator profitability assessment",
+        "drill_down": "Appendix E methods vs issuer statements",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "deduplication_note": "Issuer margins in AWS strand retained as same underlying global metric; regulatory benchmark and test new only.",
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_cloud5",
+          "identity": "DOT15-S-04a56d6510d152278ce3",
+          "exact_locator": "E.155–E.164 Table E.1 WACC; E.173–E.178 Table E.4; E.185–E.190 Table E.5 sensitivity",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not treat WACC as AWS UK audited capital cost; useful-life and accounting sensitivity, separate from current SEC margin. Historical margin anchor may match annual data; only regulatory model/sensitivity adds field.",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "qualitative scope/basis note; no exact ROCE graph from redacted info",
+        "wording": "Historical regulator profitability assessment",
+        "drill_down": "Appendix E methods vs issuer statements",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-C09",
+      "entities": [
+        "Microsoft",
+        "Amazon Web Services"
+      ],
+      "field": "strategy/forces",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_cloud",
+          "locator": "Case status and next steps"
+        },
+        {
+          "source_id": "D15-REG-S-cloudactions",
+          "locator": "Context paras 1–6 pp6–7; conclusion 23–27 pp12–13"
+        },
+        {
+          "source_id": "D15-REG-S-cma_ms",
+          "locator": "case state 2 Dec and statutory deadline"
+        }
+      ],
+      "reporting_period": "July 2025 to October 2026",
+      "scope": "UK CMA process and achieved vs prospective actions",
+      "observation": "Final market investigation closed July 2025. CMA pursued voluntary participative measures for Amazon and Microsoft cloud, retains option for a formal cloud SMS investigation; distinct open Microsoft business-software SMS inquiry. Further CMA assessment planned spring 2027.",
+      "metrics": [],
+      "limitations": "No cloud SMS designation, no final conduct requirement, no wrongdoing finding. Current status separate from 2025 final competition finding.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "dated state timeline: final market finding → voluntary work → pending review",
+        "wording": "CMA engagement ongoing, cloud designation not implied",
+        "drill_down": "Three regulator case sources and dates",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "deduplication_note": "Prior TC5-AWS05 headline retained; new status distinctions and next review, not repeated general action summary.",
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_cloud",
+          "identity": "DOT15-S-ade08fa8d5c1dd8f5360",
+          "exact_locator": "Case status and next steps",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-REG-S-cloudactions",
+          "identity": "DOT15-S-23f84ee3a95be0d184c1",
+          "exact_locator": "Context paras 1–6 pp6–7; conclusion 23–27 pp12–13",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-REG-S-cma_ms",
+          "identity": "DOT15-S-9fe3f32c899252266b6e",
+          "exact_locator": "case state 2 Dec and statutory deadline",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No cloud SMS designation, no final conduct requirement, no wrongdoing finding. Current status separate from 2025 final competition finding.",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "dated state timeline: final market finding → voluntary work → pending review",
+        "wording": "CMA engagement ongoing, cloud designation not implied",
+        "drill_down": "Three regulator case sources and dates",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-C10",
+      "entities": [
+        "Microsoft"
+      ],
+      "field": "supplier/customer/contract state",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_partial_with_explicit_held_subset",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cloudactions",
+          "locator": "Annex 1 pp14–15, contractual rights, premium network, extensions, footnotes 19–23"
+        }
+      ],
+      "reporting_period": "March–October 2026",
+      "scope": "UK Azure service switching terms, UK customer addendum",
+      "observation": "Annex records UK contractual switching and at-cost multi-cloud provisions as implemented. Free egress scope expanded to exiting a single Azure service and Microsoft premium network from UK data centres; extended switching window 60 to 180 days. UK Addendum included for new UK Enterprise Agreement and new/existing MCA customers; existing EA upon request.",
+      "metrics": [
+        {
+          "metric": "Microsoft annex former window",
+          "value": 60,
+          "unit": "days",
+          "basis": "Annex 1 historical"
+        },
+        {
+          "metric": "extended window",
+          "value": 180,
+          "unit": "days",
+          "basis": "UK applicable service"
+        }
+      ],
+      "limitations": "This is CMA description, not signed individual customer contract or current universal pricing. Summary para 8 refers 90→180 for both, conflicts with Microsoft annex; hold generic historical window.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "dated contractual terms table only; historical common window suppressed",
+        "wording": "Switching conditions differ by provider / agreement",
+        "drill_down": "Annex 1 exact footnotes; unresolved summary",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "hold_boundary": "Generic 90-day former Azure window conflicts with Annex 1 60; no resolved cross-provider comparison. Exact issuer terms need review.",
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cloudactions",
+          "identity": "DOT15-S-23f84ee3a95be0d184c1",
+          "exact_locator": "Annex 1 pp14–15, contractual rights, premium network, extensions, footnotes 19–23",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "This is CMA description, not signed individual customer contract or current universal pricing. Summary para 8 refers 90→180 for both, conflicts with Microsoft annex; hold generic historical window.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "dated contractual terms table only; historical common window suppressed",
+        "wording": "Switching conditions differ by provider / agreement",
+        "drill_down": "Annex 1 exact footnotes; unresolved summary",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D15-REG-C11",
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "field": "supplier/customer/contract state",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cloudactions",
+          "locator": "Annex 2 p18, footnotes 30–33"
+        },
+        {
+          "source_id": "D15-REG-S-cloudactions",
+          "locator": "para 8(b) pp7–8"
+        }
+      ],
+      "reporting_period": "March–October 2026",
+      "scope": "AWS UK portability addendum and defined switching process",
+      "observation": "CMA records AWS UK Switching and Portability Addendum applied automatically, at-cost multi-cloud transfers, free switching window 90→180 days, credits during multi-cloud switching period clarified October 2025.",
+      "metrics": [
+        {
+          "metric": "former AWS window",
+          "value": 90,
+          "unit": "days",
+          "basis": "Annex 2"
+        },
+        {
+          "metric": "extended AWS window",
+          "value": 180,
+          "unit": "days",
+          "basis": "Annex 2"
+        }
+      ],
+      "limitations": "Do not assert every transfer free, active individual contract or uptake/benefit. Current issuer terms need exact check.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "contract state / criteria row",
+        "wording": "AWS published switching rights; differentiated at-cost and free scope",
+        "drill_down": "Annex 2 pp18, independent terms review",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cloudactions",
+          "identity": "DOT15-S-23f84ee3a95be0d184c1",
+          "exact_locator": "Annex 2 p18, footnotes 30–33",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-REG-S-cloudactions",
+          "identity": "DOT15-S-23f84ee3a95be0d184c1",
+          "exact_locator": "para 8(b) pp7–8",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not assert every transfer free, active individual contract or uptake/benefit. Current issuer terms need exact check.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "contract state / criteria row",
+        "wording": "AWS published switching rights; differentiated at-cost and free scope",
+        "drill_down": "Annex 2 pp18, independent terms review",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-C12",
+      "entities": [
+        "Microsoft",
+        "Amazon Web Services"
+      ],
+      "field": "technology/dependencies",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cloudactions",
+          "locator": "para 8(a) p7; Annex 1 p15; Annex 2 pp18–19"
+        }
+      ],
+      "reporting_period": "October 2026 dated status",
+      "scope": "Cross-provider network interconnections as reported by regulator",
+      "observation": "AWS–Google interconnect GA April 2026 with UK availability, free tier May. AWS–Azure public preview August, UK expected later at report date. AWS–Oracle GA July only US region, UK customers can choose US; no UK rollout proven. Azure–Google preview prospective. Separate product partnerships not named end-customer deployment.",
+      "metrics": [],
+      "limitations": "No claim of current December completion without source, no specific network paths or local systems. Prior generic TC5-AWS05 retained; new availability states and date only.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "typed counterpart links with launched/preview/planned labels; no infrastructure topology",
+        "wording": "Interoperability partnership states differ by geography",
+        "drill_down": "Annex dates; provider current product proof",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "deduplication_note": "Shared AWS–Azure edge recorded once here; issuer-only updated date if independently newer.",
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cloudactions",
+          "identity": "DOT15-S-23f84ee3a95be0d184c1",
+          "exact_locator": "para 8(a) p7; Annex 1 p15; Annex 2 pp18–19",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No claim of current December completion without source, no specific network paths or local systems. Prior generic TC5-AWS05 retained; new availability states and date only.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "typed counterpart links with launched/preview/planned labels; no infrastructure topology",
+        "wording": "Interoperability partnership states differ by geography",
+        "drill_down": "Annex dates; provider current product proof",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-C13",
+      "entities": [
+        "Microsoft",
+        "Amazon Web Services"
+      ],
+      "field": "technology/dependencies",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cloudactions",
+          "locator": "para 8(c)–(d) p8; Annex 1 p16; Annex 2 pp20–21"
+        }
+      ],
+      "reporting_period": "June–October 2026",
+      "scope": "Cross-cloud tool service boundaries and support process",
+      "observation": "CMA records Microsoft formal interoperability request process June 2026; AWS Builder Center July 2025. Azure Arc Kubernetes GA March and AWS/GCP connector preview October; AWS Security Hub extended to Azure July, Amazon CloudWatch Omni September with Azure integration. These chiefly monitor and manage existing resources; native cross-cloud resource provisioning remained limited.",
+      "metrics": [],
+      "limitations": "Product availability or preview, not adoption or performance. No internal security implementation details. Different lifecycle states not combined.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "capability map with GA/preview labels",
+        "wording": "Cross-cloud monitoring is not full service portability",
+        "drill_down": "Annex 1 and 2 plus pending service support",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cloudactions",
+          "identity": "DOT15-S-23f84ee3a95be0d184c1",
+          "exact_locator": "para 8(c)–(d) p8; Annex 1 p16; Annex 2 pp20–21",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Product availability or preview, not adoption or performance. No internal security implementation details. Different lifecycle states not combined.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "capability map with GA/preview labels",
+        "wording": "Cross-cloud monitoring is not full service portability",
+        "drill_down": "Annex 1 and 2 plus pending service support",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-C14",
+      "entities": [
+        "Microsoft",
+        "Amazon Web Services"
+      ],
+      "field": "strategy/forces",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cloudactions",
+          "locator": "paras 12–19 pp10–11; 23–25 p12"
+        }
+      ],
+      "reporting_period": "16 Oct report date; spring 2027 projected review",
+      "scope": "CMA-reported limitations, voluntary future focus",
+      "observation": "CMA identifies cross-provider authorization models and Kubernetes workload portability as two next areas; no settled remedies or implementation timelines as of October report. AI migration tools may reduce engineering effort but provider-specific dependencies and validation remain.",
+      "metrics": [],
+      "limitations": "No assertion of adoption, guaranteed reduction, current vulnerability or future procurement. Treat as regulator-observed constraints and proposed mechanism; PESTLE/SWOT only separate analytical inference.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "dated constraint→proposed mechanism→pending measurable evidence",
+        "wording": "Portability work is not a completed remedy",
+        "drill_down": "CMA paras 12–19 and 23–25",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cloudactions",
+          "identity": "DOT15-S-23f84ee3a95be0d184c1",
+          "exact_locator": "paras 12–19 pp10–11; 23–25 p12",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No assertion of adoption, guaranteed reduction, current vulnerability or future procurement. Treat as regulator-observed constraints and proposed mechanism; PESTLE/SWOT only separate analytical inference.",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "dated constraint→proposed mechanism→pending measurable evidence",
+        "wording": "Portability work is not a completed remedy",
+        "drill_down": "CMA paras 12–19 and 23–25",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-M01",
+      "entities": [
+        "Microsoft"
+      ],
+      "field": "identity/legal perimeter",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_ms0",
+          "locator": "paras 3.6–3.7 pp22–23; para 3.12(c) p25, fn 67–68"
+        },
+        {
+          "source_id": "D15-REG-S-msalt",
+          "locator": "same SHA256 and title, p25 alternate original"
+        }
+      ],
+      "reporting_period": "FY25–FY26; proposal Oct 2026",
+      "scope": "CMA undertaking vs UK legal company vs customer-location sales",
+      "observation": "CMA provisional undertaking includes Microsoft Corporation, Microsoft Limited, Microsoft Ireland Research UC, Microsoft Ireland Operations Limited. UK company marketing/distribution FY25 turnover £10.9bn (CMA cites statutory accounts); Microsoft confirmed sales to UK-located customers exceed £1bn FY25/FY26. Corporate total $331.8bn FY26; Other Countries $161bn includes UK.",
+      "metrics": [
+        {
+          "metric": "Microsoft Limited turnover",
+          "value": 10.9,
+          "unit": "GBP bn",
+          "basis": "FY25 legal company as cited by CMA"
+        },
+        {
+          "metric": "UK-located customers",
+          "value": 1,
+          "unit": "GBP bn lower bound",
+          "basis": "FY25/FY26 CMA confirmation"
+        },
+        {
+          "metric": "corporate Other Countries",
+          "value": 161,
+          "unit": "USD bn",
+          "basis": "FY26 global reporting region"
+        }
+      ],
+      "limitations": "CMA secondary citation to company accounts, not inspection of signed UK accounting original; company legal revenue ≠ UK-location sales ≠ five-activity sample. Global figure retained in issuer strand, not new here. Same PDF at two exact locators identical digest: one document.",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "three reporting-perimeter boxes, no additive bars",
+        "wording": "Legal entity, customer place and undertaking differ",
+        "drill_down": "p25 and exact legal original pending",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "deduplication_note": "Company global figure is contextual anchor; new UK perimeter and turnover report only. Hold legal original in MS strand separately.",
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_ms0",
+          "identity": "DOT15-S-b96b7fdaef26af1cb21a",
+          "exact_locator": "paras 3.6–3.7 pp22–23; para 3.12(c) p25, fn 67–68",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-REG-S-msalt",
+          "identity": "DOT15-S-b38d2affcc8a71a97592",
+          "exact_locator": "same SHA256 and title, p25 alternate original",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "CMA secondary citation to company accounts, not inspection of signed UK accounting original; company legal revenue ≠ UK-location sales ≠ five-activity sample. Global figure retained in issuer strand, not new here. Same PDF at two exact locators identical digest: one document.",
+      "presentation_candidate": {
+        "screen": "Landscape",
+        "graphic": "three reporting-perimeter boxes, no additive bars",
+        "wording": "Legal entity, customer place and undertaking differ",
+        "drill_down": "p25 and exact legal original pending",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-M02",
+      "entities": [
+        "Microsoft"
+      ],
+      "field": "strategy/forces",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_ms",
+          "locator": "case status and consultation responses"
+        },
+        {
+          "source_id": "D15-REG-S-consult",
+          "locator": "outcome and statutory deadline"
+        },
+        {
+          "source_id": "D15-REG-S-cma_ms0",
+          "locator": "paras 1.1, 1.20–1.26, 2.1–2.2; Chapter 4 pp26 onward"
+        }
+      ],
+      "reporting_period": "14 May / 16 Oct / 2 Dec 2026; deadline 13 Feb 2027",
+      "scope": "UK SMS investigation into business software only",
+      "observation": "Investigation began May; proposed finding October considers five digital activities (PC OS, productivity software suites, security software, server OS and relational database systems) together. Dec response publication; final decision pending by 13 Feb 2027. Scope based on digital activity, not SIC category or all Azure cloud activities.",
+      "metrics": [],
+      "limitations": "Proposed designation, not final; no assumed breach or mandated action. Do not turn draft regulator findings into accepted force/score.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "case state timeline plus five role categories",
+        "wording": "CMA provisional business-software inquiry, decision pending",
+        "drill_down": "Case record and proposed decision chapter 4",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_ms",
+          "identity": "DOT15-S-9fe3f32c899252266b6e",
+          "exact_locator": "case status and consultation responses",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-REG-S-consult",
+          "identity": "DOT15-S-e2715ddba4f809087e54",
+          "exact_locator": "outcome and statutory deadline",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-REG-S-cma_ms0",
+          "identity": "DOT15-S-b96b7fdaef26af1cb21a",
+          "exact_locator": "paras 1.1, 1.20–1.26, 2.1–2.2; Chapter 4 pp26 onward",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Proposed designation, not final; no assumed breach or mandated action. Do not turn draft regulator findings into accepted force/score.",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "case state timeline plus five role categories",
+        "wording": "CMA provisional business-software inquiry, decision pending",
+        "drill_down": "Case record and proposed decision chapter 4",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-M03",
+      "entities": [
+        "Microsoft"
+      ],
+      "field": "functions/customer flows",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_ms2",
+          "locator": "B.2–B.12 and table B.1 pp1–4"
+        }
+      ],
+      "reporting_period": "CY2025",
+      "scope": "CMA dataset of UK organisation customer purchases across five digital activities",
+      "observation": "CMA processed data indicates 1–2m unique customers and $9–10bn revenue. Customer counts overlap across activities; PSS 90–100% of customers / 40–50% revenue, security 10–20% customers /20–30% revenue, PC OS 5–10%/5–10%, server OS 0–5%/5–10%, RDBMS 0–5%/10–20%. Includes resellers, excludes PC OS OEM sales.",
+      "metrics": [
+        {
+          "metric": "unique customers",
+          "value": [
+            1,
+            2
+          ],
+          "unit": "million",
+          "basis": "UK organisation five activity dataset"
+        },
+        {
+          "metric": "revenue",
+          "value": [
+            9,
+            10
+          ],
+          "unit": "USD bn range",
+          "basis": "CY2025 same dataset"
+        },
+        {
+          "metric": "PSS revenue share",
+          "value": [
+            40,
+            50
+          ],
+          "unit": "% band",
+          "basis": "same population"
+        }
+      ],
+      "limitations": "Ranges redacted and round; no midpoint, no summing overlapping customers, not Microsoft Limited turnover. Product reallocation and negative revenue treatment changed dataset.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "interval share bars and customer overlap caveat; no exact pie",
+        "wording": "CMA historic business software customer and revenue mix",
+        "drill_down": "Table B.1, scope and cleaning B.3–B.11",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_ms2",
+          "identity": "DOT15-S-354fce5f1c5474fa43fb",
+          "exact_locator": "B.2–B.12 and table B.1 pp1–4",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Ranges redacted and round; no midpoint, no summing overlapping customers, not Microsoft Limited turnover. Product reallocation and negative revenue treatment changed dataset.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "interval share bars and customer overlap caveat; no exact pie",
+        "wording": "CMA historic business software customer and revenue mix",
+        "drill_down": "Table B.1, scope and cleaning B.3–B.11",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-M04",
+      "entities": [
+        "Microsoft"
+      ],
+      "field": "functions/customer flows",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_ms2",
+          "locator": "B.14 Figure B.1 p5; B.18–B.20 Table B.3 pp6–7"
+        }
+      ],
+      "reporting_period": "CY2025",
+      "scope": "CMA dataset customer concentration and cross-activity purchase",
+      "observation": "Top customer percentile (10–20k) accounted for $8–9bn, 80–90% total revenue. 80–90% customers purchased just one activity, with 0–5% revenue; 0–5% customers bought all five, accounting for 80–90% revenue.",
+      "metrics": [
+        {
+          "metric": "top percentile revenue share",
+          "value": [
+            80,
+            90
+          ],
+          "unit": "% band",
+          "basis": "CMA selected dataset"
+        },
+        {
+          "metric": "all-five customer share",
+          "value": [
+            0,
+            5
+          ],
+          "unit": "% band",
+          "basis": "CMA selected dataset"
+        },
+        {
+          "metric": "all-five revenue share",
+          "value": [
+            80,
+            90
+          ],
+          "unit": "% band",
+          "basis": "CMA selected dataset"
+        }
+      ],
+      "limitations": "Not named individual customer, spend commitments, future buyer intentions or contractual bundling proof; descriptive purchasing pattern.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "parallel interval bars of customer vs revenue shares",
+        "wording": "CMA dataset concentration and breadth are different measures",
+        "drill_down": "B.1 and B.3; do not derive exact shares",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_ms2",
+          "identity": "DOT15-S-354fce5f1c5474fa43fb",
+          "exact_locator": "B.14 Figure B.1 p5; B.18–B.20 Table B.3 pp6–7",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not named individual customer, spend commitments, future buyer intentions or contractual bundling proof; descriptive purchasing pattern.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "parallel interval bars of customer vs revenue shares",
+        "wording": "CMA dataset concentration and breadth are different measures",
+        "drill_down": "B.1 and B.3; do not derive exact shares",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-M05",
+      "entities": [
+        "Microsoft"
+      ],
+      "field": "economics",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_ms3",
+          "locator": "C.6–C.12 Table C.1 pp2–3; C.18–C.20 Table C.4 p6"
+        }
+      ],
+      "reporting_period": "CY2020–25",
+      "scope": "CMA PC OS to UK organisation buyers, provider revenue and usage",
+      "observation": "Microsoft PC OS share range 90–100% for UK organisational customer revenue in 2020–25; active usage estimates also 90–100% for 2021–25.",
+      "metrics": [
+        {
+          "metric": "PC OS revenue share",
+          "value": [
+            90,
+            100
+          ],
+          "unit": "% range",
+          "basis": "organisation customers/provider dataset"
+        },
+        {
+          "metric": "PC OS active use share",
+          "value": [
+            90,
+            100
+          ],
+          "unit": "% range",
+          "basis": "CMA usage sample"
+        }
+      ],
+      "limitations": "Apple revenue unavailable, Microsoft UK OEM revenue unavailable; scope undercoverage. Provisional assessment not total OS market; no exact market share.",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "two separate range charts only when approved",
+        "wording": "CMA provider-specific PC OS measurement bands",
+        "drill_down": "Appendix C.1 and C.4 scope",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_ms3",
+          "identity": "DOT15-S-dd8d30e031db94b0f21c",
+          "exact_locator": "C.6–C.12 Table C.1 pp2–3; C.18–C.20 Table C.4 p6",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Apple revenue unavailable, Microsoft UK OEM revenue unavailable; scope undercoverage. Provisional assessment not total OS market; no exact market share.",
+      "presentation_candidate": {
+        "screen": "Landscape",
+        "graphic": "two separate range charts only when approved",
+        "wording": "CMA provider-specific PC OS measurement bands",
+        "drill_down": "Appendix C.1 and C.4 scope",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-M06",
+      "entities": [
+        "Microsoft"
+      ],
+      "field": "economics",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_ms3",
+          "locator": "C.29, tables C.6–C.9 pp9–11"
+        }
+      ],
+      "reporting_period": "CY2020 vs CY2025",
+      "scope": "UK organisational PSS scope variants",
+      "observation": "Microsoft share of narrower PSS category (a) 90–100% in 2020 to 80–90% in 2025, Google 5–10% to 10–20%; category (c) broader coverage 80–90%→70–80%. Separate expanded category including AI assistants; non-submitted revenue caveats. No exact percentages.",
+      "metrics": [
+        {
+          "metric": "narrow MS 2020",
+          "value": [
+            90,
+            100
+          ],
+          "unit": "% range",
+          "basis": "C.6"
+        },
+        {
+          "metric": "narrow MS 2025",
+          "value": [
+            80,
+            90
+          ],
+          "unit": "% range",
+          "basis": "C.6"
+        },
+        {
+          "metric": "broader MS 2025",
+          "value": [
+            70,
+            80
+          ],
+          "unit": "% range",
+          "basis": "C.8"
+        }
+      ],
+      "limitations": "Selected provider data, overlapping scope variants not partitions. Interested party disputes AI and scope. No additive percentages or inference of current user share.",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "category range panels with defined perimeter",
+        "wording": "Breadth of category changes market share denominator",
+        "drill_down": "Appendix C tables; response M12",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_ms3",
+          "identity": "DOT15-S-dd8d30e031db94b0f21c",
+          "exact_locator": "C.29, tables C.6–C.9 pp9–11",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Selected provider data, overlapping scope variants not partitions. Interested party disputes AI and scope. No additive percentages or inference of current user share.",
+      "presentation_candidate": {
+        "screen": "Landscape",
+        "graphic": "category range panels with defined perimeter",
+        "wording": "Breadth of category changes market share denominator",
+        "drill_down": "Appendix C tables; response M12",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-M07",
+      "entities": [
+        "Microsoft"
+      ],
+      "field": "economics",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_ms3",
+          "locator": "C.51–C.53 Table C.18; C.59 Table C.22; Table C.30"
+        }
+      ],
+      "reporting_period": "CY2020–25",
+      "scope": "UK server OS and RDBMS revenue by provider; Azure usage different",
+      "observation": "Windows Server UK all-deployment revenue band 80–90% 2020 to 70–80% 2025. On Azure VMs Windows Server normalized usage share 50–60% to 30–40%, different metric. SQL Server UK RDBMS revenue band 40–50% throughout 2020–25.",
+      "metrics": [
+        {
+          "metric": "Windows Server revenue 2025",
+          "value": [
+            70,
+            80
+          ],
+          "unit": "% band",
+          "basis": "UK all deployments"
+        },
+        {
+          "metric": "Windows Server Azure use 2025",
+          "value": [
+            30,
+            40
+          ],
+          "unit": "% band",
+          "basis": "Azure normalized usage"
+        },
+        {
+          "metric": "SQL Server revenue band",
+          "value": [
+            40,
+            50
+          ],
+          "unit": "% band",
+          "basis": "UK all deployment RDBMS"
+        }
+      ],
+      "limitations": "CMA provisional ranges, not mix of AWS server use or direct license revenue. AWS EC2 table redacted, no inferred percentages.",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "separate revenue and usage range panels",
+        "wording": "Revenue share and VM usage have different denominators",
+        "drill_down": "C.18 C.22 C.26 C.30",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_ms3",
+          "identity": "DOT15-S-dd8d30e031db94b0f21c",
+          "exact_locator": "C.51–C.53 Table C.18; C.59 Table C.22; Table C.30",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "CMA provisional ranges, not mix of AWS server use or direct license revenue. AWS EC2 table redacted, no inferred percentages.",
+      "presentation_candidate": {
+        "screen": "Landscape",
+        "graphic": "separate revenue and usage range panels",
+        "wording": "Revenue share and VM usage have different denominators",
+        "drill_down": "C.18 C.22 C.26 C.30",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-M08",
+      "entities": [
+        "Microsoft"
+      ],
+      "field": "economics",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_ms4",
+          "locator": "D.4–D.8 pp1–2; D.136–D.138 pp30–31, fn72; D.145–146 p32"
+        }
+      ],
+      "reporting_period": "FY2024/25",
+      "scope": "CMA modelled Microsoft UK business-software ecosystem profitability",
+      "observation": "Provisional CMA model estimates UK business software ecosystem ROCE over 70% vs benchmark WACC 10–15%, economic profit above benchmark £4–5bn FY25. Three reporting proxies (M365 Commercial, Server products/cloud services, Device Licensing) include activity outside proposed digital scope, and global cost/asset assumptions inform estimate. FX 1.2942 USD/GBP.",
+      "metrics": [
+        {
+          "metric": "ROCE lower bound",
+          "value": 70,
+          "unit": "%",
+          "basis": "modelled proxy, over"
+        },
+        {
+          "metric": "WACC",
+          "value": [
+            10,
+            15
+          ],
+          "unit": "%",
+          "basis": "benchmark"
+        },
+        {
+          "metric": "economic profit excess",
+          "value": [
+            4,
+            5
+          ],
+          "unit": "GBP bn range",
+          "basis": "UK modelled FY25 proxy"
+        }
+      ],
+      "limitations": "Regulatory provisional model, not audited legal profit, not profit margin or economic value added; assumptions and redactions. Not net or GVA contribution.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "no chart until model/scope review; clear conditional model tag",
+        "wording": "CMA provisional profitability model uses global costs and UK proxy",
+        "drill_down": "Appendix D methodology; no new score",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_ms4",
+          "identity": "DOT15-S-c1073428c8899c1ee9ed",
+          "exact_locator": "D.4–D.8 pp1–2; D.136–D.138 pp30–31, fn72; D.145–146 p32",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Regulatory provisional model, not audited legal profit, not profit margin or economic value added; assumptions and redactions. Not net or GVA contribution.",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "no chart until model/scope review; clear conditional model tag",
+        "wording": "CMA provisional profitability model uses global costs and UK proxy",
+        "drill_down": "Appendix D methodology; no new score",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-M09",
+      "entities": [
+        "Microsoft"
+      ],
+      "field": "economics",
+      "classification": "factual observation of published evidence",
+      "novelty": "context_only",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_ms4",
+          "locator": "Table D.1, pp10–11, D.46–D.47"
+        }
+      ],
+      "reporting_period": "FY24–FY26 old segment reporting architecture",
+      "scope": "Global Microsoft 10-K source figures as analysed by CMA",
+      "observation": "CMA table retains three-segment FY24/25/26 presentation: PBP revenue $107/121/140bn; Intelligent Cloud $87/106/138bn; More Personal Computing $51/55/54bn (rounded). This differs from September 2026 two-segment recast noted in Wave05.",
+      "metrics": [
+        {
+          "metric": "PBP",
+          "value": [
+            107,
+            121,
+            140
+          ],
+          "unit": "USD bn",
+          "basis": "rounded pre-recast global"
+        },
+        {
+          "metric": "Intelligent Cloud",
+          "value": [
+            87,
+            106,
+            138
+          ],
+          "unit": "USD bn",
+          "basis": "rounded pre-recast global"
+        },
+        {
+          "metric": "MPC",
+          "value": [
+            51,
+            55,
+            54
+          ],
+          "unit": "USD bn",
+          "basis": "rounded pre-recast global"
+        }
+      ],
+      "limitations": "Same earlier fiscal results as issuer strand, not new totals; do not aggregate recast + old segments, or equate them one-to-one. Archival basis crosswalk only.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "no single combined trend across recast boundary",
+        "wording": "September recast changes segments; old basis historical",
+        "drill_down": "CMA D.1 and TP5-MS01; issuer crosswalk",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_ms4",
+          "identity": "DOT15-S-c1073428c8899c1ee9ed",
+          "exact_locator": "Table D.1, pp10–11, D.46–D.47",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Same earlier fiscal results as issuer strand, not new totals; do not aggregate recast + old segments, or equate them one-to-one. Archival basis crosswalk only.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "no single combined trend across recast boundary",
+        "wording": "September recast changes segments; old basis historical",
+        "drill_down": "CMA D.1 and TP5-MS01; issuer crosswalk",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "context_or_retained_revalidation"
+    },
+    {
+      "id": "D15-REG-M10",
+      "entities": [
+        "Microsoft"
+      ],
+      "field": "functions/customer flows",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_ms5",
+          "locator": "pp5–6 paras 5–9; pp7–10 paras 12–22; methodological sample pp20–25"
+        }
+      ],
+      "reporting_period": "research published October 2026",
+      "scope": "Jigsaw 80 qualitative interviews for CMA with UK Microsoft customers",
+      "observation": "Study interviewed 80 senior decision-makers at UK private/public organisations, excluding education, ≥10 workers and ≥£7,500 annual Microsoft software spend. Sample starting frame 11,217 customers; reports perceived benefits from integrated packages and switching/skills/change friction.",
+      "metrics": [
+        {
+          "metric": "interviews",
+          "value": 80,
+          "unit": "count",
+          "basis": "qualitative selected cohort"
+        },
+        {
+          "metric": "starting frame",
+          "value": 11217,
+          "unit": "customer records",
+          "basis": "sample recruitment frame"
+        }
+      ],
+      "limitations": "Qualitative, nonrepresentative, personal recall; do not score prevalence, infer buyer intention, or identify named customers.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "qualitative service-flow and trade-off note only",
+        "wording": "Qualitative respondents report benefits and switching friction",
+        "drill_down": "Jigsaw research methodology and scope",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_ms5",
+          "identity": "DOT15-S-f1ee13a210188509affd",
+          "exact_locator": "pp5–6 paras 5–9; pp7–10 paras 12–22; methodological sample pp20–25",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Qualitative, nonrepresentative, personal recall; do not score prevalence, infer buyer intention, or identify named customers.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "qualitative service-flow and trade-off note only",
+        "wording": "Qualitative respondents report benefits and switching friction",
+        "drill_down": "Jigsaw research methodology and scope",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-M11",
+      "entities": [
+        "Microsoft"
+      ],
+      "field": "strategy/forces",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_ms6",
+          "locator": "Summary paras 1.9–1.15; sections 4.5–4.14 cloud licensing, 4.15–4.23 AI in PSS; Table 1"
+        }
+      ],
+      "reporting_period": "October 2026",
+      "scope": "CMA indicative possible interventions contingent on designation",
+      "observation": "Roadmap proposes further evidence on software licenses for non-Azure clouds, AI tools/data interoperability, communications/collaboration products, identity and security. Table 1 compares existing licensing restrictions across deployment and license types; potential interventions only if designation and legal process met.",
+      "metrics": [],
+      "limitations": "No definitive remedy, no confirmed equal licensing terms, no legal advice. Existing five activity classifications not official SIC or customer contracts.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "candidate mechanisms and pending decision labels",
+        "wording": "Indicative roadmap, not adopted conduct requirements",
+        "drill_down": "Exact roadmap sections 4 and table 1",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_ms6",
+          "identity": "DOT15-S-1df1286fe4f490b4b180",
+          "exact_locator": "Summary paras 1.9–1.15; sections 4.5–4.14 cloud licensing, 4.15–4.23 AI in PSS; Table 1",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No definitive remedy, no confirmed equal licensing terms, no legal advice. Existing five activity classifications not official SIC or customer contracts.",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "candidate mechanisms and pending decision labels",
+        "wording": "Indicative roadmap, not adopted conduct requirements",
+        "drill_down": "Exact roadmap sections 4 and table 1",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-M12",
+      "entities": [
+        "Microsoft"
+      ],
+      "field": "strategy/forces",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-ms_response",
+          "locator": "intro paras 1–11, sections 2–4, conclusion"
+        },
+        {
+          "source_id": "D15-REG-S-google_response",
+          "locator": "paras 1.1–1.2 and subsequent representation"
+        },
+        {
+          "source_id": "D15-REG-S-consult",
+          "locator": "publication and case timeline"
+        }
+      ],
+      "reporting_period": "13 Nov response; published 2 Dec 2026",
+      "scope": "Interested-party representations opposing/supporting proposed CMA finding",
+      "observation": "Microsoft disputes the grouping/scope and claims interoperability, bundles and customer choice reflect competition, including AI, server and security products; Google supports provisional findings and designation. These are opposing interested-party positions, not independently proven market outcomes.",
+      "metrics": [],
+      "limitations": "Do not adopt either response as fact about market power. No resolution before CMA decision, no claim of wrongdoing.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "balanced dated positions; no SWOT judgement",
+        "wording": "Stakeholder submissions remain contested",
+        "drill_down": "Original responses and CMA process",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-ms_response",
+          "identity": "DOT15-S-8aae736dc2ff3431e76f",
+          "exact_locator": "intro paras 1–11, sections 2–4, conclusion",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-REG-S-google_response",
+          "identity": "DOT15-S-517824a7f4d3e446bbbc",
+          "exact_locator": "paras 1.1–1.2 and subsequent representation",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-REG-S-consult",
+          "identity": "DOT15-S-e2715ddba4f809087e54",
+          "exact_locator": "publication and case timeline",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not adopt either response as fact about market power. No resolution before CMA decision, no claim of wrongdoing.",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "balanced dated positions; no SWOT judgement",
+        "wording": "Stakeholder submissions remain contested",
+        "drill_down": "Original responses and CMA process",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-M13",
+      "entities": [
+        "Microsoft"
+      ],
+      "field": "technology/dependencies",
+      "classification": "factual observation of published evidence",
+      "novelty": "held_only",
+      "source_status": "held/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_ms3",
+          "locator": "C.59–C.66 Tables C.22–C.29, especially C.26 notes"
+        }
+      ],
+      "reporting_period": "CY2020–25",
+      "scope": "CMA provider usage dataset for Azure, AWS, Google and Oracle server OS",
+      "observation": "CMA examined normalized virtual-machine hours, an AWS standard based on number of instances, size normalization, and run hours; AWS Windows/Linux EC2 split and counts fully redacted in public C.26. Azure usage ranges separately disclosed in M07.",
+      "metrics": [],
+      "limitations": "No AWS or Oracle exact usage numbers can be reconstructed from redactions. Not actual server counts, not UK onshore infrastructure. No chart or market attribution until exact eligible data.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "no graphic; explicit missing field",
+        "wording": "AWS UK EC2 operating-system mix redacted",
+        "drill_down": "C.26 notes and exact limitations",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "hold_boundary": "Public AWS split redacted; no values inferred.",
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_ms3",
+          "identity": "DOT15-S-dd8d30e031db94b0f21c",
+          "exact_locator": "C.59–C.66 Tables C.22–C.29, especially C.26 notes",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No AWS or Oracle exact usage numbers can be reconstructed from redactions. Not actual server counts, not UK onshore infrastructure. No chart or market attribution until exact eligible data.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "no graphic; explicit missing field",
+        "wording": "AWS UK EC2 operating-system mix redacted",
+        "drill_down": "C.26 notes and exact limitations",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "D15-REG-C15",
+      "entities": [
+        "Microsoft",
+        "Amazon Web Services"
+      ],
+      "field": "strategy/forces",
+      "classification": "factual observation of published evidence",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-ncip",
+          "locator": "body paragraphs 1–5"
+        },
+        {
+          "source_id": "D15-REG-S-treasury",
+          "locator": "printed pp126–127, recommendation 6 and paras 6.1–6.6"
+        },
+        {
+          "source_id": "D15-REG-S-cloudchallenge",
+          "locator": "What commercial horizon? and procurement section"
+        }
+      ],
+      "reporting_period": "2 Dec 2026; prospective late 2027",
+      "scope": "NCIP cross-government cloud buying model",
+      "observation": "Government reports approx £1bn annual compute/storage service spend, proposes NCIP coordinated purchasing; DCMS and Government Commercial Agency roles. HM Treasury reports draft business case and SROs identified; April 2027 detailed model target revised from December 2025. First stage expected late 2027; early 2027 possible procurement subject to approvals, five-to-ten-year horizon is engagement assumption.",
+      "metrics": [
+        {
+          "metric": "approx annual public cloud spend",
+          "value": 1,
+          "unit": "GBP bn",
+          "basis": "programme announcement; not expenditure audited"
+        },
+        {
+          "metric": "planning horizon",
+          "value": [
+            5,
+            10
+          ],
+          "unit": "years",
+          "basis": "engagement assumption only"
+        }
+      ],
+      "limitations": "No award, supplier commitment, guaranteed procurement date, buyer intent or pipeline. Historic G-Cloud route estimate not directly comparable. Scope cloud market transition, not named vendor revenue.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "timeline separating model, procurement expectation and first stage",
+        "wording": "NCIP is a government purchasing programme in development",
+        "drill_down": "DCMS launch and HMT PAC recommendation tracking",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-ncip",
+          "identity": "DOT15-S-d902cd108d3d86e5fbd2",
+          "exact_locator": "body paragraphs 1–5",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-REG-S-treasury",
+          "identity": "DOT15-S-2b4ed64bad8ba75d8d36",
+          "exact_locator": "printed pp126–127, recommendation 6 and paras 6.1–6.6",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-REG-S-cloudchallenge",
+          "identity": "DOT15-S-6e4dd5829ef25347eb66",
+          "exact_locator": "What commercial horizon? and procurement section",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No award, supplier commitment, guaranteed procurement date, buyer intent or pipeline. Historic G-Cloud route estimate not directly comparable. Scope cloud market transition, not named vendor revenue.",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "timeline separating model, procurement expectation and first stage",
+        "wording": "NCIP is a government purchasing programme in development",
+        "drill_down": "DCMS launch and HMT PAC recommendation tracking",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-C16",
+      "entities": [
+        "Microsoft",
+        "Amazon Web Services"
+      ],
+      "field": "strategy/forces",
+      "classification": "observed recommendation by regulator",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-cma_procure",
+          "locator": "Potential objectives in the context of cloud; market-shaping principles"
+        },
+        {
+          "source_id": "D15-REG-S-cloudactions",
+          "locator": "paras 20–22 pp11–12"
+        }
+      ],
+      "reporting_period": "September–October 2026",
+      "scope": "CMA advisory role and future competition objectives",
+      "observation": "CMA advice identifies strategic autonomy, security, operational resilience and UK growth among public-procurement objectives; advocates considering longer-term supplier diversity and competition, in addition to short-term value. NCIP role government procurement governance, not vendor selection.",
+      "metrics": [],
+      "limitations": "Recommendation from regulator, not established buyer preference for either cloud or legal guarantee. Distinguish national policy from actual contract state.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "no numerical graphic, labelled advisory objectives",
+        "wording": "Procurement objectives are not awarded contracts",
+        "drill_down": "CMA advisory report and current NCIP disclosures",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-cma_procure",
+          "identity": "DOT15-S-9fa26cdb2320ccbb82ca",
+          "exact_locator": "Potential objectives in the context of cloud; market-shaping principles",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-REG-S-cloudactions",
+          "identity": "DOT15-S-23f84ee3a95be0d184c1",
+          "exact_locator": "paras 20–22 pp11–12",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Recommendation from regulator, not established buyer preference for either cloud or legal guarantee. Distinguish national policy from actual contract state.",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "no numerical graphic, labelled advisory objectives",
+        "wording": "Procurement objectives are not awarded contracts",
+        "drill_down": "CMA advisory report and current NCIP disclosures",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-REG-T01",
+      "entities": [
+        "Technology"
+      ],
+      "field": "industry context/economic partition",
+      "classification": "factual observation of published evidence",
+      "novelty": "context_only",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-compute",
+          "locator": "section 3.1.1 table 3 p17; section 3.1.2 table 4 p18"
+        },
+        {
+          "source_id": "D15-REG-S-compute_exec",
+          "locator": "executive summary"
+        }
+      ],
+      "reporting_period": "early 2026 estimate, published 26 Nov 2026",
+      "scope": "Modelled UK users of AI HPC, not onshore installed power",
+      "observation": "Demand scenarios at 22k/37k/62k assumed academic users estimate 33.3/35.7/40.0bn H100-equivalent GPU hours annually. Whole-system runtime-adjusted power 5.12–6.08GW; card-only continuous 2.66–3.16GW, whole system continuous 3.73–4.44GW.",
+      "metrics": [
+        {
+          "metric": "current annual H100eq demand",
+          "value": [
+            33.3,
+            40.0
+          ],
+          "unit": "billion GPU hours",
+          "basis": "modelled UK users; demand not supply"
+        },
+        {
+          "metric": "whole-system runtime adjusted power",
+          "value": [
+            5.12,
+            6.08
+          ],
+          "unit": "GW",
+          "basis": "modelled equivalent"
+        }
+      ],
+      "limitations": "Survey model, nonrepresentative small sample; some demand served overseas. Do not equate with grid demand, UK installed capacity, ARM/AWS customer spend or GDP/GVA.",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "separate bands labelled modelled demand and power equivalents",
+        "wording": "UK user demand is not UK-hosted supply",
+        "drill_down": "Table 3/4 definitions and scenarios",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-compute",
+          "identity": "DOT15-S-4e278bf3377921e5981c",
+          "exact_locator": "section 3.1.1 table 3 p17; section 3.1.2 table 4 p18",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-REG-S-compute_exec",
+          "identity": "DOT15-S-66a56b2db11865d5d826",
+          "exact_locator": "executive summary",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Survey model, nonrepresentative small sample; some demand served overseas. Do not equate with grid demand, UK installed capacity, ARM/AWS customer spend or GDP/GVA.",
+      "presentation_candidate": {
+        "screen": "Landscape",
+        "graphic": "separate bands labelled modelled demand and power equivalents",
+        "wording": "UK user demand is not UK-hosted supply",
+        "drill_down": "Table 3/4 definitions and scenarios",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "context_or_retained_revalidation"
+    },
+    {
+      "id": "D15-REG-T02",
+      "entities": [
+        "Technology"
+      ],
+      "field": "industry context/economic partition",
+      "classification": "factual observation of published evidence",
+      "novelty": "context_only",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-compute",
+          "locator": "section 4.1 table 6 p31 and Figure 11 p32; table 7 p33; footnote 36 p34"
+        }
+      ],
+      "reporting_period": "scenario to 2030/31",
+      "scope": "Future compute models, assumptions and units differ",
+      "observation": "Under selected survey scenario, annual growth trajectories 50/75/100% yield 2031 demand 271/586/1,142bn GPU hours. Separate 2030 power projection assumes efficiencies unchanged; modelled whole-system runtime adjusted 11.37–21.07GW with central 15.66GW.",
+      "metrics": [
+        {
+          "metric": "2031 demand low/medium/high",
+          "value": [
+            271,
+            586,
+            1142
+          ],
+          "unit": "bn GPU hours",
+          "basis": "reported model trajectories"
+        },
+        {
+          "metric": "2030 equivalent power range",
+          "value": [
+            11.37,
+            21.07
+          ],
+          "unit": "GW",
+          "basis": "separate model"
+        }
+      ],
+      "limitations": "Not observed capacity or project pipeline; power model uses separate growth method. Preserve 2031 vs 2030 distinction and modelled basis; no causal or supplier revenue extrapolation.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "scenario range with explicit model assumptions, not single forecast",
+        "wording": "Compute demand scenario estimates, future uncertainty",
+        "drill_down": "Figure 11 and table 7; distinct methods",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-compute",
+          "identity": "DOT15-S-4e278bf3377921e5981c",
+          "exact_locator": "section 4.1 table 6 p31 and Figure 11 p32; table 7 p33; footnote 36 p34",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not observed capacity or project pipeline; power model uses separate growth method. Preserve 2031 vs 2030 distinction and modelled basis; no causal or supplier revenue extrapolation.",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "scenario range with explicit model assumptions, not single forecast",
+        "wording": "Compute demand scenario estimates, future uncertainty",
+        "drill_down": "Figure 11 and table 7; distinct methods",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "context_or_retained_revalidation"
+    },
+    {
+      "id": "D15-REG-T03",
+      "entities": [
+        "Technology"
+      ],
+      "field": "industry context/economic partition",
+      "classification": "factual observation of published evidence",
+      "novelty": "context_only",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-compute",
+          "locator": "sections 5.2.1–5.3 pp38–41; executive summary p1"
+        },
+        {
+          "source_id": "D15-REG-S-compute_exec",
+          "locator": "sovereign provision and latency sections"
+        }
+      ],
+      "reporting_period": "early 2026 survey; future medium scenario",
+      "scope": "TRE requirements proxy for sovereign user demand",
+      "observation": "Study uses trusted research environment requirement as proxy: 83% industry respondents (n=24), 82% public-sector (n=11), 38% academia (n=111). Model estimates ~76% future demand sovereign; executive headline 444bn GPU hours and 6.2GW power by 2030. Separate access preferences from formal needs: 52% national facility, 21% local/private, 19% UK-located commercial cloud (n=126).",
+      "metrics": [
+        {
+          "metric": "reported future sovereign share",
+          "value": 76,
+          "unit": "%",
+          "basis": "modelled TRE proxy"
+        },
+        {
+          "metric": "UK commercial cloud preference",
+          "value": 19,
+          "unit": "% respondents",
+          "basis": "n126, not contractual demand"
+        }
+      ],
+      "limitations": "Small nonrepresentative subsamples. TRE is proxy not definitive legal localisation test; separate scenario years/units need check. 444bn is near 76% of 586bn 2031 medium estimate, headline says by 2030; do not harmonize or display as reconciled.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "no sovereign absolute demand chart pending year reconciliation",
+        "wording": "TRE-based proxy, not a procurement forecast",
+        "drill_down": "read model sections; resolve year and basis",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "hold_boundary": "Headline 444bn and 6.2GW by 2030 vs medium 586bn GPUh 2031; verify model underlying series before asserting same period.",
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-compute",
+          "identity": "DOT15-S-4e278bf3377921e5981c",
+          "exact_locator": "sections 5.2.1–5.3 pp38–41; executive summary p1",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-REG-S-compute_exec",
+          "identity": "DOT15-S-66a56b2db11865d5d826",
+          "exact_locator": "sovereign provision and latency sections",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Small nonrepresentative subsamples. TRE is proxy not definitive legal localisation test; separate scenario years/units need check. 444bn is near 76% of 586bn 2031 medium estimate, headline says by 2030; do not harmonize or display as reconciled.",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "no sovereign absolute demand chart pending year reconciliation",
+        "wording": "TRE-based proxy, not a procurement forecast",
+        "drill_down": "read model sections; resolve year and basis",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "context_or_retained_revalidation"
+    },
+    {
+      "id": "D15-REG-T04",
+      "entities": [
+        "Technology"
+      ],
+      "field": "industry context/economic partition",
+      "classification": "factual observation of published evidence",
+      "novelty": "held_only",
+      "source_status": "held/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-compute",
+          "locator": "section 2.2.2 pp9–10 Table 1; section 2.2.5 p15"
+        }
+      ],
+      "reporting_period": "early 2026 survey",
+      "scope": "Survey sample and unit quality hold",
+      "observation": "Report narrative says 229 responses, Table 1 total 230 (listed sector rows 143+16+49 =208) and limitations say 231. 118 usable GPU-hour responses (92 academic, 6 public, 20 industry) sum consistently; no exact survey response count or inferred overall rate.",
+      "metrics": [],
+      "limitations": "Do not choose presumed typo, aggregate 229/230/231 as a single denominator. Retain 118 usable counts only as documented, not representative.",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "no survey prevalence graphic based on inconsistent totals",
+        "wording": "Survey total denominator unresolved",
+        "drill_down": "Exact report Table 1 and p15 owner clarification",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "hold_boundary": "Different sample totals and implied response percentages; source-owner clarification needed.",
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-compute",
+          "identity": "DOT15-S-4e278bf3377921e5981c",
+          "exact_locator": "section 2.2.2 pp9–10 Table 1; section 2.2.5 p15",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not choose presumed typo, aggregate 229/230/231 as a single denominator. Retain 118 usable counts only as documented, not representative.",
+      "presentation_candidate": {
+        "screen": "Landscape",
+        "graphic": "no survey prevalence graphic based on inconsistent totals",
+        "wording": "Survey total denominator unresolved",
+        "drill_down": "Exact report Table 1 and p15 owner clarification",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "D15-REG-T05",
+      "entities": [
+        "Technology"
+      ],
+      "field": "industry context/economic partition",
+      "classification": "factual observation of published evidence",
+      "novelty": "context_only",
+      "source_status": "candidate/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-REG-S-nps",
+          "locator": "paras 23–28; para 39 parliamentary scrutiny; section 4 paras 67–73, 94–96"
+        }
+      ],
+      "reporting_period": "January 2026 regulation; 28 Oct 2026 draft; scrutiny to 17 Feb 2027",
+      "scope": "England planning; data-centre capacity vs industry role",
+      "observation": "Government draft National Policy Statement describes data centres capable of direction into nationally significant infrastructure consenting regime under Jan 2026 regulations; indicative threshold 100MW rated IT load, exceptional cases below. Parliamentary scrutiny through 17 Feb 2027. This is maximum IT electrical load, not whole-system runtime or current demand.",
+      "metrics": [
+        {
+          "metric": "indicative threshold",
+          "value": 100,
+          "unit": "MW rated IT load",
+          "basis": "draft threshold for direction"
+        }
+      ],
+      "limitations": "Draft not designated final policy, no named developer approval or site readiness; distinct from GPU model/card power and UK GVA. England planning perimeter only.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "dated regulation/draft/pending timeline; threshold not market share",
+        "wording": "Potential consenting pathway for large data centres",
+        "drill_down": "Draft paras 23–28 and scrutiny",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D15-REG-S-nps",
+          "identity": "DOT15-S-c46b37a620fe38f331bb",
+          "exact_locator": "paras 23–28; para 39 parliamentary scrutiny; section 4 paras 67–73, 94–96",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Draft not designated final policy, no named developer approval or site readiness; distinct from GPU model/card power and UK GVA. England planning perimeter only.",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "dated regulation/draft/pending timeline; threshold not market share",
+        "wording": "Potential consenting pathway for large data centres",
+        "drill_down": "Draft paras 23–28 and scrutiny",
+        "rendering": "not authorised; independent Source and Product review required"
+      },
+      "group_disposition": "context_or_retained_revalidation"
+    }
+  ],
+  "qa": {
+    "cma_proposed_decision_alias_same_digest": true,
+    "all_exact_source_digests": 34,
+    "observation_count": 34,
+    "source_refs_valid": true,
+    "no_raw_material": true,
+    "prior_T5_AWS05_retained": true
+  },
+  "next_actions": [
+    "CMA final business-software decision after statutory deadline; not anticipated as complete",
+    "Verify actual UK interconnect launch and revised terms with issuer original; no general fee-free claim",
+    "Resolve HPC survey and sovereign model year with study owner",
+    "Follow NCIP governance and actual procurement milestone only independently",
+    "Preserve distinct UK market spend, company turnover, user demand and P6 aggregate weights"
+  ],
+  "economic_handoff": null,
+  "retained_inventory": null,
+  "prior_authority": null
+}

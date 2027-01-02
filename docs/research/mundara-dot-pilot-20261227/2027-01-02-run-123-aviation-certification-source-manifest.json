@@ -1,0 +1,2451 @@
+{
+  "run_index": 123,
+  "wave": 7,
+  "slot_local": "2027-01-02T07:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "research_start_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "publication_main_verified": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "ca1c379619a4bc1da27e745e8540579ff689f5e6",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "sources": [
+    {
+      "source_id": "R123-EZY-S-COMP22B",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2022_V-11-25.pdf",
+      "sha256": "23191f56c7d9186dd33039669aa56c2919dc465f6279668fdca900c4033d3bbc",
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator validation, attributed factual selection and paraphrase only; independent eligibility, operation, audience, canonical binding and serving decisions remain open. No raw originals published.",
+      "lifecycle": "Exact clean URL HTTP 200, identical SHA-256 on two raw fetches; independent Source lifecycle readback not available, re-fetch before use.",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "source_bytes": 2428429,
+      "double_fetch_sha256": "23191f56c7d9186dd33039669aa56c2919dc465f6279668fdca900c4033d3bbc",
+      "prior_url_and_hash_matches": 0,
+      "publisher": "French Ministère chargé des Transports, Direction générale de l’Aviation civile (DGAC), Direction du transport aérien, Sous-direction des études, des statistiques et de la prospective (DTA/SDE3)",
+      "original_title": "Observatoire de la concurrence 2022",
+      "document_date": "2025-11-25",
+      "document_date_basis": "Exact public PDF metadata ModDate, revised edition filename V-11-25; original creation date differs (2023-12-18 for 2022; 2024-09-18 for 2023)",
+      "reporting_period": "Calendar 2022, 2022-01-01/2022-12-31",
+      "scope": "DGAC grouped economic/commercial carrier: easyJet UK, easyJet Switzerland and easyJet Europe; direct passenger traffic within metropolitan France only. Annex III.2 defines grouped carrier even where table labels EASYJET UK. Not UK legal operator, Group-wide pax, international itinerary, UK GVA or revenue.",
+      "locator": "Physical/printed p20, Tableau 11 Indice de concentration C4 Compagnie par faisceau en 2022, Métropole, row 2 EASYJET, Parts de marché 24,4%; denominator Trafic total 21,4 M Passagers. Annex III.2 physical/printed p33 grouped economic carriers.",
+      "limitations": "Direct DGAC administrative statistical data; traffic attributed to commercial/economic operator; excludes city-pair annual traffic below 2,000 and airline lines below 5% of route traffic unless >5,000 passengers, includes charter/seasonal above thresholds. Do not use MIDT direct+indirect itinerary figures or proprietary inputs. Published displayed percentage retained at its actual precision; rounded volume numerator/denominator are not converted to exact counts. Data usage is limited to direct authority statistics, Table 11; Table 15 held.",
+      "rights": "Ministère legal notice, Réutilisation des contenus et liens, updated 5 October 2026; explicit Licence Ouverte Etalab 2.0, third-party IP excluded, attribution and last update required; exact clean notice https://www.ecologie.gouv.fr/mentions-legales, SHA-256 eb1122bc9d47e5c18f176a14742df60654af1f698fb0e0f9fd836fcfd7256aa2 (stable double fetch). Direct DGAC-produced statistical outputs only; no third-party MIDT material; independent Source verification still required.",
+      "strand": "EZJ",
+      "original_strand_source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-EZY-S-COMP23B",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2023_V-11-25.pdf",
+      "sha256": "ac6873cddba02633a7aa1170f57403741cc4e739f905d7df875942cb429f9dc8",
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator validation, attributed factual selection and paraphrase only; independent eligibility, operation, audience, canonical binding and serving decisions remain open. No raw originals published.",
+      "lifecycle": "Exact clean URL HTTP 200, identical SHA-256 on two raw fetches; independent Source lifecycle readback not available, re-fetch before use.",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "source_bytes": 2092807,
+      "double_fetch_sha256": "ac6873cddba02633a7aa1170f57403741cc4e739f905d7df875942cb429f9dc8",
+      "prior_url_and_hash_matches": 0,
+      "publisher": "French Ministère chargé des Transports, Direction générale de l’Aviation civile (DGAC), Direction du transport aérien, Sous-direction des études, des statistiques et de la prospective (DTA/SDE3)",
+      "original_title": "Observatoire de la concurrence 2023",
+      "document_date": "2025-11-25",
+      "document_date_basis": "Exact public PDF metadata ModDate, revised edition filename V-11-25; original creation date differs (2023-12-18 for 2022; 2024-09-18 for 2023)",
+      "reporting_period": "Calendar 2023, 2023-01-01/2023-12-31",
+      "scope": "DGAC grouped economic/commercial carrier: easyJet UK, easyJet Switzerland and easyJet Europe; direct passenger traffic within metropolitan France only. Annex III.2 defines grouped carrier even where table labels EASYJET UK. Not UK legal operator, Group-wide pax, international itinerary, UK GVA or revenue.",
+      "locator": "Physical/printed p19, Tableau 11 Indice de concentration C4 Compagnie par faisceau en 2023, Métropole, row 2 EASYJET UK, Parts de marché 23,7%; denominator Trafic total 21,1 M Passagers. Annex III.2 physical/printed p31 grouped economic carriers.",
+      "limitations": "Direct DGAC administrative statistical data; traffic attributed to commercial/economic operator; excludes city-pair annual traffic below 2,000 and airline lines below 5% of route traffic unless >5,000 passengers, includes charter/seasonal above thresholds. Do not use MIDT direct+indirect itinerary figures or proprietary inputs. Published displayed percentage retained at its actual precision; rounded volume numerator/denominator are not converted to exact counts. Data usage is limited to direct authority statistics, Table 11; Table 15 held.",
+      "rights": "Ministère legal notice, Réutilisation des contenus et liens, updated 5 October 2026; explicit Licence Ouverte Etalab 2.0, third-party IP excluded, attribution and last update required; exact clean notice https://www.ecologie.gouv.fr/mentions-legales, SHA-256 eb1122bc9d47e5c18f176a14742df60654af1f698fb0e0f9fd836fcfd7256aa2 (stable double fetch). Direct DGAC-produced statistical outputs only; no third-party MIDT material; independent Source verification still required.",
+      "strand": "EZJ",
+      "original_strand_source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-EZY-S-COMP24",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2024_0.pdf",
+      "sha256": "4ef1b480b3aa4c0e1e98d6d511828b434dae3bae292cf9cb18c563a27a881258",
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator validation, attributed factual selection and paraphrase only; independent eligibility, operation, audience, canonical binding and serving decisions remain open. No raw originals published.",
+      "lifecycle": "Exact clean URL HTTP 200, identical SHA-256 on two raw fetches; independent Source lifecycle readback not available, re-fetch before use.",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "source_bytes": 2623985,
+      "double_fetch_sha256": "4ef1b480b3aa4c0e1e98d6d511828b434dae3bae292cf9cb18c563a27a881258",
+      "prior_url_and_hash_matches": 0,
+      "publisher": "French Ministère chargé des Transports, Direction générale de l’Aviation civile (DGAC), Direction du transport aérien, Sous-direction des études, des statistiques et de la prospective (DTA/SDE3)",
+      "original_title": "Observatoire de la concurrence 2024",
+      "document_date": "2025-12-30",
+      "document_date_basis": "Exact public PDF metadata ModDate, landing page updated 30 December 2025 and PDF ModDate 30 December 2025",
+      "reporting_period": "Calendar 2024, 2024-01-01/2024-12-31",
+      "scope": "DGAC grouped economic/commercial carrier: easyJet UK, easyJet Switzerland and easyJet Europe; direct passenger traffic within metropolitan France only. Annex III.2 defines grouped carrier even where table labels EASYJET UK. Not UK legal operator, Group-wide pax, international itinerary, UK GVA or revenue.",
+      "locator": "Physical/printed p16, Tableau 11 Indice de concentration C4 Compagnie par faisceau en 2024, Métropole, row 2 EASYJET UK, Parts de marché 22%; denominator Trafic total 20,0 M Passagers. Annex III.2 physical/printed p27 grouped economic carriers.",
+      "limitations": "Direct DGAC administrative statistical data; traffic attributed to commercial/economic operator; excludes city-pair annual traffic below 2,000 and airline lines below 5% of route traffic unless >5,000 passengers, includes charter/seasonal above thresholds. Do not use MIDT direct+indirect itinerary figures or proprietary inputs. Published displayed percentage retained at its actual precision; rounded volume numerator/denominator are not converted to exact counts. Data usage is limited to direct authority statistics, Table 11; Table 15 held.",
+      "rights": "Ministère legal notice, Réutilisation des contenus et liens, updated 5 October 2026; explicit Licence Ouverte Etalab 2.0, third-party IP excluded, attribution and last update required; exact clean notice https://www.ecologie.gouv.fr/mentions-legales, SHA-256 eb1122bc9d47e5c18f176a14742df60654af1f698fb0e0f9fd836fcfd7256aa2 (stable double fetch). Direct DGAC-produced statistical outputs only; no third-party MIDT material; independent Source verification still required.",
+      "strand": "EZJ",
+      "original_strand_source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-EZY-S-LOW24",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/eclairages_27_juillet_2025.pdf",
+      "sha256": "bda5e8b5f44ec596c879b3c197de7bfe375efb04f633a2426cc190112a9eae94",
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator validation, attributed factual selection and paraphrase only; independent eligibility, operation, audience, canonical binding and serving decisions remain open. No raw originals published.",
+      "lifecycle": "Exact clean URL HTTP 200, identical SHA-256 on two raw fetches; independent Source lifecycle readback not available, re-fetch before use.",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "source_bytes": 2228235,
+      "double_fetch_sha256": "bda5e8b5f44ec596c879b3c197de7bfe375efb04f633a2426cc190112a9eae94",
+      "prior_url_and_hash_matches": 0,
+      "publisher": "French Ministère chargé des Transports, Direction générale de l’Aviation civile (DGAC), Direction du transport aérien, Sous-direction des études, des statistiques et de la prospective (DTA/SDE3)",
+      "original_title": "ÉCL[air]AGES n°27 – Le trafic des transporteurs à bas coûts (TBC) en France métropolitaine en 2024",
+      "document_date": "2025-07-24",
+      "document_date_basis": "Visible issue July 2025, n°27; PDF ModDate 24 July 2025",
+      "reporting_period": "Calendar 2024, 2024-01-01/2024-12-31",
+      "scope": "Grouped easyJet (EasyJet UK, EasyJet Europe, EasyJet Suisse) among TBC passenger traffic touching metropolitan France (domestic and international services), separate low-cost denominator, not all aviation or UK legal operator.",
+      "locator": "Physical/printed p9 Tableau 3 Trafic annuel des TBC par opérateur, row Groupe EasyJet, Part 2024 = 32,1%; p1 total TBC traffic 77,4 M passengers; p6 Annex grouped operators and source DGAC.",
+      "limitations": "No manufactured exact passenger counts from rounded million figures or derived percentages. 2024 comparative share denominator distinct from Table 11 metropolitan domestic direct scope. List of included TBC changes; no extrapolation. Not UK GVA nor airport or airline revenue.",
+      "rights": "Ministère legal notice, Réutilisation des contenus et liens, updated 5 October 2026; explicit Licence Ouverte Etalab 2.0, third-party IP excluded, attribution and last update required; exact clean notice https://www.ecologie.gouv.fr/mentions-legales, SHA-256 eb1122bc9d47e5c18f176a14742df60654af1f698fb0e0f9fd836fcfd7256aa2 (stable double fetch). Direct DGAC-produced statistical outputs only; no third-party MIDT material; independent Source verification still required.",
+      "strand": "EZJ",
+      "original_strand_source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-EZY-S-FR23",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/publications/Bulletin_Statistiques_trafic_aerien_2023.pdf",
+      "sha256": "6954b5d29a8fdbd1fc1f61d824b6c53fa85de990e510dc7102c587e853566a10",
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator validation, attributed factual selection and paraphrase only; independent eligibility, operation, audience, canonical binding and serving decisions remain open. No raw originals published.",
+      "lifecycle": "Exact clean URL HTTP 200, identical SHA-256 on two raw fetches; independent Source lifecycle readback not available, re-fetch before use.",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "source_bytes": 3874884,
+      "double_fetch_sha256": "6954b5d29a8fdbd1fc1f61d824b6c53fa85de990e510dc7102c587e853566a10",
+      "prior_url_and_hash_matches": 0,
+      "publisher": "French Ministère chargé des Transports, Direction générale de l’Aviation civile (DGAC), Direction du transport aérien, Sous-direction des études, des statistiques et de la prospective (DTA/SDE3)",
+      "original_title": "Bulletin statistique trafic aérien commercial – année 2023",
+      "document_date": "2024-04",
+      "document_date_basis": "Visible printed edition month on physical p2; PDF ModDate 2024-04-29; do not invent document day",
+      "reporting_period": "Calendar 2023, 2023-01-01/2023-12-31",
+      "scope": "DGAC publisher's France (Metropole + Outre-mer) commercial passenger traffic on departure/arrival, foreign-carrier chapter, common market brand and explicitly separate EASYJET EUROPE, EASYJET SUISSE, EASYJET UK rows. Passenger journeys/traffic, not unique customers, consolidated network revenue or UK operations.",
+      "locator": "Physical p27, printed 22/24, §3.2 Activité [en France] des transporteurs étrangers, EASYJET (m.c.) rows; original Pax integer units; physical p4 methodological note; p5 definitions. 2023 use Pax column, not adjacent dont réguliers or dont internat. columns.",
+      "rights": "Ministère legal notice, Réutilisation des contenus et liens, updated 5 October 2026; explicit Licence Ouverte Etalab 2.0, third-party IP excluded, attribution and last update required; exact clean notice https://www.ecologie.gouv.fr/mentions-legales, SHA-256 eb1122bc9d47e5c18f176a14742df60654af1f698fb0e0f9fd836fcfd7256aa2 (stable double fetch). Direct DGAC-produced statistical outputs only; no third-party MIDT material; independent Source verification still required.",
+      "limitations": "Passenger traffic metric is unsupported by exact pinned non-monetary predicate vocabulary; context only, not customer_count, not an atomic row. French commercial statistical scope and counting convention differ from Observatoire filtered metropolitan direct market denominator. No independent legal entity binding.",
+      "strand": "EZJ",
+      "original_strand_source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-EZY-S-FR24",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/bulletin_statistiques_2024_vweb.pdf",
+      "sha256": "508b32e02160b2d31e26b2e2a7180258ad24ca571a43dc28bac080bd208a0382",
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator validation, attributed factual selection and paraphrase only; independent eligibility, operation, audience, canonical binding and serving decisions remain open. No raw originals published.",
+      "lifecycle": "Exact clean URL HTTP 200, identical SHA-256 on two raw fetches; independent Source lifecycle readback not available, re-fetch before use.",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "source_bytes": 2552939,
+      "double_fetch_sha256": "508b32e02160b2d31e26b2e2a7180258ad24ca571a43dc28bac080bd208a0382",
+      "prior_url_and_hash_matches": 0,
+      "publisher": "French Ministère chargé des Transports, Direction générale de l’Aviation civile (DGAC), Direction du transport aérien, Sous-direction des études, des statistiques et de la prospective (DTA/SDE3)",
+      "original_title": "Bulletin statistique trafic aérien commercial – année 2024",
+      "document_date": "2025-06",
+      "document_date_basis": "Visible printed edition month on physical p2; PDF ModDate 2025-06-19; do not invent document day",
+      "reporting_period": "Calendar 2024, 2024-01-01/2024-12-31",
+      "scope": "DGAC publisher's France (Metropole + Outre-mer) commercial passenger traffic on departure/arrival, foreign-carrier chapter, common market brand and explicitly separate EASYJET EUROPE, EASYJET SUISSE, EASYJET UK rows. Passenger journeys/traffic, not unique customers, consolidated network revenue or UK operations.",
+      "locator": "Physical p27, printed 22/24, §3.2 Activité [en France] des transporteurs étrangers, EASYJET (m.c.) rows; original Pax integer units; physical p4 methodological note; p5 definitions. 2023 use Pax column, not adjacent dont réguliers or dont internat. columns.",
+      "rights": "Ministère legal notice, Réutilisation des contenus et liens, updated 5 October 2026; explicit Licence Ouverte Etalab 2.0, third-party IP excluded, attribution and last update required; exact clean notice https://www.ecologie.gouv.fr/mentions-legales, SHA-256 eb1122bc9d47e5c18f176a14742df60654af1f698fb0e0f9fd836fcfd7256aa2 (stable double fetch). Direct DGAC-produced statistical outputs only; no third-party MIDT material; independent Source verification still required.",
+      "limitations": "Passenger traffic metric is unsupported by exact pinned non-monetary predicate vocabulary; context only, not customer_count, not an atomic row. French commercial statistical scope and counting convention differ from Observatoire filtered metropolitan direct market denominator. No independent legal entity binding.",
+      "strand": "EZJ",
+      "original_strand_source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-EZY-S-FR25",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf",
+      "sha256": "0378d3d3d8cb14e245daef185f716cb07dbed617df092cfe48edda8125c20837",
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator validation, attributed factual selection and paraphrase only; independent eligibility, operation, audience, canonical binding and serving decisions remain open. No raw originals published.",
+      "lifecycle": "Exact clean URL HTTP 200, identical SHA-256 on two raw fetches; independent Source lifecycle readback not available, re-fetch before use.",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "source_bytes": 3443450,
+      "double_fetch_sha256": "0378d3d3d8cb14e245daef185f716cb07dbed617df092cfe48edda8125c20837",
+      "prior_url_and_hash_matches": 0,
+      "publisher": "French Ministère chargé des Transports, Direction générale de l’Aviation civile (DGAC), Direction du transport aérien, Sous-direction des études, des statistiques et de la prospective (DTA/SDE3)",
+      "original_title": "Bulletin statistique trafic aérien commercial – année 2025",
+      "document_date": "2026-05",
+      "document_date_basis": "Visible printed edition month on physical p2; PDF ModDate 2026-06-23; do not invent document day",
+      "reporting_period": "Calendar 2025, 2025-01-01/2025-12-31",
+      "scope": "DGAC publisher's France (Metropole + Outre-mer) commercial passenger traffic on departure/arrival, foreign-carrier chapter, common market brand and explicitly separate EASYJET EUROPE, EASYJET SUISSE, EASYJET UK rows. Passenger journeys/traffic, not unique customers, consolidated network revenue or UK operations.",
+      "locator": "Physical p27, printed 22/24, §3.2 Activité [en France] des transporteurs étrangers, EASYJET (m.c.) rows; original Pax integer units; physical p4 methodological note; p5 definitions. 2023 use Pax column, not adjacent dont réguliers or dont internat. columns.",
+      "rights": "Ministère legal notice, Réutilisation des contenus et liens, updated 5 October 2026; explicit Licence Ouverte Etalab 2.0, third-party IP excluded, attribution and last update required; exact clean notice https://www.ecologie.gouv.fr/mentions-legales, SHA-256 eb1122bc9d47e5c18f176a14742df60654af1f698fb0e0f9fd836fcfd7256aa2 (stable double fetch). Direct DGAC-produced statistical outputs only; no third-party MIDT material; independent Source verification still required.",
+      "limitations": "Passenger traffic metric is unsupported by exact pinned non-monetary predicate vocabulary; context only, not customer_count, not an atomic row. French commercial statistical scope and counting convention differ from Observatoire filtered metropolitan direct market denominator. No independent legal entity binding.",
+      "strand": "EZJ",
+      "original_strand_source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-EZY-S-ECDEC",
+      "url": "https://ec.europa.eu/competition/mergers/cases1/202521/M_11071_10629026_20256_3.pdf",
+      "sha256": "8f26d2f1f3042531e172382cd9bf26ed4385388d0a824edc584a148a82c8f891",
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator validation, attributed factual selection and paraphrase only; independent eligibility, operation, audience, canonical binding and serving decisions remain open. No raw originals published.",
+      "lifecycle": "Exact clean URL HTTP 200, identical SHA-256 on two raw fetches; independent Source lifecycle readback not available, re-fetch before use.",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "source_bytes": 457604,
+      "double_fetch_sha256": "8f26d2f1f3042531e172382cd9bf26ed4385388d0a824edc584a148a82c8f891",
+      "prior_url_and_hash_matches": 0,
+      "publisher": "European Commission, Directorate-General for Competition",
+      "original_title": "Case M.11071 – Deutsche Lufthansa / MEF / ITA: Decision on implementation of commitments – purchaser approval C(2024)8653 final (public version)",
+      "document_date": "2024-11-29",
+      "document_date_basis": "Visible decision header/date; PDF public-version metadata 19 May 2025",
+      "reporting_period": "Commission decision 2024-11-29; submission 2024-11-11; stated agreement obligations commence summer IATA season 2025",
+      "scope": "EasyJet Airline Company PLC as named proposed/approved Short-Haul Remedy Taker; Commission own competition-law approval only. Not proof of final operating entity/AOC on given route or current actual delivery; no unrelated long-haul remedy attribution.",
+      "locator": "Physical p1–2 (date, public version), physical p4 printed p3 paras 3(i); physical p7 printed p6 para 14; physical p9 printed p8 paras 24–25; physical p10 printed p9 para 30; final Conclusion paras 134–135.",
+      "rights": "European Commission general legal notice, Copyright notice, Commission Decision 2011/833/EU and CC BY 4.0 for EU-owned content unless otherwise marked; third-party, marks and industrial property excluded. Exact clean notice https://commission.europa.eu/legal-notice_en, SHA-256 359699f531e4eef2e48c0070c06c6624882eabc885adb5288764b52b682b1ca8 (stable double fetch). Use Commission's own regulatory determination and paraphrased public procedural facts, not submitted proprietary business data; independent Source review.",
+      "limitations": "Confidential information redacted; regulatory approval and signed agreement state distinct from actual slot transfer, network entry or measured post-approval performance. Proprietary submissions, forecasts, draft wet lease terms, financial snapshots and third-party contract texts not extracted; no novel atomic predicate for remedy approval.",
+      "strand": "EZJ",
+      "original_strand_source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-EZY-S-ECPR",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_24_6123/IP_24_6123_EN.pdf",
+      "sha256": "a031c66f3c70f20d5a57110182789d1334a7c04bb93daeb61f016d762da008c6",
+      "retrieval_date": "2027-01-02",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator validation, attributed factual selection and paraphrase only; independent eligibility, operation, audience, canonical binding and serving decisions remain open. No raw originals published.",
+      "lifecycle": "Exact clean URL HTTP 200, identical SHA-256 on two raw fetches; independent Source lifecycle readback not available, re-fetch before use.",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "source_bytes": 41058,
+      "double_fetch_sha256": "a031c66f3c70f20d5a57110182789d1334a7c04bb93daeb61f016d762da008c6",
+      "prior_url_and_hash_matches": 0,
+      "publisher": "European Commission",
+      "original_title": "Commission approves EasyJet, IAG and AFKLM as remedy takers in the context of ITA Airways merger control investigation (IP/24/6123)",
+      "document_date": "2024-11-29",
+      "document_date_basis": "Visible press release header",
+      "reporting_period": "Approval event 2024-11-29; conditional clearance 2024-07-03",
+      "scope": "Commission’s announcement of approval of EasyJet Airline Company PLC for short-haul remedies and Milan Linate slots; IAG and Air France-KLM separately long haul.",
+      "locator": "Physical p1 opening paragraph, Commitments for short-haul routes and Milan Linate airport; Approval of EasyJet… section; p2 Background",
+      "rights": "European Commission general legal notice, Copyright notice, Commission Decision 2011/833/EU and CC BY 4.0 for EU-owned content unless otherwise marked; third-party, marks and industrial property excluded. Exact clean notice https://commission.europa.eu/legal-notice_en, SHA-256 359699f531e4eef2e48c0070c06c6624882eabc885adb5288764b52b682b1ca8 (stable double fetch). Use Commission's own regulatory determination and paraphrased public procedural facts, not submitted proprietary business data; independent Source review.",
+      "limitations": "Commission announcement of legal decision only; contractual quantities/delivery unverified, no treating press as new independent corroboration or actual performed obligations.",
+      "strand": "EZJ",
+      "original_strand_source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-BA-S01",
+      "url": "https://www.gov.uk/government/news/greater-together-la-the-largest-ever-uk-trade-mission-to-the-us-attracts-major-corporate-sponsors",
+      "sha256": "919721148778fa51ae631030c61444d104423f127844ebb1f8cedc84af37fb31",
+      "publisher": "Cabinet Office; Department for Business and Trade",
+      "title": "Greater Together LA, the largest ever UK trade mission to the US, attracts major corporate sponsors",
+      "document_date": "2026-04-09",
+      "reporting_period": "2026-04-09 announcement of 18–22 May 2026 event",
+      "scope": "Government partnership/charter announcement, BA brand role",
+      "locator": "HTML article lead bullets and Crown paragraph describing presenting partners and designated BA charter; Crown paragraph introducing event dates; footer OGL",
+      "retrieval_date": "2027-01-02",
+      "retrieval_utc": [
+        "2027-01-02T07:02Z",
+        "2027-01-02T07:02Z"
+      ],
+      "original_bytes": 78877,
+      "http_status": 200,
+      "content_type": "text/html",
+      "double_fetch": {
+        "status_codes": [
+          200,
+          200
+        ],
+        "bytes": [
+          78877,
+          78877
+        ],
+        "sha256": [
+          "919721148778fa51ae631030c61444d104423f127844ebb1f8cedc84af37fb31",
+          "919721148778fa51ae631030c61444d104423f127844ebb1f8cedc84af37fb31"
+        ],
+        "retrieval_utc": [
+          "2027-01-02T07:02Z",
+          "2027-01-02T07:02Z"
+        ],
+        "identical": true
+      },
+      "source_status": "candidate_not_admitted",
+      "operation": "Research-only exact official source factual paraphrase and contextual comparison; no original/raw redistribution, permission grant, canonical or production mutation.",
+      "rights": "Crown copyright; OGL v3.0 except otherwise stated (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/); verified rel=license and footer on the original GOV.UK HTML or, for CSV, exact official CSV preview linking the original file. Reuse only government-authored factual content in paraphrase; attribute the named government publisher, title/date and OGL. Exclude third-party quotations, logos, images and any otherwise restricted material; do not imply endorsement or Source admission.",
+      "lifecycle": "No accepted exact Source lifecycle/withdrawal readback; independent audience/purpose/operation and currentness review pending.",
+      "limitations": "Planned service at announcement; no terms or realised volume; do not reuse issuer quotations.",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": [],
+        "main-static": [],
+        "independent-data-preparation": []
+      },
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "strand": "BA",
+      "original_strand_source_status": "candidate_not_admitted",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-BA-S02",
+      "url": "https://www.gov.uk/government/news/largest-ever-uk-business-delegation-to-the-us-launches-greater-together-los-angeles",
+      "sha256": "8fb9b1a63399673f8acd17a9ccf2d3cf4118f5c95b9faae08e3b6ddad7a5371b",
+      "publisher": "Cabinet Office; Department for Culture, Media and Sport; Department for Business and Trade",
+      "title": "Largest ever UK business delegation to the US launches Greater Together Los Angeles",
+      "document_date": "2026-05-18",
+      "reporting_period": "2026-05-18 event launch; expo 2026-05-18–2026-05-22",
+      "scope": "Government delegation transport and event partner status; BA brand",
+      "locator": "HTML article lead bullets, Crown paragraphs on delegation and chartered BA flight, Crown event partner paragraph and footer OGL",
+      "retrieval_date": "2027-01-02",
+      "retrieval_utc": [
+        "2027-01-02T07:02Z",
+        "2027-01-02T07:02Z"
+      ],
+      "original_bytes": 78591,
+      "http_status": 200,
+      "content_type": "text/html",
+      "double_fetch": {
+        "status_codes": [
+          200,
+          200
+        ],
+        "bytes": [
+          78591,
+          78591
+        ],
+        "sha256": [
+          "8fb9b1a63399673f8acd17a9ccf2d3cf4118f5c95b9faae08e3b6ddad7a5371b",
+          "8fb9b1a63399673f8acd17a9ccf2d3cf4118f5c95b9faae08e3b6ddad7a5371b"
+        ],
+        "retrieval_utc": [
+          "2027-01-02T07:02Z",
+          "2027-01-02T07:02Z"
+        ],
+        "identical": true
+      },
+      "source_status": "candidate_not_admitted",
+      "operation": "Research-only exact official source factual paraphrase and contextual comparison; no original/raw redistribution, permission grant, canonical or production mutation.",
+      "rights": "Crown copyright; OGL v3.0 except otherwise stated (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/); verified rel=license and footer on the original GOV.UK HTML or, for CSV, exact official CSV preview linking the original file. Reuse only government-authored factual content in paraphrase; attribute the named government publisher, title/date and OGL. Exclude third-party quotations, logos, images and any otherwise restricted material; do not imply endorsement or Source admission.",
+      "lifecycle": "No accepted exact Source lifecycle/withdrawal readback; independent audience/purpose/operation and currentness review pending.",
+      "limitations": "Government reports a chartered BA flight; event delegation scale is not verified BA passenger manifest, tickets purchased, charter payment or commercial revenue.",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": [],
+        "main-static": [],
+        "independent-data-preparation": []
+      },
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "strand": "BA",
+      "original_strand_source_status": "candidate_not_admitted",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-BA-S03",
+      "url": "https://www.gov.uk/government/news/great-futures-trade-mission-to-riyadh-attracts-major-corporate-sponsors",
+      "sha256": "d018ee3f66f0e0227c353b012639b1919361c17a3a460b66061a1f26dc16b138",
+      "publisher": "Cabinet Office",
+      "title": "GREAT FUTURES trade mission to Riyadh attracts major corporate sponsors",
+      "document_date": "2024-04-25",
+      "reporting_period": "2024-04-25 announcement of May 2024 event",
+      "scope": "Government/BA lead partnership, planned delegate charter and BA leadership roles",
+      "locator": "HTML lead bullets and Crown paragraph on BA lead partner, delegate charter, Sean Doyle and Colm Lacy; footer OGL",
+      "retrieval_date": "2027-01-02",
+      "retrieval_utc": [
+        "2027-01-02T07:02Z",
+        "2027-01-02T07:02Z"
+      ],
+      "original_bytes": 74035,
+      "http_status": 200,
+      "content_type": "text/html",
+      "double_fetch": {
+        "status_codes": [
+          200,
+          200
+        ],
+        "bytes": [
+          74035,
+          74035
+        ],
+        "sha256": [
+          "d018ee3f66f0e0227c353b012639b1919361c17a3a460b66061a1f26dc16b138",
+          "d018ee3f66f0e0227c353b012639b1919361c17a3a460b66061a1f26dc16b138"
+        ],
+        "retrieval_utc": [
+          "2027-01-02T07:02Z",
+          "2027-01-02T07:02Z"
+        ],
+        "identical": true
+      },
+      "source_status": "candidate_not_admitted",
+      "operation": "Research-only exact official source factual paraphrase and contextual comparison; no original/raw redistribution, permission grant, canonical or production mutation.",
+      "rights": "Crown copyright; OGL v3.0 except otherwise stated (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/); verified rel=license and footer on the original GOV.UK HTML or, for CSV, exact official CSV preview linking the original file. Reuse only government-authored factual content in paraphrase; attribute the named government publisher, title/date and OGL. Exclude third-party quotations, logos, images and any otherwise restricted material; do not imply endorsement or Source admission.",
+      "lifecycle": "No accepted exact Source lifecycle/withdrawal readback; independent audience/purpose/operation and currentness review pending.",
+      "limitations": "Planned service and speaking roles, not contractual or evidence of individual participation at the event; no issuer quotations.",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": [],
+        "main-static": [],
+        "independent-data-preparation": []
+      },
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "strand": "BA",
+      "original_strand_source_status": "candidate_not_admitted",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-BA-S04",
+      "url": "https://www.gov.uk/government/news/deputy-pm-leads-largest-uk-business-delegation-for-over-a-decade",
+      "sha256": "7b06c56e7ef84a231c22a095b9bafbc7616dcd26a1a62d78801ffcda3ae94dcd",
+      "publisher": "Cabinet Office; Office for Investment",
+      "title": "Deputy PM leads largest UK business delegation for over a decade",
+      "document_date": "2024-05-16",
+      "reporting_period": "Report of Riyadh delegation May 2024 as published 2024-05-16",
+      "scope": "Government charter activity and BA lead partner role",
+      "locator": "HTML Crown paragraph reporting Business and Trade Secretary Kemi Badenoch flew to Riyadh with business leaders on flight chartered by BA; footer OGL",
+      "retrieval_date": "2027-01-02",
+      "retrieval_utc": [
+        "2027-01-02T07:03Z",
+        "2027-01-02T07:03Z"
+      ],
+      "original_bytes": 77915,
+      "http_status": 200,
+      "content_type": "text/html",
+      "double_fetch": {
+        "status_codes": [
+          200,
+          200
+        ],
+        "bytes": [
+          77915,
+          77915
+        ],
+        "sha256": [
+          "7b06c56e7ef84a231c22a095b9bafbc7616dcd26a1a62d78801ffcda3ae94dcd",
+          "7b06c56e7ef84a231c22a095b9bafbc7616dcd26a1a62d78801ffcda3ae94dcd"
+        ],
+        "retrieval_utc": [
+          "2027-01-02T07:03Z",
+          "2027-01-02T07:03Z"
+        ],
+        "identical": true
+      },
+      "source_status": "candidate_not_admitted",
+      "operation": "Research-only exact official source factual paraphrase and contextual comparison; no original/raw redistribution, permission grant, canonical or production mutation.",
+      "rights": "Crown copyright; OGL v3.0 except otherwise stated (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/); verified rel=license and footer on the original GOV.UK HTML or, for CSV, exact official CSV preview linking the original file. Reuse only government-authored factual content in paraphrase; attribute the named government publisher, title/date and OGL. Exclude third-party quotations, logos, images and any otherwise restricted material; do not imply endorsement or Source admission.",
+      "lifecycle": "No accepted exact Source lifecycle/withdrawal readback; independent audience/purpose/operation and currentness review pending.",
+      "limitations": "Reported delivered charter travel event, not evidence of payer identity, exact BA operating entity, booking count, revenue or terms.",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": [],
+        "main-static": [],
+        "independent-data-preparation": []
+      },
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "strand": "BA",
+      "original_strand_source_status": "candidate_not_admitted",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-BA-S05",
+      "url": "https://www.gov.uk/government/news/prime-minister-embarks-on-first-major-trade-mission-to-india",
+      "sha256": "1b34d3fc2257a6da427af6e3bc4ca081580ae84832e4e193e454e29eba5b801b",
+      "publisher": "Prime Minister’s Office, No 10",
+      "title": "Prime Minister embarks on first major trade mission to India",
+      "document_date": "First published 2025-10-07; updated 2025-10-08",
+      "reporting_period": "October 2025 two-day delegation to Mumbai; conditional 2026 route expansion",
+      "scope": "Government delegation membership and announced future route capacity, BA brand",
+      "locator": "HTML Crown paragraph listing businesses joining the delegation; Crown paragraph of conditional third Delhi/Heathrow daily service; Note to Editors company/representative list; footer OGL",
+      "retrieval_date": "2027-01-02",
+      "retrieval_utc": [
+        "2027-01-02T07:02Z",
+        "2027-01-02T07:02Z"
+      ],
+      "original_bytes": 102965,
+      "http_status": 200,
+      "content_type": "text/html",
+      "double_fetch": {
+        "status_codes": [
+          200,
+          200
+        ],
+        "bytes": [
+          102965,
+          102965
+        ],
+        "sha256": [
+          "1b34d3fc2257a6da427af6e3bc4ca081580ae84832e4e193e454e29eba5b801b",
+          "1b34d3fc2257a6da427af6e3bc4ca081580ae84832e4e193e454e29eba5b801b"
+        ],
+        "retrieval_utc": [
+          "2027-01-02T07:02Z",
+          "2027-01-02T07:02Z"
+        ],
+        "identical": true
+      },
+      "source_status": "candidate_not_admitted",
+      "operation": "Research-only exact official source factual paraphrase and contextual comparison; no original/raw redistribution, permission grant, canonical or production mutation.",
+      "rights": "Crown copyright; OGL v3.0 except otherwise stated (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/); verified rel=license and footer on the original GOV.UK HTML or, for CSV, exact official CSV preview linking the original file. Reuse only government-authored factual content in paraphrase; attribute the named government publisher, title/date and OGL. Exclude third-party quotations, logos, images and any otherwise restricted material; do not imply endorsement or Source admission.",
+      "lifecycle": "No accepted exact Source lifecycle/withdrawal readback; independent audience/purpose/operation and currentness review pending.",
+      "limitations": "India mission membership is not exact proof of BA charter purchase or flight operation; no use of CEO quote, workforce counts or issued numbers; no inference of current approvals or realised capacity.",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": [],
+        "main-static": [],
+        "independent-data-preparation": []
+      },
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "strand": "BA",
+      "original_strand_source_status": "candidate_not_admitted",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-BA-S06",
+      "url": "https://assets.publishing.service.gov.uk/media/69dcf2f1d3e08b8871b6663a/uk-ets-aviation-allocation-table-april-2026.csv",
+      "sha256": "ded371149222b47058521981e67dcd7cd860272aa132b8398319cb79d5a3963b",
+      "publisher": "Department for Energy Security and Net Zero",
+      "title": "UK ETS Aviation Allocation Table for the 2021 to 2025 allocation period (April 2026 revision; original file name)",
+      "document_date": "April 2026 (file name; no publication day asserted)",
+      "reporting_period": "Calendar scheme years 2021–2025, annual rows",
+      "scope": "UK ETS aircraft operator BRITISH AIRWAYS PLC, operator 1000647 CRCO 590; not consolidated IAG, subsidiaries or route-level",
+      "locator": "CSV physical line 31, row 30 excluding header; exact headers 2021, 2022, 2023, 2024, 2025, one row identified by Operator ID 1000647, Operator Name BRITISH AIRWAYS PLC, CRCO 590; see S07 for source title/rights and S08 for annual entitlement basis",
+      "retrieval_date": "2027-01-02",
+      "retrieval_utc": [
+        "2027-01-02T07:01Z",
+        "2027-01-02T07:01Z"
+      ],
+      "original_bytes": 7597,
+      "http_status": 200,
+      "content_type": "text/csv",
+      "double_fetch": {
+        "status_codes": [
+          200,
+          200
+        ],
+        "bytes": [
+          7597,
+          7597
+        ],
+        "sha256": [
+          "ded371149222b47058521981e67dcd7cd860272aa132b8398319cb79d5a3963b",
+          "ded371149222b47058521981e67dcd7cd860272aa132b8398319cb79d5a3963b"
+        ],
+        "retrieval_utc": [
+          "2027-01-02T07:01Z",
+          "2027-01-02T07:01Z"
+        ],
+        "identical": true
+      },
+      "source_status": "candidate_not_admitted",
+      "operation": "Research-only exact official source factual paraphrase and contextual comparison; no original/raw redistribution, permission grant, canonical or production mutation.",
+      "rights": "Crown copyright; OGL v3.0 except otherwise stated (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/); verified rel=license and footer on the original GOV.UK HTML or, for CSV, exact official CSV preview linking the original file. Reuse only government-authored factual content in paraphrase; attribute the named government publisher, title/date and OGL. Exclude third-party quotations, logos, images and any otherwise restricted material; do not imply endorsement or Source admission.",
+      "lifecycle": "No accepted exact Source lifecycle/withdrawal readback; independent audience/purpose/operation and currentness review pending.",
+      "limitations": "Original displayed integer allowance entitlement values, no unit in CSV header; S08 specifies entitlement basis. Not actual emissions, surrender, receipt, trade price, cost, payment or GVA. No closed predicate for allowances; contextual only.",
+      "prior_screen": {
+        "pairs": [
+          {
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+            "pointer": "$.records[9]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json#$.records[9]",
+            "source_id": null,
+            "pair_ref": "AV-RP-7556a3b842b80f2c384bf7",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "prior_sha256": "ded371149222b47058521981e67dcd7cd860272aa132b8398319cb79d5a3963b",
+            "same_url": true,
+            "same_digest": true
+          }
+        ],
+        "cross": [
+          {
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+            "pointer": "$.records[9]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json#$.records[9]",
+            "source_id": null,
+            "pair_ref": "AV-RP-7556a3b842b80f2c384bf7",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "prior_sha256": "ded371149222b47058521981e67dcd7cd860272aa132b8398319cb79d5a3963b",
+            "same_url": true,
+            "same_digest": true
+          },
+          {
+            "file": "2027-01-01-run-99-aviation-certification-retained-inventory.json",
+            "pointer": "$.exact_aviation_candidate_revision_pairs[9]",
+            "ref": "2027-01-01-run-99-aviation-certification-retained-inventory.json#$.exact_aviation_candidate_revision_pairs[9]",
+            "source_id": null,
+            "pair_ref": null,
+            "status": "retained candidate",
+            "lifecycle": null,
+            "prior_sha256": "ded371149222b47058521981e67dcd7cd860272aa132b8398319cb79d5a3963b",
+            "same_url": true,
+            "same_digest": true
+          }
+        ],
+        "holds": [],
+        "main-static": [],
+        "independent-data-preparation": []
+      },
+      "comparison_disposition": "Exact URL/digest match is comparator only, not equivalence or eligibility",
+      "strand": "BA",
+      "original_strand_source_status": "candidate_not_admitted",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-BA-S07",
+      "url": "https://www.gov.uk/csv-preview/69dcf2f1d3e08b8871b6663a/uk-ets-aviation-allocation-table-april-2026.csv",
+      "sha256": "b8bb1531d0ed616b05f6148363709fc221a66901133a7c83414deeecfc0c21c7",
+      "publisher": "GOV.UK official CSV viewer / Department for Energy Security and Net Zero",
+      "title": "UK ETS Aviation Allocation Table for the 2021 to 2025 allocation period",
+      "document_date": "No independent publication date on preview; retrieved 2027-01-02",
+      "reporting_period": "Calendar scheme years 2021–2025",
+      "scope": "Original CSV viewer and licence notice for UK ETS aviation table",
+      "locator": "HTML table row with BRITISH AIRWAYS PLC; Operator ID and CRCO; download CSV link equals S06 URL; table title and footer rel=license",
+      "retrieval_date": "2027-01-02",
+      "retrieval_utc": [
+        "2027-01-02T07:02Z",
+        "2027-01-02T07:02Z"
+      ],
+      "original_bytes": 125578,
+      "http_status": 200,
+      "content_type": "text/html",
+      "double_fetch": {
+        "status_codes": [
+          200,
+          200
+        ],
+        "bytes": [
+          125578,
+          125578
+        ],
+        "sha256": [
+          "b8bb1531d0ed616b05f6148363709fc221a66901133a7c83414deeecfc0c21c7",
+          "b8bb1531d0ed616b05f6148363709fc221a66901133a7c83414deeecfc0c21c7"
+        ],
+        "retrieval_utc": [
+          "2027-01-02T07:02Z",
+          "2027-01-02T07:02Z"
+        ],
+        "identical": true
+      },
+      "source_status": "candidate_not_admitted",
+      "operation": "Research-only exact official source factual paraphrase and contextual comparison; no original/raw redistribution, permission grant, canonical or production mutation.",
+      "rights": "Crown copyright; OGL v3.0 except otherwise stated (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/); verified rel=license and footer on the original GOV.UK HTML or, for CSV, exact official CSV preview linking the original file. Reuse only government-authored factual content in paraphrase; attribute the named government publisher, title/date and OGL. Exclude third-party quotations, logos, images and any otherwise restricted material; do not imply endorsement or Source admission.",
+      "lifecycle": "No accepted exact Source lifecycle/withdrawal readback; independent audience/purpose/operation and currentness review pending.",
+      "limitations": "Rendered official preview is secondary representation of exact original CSV, not independent count; rights and scope context only.",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": [],
+        "main-static": [],
+        "independent-data-preparation": []
+      },
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "strand": "BA",
+      "original_strand_source_status": "candidate_not_admitted",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-BA-S08",
+      "url": "https://www.gov.uk/government/publications/participating-in-the-uk-ets/participating-in-the-uk-ets",
+      "sha256": "cefb89fde1d93536e6b8c9b7babe073cff19ed052abb16e7251d90a17295bc2f",
+      "publisher": "Department for Energy Security and Net Zero",
+      "title": "Participating in the UK ETS",
+      "document_date": "Updated 2026-12-22 (HTML public-updated metadata)",
+      "reporting_period": "2021–2025 entitlement window and phase-out from 2026",
+      "scope": "UK ETS aviation free allocation entitlements, general scheme basis",
+      "locator": "HTML heading Free allocation of allowances - aviation, paragraphs 1 and 2 of section, plus footer OGL",
+      "retrieval_date": "2027-01-02",
+      "retrieval_utc": [
+        "2027-01-02T07:03Z",
+        "2027-01-02T07:03Z"
+      ],
+      "original_bytes": 133574,
+      "http_status": 200,
+      "content_type": "text/html",
+      "double_fetch": {
+        "status_codes": [
+          200,
+          200
+        ],
+        "bytes": [
+          133574,
+          133574
+        ],
+        "sha256": [
+          "cefb89fde1d93536e6b8c9b7babe073cff19ed052abb16e7251d90a17295bc2f",
+          "cefb89fde1d93536e6b8c9b7babe073cff19ed052abb16e7251d90a17295bc2f"
+        ],
+        "retrieval_utc": [
+          "2027-01-02T07:03Z",
+          "2027-01-02T07:03Z"
+        ],
+        "identical": true
+      },
+      "source_status": "candidate_not_admitted",
+      "operation": "Research-only exact official source factual paraphrase and contextual comparison; no original/raw redistribution, permission grant, canonical or production mutation.",
+      "rights": "Crown copyright; OGL v3.0 except otherwise stated (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/); verified rel=license and footer on the original GOV.UK HTML or, for CSV, exact official CSV preview linking the original file. Reuse only government-authored factual content in paraphrase; attribute the named government publisher, title/date and OGL. Exclude third-party quotations, logos, images and any otherwise restricted material; do not imply endorsement or Source admission.",
+      "lifecycle": "No accepted exact Source lifecycle/withdrawal readback; independent audience/purpose/operation and currentness review pending.",
+      "limitations": "Sector regulatory scope only; not operator-specific compliance, cost or emissions. No source owner admission.",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": [],
+        "main-static": [],
+        "independent-data-preparation": []
+      },
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "strand": "BA",
+      "original_strand_source_status": "candidate_not_admitted",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-UKA-S-section2223",
+      "url": "https://www.transport.gov.scot/media/53705/transport-scotland-section-70-return-2022-23.pdf",
+      "sha256": "2130ce002847c0f660ae1890f7e1e5bf3d134fe4e3937ee58507076cf1870a54",
+      "bytes": 405547,
+      "retrieval_date": "2027-01-02",
+      "capture_validation": "Two independent direct GETs HTTP 200 application/pdf; byte-for-byte identical and SHA-256 verified. Raw originals not delivered.",
+      "status": "candidate_not_admitted",
+      "exact_prior_screen_counts": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "lifecycle": "Independent Source status, allowed operation, purpose, audience, lifecycle, revision currentness and withdrawal unknown; no assumed admission or reactivation.",
+      "publisher": "Transport Scotland (Scottish Government)",
+      "title": "Section 70 Grant Payments In accordance with: Transport (Scotland) Act 2001 Section 70(4), Financial Year 2022-23 (SG/2023/102)",
+      "document_date": "2023-07-10",
+      "date_basis": "Publication landing date; PDF final-page publication month corresponds, not the reporting period.",
+      "publication_landing_url": "https://www.transport.gov.scot/publication/transport-scotland-section-70-return-2022-23/",
+      "reporting_period": "2022-04-01/2023-03-31",
+      "scope": "Transport Scotland statutory Section 70(4) grant payments; air services Air Discount Scheme and Subsidised Air Services for Highlands and Islands regional connectivity. Excludes other transport, other funding authorities, all-UK aviation output and total company finances.",
+      "locator": "PDF p. 2, Air Services - Air Discount Scheme and Air Services - Subsidised Air Services, grant recipient and Total columns; final PDF p. 19 rights.",
+      "rights": "PDF final page 19: Crown copyright, reuse free under Open Government Licence excluding logos/images and identified third-party material; Transport Scotland official statutory payment records are agency-authored. No third-party claim identified in selected pages. Independent use review still required.",
+      "rights_reference": "https://www.transport.gov.scot/media/53705/transport-scotland-section-70-return-2022-23.pdf PDF p. 19; https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ ; https://www.transport.gov.scot/terms-conditions/",
+      "operation": "Bounded official grant facts and contextual descriptions, independent review only. No raw redistribution or admission.",
+      "limitations": "Monetary unit not labelled in PDF tables or original text. Historical context, not typed GBP; do not adopt inferred unit. Route Development Fund distinct, not included in ADS or PSO grant totals.",
+      "strand": "UKA",
+      "original_strand_source_status": "candidate_not_admitted",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-UKA-S-section2324",
+      "url": "https://www.transport.gov.scot/media/piwl5vgr/transport-scotland-section-70-return-2023-24.pdf",
+      "sha256": "4224c09c53bfb36ac9020127a057e4ff54621d18bac482e7f155331b4bba3a77",
+      "bytes": 362851,
+      "retrieval_date": "2027-01-02",
+      "capture_validation": "Two independent direct GETs HTTP 200 application/pdf; byte-for-byte identical and SHA-256 verified. Raw originals not delivered.",
+      "status": "candidate_not_admitted",
+      "exact_prior_screen_counts": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "lifecycle": "Independent Source status, allowed operation, purpose, audience, lifecycle, revision currentness and withdrawal unknown; no assumed admission or reactivation.",
+      "publisher": "Transport Scotland (Scottish Government)",
+      "title": "Section 70 Grant Payments In accordance with: Transport (Scotland) Act 2001 Section 70(4), Financial Year 2023-24 (SG/2024/80)",
+      "document_date": "2024-06-28",
+      "date_basis": "Publication landing date; PDF final-page publication month corresponds, not the reporting period.",
+      "publication_landing_url": "https://www.transport.gov.scot/publication/transport-scotland-section-70-return-2023-24/",
+      "reporting_period": "2023-04-01/2024-03-31",
+      "scope": "Transport Scotland statutory Section 70(4) grant payments; air services Air Discount Scheme and Subsidised Air Services for Highlands and Islands regional connectivity. Excludes other transport, other funding authorities, all-UK aviation output and total company finances.",
+      "locator": "PDF p. 3, Air Services - Air Discount Scheme and Air Services - Subsidised Air Services, grant recipient and Total columns; final PDF p. 26 rights.",
+      "rights": "PDF final page 26: Crown copyright, reuse free under Open Government Licence excluding logos/images and identified third-party material; Transport Scotland official statutory payment records are agency-authored. No third-party claim identified in selected pages. Independent use review still required.",
+      "rights_reference": "https://www.transport.gov.scot/media/piwl5vgr/transport-scotland-section-70-return-2023-24.pdf PDF p. 26; https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ ; https://www.transport.gov.scot/terms-conditions/",
+      "operation": "Bounded official grant facts and contextual descriptions, independent review only. No raw redistribution or admission.",
+      "limitations": "Monetary unit not labelled in PDF tables or original text. Historical context, not typed GBP; request explicit unit confirmation.",
+      "strand": "UKA",
+      "original_strand_source_status": "candidate_not_admitted",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-UKA-S-section2425",
+      "url": "https://www.transport.gov.scot/media/haknohqi/transport-scotland-section-70-return-2024-25.pdf",
+      "sha256": "b32099da7373872924047ac3c87dce899fbb9e444093f504db5eb9fa585ec911",
+      "bytes": 410301,
+      "retrieval_date": "2027-01-02",
+      "capture_validation": "Two independent direct GETs HTTP 200 application/pdf; byte-for-byte identical and SHA-256 verified. Raw originals not delivered.",
+      "status": "candidate_not_admitted",
+      "exact_prior_screen_counts": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "lifecycle": "Independent Source status, allowed operation, purpose, audience, lifecycle, revision currentness and withdrawal unknown; no assumed admission or reactivation.",
+      "publisher": "Transport Scotland (Scottish Government)",
+      "title": "Section 70 Grant Payments In accordance with: Transport (Scotland) Act 2001 Section 70(4), Financial Year 2024-25 (SG/2025/318)",
+      "document_date": "2025-12-19",
+      "date_basis": "Publication landing date; PDF final-page publication month corresponds, not the reporting period.",
+      "publication_landing_url": "https://www.transport.gov.scot/publication/transport-scotland-section-70-return-2024-25/",
+      "reporting_period": "2024-04-01/2025-03-31",
+      "scope": "Transport Scotland statutory Section 70(4) grant payments; air services Air Discount Scheme and Subsidised Air Services for Highlands and Islands regional connectivity. Excludes other transport, other funding authorities, all-UK aviation output and total company finances.",
+      "locator": "PDF p. 3, Air Services - Air Discount Scheme and Air Services - Subsidised Air Services, grant recipient and Total columns; final PDF p. 22 rights.",
+      "rights": "PDF final page 22: Crown copyright, reuse free under Open Government Licence excluding logos/images and identified third-party material; Transport Scotland official statutory payment records are agency-authored. No third-party claim identified in selected pages. Independent use review still required.",
+      "rights_reference": "https://www.transport.gov.scot/media/haknohqi/transport-scotland-section-70-return-2024-25.pdf PDF p. 22; https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ ; https://www.transport.gov.scot/terms-conditions/",
+      "operation": "Bounded official grant facts and contextual descriptions, independent review only. No raw redistribution or admission.",
+      "limitations": "Page 3 carries explicit £ on Accessibility and Subsidised Air Services totals; ADS total itself unprefixed, same grant-report currency context but independent selector review needed. No cash/accrual definition beyond statutory grant payments.",
+      "strand": "UKA",
+      "original_strand_source_status": "candidate_not_admitted",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-UKA-S-section2526",
+      "url": "https://www.transport.gov.scot/media/ayaergxo/transport-scotland-section-70-return-2025-26.pdf",
+      "sha256": "f3d45bb5e51960eaf9367d114e45b5316989e28dfbad6535e510929514f07e93",
+      "bytes": 398405,
+      "retrieval_date": "2027-01-02",
+      "capture_validation": "Two independent direct GETs HTTP 200 application/pdf; byte-for-byte identical and SHA-256 verified. Raw originals not delivered.",
+      "status": "candidate_not_admitted",
+      "exact_prior_screen_counts": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "lifecycle": "Independent Source status, allowed operation, purpose, audience, lifecycle, revision currentness and withdrawal unknown; no assumed admission or reactivation.",
+      "publisher": "Transport Scotland (Scottish Government)",
+      "title": "Section 70 Grant Payments In accordance with: Transport (Scotland) Act 2001 Section 70(4), Financial Year 2025-26 (SG/2026/149)",
+      "document_date": "2026-07-31",
+      "date_basis": "Publication landing date; PDF final-page publication month corresponds, not the reporting period.",
+      "publication_landing_url": "https://www.transport.gov.scot/publication/transport-scotland-section-70-return-2025-26/",
+      "reporting_period": "2025-04-01/2026-03-31",
+      "scope": "Transport Scotland statutory Section 70(4) grant payments; air services Air Discount Scheme and Subsidised Air Services for Highlands and Islands regional connectivity. Excludes other transport, other funding authorities, all-UK aviation output and total company finances.",
+      "locator": "PDF p. 3, Air Services - Air Discount Scheme and Air Services - Subsidised Air Services, grant recipient and Total columns; final PDF p. 18 rights.",
+      "rights": "PDF final page 18: Crown copyright, reuse free under Open Government Licence excluding logos/images and identified third-party material; Transport Scotland official statutory payment records are agency-authored. No third-party claim identified in selected pages. Independent use review still required.",
+      "rights_reference": "https://www.transport.gov.scot/media/ayaergxo/transport-scotland-section-70-return-2025-26.pdf PDF p. 18; https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ ; https://www.transport.gov.scot/terms-conditions/",
+      "operation": "Bounded official grant facts and contextual descriptions, independent review only. No raw redistribution or admission.",
+      "limitations": "Page 3 displays both scheme totals explicitly prefixed £. Report is actual grant payments under section 70(4), not enterprise income, route-level subsidy allocation, UK industry output or public subsidy all sources.",
+      "strand": "UKA",
+      "original_strand_source_status": "candidate_not_admitted",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-UKA-S-ads2325",
+      "url": "https://www.gov.scot/publications/foi-202500475543/",
+      "sha256": "9bf1a8960e37ffdabd98d07c4e0b3ff089cd66f66d328734a4889eb99bb45c61",
+      "bytes": 33902,
+      "retrieval_date": "2027-01-02",
+      "capture_validation": "Two independent direct GETs HTTP 200 text/html; byte-for-byte identical and SHA-256 verified. Raw originals not delivered.",
+      "status": "candidate_not_admitted",
+      "exact_prior_screen_counts": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "lifecycle": "Independent Source status, allowed operation, purpose, audience, lifecycle, revision currentness and withdrawal unknown; no assumed admission or reactivation.",
+      "publisher": "Scottish Government; Transport Scotland administrative information, EIR response",
+      "title": "Transport Scotland Air Discount Scheme and air fares: EIR release (FOI/202500475543)",
+      "document_date": "2025-10-20",
+      "date_basis": "Published date; response 2025-08-11 to request received 2025-07-11.",
+      "reporting_period": "2022-04-01/2023-03-31; 2023-04-01/2024-03-31; 2024-04-01/2025-03-31",
+      "scope": "Transport Scotland/Scottish Government Air Discount Scheme actual claims paid, administrative costs and recoveries, not statutory grant-report totals.",
+      "locator": "HTML main content Response, headings 2022-23, 2023-24, 2024-25; Cost / Amount (£) tables and paragraphs explaining accounting basis; footer licence.",
+      "rights": "Original HTML footer Crown copyright, Open Government Licence v3.0 except graphic assets and otherwise stated material; selected EIR response official agency statements, no third-party copyright attribution in selected passage.",
+      "rights_reference": "https://www.gov.scot/publications/foi-202500475543/ (footer); https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "operation": "Candidate official administrative facts and accounting/perimeter reconciliation only; not grant/permission or new source.",
+      "limitations": "FY2022/23 cost table components do not sum to printed Total; no corrected value adopted. Actual claims paid may fall in later period than underlying claim; ticket purchase rather than travel date; actual amounts may differ from formal accrual accounts; island split not held.",
+      "strand": "UKA",
+      "original_strand_source_status": "candidate_not_admitted",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R123-UKA-S-loganair2526",
+      "url": "https://www.gov.scot/publications/foi-202600509459/",
+      "sha256": "6fb01d47152d51081ae3a91dba11693b8f853696c2e5374dd256f4d1b23ef48d",
+      "bytes": 28876,
+      "retrieval_date": "2027-01-02",
+      "capture_validation": "Two independent direct GETs HTTP 200 text/html; byte-for-byte identical and SHA-256 verified. Raw originals not delivered.",
+      "status": "candidate_not_admitted",
+      "exact_prior_screen_counts": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "lifecycle": "Independent Source status, allowed operation, purpose, audience, lifecycle, revision currentness and withdrawal unknown; no assumed admission or reactivation.",
+      "publisher": "Scottish Government; Transport Scotland administrative information, EIR response",
+      "title": "Transport Scotland - Financial support provided to Loganair Limited: EIR release (FOI/202600509459)",
+      "document_date": "2026-07-28",
+      "date_basis": "Published date; request received 2026-03-04; response 2026-03-26 before FY25/26 end.",
+      "reporting_period": "Most recent completed financial year as requested March 2026; no explicit response-year label; hold.",
+      "scope": "Named grant recipient Loganair Limited; listed support; no same-year binding adopted.",
+      "locator": "HTML main content Information requested and Response, three bullets; date received/responded; footer licence.",
+      "rights": "Original HTML footer Crown copyright, Open Government Licence v3.0 except graphic assets and otherwise stated material; selected EIR response official agency statements, no third-party copyright attribution in selected passage.",
+      "rights_reference": "https://www.gov.scot/publications/foi-202600509459/ (footer); https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "operation": "Candidate official administrative facts and accounting/perimeter reconciliation only; not grant/permission or new source.",
+      "limitations": "Response lacks exact labelled fiscal year, and printed £13,178,045.22 repeats earlier FY24/25 ADS amount; £7,176,706.27 is specific lifeline funding, differs £0.27 from FY24/25 statutory Loganair PSO total. No later period assumption or corrected figure adopted.",
+      "strand": "UKA",
+      "original_strand_source_status": "candidate_not_admitted",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    }
+  ],
+  "deduplicated_exact_revision_pairs": [
+    {
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2022_V-11-25.pdf",
+      "sha256": "23191f56c7d9186dd33039669aa56c2919dc465f6279668fdca900c4033d3bbc",
+      "source_ids": [
+        "R123-EZY-S-COMP22B"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2023_V-11-25.pdf",
+      "sha256": "ac6873cddba02633a7aa1170f57403741cc4e739f905d7df875942cb429f9dc8",
+      "source_ids": [
+        "R123-EZY-S-COMP23B"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2024_0.pdf",
+      "sha256": "4ef1b480b3aa4c0e1e98d6d511828b434dae3bae292cf9cb18c563a27a881258",
+      "source_ids": [
+        "R123-EZY-S-COMP24"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/eclairages_27_juillet_2025.pdf",
+      "sha256": "bda5e8b5f44ec596c879b3c197de7bfe375efb04f633a2426cc190112a9eae94",
+      "source_ids": [
+        "R123-EZY-S-LOW24"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/publications/Bulletin_Statistiques_trafic_aerien_2023.pdf",
+      "sha256": "6954b5d29a8fdbd1fc1f61d824b6c53fa85de990e510dc7102c587e853566a10",
+      "source_ids": [
+        "R123-EZY-S-FR23"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/bulletin_statistiques_2024_vweb.pdf",
+      "sha256": "508b32e02160b2d31e26b2e2a7180258ad24ca571a43dc28bac080bd208a0382",
+      "source_ids": [
+        "R123-EZY-S-FR24"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf",
+      "sha256": "0378d3d3d8cb14e245daef185f716cb07dbed617df092cfe48edda8125c20837",
+      "source_ids": [
+        "R123-EZY-S-FR25"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://ec.europa.eu/competition/mergers/cases1/202521/M_11071_10629026_20256_3.pdf",
+      "sha256": "8f26d2f1f3042531e172382cd9bf26ed4385388d0a824edc584a148a82c8f891",
+      "source_ids": [
+        "R123-EZY-S-ECDEC"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_24_6123/IP_24_6123_EN.pdf",
+      "sha256": "a031c66f3c70f20d5a57110182789d1334a7c04bb93daeb61f016d762da008c6",
+      "source_ids": [
+        "R123-EZY-S-ECPR"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/greater-together-la-the-largest-ever-uk-trade-mission-to-the-us-attracts-major-corporate-sponsors",
+      "sha256": "919721148778fa51ae631030c61444d104423f127844ebb1f8cedc84af37fb31",
+      "source_ids": [
+        "R123-BA-S01"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/largest-ever-uk-business-delegation-to-the-us-launches-greater-together-los-angeles",
+      "sha256": "8fb9b1a63399673f8acd17a9ccf2d3cf4118f5c95b9faae08e3b6ddad7a5371b",
+      "source_ids": [
+        "R123-BA-S02"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/great-futures-trade-mission-to-riyadh-attracts-major-corporate-sponsors",
+      "sha256": "d018ee3f66f0e0227c353b012639b1919361c17a3a460b66061a1f26dc16b138",
+      "source_ids": [
+        "R123-BA-S03"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/deputy-pm-leads-largest-uk-business-delegation-for-over-a-decade",
+      "sha256": "7b06c56e7ef84a231c22a095b9bafbc7616dcd26a1a62d78801ffcda3ae94dcd",
+      "source_ids": [
+        "R123-BA-S04"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/prime-minister-embarks-on-first-major-trade-mission-to-india",
+      "sha256": "1b34d3fc2257a6da427af6e3bc4ca081580ae84832e4e193e454e29eba5b801b",
+      "source_ids": [
+        "R123-BA-S05"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/69dcf2f1d3e08b8871b6663a/uk-ets-aviation-allocation-table-april-2026.csv",
+      "sha256": "ded371149222b47058521981e67dcd7cd860272aa132b8398319cb79d5a3963b",
+      "source_ids": [
+        "R123-BA-S06"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/csv-preview/69dcf2f1d3e08b8871b6663a/uk-ets-aviation-allocation-table-april-2026.csv",
+      "sha256": "b8bb1531d0ed616b05f6148363709fc221a66901133a7c83414deeecfc0c21c7",
+      "source_ids": [
+        "R123-BA-S07"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/participating-in-the-uk-ets/participating-in-the-uk-ets",
+      "sha256": "cefb89fde1d93536e6b8c9b7babe073cff19ed052abb16e7251d90a17295bc2f",
+      "source_ids": [
+        "R123-BA-S08"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.transport.gov.scot/media/53705/transport-scotland-section-70-return-2022-23.pdf",
+      "sha256": "2130ce002847c0f660ae1890f7e1e5bf3d134fe4e3937ee58507076cf1870a54",
+      "source_ids": [
+        "R123-UKA-S-section2223"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.transport.gov.scot/media/piwl5vgr/transport-scotland-section-70-return-2023-24.pdf",
+      "sha256": "4224c09c53bfb36ac9020127a057e4ff54621d18bac482e7f155331b4bba3a77",
+      "source_ids": [
+        "R123-UKA-S-section2324"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.transport.gov.scot/media/haknohqi/transport-scotland-section-70-return-2024-25.pdf",
+      "sha256": "b32099da7373872924047ac3c87dce899fbb9e444093f504db5eb9fa585ec911",
+      "source_ids": [
+        "R123-UKA-S-section2425"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.transport.gov.scot/media/ayaergxo/transport-scotland-section-70-return-2025-26.pdf",
+      "sha256": "f3d45bb5e51960eaf9367d114e45b5316989e28dfbad6535e510929514f07e93",
+      "source_ids": [
+        "R123-UKA-S-section2526"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.scot/publications/foi-202500475543/",
+      "sha256": "9bf1a8960e37ffdabd98d07c4e0b3ff089cd66f66d328734a4889eb99bb45c61",
+      "source_ids": [
+        "R123-UKA-S-ads2325"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.scot/publications/foi-202600509459/",
+      "sha256": "6fb01d47152d51081ae3a91dba11693b8f853696c2e5374dd256f4d1b23ef48d",
+      "source_ids": [
+        "R123-UKA-S-loganair2526"
+      ],
+      "status": "candidate_not_admitted"
+    }
+  ],
+  "source_screen": [
+    {
+      "strand": "EZJ",
+      "source_id": "R123-EZY-S-COMP22B",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2022_V-11-25.pdf",
+      "sha256": "23191f56c7d9186dd33039669aa56c2919dc465f6279668fdca900c4033d3bbc",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "EZJ",
+      "source_id": "R123-EZY-S-COMP23B",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2023_V-11-25.pdf",
+      "sha256": "ac6873cddba02633a7aa1170f57403741cc4e739f905d7df875942cb429f9dc8",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "EZJ",
+      "source_id": "R123-EZY-S-COMP24",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2024_0.pdf",
+      "sha256": "4ef1b480b3aa4c0e1e98d6d511828b434dae3bae292cf9cb18c563a27a881258",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "EZJ",
+      "source_id": "R123-EZY-S-LOW24",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/eclairages_27_juillet_2025.pdf",
+      "sha256": "bda5e8b5f44ec596c879b3c197de7bfe375efb04f633a2426cc190112a9eae94",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "EZJ",
+      "source_id": "R123-EZY-S-FR23",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/publications/Bulletin_Statistiques_trafic_aerien_2023.pdf",
+      "sha256": "6954b5d29a8fdbd1fc1f61d824b6c53fa85de990e510dc7102c587e853566a10",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "EZJ",
+      "source_id": "R123-EZY-S-FR24",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/bulletin_statistiques_2024_vweb.pdf",
+      "sha256": "508b32e02160b2d31e26b2e2a7180258ad24ca571a43dc28bac080bd208a0382",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "EZJ",
+      "source_id": "R123-EZY-S-FR25",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf",
+      "sha256": "0378d3d3d8cb14e245daef185f716cb07dbed617df092cfe48edda8125c20837",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "EZJ",
+      "source_id": "R123-EZY-S-ECDEC",
+      "url": "https://ec.europa.eu/competition/mergers/cases1/202521/M_11071_10629026_20256_3.pdf",
+      "sha256": "8f26d2f1f3042531e172382cd9bf26ed4385388d0a824edc584a148a82c8f891",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "EZJ",
+      "source_id": "R123-EZY-S-ECPR",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_24_6123/IP_24_6123_EN.pdf",
+      "sha256": "a031c66f3c70f20d5a57110182789d1334a7c04bb93daeb61f016d762da008c6",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "BA",
+      "source_id": "R123-BA-S01",
+      "url": "https://www.gov.uk/government/news/greater-together-la-the-largest-ever-uk-trade-mission-to-the-us-attracts-major-corporate-sponsors",
+      "sha256": "919721148778fa51ae631030c61444d104423f127844ebb1f8cedc84af37fb31",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "BA",
+      "source_id": "R123-BA-S02",
+      "url": "https://www.gov.uk/government/news/largest-ever-uk-business-delegation-to-the-us-launches-greater-together-los-angeles",
+      "sha256": "8fb9b1a63399673f8acd17a9ccf2d3cf4118f5c95b9faae08e3b6ddad7a5371b",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "BA",
+      "source_id": "R123-BA-S03",
+      "url": "https://www.gov.uk/government/news/great-futures-trade-mission-to-riyadh-attracts-major-corporate-sponsors",
+      "sha256": "d018ee3f66f0e0227c353b012639b1919361c17a3a460b66061a1f26dc16b138",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "BA",
+      "source_id": "R123-BA-S04",
+      "url": "https://www.gov.uk/government/news/deputy-pm-leads-largest-uk-business-delegation-for-over-a-decade",
+      "sha256": "7b06c56e7ef84a231c22a095b9bafbc7616dcd26a1a62d78801ffcda3ae94dcd",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "BA",
+      "source_id": "R123-BA-S05",
+      "url": "https://www.gov.uk/government/news/prime-minister-embarks-on-first-major-trade-mission-to-india",
+      "sha256": "1b34d3fc2257a6da427af6e3bc4ca081580ae84832e4e193e454e29eba5b801b",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "BA",
+      "source_id": "R123-BA-S06",
+      "url": "https://assets.publishing.service.gov.uk/media/69dcf2f1d3e08b8871b6663a/uk-ets-aviation-allocation-table-april-2026.csv",
+      "sha256": "ded371149222b47058521981e67dcd7cd860272aa132b8398319cb79d5a3963b",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [
+        {
+          "comparator": "pairs",
+          "hits": [
+            {
+              "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+              "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+              "pointer": "$.records[9]",
+              "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json#$.records[9]",
+              "status": "retained candidate",
+              "prior_sha256": "ded371149222b47058521981e67dcd7cd860272aa132b8398319cb79d5a3963b",
+              "same_url": true,
+              "same_digest": true
+            }
+          ]
+        },
+        {
+          "comparator": "cross",
+          "hits": [
+            {
+              "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+              "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+              "pointer": "$.records[9]",
+              "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json#$.records[9]",
+              "status": "retained candidate",
+              "prior_sha256": "ded371149222b47058521981e67dcd7cd860272aa132b8398319cb79d5a3963b",
+              "same_url": true,
+              "same_digest": true
+            },
+            {
+              "file": "2027-01-01-run-99-aviation-certification-retained-inventory.json",
+              "blob": "f2003efff48dc331d2d8412da98b737fec89b722",
+              "pointer": "$.exact_aviation_candidate_revision_pairs[9]",
+              "ref": "2027-01-01-run-99-aviation-certification-retained-inventory.json#$.exact_aviation_candidate_revision_pairs[9]",
+              "status": "retained candidate",
+              "prior_sha256": "ded371149222b47058521981e67dcd7cd860272aa132b8398319cb79d5a3963b",
+              "same_url": true,
+              "same_digest": true
+            }
+          ]
+        }
+      ],
+      "qualification": "Exact URL/digest match is comparator only, not equivalence or eligibility"
+    },
+    {
+      "strand": "BA",
+      "source_id": "R123-BA-S07",
+      "url": "https://www.gov.uk/csv-preview/69dcf2f1d3e08b8871b6663a/uk-ets-aviation-allocation-table-april-2026.csv",
+      "sha256": "b8bb1531d0ed616b05f6148363709fc221a66901133a7c83414deeecfc0c21c7",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "BA",
+      "source_id": "R123-BA-S08",
+      "url": "https://www.gov.uk/government/publications/participating-in-the-uk-ets/participating-in-the-uk-ets",
+      "sha256": "cefb89fde1d93536e6b8c9b7babe073cff19ed052abb16e7251d90a17295bc2f",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKA",
+      "source_id": "R123-UKA-S-section2223",
+      "url": "https://www.transport.gov.scot/media/53705/transport-scotland-section-70-return-2022-23.pdf",
+      "sha256": "2130ce002847c0f660ae1890f7e1e5bf3d134fe4e3937ee58507076cf1870a54",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKA",
+      "source_id": "R123-UKA-S-section2324",
+      "url": "https://www.transport.gov.scot/media/piwl5vgr/transport-scotland-section-70-return-2023-24.pdf",
+      "sha256": "4224c09c53bfb36ac9020127a057e4ff54621d18bac482e7f155331b4bba3a77",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKA",
+      "source_id": "R123-UKA-S-section2425",
+      "url": "https://www.transport.gov.scot/media/haknohqi/transport-scotland-section-70-return-2024-25.pdf",
+      "sha256": "b32099da7373872924047ac3c87dce899fbb9e444093f504db5eb9fa585ec911",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKA",
+      "source_id": "R123-UKA-S-section2526",
+      "url": "https://www.transport.gov.scot/media/ayaergxo/transport-scotland-section-70-return-2025-26.pdf",
+      "sha256": "f3d45bb5e51960eaf9367d114e45b5316989e28dfbad6535e510929514f07e93",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKA",
+      "source_id": "R123-UKA-S-ads2325",
+      "url": "https://www.gov.scot/publications/foi-202500475543/",
+      "sha256": "9bf1a8960e37ffdabd98d07c4e0b3ff089cd66f66d328734a4889eb99bb45c61",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKA",
+      "source_id": "R123-UKA-S-loganair2526",
+      "url": "https://www.gov.scot/publications/foi-202600509459/",
+      "sha256": "6fb01d47152d51081ae3a91dba11693b8f853696c2e5374dd256f4d1b23ef48d",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    }
+  ],
+  "capture_attempts": [
+    {
+      "strand": "EZJ",
+      "kind": "blocked_attempts",
+      "capture": {
+        "attempt_id": "R123-EZY-H-E24PDF",
+        "url": "https://www.enac.gov.it/app/uploads/2025/07/Dati-di-traffico-2024-v.0.7_cover_c.pdf",
+        "sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+        "double_fetch_sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+        "http_status": [
+          200,
+          200
+        ],
+        "content_type": "application/pdf",
+        "bytes": [
+          23167387,
+          23167387
+        ],
+        "retrieval_date": "2027-01-02",
+        "locator": "2024 Dati di traffico, carrier tables §5.1",
+        "status": "hold_not_indexed",
+        "reason": "Exact Italian ENAC report reusable licence not established; no atomic or contextual facts extracted."
+      }
+    },
+    {
+      "strand": "EZJ",
+      "kind": "blocked_attempts",
+      "capture": {
+        "attempt_id": "R123-EZY-H-E25PDF",
+        "url": "https://www.enac.gov.it/app/uploads/2026/05/Dati-di-traffico-2025-v.0.7.pdf",
+        "sha256": "f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729",
+        "double_fetch_sha256": "f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729",
+        "http_status": [
+          200,
+          200
+        ],
+        "content_type": "application/pdf",
+        "bytes": [
+          20195613,
+          20195613
+        ],
+        "retrieval_date": "2027-01-02",
+        "locator": "2025 Dati di traffico, carrier tables",
+        "status": "hold_not_indexed",
+        "reason": "Exact Italian ENAC report reusable licence not established; no atomic or contextual facts extracted."
+      }
+    },
+    {
+      "strand": "EZJ",
+      "kind": "blocked_attempts",
+      "capture": {
+        "attempt_id": "R123-EZY-H-E23LAND",
+        "url": "https://www.enac.gov.it/pubblicazioni/dati-di-traffico-2023/",
+        "sha256": "07fd13d0baa31785c054715c77e17095d6b2ef80f6fa76fd9b0cc395f1654933",
+        "double_fetch_sha256": "a271f8d98526eff20dbf40691b2589ab66cc0deb9f7a3a8eb7fc44068d19d70d",
+        "http_status": [
+          200,
+          200
+        ],
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": [
+          127249,
+          127249
+        ],
+        "retrieval_date": "2027-01-02",
+        "locator": "2023 Dati di traffico publication landing",
+        "status": "hold_not_indexed",
+        "reason": "Raw hash drift; 2023 landing links to query-bearing Google Drive view, do not fetch/assume source rights."
+      }
+    },
+    {
+      "strand": "EZJ",
+      "kind": "blocked_attempts",
+      "capture": {
+        "attempt_id": "R123-EZY-H-E24LAND",
+        "url": "https://www.enac.gov.it/pubblicazioni/dati-di-traffico-2024/",
+        "sha256": "515f310bad0513338ffa0e3d1fb0574cdb59d466f7e39374f26efdfeea5ef6ad",
+        "double_fetch_sha256": "af1b06a76804e35d43aa6d9b18b2b9d371ee7682070904b73a881d12eade56d0",
+        "http_status": [
+          200,
+          200
+        ],
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": [
+          126992,
+          126992
+        ],
+        "retrieval_date": "2027-01-02",
+        "locator": "2024 Dati di traffico landing",
+        "status": "hold_not_indexed",
+        "reason": "Raw hash drift; PDF rights unresolved."
+      }
+    },
+    {
+      "strand": "EZJ",
+      "kind": "blocked_attempts",
+      "capture": {
+        "attempt_id": "R123-EZY-H-E25LAND",
+        "url": "https://www.enac.gov.it/pubblicazioni/dati-di-traffico-2025/",
+        "sha256": "1a1db3a13474c096654ee1900b6e1f702d0eb8718d1a94f56da287aa49c92972",
+        "double_fetch_sha256": "04a8e539851cf055bbcd8dd29e4832a1b35701966f87ef578fa0fa9d559c7f4f",
+        "http_status": [
+          200,
+          200
+        ],
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": [
+          127628,
+          127628
+        ],
+        "retrieval_date": "2027-01-02",
+        "locator": "2025 Dati di traffico landing",
+        "status": "hold_not_indexed",
+        "reason": "Raw hash drift; PDF rights unresolved."
+      }
+    },
+    {
+      "strand": "EZJ",
+      "kind": "blocked_attempts",
+      "capture": {
+        "attempt_id": "R123-EZY-H-ENACOD",
+        "url": "https://www.enac.gov.it/open-data/",
+        "sha256": "776451b69da192ec0b1706a5294f11c20fdb90bc01459114f62f2dad408b7a59",
+        "double_fetch_sha256": "a3d2dcf3e26837b849bc8f903bba1c728d90a718c870679f54a319085011c812",
+        "http_status": [
+          200,
+          200
+        ],
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": [
+          134887,
+          134887
+        ],
+        "retrieval_date": "2027-01-02",
+        "locator": "Italian ENAC Open Data landing",
+        "status": "hold_not_indexed",
+        "reason": "Raw hash drift; open-data landing not exact PDF licence."
+      }
+    },
+    {
+      "strand": "EZJ",
+      "kind": "blocked_attempts",
+      "capture": {
+        "attempt_id": "R123-EZY-H-COMP23",
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2023_transport_aerien.pdf",
+        "sha256": "55f7d9e99b8e2d4e0e193b2f0275501e6d9c1ebd29cadbea6a0da48a8587e3e0",
+        "double_fetch_sha256": "55f7d9e99b8e2d4e0e193b2f0275501e6d9c1ebd29cadbea6a0da48a8587e3e0",
+        "http_status": [
+          404,
+          404
+        ],
+        "content_type": "text/html",
+        "bytes": [
+          146,
+          146
+        ],
+        "retrieval_date": "2027-01-02",
+        "locator": "Attempt earlier Observatoire concurrence 2023 PDF",
+        "status": "hold_not_indexed",
+        "reason": "HTTP 404 twice; superseding direct clean revised PDF obtained separately through official landing."
+      }
+    },
+    {
+      "strand": "EZJ",
+      "kind": "blocked_attempts",
+      "capture": {
+        "attempt_id": "R123-EZY-H-ECREG",
+        "url": "<held query/fragment locator; SHA-256 of locator 542147652957e4c9b97e0cb5bc54fb6e5c3b0826fb9bb94211c480839669680f>",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "double_fetch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "http_status": [
+          202,
+          202
+        ],
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": [
+          0,
+          0
+        ],
+        "retrieval_date": "2027-01-02",
+        "locator": "Attempt EUR-Lex licence decision PDF query",
+        "status": "hold_not_indexed",
+        "reason": "202 empty response; no usable original bytes; verify actual licence on stable European Commission legal notice instead."
+      }
+    },
+    {
+      "strand": "EZJ",
+      "kind": "blocked_attempts",
+      "capture": {
+        "attempt_id": "R123-EZY-H-FR23-TRANSIENT",
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/publications/Bulletin_Statistiques_trafic_aerien_2023.pdf",
+        "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+        "double_fetch_sha256": "6954b5d29a8fdbd1fc1f61d824b6c53fa85de990e510dc7102c587e853566a10",
+        "http_status": [
+          503,
+          200
+        ],
+        "retrieval_date": "2027-01-02",
+        "locator": "Initial transient unsuccessful request",
+        "status": "repaired_transport_retry",
+        "reason": "First response 503, second 200; subsequent two independent 200 responses identical and match prior successful bytes. Only stable success revision used."
+      }
+    },
+    {
+      "strand": "EZJ",
+      "kind": "blocked_attempts",
+      "capture": {
+        "attempt_id": "R123-EZY-H-FRLIC-TRANSIENT",
+        "url": "https://www.ecologie.gouv.fr/mentions-legales",
+        "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+        "double_fetch_sha256": "eb1122bc9d47e5c18f176a14742df60654af1f698fb0e0f9fd836fcfd7256aa2",
+        "http_status": [
+          503,
+          200
+        ],
+        "retrieval_date": "2027-01-02",
+        "locator": "Initial transient unsuccessful request",
+        "status": "repaired_transport_retry",
+        "reason": "First response 503, second 200; subsequent two independent 200 responses identical and match prior successful bytes. Only stable success revision used."
+      }
+    },
+    {
+      "strand": "BA",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R123-BA-H01",
+        "url": "https://www.gov.uk/government/publications/uk-ets-aviation-allocation-table",
+        "capture_attempt_only": {
+          "status_codes": [
+            200,
+            200
+          ],
+          "bytes": [
+            77485,
+            77485
+          ],
+          "sha256": [
+            "f8d00537af46830fef6eac76c8a77b31445bdeac5b29961255219d91c4395047",
+            "f8d00537af46830fef6eac76c8a77b31445bdeac5b29961255219d91c4395047"
+          ],
+          "retrieval_utc": [
+            "2027-01-02T07:01Z",
+            "2027-01-02T07:01Z"
+          ],
+          "identical": true
+        },
+        "reason": "Exact prior retained publication portal hash 5060f1eb1fec98fc53c5f5da5727042303a9d53928e79a9fc92f4951e779f0e1 differs from current double-match; no reuse; exact CSV and separate original guide preserved, context only.",
+        "prior_screen": {
+          "pairs": [
+            {
+              "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json",
+              "pointer": "$.records[50]",
+              "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json#$.records[50]",
+              "source_id": null,
+              "pair_ref": "AV-RP-bab8c6b0ce114444828478",
+              "status": "retained candidate",
+              "lifecycle": "not_listed",
+              "prior_sha256": "5060f1eb1fec98fc53c5f5da5727042303a9d53928e79a9fc92f4951e779f0e1",
+              "same_url": true,
+              "same_digest": false
+            }
+          ],
+          "cross": [
+            {
+              "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json",
+              "pointer": "$.records[50]",
+              "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json#$.records[50]",
+              "source_id": null,
+              "pair_ref": "AV-RP-bab8c6b0ce114444828478",
+              "status": "retained candidate",
+              "lifecycle": "not_listed",
+              "prior_sha256": "5060f1eb1fec98fc53c5f5da5727042303a9d53928e79a9fc92f4951e779f0e1",
+              "same_url": true,
+              "same_digest": false
+            },
+            {
+              "file": "2027-01-01-run-99-aviation-certification-retained-inventory.json",
+              "pointer": "$.exact_aviation_candidate_revision_pairs[470]",
+              "ref": "2027-01-01-run-99-aviation-certification-retained-inventory.json#$.exact_aviation_candidate_revision_pairs[470]",
+              "source_id": null,
+              "pair_ref": null,
+              "status": "retained candidate",
+              "lifecycle": null,
+              "prior_sha256": "5060f1eb1fec98fc53c5f5da5727042303a9d53928e79a9fc92f4951e779f0e1",
+              "same_url": true,
+              "same_digest": false
+            }
+          ],
+          "holds": [],
+          "main-static": [],
+          "independent-data-preparation": []
+        },
+        "source_status": "HOLD; no source-index row or claim"
+      }
+    },
+    {
+      "strand": "BA",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R123-BA-H02",
+        "url": "https://ico.org.uk/media/action-weve-taken/mpns/2618421/ba-penalty-20201016.pdf",
+        "capture_attempt_only": {
+          "status_codes": [
+            404,
+            404
+          ],
+          "bytes": [
+            0,
+            0
+          ],
+          "sha256": [
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "retrieval_utc": [
+            "2027-01-02T07:01Z",
+            "2027-01-02T07:01Z"
+          ],
+          "identical": true
+        },
+        "reason": "HTTP 404, empty response twice; no source fact or index.",
+        "prior_screen": {
+          "pairs": [],
+          "cross": [],
+          "holds": [],
+          "main-static": [],
+          "independent-data-preparation": []
+        },
+        "source_status": "HOLD; no source-index row or claim"
+      }
+    },
+    {
+      "strand": "BA",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R123-BA-H03",
+        "url": "https://ico.org.uk/global/copyright-and-re-use-of-materials",
+        "capture_attempt_only": {
+          "status_codes": [
+            200,
+            200
+          ],
+          "bytes": [
+            31280,
+            31280
+          ],
+          "sha256": [
+            "9a7c453b8621bf64db2290b7782a54ca46e585e2d388238cffb59d042b196ddb",
+            "57c003378f40381a15294213773f118861d9618920b465c170252987ce59cd2c"
+          ],
+          "retrieval_utc": [
+            "2027-01-02T07:01Z",
+            "2027-01-02T07:01Z"
+          ],
+          "identical": false
+        },
+        "reason": "HTTP 200 but repeat bytes differ; no licence or source fact used.",
+        "prior_screen": {
+          "pairs": [],
+          "cross": [],
+          "holds": [],
+          "main-static": [],
+          "independent-data-preparation": []
+        },
+        "source_status": "HOLD; no source-index row or claim"
+      }
+    },
+    {
+      "strand": "BA",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R123-BA-H04",
+        "url": "https://www.legislation.gov.uk/uksi/2026/1331/pdfs/uksi_20261331_en.pdf",
+        "capture_attempt_only": {
+          "status_codes": [
+            503,
+            503
+          ],
+          "bytes": [
+            243,
+            243
+          ],
+          "sha256": [
+            "e6dd53a4484a6f63a7a7421b3353e1107128bce82ac9111449be82a4de83c8f5",
+            "e6dd53a4484a6f63a7a7421b3353e1107128bce82ac9111449be82a4de83c8f5"
+          ],
+          "retrieval_utc": [
+            "2027-01-02T07:01Z",
+            "2027-01-02T07:01Z"
+          ],
+          "identical": true
+        },
+        "reason": "HTTP 503 error response, not primary law bytes; no claim.",
+        "prior_screen": {
+          "pairs": [],
+          "cross": [],
+          "holds": [],
+          "main-static": [],
+          "independent-data-preparation": []
+        },
+        "source_status": "HOLD; no source-index row or claim"
+      }
+    },
+    {
+      "strand": "BA",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R123-BA-H05",
+        "url": "https://www.legislation.gov.uk/uksi/2026/1331/pdfs/uksiod_20261331_en_001.pdf",
+        "capture_attempt_only": {
+          "status_codes": [
+            503,
+            503
+          ],
+          "bytes": [
+            243,
+            243
+          ],
+          "sha256": [
+            "e6dd53a4484a6f63a7a7421b3353e1107128bce82ac9111449be82a4de83c8f5",
+            "e6dd53a4484a6f63a7a7421b3353e1107128bce82ac9111449be82a4de83c8f5"
+          ],
+          "retrieval_utc": [
+            "2027-01-02T07:01Z",
+            "2027-01-02T07:01Z"
+          ],
+          "identical": true
+        },
+        "reason": "HTTP 503 error response, not DfT/CAA assessment bytes; no claim.",
+        "prior_screen": {
+          "pairs": [],
+          "cross": [],
+          "holds": [],
+          "main-static": [],
+          "independent-data-preparation": []
+        },
+        "source_status": "HOLD; no source-index row or claim"
+      }
+    },
+    {
+      "strand": "BA",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R123-BA-H06",
+        "url": "https://www.legislation.gov.uk/legal/copyright",
+        "capture_attempt_only": {
+          "status_codes": [
+            503,
+            503
+          ],
+          "bytes": [
+            243,
+            243
+          ],
+          "sha256": [
+            "e6dd53a4484a6f63a7a7421b3353e1107128bce82ac9111449be82a4de83c8f5",
+            "e6dd53a4484a6f63a7a7421b3353e1107128bce82ac9111449be82a4de83c8f5"
+          ],
+          "retrieval_utc": [
+            "2027-01-02T07:01Z",
+            "2027-01-02T07:01Z"
+          ],
+          "identical": true
+        },
+        "reason": "HTTP 503 error response; no licence relied upon.",
+        "prior_screen": {
+          "pairs": [],
+          "cross": [],
+          "holds": [],
+          "main-static": [],
+          "independent-data-preparation": []
+        },
+        "source_status": "HOLD; no source-index row or claim"
+      }
+    },
+    {
+      "strand": "BA",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R123-BA-H07",
+        "url": "https://reports.view-emissions-trading-registry.service.gov.uk/ets-reports.html",
+        "capture_attempt_only": {
+          "status_codes": [
+            200,
+            200
+          ],
+          "bytes": [
+            11552,
+            11552
+          ],
+          "sha256": [
+            "182afa371ab5b5d23a2b0a8d550e372ef78069e9b4a441e51da0fcc98611ae48",
+            "182afa371ab5b5d23a2b0a8d550e372ef78069e9b4a441e51da0fcc98611ae48"
+          ],
+          "retrieval_utc": [
+            "2027-01-02T07:02Z",
+            "2027-01-02T07:02Z"
+          ],
+          "identical": true
+        },
+        "reason": "Exact prior held registry index; no operator observation or unsupported XLSX retrieval.",
+        "prior_screen": {
+          "pairs": [],
+          "cross": [],
+          "holds": [
+            {
+              "file": "2027-01-01-run-93-aviation-certification-held-no-repeat-pointers-01.json",
+              "pointer": "$.records[407]",
+              "ref": "2026-12-30-run-51-aviation-certification-retained-inventory.json#$.held_source_locators[189]",
+              "source_id": null,
+              "pair_ref": null,
+              "status": null,
+              "lifecycle": null,
+              "prior_sha256": "182afa371ab5b5d23a2b0a8d550e372ef78069e9b4a441e51da0fcc98611ae48",
+              "same_url": true,
+              "same_digest": true
+            },
+            {
+              "file": "2027-01-01-run-92-banking-certification-retained-no-repeat-pointers-01.json",
+              "pointer": "$.records[407]",
+              "ref": "2026-12-30-run-51-aviation-certification-retained-inventory.json#$.held_source_locators[189]",
+              "source_id": null,
+              "pair_ref": null,
+              "status": null,
+              "lifecycle": null,
+              "prior_sha256": "182afa371ab5b5d23a2b0a8d550e372ef78069e9b4a441e51da0fcc98611ae48",
+              "same_url": true,
+              "same_digest": true
+            },
+            {
+              "file": "2026-12-30-run-51-aviation-certification-retained-inventory.json",
+              "pointer": "$.held_source_locators[189]",
+              "ref": "2026-12-30-run-51-aviation-certification-retained-inventory.json#$.held_source_locators[189]",
+              "source_id": null,
+              "pair_ref": null,
+              "status": null,
+              "lifecycle": null,
+              "prior_sha256": null,
+              "same_url": true,
+              "same_digest": false
+            },
+            {
+              "file": "2026-12-30-run-51-aviation-certification-retained-inventory.json",
+              "pointer": "$.held_source_locators[189]",
+              "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+              "source_id": null,
+              "pair_ref": null,
+              "status": null,
+              "lifecycle": null,
+              "prior_sha256": null,
+              "same_url": true,
+              "same_digest": false
+            },
+            {
+              "file": null,
+              "pointer": null,
+              "ref": "2026-12-30-run-51-aviation-certification-retained-inventory.json#$.held_source_locators[189]",
+              "source_id": null,
+              "pair_ref": null,
+              "status": null,
+              "lifecycle": null,
+              "prior_sha256": null,
+              "same_url": true,
+              "same_digest": false
+            },
+            {
+              "file": "2027-01-01-run-94-government-certification-held-no-repeat-pointers-01.json",
+              "pointer": "$.records[407]",
+              "ref": "2026-12-30-run-51-aviation-certification-retained-inventory.json#$.held_source_locators[189]",
+              "source_id": null,
+              "pair_ref": null,
+              "status": null,
+              "lifecycle": null,
+              "prior_sha256": null,
+              "same_url": true,
+              "same_digest": false
+            },
+            {
+              "file": "2027-01-02-run-117-aviation-certification-source-manifest.json",
+              "pointer": "$.capture_attempts[10].capture.prior_pointers[0]",
+              "ref": "2027-01-02-run-117-aviation-certification-source-manifest.json#$.capture_attempts[10].capture.prior_pointers[0]",
+              "source_id": null,
+              "pair_ref": null,
+              "status": null,
+              "lifecycle": null,
+              "prior_sha256": null,
+              "same_url": true,
+              "same_digest": false
+            },
+            {
+              "file": "2027-01-02-run-117-aviation-certification-source-manifest.json",
+              "pointer": "$.capture_attempts[10].capture.prior_pointers[2]",
+              "ref": "2027-01-02-run-117-aviation-certification-source-manifest.json#$.capture_attempts[10].capture.prior_pointers[2]",
+              "source_id": null,
+              "pair_ref": null,
+              "status": null,
+              "lifecycle": null,
+              "prior_sha256": null,
+              "same_url": true,
+              "same_digest": false
+            }
+          ],
+          "main-static": [],
+          "independent-data-preparation": []
+        },
+        "source_status": "HOLD; no source-index row or claim"
+      }
+    },
+    {
+      "strand": "BA",
+      "kind": "held_metadata",
+      "capture": {
+        "id": "R123-BA-H08",
+        "url": "https://www.gov.uk/help/copyright",
+        "capture_attempt_only": {
+          "status_codes": [
+            404,
+            404
+          ],
+          "bytes": [
+            52491,
+            52491
+          ],
+          "sha256": [
+            "ccfc0c5e62cdb84e4587d883751b5fa19a91498d5e7510314c039c0648db80bd",
+            "ccfc0c5e62cdb84e4587d883751b5fa19a91498d5e7510314c039c0648db80bd"
+          ],
+          "retrieval_utc": [
+            "2027-01-02T07:02Z",
+            "2027-01-02T07:02Z"
+          ],
+          "identical": true
+        },
+        "reason": "HTTP 404; no rights fact used; actual GOV.UK evidence licence footers verified instead.",
+        "prior_screen": {
+          "pairs": [],
+          "cross": [],
+          "holds": [],
+          "main-static": [],
+          "independent-data-preparation": []
+        },
+        "source_status": "HOLD; no source-index row or claim"
+      }
+    },
+    {
+      "strand": "UKA",
+      "kind": "capture_attempts",
+      "capture": {
+        "disposition": "Screened prior ADS extension news only; not revalidated or repeated",
+        "prior_holds": [
+          {
+            "url": "https://www.transport.gov.scot/news/air-discount-scheme-extended-2/",
+            "sha256": "8f4ea1dffa1a1ff54e857cd4e22ccdf35595c52287a00d43d6249671ad91efdc",
+            "source_id": null,
+            "pair_ref": null,
+            "status": null,
+            "lifecycle": null,
+            "file": "2027-01-01-run-93-aviation-certification-held-no-repeat-pointers-07.json",
+            "blob": "908261d2c80d5ca60838d0579eef733158c2c15b",
+            "pointer": "$.records[768]",
+            "ref": "2026-12-31-run-81-aviation-certification-source-manifest.json#$.capture_attempts[26]"
+          },
+          {
+            "file": "2026-12-31-run-81-aviation-certification-source-manifest.json",
+            "blob": "ba7029f5c2f0e9c66af8c6f7ee4835e69d4533ab",
+            "pointer": "$.capture_attempts[26]",
+            "ref": "2026-12-31-run-81-aviation-certification-source-manifest.json#$.capture_attempts[26]",
+            "source_id": "R81-UKA-S-ads",
+            "url": "https://www.transport.gov.scot/news/air-discount-scheme-extended-2/",
+            "sha256": "8f4ea1dffa1a1ff54e857cd4e22ccdf35595c52287a00d43d6249671ad91efdc",
+            "status": null,
+            "pair_ref": "R81-UKA-S-ads",
+            "lifecycle": null,
+            "query_or_fragment_suppressed": false
+          },
+          {
+            "file": "2026-12-31-run-81-aviation-certification-source-manifest.json",
+            "blob": "ba7029f5c2f0e9c66af8c6f7ee4835e69d4533ab",
+            "pointer": "$.capture_attempts[26]",
+            "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+            "source_id": "R81-UKA-S-ads",
+            "url": "https://www.transport.gov.scot/news/air-discount-scheme-extended-2/",
+            "sha256": "8f4ea1dffa1a1ff54e857cd4e22ccdf35595c52287a00d43d6249671ad91efdc",
+            "status": null,
+            "query_or_fragment_suppressed": false
+          }
+        ]
+      }
+    },
+    {
+      "strand": "UKA",
+      "kind": "capture_attempts",
+      "capture": {
+        "disposition": "Other MHCLG local authority summary ODS inspected but no airport row, not used, no candidate",
+        "reason": "Broad roads/transport grouping not evidence of aviation spending; no artificial attribution."
+      }
+    },
+    {
+      "strand": "UKA",
+      "kind": "capture_attempts",
+      "capture": {
+        "disposition": "Historical statutory PDFs used only context; unit hold",
+        "source_ids": [
+          "R123-UKA-S-section2223",
+          "R123-UKA-S-section2324"
+        ]
+      }
+    },
+    {
+      "strand": "UKA",
+      "kind": "capture_attempts",
+      "capture": {
+        "disposition": "EIR FY22/23 coherent cost-table hold; arithmetic discrepancy; later named-carrier publication period not labelled",
+        "source_ids": [
+          "R123-UKA-S-ads2325",
+          "R123-UKA-S-loganair2526"
+        ]
+      }
+    }
+  ],
+  "held_and_missing_worklist": [
+    {
+      "strand": "EZJ",
+      "id": "R123-EZY-C-09",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Observatoire Table 15 (direct+indirect origin/destination) uses third-party MIDT booking data per Annex III.2; not indexed as atomic evidence even where public authority displays group rows. 2022 Métropole Table 15 displayed 4.9m group numerator and 17.6m total cannot reconcile to the displayed 22.2% at reported precision (also other ratios conflict); no correction, computed replacement or comparison adopted. The directly reported Table 11 own DGAC figures are distinct statistical scope; keep indirect figures and methodology rights independent.",
+      "record": {
+        "artifact": "2027-01-02-run-123-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R123-EZY-S-COMP22B",
+          "location": "Table 15, Métropole group row and total; Annex III.2 MIDT data section"
+        },
+        {
+          "source_id": "R123-EZY-S-COMP23B",
+          "location": "Table 15 and Annex III.2 MIDT data section"
+        },
+        {
+          "source_id": "R123-EZY-S-COMP24",
+          "location": "Table 15 and Annex III.2 MIDT data section"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": [
+        "R123-EZY-G-FR-METRO-DIRECT-2022",
+        "R123-EZY-G-FR-METRO-DIRECT-2023",
+        "R123-EZY-G-FR-METRO-DIRECT-2024"
+      ]
+    },
+    {
+      "strand": "EZJ",
+      "id": "R123-EZY-C-10",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Italian ENAC 2024 and 2025 report PDFs were stable double captures, but exact publication re-use terms not confirmed for these PDFs; public open-data portal HTML and report landings drifted and the 2023 report link points to a query-bearing Google Drive view. No ENAC facts indexed or carried as claims; preserve precise attempt ledger/rights hold. Older French competition study 2023 URL 404, revised clean direct PDF separately sourced through official listing. Eur-Lex licence-decision attempted API-like PDF query returned empty 202 status, not relied upon.",
+      "record": {
+        "artifact": "2027-01-02-run-123-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F12",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R123-BA-C09",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Hold exact legal carrier, government contracting counterparty, charter award ID, pricing, payment, passenger manifest, SLA, actual route activation and current role. Government-wide delegation counts and event sponsors are not BA customers or revenue. Issuer quotes embedded in official HTML excluded from candidate reuse; India employee/services counts in such quotes intentionally excluded.",
+      "record": {
+        "artifact": "2027-01-02-run-123-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R123-BA-S02",
+          "location": "Crown charter and delegation report"
+        },
+        {
+          "source_id": "R123-BA-S03",
+          "location": "Crown planned charter and leadership paragraph"
+        },
+        {
+          "source_id": "R123-BA-S04",
+          "location": "Crown charter completion report"
+        },
+        {
+          "source_id": "R123-BA-S05",
+          "location": "Crown Delhi capacity plan and delegation/company list"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F01",
+        "R75-BA-F02",
+        "R75-BA-F04",
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F12",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-F31",
+        "R75-BA-M04",
+        "R75-BA-M05",
+        "R75-BA-M09",
+        "R75-BA-M20",
+        "R75-BA-P01",
+        "R75-BA-P02",
+        "R75-BA-P04",
+        "R75-BA-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R123-BA-C10",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "No eligible closed predicate for annual allowance entitlement. Allocation table original is stable but prior surrounding GOV.UK publication portal has drifted; do not use that portal revision. Exact source table and independent stable government preview/guide support context only. Hold actual emissions/compliance/receipt/transaction and current company financial series; registry index previously held and downloadable XLSX path not pursued.",
+      "record": {
+        "artifact": "2027-01-02-run-123-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R123-BA-S06",
+          "location": "CSV physical line 31 annual allowance entitlement cells"
+        },
+        {
+          "source_id": "R123-BA-S07",
+          "location": "Official preview same row and download link"
+        },
+        {
+          "source_id": "R123-BA-S08",
+          "location": "Free allocation of allowances - aviation"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F21",
+        "R75-BA-F23",
+        "R75-BA-F24",
+        "R75-BA-F29",
+        "R75-BA-M05",
+        "R75-BA-M06",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-P02",
+        "R75-BA-P03",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R123-BA-C11",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Separate safety/cyber original hunting blocked: legislation.gov.uk SI 2026/1331 PDF and DfT/CAA assessment returned HTTP 503; ICO 2020 penalty notice exact PDF returned 404 and rights page changed on repeat; search snippets not evidence. Do not add a legal, security, penalty or safety assertion. No application estate or control state established.",
+      "record": {
+        "artifact": "2027-01-02-run-123-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R75-BA-F14",
+        "R75-BA-F15",
+        "R75-BA-F16",
+        "R75-BA-F17",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-F24",
+        "R75-BA-M13",
+        "R75-BA-M16",
+        "R75-BA-M20",
+        "R75-BA-P05",
+        "R75-BA-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R123-UKA-C-ADS-2022-23-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "2022-04-01/2023-03-31 EIR actual cost table printed GBP pounds: reimbursement 9,962,305.49; administration 331,071.83; misuse recovery -29,904.31; Loganair Covid-19 loan repayment -2,000,000; Total 7,993,473.01. Independent arithmetic of printed component lines = 8,263,473.01; differs by 270,000.00 from printed Total. Both displayed figures and arithmetic noted as exception, no adopted correction, no closed group even for individual non-conflicting components. Seek source-owner reconciliation before entire coherent-year group candidate.",
+      "record": {
+        "artifact": "2027-01-02-run-123-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R123-UKA-S-ads2325",
+          "location": "HTML main content Response, 2022-23 Cost / Amount (£) table"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R123-UKA-C-RECONCILIATION",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Do not reconcile statutory Section 70 grant payment totals to EIR scheme cost totals: the source does not establish a common accounting perimeter or recognition basis. FY24/25 STAT ADS £13,638,257.59 vs EIR total £13,476,460.53 and reimbursement £13,178,045.22: distinct payer disclosures. March 2026 Loganair EIR published 28 July 2026 reports £13,178,045.22 ADS reimbursement and £7,176,706.27 direct lifeline support on Glasgow–Campbeltown, Tiree and Barra services; first amount exactly repeats FY24/25 EIR scheme-wide reimbursement, second is £0.27 different from FY24/25 statutory Loganair PSO row 7,176,706.00. Request referred to most recent completed year, received 4 March and responded 26 March 2026, but no exact dates in the response. Do not treat publication date as FY25/26 or infer single-carrier attribution for whole-scheme earlier amount, same-basis correction, or contract sum. Need agency period/perimeter and timing reconciliation, including confirmation whether Section 70 currency applies to older editions.",
+      "record": {
+        "artifact": "2027-01-02-run-123-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R123-UKA-S-section2324",
+          "location": "PDF p. 3, ADS totals"
+        },
+        {
+          "source_id": "R123-UKA-S-section2425",
+          "location": "PDF p. 3, ADS and PSO totals"
+        },
+        {
+          "source_id": "R123-UKA-S-section2526",
+          "location": "PDF p. 3, ADS and PSO totals"
+        },
+        {
+          "source_id": "R123-UKA-S-ads2325",
+          "location": "HTML 2023-24 and 2024-25 cost tables and explanatory paragraphs"
+        },
+        {
+          "source_id": "R123-UKA-S-loganair2526",
+          "location": "HTML date received/responded, Information requested and Response bullets"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": [
+        "R123-UKA-G-ADS-202425",
+        "R123-UKA-G-PSO-202425",
+        "R123-UKA-G-ADS-202526",
+        "R123-UKA-G-PSO-202526",
+        "R123-UKA-G-EIR-COST-202324",
+        "R123-UKA-G-EIR-COST-202425"
+      ]
+    },
+    {
+      "strand": "UKA",
+      "id": "R123-UKA-C-ASSESSMENT-OPEN",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Trusted current independent assessment/readback unavailable; maintain gap-led research and all prior evidence, source restrictions and holds including ONS workbook and R117 emissions/compliance conflicts. No Source admission, canonical novelty, model acceptance, served coverage, certification or scoped enterprise binding inferred. Two historical statutory years missing explicit currency and FY2022/23 EIR conflict; latest independent interim or equivalent is unresolved. No refresh/new claim accepted.",
+      "record": {
+        "artifact": "2027-01-02-run-123-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "group_ids": []
+    }
+  ],
+  "strand_artifacts": {
+    "EZJ": "2027-01-02-run-123-aviation-certification-easyjet-source-manifest.json",
+    "BA": "2027-01-02-run-123-aviation-certification-british-airways-source-manifest.json",
+    "UKA": "2027-01-02-run-123-aviation-certification-industry-source-manifest.json"
+  },
+  "cross_capture_revision_holds": {},
+  "governance": {
+    "all": "candidate/not admitted; public originals and source-specific licence evidence not actual CIOS Source decision; independent operation, rights, lifecycle, existing scope and novelty review",
+    "ONS": "existing query-bearing workbook remains held, not accessed/replayed",
+    "TPC-004": "independent live inventory/two-cycle integration gate remains open",
+    "issue_841": "Owner standing commissioning approval is separate; not research Dot direct operational authority or live readback."
+  }
+}

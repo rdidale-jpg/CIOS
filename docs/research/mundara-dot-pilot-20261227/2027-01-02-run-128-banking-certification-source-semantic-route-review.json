@@ -1,0 +1,1322 @@
+{
+  "run_index": 128,
+  "wave": 7,
+  "slot_local": "2027-01-02T12:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "allocated_sector": "Banking/wider Financial Services",
+  "supplemental_critical_path_sector": "Commercial Aviation",
+  "research_start_main": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+  "main": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+  "publication_main_verified": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+  "exact_expected_parent": "a51a866d9e6b204fdb08377ccea5dcca2159f1cc",
+  "proposed_calibration_only": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only; no Source, canonical/model, served, certification, production, schedule, merge or deploy mutation. Temporary owner split: wave 1 allocated industry, wave 2 easyJet and UK Commercial Aviation critical path until both trusted current certifications; no additional scheduled opportunity or writer.",
+  "policy_input_pointer": {
+    "path": "docs/flora-runtime/groe-p8-tc2/groe-862-operational-inputs.json",
+    "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+    "blob": "b02a7088fae903b9c2ffdec845ccd66ae7047ce0"
+  },
+  "observed_same_categories_as_861": true,
+  "finite_category_prefixes": [
+    {
+      "category_id": "groe-aviation-official-20270101",
+      "publisher": "HM Revenue & Customs",
+      "prefixes": [
+        "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/"
+      ],
+      "lanes": [
+        "monetary"
+      ]
+    },
+    {
+      "category_id": "groe-telecommunications-official-20270101",
+      "publisher": "Office of Rail and Road",
+      "prefixes": [
+        "https://www.orr.gov.uk/media/26170/"
+      ],
+      "lanes": [
+        "monetary"
+      ]
+    },
+    {
+      "category_id": "groe-energy-official-20270101",
+      "publisher": "HM Revenue & Customs",
+      "prefixes": [
+        "https://assets.publishing.service.gov.uk/media/69ca4948b66990e31f67e8e3/"
+      ],
+      "lanes": [
+        "monetary"
+      ]
+    },
+    {
+      "category_id": "groe-technology-official-20270101",
+      "publisher": "HM Revenue & Customs",
+      "prefixes": [
+        "https://assets.publishing.service.gov.uk/media/6a9fc6ca6beb520655555639/"
+      ],
+      "lanes": [
+        "monetary"
+      ]
+    },
+    {
+      "category_id": "groe-government-official-20270101",
+      "publisher": "Civil Service Commission",
+      "prefixes": [
+        "https://assets.publishing.service.gov.uk/media/655751d7d03a8d001207fb23/"
+      ],
+      "lanes": [
+        "monetary"
+      ]
+    },
+    {
+      "category_id": "groe-banking-official-20270101",
+      "publisher": "HM Revenue & Customs",
+      "prefixes": [
+        "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/"
+      ],
+      "lanes": [
+        "monetary"
+      ]
+    },
+    {
+      "category_id": "groe-transport-scotland-section70",
+      "publisher": "Transport Scotland",
+      "prefixes": [
+        "https://www.transport.gov.scot/media/"
+      ],
+      "lanes": [
+        "monetary"
+      ]
+    },
+    {
+      "category_id": "groe-dgac-market-share-statistics",
+      "publisher": "DGAC (French Ministry of Transport)",
+      "prefixes": [
+        "https://www.ecologie.gouv.fr/sites/default/files/documents/"
+      ],
+      "lanes": [
+        "structured"
+      ]
+    }
+  ],
+  "route_scope": "Literal review routing only; #862 operational input data-only on exact unmerged #829, #861 live predecessor and Source transition reported separately. No independent semantic approval, eligibility, promotion or certificate inferred.",
+  "group_routes": [
+    {
+      "group_id": "R128-UKB-F-FSCS-SA01-FY2024",
+      "subject": "UK Banking",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "UK Banking",
+        "scope": "Deposit-taking/credit/payment intermediation; excludes whole SIC K insurance/pensions/asset management and distinguishes UK-regulated entity from global Group.",
+        "type": "industry",
+        "public_subject_id": "groe-industry-gb-banking"
+      },
+      "sources": [
+        {
+          "source_id": "R128-UKB-S-FSCS24",
+          "url": "https://assets.publishing.service.gov.uk/media/66a8a2a8ce1fd0da7b592f28/FSCS_Class_Statements_2023-24.pdf",
+          "sha256": "768ae981b3ef8cfdc451add732c81a6ee08b1ea204fd8ca98ab8ef36d82e2760",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-banking-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-banking-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[1]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-banking-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[2]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R128-UKB-F-FSCS-CLHFI1-FY2024",
+      "subject": "UK Banking",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "UK Banking",
+        "scope": "Deposit-taking/credit/payment intermediation; excludes whole SIC K insurance/pensions/asset management and distinguishes UK-regulated entity from global Group.",
+        "type": "industry",
+        "public_subject_id": "groe-industry-gb-banking"
+      },
+      "sources": [
+        {
+          "source_id": "R128-UKB-S-FSCS24",
+          "url": "https://assets.publishing.service.gov.uk/media/66a8a2a8ce1fd0da7b592f28/FSCS_Class_Statements_2023-24.pdf",
+          "sha256": "768ae981b3ef8cfdc451add732c81a6ee08b1ea204fd8ca98ab8ef36d82e2760",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-banking-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-banking-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[1]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R128-UKB-F-FSCS-SA01-FY2025",
+      "subject": "UK Banking",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "UK Banking",
+        "scope": "Deposit-taking/credit/payment intermediation; excludes whole SIC K insurance/pensions/asset management and distinguishes UK-regulated entity from global Group.",
+        "type": "industry",
+        "public_subject_id": "groe-industry-gb-banking"
+      },
+      "sources": [
+        {
+          "source_id": "R128-UKB-S-FSCS25",
+          "url": "https://assets.publishing.service.gov.uk/media/686514f218fa24320d289408/FSCS_Class_Statements_2024-25.pdf",
+          "sha256": "64f047466f7c06fb708a2971277528c567c9bed565dd3a1f1153fc4318ea3779",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-banking-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-banking-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[1]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-banking-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[2]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R128-UKB-F-FSCS-CLHFI1-FY2025",
+      "subject": "UK Banking",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "UK Banking",
+        "scope": "Deposit-taking/credit/payment intermediation; excludes whole SIC K insurance/pensions/asset management and distinguishes UK-regulated entity from global Group.",
+        "type": "industry",
+        "public_subject_id": "groe-industry-gb-banking"
+      },
+      "sources": [
+        {
+          "source_id": "R128-UKB-S-FSCS25",
+          "url": "https://assets.publishing.service.gov.uk/media/686514f218fa24320d289408/FSCS_Class_Statements_2024-25.pdf",
+          "sha256": "64f047466f7c06fb708a2971277528c567c9bed565dd3a1f1153fc4318ea3779",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-banking-certification-industry-observations.json",
+            "pointer": "$.records[3].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-banking-certification-industry-observations.json",
+            "pointer": "$.records[3].metrics[1]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R128-UKB-F-FSCS-SA01-FY2026",
+      "subject": "UK Banking",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "UK Banking",
+        "scope": "Deposit-taking/credit/payment intermediation; excludes whole SIC K insurance/pensions/asset management and distinguishes UK-regulated entity from global Group.",
+        "type": "industry",
+        "public_subject_id": "groe-industry-gb-banking"
+      },
+      "sources": [
+        {
+          "source_id": "R128-UKB-S-FSCS26",
+          "url": "https://assets.publishing.service.gov.uk/media/6a44d127fa72f76532a4e490/Class_Statements_25-26.pdf",
+          "sha256": "ff58e7a84579243525d204ac8ce92ac0d5bed82e8a949e62c2b5ad8774c04e80",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-banking-certification-industry-observations.json",
+            "pointer": "$.records[4].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-banking-certification-industry-observations.json",
+            "pointer": "$.records[4].metrics[1]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-banking-certification-industry-observations.json",
+            "pointer": "$.records[4].metrics[2]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R128-UKB-F-FSCS-CLHFI1-FY2026",
+      "subject": "UK Banking",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "UK Banking",
+        "scope": "Deposit-taking/credit/payment intermediation; excludes whole SIC K insurance/pensions/asset management and distinguishes UK-regulated entity from global Group.",
+        "type": "industry",
+        "public_subject_id": "groe-industry-gb-banking"
+      },
+      "sources": [
+        {
+          "source_id": "R128-UKB-S-FSCS26",
+          "url": "https://assets.publishing.service.gov.uk/media/6a44d127fa72f76532a4e490/Class_Statements_25-26.pdf",
+          "sha256": "ff58e7a84579243525d204ac8ce92ac0d5bed82e8a949e62c2b5ad8774c04e80",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-banking-certification-industry-observations.json",
+            "pointer": "$.records[5].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R128-EZY-G-UKEF-2021",
+      "subject": "easyJet plc",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "easyJet plc",
+        "scope": "Consolidated listed easyJet plc group; separately scoped airline and holidays operating roles, UK-facing and international operations; geographic and reporting perimeters remain explicit.",
+        "type": "enterprise",
+        "public_subject_id": "groe-enterprise-gb-easyjet-plc"
+      },
+      "sources": [
+        {
+          "source_id": "R128-EZY-S-UKEFFULL21",
+          "url": "https://assets.publishing.service.gov.uk/media/60d210618fa8f57cecdab10a/UK_Export_Finance_Annual_Report_and_Accounts_2020_to_2021.pdf",
+          "sha256": "cdd10c6031b7d47d399fd7855d799f5230a590aa1ed9ed653eb02a6b1c32ed89",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-easyjet-observations.json",
+            "pointer": "$.records[0].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R128-EZY-G-UKEF-2024",
+      "subject": "easyJet plc",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "easyJet plc",
+        "scope": "Consolidated listed easyJet plc group; separately scoped airline and holidays operating roles, UK-facing and international operations; geographic and reporting perimeters remain explicit.",
+        "type": "enterprise",
+        "public_subject_id": "groe-enterprise-gb-easyjet-plc"
+      },
+      "sources": [
+        {
+          "source_id": "R128-EZY-S-UKEFFULL24",
+          "url": "https://assets.publishing.service.gov.uk/media/66a9fd2d49b9c0597fdb07fd/UK_Export_Finance_Annual_Report_and_Accounts_2023-24.pdf",
+          "sha256": "eb98b02639c0fbd5798e1b7e46318f8b5ad81bf758077691cecf1666dd3ae902",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-easyjet-observations.json",
+            "pointer": "$.records[1].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R128-UKA-G-IND-2019",
+      "subject": "UK Commercial Aviation",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "UK Commercial Aviation",
+        "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+        "type": "industry",
+        "public_subject_id": "groe-industry-gb-aviation"
+      },
+      "sources": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "url": "https://www.gov.scot/binaries/content/documents/govscot/publications/statistics/2019/08/input-output-latest/documents/all-tables-all-years-pdf/all-tables-all-years-pdf/govscot%3Adocument/SUT-98-22.pdf",
+          "sha256": "278d836e7ba7ba58b11b8ba4461abfd074c3ffa241621ecddd3e5d09925f07cc",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[1]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[2]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[3]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[4]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[5]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R128-UKA-G-PROD-2019",
+      "subject": "UK Commercial Aviation",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "UK Commercial Aviation",
+        "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+        "type": "industry",
+        "public_subject_id": "groe-industry-gb-aviation"
+      },
+      "sources": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "url": "https://www.gov.scot/binaries/content/documents/govscot/publications/statistics/2019/08/input-output-latest/documents/all-tables-all-years-pdf/all-tables-all-years-pdf/govscot%3Adocument/SUT-98-22.pdf",
+          "sha256": "278d836e7ba7ba58b11b8ba4461abfd074c3ffa241621ecddd3e5d09925f07cc",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[1]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[2]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[3]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[4]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[5]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[6]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[7]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[8]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[9]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[10]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[11]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R128-UKA-G-IND-2020",
+      "subject": "UK Commercial Aviation",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "UK Commercial Aviation",
+        "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+        "type": "industry",
+        "public_subject_id": "groe-industry-gb-aviation"
+      },
+      "sources": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "url": "https://www.gov.scot/binaries/content/documents/govscot/publications/statistics/2019/08/input-output-latest/documents/all-tables-all-years-pdf/all-tables-all-years-pdf/govscot%3Adocument/SUT-98-22.pdf",
+          "sha256": "278d836e7ba7ba58b11b8ba4461abfd074c3ffa241621ecddd3e5d09925f07cc",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[1]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[2]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[3]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[4]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[5]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R128-UKA-G-PROD-2020",
+      "subject": "UK Commercial Aviation",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "UK Commercial Aviation",
+        "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+        "type": "industry",
+        "public_subject_id": "groe-industry-gb-aviation"
+      },
+      "sources": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "url": "https://www.gov.scot/binaries/content/documents/govscot/publications/statistics/2019/08/input-output-latest/documents/all-tables-all-years-pdf/all-tables-all-years-pdf/govscot%3Adocument/SUT-98-22.pdf",
+          "sha256": "278d836e7ba7ba58b11b8ba4461abfd074c3ffa241621ecddd3e5d09925f07cc",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[3].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[3].metrics[1]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[3].metrics[2]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[3].metrics[3]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[3].metrics[4]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[3].metrics[5]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[3].metrics[6]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[3].metrics[7]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[3].metrics[8]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[3].metrics[9]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[3].metrics[10]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[3].metrics[11]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R128-UKA-G-IND-2021",
+      "subject": "UK Commercial Aviation",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "UK Commercial Aviation",
+        "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+        "type": "industry",
+        "public_subject_id": "groe-industry-gb-aviation"
+      },
+      "sources": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "url": "https://www.gov.scot/binaries/content/documents/govscot/publications/statistics/2019/08/input-output-latest/documents/all-tables-all-years-pdf/all-tables-all-years-pdf/govscot%3Adocument/SUT-98-22.pdf",
+          "sha256": "278d836e7ba7ba58b11b8ba4461abfd074c3ffa241621ecddd3e5d09925f07cc",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[4].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[4].metrics[1]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[4].metrics[2]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[4].metrics[3]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[4].metrics[4]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[4].metrics[5]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R128-UKA-G-PROD-2021",
+      "subject": "UK Commercial Aviation",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "UK Commercial Aviation",
+        "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+        "type": "industry",
+        "public_subject_id": "groe-industry-gb-aviation"
+      },
+      "sources": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "url": "https://www.gov.scot/binaries/content/documents/govscot/publications/statistics/2019/08/input-output-latest/documents/all-tables-all-years-pdf/all-tables-all-years-pdf/govscot%3Adocument/SUT-98-22.pdf",
+          "sha256": "278d836e7ba7ba58b11b8ba4461abfd074c3ffa241621ecddd3e5d09925f07cc",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[5].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[5].metrics[1]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[5].metrics[2]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[5].metrics[3]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[5].metrics[4]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[5].metrics[5]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[5].metrics[6]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[5].metrics[7]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[5].metrics[8]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[5].metrics[9]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[5].metrics[10]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[5].metrics[11]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R128-UKA-G-IND-2022",
+      "subject": "UK Commercial Aviation",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "UK Commercial Aviation",
+        "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+        "type": "industry",
+        "public_subject_id": "groe-industry-gb-aviation"
+      },
+      "sources": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "url": "https://www.gov.scot/binaries/content/documents/govscot/publications/statistics/2019/08/input-output-latest/documents/all-tables-all-years-pdf/all-tables-all-years-pdf/govscot%3Adocument/SUT-98-22.pdf",
+          "sha256": "278d836e7ba7ba58b11b8ba4461abfd074c3ffa241621ecddd3e5d09925f07cc",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[6].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[6].metrics[1]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[6].metrics[2]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[6].metrics[3]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[6].metrics[4]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[6].metrics[5]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R128-UKA-G-PROD-2022",
+      "subject": "UK Commercial Aviation",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "UK Commercial Aviation",
+        "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+        "type": "industry",
+        "public_subject_id": "groe-industry-gb-aviation"
+      },
+      "sources": [
+        {
+          "source_id": "R128-UKA-S-SUT",
+          "url": "https://www.gov.scot/binaries/content/documents/govscot/publications/statistics/2019/08/input-output-latest/documents/all-tables-all-years-pdf/all-tables-all-years-pdf/govscot%3Adocument/SUT-98-22.pdf",
+          "sha256": "278d836e7ba7ba58b11b8ba4461abfd074c3ffa241621ecddd3e5d09925f07cc",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[7].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[7].metrics[1]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[7].metrics[2]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[7].metrics[3]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[7].metrics[4]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[7].metrics[5]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[7].metrics[6]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[7].metrics[7]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[7].metrics[8]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[7].metrics[9]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[7].metrics[10]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-128-aviation-certification-industry-observations.json",
+            "pointer": "$.records[7].metrics[11]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    }
+  ],
+  "retained_R123_route_comparison_pointer": {
+    "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-127-aviation-certification-critical-path-worklist.json",
+    "blob": "c300d7b2532392afddbe2ae990da55f07c851fb0",
+    "ref": "a51a866d9e6b204fdb08377ccea5dcca2159f1cc",
+    "json_pointer": "$.R123_retained_group_route_reconciliation"
+  },
+  "stage_blockers": {
+    "easyjet": {
+      "scope": "independently accepted current exact scope not observed",
+      "denominator": "not observed",
+      "source_semantic": "current per-item independently approved decisions not exposed; #861 deployment and Source transition reported separately, not grant by this Dot",
+      "canonical_model": "HOLD actual startup inventory unavailable; no exact per-target current readback",
+      "served": "no current scoped evidence/provenance, audience and withdrawal readback",
+      "independent_assessment": "not observed; no certificate assumed"
+    },
+    "uk_commercial_aviation": {
+      "scope": "independently accepted current exact scope not observed",
+      "denominator": "not observed",
+      "source_semantic": "current per-item independently approved decisions not exposed",
+      "canonical_model": "HOLD actual startup inventory unavailable; no exact per-target current readback",
+      "served": "no current scoped evidence/provenance, audience and withdrawal readback",
+      "independent_assessment": "not observed; no certificate assumed"
+    }
+  }
+}

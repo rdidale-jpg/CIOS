@@ -1,0 +1,2899 @@
+{
+  "scope": "Research only exact primary revisions; current bundled pins not eligibility; held aliases never admitted",
+  "counts": {
+    "exact_original_pairs": 45,
+    "evidence_linked_pairs": 41,
+    "prior_technology_exact_pairs": 0,
+    "not_in_reconciled_technology_pair_index": 45,
+    "same_literal_url_changed_digest_pairs": 0,
+    "bundled_current_pairs_not_proof_of_eligibility": 0,
+    "held_or_unresolved_source_aliases": 0,
+    "explicit_strand_hold_rows": 29,
+    "prior_failed_response_same_url_pairs_not_revision_changes": 0,
+    "capture_only_exact_retained_pairs": 0,
+    "failed_capture_attempts": 5
+  },
+  "exact_revision_pairs": [
+    {
+      "revision_key": "R36-SRC-72c9a14cd075e612b514",
+      "exact_original_url": "https://documentation-service.arm.com/static/627cc897ad18e323faf4546f",
+      "sha256": "ec77c72d963826dfde8014d759fe172d93ebe0591d8e12dfe4939599c6c2ec41",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-certm33"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-ARM-01",
+        "R36-ARM-04"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "exida, hosted by Arm",
+      "title": "Arm Cortex-M33 Processor certificate Arm 1711153 C007",
+      "document_date": "2021-01-23 revision 1.1",
+      "reporting_period": "Certificate revision dated 23 January 2021; stated surveillance date 1 May 2023",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-certm33",
+          "retrieved_at": "2026-12-29T16:03:50.696496+00:00",
+          "bytes": 144757,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Candidate factual research only; no approved Source operation or eligibility.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Mandatory assessment report and safety manual not captured; continued certificate validity not established, passed surveillance date not expiry."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-7696e215b2e802b13aa2",
+      "exact_original_url": "https://www.exida.com/SAEL-Safety/arm-ltd.-arm-cortex-m33-processor",
+      "sha256": "9ce4bc125805cd31256d3c1266e251c7ab017e6eb7579b8d8dfbc58043069360",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-exida"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-ARM-01"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "exida",
+      "title": "Safety equipment register: Arm Cortex-M33 Processor",
+      "document_date": "undated dynamic registry capture",
+      "reporting_period": "As retrieved 29 December 2026",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-exida",
+          "retrieved_at": "2026-12-29T16:03:50.699768+00:00",
+          "bytes": 25373,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Candidate factual research only; no approved Source operation or eligibility.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Register listing is not evidence of completed surveillance or exact current version of the certificate."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-2d74d5ea174a11d873e7",
+      "exact_original_url": "https://armkeil.blob.core.windows.net/developer/Files/pdf/certificates/arm-cortex-m85-safety-certificate.pdf",
+      "sha256": "927c05de8e927c52eb426d14fe87d57c367c3dae67d8fe23c11dc1fd6a5553fa",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-certm85"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-ARM-02"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "TÜV SÜD, hosted by Arm",
+      "title": "Certificate Z10 088540 0036 Rev. 00 Cortex-M85 Processor",
+      "document_date": "2023-11-02",
+      "reporting_period": "Certificate date 2 November 2023; stated valid until 1 November 2028 unless cancelled",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-certm85",
+          "retrieved_at": "2026-12-29T16:03:50.697344+00:00",
+          "bytes": 459075,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Candidate factual research only; no approved Source operation or eligibility.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Mandatory test report AC101760C not captured. Original stated validity not independently revalidated; possible earlier cancellation. No system certification."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-ade39eff2faf3df06241",
+      "exact_original_url": "https://www.st.com/resource/en/user_manual/um3737-stm32u3-series-safety-manual-stmicroelectronics.pdf",
+      "sha256": "2e0245029e9411b1d5e8e6ef8cc05335d03b2fb49baa7afab7d5c2cfbfb2536f",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-st"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-ARM-03",
+        "R36-ARM-04"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "STMicroelectronics",
+      "title": "UM3737 STM32U3 series safety manual",
+      "document_date": "2026-11 (Rev 1)",
+      "reporting_period": "Revision 1 November 2026",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-st",
+          "retrieved_at": "2026-12-29T16:04:01.088475+00:00",
+          "bytes": 6342023,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Candidate factual research only; no approved Source operation or eligibility.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Primary downstream device maker; no commercial agreement, volume, revenues, safety result in production, or direct Arm customer status inferred."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-3d0f02630ef668102fb2",
+      "exact_original_url": "https://globalplatform.org/what-is-psa-certified/",
+      "sha256": "300077e391bb74baae301b64bda2fd367ef37014907918cec30c64512800fa70",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-gp"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-ARM-05"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "GlobalPlatform",
+      "title": "What is PSA Certified?",
+      "document_date": "2025-09-15 publication metadata; 2025-09-16 modification metadata",
+      "reporting_period": "Programme transfer September 2025",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-gp",
+          "retrieved_at": "2026-12-29T16:04:02.188259+00:00",
+          "bytes": 120290,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Candidate factual research only; no approved Source operation or eligibility.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Official scheme operator narrative; not the legal transfer agreement, certificate review or economic event."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-92cd9b7dabc4309219f7",
+      "exact_original_url": "https://www.psacertified.org/what-is-psa-certified/about/",
+      "sha256": "c6088d6ebd87844b1b380aff480ec485417f64c3b4e8e02bc78e2bc7b3d41938",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-psahist"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-ARM-05"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "PSA Certified / GlobalPlatform",
+      "title": "About PSA Certified",
+      "document_date": "undated dynamic programme description",
+      "reporting_period": "Scheme governance as published at retrieval, including September 2025 donation",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-psahist",
+          "retrieved_at": "2026-12-29T16:04:02.097349+00:00",
+          "bytes": 38160,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Candidate factual research only; no approved Source operation or eligibility.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Historic founder/assessment role context only; current certification controls independently review."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-8e907a920ab25e67022c",
+      "exact_original_url": "https://products.psacertified.org/products/corstone-1000",
+      "sha256": "9a1eb0ff166c542ceb18e3613364f8a4c47d42c07e87ca2a2dedf5554bc15bbe",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-corstone"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-ARM-06"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "PSA Certified product register / GlobalPlatform",
+      "title": "Corstone-1000 PSA Certified Level 2 Ready details",
+      "document_date": "2022-03-02 displayed 02/03/2022",
+      "reporting_period": "Product record issue 2 March 2022",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-corstone",
+          "retrieved_at": "2026-12-29T16:04:01.869168+00:00",
+          "bytes": 32462,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Candidate factual research only; no approved Source operation or eligibility.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Level 2 Ready reference design is not Level 2 production-chip certification or current customer evidence."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-de8afcf7c17b46b990c3",
+      "exact_original_url": "https://products.psacertified.org/products/musca-b1-tf-m/certificates",
+      "sha256": "6fc6373a52e41c0102fe3403d75fc03b7923c2ac2f60ff50c65207ddc31095c6",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-musca"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-ARM-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "PSA Certified product register / GlobalPlatform",
+      "title": "Musca B1 & TF-M certificate",
+      "document_date": "2019-02-14",
+      "reporting_period": "Certificate issued 14 February 2019",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-musca",
+          "retrieved_at": "2026-12-29T16:04:02.012058+00:00",
+          "bytes": 32069,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Candidate factual research only; no approved Source operation or eligibility.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Registry record historical certificate, not current product deployment or user contracts."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-62d5fe55271665d43346",
+      "exact_original_url": "https://products.psacertified.org/products/arm-sse-200-with-winbond-secure-flash/certificates",
+      "sha256": "96c03a79e88be4f5ab6ac7d17711f6af833cfdb2373dbe70ae45a9160530171c",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-sse200"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-ARM-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "PSA Certified product register / GlobalPlatform",
+      "title": "ARM SSE-200 with Winbond Secure Flash certificate",
+      "document_date": "2019-10-03",
+      "reporting_period": "Certificate issued 3 October 2019",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-sse200",
+          "retrieved_at": "2026-12-29T16:04:02.218873+00:00",
+          "bytes": 23150,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Candidate factual research only; no approved Source operation or eligibility.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Historical device ecosystem evidence; no direct sale, active license, or current renewal evidenced."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-63df9e5d45af7a3090d6",
+      "exact_original_url": "https://www.arm.com/products/development-tools/embedded-and-software/fusa-rts",
+      "sha256": "c42571499effcfa773a5341cac8ca4e24ecbc48a9047daf60c55bbc3700015b3",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-fusa"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-ARM-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Arm",
+      "title": "Arm functional safety run-time system (FuSa RTS)",
+      "document_date": "undated dynamic product page",
+      "reporting_period": "As retrieved 29 December 2026",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-fusa",
+          "retrieved_at": "2026-12-29T16:04:02.259022+00:00",
+          "bytes": 429596,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Candidate factual research only; no approved Source operation or eligibility.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Issuer claim only; exact product revision/test reports and current certificate state not captured; no end-system safety outcome."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-5c33fef488a29873ed8a",
+      "exact_original_url": "https://developer.nvidia.com/blog/nvidia-grace-cpu-integrates-with-the-arm-software-ecosystem/",
+      "sha256": "f45db8e0cdb293b970f2d597f6f0e244b45f0a0bb2d28d12ac1ea863cf6f8f3d",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-nvidia"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-ARM-10",
+        "R36-ARM-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "NVIDIA",
+      "title": "NVIDIA Grace CPU Integrates with the Arm Software Ecosystem",
+      "document_date": "2025-02-10",
+      "reporting_period": "Product architecture at publication",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-nvidia",
+          "retrieved_at": "2026-12-29T16:03:50.690340+00:00",
+          "bytes": 245454,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Candidate factual research only; no approved Source operation or eligibility.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Vendor architecture not independent performance evidence; do not infer CPU-only or facility benchmark, Arm economics or supplier dependency inside Arm."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-d0213883da3c46109efb",
+      "exact_original_url": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2025/lifting-the-lid-on-isambard-ai.html",
+      "sha256": "cda0587bfaea88677997057fbeb80c9b8a8bbe4358abd249d29b4e826c401263",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-bri1"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-ARM-11",
+        "R36-ARM-12",
+        "R36-ARM-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "University of Bristol / Bristol Centre for Supercomputing",
+      "title": "Lifting the lid on Isambard-AI",
+      "document_date": "2025-06-10",
+      "reporting_period": "Phase 1 from start 2025 to 10 June 2025; combined design at publication",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-bri1",
+          "retrieved_at": "2026-12-29T16:03:50.668909+00:00",
+          "bytes": 81559,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Candidate factual research only; no approved Source operation or eligibility.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Capacity and early programme use, not Arm financial data. Do not repeat 5,448-chip prior government statement as a new measure."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-43c1aa4e574016bc5c22",
+      "exact_original_url": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2025/isambard-ai-launches-july-2025.html",
+      "sha256": "96a4b41ede2d834e83063627138593b96fa2555006d8ac453a9b13bf8c2eec05",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-brilaunch"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-ARM-11",
+        "R36-ARM-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "University of Bristol / BriCS",
+      "title": "UK’s most powerful supercomputer launches in Bristol",
+      "document_date": "2025-07-17",
+      "reporting_period": "Opening 17 July 2025",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-brilaunch",
+          "retrieved_at": "2026-12-29T16:03:50.670872+00:00",
+          "bytes": 85825,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Candidate factual research only; no approved Source operation or eligibility.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Press release rounded chip count 5,400 vs technical source 5,448, no contradiction inferred beyond rounding. £225m facility cost not Arm revenue."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-481acfd0ef117a35029f",
+      "exact_original_url": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2025/isambard-ai-is-11th-fastest-supercomputer-in-the-world.html",
+      "sha256": "b1c8d8eecffdd1342ae35947ef0b734fd3ce3574fd40e35f447ccf427dde5ae4",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-britop"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-ARM-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "University of Bristol / BriCS",
+      "title": "Isambard-AI is 11th fastest supercomputer in the world",
+      "document_date": "2025-06-11",
+      "reporting_period": "June 2025 historic release",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-britop",
+          "retrieved_at": "2026-12-29T16:03:50.681509+00:00",
+          "bytes": 75350,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Candidate factual research only; no approved Source operation or eligibility.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Historical release, not current ranking or Arm CPU benchmark."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-fcf95a4fb5eeb51e30e1",
+      "exact_original_url": "https://www.top500.org/site/49136/",
+      "sha256": "22aeb004f4c4a44decf1122dd01e33977a1b6d0706eb1d899a2e3c398f47e209",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-top"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-ARM-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "TOP500",
+      "title": "University of Bristol institution system listing",
+      "document_date": "undated dynamic site capture",
+      "reporting_period": "System years 2024 and 2025; site captured 29 December 2026",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-top",
+          "retrieved_at": "2026-12-29T16:03:50.692675+00:00",
+          "bytes": 56309,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Candidate factual research only; no approved Source operation or eligibility.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Reported HPL benchmark by distinct system configurations; core field is TOP500 aggregate, not Arm CPU core count. No ranking/current throughput inferred."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-95fd9694c012875caf86",
+      "exact_original_url": "https://www.bristol.ac.uk/news/2026/july/isambard-ai-first-anniversary.html",
+      "sha256": "5a17acedddb326b17aad366aa345dc86534a98ceadf055985c012b419424122b",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-briann"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-ARM-12",
+        "R36-ARM-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "University of Bristol",
+      "title": "Isambard-AI marks its first anniversary",
+      "document_date": "2026-07-27",
+      "reporting_period": "First operating year from July 2025 to July 2026",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-briann",
+          "retrieved_at": "2026-12-29T16:03:50.672089+00:00",
+          "bytes": 85295,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Candidate factual research only; no approved Source operation or eligibility.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Rounded reported usage, not billed or unique count methodology; no direct Arm buyer relation or Arm service outcome attribution."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-2a89d8fc2bb87e7850cd",
+      "exact_original_url": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2026/one-year-of-isambard-ai.html",
+      "sha256": "7fa24ed97c04deff770ca41a23be6133bebe4fb3c8592a09f5bdf3ab733e278d",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-briann2"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-ARM-12",
+        "R36-ARM-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "University of Bristol / BriCS",
+      "title": "One year of Isambard-AI",
+      "document_date": "2026-07-29",
+      "reporting_period": "Operator interview at first anniversary July 2026",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D36-ARM-S-briann2",
+          "retrieved_at": "2026-12-29T16:03:50.672973+00:00",
+          "bytes": 84181,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Candidate factual research only; no approved Source operation or eligibility.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Reported qualitative interview and approximate totals; future plans are not delivered outcomes; conflicting rounded user figure retained."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-4917b8031835151a275c",
+      "exact_original_url": "https://democracy.brent.gov.uk/documents/s156948/Individual%20Cabinet%20Member%20Decision%20Report.pdf",
+      "sha256": "d1ae79ed64887fc0dab896d3d7d124558c29b7a1533d570768606a4d4957c6e7",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-brent"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-MS-01",
+        "R36-MS-02"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "London Borough of Brent",
+      "title": "Authority to award contract for the supply and support of Microsoft Azure services for Shared Technology Service",
+      "document_date": "2026-05-19 meeting/report; template May 2025 is not revision date",
+      "reporting_period": "Existing contract expiry 2026-05-31; proposed new 2026-06-01 start and 3 years",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-brent",
+          "retrieved_at": "2026-12-29T16:04:10.952507+00:00",
+          "bytes": 481979,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Unexecuted award recommendation; forecast spend ceiling excluding VAT; exempt bidder appendix not accessed; no signed call-off, subsequent decision or actual spend confirmed."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-11ca05acafc537830623",
+      "exact_original_url": "https://www.contractsfinder.service.gov.uk/Published/Notice/releases/77d4a9a3-4956-41af-9502-0c7fdcee62e5.json",
+      "sha256": "ad35b8e6368e2c16d5032030474073174dcd8f04e3202700338c1224e8e3185e",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-nao"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-MS-03"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Cabinet Office / National Audit Office",
+      "title": "OCDS release of NAO Microsoft Enterprise Agreement CPT_25_48",
+      "document_date": "2026-04-06T11:41:52+01:00; award date 2026-02-13",
+      "reporting_period": "Award, 2026-05-01 to 2029-04-30 contract period",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-nao",
+          "retrieved_at": "2026-12-29T16:04:10.966688+00:00",
+          "bytes": 7226,
+          "http_status": "200",
+          "content_type": "application/json",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Exact public award notice release ID 77d4a9a3-4956-41af-9502-0c7fdcee62e5-891679; £ value inclusive VAT as narrative states; no spend, payment, licence numbers or Microsoft seller legal identity."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-9792bcd6bbd53887e295",
+      "exact_original_url": "https://democracy.kent.gov.uk/documents/s135931/Microsoft%20365%20Licences%20Enterprise%20Agreement%20and%20Azure%20Consumption%202026%202029%20Report.pdf",
+      "sha256": "75f1bea1fbd0ce5a3c5a5689b2daee6711becf8aa59c515cc49775ae071fa6fb",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-kent"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-MS-04",
+        "R36-MS-05"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Kent County Council",
+      "title": "Microsoft 365 Licences Enterprise Agreement and Azure Consumption 2026 – 2029 Decision Report 26/00012",
+      "document_date": "2026-03-11 committee report",
+      "reporting_period": "July 2026 to June 2029 proposal; previous 2023 contract and E5 use since 2020",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-kent",
+          "retrieved_at": "2026-12-29T16:07:07.237364+00:00",
+          "bytes": 105460,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Buyer-side recommendation and forecast; no final signed award, payment, direct Microsoft contract or VAT basis stated."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-8ce4d90240b44c97da39",
+      "exact_original_url": "https://www.minutes.haringey.gov.uk/documents/s156988/Cabinet%20Report%20-%20MS%20ESA%202026-29%20-%20Fin-SP-Legal-Equ-Comm-Req-151%20approval%20v2.pdf",
+      "sha256": "ac413e14c0caed23cc84bf6b3e66a873f4153ae6b4f33b224a624a5e2a555707",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-haringey"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-MS-06",
+        "R36-MS-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "London Borough of Haringey",
+      "title": "Microsoft Enterprise Subscription Agreement – New Contract Award (report for Cabinet Member)",
+      "document_date": "Cover printed 16 March 2025, inconsistent with Jan–Feb 2026 bid and May 2026 proposed start; exact meeting date held",
+      "reporting_period": "2021 earlier award, 2023 variation, January–February 2026 mini competition and May 2026–April 2029 proposed term",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-haringey",
+          "retrieved_at": "2026-12-29T16:07:07.238147+00:00",
+          "bytes": 296705,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Primary report has internal date conflict (also impossible 31 April in §6.2); do not correct by assumption. Anonymous Bidder A; provisional recommendation not signed award, spend, vendor margin/turnover or identity. VAT treatment not established for published cap/bid."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-c6aebbb3bc6875e38c0b",
+      "exact_original_url": "https://mft.nhs.uk/2026/03/23/one-of-englands-largest-nhs-trusts-is-scaling-ai-capabilities-across-its-workforce-with-microsoft/",
+      "sha256": "37bfc321b05d11535bf0d9ddfcbc8a2f086e1c7ac32f3ed5845e3e54ea107e78",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-mft"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-MS-08",
+        "R36-MS-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Manchester University NHS Foundation Trust",
+      "title": "One of England’s largest NHS Trusts is scaling AI capabilities across its workforce with Microsoft",
+      "document_date": "2026-03-23; article metadata 2026-03-23T12:09:46+00:00",
+      "reporting_period": "18 months leading to 2026-03-23; next three-year agreement announced",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-mft",
+          "retrieved_at": "2026-12-29T16:04:10.973563+00:00",
+          "bytes": 71391,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Customer-side report; observed/announced deployments, not independent efficacy, commercial terms, paid use, licence utilization or cash savings."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-ab4189c7e457bc988ce9",
+      "exact_original_url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/BoardPapers/2026/Combined_-_Public_Board_of_Directors_-_10_September_2026_WEBSITE.pdf",
+      "sha256": "efec0ea4f0aa48e9b24173fc5a00513e8c5711915c57f49339bc4b5bb73e6356",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-cht"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-MS-10"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Calderdale and Huddersfield NHS Foundation Trust",
+      "title": "Public Board of Directors, Thursday 10 September 2026",
+      "document_date": "2026-09-10 meeting",
+      "reporting_period": "March–September 2026 TIME programme and reported ongoing pilots",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-cht",
+          "retrieved_at": "2026-12-29T16:04:10.979521+00:00",
+          "bytes": 19235724,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Board report on buyer-side pilot/controls; not contract/rollout completion, independent clinical outcome or vendor-wide assurance."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-a42f5b468d30fb7ce733",
+      "exact_original_url": "https://www.enherts-tr.nhs.uk/wp-content/uploads/2026/11/Public-Board-papers-11Nov2026-2.pdf",
+      "sha256": "d66fcefcc6a55e905c3da12cf375f4dbaa29f63b45fc55d9ca9254bf047c9b16",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-enherts"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-MS-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "East and North Hertfordshire Teaching NHS Trust",
+      "title": "Public Board papers 11 November 2026",
+      "document_date": "2026-11-11 pack, 2026-09-09 prior minutes",
+      "reporting_period": "September 2026 reported programme adoption, free licence arrangement to March 2027",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-enherts",
+          "retrieved_at": "2026-12-29T16:07:07.238542+00:00",
+          "bytes": 17255642,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Minutes reflect reported local state; no underlying licensing award/paid agreement or active utilization evidence."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-800950bc16fe6df12183",
+      "exact_original_url": "https://www.ruh.nhs.uk/about/trustboard/2026_06/documents/Combined_paper_pack.pdf",
+      "sha256": "fe4f8399267ac2b80a30200d69dff758277d15e86f1e994efb4c4c7d24b26032",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-bath"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-MS-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Royal United Hospitals Bath NHS Foundation Trust",
+      "title": "Board meeting public combined pack, June 2026",
+      "document_date": "June 2026 pack with cited action updates",
+      "reporting_period": "April–June 2026 programme discussion",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-bath",
+          "retrieved_at": "2026-12-29T16:07:07.238980+00:00",
+          "bytes": 9035541,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Local board action rather than realized delivery or contract; no extrapolation to national programme."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-49e6d12f3ad35abd0df0",
+      "exact_original_url": "https://www.yas.nhs.uk/news/media-releases/media-releases-2026/using-copilot-technology-to-improve-patient-care/",
+      "sha256": "afdadf5846438fc5beeedbb8da10ee282b8ac43e8a6d448e1b243b84eb2a467d",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-yas"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-MS-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Yorkshire Ambulance Service NHS Trust",
+      "title": "Using Copilot technology to improve patient care",
+      "document_date": "2026-12-22",
+      "reporting_period": "Two years preceding 2026-12-22",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-yas",
+          "retrieved_at": "2026-12-29T16:04:10.975081+00:00",
+          "bytes": 40917,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Customer-side account of workflow and national programme participation; no quantitative patient, financial or productivity measure and no evidence licensing entity/contract."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-bc9bc9682f4d2a275a13",
+      "exact_original_url": "https://www.bartshealth.nhs.uk/news/improving-patient-experience-with-the-help-of-ai-18507/",
+      "sha256": "bfe8d057897d96c6b40528ffbb01a43c42e04fb8305982da8c173a316419b4aa",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-barts"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-MS-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Barts Health NHS Trust",
+      "title": "Improving patient experience with the help of AI",
+      "document_date": "2026-04-07",
+      "reporting_period": "Six-month local Newham hospital complaints project, start/end dates not individually stated",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-barts",
+          "retrieved_at": "2026-12-29T16:04:10.980728+00:00",
+          "bytes": 70291,
+          "http_status": "200",
+          "content_type": "text/html;charset=UTF-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Published claimed workflow changes without counts, denominator, comparative design or patient outcome measures; limited to complaints drafting, not clinical AI or blanket assurance."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-5551fe83c8ebdd678720",
+      "exact_original_url": "https://digital.nhs.uk/services/ambient-scribing/ambient-voice-technology-self-certified-supplier-registry",
+      "sha256": "36cb81413e5bf1632bbb70771c0f27158d566939ce5e24f2b48486b18e4e6fb1",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-registry"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-MS-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "NHS England Digital",
+      "title": "Ambient Voice Technology Self-Certified Supplier Registry",
+      "document_date": "Page date not stated; applications reopened 2026-02-03",
+      "reporting_period": "Current list as captured 2026-12-29",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-registry",
+          "retrieved_at": "2026-12-29T16:04:10.982723+00:00",
+          "bytes": 46314,
+          "http_status": "200",
+          "content_type": "text/html;charset=UTF-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Supplier evidence self-certified, local NHS decision/assurance; not award, product safety approval, regulatory certification or market share."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-018ea2a11086213e9765",
+      "exact_original_url": "https://www.earley-tc.gov.uk/2026/06/26/public-consultation-event-for-proposed-thames-valley-park-data-centre/",
+      "sha256": "06576e08f0c6dda726f6812ffe9dca13d9e52409603049a6e463dcd95cae6305",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-thamesconsult"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-MS-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Earley Town Council",
+      "title": "Public Consultation Event for proposed Thames Valley Park Data Centre",
+      "document_date": "2026-06-26",
+      "reporting_period": "Proposed 7 July 2026 consultation",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-thamesconsult",
+          "retrieved_at": "2026-12-29T16:04:18.753656+00:00",
+          "bytes": 68391,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public consultation location on Microsoft Campus; neither developer nor ownership nor applicant/tenant established; no planning permission or build."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-9e8aaf0998d35e3aa028",
+      "exact_original_url": "https://www.earley-tc.gov.uk/wp-content/uploads/2026/06/TVPDC-Brochure.pdf",
+      "sha256": "b8010c5bfc6f9714edd94595ff4344a9ad034a6b998b8e87104a736fca826db7",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-brochure"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-MS-16",
+        "R36-MS-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Thames Valley Park Data Centre project consultation team; brochure hosted by Earley Town Council",
+      "title": "Thames Valley Park Data Centre public consultation brochure",
+      "document_date": "June 2026 posting context; precise issue day not printed; event 2026-07-07",
+      "reporting_period": "Draft development proposals before July consultation",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-brochure",
+          "retrieved_at": "2026-12-29T16:06:07.742877+00:00",
+          "bytes": 900993,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Proposal-project original (not Microsoft issuer); planned specifications/jobs/construction not existing Microsoft assets, contracts, spend, delivery, assured grid capacity or approval."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-f724d64b3e61e3e911f5",
+      "exact_original_url": "https://www.earley-tc.gov.uk/2026/10/09/data-centre-thames-valley-park-public-engagement-meeting/",
+      "sha256": "551367239824227891d9ba8af4dc80f80afecc4d73041a19bfbafcbb61f1fa1b",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-earley2"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-MS-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Earley Town Council",
+      "title": "Data Centre, Thames Valley Park – Public Engagement meeting",
+      "document_date": "2026-10-09",
+      "reporting_period": "Planning application 262274 and 16 October engagement",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R36-MS-S-earley2",
+          "retrieved_at": "2026-12-29T16:06:07.743811+00:00",
+          "bytes": 68573,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Consultation cross-reference only; no application content/decision or Microsoft role confirmed."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-a1ba9c63959d767ae0ff",
+      "exact_original_url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/unitedkingdombalanceofpaymentsthepinkbook/2026/pdf",
+      "sha256": "38a1477a2e3b21b895cf1fdea3cc19213ca0a14ef98ac1067c0372f813b80d04",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-PINK"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-UKT-01",
+        "R36-UKT-02",
+        "R36-UKT-03",
+        "R36-UKT-04",
+        "R36-UKT-06",
+        "R36-UKT-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "ONS",
+      "title": "UK balance of payments, The Pink Book 2026",
+      "document_date": "2026-10-30",
+      "reporting_period": "CY2023–25 annual service product series; earlier years in source",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-PINK",
+          "retrieved_at": "2026-12-29T16:04:10.524057+00:00",
+          "bytes": 2042114,
+          "http_status": "200",
+          "content_type": "application/pdf;charset=utf-8",
+          "operation": "Public original read and paraphrase for restricted research review only; exact rights, operation, purpose, audience, currentness and withdrawal independently review. No raw source or served use.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-a785d4f0f219b3ddea10",
+      "exact_original_url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/unitedkingdombalanceofpaymentsthepinkbook/2026",
+      "sha256": "c618b4ce9dcde332227846ab308ccacaccf17f9173d8ba429b156a6603471c91",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-PINKHTML"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "ONS",
+      "title": "UK balance of payments, The Pink Book 2026 bulletin",
+      "document_date": "2026-10-30",
+      "reporting_period": "CY2025 and historical",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-PINKHTML",
+          "retrieved_at": "2026-12-29T16:04:10.525189+00:00",
+          "bytes": 137564,
+          "http_status": "200",
+          "content_type": "text/html;charset=utf-8",
+          "operation": "Public original read and paraphrase for restricted research review only; exact rights, operation, purpose, audience, currentness and withdrawal independently review. No raw source or served use.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-b2508f60a16263b9477a",
+      "exact_original_url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/balanceofpayments/julytoseptember2026",
+      "sha256": "4ab5c2709eb72a68a09d68b07df603e024a3d5b72187ddc590fec3ee5805d4bb",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-BOP"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "ONS",
+      "title": "UK balance of payments July to September 2026 bulletin",
+      "document_date": "2026-12-22",
+      "reporting_period": "Q3 2026 and historical revisions",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-BOP",
+          "retrieved_at": "2026-12-29T16:04:10.527151+00:00",
+          "bytes": 98568,
+          "http_status": "200",
+          "content_type": "text/html;charset=utf-8",
+          "operation": "Public original read and paraphrase for restricted research review only; exact rights, operation, purpose, audience, currentness and withdrawal independently review. No raw source or served use.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-b0faa4c25abf752fd9df",
+      "exact_original_url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/balanceofpayments/julytoseptember2026/pdf",
+      "sha256": "11c9cc02130d7c5e638dc68155a2ca88dbf345fb94dd64e854d714027a248681",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-BOPPDF"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-UKT-04",
+        "R36-UKT-05",
+        "R36-UKT-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "ONS",
+      "title": "UK balance of payments July to September 2026",
+      "document_date": "2026-12-22",
+      "reporting_period": "CY2024–25 annual, Q3 2024–Q3 2026",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-BOPPDF",
+          "retrieved_at": "2026-12-29T16:04:10.532723+00:00",
+          "bytes": 1163968,
+          "http_status": "200",
+          "content_type": "application/pdf;charset=utf-8",
+          "operation": "Public original read and paraphrase for restricted research review only; exact rights, operation, purpose, audience, currentness and withdrawal independently review. No raw source or served use.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-90cd3de6f00f0c75ee53",
+      "exact_original_url": "https://www.ons.gov.uk/businessindustryandtrade/internationaltrade/articles/developingukdigitaltradestatistics/2026update",
+      "sha256": "711cd60101d2ac725415bdead82a18e5c69528ca9304980055dbf3ea40b0862f",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-DT"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-UKT-09",
+        "R36-UKT-10",
+        "R36-UKT-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "ONS",
+      "title": "Developing UK digital trade statistics: 2026 update",
+      "document_date": "2026-06-26",
+      "reporting_period": "CY2019–25, April 2026 and other source-specific windows",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-DT",
+          "retrieved_at": "2026-12-29T16:04:10.535433+00:00",
+          "bytes": 72584,
+          "http_status": "200",
+          "content_type": "text/html;charset=utf-8",
+          "operation": "Public original read and paraphrase for restricted research review only; exact rights, operation, purpose, audience, currentness and withdrawal independently review. No raw source or served use.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-3cf0fb276db4ea67d395",
+      "exact_original_url": "https://www.ons.gov.uk/businessindustryandtrade/internationaltrade/articles/developingukdigitaltradestatistics/2026update/pdf",
+      "sha256": "8d2f6c4508e4345dffa09d52e3f4fd555532048bcc71522ecd5adb6f90066ce5",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-DTPDF"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-UKT-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "ONS",
+      "title": "Developing UK digital trade statistics: 2026 update PDF",
+      "document_date": "2026-06-26",
+      "reporting_period": "CY2019–25 and April 2026",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-DTPDF",
+          "retrieved_at": "2026-12-29T16:04:10.545066+00:00",
+          "bytes": 140406,
+          "http_status": "200",
+          "content_type": "application/pdf;charset=utf-8",
+          "operation": "Public original read and paraphrase for restricted research review only; exact rights, operation, purpose, audience, currentness and withdrawal independently review. No raw source or served use.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-d67a1ad11dd13c7fdf73",
+      "exact_original_url": "https://www.gov.uk/government/collections/dcms-sector-economic-estimates-trade",
+      "sha256": "44c987b1641eccb26b8a805eeb0ba998fe4d8ac94bef1b2a38e3b1896d446235",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-DCMSCAT"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-UKT-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DCMS",
+      "title": "DCMS Sectors Economic Estimates: Trade collection",
+      "document_date": "2026-10-08 metadata update; notice 2026-04-02",
+      "reporting_period": "Release catalogue, 2024 delay",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-DCMSCAT",
+          "retrieved_at": "2026-12-29T16:04:18.000502+00:00",
+          "bytes": 81473,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public original read and paraphrase for restricted research review only; exact rights, operation, purpose, audience, currentness and withdrawal independently review. No raw source or served use.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-de55d3554c10a16c4380",
+      "exact_original_url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+      "sha256": "9d965ddcdf8613ab654e7848c58b3c55f3d45031878bb4b3f4bd4eb5a251cd31",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-CYBERPLAN"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-UKT-12",
+        "R36-UKT-13",
+        "R36-UKT-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Cabinet Office",
+      "title": "National Cyber Action Plan CP 1733 HTML",
+      "document_date": "2026-12-09 public update; CP December 2026; metadata 2026-12-21",
+      "reporting_period": "commitments to 2028; selected later milestones",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-CYBERPLAN",
+          "retrieved_at": "2026-12-29T16:04:18.332859+00:00",
+          "bytes": 341069,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public original read and paraphrase for restricted research review only; exact rights, operation, purpose, audience, currentness and withdrawal independently review. No raw source or served use.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-d9c9b034218589fdde4e",
+      "exact_original_url": "https://www.gov.uk/government/statistics/dcms-and-digital-sector-economic-estimates-trade-2021",
+      "sha256": "b039348f59aa8eea37a3c1686a17ea04f90b96bc6eb848bef850a04483a6068e",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-DCMS21CAT"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DCMS/DSIT",
+      "title": "DCMS and digital sector economic estimates: Trade, 2021",
+      "document_date": "2023-08-03 release; public update 2025-04-09",
+      "reporting_period": "2016–21",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-DCMS21CAT",
+          "retrieved_at": "2026-12-29T16:05:17.885064+00:00",
+          "bytes": 106284,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public original read and paraphrase for restricted research review only; exact rights, operation, purpose, audience, currentness and withdrawal independently review. No raw source or served use.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-dd14a3dc75ddfecf802a",
+      "exact_original_url": "https://www.gov.uk/government/statistics/dcms-sectors-economic-estimates-trade-2022-and-2023",
+      "sha256": "1d8b46332c70c96ea95a7de2c98b0dc2805d598a5d1259eaaeed440770d3ad58",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-DCMS23CAT"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DCMS",
+      "title": "DCMS sectors economic estimates: Trade, 2022 and 2023",
+      "document_date": "2025-06-26 release; public update 2026-10-08",
+      "reporting_period": "2016–23",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-DCMS23CAT",
+          "retrieved_at": "2026-12-29T16:05:17.888920+00:00",
+          "bytes": 92541,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public original read and paraphrase for restricted research review only; exact rights, operation, purpose, audience, currentness and withdrawal independently review. No raw source or served use.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-32e61dd24c71c632059a",
+      "exact_original_url": "https://www.gov.uk/government/publications/national-cyber-action-plan",
+      "sha256": "a5e30e0b571ddb03776a2786e55e1dd4e2b8215e573d1847cf311c203e39fd0e",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-CYBERCAT"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-UKT-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Cabinet Office",
+      "title": "National Cyber Action Plan CP 1733 publication index",
+      "document_date": "2026-12-09 public update; metadata 2026-12-21",
+      "reporting_period": "publication index",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-CYBERCAT",
+          "retrieved_at": "2026-12-29T16:05:17.891150+00:00",
+          "bytes": 68810,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public original read and paraphrase for restricted research review only; exact rights, operation, purpose, audience, currentness and withdrawal independently review. No raw source or served use.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-f0ba7c1e91d6d73d941e",
+      "exact_original_url": "https://www.gov.uk/government/statistics/dcms-and-digital-sector-economic-estimates-trade-2021/digital-sector-economic-estimates-trade-2021-main-report",
+      "sha256": "99a62c99473ca7691a8a52084cb52406bd172aaeada80b502ec314d99e93feb6",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-D21"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-UKT-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DCMS/DSIT",
+      "title": "Digital sector economic estimates: Trade, 2021 main report",
+      "document_date": "2023-08-03 release; public update 2025-04-09; metadata 2026-12-10",
+      "reporting_period": "2016–21",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-D21",
+          "retrieved_at": "2026-12-29T16:05:43.978429+00:00",
+          "bytes": 119992,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public original read and paraphrase for restricted research review only; exact rights, operation, purpose, audience, currentness and withdrawal independently review. No raw source or served use.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-fb8e2b9f19ceb6d4defe",
+      "exact_original_url": "https://www.gov.uk/government/statistics/dcms-and-digital-sector-economic-estimates-trade-2021/digital-sector-economic-estimates-trade-2021-technical-and-quality-assurance-report",
+      "sha256": "b0726ae6ac7043e6157e539d70a7f62244e9c0fda3ded249a3ede5d4f9693f4a",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-D21METHOD"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-UKT-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DCMS/DSIT",
+      "title": "DCMS and Digital Sector trade 2021 methodology",
+      "document_date": "2023-08-03 release; 2025-04-09 collection update",
+      "reporting_period": "2016–21",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-D21METHOD",
+          "retrieved_at": "2026-12-29T16:05:43.981060+00:00",
+          "bytes": 152513,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public original read and paraphrase for restricted research review only; exact rights, operation, purpose, audience, currentness and withdrawal independently review. No raw source or served use.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R36-SRC-66f50840c4679d459c39",
+      "exact_original_url": "https://www.gov.uk/government/statistics/dcms-sectors-economic-estimates-trade-2022-and-2023/dcms-sectors-economic-estimates-trade-2022-and-2023-main-report",
+      "sha256": "29415596f806c9afcffeaf7263f185e58d13e4f093441d4c689ed5c7d3b30d23",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-DCMS23"
+        }
+      ],
+      "used_by_group_ids": [
+        "R36-UKT-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DCMS",
+      "title": "DCMS sectors economic estimates: Trade, 2022 and 2023 main report",
+      "document_date": "2025-06-26 release",
+      "reporting_period": "2016–23, excludes DSIT digital sector",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R36-UKT-DCMS23",
+          "retrieved_at": "2026-12-29T16:05:43.983212+00:00",
+          "bytes": 161202,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public original read and paraphrase for restricted research review only; exact rights, operation, purpose, audience, currentness and withdrawal independently review. No raw source or served use.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    }
+  ],
+  "held_source_aliases": [],
+  "explicit_strand_hold_cases": [
+    {
+      "strand": "ARM",
+      "id": "R30-H-ARM-01",
+      "state": "held unchanged",
+      "reason": "Arm Limited standalone FY24/FY25/FY26 issuer clean original direct URLs reattempted, all HTTP403. R24-ARM-21–23 indexed-reader only evidence and prior signed-query Companies House predecessor remain held, no bypass. Current legal interim missing. No new legal numeric atom counted.",
+      "source_attempt_refs": [
+        "D30-ARM-S-legal24",
+        "D30-ARM-S-legal25",
+        "D30-ARM-S-legal26"
+      ],
+      "prior_claims": [
+        "D15-ARM-40",
+        "R24-ARM-21",
+        "R24-ARM-22",
+        "R24-ARM-23"
+      ],
+      "next_action": "Source owner/issuer-approved clean original exact revisions, hashes, retrieval conditions and permission; separately obtain latest legal interim and consolidation-to-UK activity/establishment boundary."
+    },
+    {
+      "strand": "ARM",
+      "id": "R30-H-ARM-02",
+      "state": "hold current clause/provenance uncertainty",
+      "reason": "IPLA/consulting/governance executed original contract exhibits are redacted; no complete subsequent amendment chain, actual fulfillment, missing commercial SOW terms, rights or active expiry verified. Only public described original provisions with date and current FY26 issuer confirmation are research candidates. Do not extrapolate redactions.",
+      "next_action": "Independently establish lawful amendment/revision currentness and approved role scope before modelling; do not seek confidential data or infer rights."
+    },
+    {
+      "strand": "ARM",
+      "id": "R30-H-ARM-03",
+      "state": "held publisher rights and comparative metrics",
+      "reason": "Arm newsroom informational noncommercial/personal-use limitation preserved; earlier Signal65 commissioned benchmark use conditions remain held (D15-ARM-38). No comparative performance score, commercial serving, new commercial intent or product metric from held benchmark; Arm product factual paraphrase for independent research only.",
+      "next_action": "Independent source-owner rights/operation and benchmark measurement validation, actual delivered deployment data; suppress commercial projection."
+    },
+    {
+      "strand": "ARM",
+      "id": "R30-H-ARM-04",
+      "state": "held unresolved named entities",
+      "reason": "Unnamed agency sales counterparty, October 2026 semiconductor purchaser/supplier/November capacity provider remain unresolved; no guessed names, role conflation or contract state promotion. Parent UK/operations and wider geographic attribution remain open.",
+      "next_action": "Exact lawful counterparty disclosure plus contract state and separate legal endpoints; preserve related-party identity and scope; no GVA inferred."
+    },
+    {
+      "strand": "ARM",
+      "id": "R30-H-ARM-05",
+      "state": "held access attempts, not evidence",
+      "reason": "AWS and Google Cloud Blog primary URLs attempted but HTTP403; prior X9gdz and Axion evidence not duplicated. Google corporate original source captured separately to narrow TPU 8tx host perimeter only. No query-bearing paths followed.",
+      "source_attempt_refs": [
+        "D30-ARM-S-graviton",
+        "D30-ARM-S-gravitonga",
+        "D30-ARM-S-gravitonproduct",
+        "D30-ARM-S-gcloud"
+      ],
+      "next_action": "Use exact lawful primary original access or retained eligible observation if verified; do not substitute query-bearing routes."
+    },
+    {
+      "strand": "ARM",
+      "id": "R30-H-ARM-06",
+      "state": "independent governance open",
+      "reason": "Source admission, current lifecycle/withdrawal, owner-approved operation, audience and scope; P7.5 handoff; canonical identity; actual typed model, served journey and independent review all open. TPC004 integration gate and prior ONS query-bearing workbook hold preserved.",
+      "next_action": "Separate owner, researcher/architect and Source review; no integration task, Source mutation, certification or deployment authorized."
+    },
+    {
+      "strand": "ARM",
+      "id": "R36-H-ARM-01",
+      "state": "held exact product currentness and scope",
+      "reason": "M33 assessment/surveillance outcome not verified; M85 current cancellation/lifecycle and test report not confirmed; FuSa issuer claims lack independent certificates/revision/scope. PSA historic records need independent lifecycle review.",
+      "next_action": "Acquire ordered current official reports, exact versions, integrator safety cases, lawful eligibility; do not infer expiry, renewal, active certification or CIOS seal."
+    },
+    {
+      "strand": "ARM",
+      "id": "R36-H-ARM-02",
+      "state": "held deployment and contract census",
+      "reason": "Actual industry customer and supplier legal relationships, contracting state, reported volumes and payment terms unknown for ST, Winbond, HPE/NVIDIA and downstream user chain; no Arm internal operational estate or measurable control effectiveness obtained.",
+      "next_action": "Exact counterpart/contract and deployment disclosures, actual current customer roles, audit controls and measured outcomes; no pipeline or opportunity invented."
+    },
+    {
+      "strand": "ARM",
+      "id": "R36-H-ARM-03",
+      "state": "held comparative legal economics and system usage",
+      "reason": "No additional comparative statutory/interim original captured; retained UK/GVA and $1m finance-income gap held; Bristol approximate reports near/above 4,000 not reconciled; TOP500 distinct configurations cannot be an Arm comparable-performance series.",
+      "next_action": "Source-owner approved clean Arm Limited accounts and lawful comparable legal economics; use directly comparable operational measures and independently reconcile usage count definitions."
+    },
+    {
+      "strand": "MS",
+      "hold": "Query-bearing ONS workbook remains on hold; no download or use. Source owner admission, purpose, audience, identity and withdrawal state not independently verified; exact public originals are candidates only."
+    },
+    {
+      "strand": "MS",
+      "hold": "Microsoft Limited signed UK accounts FY24–25 and FY26 when published remain held/missing; prior Companies House query-bearing/redirect filing originals not revisited. Group consolidated figures and UK FY23 ESG denominator are not substitutes. Clean Irish corporate annual accounts and regional legal scope still missing."
+    },
+    {
+      "strand": "MS",
+      "hold": "Latest Q1 SEC exact same locator prior digest differs; manifest records both captured identities, no replacement or admission. Independently reconcile byte revision and claim location."
+    },
+    {
+      "strand": "MS",
+      "hold": "NGET report/other primary attachment access blocked (403), nscale page failed (503); use only separately clean Ofgem licence and official notices, no exact inaccessible relation claim."
+    },
+    {
+      "strand": "MS",
+      "hold": "Current role/reporting assignments, actual Metaswitch successor scope, named counterparty legal endpoints, actual delivery/contract commercial lifecycle and UK service outcome coverage unresolved."
+    },
+    {
+      "strand": "MS",
+      "hold": "TPC-004 independent live inventory/two-cycle integration gate open; no Integration Dot, schema, source, runtime, or production alteration."
+    },
+    {
+      "strand": "MS",
+      "hold": "Microsoft signing/UK MCA local LRD registration entity, signed FY24–26 UK company and other UK entity accounts, related parties and exact tax/geography/currency reconciliation remain missing/held. Store channel and billing documentation do not prove statutory scope."
+    },
+    {
+      "strand": "MS",
+      "hold": "Azure public data residency and Cobalt blog direct pages returned 403, so no claim relying on those originals; M365 residency/FAQ clean paths redirected to query-bearing transport and were not followed. UK G-Cloud authenticated assurance report not requested or inspected. Anchor award clean original returned 403; existing payment not repeated. Do not compare contradictory planned expansion counts without both exact sources."
+    },
+    {
+      "strand": "MS",
+      "hold": "Arm Cobalt same locator changed digest vs bundled retained source revision; not replacement or prior eligibility. CMA case and Home Office same-locator bytes differed; not reused factual claims; unchanged original CMA B independently matched and used only for new method atoms."
+    },
+    {
+      "strand": "MS",
+      "hold": "No actual UK cloud incident affected-customer count, availability/SLA, compensation, UK installed compute/site/energy/capex data or tested residency; future remediation and efficiency forecast not actual. No new commercial intent, contract economics or source rights."
+    },
+    {
+      "strand": "MS",
+      "hold": "Current Microsoft UK legal entity accounts remain prior held; no signed/query-bearing access or transport bypass. Actual UK LRD seller, upstream pass-through, group/geography, intercompany, corporation tax and scope unresolved; do not allocate buyer award budgets to Microsoft turnover or GVA."
+    },
+    {
+      "strand": "MS",
+      "hold": "Brent and Kent decision pages query-bearing not accessed; clean reports recommendations only. NAO public OCDS award exact but performance unverified. Haringey anonymised winner and date contradictions in official report not repaired by assumption. Oldham, UKAD (403) and GCA (404) failed; no claims based on these sources. Phoenix G-Cloud 404. No named upstream legal entity or commercial opportunity inferred."
+    },
+    {
+      "strand": "MS",
+      "hold": "Care trusts publisher-reported workflow and pilot outcomes; unknown cohort overlaps with national NHS programme, utilization, contract, control and patient outcome. Registry self-certified, not formal product or Source approval. Barts threshold lack baseline and method. No cross-trust aggregation."
+    },
+    {
+      "strand": "MS",
+      "hold": "Thames Valley Park adjacent authority HTML shell yielded no substantive application record; only clean town-council notices and proposal brochure used. Developer/owner/tenant/power contractor and actual application decision remain held; no attribution to Microsoft based on campus address."
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-H01",
+      "hold": "December BoP aggregate revisions not allocated to October detailed product figures; retain vintages separately."
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-H02",
+      "hold": "No latest DSIT Digital sector industry trade dataset verified since historical 2021 report; DCMS 2023 excludes it. Goods vs services bases incompatible."
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-H03",
+      "hold": "DES paused, Mode 1 not digital-only; household proxy incomplete; platform fees development method not yet included in accounts. No unmeasured joint overlap."
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-H04",
+      "hold": "Official ONS query-bearing workbook remains held. No monetary GVA partition, company attribution, or implied SIC 2026 migration."
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-H05",
+      "hold": "Cyber plan forward policy and funding not enacted obligations, actual outturn, named suppliers, contracts or opportunity. Nested funding not additive."
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-H06",
+      "hold": "Independent source admission, binding, model, served and review all open."
+    }
+  ],
+  "unmatched_group_refs": [],
+  "missing_exact_revision_or_locator_refs": [],
+  "capture_attempts": [
+    {
+      "strand": "ARM",
+      "id": "D36-ARM-S-bri1",
+      "key": "bri1",
+      "url": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2025/lifting-the-lid-on-isambard-ai.html",
+      "retrieved_at": "2026-12-29T16:03:50.668909+00:00",
+      "final_url": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2025/lifting-the-lid-on-isambard-ai.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 81559,
+      "sha256": "cda0587bfaea88677997057fbeb80c9b8a8bbe4358abd249d29b4e826c401263",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2025/lifting-the-lid-on-isambard-ai.html",
+          "status": 200
+        }
+      ],
+      "title": "2025: Lifting the lid on Isambard-AI | Research | University of Bristol",
+      "meta_date": []
+    },
+    {
+      "strand": "ARM",
+      "id": "D36-ARM-S-brilaunch",
+      "key": "brilaunch",
+      "url": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2025/isambard-ai-launches-july-2025.html",
+      "retrieved_at": "2026-12-29T16:03:50.670872+00:00",
+      "final_url": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2025/isambard-ai-launches-july-2025.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 85825,
+      "sha256": "96a4b41ede2d834e83063627138593b96fa2555006d8ac453a9b13bf8c2eec05",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2025/isambard-ai-launches-july-2025.html",
+          "status": 200
+        }
+      ],
+      "title": "2025: Isambard-AI launches July 2025 | Research | University of Bristol",
+      "meta_date": []
+    },
+    {
+      "strand": "ARM",
+      "id": "D36-ARM-S-briann",
+      "key": "briann",
+      "url": "https://www.bristol.ac.uk/news/2026/july/isambard-ai-first-anniversary.html",
+      "retrieved_at": "2026-12-29T16:03:50.672089+00:00",
+      "final_url": "https://www.bristol.ac.uk/news/2026/july/isambard-ai-first-anniversary.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 85295,
+      "sha256": "5a17acedddb326b17aad366aa345dc86534a98ceadf055985c012b419424122b",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.bristol.ac.uk/news/2026/july/isambard-ai-first-anniversary.html",
+          "status": 200
+        }
+      ],
+      "title": "July: Isambard-AI first anniversary | News and features | University of Bristol",
+      "meta_date": []
+    },
+    {
+      "strand": "ARM",
+      "id": "D36-ARM-S-briann2",
+      "key": "briann2",
+      "url": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2026/one-year-of-isambard-ai.html",
+      "retrieved_at": "2026-12-29T16:03:50.672973+00:00",
+      "final_url": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2026/one-year-of-isambard-ai.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 84181,
+      "sha256": "7fa24ed97c04deff770ca41a23be6133bebe4fb3c8592a09f5bdf3ab733e278d",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2026/one-year-of-isambard-ai.html",
+          "status": 200
+        }
+      ],
+      "title": "2026: One year of Isambard-AI | Research | University of Bristol",
+      "meta_date": []
+    },
+    {
+      "strand": "ARM",
+      "id": "D36-ARM-S-britop",
+      "key": "britop",
+      "url": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2025/isambard-ai-is-11th-fastest-supercomputer-in-the-world.html",
+      "retrieved_at": "2026-12-29T16:03:50.681509+00:00",
+      "final_url": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2025/isambard-ai-is-11th-fastest-supercomputer-in-the-world.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 75350,
+      "sha256": "b1c8d8eecffdd1342ae35947ef0b734fd3ce3574fd40e35f447ccf427dde5ae4",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2025/isambard-ai-is-11th-fastest-supercomputer-in-the-world.html",
+          "status": 200
+        }
+      ],
+      "title": "2025: Isambard-AI is 11th fastest supercomputer in the world | Research | University of Bristol",
+      "meta_date": []
+    },
+    {
+      "strand": "ARM",
+      "id": "D36-ARM-S-nvidia",
+      "key": "nvidia",
+      "url": "https://developer.nvidia.com/blog/nvidia-grace-cpu-integrates-with-the-arm-software-ecosystem/",
+      "retrieved_at": "2026-12-29T16:03:50.690340+00:00",
+      "final_url": "https://developer.nvidia.com/blog/nvidia-grace-cpu-integrates-with-the-arm-software-ecosystem/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 245454,
+      "sha256": "f45db8e0cdb293b970f2d597f6f0e244b45f0a0bb2d28d12ac1ea863cf6f8f3d",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://developer.nvidia.com/blog/nvidia-grace-cpu-integrates-with-the-arm-software-ecosystem/",
+          "status": 200
+        }
+      ],
+      "title": "NVIDIA Grace CPU Integrates with the Arm Software Ecosystem | NVIDIA Technical Blog",
+      "meta_date": [
+        "2025-02-10T18:45:22+00:00"
+      ]
+    },
+    {
+      "strand": "ARM",
+      "id": "D36-ARM-S-top",
+      "key": "top",
+      "url": "https://www.top500.org/site/49136/",
+      "retrieved_at": "2026-12-29T16:03:50.692675+00:00",
+      "final_url": "https://www.top500.org/site/49136/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 56309,
+      "sha256": "22aeb004f4c4a44decf1122dd01e33977a1b6d0706eb1d899a2e3c398f47e209",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.top500.org/site/49136/",
+          "status": 200
+        }
+      ],
+      "title": "University of Bristol | TOP500",
+      "meta_date": []
+    },
+    {
+      "strand": "ARM",
+      "id": "D36-ARM-S-certm33",
+      "key": "certm33",
+      "url": "https://documentation-service.arm.com/static/627cc897ad18e323faf4546f",
+      "retrieved_at": "2026-12-29T16:03:50.696496+00:00",
+      "final_url": "https://documentation-service.arm.com/static/627cc897ad18e323faf4546f",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 144757,
+      "sha256": "ec77c72d963826dfde8014d759fe172d93ebe0591d8e12dfe4939599c6c2ec41",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://documentation-service.arm.com/static/627cc897ad18e323faf4546f",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "ARM",
+      "id": "D36-ARM-S-certm85",
+      "key": "certm85",
+      "url": "https://armkeil.blob.core.windows.net/developer/Files/pdf/certificates/arm-cortex-m85-safety-certificate.pdf",
+      "retrieved_at": "2026-12-29T16:03:50.697344+00:00",
+      "final_url": "https://armkeil.blob.core.windows.net/developer/Files/pdf/certificates/arm-cortex-m85-safety-certificate.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 459075,
+      "sha256": "927c05de8e927c52eb426d14fe87d57c367c3dae67d8fe23c11dc1fd6a5553fa",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://armkeil.blob.core.windows.net/developer/Files/pdf/certificates/arm-cortex-m85-safety-certificate.pdf",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "ARM",
+      "id": "D36-ARM-S-exida",
+      "key": "exida",
+      "url": "https://www.exida.com/SAEL-Safety/arm-ltd.-arm-cortex-m33-processor",
+      "retrieved_at": "2026-12-29T16:03:50.699768+00:00",
+      "final_url": "https://www.exida.com/SAEL-Safety/arm-ltd.-arm-cortex-m33-processor",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 25373,
+      "sha256": "9ce4bc125805cd31256d3c1266e251c7ab017e6eb7579b8d8dfbc58043069360",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.exida.com/SAEL-Safety/arm-ltd.-arm-cortex-m33-processor",
+          "status": 200
+        }
+      ],
+      "title": "Safety Automation Equipment List",
+      "meta_date": []
+    },
+    {
+      "strand": "ARM",
+      "id": "D36-ARM-S-st",
+      "key": "st",
+      "url": "https://www.st.com/resource/en/user_manual/um3737-stm32u3-series-safety-manual-stmicroelectronics.pdf",
+      "retrieved_at": "2026-12-29T16:04:01.088475+00:00",
+      "final_url": "https://www.st.com/resource/en/user_manual/um3737-stm32u3-series-safety-manual-stmicroelectronics.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 6342023,
+      "sha256": "2e0245029e9411b1d5e8e6ef8cc05335d03b2fb49baa7afab7d5c2cfbfb2536f",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.st.com/resource/en/user_manual/um3737-stm32u3-series-safety-manual-stmicroelectronics.pdf",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "ARM",
+      "id": "D36-ARM-S-corstone",
+      "key": "corstone",
+      "url": "https://products.psacertified.org/products/corstone-1000",
+      "retrieved_at": "2026-12-29T16:04:01.869168+00:00",
+      "final_url": "https://products.psacertified.org/products/corstone-1000",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 32462,
+      "sha256": "9a1eb0ff166c542ceb18e3613364f8a4c47d42c07e87ca2a2dedf5554bc15bbe",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://products.psacertified.org/products/corstone-1000",
+          "status": 200
+        }
+      ],
+      "title": "Corstone-1000 | PSA Certified",
+      "meta_date": []
+    },
+    {
+      "strand": "ARM",
+      "id": "D36-ARM-S-musca",
+      "key": "musca",
+      "url": "https://products.psacertified.org/products/musca-b1-tf-m/certificates",
+      "retrieved_at": "2026-12-29T16:04:02.012058+00:00",
+      "final_url": "https://products.psacertified.org/products/musca-b1-tf-m/certificates",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 32069,
+      "sha256": "6fc6373a52e41c0102fe3403d75fc03b7923c2ac2f60ff50c65207ddc31095c6",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://products.psacertified.org/products/musca-b1-tf-m/certificates",
+          "status": 200
+        }
+      ],
+      "title": "Musca B1 & TF-M Certificates | PSA Certified",
+      "meta_date": []
+    },
+    {
+      "strand": "ARM",
+      "id": "D36-ARM-S-psahist",
+      "key": "psahist",
+      "url": "https://www.psacertified.org/what-is-psa-certified/about/",
+      "retrieved_at": "2026-12-29T16:04:02.097349+00:00",
+      "final_url": "https://www.psacertified.org/what-is-psa-certified/about/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 38160,
+      "sha256": "c6088d6ebd87844b1b380aff480ec485417f64c3b4e8e02bc78e2bc7b3d41938",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.psacertified.org/what-is-psa-certified/about/",
+          "status": 200
+        }
+      ],
+      "title": "About PSA Certified | PSA Certified",
+      "meta_date": []
+    },
+    {
+      "strand": "ARM",
+      "id": "D36-ARM-S-gp",
+      "key": "gp",
+      "url": "https://globalplatform.org/what-is-psa-certified/",
+      "retrieved_at": "2026-12-29T16:04:02.188259+00:00",
+      "final_url": "https://globalplatform.org/what-is-psa-certified/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 120290,
+      "sha256": "300077e391bb74baae301b64bda2fd367ef37014907918cec30c64512800fa70",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://globalplatform.org/what-is-psa-certified/",
+          "status": 200
+        }
+      ],
+      "title": "GlobalPlatform What is PSA Certified? - GlobalPlatform",
+      "meta_date": []
+    },
+    {
+      "strand": "ARM",
+      "id": "D36-ARM-S-sse200",
+      "key": "sse200",
+      "url": "https://products.psacertified.org/products/arm-sse-200-with-winbond-secure-flash/certificates",
+      "retrieved_at": "2026-12-29T16:04:02.218873+00:00",
+      "final_url": "https://products.psacertified.org/products/arm-sse-200-with-winbond-secure-flash/certificates",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 23150,
+      "sha256": "96c03a79e88be4f5ab6ac7d17711f6af833cfdb2373dbe70ae45a9160530171c",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://products.psacertified.org/products/arm-sse-200-with-winbond-secure-flash/certificates",
+          "status": 200
+        }
+      ],
+      "title": "ARM SSE-200 with Winbond Secure Flash Certificates | PSA Certified",
+      "meta_date": []
+    },
+    {
+      "strand": "ARM",
+      "id": "D36-ARM-S-fusa",
+      "key": "fusa",
+      "url": "https://www.arm.com/products/development-tools/embedded-and-software/fusa-rts",
+      "retrieved_at": "2026-12-29T16:04:02.259022+00:00",
+      "final_url": "https://www.arm.com/products/development-tools/embedded-and-software/fusa-rts",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 429596,
+      "sha256": "c42571499effcfa773a5341cac8ca4e24ecbc48a9047daf60c55bbc3700015b3",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.arm.com/products/development-tools/embedded-and-software/fusa-rts",
+          "status": 200
+        }
+      ],
+      "title": "Arm FuSa RTS: Certified safety software for embedded systems – Arm®",
+      "meta_date": []
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-brent",
+      "key": "brent",
+      "url": "https://democracy.brent.gov.uk/documents/s156948/Individual%20Cabinet%20Member%20Decision%20Report.pdf",
+      "retrieved_at": "2026-12-29T16:04:10.952507+00:00",
+      "final_url": "https://democracy.brent.gov.uk/documents/s156948/Individual%20Cabinet%20Member%20Decision%20Report.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 481979,
+      "sha256": "d1ae79ed64887fc0dab896d3d7d124558c29b7a1533d570768606a4d4957c6e7",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://democracy.brent.gov.uk/documents/s156948/Individual%20Cabinet%20Member%20Decision%20Report.pdf",
+          "status": 200
+        }
+      ],
+      "raw_retained": false
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-oldham",
+      "key": "oldham",
+      "url": "https://committees.oldham.gov.uk/documents/s156568/AZURE%20ICT%20CONTRACT%20REF%20118%20CabinetCommitteeCouncil%20Report%20-%20Azure%20Costs%20OCT%202025.pdf",
+      "retrieved_at": "2026-12-29T16:04:10.959252+00:00",
+      "final_url": "https://committees.oldham.gov.uk/documents/s156568/AZURE%20ICT%20CONTRACT%20REF%20118%20CabinetCommitteeCouncil%20Report%20-%20Azure%20Costs%20OCT%202025.pdf",
+      "http_status": 0,
+      "content_type": "",
+      "bytes": 0,
+      "sha256": null,
+      "source_status": "held/not admitted",
+      "redirect_chain": [
+        {
+          "url": "https://committees.oldham.gov.uk/documents/s156568/AZURE%20ICT%20CONTRACT%20REF%20118%20CabinetCommitteeCouncil%20Report%20-%20Azure%20Costs%20OCT%202025.pdf",
+          "status": 0
+        }
+      ],
+      "raw_retained": false,
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-ukad",
+      "key": "ukad",
+      "url": "https://www.find-tender.service.gov.uk/Notice/013978-2026/PDF",
+      "retrieved_at": "2026-12-29T16:04:10.960238+00:00",
+      "final_url": "https://www.find-tender.service.gov.uk/Notice/013978-2026/PDF",
+      "http_status": 403,
+      "content_type": "text/html",
+      "bytes": 118,
+      "sha256": null,
+      "source_status": "held/not admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.find-tender.service.gov.uk/Notice/013978-2026/PDF",
+          "status": 403
+        }
+      ],
+      "raw_retained": false,
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-nao",
+      "key": "nao",
+      "url": "https://www.contractsfinder.service.gov.uk/Published/Notice/releases/77d4a9a3-4956-41af-9502-0c7fdcee62e5.json",
+      "retrieved_at": "2026-12-29T16:04:10.966688+00:00",
+      "final_url": "https://www.contractsfinder.service.gov.uk/Published/Notice/releases/77d4a9a3-4956-41af-9502-0c7fdcee62e5.json",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 7226,
+      "sha256": "ad35b8e6368e2c16d5032030474073174dcd8f04e3202700338c1224e8e3185e",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.contractsfinder.service.gov.uk/Published/Notice/releases/77d4a9a3-4956-41af-9502-0c7fdcee62e5.json",
+          "status": 200
+        }
+      ],
+      "raw_retained": false
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-mft",
+      "key": "mft",
+      "url": "https://mft.nhs.uk/2026/03/23/one-of-englands-largest-nhs-trusts-is-scaling-ai-capabilities-across-its-workforce-with-microsoft/",
+      "retrieved_at": "2026-12-29T16:04:10.973563+00:00",
+      "final_url": "https://mft.nhs.uk/2026/03/23/one-of-englands-largest-nhs-trusts-is-scaling-ai-capabilities-across-its-workforce-with-microsoft/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 71391,
+      "sha256": "37bfc321b05d11535bf0d9ddfcbc8a2f086e1c7ac32f3ed5845e3e54ea107e78",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://mft.nhs.uk/2026/03/23/one-of-englands-largest-nhs-trusts-is-scaling-ai-capabilities-across-its-workforce-with-microsoft/",
+          "status": 200
+        }
+      ],
+      "title": "One of England’s largest NHS Trusts is scaling AI capabilities across its workforce with Microsoft - Manchester University NHS Foundation Trust search search",
+      "meta_date": [
+        "2026-03-23T12:09:46+00:00"
+      ],
+      "raw_retained": false
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-yas",
+      "key": "yas",
+      "url": "https://www.yas.nhs.uk/news/media-releases/media-releases-2026/using-copilot-technology-to-improve-patient-care/",
+      "retrieved_at": "2026-12-29T16:04:10.975081+00:00",
+      "final_url": "https://www.yas.nhs.uk/news/media-releases/media-releases-2026/using-copilot-technology-to-improve-patient-care/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 40917,
+      "sha256": "afdadf5846438fc5beeedbb8da10ee282b8ac43e8a6d448e1b243b84eb2a467d",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.yas.nhs.uk/news/media-releases/media-releases-2026/using-copilot-technology-to-improve-patient-care/",
+          "status": 200
+        }
+      ],
+      "title": "Using Copilot technology to improve patient care | Yorkshire Ambulance Service ",
+      "meta_date": [],
+      "raw_retained": false
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-cht",
+      "key": "cht",
+      "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/BoardPapers/2026/Combined_-_Public_Board_of_Directors_-_10_September_2026_WEBSITE.pdf",
+      "retrieved_at": "2026-12-29T16:04:10.979521+00:00",
+      "final_url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/BoardPapers/2026/Combined_-_Public_Board_of_Directors_-_10_September_2026_WEBSITE.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 19235724,
+      "sha256": "efec0ea4f0aa48e9b24173fc5a00513e8c5711915c57f49339bc4b5bb73e6356",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/BoardPapers/2026/Combined_-_Public_Board_of_Directors_-_10_September_2026_WEBSITE.pdf",
+          "status": 200
+        }
+      ],
+      "raw_retained": false
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-barts",
+      "key": "barts",
+      "url": "https://www.bartshealth.nhs.uk/news/improving-patient-experience-with-the-help-of-ai-18507/",
+      "retrieved_at": "2026-12-29T16:04:10.980728+00:00",
+      "final_url": "https://www.bartshealth.nhs.uk/news/improving-patient-experience-with-the-help-of-ai-18507/",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "bytes": 70291,
+      "sha256": "bfe8d057897d96c6b40528ffbb01a43c42e04fb8305982da8c173a316419b4aa",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.bartshealth.nhs.uk/news/improving-patient-experience-with-the-help-of-ai-18507/",
+          "status": 200
+        }
+      ],
+      "title": "\nImproving patient experience with the help of AI | Barts Health's latest news\n",
+      "meta_date": [],
+      "raw_retained": false
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-registry",
+      "key": "registry",
+      "url": "https://digital.nhs.uk/services/ambient-scribing/ambient-voice-technology-self-certified-supplier-registry",
+      "retrieved_at": "2026-12-29T16:04:10.982723+00:00",
+      "final_url": "https://digital.nhs.uk/services/ambient-scribing/ambient-voice-technology-self-certified-supplier-registry",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "bytes": 46314,
+      "sha256": "36cb81413e5bf1632bbb70771c0f27158d566939ce5e24f2b48486b18e4e6fb1",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://digital.nhs.uk/services/ambient-scribing/ambient-voice-technology-self-certified-supplier-registry",
+          "status": 200
+        }
+      ],
+      "title": "Ambient Voice Technology Self-Certified Supplier Registry - NHS England Digital",
+      "meta_date": [],
+      "raw_retained": false
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-thamesplan",
+      "key": "thamesplan",
+      "url": "https://publicregister.reading.gov.uk/pr/s/planning-application/a0zP200000C7sMXIAZ/pl261317",
+      "retrieved_at": "2026-12-29T16:04:11.000447+00:00",
+      "final_url": "https://publicregister.reading.gov.uk/pr/s/planning-application/a0zP200000C7sMXIAZ/pl261317",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "bytes": 18536,
+      "sha256": "9da7a2f9609171c4e8dfc9f304476976cd62af53278bc29e10b143baa2fbc5fe",
+      "source_status": "held/discovery only; HTML shell lacks substantive application record",
+      "redirect_chain": [
+        {
+          "url": "https://publicregister.reading.gov.uk/pr/s/planning-application/a0zP200000C7sMXIAZ/pl261317",
+          "status": 200
+        }
+      ],
+      "title": "Public Register",
+      "meta_date": [],
+      "raw_retained": false,
+      "limitations": "Do not use HTTP 200 shell or search snippets as verified application evidence; exact primary clean application content inaccessible."
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-thamesconsult",
+      "key": "thamesconsult",
+      "url": "https://www.earley-tc.gov.uk/2026/06/26/public-consultation-event-for-proposed-thames-valley-park-data-centre/",
+      "retrieved_at": "2026-12-29T16:04:18.753656+00:00",
+      "final_url": "https://www.earley-tc.gov.uk/2026/06/26/public-consultation-event-for-proposed-thames-valley-park-data-centre/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 68391,
+      "sha256": "06576e08f0c6dda726f6812ffe9dca13d9e52409603049a6e463dcd95cae6305",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.earley-tc.gov.uk/2026/06/26/public-consultation-event-for-proposed-thames-valley-park-data-centre/",
+          "status": 200
+        }
+      ],
+      "title": "Public Consultation Event for proposed Thames Valley Park Data Centre – Earley Town Council",
+      "meta_date": [],
+      "raw_retained": false
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-brochure",
+      "key": "brochure",
+      "url": "https://www.earley-tc.gov.uk/wp-content/uploads/2026/06/TVPDC-Brochure.pdf",
+      "retrieved_at": "2026-12-29T16:06:07.742877+00:00",
+      "final_url": "https://www.earley-tc.gov.uk/wp-content/uploads/2026/06/TVPDC-Brochure.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 900993,
+      "sha256": "b8010c5bfc6f9714edd94595ff4344a9ad034a6b998b8e87104a736fca826db7",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.earley-tc.gov.uk/wp-content/uploads/2026/06/TVPDC-Brochure.pdf",
+          "status": 200
+        }
+      ],
+      "raw_retained": false
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-earley2",
+      "key": "earley2",
+      "url": "https://www.earley-tc.gov.uk/2026/10/09/data-centre-thames-valley-park-public-engagement-meeting/",
+      "retrieved_at": "2026-12-29T16:06:07.743811+00:00",
+      "final_url": "https://www.earley-tc.gov.uk/2026/10/09/data-centre-thames-valley-park-public-engagement-meeting/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 68573,
+      "sha256": "551367239824227891d9ba8af4dc80f80afecc4d73041a19bfbafcbb61f1fa1b",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.earley-tc.gov.uk/2026/10/09/data-centre-thames-valley-park-public-engagement-meeting/",
+          "status": 200
+        }
+      ],
+      "title": "Data Centre, Thames Valley Park – Public Engagement meeting – Earley Town Council",
+      "meta_date": [],
+      "raw_retained": false
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-gca",
+      "key": "gca",
+      "url": "https://www.gca.gov.uk/suppliers/4896/microsoft-limited",
+      "retrieved_at": "2026-12-29T16:06:07.751860+00:00",
+      "final_url": "https://www.gca.gov.uk/suppliers/4896/microsoft-limited",
+      "http_status": 404,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 47581,
+      "sha256": null,
+      "source_status": "held/not admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.gca.gov.uk/suppliers/4896/microsoft-limited",
+          "status": 404
+        }
+      ],
+      "raw_retained": false,
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-ukadhtml",
+      "key": "ukadhtml",
+      "url": "https://www.find-tender.service.gov.uk/Notice/013978-2026",
+      "retrieved_at": "2026-12-29T16:06:07.753385+00:00",
+      "final_url": "https://www.find-tender.service.gov.uk/Notice/013978-2026",
+      "http_status": 403,
+      "content_type": "text/html",
+      "bytes": 118,
+      "sha256": null,
+      "source_status": "held/not admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.find-tender.service.gov.uk/Notice/013978-2026",
+          "status": 403
+        }
+      ],
+      "raw_retained": false,
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-kent",
+      "key": "kent",
+      "url": "https://democracy.kent.gov.uk/documents/s135931/Microsoft%20365%20Licences%20Enterprise%20Agreement%20and%20Azure%20Consumption%202026%202029%20Report.pdf",
+      "retrieved_at": "2026-12-29T16:07:07.237364+00:00",
+      "final_url": "https://democracy.kent.gov.uk/documents/s135931/Microsoft%20365%20Licences%20Enterprise%20Agreement%20and%20Azure%20Consumption%202026%202029%20Report.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 105460,
+      "sha256": "75f1bea1fbd0ce5a3c5a5689b2daee6711becf8aa59c515cc49775ae071fa6fb",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://democracy.kent.gov.uk/documents/s135931/Microsoft%20365%20Licences%20Enterprise%20Agreement%20and%20Azure%20Consumption%202026%202029%20Report.pdf",
+          "status": 200
+        }
+      ],
+      "raw_retained": false
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-haringey",
+      "key": "haringey",
+      "url": "https://www.minutes.haringey.gov.uk/documents/s156988/Cabinet%20Report%20-%20MS%20ESA%202026-29%20-%20Fin-SP-Legal-Equ-Comm-Req-151%20approval%20v2.pdf",
+      "retrieved_at": "2026-12-29T16:07:07.238147+00:00",
+      "final_url": "https://www.minutes.haringey.gov.uk/documents/s156988/Cabinet%20Report%20-%20MS%20ESA%202026-29%20-%20Fin-SP-Legal-Equ-Comm-Req-151%20approval%20v2.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 296705,
+      "sha256": "ac413e14c0caed23cc84bf6b3e66a873f4153ae6b4f33b224a624a5e2a555707",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.minutes.haringey.gov.uk/documents/s156988/Cabinet%20Report%20-%20MS%20ESA%202026-29%20-%20Fin-SP-Legal-Equ-Comm-Req-151%20approval%20v2.pdf",
+          "status": 200
+        }
+      ],
+      "raw_retained": false
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-enherts",
+      "key": "enherts",
+      "url": "https://www.enherts-tr.nhs.uk/wp-content/uploads/2026/11/Public-Board-papers-11Nov2026-2.pdf",
+      "retrieved_at": "2026-12-29T16:07:07.238542+00:00",
+      "final_url": "https://www.enherts-tr.nhs.uk/wp-content/uploads/2026/11/Public-Board-papers-11Nov2026-2.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 17255642,
+      "sha256": "d66fcefcc6a55e905c3da12cf375f4dbaa29f63b45fc55d9ca9254bf047c9b16",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.enherts-tr.nhs.uk/wp-content/uploads/2026/11/Public-Board-papers-11Nov2026-2.pdf",
+          "status": 200
+        }
+      ],
+      "raw_retained": false
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-bath",
+      "key": "bath",
+      "url": "https://www.ruh.nhs.uk/about/trustboard/2026_06/documents/Combined_paper_pack.pdf",
+      "retrieved_at": "2026-12-29T16:07:07.238980+00:00",
+      "final_url": "https://www.ruh.nhs.uk/about/trustboard/2026_06/documents/Combined_paper_pack.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 9035541,
+      "sha256": "fe4f8399267ac2b80a30200d69dff758277d15e86f1e994efb4c4c7d24b26032",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ruh.nhs.uk/about/trustboard/2026_06/documents/Combined_paper_pack.pdf",
+          "status": 200
+        }
+      ],
+      "raw_retained": false
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-phoenix",
+      "key": "phoenix",
+      "url": "https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/137323262139010",
+      "retrieved_at": "2026-12-29T16:07:07.245002+00:00",
+      "final_url": "https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/137323262139010",
+      "http_status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 20416,
+      "sha256": null,
+      "source_status": "held/not admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/137323262139010",
+          "status": 404
+        }
+      ],
+      "raw_retained": false,
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-PINK",
+      "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/unitedkingdombalanceofpaymentsthepinkbook/2026/pdf",
+      "retrieved_at": "2026-12-29T16:04:10.524057+00:00",
+      "status": "200",
+      "content_type": "application/pdf;charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 2042114,
+      "sha256": "38a1477a2e3b21b895cf1fdea3cc19213ca0a14ef98ac1067c0372f813b80d04"
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-PINKHTML",
+      "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/unitedkingdombalanceofpaymentsthepinkbook/2026",
+      "retrieved_at": "2026-12-29T16:04:10.525189+00:00",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 137564,
+      "sha256": "c618b4ce9dcde332227846ab308ccacaccf17f9173d8ba429b156a6603471c91"
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-BOP",
+      "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/balanceofpayments/julytoseptember2026",
+      "retrieved_at": "2026-12-29T16:04:10.527151+00:00",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 98568,
+      "sha256": "4ab5c2709eb72a68a09d68b07df603e024a3d5b72187ddc590fec3ee5805d4bb"
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-BOPPDF",
+      "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/balanceofpayments/julytoseptember2026/pdf",
+      "retrieved_at": "2026-12-29T16:04:10.532723+00:00",
+      "status": "200",
+      "content_type": "application/pdf;charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 1163968,
+      "sha256": "11c9cc02130d7c5e638dc68155a2ca88dbf345fb94dd64e854d714027a248681"
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-DT",
+      "url": "https://www.ons.gov.uk/businessindustryandtrade/internationaltrade/articles/developingukdigitaltradestatistics/2026update",
+      "retrieved_at": "2026-12-29T16:04:10.535433+00:00",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 72584,
+      "sha256": "711cd60101d2ac725415bdead82a18e5c69528ca9304980055dbf3ea40b0862f"
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-DTPDF",
+      "url": "https://www.ons.gov.uk/businessindustryandtrade/internationaltrade/articles/developingukdigitaltradestatistics/2026update/pdf",
+      "retrieved_at": "2026-12-29T16:04:10.545066+00:00",
+      "status": "200",
+      "content_type": "application/pdf;charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 140406,
+      "sha256": "8d2f6c4508e4345dffa09d52e3f4fd555532048bcc71522ecd5adb6f90066ce5"
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-DCMSCAT",
+      "url": "https://www.gov.uk/government/collections/dcms-sector-economic-estimates-trade",
+      "retrieved_at": "2026-12-29T16:04:18.000502+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 81473,
+      "sha256": "44c987b1641eccb26b8a805eeb0ba998fe4d8ac94bef1b2a38e3b1896d446235"
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-CYBERPLAN",
+      "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+      "retrieved_at": "2026-12-29T16:04:18.332859+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 341069,
+      "sha256": "9d965ddcdf8613ab654e7848c58b3c55f3d45031878bb4b3f4bd4eb5a251cd31"
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-DCMS21CAT",
+      "url": "https://www.gov.uk/government/statistics/dcms-and-digital-sector-economic-estimates-trade-2021",
+      "retrieved_at": "2026-12-29T16:05:17.885064+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 106284,
+      "sha256": "b039348f59aa8eea37a3c1686a17ea04f90b96bc6eb848bef850a04483a6068e"
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-DCMS23CAT",
+      "url": "https://www.gov.uk/government/statistics/dcms-sectors-economic-estimates-trade-2022-and-2023",
+      "retrieved_at": "2026-12-29T16:05:17.888920+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 92541,
+      "sha256": "1d8b46332c70c96ea95a7de2c98b0dc2805d598a5d1259eaaeed440770d3ad58"
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-CYBERCAT",
+      "url": "https://www.gov.uk/government/publications/national-cyber-action-plan",
+      "retrieved_at": "2026-12-29T16:05:17.891150+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 68810,
+      "sha256": "a5e30e0b571ddb03776a2786e55e1dd4e2b8215e573d1847cf311c203e39fd0e"
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-D21",
+      "url": "https://www.gov.uk/government/statistics/dcms-and-digital-sector-economic-estimates-trade-2021/digital-sector-economic-estimates-trade-2021-main-report",
+      "retrieved_at": "2026-12-29T16:05:43.978429+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 119992,
+      "sha256": "99a62c99473ca7691a8a52084cb52406bd172aaeada80b502ec314d99e93feb6"
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-D21METHOD",
+      "url": "https://www.gov.uk/government/statistics/dcms-and-digital-sector-economic-estimates-trade-2021/digital-sector-economic-estimates-trade-2021-technical-and-quality-assurance-report",
+      "retrieved_at": "2026-12-29T16:05:43.981060+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 152513,
+      "sha256": "b0726ae6ac7043e6157e539d70a7f62244e9c0fda3ded249a3ede5d4f9693f4a"
+    },
+    {
+      "strand": "UKT",
+      "id": "R36-UKT-DCMS23",
+      "url": "https://www.gov.uk/government/statistics/dcms-sectors-economic-estimates-trade-2022-and-2023/dcms-sectors-economic-estimates-trade-2022-and-2023-main-report",
+      "retrieved_at": "2026-12-29T16:05:43.983212+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 161202,
+      "sha256": "29415596f806c9afcffeaf7263f185e58d13e4f093441d4c689ed5c7d3b30d23"
+    }
+  ],
+  "failed_capture_holds": [
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-oldham",
+      "url": "https://committees.oldham.gov.uk/documents/s156568/AZURE%20ICT%20CONTRACT%20REF%20118%20CabinetCommitteeCouncil%20Report%20-%20Azure%20Costs%20OCT%202025.pdf",
+      "http_status": "0",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-ukad",
+      "url": "https://www.find-tender.service.gov.uk/Notice/013978-2026/PDF",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-gca",
+      "url": "https://www.gca.gov.uk/suppliers/4896/microsoft-limited",
+      "http_status": "404",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-ukadhtml",
+      "url": "https://www.find-tender.service.gov.uk/Notice/013978-2026",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "MS",
+      "id": "R36-MS-S-phoenix",
+      "url": "https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/137323262139010",
+      "http_status": "404",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    }
+  ],
+  "retained_capture_matches": [],
+  "query_bearing_ons_workbook": "original hold remains; no access, no stripping/reconstruction"
+}

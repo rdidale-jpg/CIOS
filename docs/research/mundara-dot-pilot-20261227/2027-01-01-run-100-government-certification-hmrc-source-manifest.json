@@ -1,0 +1,561 @@
+{
+  "mission_id": "R100-HMRC-SDIL",
+  "sources": [
+    {
+      "source_id": "R100-H-S01",
+      "url": "https://www.gov.uk/government/statistics/soft-drinks-industry-levy-statistics/soft-drinks-industry-levy-statistics-commentary-2021",
+      "sha256": "051639b964a470c2a936e6c1b48548f95242f037327fd8ae568f77fb84a1e4fe",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027 08:00–08:10 Europe/London; no exact second asserted",
+      "original_bytes": 127936,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "publisher": "HM Revenue & Customs",
+      "title": "Soft Drinks Industry Levy statistics commentary 2026",
+      "document_date": "2026-01-30",
+      "reporting_period": "FY ending March 2023–25; quarterly liabilities 2021–September 2025; cash April–November 2025",
+      "scope": "HMRC UK administered Soft Drinks Industry Levy; liable domestic packaging and importation; not departmental income or costs",
+      "locator": "Headline statistics; About this release; Tables 1–3 and adjacent annual aggregate commentary",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original exact-byte candidate capture; no CIOS Source operation or permission mutation. Extracted fact locators and paraphrased context only. Independent current owner/purpose/audience/operation review required.",
+      "rights": "Public GOV.UK OGL v3.0 except exceptions stated; Crown copyright. For ODS, verify workbook/license and any third-party exclusions independently against publication landing. No blanket permission, acquisition or CIOS admission inferred.",
+      "lifecycle": "No eligible admission/withdrawal established; preserve exact revision and revalidation-only status where retained. Review legal purpose/audience/lifecycle/currentness independently; no expiry fabricated.",
+      "limitations": "Quarterly liabilities are declared, cash receipts occur when paid; rounded reported financial values, disclosure suppression in Table 1 for FY25 Q3/Q4. This edition older than latest general receipts series; not 2026-27 levy-liability interim.",
+      "comparison_disposition": "No URL or digest hit in exact prior screen; provisional novelty only."
+    },
+    {
+      "source_id": "R100-H-S02",
+      "url": "https://www.gov.uk/government/statistics/soft-drinks-industry-levy-statistics/soft-drinks-industry-levy-statistics-background-and-references",
+      "sha256": "28bfccb477e3ee5f7366c714af9eed42110e1d2d5b5e90d2a0d349d42c1679bd",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027 08:00–08:10 Europe/London; no exact second asserted",
+      "original_bytes": 102298,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "publisher": "HM Revenue & Customs",
+      "title": "Soft Drinks Industry Levy statistics background and references",
+      "document_date": "2026-01-30",
+      "reporting_period": "Methodology current in Jan 2026 edition; release calendar Jan 2027",
+      "scope": "HMRC UK administered Soft Drinks Industry Levy; liable domestic packaging and importation; not departmental income or costs",
+      "locator": "Background; When the levy is due; levy rates; Publication methodology; Publication calendar",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original exact-byte candidate capture; no CIOS Source operation or permission mutation. Extracted fact locators and paraphrased context only. Independent current owner/purpose/audience/operation review required.",
+      "rights": "Public GOV.UK OGL v3.0 except exceptions stated; Crown copyright. For ODS, verify workbook/license and any third-party exclusions independently against publication landing. No blanket permission, acquisition or CIOS admission inferred.",
+      "lifecycle": "No eligible admission/withdrawal established; preserve exact revision and revalidation-only status where retained. Review legal purpose/audience/lifecycle/currentness independently; no expiry fabricated.",
+      "limitations": "No regional liability detail in returns. Data-source references indicate named system and data warehouses only, not full architecture/ownership; prior tariff detail superseded by newer rate guidance.",
+      "comparison_disposition": "No URL or digest hit in exact prior screen; provisional novelty only."
+    },
+    {
+      "source_id": "R100-H-S03",
+      "url": "https://www.gov.uk/government/statistics/soft-drinks-industry-levy-statistics",
+      "sha256": "2718c7a5d0c3b1d7597d23889483319cfb919bd32f348e1c447d43ed6b6aa0c5",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027 08:00–08:10 Europe/London; no exact second asserted",
+      "original_bytes": 77081,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "publisher": "HM Revenue & Customs",
+      "title": "Soft Drinks Industry Levy statistics",
+      "document_date": "2026-01-30",
+      "reporting_period": "Collection updated 30 Jan 2026; previous editions archived",
+      "scope": "HMRC UK administered Soft Drinks Industry Levy; liable domestic packaging and importation; not departmental income or costs",
+      "locator": "Documents; Details",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original exact-byte candidate capture; no CIOS Source operation or permission mutation. Extracted fact locators and paraphrased context only. Independent current owner/purpose/audience/operation review required.",
+      "rights": "Public GOV.UK OGL v3.0 except exceptions stated; Crown copyright. For ODS, verify workbook/license and any third-party exclusions independently against publication landing. No blanket permission, acquisition or CIOS admission inferred.",
+      "lifecycle": "No eligible admission/withdrawal established; preserve exact revision and revalidation-only status where retained. Review legal purpose/audience/lifecycle/currentness independently; no expiry fabricated.",
+      "limitations": "Official publication index, not itself a measurement; accompanying workbook independently held for external-workbook named sheets; no workbook cells reused.",
+      "comparison_disposition": "No URL or digest hit in exact prior screen; provisional novelty only."
+    },
+    {
+      "source_id": "R100-H-S04",
+      "url": "https://www.gov.uk/guidance/submit-a-return-and-pay-the-soft-drinks-industry-levy-notice-2",
+      "sha256": "fd12843a311b62fc2ea37576b8869f679fcc2360fce3908cd3630942c11f3049",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027 08:00–08:10 Europe/London; no exact second asserted",
+      "original_bytes": 107519,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "publisher": "HM Revenue & Customs",
+      "title": "Soft Drinks Industry Levy returns and records (notice 2)",
+      "document_date": "2026-07-08",
+      "reporting_period": "Current updated guidance as at retrieval incl April 2025/2026 rate transitions",
+      "scope": "HMRC UK administered Soft Drinks Industry Levy; liable domestic packaging and importation; not departmental income or costs",
+      "locator": "Return; What to include; Claiming credits following rate changes; Correct an error; Compliance checks; Records",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original exact-byte candidate capture; no CIOS Source operation or permission mutation. Extracted fact locators and paraphrased context only. Independent current owner/purpose/audience/operation review required.",
+      "rights": "Public GOV.UK OGL v3.0 except exceptions stated; Crown copyright. For ODS, verify workbook/license and any third-party exclusions independently against publication landing. No blanket permission, acquisition or CIOS admission inferred.",
+      "lifecycle": "No eligible admission/withdrawal established; preserve exact revision and revalidation-only status where retained. Review legal purpose/audience/lifecycle/currentness independently; no expiry fabricated.",
+      "limitations": "Published service requirements and documented current workaround, actual outcomes/implementation architecture and currentness subject independent review; not legal advice.",
+      "comparison_disposition": "No URL or digest hit in exact prior screen; provisional novelty only."
+    },
+    {
+      "source_id": "R100-H-S05",
+      "url": "https://www.gov.uk/guidance/register-for-the-soft-drinks-industry-levy",
+      "sha256": "c7c4195e92bcbfa2677ddfc20a676bd270d09b42b3b33832f10948140469be85",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027 08:00–08:10 Europe/London; no exact second asserted",
+      "original_bytes": 87227,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "publisher": "HM Revenue & Customs",
+      "title": "Register for Soft Drinks Industry Levy",
+      "document_date": "2020-01-24",
+      "reporting_period": "Public registration guidance last updated 24 Jan 2020",
+      "scope": "HMRC UK administered Soft Drinks Industry Levy; liable domestic packaging and importation; not departmental income or costs",
+      "locator": "Who should register; When to register; What you’ll need; How to register",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original exact-byte candidate capture; no CIOS Source operation or permission mutation. Extracted fact locators and paraphrased context only. Independent current owner/purpose/audience/operation review required.",
+      "rights": "Public GOV.UK OGL v3.0 except exceptions stated; Crown copyright. For ODS, verify workbook/license and any third-party exclusions independently against publication landing. No blanket permission, acquisition or CIOS admission inferred.",
+      "lifecycle": "No eligible admission/withdrawal established; preserve exact revision and revalidation-only status where retained. Review legal purpose/audience/lifecycle/currentness independently; no expiry fabricated.",
+      "limitations": "Registration steps describe public guidance, not observed completion time or internal architecture; 2027 policy change is prospective.",
+      "comparison_disposition": "No URL or digest hit in exact prior screen; provisional novelty only."
+    },
+    {
+      "source_id": "R100-H-S06",
+      "url": "https://www.gov.uk/guidance/check-if-you-need-to-register-for-the-soft-drinks-industry-levy",
+      "sha256": "3b4a7ec9192c6c40be61ef6e4079d7bc02ddc282e4a07dce0eba77faf73d0e96",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027 08:00–08:10 Europe/London; no exact second asserted",
+      "original_bytes": 78652,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "publisher": "HM Revenue & Customs",
+      "title": "Check if you need to register for Soft Drinks Industry Levy",
+      "document_date": "2018-04-03",
+      "reporting_period": "Public guidance first published 3 April 2018; as retrieved",
+      "scope": "HMRC UK administered Soft Drinks Industry Levy; liable domestic packaging and importation; not departmental income or costs",
+      "locator": "Who needs to register; Small producers; Connected persons",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original exact-byte candidate capture; no CIOS Source operation or permission mutation. Extracted fact locators and paraphrased context only. Independent current owner/purpose/audience/operation review required.",
+      "rights": "Public GOV.UK OGL v3.0 except exceptions stated; Crown copyright. For ODS, verify workbook/license and any third-party exclusions independently against publication landing. No blanket permission, acquisition or CIOS admission inferred.",
+      "lifecycle": "No eligible admission/withdrawal established; preserve exact revision and revalidation-only status where retained. Review legal purpose/audience/lifecycle/currentness independently; no expiry fabricated.",
+      "limitations": "Existing requirements only; material statutory/currentness review required before service display; no named taxpayer data.",
+      "comparison_disposition": "No URL or digest hit in exact prior screen; provisional novelty only."
+    },
+    {
+      "source_id": "R100-H-S07",
+      "url": "https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/soft-drink-industry-levy-changes",
+      "sha256": "e2feb51beb5282aeb64baf550a42e54b4e353ab75d3057501e967ae9bff26da0",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027 08:00–08:10 Europe/London; no exact second asserted",
+      "original_bytes": 86368,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "publisher": "HM Revenue & Customs",
+      "title": "Soft Drink Industry Levy changes",
+      "document_date": "2026-10-28",
+      "reporting_period": "Proposed Finance Bill 2026-27 changes from Apr 2027/Jan 2028; impact assessments at publication",
+      "scope": "HMRC UK administered Soft Drinks Industry Levy; liable domestic packaging and importation; not departmental income or costs",
+      "locator": "General description; Background; Detailed proposal; Summary of impacts; Monitoring and evaluation",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original exact-byte candidate capture; no CIOS Source operation or permission mutation. Extracted fact locators and paraphrased context only. Independent current owner/purpose/audience/operation review required.",
+      "rights": "Public GOV.UK OGL v3.0 except exceptions stated; Crown copyright. For ODS, verify workbook/license and any third-party exclusions independently against publication landing. No blanket permission, acquisition or CIOS admission inferred.",
+      "lifecycle": "No eligible admission/withdrawal established; preserve exact revision and revalidation-only status where retained. Review legal purpose/audience/lifecycle/currentness independently; no expiry fabricated.",
+      "limitations": "Proposed legislation and forecasts/cost assessment, not implemented change or actual cost; no assumption enactment.",
+      "comparison_disposition": "No URL or digest hit in exact prior screen; provisional novelty only."
+    },
+    {
+      "source_id": "R100-H-S08",
+      "url": "https://www.gov.uk/guidance/submit-your-soft-drinks-industry-levy-return",
+      "sha256": "024b781f363e4b1a73e0eb892a40c14581fa1d6156900e1fd091bdb0f91bd53d",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027 08:00–08:10 Europe/London; no exact second asserted",
+      "original_bytes": 76112,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "publisher": "HM Revenue & Customs",
+      "title": "Submit your Soft Drinks Industry Levy return",
+      "document_date": "2026-07-08",
+      "reporting_period": "As updated 8 Jul 2026; public service route",
+      "scope": "HMRC UK administered Soft Drinks Industry Levy; liable domestic packaging and importation; not departmental income or costs",
+      "locator": "Before you start; Submit your return; After you’ve submitted your return",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original exact-byte candidate capture; no CIOS Source operation or permission mutation. Extracted fact locators and paraphrased context only. Independent current owner/purpose/audience/operation review required.",
+      "rights": "Public GOV.UK OGL v3.0 except exceptions stated; Crown copyright. For ODS, verify workbook/license and any third-party exclusions independently against publication landing. No blanket permission, acquisition or CIOS admission inferred.",
+      "lifecycle": "No eligible admission/withdrawal established; preserve exact revision and revalidation-only status where retained. Review legal purpose/audience/lifecycle/currentness independently; no expiry fabricated.",
+      "limitations": "Public page shows service entry, not live sign-in or account use; no service credential access.",
+      "comparison_disposition": "No URL or digest hit in exact prior screen; provisional novelty only."
+    },
+    {
+      "source_id": "R100-H-S12",
+      "url": "https://assets.publishing.service.gov.uk/media/6b28f573963d6bb841d0cb3c/NS_Table.ods",
+      "sha256": "92c80b4bd1ff822463b10ef02a5f6b2689286544d0ab9bcd53b9d78980e723e7",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027 08:00–08:10 Europe/London; no exact second asserted",
+      "original_bytes": 66971,
+      "http_status": 200,
+      "content_type": "application/vnd.oasis.opendocument.spreadsheet",
+      "prior_screen": {
+        "pairs": [
+          {
+            "file": "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-01.json",
+            "blob": "05b3c84bafc8390b2e1964c200b1bf4401de014b",
+            "pointer": "$.records[115]",
+            "ref": "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-01.json#$.records[115]",
+            "status": "retained_candidate_not_admitted_or_live_verified",
+            "pair_ref": "CG-RP-f73c0496d2e68e215b113c",
+            "sha256": "92c80b4bd1ff822463b10ef02a5f6b2689286544d0ab9bcd53b9d78980e723e7"
+          }
+        ],
+        "cross": [
+          {
+            "file": "2027-01-01-run-93-aviation-certification-cross-sector-review-pointers-02.json",
+            "blob": "7404de2987553056add1a09363fe68ff744c973e",
+            "pointer": "$.records[434]",
+            "ref": "2026-12-31-run-82-government-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[8]",
+            "status": "exact_retained_candidate_revalidated_not_admitted",
+            "pair_ref": null,
+            "sha256": "92c80b4bd1ff822463b10ef02a5f6b2689286544d0ab9bcd53b9d78980e723e7"
+          },
+          {
+            "file": "2027-01-01-run-93-aviation-certification-cross-sector-review-pointers-02.json",
+            "blob": "7404de2987553056add1a09363fe68ff744c973e",
+            "pointer": "$.records[635]",
+            "ref": "2026-12-31-run-88-government-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[16]",
+            "status": "candidate; not admitted",
+            "pair_ref": null,
+            "sha256": "92c80b4bd1ff822463b10ef02a5f6b2689286544d0ab9bcd53b9d78980e723e7"
+          },
+          {
+            "file": "2027-01-01-run-92-banking-certification-retained-cross-sector-pointers-02.json",
+            "blob": "8db5715dafef3cfd1985be6fdf3ad93c3bd6018e",
+            "pointer": "$.records[610]",
+            "ref": "2026-12-31-run-82-government-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[8]",
+            "status": "exact_retained_candidate_revalidated_not_admitted",
+            "pair_ref": null,
+            "sha256": "92c80b4bd1ff822463b10ef02a5f6b2689286544d0ab9bcd53b9d78980e723e7"
+          }
+        ],
+        "holds": [
+          {
+            "file": "2027-01-01-run-94-government-certification-held-no-repeat-pointers-06.json",
+            "blob": "d8d828cd34f95b9c9867f42a62380eb69bd54bdb",
+            "pointer": "$.records[840]",
+            "ref": "2026-12-31-run-82-government-certification-source-manifest.json#$.capture_attempts[21]",
+            "status": "no_repeat_or_reliance_comparator",
+            "pair_ref": null,
+            "sha256": "92c80b4bd1ff822463b10ef02a5f6b2689286544d0ab9bcd53b9d78980e723e7"
+          },
+          {
+            "file": "2027-01-01-run-94-government-certification-held-no-repeat-pointers-07.json",
+            "blob": "e6fc63a4b1a5df9d65fa9f21dcd93d85c657e1d9",
+            "pointer": "$.records[207]",
+            "ref": "2026-12-31-run-88-government-certification-source-manifest.json#$.capture_attempts[19]",
+            "status": "retained exact candidate revision; revalidation only, new axes subject to independent novelty",
+            "pair_ref": null,
+            "sha256": "92c80b4bd1ff822463b10ef02a5f6b2689286544d0ab9bcd53b9d78980e723e7"
+          },
+          {
+            "file": "2027-01-01-run-93-aviation-certification-held-no-repeat-pointers-07.json",
+            "blob": "908261d2c80d5ca60838d0579eef733158c2c15b",
+            "pointer": "$.records[797]",
+            "ref": "2026-12-31-run-82-government-certification-source-manifest.json#$.capture_attempts[21]",
+            "status": null,
+            "pair_ref": null,
+            "sha256": "92c80b4bd1ff822463b10ef02a5f6b2689286544d0ab9bcd53b9d78980e723e7"
+          },
+          {
+            "file": "2027-01-01-run-93-aviation-certification-held-no-repeat-pointers-08.json",
+            "blob": "f14e57fcf34fec188e7a73b643332bf8c914aaeb",
+            "pointer": "$.records[368]",
+            "ref": "2026-12-31-run-88-government-certification-source-manifest.json#$.capture_attempts[19]",
+            "status": "retained exact candidate revision; revalidation only, new axes subject to independent novelty",
+            "pair_ref": null,
+            "sha256": null
+          },
+          {
+            "file": "2027-01-01-run-92-banking-certification-retained-no-repeat-pointers-06.json",
+            "blob": "a2f2c27682fffdaeb84a15bb32c4341317579da1",
+            "pointer": "$.records[304]",
+            "ref": "2026-12-31-run-88-government-certification-source-manifest.json#$.capture_attempts[19]",
+            "status": "retained exact candidate revision; revalidation only, new axes subject to independent novelty",
+            "pair_ref": null,
+            "sha256": null
+          }
+        ]
+      },
+      "publisher": "HM Revenue & Customs",
+      "title": "HMRC tax receipts and National Insurance contributions for the UK — NS_Table.ods",
+      "document_date": "2026-12-22",
+      "reporting_period": "FY ending Mar 2026 and Apr–Nov 2026 monthly cash receipts incl comparators",
+      "scope": "HMRC UK administered Soft Drinks Industry Levy; liable domestic packaging and importation; not departmental income or costs",
+      "locator": "Cover_Sheet rows 5–11 and Source Data; Receipts_Annually AP23:AP26; Receipts_Monthly AP103:AP110, AP115:AP122 (column 42 Soft Drinks Industry Levy)",
+      "source_status": "retained_candidate_not_admitted_revalidation",
+      "operation": "Public original exact-byte candidate capture; no CIOS Source operation or permission mutation. Extracted fact locators and paraphrased context only. Independent current owner/purpose/audience/operation review required.",
+      "rights": "Public GOV.UK OGL v3.0 except exceptions stated; Crown copyright. For ODS, verify workbook/license and any third-party exclusions independently against publication landing. No blanket permission, acquisition or CIOS admission inferred.",
+      "lifecycle": "No eligible admission/withdrawal established; preserve exact revision and revalidation-only status where retained. Review legal purpose/audience/lifecycle/currentness independently; no expiry fabricated.",
+      "limitations": "Exact retained candidate revision CG-RP-f73c0496d2e68e215b113c, prior no-repeat comparator; new SDIL axis only, revalidation not append; no prior admitted status. UK cash received, not annual Trust Statement accrual; after Apr 2026 provisional; rounded GBP millions. Static ODF exact source cells only; no formula, executable, external-file or DDE link identified; no external link dereferenced. No merging of other prior tax columns.",
+      "comparison_disposition": "Prior exact retained candidate; distinct SDIL axes observed only; independent revalidation, no new append."
+    },
+    {
+      "source_id": "R100-H-S13",
+      "url": "https://www.gov.uk/guidance/check-if-your-drink-is-liable-for-the-soft-drinks-industry-levy",
+      "sha256": "24fe6f125bfab2d26cd863c758196435d84e4548576bfa81bed1e030b534d9af",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027 08:00–08:10 Europe/London; no exact second asserted",
+      "original_bytes": 100911,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "publisher": "HM Revenue & Customs",
+      "title": "Check if your drink is liable for the Soft Drinks Industry Levy",
+      "document_date": "2026-03-25",
+      "reporting_period": "Current rates effective 1 Apr 2026, historical 2018/2025 bands",
+      "scope": "HMRC UK administered Soft Drinks Industry Levy; liable domestic packaging and importation; not departmental income or costs",
+      "locator": "How much you’ll pay; When the levy is due; Who pays the levy",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original exact-byte candidate capture; no CIOS Source operation or permission mutation. Extracted fact locators and paraphrased context only. Independent current owner/purpose/audience/operation review required.",
+      "rights": "Public GOV.UK OGL v3.0 except exceptions stated; Crown copyright. For ODS, verify workbook/license and any third-party exclusions independently against publication landing. No blanket permission, acquisition or CIOS admission inferred.",
+      "lifecycle": "No eligible admission/withdrawal established; preserve exact revision and revalidation-only status where retained. Review legal purpose/audience/lifecycle/currentness independently; no expiry fabricated.",
+      "limitations": "Rates reported and timing basis, thresholds need independent statutory currentness; not actuarial data or price forecast.",
+      "comparison_disposition": "No URL or digest hit in exact prior screen; provisional novelty only."
+    }
+  ],
+  "held_metadata": [
+    {
+      "source_id": "R100-H-S10",
+      "url": "https://assets.publishing.service.gov.uk/media/6979f8415da1fd4ddea98cb6/2026_Jan_SDIL_Tab_final.ods",
+      "sha256": "44ac14c75ac4570aedd680f290790baaaaaa6cf3040fcd222240abb003a5df99",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027 08:00–08:10 Europe/London; no exact second asserted",
+      "original_bytes": 25423,
+      "http_status": 200,
+      "content_type": "application/vnd.oasis.opendocument.spreadsheet",
+      "prior_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "status": "held_no_repeat_or_reliance",
+      "reason": "HOLD: public publication ODS package lists numerous sheets named for external file:// workbook paths; no such source followed, no hidden/cached contents or cell evidence acquired; no Source admission; request publisher clean static official extract."
+    },
+    {
+      "source_id": "R100-H-S09",
+      "url": "https://www.gov.uk/government/statistics/hmrc-tax-and-nics-receipts-for-the-uk/hmrc-tax-receipts-and-national-insurance-contributions-for-the-uk-new-monthly-bulletin",
+      "sha256": "0fd5137b9622a7690a9bfd5fff20456fbab7fa1402c014f376142b8e86deb636",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027 08:00–08:10 Europe/London; no exact second asserted",
+      "original_bytes": 128614,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "prior_screen": {
+        "pairs": [
+          {
+            "file": "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-02.json",
+            "blob": "504b3ea6060cdd62df59db586cfd4b0758b71c4b",
+            "pointer": "$.records[300]",
+            "ref": "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-06.json#$.records[73]",
+            "status": "retained_candidate_not_admitted_or_live_verified",
+            "pair_ref": "CG-RP-98143a3975e67d898aafe1",
+            "sha256": "188a840e578033d5df2ba45e699d45da8571743ef85494af4624e76a5110d019"
+          },
+          {
+            "file": "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-03.json",
+            "blob": "34006486ae0e261627b4c2f40a5e7c1d75166c49",
+            "pointer": "$.records[12]",
+            "ref": "2026-12-30-run-58-government-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[31]",
+            "status": "retained_candidate_not_admitted_or_live_verified",
+            "pair_ref": "CG-RP-b7eec383b95d28484ebe4e",
+            "sha256": "c54a7711803a5ca05b27051e8543b131e0aeebfe65f476b4cd4401ab43cff9b1"
+          },
+          {
+            "file": "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-03.json",
+            "blob": "34006486ae0e261627b4c2f40a5e7c1d75166c49",
+            "pointer": "$.records[231]",
+            "ref": "2026-12-31-run-88-government-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[17]",
+            "status": "candidate; not admitted",
+            "pair_ref": null,
+            "sha256": "a01aadf0b1b5f632d0ac22651a044f541cd6cf11f149afc4070c1d5dcafa82d3"
+          }
+        ],
+        "cross": [
+          {
+            "file": "2027-01-01-run-93-aviation-certification-cross-sector-review-pointers-01.json",
+            "blob": "e364bac687c5cf8cc5340fb2c63173a17a045250",
+            "pointer": "$.records[208]",
+            "ref": "2026-12-30-run-58-government-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[31]",
+            "status": "candidate_not_admitted",
+            "pair_ref": null,
+            "sha256": "c54a7711803a5ca05b27051e8543b131e0aeebfe65f476b4cd4401ab43cff9b1"
+          },
+          {
+            "file": "2027-01-01-run-93-aviation-certification-cross-sector-review-pointers-01.json",
+            "blob": "e364bac687c5cf8cc5340fb2c63173a17a045250",
+            "pointer": "$.records[714]",
+            "ref": "2026-12-31-run-70-government-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[27]",
+            "status": "exact_retained_candidate_revalidated_not_admitted",
+            "pair_ref": null,
+            "sha256": "c54a7711803a5ca05b27051e8543b131e0aeebfe65f476b4cd4401ab43cff9b1"
+          },
+          {
+            "file": "2027-01-01-run-93-aviation-certification-cross-sector-review-pointers-02.json",
+            "blob": "7404de2987553056add1a09363fe68ff744c973e",
+            "pointer": "$.records[636]",
+            "ref": "2026-12-31-run-88-government-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[17]",
+            "status": "candidate; not admitted",
+            "pair_ref": null,
+            "sha256": "a01aadf0b1b5f632d0ac22651a044f541cd6cf11f149afc4070c1d5dcafa82d3"
+          },
+          {
+            "file": "2027-01-01-run-92-banking-certification-retained-cross-sector-pointers-01.json",
+            "blob": "99384c459f5435271548abbe577a4bf2e534ec08",
+            "pointer": "$.records[305]",
+            "ref": "2026-12-30-run-58-government-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[31]",
+            "status": "cross-sector candidate revision; no eligibility transfer",
+            "pair_ref": null,
+            "sha256": "c54a7711803a5ca05b27051e8543b131e0aeebfe65f476b4cd4401ab43cff9b1"
+          },
+          {
+            "file": "2027-01-01-run-92-banking-certification-retained-cross-sector-pointers-01.json",
+            "blob": "99384c459f5435271548abbe577a4bf2e534ec08",
+            "pointer": "$.records[797]",
+            "ref": "2026-12-31-run-70-government-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[27]",
+            "status": "exact_retained_candidate_revalidated_not_admitted",
+            "pair_ref": null,
+            "sha256": "c54a7711803a5ca05b27051e8543b131e0aeebfe65f476b4cd4401ab43cff9b1"
+          }
+        ],
+        "holds": [
+          {
+            "file": "2027-01-01-run-94-government-certification-held-no-repeat-pointers-05.json",
+            "blob": "468d0f6fedea65f88e2ec7d46b0c33297bfd0e35",
+            "pointer": "$.records[950]",
+            "ref": "2026-12-31-run-70-government-certification-source-manifest.json#$.capture_attempts[9]",
+            "status": "retained_R58_original_rehash_no_HTTP",
+            "pair_ref": null,
+            "sha256": "c54a7711803a5ca05b27051e8543b131e0aeebfe65f476b4cd4401ab43cff9b1"
+          },
+          {
+            "file": "2027-01-01-run-94-government-certification-held-no-repeat-pointers-07.json",
+            "blob": "e6fc63a4b1a5df9d65fa9f21dcd93d85c657e1d9",
+            "pointer": "$.records[208]",
+            "ref": "2026-12-31-run-88-government-certification-source-manifest.json#$.capture_attempts[20]",
+            "status": "read-only public original, candidate not admitted; prior URL revision if any checked",
+            "pair_ref": null,
+            "sha256": "a01aadf0b1b5f632d0ac22651a044f541cd6cf11f149afc4070c1d5dcafa82d3"
+          },
+          {
+            "file": "2027-01-01-run-93-aviation-certification-held-no-repeat-pointers-06.json",
+            "blob": "e274e71b3009e2c741ad75c5d03afd7f58dc1939",
+            "pointer": "$.records[700]",
+            "ref": "2026-12-31-run-70-government-certification-source-manifest.json#$.capture_attempts[9]",
+            "status": "retained_R58_original_rehash_no_HTTP",
+            "pair_ref": null,
+            "sha256": "c54a7711803a5ca05b27051e8543b131e0aeebfe65f476b4cd4401ab43cff9b1"
+          },
+          {
+            "file": "2027-01-01-run-93-aviation-certification-held-no-repeat-pointers-08.json",
+            "blob": "f14e57fcf34fec188e7a73b643332bf8c914aaeb",
+            "pointer": "$.records[369]",
+            "ref": "2026-12-31-run-88-government-certification-source-manifest.json#$.capture_attempts[20]",
+            "status": "read-only public original, candidate not admitted; prior URL revision if any checked",
+            "pair_ref": null,
+            "sha256": null
+          },
+          {
+            "file": "2027-01-01-run-92-banking-certification-retained-no-repeat-pointers-05.json",
+            "blob": "52925ee1852c224a11c0ba129f71edf61b11f014",
+            "pointer": "$.records[150]",
+            "ref": "2026-12-31-run-70-government-certification-source-manifest.json#$.capture_attempts[9]",
+            "status": "retained_R58_original_rehash_no_HTTP",
+            "pair_ref": null,
+            "sha256": "c54a7711803a5ca05b27051e8543b131e0aeebfe65f476b4cd4401ab43cff9b1"
+          },
+          {
+            "file": "2027-01-01-run-92-banking-certification-retained-no-repeat-pointers-06.json",
+            "blob": "a2f2c27682fffdaeb84a15bb32c4341317579da1",
+            "pointer": "$.records[305]",
+            "ref": "2026-12-31-run-88-government-certification-source-manifest.json#$.capture_attempts[20]",
+            "status": "read-only public original, candidate not admitted; prior URL revision if any checked",
+            "pair_ref": null,
+            "sha256": null
+          }
+        ]
+      },
+      "status": "held_no_repeat_or_reliance",
+      "reason": "Exact prior monthly overview comparator; no claim or repeat extraction, use December ODS distinct SDIL axes only under its independent revalidation route."
+    },
+    {
+      "source_id": "R100-H-S11",
+      "url": "https://www.gov.uk/government/statistics/hmrc-tax-and-nics-receipts-for-the-uk",
+      "sha256": "5dcd8e36e8cbc7164c1eae02ac60eb7995e38111926a7476c8533ca32ee16108",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027 08:00–08:10 Europe/London; no exact second asserted",
+      "original_bytes": 146399,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "prior_screen": {
+        "pairs": [
+          {
+            "file": "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-02.json",
+            "blob": "504b3ea6060cdd62df59db586cfd4b0758b71c4b",
+            "pointer": "$.records[299]",
+            "ref": "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-06.json#$.records[72]",
+            "status": "retained_candidate_not_admitted_or_live_verified",
+            "pair_ref": "CG-RP-563d9c8629130f73adc5ca",
+            "sha256": "dd7afba301182a7acedd90c1d14f1b3c39fe2535ebc74779e6341fa3e76f1390"
+          }
+        ],
+        "cross": [],
+        "holds": []
+      },
+      "status": "held_no_repeat_or_reliance",
+      "reason": "Exact prior monthly landing comparator; no repeat evidence. Public locator already retained."
+    }
+  ],
+  "retained_eligible_reuse": 0,
+  "retained_candidate_revalidation": [
+    "CG-RP-f73c0496d2e68e215b113c"
+  ],
+  "comparison_screen_counts": {
+    "pairs": 1163,
+    "cross": 12414,
+    "holds": 19480
+  },
+  "comparison_notes": "Exact URL and SHA checks; no SDIL claim name against prior exact pointers. No prior eligible owner-approved reuse or live admission established. ODS external-workbook named sheets held, no reliance."
+}

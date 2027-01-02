@@ -1,0 +1,166 @@
+{
+  "run_index": 120,
+  "wave": 7,
+  "slot_local": "2027-01-02T04:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "research_start_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "publication_main_verified": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "P6_1": {
+    "host": "Technology core and adjacent sector roles: separate licensing, manufacturing, infrastructure, software, delivery, economic and user scopes. Preserve actual vs commitments, official sector definitions and non-additive measures, no group global revenue as UK GVA. Prior research holds unchanged.",
+    "linked_industry_matrix": "2027-01-02-run-120-technology-certification-industry-requirements-and-field-gap-matrix.json",
+    "enterprise_scope": {
+      "ARM": "Existing Arm Holdings global IP/design group route; Arm Limited institutional participation in European research consortia, horizon grant roles and programme states, preserve participant vs associated partner vs coordinator, not group finance, R&D outturn or current IP rights.",
+      "MS": "Existing Microsoft enterprise reference route; separate UK buyer-side actual milestone prepayment stock, transaction-level payment, evidenced contract lifecycle and service role; buyer accounting vs seller revenue and contractual commitment, legal identities and current performance separately held.",
+      "UKT": "Existing UK Technology industry route; distinct statutory IP rights and licensing enabler Patent Office (IPO) trading-fund accounts, service delivery, patent processing and system transformation; not sector turnover, full census, total licensing market or UK GVA."
+    },
+    "held_ONS": "No change."
+  },
+  "P6_2": {
+    "existing_subjects": {
+      "ARM": "Arm Holdings",
+      "MS": "Microsoft",
+      "UKT": "UK Technology"
+    },
+    "native_explanation_candidates": [
+      {
+        "strand": "ARM",
+        "id": "R120-ARM-C-P62",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Propose two dated research-role lanes on Landscape/Inside: historical programme participant and newer associated partner. Each node names project ID, programme, legal role, coordinator, start/end and archive status, with original bytes/member pointer drilldown. Display net EC contribution only for explicitly scoped historical grant metadata, if independently approved, without total or monetary revenue chart; zero fields carry missing actual cost warning. No footprint map by assumed activity location, no force ranking, no product-performance chart.",
+        "record": {
+          "artifact": "2027-01-02-run-120-technology-certification-arm-context.json",
+          "json_pointer": "$.context_items[33]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R120-ARM-S-HORIZON-PROJECTS",
+            "location": "Selected associated-partner records with coordinator and scoped dates"
+          },
+          {
+            "source_id": "R120-ARM-S-H2020-PROJECTS",
+            "location": "Selected historical participant records with coordinator, scoped dates and separate amounts"
+          }
+        ],
+        "requirement_ids": [
+          "R72-ARM-F03",
+          "R72-ARM-F04",
+          "R72-ARM-F08",
+          "R72-ARM-F09",
+          "R72-ARM-F11",
+          "R72-ARM-F19",
+          "R72-ARM-F20",
+          "R72-ARM-F21",
+          "R72-ARM-F24",
+          "R72-ARM-F29",
+          "R72-ARM-F30",
+          "R72-ARM-M02",
+          "R72-ARM-M03",
+          "R72-ARM-M04",
+          "R72-ARM-M13",
+          "R72-ARM-M16",
+          "R72-ARM-M19",
+          "R72-ARM-M20",
+          "R72-ARM-P03",
+          "R72-ARM-P05",
+          "R72-ARM-P06",
+          "R72-ARM-P07"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "MS",
+        "id": "R120-MS-C-PRESENT",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Propose Inside customer evidence drill-through: grouped year-end buyer prepayment bars with explicit stock unit and period; separate event chip for single July Coastline actual payment and contextual SCW awarded terms and dated Met Office operational completion. No mixed series, no connecting prepayment/award/payment amounts, no chart of provider revenue or forecast realized benefits. Operational source hold shown as exception, no service-performance score. Drill down to exact original report revision, note, original GBP and year-end scope or payment fields. No rendered change.",
+        "record": {
+          "artifact": "2027-01-02-run-120-technology-certification-microsoft-context.json",
+          "json_pointer": "$.context_items[13]"
+        },
+        "source_refs": [],
+        "requirement_ids": [
+          "R72-MS-F04",
+          "R72-MS-F05",
+          "R72-MS-F06",
+          "R72-MS-F07",
+          "R72-MS-F08",
+          "R72-MS-F19",
+          "R72-MS-F21",
+          "R72-MS-F26",
+          "R72-MS-F31",
+          "R72-MS-M01",
+          "R72-MS-M02",
+          "R72-MS-M04",
+          "R72-MS-M05",
+          "R72-MS-M09",
+          "R72-MS-P02",
+          "R72-MS-P03",
+          "R72-MS-P05",
+          "R72-MS-P07"
+        ],
+        "group_ids": [
+          "R120-MS-G-MO23",
+          "R120-MS-G-MO24",
+          "R120-MS-G-MO25",
+          "R120-MS-G-COAST"
+        ]
+      },
+      {
+        "strand": "UKT",
+        "id": "R120-UKT-C19",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Propose Landscape two separate panels annual £m acknowledged statutory fees by right category and fiscal backlog counts (not industry money); separate calendar patent application/publication/grant series labelled intake versus output not conversion. Show FY24 comparator variation and missing latest period; no line bridging calendar/fiscal dates. Inside applicant/representative → IPO registry/examiner → optional EPO search role → registry output, One IPO current launch versus planned future functionality; no flow weights, contracted spend or current contractual terms. Forces explain reported backlog/capacity and fee timing mechanisms with qualifiers; no scores/forecasts. Evidence drill-down to exact PDF pages/HTML rows/operation rights. No served change.",
+        "record": {
+          "artifact": "2027-01-02-run-120-technology-certification-industry-context.json",
+          "json_pointer": "$.context_items[18]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R120-UKT-S-ara26-pdf",
+            "location": "Physical pp17,21–24,28,34,114"
+          },
+          {
+            "source_id": "R120-UKT-S-facts25data-html",
+            "location": "Table 1 and limitations"
+          },
+          {
+            "source_id": "R120-UKT-S-roadmap-html",
+            "location": "Published 17 Sep 2026 what done vs planned"
+          }
+        ],
+        "requirement_ids": [
+          "UKT-03",
+          "UKT-04",
+          "UKT-05",
+          "UKT-06",
+          "UKT-08",
+          "UKT-09",
+          "UKT-11",
+          "UKT-12",
+          "UKT-13",
+          "UKT-14",
+          "UKT-15",
+          "UKT-16",
+          "UKT-17",
+          "UKT-18",
+          "UKT-19",
+          "UKT-21",
+          "UKT-22",
+          "UKT-23",
+          "UKT-24"
+        ],
+        "group_ids": []
+      }
+    ],
+    "field_matrix": "2027-01-02-run-120-technology-certification-requirements-and-field-gap-matrix.json",
+    "qualification": "Candidate wording/graphics only; HUS, exact drilldown, scope and period; no unsupported scores, rankings, commercial intent or cross-denominator comparisons."
+  },
+  "handoff_only": true
+}

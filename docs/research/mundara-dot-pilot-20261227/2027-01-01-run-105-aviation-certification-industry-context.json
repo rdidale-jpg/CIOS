@@ -1,0 +1,734 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R105-UKA-meteorology-role-gap",
+  "group_links": [
+    {
+      "group_id": "R105-UKA-G-TAF-2025-10",
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R105-UKA-G-TAF-2025-11",
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R105-UKA-G-TAF-2025-12",
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R105-UKA-G-TAF-2026-01",
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R105-UKA-G-HEL-2025-11",
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R105-UKA-G-HEL-2025-12",
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    },
+    {
+      "group_id": "R105-UKA-G-HEL-2026-01",
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R105-UKA-C-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-05",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-15",
+        "UKA-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-decisionland",
+          "location": "Version 1 date and status"
+        },
+        {
+          "source_id": "R105-UKA-S-decision",
+          "location": "Printed pp.4–5; Chapter 2 p.9"
+        },
+        {
+          "source_id": "R105-UKA-S-designation",
+          "location": "Categories of air navigation services"
+        }
+      ],
+      "text": "CAA July 2023 final non-NERL determination covers UK en route cost contributions to unit rate paid by airlines. It excludes Oceanic and London Approach; NERL economic determination separately addressed. Met Office is designated MET ANSP for aviation forecasting and climate services; observations, CNS (communications/navigation/surveillance), AIS and ATS are different regulatory/service roles. NATS (En Route) is exclusive UK AIS provider; ATS may be ATC or AFIS. No CIOS certification, full sector completeness or SIC equivalence. Scope is regulated service and selected airport/airline interfaces, not whole Met Office business or entire UK economy."
+    },
+    {
+      "id": "R105-UKA-C-ROLE-POPULATION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-15"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-designation",
+          "location": "UK ANSPs currently Certified and / or Designated, correct as of 1 July 2026; application for designation"
+        }
+      ],
+      "text": "CAA list as at 1 July 2026 includes Met Office, NATS (En-Route) plc, NATS (Services) Ltd, Highlands and Islands Airports Ltd, Air Navigation Solutions Ltd (Edinburgh), Air Traffic Control Services Ltd (Liverpool, Teesside) and Serco Ltd (Hawarden), alongside airport/council/aero-club participants. This is named role population evidence, not a complete census of MET/AIS/CNS/ATS or entitlement per site. CAA describes separate location-specific ATS designations; regulated role not an entity SIC or commercial supplier inference. Preserve legal binding and site-service mapping as independent work; no new enterprise shells."
+    },
+    {
+      "id": "R105-UKA-C-ECONOMIC-MECHANISM",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-15",
+        "UKA-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-decision",
+          "location": "Printed pp.4–5 Chapter 1 charging/cost scope; p.9 Chapter 2"
+        }
+      ],
+      "text": "Regulatory charging mechanism: en route determined costs recover an attributable share of underlying national capability/international subscriptions and aviation-specific delivery and development. Underpinning capability is mainly DSIT-funded; CAA describes civil aviation contribution approximately 15% of the total national capability/international subscriptions costs. No whole-provider cost or revenue basis, geography share, actual charge or subsidy amount obtained. Do not count the roughly 15% as a UK GVA allocation or apply it to combined MET costs."
+    },
+    {
+      "id": "R105-UKA-C-DETERMINATION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-decision",
+          "location": "Printed pp.10–11 Chapter 2, Table 2.2 and inflation update"
+        }
+      ],
+      "text": "July 2023 final NR23 determined costs, GBP million nominal: calendar years 2023/24/25/26/27 national capability/subscriptions 19.2/23.6/25.8/25.9/26.4; delivery 8.2/8.1/6.8/6.7/6.6; development 7.6/7.5/6.7/6.6/6.8. Published nominal totals 35.0/39.2/39.3/39.2/39.7, regulatory-period total 192.4; published total 2020-price CPI-real series 29.5/32.7/32.8/32.5/32.5, period total 160.0. Rounded components and totals may differ. Table 2.1 earlier proposals, inflation update using March 2023 OBR, are not the decision series. All values are July 2023 decisions, not realised expenditure, provider revenue, forecasts to be treated as actuals, dates of payments or UK GVA; 2027 is future determination. Context route only, no atomic monetary group."
+    },
+    {
+      "id": "R105-UKA-C-DEPENDENCIES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-07",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-17",
+        "UKA-19",
+        "UKA-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-decision",
+          "location": "Printed p.9 Chapter 2, national capability and service delivery"
+        },
+        {
+          "source_id": "R105-UKA-S-national",
+          "location": "National services delivery and preflight briefing"
+        }
+      ],
+      "text": "Underpinning dependency chain: surface and upper-air observation network to World Meteorological Organization specifications, supercomputer and numerical prediction, participation in EUMETSAT satellite programmes; service products for ICAO Annex 3, including World Area Forecast System and Volcanic Ash Advisory Centre. Met Office service to airline, airport, ATC, business/general aviation, offshore and emergency users via remote/embedded meteorologists; the latter include NATS Swanwick work. Products include TAF, SIGMET and F215, accessible via preflight/briefing systems. No named commercial compute vendor, fee, individual data-use agreement or dependency SLA established."
+    },
+    {
+      "id": "R105-UKA-C-HEATHROW-RELATION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-19",
+        "UKA-20",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-heathrow",
+          "location": "21 October 2026 disclosure; first four paragraphs"
+        }
+      ],
+      "text": "Met Office reports a renewed five-year Heathrow Airport contract following 15-year partnership. Blends commercial specialist forecasting with existing CAA-regulated aviation weather services. Observations made at Heathrow and surrounding sites; embedded support at Airport Operations Centre for airside, landside, traffic and airline teams around the clock. MAVIS will be used alongside meteorologists, climate datasets support long-term resilience planning. Named customer/supplier disclosure, not proven exact contracting entities, value, award process, commencement/expiry dates or evidence of actual delivered savings. Treat duration as reported, no computed expiry date."
+    },
+    {
+      "id": "R105-UKA-C-ACCOUNTABILITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-07",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-15",
+        "UKA-20",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-heathrow",
+          "location": "Named statement attributions"
+        },
+        {
+          "source_id": "R105-UKA-S-performance",
+          "location": "Aviation performance and stakeholder forum"
+        }
+      ],
+      "text": "October 2026 disclosed accountability roles: Steve Calder, Chief Customer Officer and Director of Government and Industry Relationships (Met Office); Lauren Donohue, Aviation Business Manager (Met Office); Trevor Waldock, Head of Airside Operations (Heathrow). Met Office describes MOUF annual stakeholder forum across CAA, airlines/associations, airfields and ATS providers, monthly KPIs and quarterly review. No current role-holder revalidation, responsibility/revenue split, delegated budget, reporting-line completeness or contract oversight proof; forum membership not a supplier or buyer list."
+    },
+    {
+      "id": "R105-UKA-C-LVP",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-performance",
+          "location": "NATS Low Visibility Procedures matrix"
+        }
+      ],
+      "text": "The public service description reports a low-visibility forecast risk matrix for six NATS locations, a 12-hour forecast horizon and early morning updates, with annual 30 June refresh. Risk categories are forecast inputs to operations, not observed delay/cancellation or injury probabilities. Do not infer number of bad-weather incidents, reduction in disruption or a commercial contract from this service description. Operational use, thresholds, updates and outcomes require exact original current permissions and evidence."
+    },
+    {
+      "id": "R105-UKA-C-MAVIS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-17",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-national",
+          "location": "MAVIS and Network Weather Resilience/service migration descriptions"
+        },
+        {
+          "source_id": "R105-UKA-S-heathrow",
+          "location": "MAVIS planned alongside on-site staff"
+        }
+      ],
+      "text": "Met Office Aeronautical Visualisation Service (MAVIS) public description includes beta operational status, replacing OpenRunway, Aviation Briefing Service and Helibrief; Network Weather Resilience retirement described for summer 2026. Heathrow October disclosure describes future use. These are development and migration statements, not independently verified current migration completion, same-platform continuity, software supplier, costs or operational benefits. Preserve HeliBrief historical series and do not transfer uptime to MAVIS."
+    },
+    {
+      "id": "R105-UKA-C-QVA",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-qva",
+          "location": "QVA API technical and access information"
+        }
+      ],
+      "text": "Met Office page reports QVA introduction from July 2025 and quantitative hazard data API in System Wide Information Management Yellow Profile, OGC EDR. Described deterministic and probability products, 12 vertical layers ground to FL600, 0.25-degree grid and 0–24-hour horizon in 3-hour increments. Aviation user registration and licence required; no access sought or rights assumed, no downloadable raw/candidate source admitted from API. Technical descriptors are context only, not actual service volumes, warning precision, safety outcomes or advice."
+    },
+    {
+      "id": "R105-UKA-C-QVA-UNIT-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-12",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-qva",
+          "location": "QVA product threshold descriptions and API access terms"
+        }
+      ],
+      "text": "Concentration threshold descriptions use inconsistent g/m³ and mg/m³ labels; no threshold values captured or normalized and no use for aviation operational decisions. Need independent exact specification revision, source permission, audience and measurement-unit confirmation. This is public metadata only; no live API verification."
+    },
+    {
+      "id": "R105-UKA-C-TAF",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R105-UKA-G-TAF-2025-10",
+        "R105-UKA-G-TAF-2025-11",
+        "R105-UKA-G-TAF-2025-12",
+        "R105-UKA-G-TAF-2026-01"
+      ],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-15",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "PDF p.11 TAF timeliness, TAF compliance and SIGMET compliance"
+        }
+      ],
+      "text": "The four monthly actual service timeliness rows concern Terminal Aerodrome Forecasts (TAFs) generated in time for NATS bulletins by HH-52 minutes, denominator all issued TAFs in each month (report says roughly 280/day, not a monthly total). The disclosed performance benchmark is ≥97%; all four months 99.1,97.9,98.1,98.2% exceed it. This is data-production timeliness, not forecast accuracy or passenger punctuality. Separate sample of 18 TAFs per day shows 100% format compliant in each of Oct–Jan, target ≥99%; all issued SIGMETs (216,196,214,271 respectively) 100% format compliance, target ≥99%. These counts are messages/warnings, not unique hazards, safety events or incident metrics. Unsupported distinct codes/compliance predicates remain context."
+    },
+    {
+      "id": "R105-UKA-C-HEL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R105-UKA-G-HEL-2025-11",
+        "R105-UKA-G-HEL-2025-12",
+        "R105-UKA-G-HEL-2026-01"
+      ],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "PDF p.13 HeliBrief Uptime, OHWeb uptime row"
+        },
+        {
+          "source_id": "R105-UKA-S-national",
+          "location": "MAVIS replacement description"
+        }
+      ],
+      "text": "November and December 2025 100.0%; January 2026 95.2% service uptime, excluding planned maintenance, compared with stated benchmark 99.6%. Label OHWeb uptime is under HeliBrief heading; this is historic availability of offshore pre-flight weather briefing service, not whole aviation availability. No cause of January decline, outage duration/incident, operational passenger impact, scope equivalence to MAVIS, actual provider transition or later series inferred; investigate narrow service-specific evidence."
+    },
+    {
+      "id": "R105-UKA-C-SKILL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "PDF pp.1–2 TAF performance, Rolling 36-month calculation"
+        }
+      ],
+      "text": "January 2026 36-month rolling Gerrity Skill Score medians as reported for cloud base 9/24/30-hour TAFs: 0.512/0.497/0.456 vs benchmarks 0.521/0.467/0.458. Visibility 0.418/0.407/0.378 vs 0.408/0.357/0.366. Four of six satisfy stated benchmark, excluding Ronaldsway from overall 9-hour medians. Different to one-month timely delivery metric, not a generic performance score, actual safety outcome or independently validated analytical model. Proprietary skill metric not a canonical atomic predicate."
+    },
+    {
+      "id": "R105-UKA-C-TREND",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "PDF p.10 TREND timeliness external access"
+        }
+      ],
+      "text": "External access TREND landing service metrics exclude duplicate/untimely/automated/non-compliant METAR observations. 7-minute append threshold relative to validity time, 12-month rolling ≥90% benchmark. Public table has five airport rows despite prose saying six, not a verified cohort. Heathrow monthly Oct–Jan 93.4/90.8/90.1/92.4%, and displayed rolling mean 94.9% in each month. Hold aggregate comparison, scope/denominators and time interpretation pending exact cohort and methodology; no atomic row or inferred missing airport. PDF p.15 separately explicitly internal-access annex: no extraction, citation of contents, use or eligibility; hold separate operation and source review."
+    },
+    {
+      "id": "R105-UKA-C-GRIB-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "PDF p.12 GRIB2 rows and SADIS measurement descriptions"
+        }
+      ],
+      "text": "The descriptive numerator is complete datasets available on SADIS by 05:00, but all three tables label rows as late GRIB2. Displayed Oct–Jan values: 0.25-degree 99.2/97.5/100/98.4%, 1.25-degree 99.2/99.2/100/98.4%, blended cloud/icing/turbulence 99.2/99.2/100/100%. Direction/definition conflict, no atomic claim or operational performance ranking until original publisher confirms. No late-event count or actual delivery volumes inferred."
+    },
+    {
+      "id": "R105-UKA-C-LATEST-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-09",
+        "UKA-12",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-performance",
+          "location": "CAA Verification Reports archive and consultations"
+        }
+      ],
+      "text": "Current archive lists reports through August 2026, but direct published links include query-bearing locators. No query-bearing request made, consistent with existing exact Source controls. Five independently located clean direct originals for Aug/Dec 2024 and Jul/Aug/Dec 2025 return HTTP 404; provenance metadata in manifest, no content or digest claimed. January 2026 clean direct revision is bounded historic comparator only, not latest. Need exact permitted current reports, three comparable annual periods where relevant, latest interim and actual controls/entitlements; no assumed non-applicability. Preserve prior Met Office annual report hold and ONS workbook hold; no sensitive consultation document captured."
+    },
+    {
+      "id": "R105-UKA-C-NR28",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-05",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-performance",
+          "location": "2028–2032 NR28 preparation and consultation"
+        },
+        {
+          "source_id": "R105-UKA-S-decision",
+          "location": "Printed pp.9–11 July 2023 determined-cost decision"
+        }
+      ],
+      "text": "Public process description for preparation/consultation of 2028–32 regulated service period; distinct from 2023–27 determination and actual expenditure. No proposal value, adoption, future contract, funding, commercial intent or realized programme benefits captured. Independent latest decision check and actual-period reconciliation needed."
+    },
+    {
+      "id": "R105-UKA-C-AGGREGATION",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-13",
+        "UKA-14",
+        "UKA-20",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-decision",
+          "location": "Printed pp.4–5 UK en route regulatory cost scope; p.9 national capability"
+        },
+        {
+          "source_id": "R105-UKA-S-designation",
+          "location": "Categories of air navigation services"
+        },
+        {
+          "source_id": "R105-UKA-S-heathrow",
+          "location": "Commercial and regulated services combination"
+        }
+      ],
+      "text": "P6.1 candidate overlay: shared science infrastructure/DSIT, specialized MET services, NATS data/ATC interfaces, airport and airline operators, offshore aviation, regulator. Role-map denominators separately: regulated cost recovery; commercial on-site service; aviation-specific vs shared capability; non-aviation scientific work; domestic vs international scope. Not an official SIC crosswalk or sector GVA. Charges and determined costs are not GVA; avoid double counting airport/airline purchase, regulated charge and provider accounts. Need actual UK activity partition and domestic output/intermediate consumption from accepted sources; preserve ONS query-bearing workbook hold."
+    },
+    {
+      "id": "R105-UKA-C-FORCES",
+      "kind": "analysis",
+      "group_ids": [
+        "R105-UKA-G-HEL-2025-11",
+        "R105-UKA-G-HEL-2025-12",
+        "R105-UKA-G-HEL-2026-01"
+      ],
+      "requirement_ids": [
+        "UKA-12",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-decision",
+          "location": "Chapter 2 pp.9–11"
+        },
+        {
+          "source_id": "R105-UKA-S-heathrow",
+          "location": "Renewal and announced product use"
+        },
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "pp.11–13 historic service performance"
+        },
+        {
+          "source_id": "R105-UKA-S-performance",
+          "location": "Consultation process and weather risk matrix"
+        }
+      ],
+      "text": "Analytical interpretation only: shared capability, charge recovery and platform migration create material interdependencies and potential resilience/cost tradeoffs. Historic HeliBrief availability decrease is a specific investigation trigger, not evidence that weather or supplier change caused operational disruption. NR28 consultation and service migration are dated monitoring mechanisms; ask whether comparable actual performance and charge evidence confirms mechanism. No unproven SWOT or PESTLE force, buyer intention, market share or commercial opportunity assigned."
+    },
+    {
+      "id": "R105-UKA-C-PRESENT",
+      "kind": "presentation",
+      "group_ids": [
+        "R105-UKA-G-TAF-2025-10",
+        "R105-UKA-G-TAF-2025-11",
+        "R105-UKA-G-TAF-2025-12",
+        "R105-UKA-G-TAF-2026-01",
+        "R105-UKA-G-HEL-2025-11",
+        "R105-UKA-G-HEL-2025-12",
+        "R105-UKA-G-HEL-2026-01"
+      ],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-decision",
+          "location": "p.9 service dependencies; p.11 Table 2.2"
+        },
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "p.11 TAF timeliness and p.13 HeliBrief uptime"
+        },
+        {
+          "source_id": "R105-UKA-S-heathrow",
+          "location": "Contract renewal release"
+        }
+      ],
+      "text": "After independent acceptance only: Landscape role-flow layer from observation/shared weather models through MET products/NATS/airport, distinct regulated fee and commercial onsite relationship; Inside two separate native line/bar panels for four monthly TAF timeliness and three HeliBrief uptime (respectively percent of all TAFs and measured service time; own target reference line; no causal comparison), drilldown exact revision/page/period/denominator/limitations. Regulatory determined cost chart only clearly labeled decision, nominal vs 2020 prices, not actual spend. Forces show NR28 and announced migration/contract as reported events; do not plot unverified completion or hazard thresholds. No GVA mosaic area from these amounts, no crossed scope trend, no readiness score."
+    },
+    {
+      "id": "R105-UKA-C-REMAINING",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "Independent original, Source rights/operation/purpose/audience/lifecycle, canonical legal role, comparable model, native served/HUS and certification/readback gates all open; no assessment verified. Preserve R99 ADR/PACT and R93 AAIB/MOR exact work, previous aviation comparator holds and all current Source controls. Obtain latest clean permitted service report and period-specific actual regulated costs, current scope and legal counterparty, site/role census, current leadership/accountability, real platform status, measured operating and commercial outcomes; resolve TREND cohort, GRIB2 direction, QVA units and HeliBrief platform identity. Prior gap obligations not excluded or closed."
+    }
+  ]
+}

@@ -1,0 +1,477 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R95-NG",
+  "group_links": [
+    {
+      "group_id": "R95-NG-G-JV23-BS",
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F06",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P02"
+      ]
+    },
+    {
+      "group_id": "R95-NG-G-JV23-PL",
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ]
+    },
+    {
+      "group_id": "R95-NG-G-ELIA23",
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P01",
+        "R77-NG-P02"
+      ]
+    },
+    {
+      "group_id": "R95-NG-G-JV24-BS",
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F06",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P02"
+      ]
+    },
+    {
+      "group_id": "R95-NG-G-JV24-PL",
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ]
+    },
+    {
+      "group_id": "R95-NG-G-ELIA24",
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P01",
+        "R77-NG-P02"
+      ]
+    },
+    {
+      "group_id": "R95-NG-G-JV25-BS",
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F06",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P02"
+      ]
+    },
+    {
+      "group_id": "R95-NG-G-JV25-PL",
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ]
+    },
+    {
+      "group_id": "R95-NG-G-ELIA25",
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P01",
+        "R77-NG-P02"
+      ]
+    },
+    {
+      "group_id": "R95-NG-G-JV23-BS-COMP",
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F06",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P02"
+      ]
+    },
+    {
+      "group_id": "R95-NG-G-ELIA26H",
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P01",
+        "R77-NG-P02"
+      ]
+    },
+    {
+      "group_id": "R95-NG-G-OWN26H",
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F08",
+        "R77-NG-F10",
+        "R77-NG-P01"
+      ]
+    },
+    {
+      "group_id": "R95-NG-G-CAP24",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F08",
+        "R77-NG-F10",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-F24",
+        "R77-NG-M05",
+        "R77-NG-M20",
+        "R77-NG-P03",
+        "R77-NG-P06"
+      ]
+    },
+    {
+      "group_id": "R95-NG-G-CAP25",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F08",
+        "R77-NG-F10",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-F24",
+        "R77-NG-M05",
+        "R77-NG-M20",
+        "R77-NG-P03",
+        "R77-NG-P06"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R95-NG-C-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R95-NG-G-OWN26H"
+      ],
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F03",
+        "R77-NG-F08",
+        "R77-NG-F10",
+        "R77-NG-F20",
+        "R77-NG-F22",
+        "R77-NG-F29",
+        "R77-NG-F30",
+        "R77-NG-M01",
+        "R77-NG-M02",
+        "R77-NG-P01",
+        "R77-NG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-NG-S-ELIA25",
+          "location": "p285 Note 6.5.1; p315 equity-method joint ventures"
+        },
+        {
+          "source_id": "R95-NG-S-ELIA26H",
+          "location": "p20 Note 4.1 and p23 equity-method JV list"
+        }
+      ],
+      "text": "Reported fact: dated JV agreement 27 February 2015; shareholders provided equity and loans from 2016 and swapped loans to share capital in June 2019. Latest partner financial report names ETB and National Grid Ventures as the participants and shows Elia’s 50% interest; issuer’s annual note says each shareholder has 50%. Retained R41-NG-01 identifies National Grid Interconnector Holdings Ltd from the owner, but the legal holding chain and dated statutory shareholder register remain unverified. Elia’s ownership cannot be treated as direct proof of National Grid reporting/share accounts. The partner report gives a UK corporate address and Belgium–UK asset geography. No new shell or direct legal binding."
+    },
+    {
+      "id": "R95-NG-C-SERVICE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F03",
+        "R77-NG-F04",
+        "R77-NG-F08",
+        "R77-NG-F10",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F15",
+        "R77-NG-F21",
+        "R77-NG-F24",
+        "R77-NG-F29",
+        "R77-NG-M02",
+        "R77-NG-M03",
+        "R77-NG-P04",
+        "R77-NG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-NG-S-ELIA25",
+          "location": "p285 Note 6.5.1; p270 Note 5.5"
+        },
+        {
+          "source_id": "R95-NG-S-ELIA26H",
+          "location": "p20 Note 4.1; p9 International & holding activities"
+        }
+      ],
+      "text": "Reported fact: the two-country bidirectional subsea/underground interconnector joins converter stations and electricity substations, commercial operation dated 30 January 2019 in latest interim general information (annual note 9.3 uses 31 January as operation/regime date). Stated transmission rating is 1,000 MW; it is not generation capacity, so no unsupported electricity_generation_capacity predicate. 2025 Elia describes 98.7% interconnector availability; H1 2026 describes 100%. The exact availability denominator and methodology were not published in these locators; context-only, not an operational_availability_rate closed row or equivalent CY Ofgem metric. Customer/process population (capacity-market users, ancillary-service counterparties, cross-border auction participants) remains role-only; no named buyers asserted."
+    },
+    {
+      "id": "R95-NG-C-CAPS",
+      "kind": "analysis",
+      "group_ids": [
+        "R95-NG-G-CAP24",
+        "R95-NG-G-CAP25",
+        "R95-NG-G-ELIA25",
+        "R95-NG-G-ELIA26H"
+      ],
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F09",
+        "R77-NG-F10",
+        "R77-NG-F21",
+        "R77-NG-F23",
+        "R77-NG-F24",
+        "R77-NG-F25",
+        "R77-NG-F29",
+        "R77-NG-M05",
+        "R77-NG-M06",
+        "R77-NG-M13",
+        "R77-NG-M14",
+        "R77-NG-M20",
+        "R77-NG-P02",
+        "R77-NG-P03",
+        "R77-NG-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-NG-S-ELIA25",
+          "location": "pp329–330 Note 9.3 and p270 Note 5.5"
+        },
+        {
+          "source_id": "R95-NG-S-ELIA26H",
+          "location": "p9 International & holding activities; p42 Note 4.28.3"
+        }
+      ],
+      "text": "Source reports a 25-year cap/floor revenue regime with five-year settlement windows, 2024–28 current assessment period, and surplus/shortfall routed to participating transmission system operators on a 50/50 basis for network tariffs. Annual notes say final 2019 cap and floor values were £77.0m and £43.9m in 2013/14 prices; not current nominal caps or realized results. Above-cap revenues and associated interest can be payable after assessment; H1 reports weaker congestion income from reduced price spreads partly counterbalanced by capacity/ancillary income. Partner’s 2025 contribution EUR30.6m and H1 2026 EUR15.4m are not proportional proxies for National Grid profit. Mechanism inference: stronger physical availability need not translate one-for-one into distributable return because regulation and price spreads mediate outcomes. Do not score a PESTLE force or forecast returns without independently modelled and reviewed inputs."
+    },
+    {
+      "id": "R95-NG-C-SUPPLIERS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F08",
+        "R77-NG-F10",
+        "R77-NG-F11",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F26",
+        "R77-NG-F29",
+        "R77-NG-F31",
+        "R77-NG-M02",
+        "R77-NG-M04",
+        "R77-NG-P05",
+        "R77-NG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-NG-S-ELIA24",
+          "location": "p383 Note 8.3 Related parties"
+        },
+        {
+          "source_id": "R95-NG-S-ELIA25",
+          "location": "p321 Note 8.3 Related parties"
+        }
+      ],
+      "text": "Reported related-party relationships: Elia provides corporate services under service-level arrangements to Nemo Link and Coreso; Nemo Link rents the Herdersbrug building from Elia Asset. Aggregated sales involving multiple ventures cannot be allocated to Nemo; no contract values, legal term, procurements, buyer intent or license state inferred. Exact provider legal IDs, effective service agreements, current term, criticality, named customer population and dependency measures need independent confirmation. Named provider relationships partial only."
+    },
+    {
+      "id": "R95-NG-C-RECON",
+      "kind": "analysis",
+      "group_ids": [
+        "R95-NG-G-JV23-BS",
+        "R95-NG-G-JV24-BS",
+        "R95-NG-G-JV25-BS",
+        "R95-NG-G-JV23-PL",
+        "R95-NG-G-JV24-PL",
+        "R95-NG-G-JV25-PL",
+        "R95-NG-G-ELIA23",
+        "R95-NG-G-ELIA24",
+        "R95-NG-G-ELIA25",
+        "R95-NG-G-JV23-BS-COMP"
+      ],
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-M09",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-NG-S-ELIA23",
+          "location": "p319 Note 6.5.1"
+        },
+        {
+          "source_id": "R95-NG-S-ELIA24",
+          "location": "p345 Note 6.5.1"
+        },
+        {
+          "source_id": "R95-NG-S-ELIA25",
+          "location": "p285 Note 6.5.1"
+        }
+      ],
+      "text": "Analytical checks on source numbers, not additional facts: assets less liabilities = 501.4, 503.3, 504.3 EURm versus reported equity 501.5, 503.2, 504.4 (rounding ±0.1m). FY2023 original labels revenue and other income and depreciation/amortisation; FY2024 comparative changes labels to revenue and a combined depreciation/amortisation/impairment/provisions line, same numeric values but do not assume semantic identity. Profit/equity attributable checks are rounded and not exact: Elia carrying amount 250.7/251.6/252.2 follows approximately 50% of reported JV equity; partner profit share 27.3/31.7/30.6 and cash dividends 20.0/30.9/30.0 are separately reported. FY2025 note gives 31.7 comparative profit share while narrative describes a €1.2m decline to €30.6m; preserve rounded source labels and amount, no manufactured 31.8 or correction. Do not infer National Grid dividends or translate EUR to GBP. FY2024 and FY2025 related-party cash payments are not a new revenue series; settlement periods differ."
+    },
+    {
+      "id": "R95-NG-C-R41-OVERLAP",
+      "kind": "context",
+      "group_ids": [
+        "R95-NG-G-JV23-PL",
+        "R95-NG-G-JV24-PL",
+        "R95-NG-G-JV25-PL",
+        "R95-NG-G-OWN26H"
+      ],
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F21",
+        "R77-NG-F24",
+        "R77-NG-M05",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "source_refs": [],
+      "text": "Retained candidate only: R41-NG-01 role/shareholder names without exact percentage, R41-NG-08/09 Ofgem Article 19 calendar-year capacity receipts and use of revenue by separate licences, distinct from Elia’s IFRS JV economics and equity-method investment. Exact prior R41 group original file and three retained aliases are in manifest pointers. No same-period duplication or eligible reuse asserted; no second request to retained originals. Independent novelty and role binding required."
+    },
+    {
+      "id": "R95-NG-C-VISUAL",
+      "kind": "presentation",
+      "group_ids": [
+        "R95-NG-G-JV23-PL",
+        "R95-NG-G-JV24-PL",
+        "R95-NG-G-JV25-PL",
+        "R95-NG-G-ELIA23",
+        "R95-NG-G-ELIA24",
+        "R95-NG-G-ELIA25",
+        "R95-NG-G-ELIA26H"
+      ],
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F10",
+        "R77-NG-F21",
+        "R77-NG-F24",
+        "R77-NG-M02",
+        "R77-NG-M05",
+        "R77-NG-M20",
+        "R77-NG-P02",
+        "R77-NG-P03",
+        "R77-NG-P07"
+      ],
+      "source_refs": [],
+      "text": "Landscape proposal: separate entity badge on existing National Grid route: Nemo Link is a cross-border JV; Elia reports its own 50% share. Show three paired small-multiple bars for whole-JV annual profit and separate partner share, EURm, never stacked or summed. Dividends separate from profit; keep six-month H1 as a labelled isolated point, not annualised. Avoid revenue trend until label basis independently reviewed. Inside: directed qualitative flow from cross-border market services to JV cash, cap/floor adjustment to GB/Belgian tariff routes, then owners; no dollar-width Sankey or named customer assumptions. Forces: mechanism card for availability, price spreads and five-year settlement with context-only uncertainty; link exact issuer note and retained Ofgem evidence. Explicit drilldown: year, legal scope, currency, source revision/hash and printed locator; only after eligibility and independent model/native QA on same version."
+    },
+    {
+      "id": "R95-NG-C-INDUSTRY",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F03",
+        "R77-NG-F08",
+        "R77-NG-F29",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-NG-S-ELIA25",
+          "location": "p285 Note 6.5.1; pp329–330 Note 9.3"
+        }
+      ],
+      "text": "P6.1 candidate crosswalk: electricity interconnection service sits in energy network ecosystem role; UK legal registration not UK economic allocation. Distinguish joint UK-Belgian role/activity, Belgium and UK settlement routes, regulated vs issuer financial measures. No addition to SIC D UK economic totals, no GVA deduction or controlled-company consolidation. P6.2 only native explanation suggestion; no runtime/publication."
+    },
+    {
+      "id": "R95-NG-C-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F06",
+        "R77-NG-F13",
+        "R77-NG-F14",
+        "R77-NG-F15",
+        "R77-NG-F16",
+        "R77-NG-F17",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F22",
+        "R77-NG-F31",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P05",
+        "R77-NG-P06",
+        "R77-NG-P07"
+      ],
+      "source_refs": [],
+      "text": "HOLD: standalone Nemo Link accounts and statutory shareholder details were not captured—registry search led to signed query-bearing PDF delivery and was not requested. Partner H1 includes partial contribution, not complete balance/income/cash-flow or FY24/25 interim comparative tables of JV; no forecasts or implied amounts. Exact NG legal share carrying amount/dividends, FX policy, standalone cash flows, IFRS accounting/period/ownership bridge, reconciling regulated and commercial flows, current board/accountable role population, physical availability denominator, application estate/cyber/resilience, contract lifecycle and commercial/customer data remain required. All earlier NGET APR/accounts, ONS query-bearing workbook and other Source holds unchanged. No unavailable evidence declared not applicable."
+    },
+    {
+      "id": "R95-NG-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F06",
+        "R77-NG-F11",
+        "R77-NG-F13",
+        "R77-NG-F14",
+        "R77-NG-F15",
+        "R77-NG-F16",
+        "R77-NG-F17",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F22",
+        "R77-NG-M05",
+        "R77-NG-M13",
+        "R77-NG-M20",
+        "R77-NG-P02",
+        "R77-NG-P05",
+        "R77-NG-P06",
+        "R77-NG-P07"
+      ],
+      "source_refs": [],
+      "text": "Retrieve a clean original standalone annual/interim disclosure only after Source owner clears blocked delivery route; reconcile Elia summary to statutory cash, funding and tax, plus National Grid’s own equity-method accounting. Seek operator-issued governance, exact dated dependency, supplier contract and customer market rules/availability methodology via approved routes. Independently verify current identities, material object populations, access and source status first. Partner narrative timing distinctions (commercial opening 30 Jan vs regime operation 31 Jan 2019) must stay separately qualified."
+    }
+  ]
+}

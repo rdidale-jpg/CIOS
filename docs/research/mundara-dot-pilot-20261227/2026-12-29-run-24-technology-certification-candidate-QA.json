@@ -1,0 +1,236 @@
+{
+  "source_counts": {
+    "exact_revision_pairs": 81,
+    "evidence_linked_pairs": 77,
+    "previously_reported_exact_pairs": 1,
+    "new_exact_pairs_not_in_prior_reported_index": 80,
+    "current_bundled_exact_pairs": 1,
+    "same_literal_url_changed_digest_pairs": 5,
+    "within_slot_same_digest_different_url_pairs": 0,
+    "unresolved_aliases": 3,
+    "candidate_only": true
+  },
+  "group_records": 60,
+  "group_dispositions": {
+    "ARM": {
+      "materially_new_revised_or_mixed_candidate": 20,
+      "held_only": 3
+    },
+    "MS": {
+      "materially_new_revised_or_mixed_candidate": 24
+    },
+    "UKT": {
+      "materially_new_revised_or_mixed_candidate": 12,
+      "held_only": 1
+    }
+  },
+  "group_missing_locator_or_revision": [
+    {
+      "group_id": "R24-ARM-21",
+      "ref": {
+        "source_alias": "D24-ARM-S-legal24",
+        "exact_revision_key": null,
+        "locator": "Income statement printed p25 (web P26); Note 5 p51 and Note 9",
+        "status": "held indexed/uncaptured or missing locator"
+      }
+    },
+    {
+      "group_id": "R24-ARM-21",
+      "ref": {
+        "source_alias": "D24-ARM-S-legal25",
+        "exact_revision_key": null,
+        "locator": "Income statement printed p26 (web P27); Note 5 p50 and Note 9",
+        "status": "held indexed/uncaptured or missing locator"
+      }
+    },
+    {
+      "group_id": "R24-ARM-21",
+      "ref": {
+        "source_alias": "D24-ARM-S-legal26",
+        "exact_revision_key": null,
+        "locator": "Income statement printed p27 (web P28); Note 5 p51",
+        "status": "held indexed/uncaptured or missing locator"
+      }
+    },
+    {
+      "group_id": "R24-ARM-22",
+      "ref": {
+        "source_alias": "D24-ARM-S-legal24",
+        "exact_revision_key": null,
+        "locator": "Balance sheet printed p27 (web P28)",
+        "status": "held indexed/uncaptured or missing locator"
+      }
+    },
+    {
+      "group_id": "R24-ARM-22",
+      "ref": {
+        "source_alias": "D24-ARM-S-legal25",
+        "exact_revision_key": null,
+        "locator": "Balance sheet printed p28 (web P29)",
+        "status": "held indexed/uncaptured or missing locator"
+      }
+    },
+    {
+      "group_id": "R24-ARM-22",
+      "ref": {
+        "source_alias": "D24-ARM-S-legal26",
+        "exact_revision_key": null,
+        "locator": "Balance sheet printed p29 (web P30); Note 3 printed pp33–34; Note 23 p67",
+        "status": "held indexed/uncaptured or missing locator"
+      }
+    },
+    {
+      "group_id": "R24-ARM-23",
+      "ref": {
+        "source_alias": "D24-ARM-S-legal24",
+        "exact_revision_key": null,
+        "locator": "Note 5 Revenue printed p51; Note 8 Employee benefits printed p53",
+        "status": "held indexed/uncaptured or missing locator"
+      }
+    },
+    {
+      "group_id": "R24-ARM-23",
+      "ref": {
+        "source_alias": "D24-ARM-S-legal25",
+        "exact_revision_key": null,
+        "locator": "Note 5 Revenue printed p50; Note 8 Employee benefits printed p52",
+        "status": "held indexed/uncaptured or missing locator"
+      }
+    },
+    {
+      "group_id": "R24-ARM-23",
+      "ref": {
+        "source_alias": "D24-ARM-S-legal26",
+        "exact_revision_key": null,
+        "locator": "Note 5 Revenue printed p51; Note 8 Employee benefits printed p53",
+        "status": "held indexed/uncaptured or missing locator"
+      }
+    }
+  ],
+  "unmatched_group_refs": [],
+  "held_indexed_source_uses": [
+    {
+      "group_id": "R24-ARM-21",
+      "alias": "D24-ARM-S-legal24",
+      "locator": "Income statement printed p25 (web P26); Note 5 p51 and Note 9"
+    },
+    {
+      "group_id": "R24-ARM-21",
+      "alias": "D24-ARM-S-legal25",
+      "locator": "Income statement printed p26 (web P27); Note 5 p50 and Note 9"
+    },
+    {
+      "group_id": "R24-ARM-21",
+      "alias": "D24-ARM-S-legal26",
+      "locator": "Income statement printed p27 (web P28); Note 5 p51"
+    },
+    {
+      "group_id": "R24-ARM-22",
+      "alias": "D24-ARM-S-legal24",
+      "locator": "Balance sheet printed p27 (web P28)"
+    },
+    {
+      "group_id": "R24-ARM-22",
+      "alias": "D24-ARM-S-legal25",
+      "locator": "Balance sheet printed p28 (web P29)"
+    },
+    {
+      "group_id": "R24-ARM-22",
+      "alias": "D24-ARM-S-legal26",
+      "locator": "Balance sheet printed p29 (web P30); Note 3 printed pp33–34; Note 23 p67"
+    },
+    {
+      "group_id": "R24-ARM-23",
+      "alias": "D24-ARM-S-legal24",
+      "locator": "Note 5 Revenue printed p51; Note 8 Employee benefits printed p53"
+    },
+    {
+      "group_id": "R24-ARM-23",
+      "alias": "D24-ARM-S-legal25",
+      "locator": "Note 5 Revenue printed p50; Note 8 Employee benefits printed p52"
+    },
+    {
+      "group_id": "R24-ARM-23",
+      "alias": "D24-ARM-S-legal26",
+      "locator": "Note 5 Revenue printed p51; Note 8 Employee benefits printed p53"
+    }
+  ],
+  "typed_indexes": {
+    "ARM": {
+      "metric_rows": 271,
+      "distinct_local_pointers": 271,
+      "candidate_review": 185,
+      "retained_or_revalidation": 1,
+      "held_or_missing": 85
+    },
+    "MS": {
+      "metric_rows": 197,
+      "distinct_local_pointers": 197,
+      "candidate_review": 182,
+      "retained_or_revalidation": 15
+    },
+    "UKT": {
+      "metric_rows": 245,
+      "distinct_local_pointers": 245,
+      "candidate_review": 243,
+      "retained_or_revalidation": 2
+    }
+  },
+  "retained_counts": {
+    "verified_repository_paths": 225,
+    "main_paths": 191,
+    "pilot_paths": 21,
+    "calibration_paths": 13,
+    "prior_technology_observation_groups": 303,
+    "distinct_prior_technology_observation_group_ids": 303,
+    "wave05_primary_observation_groups": 150,
+    "run15_primary_observation_groups": 153,
+    "focus_linked_observation_group_ids": 126,
+    "wave05_retained_source_keys": 229,
+    "wave05_retained_unique_original_pairs": 228,
+    "wave05_retained_claim_rows": 306,
+    "wave05_retained_provider_rows": 80,
+    "wave05_retained_r2_relationship_rows": 105,
+    "wave05_retained_r2_offering_rows": 158,
+    "wave05_retained_foundation_programmes": 34,
+    "run15_retained_source_trace_rows": 657,
+    "run15_retained_prior_pairs": 338,
+    "run15_retained_claim_relationship_pointers": 667,
+    "run15_capture_attempts": 185,
+    "archival_distinct_pointer_records": 1760,
+    "archival_pointer_trace_count": 2445,
+    "prior_exact_source_pairs": 557,
+    "prior_reported_locator_digest_trace_keys": 574,
+    "failed_response_digest_only_keys": 17,
+    "incomplete_source_url_keys": 181,
+    "source_trace_occurrences": 2615,
+    "bundled_exact_state_count": {
+      "not_listed": 314,
+      "current": 243
+    },
+    "all_current_main_bundled_lifecycle_rows": {
+      "current": 301,
+      "superseded": 3
+    },
+    "p70_technology_source_rows": 150,
+    "p70_technology_existing_routes": 79,
+    "p70_technology_profile_role_records": 32,
+    "p72_historical_technology_routes": 79,
+    "retained_conditional_projection_rows": 310,
+    "retained_conditional_relationship_rows": 105,
+    "prior_field_gap_rows": 21,
+    "main_r2_literal_sources": 223,
+    "main_r2_literal_claims": 289,
+    "wave05_main_source_key_reconciliation": {
+      "exact_current_main_literal_source_key": 229
+    },
+    "focus_direct_record_counts": {
+      "arm_run15": 40,
+      "microsoft_run15": 40,
+      "arm_wave05_prefix": 6,
+      "microsoft_wave05_prefix": 7
+    },
+    "cross_context_or_linked_focus_note": "Focus-linked broad index includes related customer, regulator, partner and other-context groups, not additional direct candidate counts."
+  },
+  "candidate_only": "Research novelty groups not accepted atomic unique claims. Held/revalidation groups excluded from materially new/mixed counts. Some mixed groups contain retained or held metrics (see index). No readiness or certification denominator; no independently admitted/modelled/served/reviewed claims."
+}

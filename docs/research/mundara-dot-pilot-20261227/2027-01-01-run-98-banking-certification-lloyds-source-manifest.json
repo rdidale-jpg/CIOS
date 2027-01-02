@@ -1,0 +1,251 @@
+{
+  "run_index": 98,
+  "mission_id": "R98-LBG-MBNA-gap-closure",
+  "sources": [
+    {
+      "source_id": "R98-LBG-S22",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/other-subsidiaries/2022/full-year/2022-mbna-annual-report.pdf",
+      "sha256": "d2c243223820e79706c1fc415d090ff39b5c7c1999ba93f79031d5657f26f65e",
+      "publisher": "MBNA Limited, hosted by Lloyds Banking Group",
+      "title": "MBNA Limited Annual Report and Accounts, year ended 31 December 2022",
+      "document_date": "2023-06-15",
+      "document_date_basis": "Signed board approval / financial statements date, not website posting date",
+      "reporting_period": "2022-01-01/2022-12-31",
+      "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+      "locators": [
+        "Statement of comprehensive income, printed p9 / PDF p10 (FY22 current column)",
+        "Balance sheet, printed p10 / PDF p11 (FY22 current column)",
+        "Note 15.1 Loans and advances to customers, printed p28 / PDF p29 (FY22 movement and closing stock)",
+        "Note 27.1 Maximum exposure, printed p38 / PDF p39 (31 December 2022)",
+        "Cash flow statement, printed p12/PDF p13; Note 11 printed p26/PDF p27 (FY22 nil cash paid, declared amount paid in FY23) (FY22 dividends paid)",
+        "Note 27.1 Credit concentration and maximum exposure, printed p38/PDF p39",
+        "Note 15.2 Securitisation transactions, printed p29/PDF p30; Note 1 accounting policy"
+      ],
+      "retrieval_date": "2027-01-01",
+      "raw_original_filename": "raw/mbna2022.pdf",
+      "bytes": 310670,
+      "capture_http_status": 200,
+      "redirect_followed": false,
+      "status": "candidate_not_admitted",
+      "operation": "Research of clean public issuer original; proposed exact LINK evidence only, subject to independent Source-owner approval",
+      "rights": "Origin publicly accessible without login or signed query; public reading does not confer reuse, publication, licensing or Source eligibility. No raw source published.",
+      "lifecycle": "Current issuer-delivered revision retrieved; no Source-owner approved lifecycle, withdrawal or expiry verified. Do not infer validity merely from retrieval.",
+      "disposition": "new exact original candidate, subject to cumulative novelty check",
+      "limitations": "Historic signed issuer accounts; do not infer currentness, Group consolidated or UK GVA values.",
+      "retained_revision_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      }
+    },
+    {
+      "source_id": "R98-LBG-S23",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/other-subsidiaries/2023/q4/2023-mbna-annual-report.pdf",
+      "sha256": "82c95dfb826df441a91e68949bb21ca04691a5aab75f297f49fbecc80014f0ea",
+      "publisher": "MBNA Limited, hosted by Lloyds Banking Group",
+      "title": "MBNA Limited Annual Report and Accounts, year ended 31 December 2023",
+      "document_date": "2024-06-18",
+      "document_date_basis": "Signed board approval / financial statements date, not website posting date",
+      "reporting_period": "2023-01-01/2023-12-31",
+      "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+      "locators": [
+        "Statement of comprehensive income, printed p9 / PDF p10 (FY23 current column)",
+        "Balance sheet, printed p10 / PDF p11 (FY23 current column)",
+        "Note 15.1 Loans and advances to customers, printed p25 / PDF p26 (FY23 movement and closing stock)",
+        "Note 27.1 Maximum exposure, printed p33 / PDF p34 (31 December 2023)",
+        "Statement of changes in equity, printed p11 / PDF p12 (FY23 dividends paid)",
+        "Note 27.1 Credit concentration and maximum exposure, printed p33/PDF p34",
+        "Note 27.2 Liquidity risk, contractual maturities of financial liabilities, printed p37/PDF p38",
+        "Note 15.2 Securitisation transactions, printed p25/PDF p26; Note 1 accounting policy",
+        "Note 8 Staff costs printed p22/PDF p23; Note 18 Intangible assets printed pp27–28/PDF pp28–29"
+      ],
+      "retrieval_date": "2027-01-01",
+      "raw_original_filename": "raw/mbna2023.pdf",
+      "bytes": 350385,
+      "capture_http_status": 200,
+      "redirect_followed": false,
+      "status": "candidate_not_admitted",
+      "operation": "Research of clean public issuer original; proposed exact LINK evidence only, subject to independent Source-owner approval",
+      "rights": "Origin publicly accessible without login or signed query; public reading does not confer reuse, publication, licensing or Source eligibility. No raw source published.",
+      "lifecycle": "Current issuer-delivered revision retrieved; no Source-owner approved lifecycle, withdrawal or expiry verified. Do not infer validity merely from retrieval.",
+      "disposition": "original-byte revalidation candidate of R92-LBG-S23 public locator; R92 byte-verification-only hold addressed locally, no authority or lifecycle release",
+      "limitations": "Historic signed issuer accounts; do not infer currentness, Group consolidated or UK GVA values.",
+      "retained_revision_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": [
+          {
+            "file": "2027-01-01-run-92-banking-certification-source-manifest.json",
+            "blob": "47d908d7b399da6d63ee1639c9818e3c890465ec",
+            "pointer": "$.new_original_locator_discovery_holds[0]",
+            "ref": "2027-01-01-run-92-banking-certification-source-manifest.json#$.new_original_locator_discovery_holds[0]",
+            "source_id": "R92-LBG-S23",
+            "status": "candidate_not_admitted; original revision byte digest HOLD",
+            "pair_ref": null,
+            "lifecycle": "not verified against exact original revision; do not promote"
+          },
+          {
+            "file": "2027-01-01-run-95-energy-certification-retained-inventory.json",
+            "blob": "7df1c4c2141a2d86185314afbf010172119acdb0",
+            "pointer": "$.R89_to_R94_direct_comparator_pointers.hold[133]",
+            "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+            "source_id": "R92-LBG-S23",
+            "status": "candidate_not_admitted; original revision byte digest HOLD",
+            "pair_ref": null,
+            "lifecycle": null
+          },
+          {
+            "file": "2027-01-01-run-96-technology-certification-retained-inventory.json",
+            "blob": "1484968c4eaf01994e62bb795a3f446e071612fa",
+            "pointer": "$.latest_direct_source_screen_positions.holds[257]",
+            "ref": "2027-01-01-run-92-banking-certification-source-manifest.json#$.new_original_locator_discovery_holds[0]",
+            "source_id": "R92-LBG-S23",
+            "status": "candidate_not_admitted; original revision byte digest HOLD",
+            "pair_ref": null,
+            "lifecycle": "not verified against exact original revision; do not promote"
+          }
+        ]
+      }
+    },
+    {
+      "source_id": "R98-LBG-S25",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/other-subsidiaries/2025/q4/2025-mbnal-annual-report.pdf",
+      "sha256": "adeaaad687ce97ae257b81238591a8314b14558b1b77a9f949cd4c30642b319f",
+      "publisher": "MBNA Limited, hosted by Lloyds Banking Group",
+      "title": "MBNA Limited Annual Report and Accounts, year ended 31 December 2025",
+      "document_date": "2026-06-30",
+      "document_date_basis": "Signed board approval / financial statements date, not website posting date",
+      "reporting_period": "2025-01-01/2025-12-31",
+      "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+      "locators": [
+        "Statement of comprehensive income, printed p8 / PDF p9 (FY24 comparative column)",
+        "Balance sheet, printed p9 / PDF p10 (FY24 comparative column)",
+        "Note 15.1 Loans and advances to customers, printed p25 / PDF p26 (FY24 movement and closing stock)",
+        "Note 27.1 Maximum exposure, printed p33 / PDF p34 (31 December 2024)",
+        "Statement of changes in equity, printed p10 / PDF p11 (FY24 dividends paid)",
+        "Statement of comprehensive income, printed p8 / PDF p9 (FY25 current column)",
+        "Balance sheet, printed p9 / PDF p10 (FY25 current column)",
+        "Note 15.1 Loans and advances to customers, printed p25 / PDF p26 (FY25 movement and closing stock)",
+        "Note 27.1 Maximum exposure, printed p33 / PDF p34 (31 December 2025)",
+        "Statement of changes in equity, printed p10 / PDF p11 (FY25 dividends paid)",
+        "Strategic report printed pp1–2/PDF pp2–3; notes 16, 26, 31 printed pp26,31,38/PDF pp27,32,39",
+        "Note 27.1 Credit concentration and maximum exposure, printed p33/PDF p34",
+        "Note 27.2 Liquidity risk, contractual maturities of financial liabilities, printed p36/PDF p37",
+        "Note 15.2 Securitisation transactions, printed p26/PDF p27; Note 1.15 accounting policy printed p16/PDF p17",
+        "Note 26 Related party transactions printed p31/PDF p32, table and accompanying narrative",
+        "Notes 8,18,26 printed pp22,27–28,31/PDF pp23,28–29,32; Directors report printed p4/PDF p5",
+        "Note 27.3 Interest rate risk sensitivity, printed p36/PDF p37 (FY25/FY24)"
+      ],
+      "retrieval_date": "2027-01-01",
+      "raw_original_filename": "raw/mbna2025.pdf",
+      "bytes": 20723810,
+      "capture_http_status": 200,
+      "redirect_followed": false,
+      "status": "candidate_not_admitted",
+      "operation": "Research of clean public issuer original; proposed exact LINK evidence only, subject to independent Source-owner approval",
+      "rights": "Origin publicly accessible without login or signed query; public reading does not confer reuse, publication, licensing or Source eligibility. No raw source published.",
+      "lifecycle": "Current issuer-delivered revision retrieved; no Source-owner approved lifecycle, withdrawal or expiry verified. Do not infer validity merely from retrieval.",
+      "disposition": "original-byte revalidation candidate of R92-LBG-S25 public locator; R92 byte-verification-only hold addressed locally, no authority or lifecycle release",
+      "limitations": "FY24 comparatives are from FY25 signed accounts; not original standalone FY24 revision. FY25 PDF scanned; amounts visually checked and OCR used for navigation only.",
+      "retained_revision_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": [
+          {
+            "file": "2027-01-01-run-92-banking-certification-source-manifest.json",
+            "blob": "47d908d7b399da6d63ee1639c9818e3c890465ec",
+            "pointer": "$.new_original_locator_discovery_holds[2]",
+            "ref": "2027-01-01-run-92-banking-certification-source-manifest.json#$.new_original_locator_discovery_holds[2]",
+            "source_id": "R92-LBG-S25",
+            "status": "candidate_not_admitted; original revision byte digest HOLD",
+            "pair_ref": null,
+            "lifecycle": "not verified against exact original revision; do not promote"
+          },
+          {
+            "file": "2027-01-01-run-95-energy-certification-retained-inventory.json",
+            "blob": "7df1c4c2141a2d86185314afbf010172119acdb0",
+            "pointer": "$.R89_to_R94_direct_comparator_pointers.hold[135]",
+            "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+            "source_id": "R92-LBG-S25",
+            "status": "candidate_not_admitted; original revision byte digest HOLD",
+            "pair_ref": null,
+            "lifecycle": null
+          },
+          {
+            "file": "2027-01-01-run-96-technology-certification-retained-inventory.json",
+            "blob": "1484968c4eaf01994e62bb795a3f446e071612fa",
+            "pointer": "$.latest_direct_source_screen_positions.holds[259]",
+            "ref": "2027-01-01-run-92-banking-certification-source-manifest.json#$.new_original_locator_discovery_holds[2]",
+            "source_id": "R92-LBG-S25",
+            "status": "candidate_not_admitted; original revision byte digest HOLD",
+            "pair_ref": null,
+            "lifecycle": "not verified against exact original revision; do not promote"
+          }
+        ]
+      }
+    }
+  ],
+  "capture_attempts": [
+    {
+      "source_id": "R98-LBG-S22",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/other-subsidiaries/2022/full-year/2022-mbna-annual-report.pdf",
+      "sha256": "d2c243223820e79706c1fc415d090ff39b5c7c1999ba93f79031d5657f26f65e",
+      "status": "candidate_not_admitted",
+      "http_status": 200,
+      "redirect_followed": false
+    },
+    {
+      "source_id": "R98-LBG-S23",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/other-subsidiaries/2023/q4/2023-mbna-annual-report.pdf",
+      "sha256": "82c95dfb826df441a91e68949bb21ca04691a5aab75f297f49fbecc80014f0ea",
+      "status": "candidate_not_admitted",
+      "http_status": 200,
+      "redirect_followed": false
+    },
+    {
+      "source_id": "R98-LBG-S25",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/other-subsidiaries/2025/q4/2025-mbnal-annual-report.pdf",
+      "sha256": "adeaaad687ce97ae257b81238591a8314b14558b1b77a9f949cd4c30642b319f",
+      "status": "candidate_not_admitted",
+      "http_status": 200,
+      "redirect_followed": false
+    }
+  ],
+  "held_metadata": [
+    {
+      "id": "R98-LBG-H01",
+      "prior": "R92-LBG-S24",
+      "issue": "FY24 standalone issuer original not safely verified; signed Companies House redirect prior hold remains, no retrieval or bypass",
+      "status": "held_not_retrieved"
+    },
+    {
+      "id": "R98-LBG-H02",
+      "prior": "R92-LBG-C05",
+      "issue": "Wilmington FY24 comparative receivable conflict",
+      "status": "held_contradiction"
+    },
+    {
+      "id": "R98-LBG-H03",
+      "issue": "Latest applicable standalone interim economics and independent SPV amendment revision not verified",
+      "status": "held_missing"
+    },
+    {
+      "id": "R98-LBG-H04",
+      "prior": "R92-LBG-SFIL; R92-LBG-C07",
+      "issue": "Current dated director appointment/cessation originals and accountable roles not verified",
+      "status": "held_missing"
+    },
+    {
+      "id": "R98-LBG-H05",
+      "prior": "R92-LBG-C08",
+      "issue": "Headcount restatement and full unchanged-basis comparable series",
+      "status": "held_revalidation"
+    },
+    {
+      "id": "R98-LBG-H06",
+      "prior": "R92-LBG-C11; lloyds-q326",
+      "issue": "PFI public baseline only per owner-approved operation; held deep-link not recaptured",
+      "status": "held_unchanged"
+    }
+  ]
+}

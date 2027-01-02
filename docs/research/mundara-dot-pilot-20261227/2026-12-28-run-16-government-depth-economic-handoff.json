@@ -1,0 +1,1336 @@
+{
+  "run_index": 16,
+  "date": "2026-12-28",
+  "prior_weights": [
+    {
+      "category": "O–Q",
+      "series": "L4PD",
+      "weight_parts_per_thousand": 193.7,
+      "label": "parent: public administration, education, health & social work UK SIC 2007",
+      "publisher": "ONS",
+      "release": "2026-10-15",
+      "period": 2024,
+      "geography": "UK",
+      "basis": "GDP output approach chain volume measure weighting, SIC 2007",
+      "original_series_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4pd/wgdp",
+      "source_status": "retained P6.1 reference from inspected exact current main; no independent live status asserted",
+      "reuse": "2026-12-27-wave-03-government-economic-handoff.md"
+    },
+    {
+      "category": "O",
+      "series": "L4PC",
+      "weight_parts_per_thousand": 50.8,
+      "label": "public administration and defence; compulsory social security",
+      "publisher": "ONS",
+      "release": "2026-10-15",
+      "period": 2024,
+      "geography": "UK",
+      "basis": "GDP output approach chain volume measure weighting, SIC 2007",
+      "original_series_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4pc/wgdp",
+      "source_status": "retained P6.1 reference from inspected exact current main; no independent live status asserted",
+      "reuse": "2026-12-27-wave-03-government-economic-handoff.md"
+    },
+    {
+      "category": "P",
+      "series": "L4PF",
+      "weight_parts_per_thousand": 58.5,
+      "label": "education",
+      "publisher": "ONS",
+      "release": "2026-10-15",
+      "period": 2024,
+      "geography": "UK",
+      "basis": "GDP output approach chain volume measure weighting, SIC 2007",
+      "original_series_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4pf/wgdp",
+      "source_status": "retained P6.1 reference from inspected exact current main; no independent live status asserted",
+      "reuse": "2026-12-27-wave-03-government-economic-handoff.md"
+    },
+    {
+      "category": "Q",
+      "series": "L4PH",
+      "weight_parts_per_thousand": 84.4,
+      "label": "human health and social work parent",
+      "publisher": "ONS",
+      "release": "2026-10-15",
+      "period": 2024,
+      "geography": "UK",
+      "basis": "GDP output approach chain volume measure weighting, SIC 2007",
+      "original_series_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4ph/wgdp",
+      "source_status": "retained P6.1 reference from inspected exact current main; no independent live status asserted",
+      "reuse": "2026-12-27-wave-03-government-economic-handoff.md"
+    },
+    {
+      "category": "86",
+      "series": "L4NA",
+      "weight_parts_per_thousand": 58.7,
+      "label": "human health",
+      "publisher": "ONS",
+      "release": "2026-10-15",
+      "period": 2024,
+      "geography": "UK",
+      "basis": "GDP output approach chain volume measure weighting, SIC 2007",
+      "original_series_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4na/wgdp",
+      "source_status": "retained P6.1 reference from inspected exact current main; no independent live status asserted",
+      "reuse": "2026-12-27-wave-03-government-economic-handoff.md"
+    },
+    {
+      "category": "87",
+      "series": "L4NB",
+      "weight_parts_per_thousand": 12.9,
+      "label": "residential care",
+      "publisher": "ONS",
+      "release": "2026-10-15",
+      "period": 2024,
+      "geography": "UK",
+      "basis": "GDP output approach chain volume measure weighting, SIC 2007",
+      "original_series_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4nb/wgdp",
+      "source_status": "retained P6.1 reference from inspected exact current main; no independent live status asserted",
+      "reuse": "2026-12-27-wave-03-government-economic-handoff.md"
+    },
+    {
+      "category": "88",
+      "series": "L4NC",
+      "weight_parts_per_thousand": 12.7,
+      "label": "social work without accommodation",
+      "publisher": "ONS",
+      "release": "2026-10-15",
+      "period": 2024,
+      "geography": "UK",
+      "basis": "GDP output approach chain volume measure weighting, SIC 2007",
+      "original_series_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4nc/wgdp",
+      "source_status": "retained P6.1 reference from inspected exact current main; no independent live status asserted",
+      "reuse": "2026-12-27-wave-03-government-economic-handoff.md"
+    }
+  ],
+  "retained_arithmetic": {
+    "O_P_Q_sum": 193.7,
+    "display_children_sum": 193.6,
+    "Q_children_sum": 84.3,
+    "Q_parent": 84.4,
+    "treatment": "Rounding only; preserve original labels and released weights; geometry normalization not change underlying labels."
+  },
+  "prior_expenditure_reconciliation": {
+    "July_2026_PESA_30_rows": "all retained from Wave03 reconciliation",
+    "Nov_2026_24_rows": "same original period; revision snapshot, not additive",
+    "total_DEL_2025_26_gbp_bn": 639.9,
+    "total_departmental_expenditure_gbp_bn": 1262.7,
+    "limitation": "Departmental expenditure statistical aggregate; not GVA, contract values or activity apportioned to an enterprise."
+  },
+  "crosswalk_rules": [
+    {
+      "partition": "Institutional central government",
+      "scope": "Central Government is useful institutional mission/service ecosystem, not SIC O–Q; O includes local/devolved and defence/public administration; P/Q mixed ownership includes private suppliers.",
+      "p61_recommendation": "Use separate title UK SIC economic context: public administration, education, health and social work. Keep Central Government role view separate."
+    },
+    {
+      "partition": "Department / statutory sponsor",
+      "scope": "HMRC taxation and enforcement; DWP benefit administration and labour market; DHSC/NHSE statutory commissioning/allocation distinct from directly producing hospital care.",
+      "p61_recommendation": "Role-only, not automatic SIC entity classification. Tax/benefit/commissioning flows are not incremental GVA."
+    },
+    {
+      "partition": "NHS production / procurement",
+      "scope": "Hospital/community/primary care providers produce healthcare; local authorities and private care providers may produce social work; NHS England allocates and commissions, not the sum of all provider income plus transfer.",
+      "p61_recommendation": "Show statutory hierarchy/service flow, NHS England funding and provider consolidation separately; no add across sponsor-group and provider."
+    },
+    {
+      "partition": "Digital and outsourced support",
+      "scope": "Technology, IT outsourcing, facilities, estates/construction, payroll and business-services supply cross-institutional customers.",
+      "p61_recommendation": "Keep supplier production assigned once via official activity/entity classification, not all to buyer. Shared-service contract state role edges not sector value."
+    },
+    {
+      "partition": "Cash / accrual and flow",
+      "scope": "ONS PSF receipts/outlays institutional current/capital; PESA resource/capital DEL/AME administrative and functional basis; WGA IFRS consolidation and scope disclaimer; different accounting basis.",
+      "p61_recommendation": "No additive comparison between receipts, resource budgets, benefits, tax collected, procurement or GVA; separate panels."
+    },
+    {
+      "partition": "Procurement and internal transfers",
+      "scope": "PESA own expenditure and whole public sector functional gross procurement different perimeters; funding/receipts/counterflows consolidated as documented.",
+      "p61_recommendation": "Do not convert gross procurement to supplier revenue/award/UK GVA or allocate to SIC without production geography and activity data."
+    },
+    {
+      "partition": "Headcount and productivity",
+      "scope": "ONS UK public-sector employment institutional and industry categories can overlap; civil census actual headcount/FTE England/UK scope as published; healthcare productivity volume ratios not NHSE performance.",
+      "p61_recommendation": "Do not sum central govt, NHS, civil service headcounts; compare consistent series with explicit classification change."
+    },
+    {
+      "partition": "Holds",
+      "scope": "No ONS query-bearing workbook accessed; no Source admission; no automatic score/group allocation. GSI entity scope hold unaffected.",
+      "p61_recommendation": "No invented weights, estimates or contract value; source-owner and economic taxonomy review first."
+    }
+  ],
+  "new_context": [
+    {
+      "id": "D16-CTX-01",
+      "field": "economic and financial performance",
+      "observation": "Central government current receipts £741.4bn vs £697.3bn. Taxes £556.4bn vs £519.8bn; NIC £135.1bn vs £129.6bn. Other income £49.9bn vs £47.9bn.",
+      "period": "April–November 2026 vs April–November 2025",
+      "measurement": [
+        {
+          "metric": "current receipts current-period",
+          "value": 741.4,
+          "unit": "GBPbn",
+          "basis": "ONS preliminary"
+        },
+        {
+          "metric": "current receipts comparative prior-period",
+          "value": 697.3,
+          "unit": "GBPbn",
+          "basis": "ONS preliminary"
+        },
+        {
+          "metric": "taxes current-period",
+          "value": 556.4,
+          "unit": "GBPbn",
+          "basis": "ONS current receipts"
+        },
+        {
+          "metric": "taxes comparative prior-period",
+          "value": 519.8,
+          "unit": "GBPbn",
+          "basis": "ONS current receipts"
+        },
+        {
+          "metric": "NIC current-period",
+          "value": 135.1,
+          "unit": "GBPbn",
+          "basis": "principal compulsory social contributions"
+        },
+        {
+          "metric": "NIC comparative prior-period",
+          "value": 129.6,
+          "unit": "GBPbn",
+          "basis": "principal compulsory social contributions"
+        }
+      ],
+      "perimeter": "UK central government national accounts subsector; not individual department",
+      "limitation": "Distinct from HMRC-administered trust statement receipt, HMRC cash receipts, and GVA. Components rounded; do not derive unreported tax allocation.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-psf",
+          "identity": "DOT16-S-028104b7f8b7c3cb1c7b",
+          "exact_locator": "Table 6 FYTD receipts; notes 1 and rounded differences",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-02",
+      "field": "economic and financial performance",
+      "observation": "Current expenditure £774.1bn vs £733.0bn; benefits £233.2bn vs £218.7bn; goods/services including pay £314.3bn vs £303.3bn; debt interest £80.2bn vs £70.1bn; current transfers to local government £105bn vs £100.2bn.",
+      "period": "April–November 2026 vs April–November 2025",
+      "measurement": [
+        {
+          "metric": "current spending current-period",
+          "value": 774.1,
+          "unit": "GBPbn",
+          "basis": "ONS provisional"
+        },
+        {
+          "metric": "current spending comparative prior-period",
+          "value": 733.0,
+          "unit": "GBPbn",
+          "basis": "ONS provisional"
+        },
+        {
+          "metric": "net social benefits current-period",
+          "value": 233.2,
+          "unit": "GBPbn",
+          "basis": "ONS"
+        },
+        {
+          "metric": "net social benefits comparative prior-period",
+          "value": 218.7,
+          "unit": "GBPbn",
+          "basis": "ONS"
+        },
+        {
+          "metric": "goods and services current-period",
+          "value": 314.3,
+          "unit": "GBPbn",
+          "basis": "includes departmental pay"
+        },
+        {
+          "metric": "goods and services comparative prior-period",
+          "value": 303.3,
+          "unit": "GBPbn",
+          "basis": "includes departmental pay"
+        },
+        {
+          "metric": "current transfer local gov current-period",
+          "value": 105.0,
+          "unit": "GBPbn",
+          "basis": "intra-government; offset at public sector level"
+        },
+        {
+          "metric": "current transfer local gov comparative prior-period",
+          "value": 100.2,
+          "unit": "GBPbn",
+          "basis": "intra-government; offset at public sector level"
+        },
+        {
+          "metric": "interest current-period",
+          "value": 80.2,
+          "unit": "GBPbn",
+          "basis": "ONS"
+        },
+        {
+          "metric": "interest comparative prior-period",
+          "value": 70.1,
+          "unit": "GBPbn",
+          "basis": "ONS"
+        }
+      ],
+      "perimeter": "UK central government national accounts subsector; not individual department",
+      "limitation": "Not DWP benefit outturn, departmental DEL, supplier revenue, NHS expenditure or GVA; intergovernment transfers consolidated at public sector level.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-psf",
+          "identity": "DOT16-S-028104b7f8b7c3cb1c7b",
+          "exact_locator": "Table 7; footnotes on transfers, interest and net investment",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-03",
+      "field": "economic and financial performance",
+      "observation": "FYTD central-government borrowing estimate £128.0bn against £133.1bn forecast; all public-sector borrowing £117.1bn vs £125.6bn forecast. Local government £0.5bn vs £1.5bn; public corporations including public funded pensions and Bank of England −£11.3bn vs −£9.0bn.",
+      "period": "April–November 2026 vs April–November 2025",
+      "measurement": [
+        {
+          "metric": "central government net borrowing ONS vs forecast current-period",
+          "value": 128.0,
+          "unit": "GBPbn",
+          "basis": "estimate/forecast"
+        },
+        {
+          "metric": "central government net borrowing ONS vs forecast comparative prior-period",
+          "value": 133.1,
+          "unit": "GBPbn",
+          "basis": "estimate/forecast"
+        },
+        {
+          "metric": "public sector net borrowing ONS vs forecast current-period",
+          "value": 117.1,
+          "unit": "GBPbn",
+          "basis": "estimate/forecast"
+        },
+        {
+          "metric": "public sector net borrowing ONS vs forecast comparative prior-period",
+          "value": 125.6,
+          "unit": "GBPbn",
+          "basis": "estimate/forecast"
+        }
+      ],
+      "perimeter": "UK fiscal subsectors estimate vs October 2026 OBR forecast",
+      "limitation": "No causal attribution or claim of realised annual savings; positive central govt borrowing and net lending by public corporations coexist. Rounding and differing institutional scopes.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-psf",
+          "identity": "DOT16-S-028104b7f8b7c3cb1c7b",
+          "exact_locator": "Table 8 FYTD ONS estimates / OBR Oct26 forecast",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-04",
+      "field": "economic and financial performance",
+      "observation": "ONS records provisional £5.9bn capital transfer from households to central government in November, reflecting expected student loan asset value increase following legislation made. Lower borrowing reflects statistical treatment, not £5.9bn of current cash receipts.",
+      "period": "November 2026; repayment threshold freeze April 2027–April 2030",
+      "measurement": [
+        {
+          "metric": "provisional capital transfer",
+          "value": 5.9,
+          "unit": "GBPbn",
+          "basis": "estimated change in asset value, not cash"
+        }
+      ],
+      "perimeter": "Public sector finance statistical classification",
+      "limitation": "Do not equate capital transfer to operational efficiency, current tax cash, company revenues or GVA.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-psf",
+          "identity": "DOT16-S-028104b7f8b7c3cb1c7b",
+          "exact_locator": "Section 2 threshold freeze; Main points and table 1",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-05",
+      "field": "economic and financial performance",
+      "observation": "Central-government own expenditure on services FY25/26 £977,986m, including current £871,588m and capital £106,399m, versus £912,540m FY24/25. Accounting adjustments £80,065m vs £76,223m yield own expenditure £1,058,051m vs £988,763m. Rounding by £1m in components retained.",
+      "period": "FY24/25–FY25/26 outturn; July 2026 vintage",
+      "measurement": [
+        {
+          "metric": "own expenditure on services current-period",
+          "value": 977986,
+          "unit": "GBPm",
+          "basis": "outturn"
+        },
+        {
+          "metric": "own expenditure on services comparative prior-period",
+          "value": 912540,
+          "unit": "GBPm",
+          "basis": "outturn"
+        },
+        {
+          "metric": "accounting adjustments current-period",
+          "value": 80065,
+          "unit": "GBPm",
+          "basis": "outturn"
+        },
+        {
+          "metric": "accounting adjustments comparative prior-period",
+          "value": 76223,
+          "unit": "GBPm",
+          "basis": "outturn"
+        },
+        {
+          "metric": "own expenditure current-period",
+          "value": 1058051,
+          "unit": "GBPm",
+          "basis": "outturn"
+        },
+        {
+          "metric": "own expenditure comparative prior-period",
+          "value": 988763,
+          "unit": "GBPm",
+          "basis": "outturn"
+        }
+      ],
+      "perimeter": "PESA central government own expenditure, excluding temporary reclassified banks",
+      "limitation": "Not the Wave3 departmental DEL series, whole public sector, WGA IFRS, actual supplier spend or GVA. July 2026 source exact revision re-used; new table not repeated DEL.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-pesa",
+          "identity": "DOT16-S-5eaed922c44e47b1ca4e",
+          "exact_locator": "Printed p88 Table 6.5, FY24/25 FY25/26, 2026/27 plan; footnote 1",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-06",
+      "field": "economic and financial performance",
+      "observation": "FY24/25 vs FY25/26 own gross current procurement £204,696m→£214,716m; gross capital procurement £73,423m→£81,198m; pay £211,381m→£227,049m. Current grants to persons/non-profit bodies £326,162m→£346,731m. FY26/27 £223,268m and £89,765m procurement are plans.",
+      "period": "FY24/25–FY25/26 outturn; FY26/27 plan",
+      "measurement": [
+        {
+          "metric": "gross current procurement current-period",
+          "value": 214716,
+          "unit": "GBPm",
+          "basis": "outturn"
+        },
+        {
+          "metric": "gross current procurement comparative prior-period",
+          "value": 204696,
+          "unit": "GBPm",
+          "basis": "outturn"
+        },
+        {
+          "metric": "gross capital procurement current-period",
+          "value": 81198,
+          "unit": "GBPm",
+          "basis": "outturn"
+        },
+        {
+          "metric": "gross capital procurement comparative prior-period",
+          "value": 73423,
+          "unit": "GBPm",
+          "basis": "outturn"
+        },
+        {
+          "metric": "pay current-period",
+          "value": 227049,
+          "unit": "GBPm",
+          "basis": "outturn"
+        },
+        {
+          "metric": "pay comparative prior-period",
+          "value": 211381,
+          "unit": "GBPm",
+          "basis": "outturn"
+        },
+        {
+          "metric": "current grants current-period",
+          "value": 346731,
+          "unit": "GBPm",
+          "basis": "outturn"
+        },
+        {
+          "metric": "current grants comparative prior-period",
+          "value": 326162,
+          "unit": "GBPm",
+          "basis": "outturn"
+        },
+        {
+          "metric": "FY26/27 gross current procurement plan",
+          "value": 223268,
+          "unit": "GBPm",
+          "basis": "plan"
+        },
+        {
+          "metric": "FY26/27 gross capital procurement plan",
+          "value": 89765,
+          "unit": "GBPm",
+          "basis": "plan"
+        }
+      ],
+      "perimeter": "PESA central government own expenditure on services by economic category",
+      "limitation": "PESA not transaction-level awards, no addressable market or supplier revenue; no addition across institutional/functional totals. Gross is not net of sales; plan not actual.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-pesa",
+          "identity": "DOT16-S-5eaed922c44e47b1ca4e",
+          "exact_locator": "Printed p88 Table 6.5 current and capital procurement, pay and grants",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-07",
+      "field": "economic and financial performance",
+      "observation": "Gross public-sector current procurement FY25/26 £344,254m vs £329,496m FY24/25; gross capital procurement £117,018m vs £108,292m. Health current procurement £136,163m and capital £14,234m, social protection current £59,882m and capital £867m.",
+      "period": "FY24/25–FY25/26 outturn",
+      "measurement": [
+        {
+          "metric": "public sector current procurement current-period",
+          "value": 344254,
+          "unit": "GBPm",
+          "basis": "gross outturn"
+        },
+        {
+          "metric": "public sector current procurement comparative prior-period",
+          "value": 329496,
+          "unit": "GBPm",
+          "basis": "gross outturn"
+        },
+        {
+          "metric": "public sector capital procurement current-period",
+          "value": 117018,
+          "unit": "GBPm",
+          "basis": "gross outturn"
+        },
+        {
+          "metric": "public sector capital procurement comparative prior-period",
+          "value": 108292,
+          "unit": "GBPm",
+          "basis": "gross outturn"
+        },
+        {
+          "metric": "health current procurement",
+          "value": 136163,
+          "unit": "GBPm",
+          "basis": "functional gross current"
+        },
+        {
+          "metric": "health capital procurement",
+          "value": 14234,
+          "unit": "GBPm",
+          "basis": "functional gross capital"
+        },
+        {
+          "metric": "social protection current procurement",
+          "value": 59882,
+          "unit": "GBPm",
+          "basis": "functional gross current"
+        },
+        {
+          "metric": "social protection capital procurement",
+          "value": 867,
+          "unit": "GBPm",
+          "basis": "functional gross capital"
+        }
+      ],
+      "perimeter": "Public sector expenditure on services; functional categories not departments or SIC",
+      "limitation": "Not NHS England/DWP procurement balance, contract spend or public sector GVA. Public sector vs own central-government rows overlap.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-pesa",
+          "identity": "DOT16-S-5eaed922c44e47b1ca4e",
+          "exact_locator": "Printed pp76–77 Tables 5.5,5.6 public sector procurement by function",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-08",
+      "field": "identity and legal/reporting perimeter",
+      "observation": "WGA is consolidated public-sector accounts prepared under UK-adopted IFRS; C&AG disclaimed true-and-fair opinion FY24/25 for third consecutive year. Insufficient audit evidence, material and pervasive risk from missing and unaudited data.",
+      "period": "FY ended 31 March 2025",
+      "measurement": [],
+      "perimeter": "WGA public sector accounting perimeter as presented",
+      "limitation": "Not a clean audited assurance receipt; no entity GVA or public finance equality. Retain qualifications separately; no inference that every constituent account was disclaimed.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-wga",
+          "identity": "DOT16-S-89722504c36b408a15dc",
+          "exact_locator": "Printed pp78–80 statements and pp197–198 C&AG report",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-CTX-S-wganao",
+          "identity": "DOT16-S-9f5a6db1d18b686b8cbe",
+          "exact_locator": "Overview audit opinion",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-09",
+      "field": "economic and financial performance",
+      "observation": "Reported public services revenue £1,082.4bn vs £1,019.9bn; expenditure £1,140.1bn vs £1,076.3bn; net public-service expenditure £57.7bn vs £56.4bn; financing costs £142.0bn vs £82.9bn; net expenditure £207.7bn vs £146.6bn.",
+      "period": "FY24/25 vs FY23/24",
+      "measurement": [
+        {
+          "metric": "public services revenue current-period",
+          "value": 1082.4,
+          "unit": "GBPbn",
+          "basis": "WGA presented positive magnitude"
+        },
+        {
+          "metric": "public services revenue comparative prior-period",
+          "value": 1019.9,
+          "unit": "GBPbn",
+          "basis": "WGA presented positive magnitude"
+        },
+        {
+          "metric": "public services expenditure current-period",
+          "value": 1140.1,
+          "unit": "GBPbn",
+          "basis": "WGA as reported"
+        },
+        {
+          "metric": "public services expenditure comparative prior-period",
+          "value": 1076.3,
+          "unit": "GBPbn",
+          "basis": "WGA as reported"
+        },
+        {
+          "metric": "net expenditure for year current-period",
+          "value": 207.7,
+          "unit": "GBPbn",
+          "basis": "WGA reported"
+        },
+        {
+          "metric": "net expenditure for year comparative prior-period",
+          "value": 146.6,
+          "unit": "GBPbn",
+          "basis": "WGA reported"
+        }
+      ],
+      "perimeter": "WGA consolidated, disclaimed true-and-fair opinion",
+      "limitation": "Not national accounts borrowing; financial statement basis, missing/unaudited entity caveats, no audited assurance. Do not use as source of enterprise sales or GVA.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-wga",
+          "identity": "DOT16-S-89722504c36b408a15dc",
+          "exact_locator": "Printed p78 Statement of Revenue and Expenditure",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-10",
+      "field": "economic and financial performance",
+      "observation": "WGA reported assets £2,785.4bn vs £2,651.3bn, liabilities magnitude £5,331.9bn vs £5,024.5bn, net liabilities £2,546.5bn vs £2,373.2bn. Net public-sector pension liability £1,395.8bn vs £1,311.9bn.",
+      "period": "31 Mar 2025 vs 31 Mar 2024",
+      "measurement": [
+        {
+          "metric": "assets current-period",
+          "value": 2785.4,
+          "unit": "GBPbn",
+          "basis": "reported WGA"
+        },
+        {
+          "metric": "assets comparative prior-period",
+          "value": 2651.3,
+          "unit": "GBPbn",
+          "basis": "reported WGA"
+        },
+        {
+          "metric": "liabilities magnitude current-period",
+          "value": 5331.9,
+          "unit": "GBPbn",
+          "basis": "reported WGA"
+        },
+        {
+          "metric": "liabilities magnitude comparative prior-period",
+          "value": 5024.5,
+          "unit": "GBPbn",
+          "basis": "reported WGA"
+        },
+        {
+          "metric": "net liabilities magnitude current-period",
+          "value": 2546.5,
+          "unit": "GBPbn",
+          "basis": "reported WGA"
+        },
+        {
+          "metric": "net liabilities magnitude comparative prior-period",
+          "value": 2373.2,
+          "unit": "GBPbn",
+          "basis": "reported WGA"
+        },
+        {
+          "metric": "net pension liability magnitude current-period",
+          "value": 1395.8,
+          "unit": "GBPbn",
+          "basis": "included in liabilities"
+        },
+        {
+          "metric": "net pension liability magnitude comparative prior-period",
+          "value": 1311.9,
+          "unit": "GBPbn",
+          "basis": "included in liabilities"
+        }
+      ],
+      "perimeter": "WGA disclaimed consolidated balance-sheet measures",
+      "limitation": "Different from ONS public sector net debt or net financial liabilities; not additive with balance sheet subsets. C&AG disclaimer.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-wga",
+          "identity": "DOT16-S-89722504c36b408a15dc",
+          "exact_locator": "Printed p80 Statement of Financial Position; Notes 21/25",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-11",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "Missing WGA consolidation components 211/676 FY22/23, 201/657 FY23/24 and 145/662 FY24/25. Unaudited components 227/676, 280/657 and 338/662 respectively; 107 English local authorities missing, 280 unaudited, 21 audited out of 408 FY24/25.",
+      "period": "FY22/23–FY24/25",
+      "measurement": [
+        {
+          "metric": "missing FY22/23",
+          "value": 211,
+          "unit": "components",
+          "basis": "676 expected"
+        },
+        {
+          "metric": "missing FY23/24",
+          "value": 201,
+          "unit": "components",
+          "basis": "657 expected"
+        },
+        {
+          "metric": "missing FY24/25",
+          "value": 145,
+          "unit": "components",
+          "basis": "662 expected"
+        },
+        {
+          "metric": "unaudited FY22/23",
+          "value": 227,
+          "unit": "components",
+          "basis": "676 expected"
+        },
+        {
+          "metric": "unaudited FY23/24",
+          "value": 280,
+          "unit": "components",
+          "basis": "657 expected"
+        },
+        {
+          "metric": "unaudited FY24/25",
+          "value": 338,
+          "unit": "components",
+          "basis": "662 expected"
+        },
+        {
+          "metric": "English LA audited FY24/25",
+          "value": 21,
+          "unit": "local authorities",
+          "basis": "408 expected"
+        }
+      ],
+      "perimeter": "WGA components (not number of individual entities within consolidated components)",
+      "limitation": "Changes reflect submitter status, not number of public bodies, quality of every department, or total corruption. Exact audit disclaimer preserved.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-wga",
+          "identity": "DOT16-S-89722504c36b408a15dc",
+          "exact_locator": "C&AG report printed pp197–198 missing and unaudited submissions",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-12",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "HMT estimates missing-data impact on FY24/25 WGA as net liabilities overstated £59.2bn, net expenditure understated £14.8bn. 338 unaudited submissions represent £668.8bn assets, £687.6bn liabilities, £207.7bn income and £284.4bn expenditure; estimates have diminished reliability as last valid submission ages.",
+      "period": "FY24/25",
+      "measurement": [
+        {
+          "metric": "missing data estimated net liability overstatement",
+          "value": 59.2,
+          "unit": "GBPbn",
+          "basis": "HMT modelling"
+        },
+        {
+          "metric": "missing data estimated net expenditure understatement",
+          "value": 14.8,
+          "unit": "GBPbn",
+          "basis": "HMT modelling"
+        },
+        {
+          "metric": "unaudited assets",
+          "value": 668.8,
+          "unit": "GBPbn",
+          "basis": "reported exposure"
+        },
+        {
+          "metric": "unaudited liabilities",
+          "value": 687.6,
+          "unit": "GBPbn",
+          "basis": "reported exposure"
+        }
+      ],
+      "perimeter": "WGA auditor-reported HMT estimates; not corrected accounts",
+      "limitation": "No arithmetic replacement of WGA accounts with uncertain estimates; no claim of fraud or corrected values.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-wga",
+          "identity": "DOT16-S-89722504c36b408a15dc",
+          "exact_locator": "C&AG report printed pp197–198 impact estimates",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-13",
+      "field": "functions and service flows",
+      "observation": "ONS Sep26 UK public-sector employment 6.21m, central government 4.08m, local government 1.97m, public corporations 159k, Civil Service 560k and NHS 2.07m. Official institutional components overlap with separately reported Civil Service/NHS populations.",
+      "period": "Sep 2026",
+      "measurement": [
+        {
+          "metric": "public sector",
+          "value": 6.21,
+          "unit": "million people",
+          "basis": "estimated"
+        },
+        {
+          "metric": "central government",
+          "value": 4.08,
+          "unit": "million people",
+          "basis": "estimated"
+        },
+        {
+          "metric": "local govt",
+          "value": 1.97,
+          "unit": "million people",
+          "basis": "estimated"
+        },
+        {
+          "metric": "public corporations",
+          "value": 159000,
+          "unit": "people",
+          "basis": "estimated"
+        },
+        {
+          "metric": "Civil Service",
+          "value": 560000,
+          "unit": "people",
+          "basis": "estimated"
+        },
+        {
+          "metric": "NHS",
+          "value": 2.07,
+          "unit": "million people",
+          "basis": "estimated"
+        }
+      ],
+      "perimeter": "ONS institutional headcount estimates, UK",
+      "limitation": "NHS UK workforce not NHS England legal entity; some academies returned in central gov. Do not add Civil Service or NHS to public-sector totals; no GVA or productivity proxy.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-employment",
+          "identity": "DOT16-S-10ee1fe97f982cddecf9",
+          "exact_locator": "Main points and section 4, revised seasonal parameters",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-14",
+      "field": "identity and legal/reporting perimeter",
+      "observation": "Central-government headcount +34k year-on-year and +9k quarter; academy conversion estimated transfer 18k annual and 5k quarterly. ONS revised history after seasonal adjustment review and updated non-departmental body list.",
+      "period": "Sep 2026 vs Sep 2025 / June 2026",
+      "measurement": [
+        {
+          "metric": "annual central govt change",
+          "value": 34000,
+          "unit": "people",
+          "basis": "estimated"
+        },
+        {
+          "metric": "annual academy transfer",
+          "value": 18000,
+          "unit": "people",
+          "basis": "estimated institutional reclassification"
+        },
+        {
+          "metric": "quarter central govt change",
+          "value": 9000,
+          "unit": "people",
+          "basis": "estimated"
+        },
+        {
+          "metric": "quarter academy transfer",
+          "value": 5000,
+          "unit": "people",
+          "basis": "estimated"
+        }
+      ],
+      "perimeter": "UK headcount and classification movements",
+      "limitation": "Not pure net hiring, not service growth or headcount of selected organisations. Revisions seasonal and data sources, no historical splice.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-employment",
+          "identity": "DOT16-S-10ee1fe97f982cddecf9",
+          "exact_locator": "Main points; section 4 data sources and quality",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-15",
+      "field": "functions and service flows",
+      "observation": "March 2026 Civil Service headcount 557,825, FTE 523,795; at earlier ONS QPSES vintage for March 557,635/523,635. Five largest departments including DWP and HMRC 67.8% of workforce. DWP 75.2% at EO or below, distinct from functional staffing allocation.",
+      "period": "31 March 2026",
+      "measurement": [
+        {
+          "metric": "annual census headcount",
+          "value": 557825,
+          "unit": "people",
+          "basis": "snapshot"
+        },
+        {
+          "metric": "annual census FTE",
+          "value": 523795,
+          "unit": "FTE",
+          "basis": "snapshot"
+        },
+        {
+          "metric": "five largest department share",
+          "value": 67.8,
+          "unit": "%",
+          "basis": "civil service workforce headcount"
+        },
+        {
+          "metric": "DWP EO and below share",
+          "value": 75.2,
+          "unit": "%",
+          "basis": "DWP grade structure"
+        }
+      ],
+      "perimeter": "Cabinet Office annual workforce census; earlier QPSES measurement",
+      "limitation": "Not additive to Sep26 ONS headcount, no inference of departmental productivity or workload capacity. Grade is not function.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-civil",
+          "identity": "DOT16-S-25950cc0a2fa337be406",
+          "exact_locator": "Sections 1–3: overview, headcount and grade; tables 11/20 referred",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-16",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "Rolling four-quarter UK total public service productivity +0.3%, output +2.0%, inputs +1.6% to June 2026; health +0.7%, output +2.2%, inputs +1.5%.",
+      "period": "Four quarters to June 2026 vs preceding four quarters",
+      "measurement": [
+        {
+          "metric": "TPSP growth",
+          "value": 0.3,
+          "unit": "%",
+          "basis": "rolling annual"
+        },
+        {
+          "metric": "TPSP output growth",
+          "value": 2.0,
+          "unit": "%",
+          "basis": "rolling annual"
+        },
+        {
+          "metric": "TPSP inputs growth",
+          "value": 1.6,
+          "unit": "%",
+          "basis": "rolling annual"
+        },
+        {
+          "metric": "health productivity growth",
+          "value": 0.7,
+          "unit": "%",
+          "basis": "rolling annual"
+        },
+        {
+          "metric": "health output growth",
+          "value": 2.2,
+          "unit": "%",
+          "basis": "rolling annual"
+        },
+        {
+          "metric": "health input growth",
+          "value": 1.5,
+          "unit": "%",
+          "basis": "rolling annual"
+        }
+      ],
+      "perimeter": "Official statistics in development; UK public-service/health system",
+      "limitation": "Not same period point estimates, not NHS England administrative productivity or audited cost savings; no post-2023 further quality adjustment and provisional.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-psp",
+          "identity": "DOT16-S-f1dc98097c3aa4472edd",
+          "exact_locator": "Sections 1–3, figures 1 and 2; methodology",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-17",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "Revised provisional total public productivity 2025 +0.5% vs +0.9% previously; 2019 comparison −2.9% vs −2.5% in Aug vintage. Health 2024 +1.5% and 2025 +1.1%, 2025 5.3% below 2019. March 2026 rolling TPSP +0.3 vs prior +0.5; health +0.6 vs prior +0.4.",
+      "period": "2024–25 and rolling four quarters to Mar26; Aug and Nov 2026 releases",
+      "measurement": [
+        {
+          "metric": "2025 TPSP Nov vintage",
+          "value": 0.5,
+          "unit": "%",
+          "basis": "annual"
+        },
+        {
+          "metric": "2025 TPSP Aug vintage",
+          "value": 0.9,
+          "unit": "%",
+          "basis": "superseded estimate historical only"
+        },
+        {
+          "metric": "2025 health productivity relative 2019",
+          "value": -5.3,
+          "unit": "%",
+          "basis": "Nov vintage"
+        },
+        {
+          "metric": "2025 TPSP relative 2019",
+          "value": -2.9,
+          "unit": "%",
+          "basis": "Nov vintage"
+        }
+      ],
+      "perimeter": "UK statistics in development, different dataset vintages",
+      "limitation": "Historical revisions not current conflicting balances; use Nov values if owner admits, prior as vintage only. No calculated organisation-specific outcome.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-psp",
+          "identity": "DOT16-S-f1dc98097c3aa4472edd",
+          "exact_locator": "Main points, section 5 revisions",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-CTX-S-pspprior",
+          "identity": "DOT16-S-16e4b53df9ebf5b4e9c5",
+          "exact_locator": "Main points prior Aug release",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-18",
+      "field": "technology and dependencies",
+      "observation": "NAO describes five shared service clusters: Synergy DWP lead, Unity HMRC lead, Matrix then DSIT lead, Defence MoD, Overseas FCDO. Common HR/finance/commercial processes and cloud ERP; roles are cluster lead/beneficiary service scope, not single supplier or operating entity.",
+      "period": "NAO study late 2025; report March 2026",
+      "measurement": [],
+      "perimeter": "Cross-government shared-services programme",
+      "limitation": "DWP/ HMRC cluster memberships retained as prior role anchors; independent cross-cluster structure and operating responsibilities scoped to date, not current MoG confirmed. No supplier assumption.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-shared",
+          "identity": "DOT16-S-a27932cfb13564e3fa5b",
+          "exact_locator": "Printed pp7–9 summary; pp15,23–24 Figures 1/4",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-19",
+      "field": "economic and financial performance",
+      "observation": "NAO £1.15bn total Treasury committed funding since 2021, £459m incurred since 2020, £1.0bn expected net lifetime benefits. SR25 £846m includes £735m initial ringfenced allocation and £111m top-ups, not incremental over £1.15bn. Funding and prospective discounted benefits not realised savings.",
+      "period": "Study snapshots through November 2025; SR25 2026/27–28/29",
+      "measurement": [
+        {
+          "metric": "funding committed",
+          "value": 1.15,
+          "unit": "GBPbn",
+          "basis": "Treasury since 2021"
+        },
+        {
+          "metric": "incurred costs",
+          "value": 459,
+          "unit": "GBPm",
+          "basis": "since 2020"
+        },
+        {
+          "metric": "expected net lifetime benefits",
+          "value": 1.0,
+          "unit": "GBPbn",
+          "basis": "modelled discounted benefits"
+        },
+        {
+          "metric": "SR25 funding",
+          "value": 846,
+          "unit": "GBPm",
+          "basis": "includes 735+111"
+        }
+      ],
+      "perimeter": "Central shared-services programme, varying source bases",
+      "limitation": "Do not subtract spending from committed fund as verified balance; no agreement that funding gaps closed, modelled net value not cash or supplier revenues.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-shared",
+          "identity": "DOT16-S-a27932cfb13564e3fa5b",
+          "exact_locator": "Printed p4 key facts, pp17–18 Figure 3, pp23–24 Figure 4 notes",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-20",
+      "field": "technology and dependencies",
+      "observation": "NAO reports cluster planning snapshot: 250k Synergy users; 100k Unity; 41k Matrix, 239k Defence and 30k Overseas. 98 in-scope Synergy ALBs, 92 Matrix (15 committed/timeline), Unity total in scope under review (nine committed but lacking firm timetable). DHSC removed from October 2025 Matrix business case. Overseas and Defence user bases differ.",
+      "period": "Nov 2025 planning snapshot",
+      "measurement": [
+        {
+          "metric": "Synergy users",
+          "value": 250000,
+          "unit": "users",
+          "basis": "planning"
+        },
+        {
+          "metric": "Unity users",
+          "value": 100000,
+          "unit": "users",
+          "basis": "planning"
+        },
+        {
+          "metric": "Matrix users",
+          "value": 41000,
+          "unit": "users",
+          "basis": "planning"
+        },
+        {
+          "metric": "Defence users",
+          "value": 239000,
+          "unit": "users",
+          "basis": "includes Armed Forces, excludes veterans"
+        },
+        {
+          "metric": "Overseas users",
+          "value": 30000,
+          "unit": "users",
+          "basis": "planning"
+        }
+      ],
+      "perimeter": "Cluster projected users and in-scope bodies",
+      "limitation": "Not active licenses, unique users or realised adoption; DHSC removed from business case not proof of its permanent cluster exit. Matrix lead historic; confirm subsequent MoG.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-shared",
+          "identity": "DOT16-S-a27932cfb13564e3fa5b",
+          "exact_locator": "Printed pp15–16,23–24 Fig 4, para 2.9",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-21",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "NAO describes October 2025 applicant tracking system reset following incompatibility and adoption concerns. Cabinet Office estimated reset costs £26–38m including exit and continuity; earlier staff costs around £9m. Finance, HR and commercial readiness vary; no assured strategy delivered to time or value.",
+      "period": "Oct/Nov 2025; reported March 2026 and Dec overview",
+      "measurement": [
+        {
+          "metric": "reset costs lower",
+          "value": 26,
+          "unit": "GBPm",
+          "basis": "estimated range"
+        },
+        {
+          "metric": "reset costs upper",
+          "value": 38,
+          "unit": "GBPm",
+          "basis": "estimated range"
+        },
+        {
+          "metric": "prior civil service staff cost approx",
+          "value": 9,
+          "unit": "GBPm",
+          "basis": "separate cost category; not necessarily additional"
+        }
+      ],
+      "perimeter": "Cabinet Office and cross-government transformation",
+      "limitation": "Estimate not realised costs or loss; no unsupported supplier allocation; no deduction from reported savings.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-shared",
+          "identity": "DOT16-S-a27932cfb13564e3fa5b",
+          "exact_locator": "Printed pp10–12 summary, 34–36 para 3.16 ATS reset",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-CTX-S-cabinet",
+          "identity": "DOT16-S-291f0e236497e1012ba5",
+          "exact_locator": "Printed p24 Cabinet Office cross-government productivity",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-22",
+      "field": "supplier/customer/contract role and state",
+      "observation": "From procurement procedures started on/after 1 April 2026 under the Act, specified payments above £30,000 including VAT in scope for quarterly publication; records contain net-VAT payment amount, date, authority and supplier IDs, procurement OCID and contract ID where available. Exceptions include below-threshold/exempt and some institutions; earlier procurements not captured.",
+      "period": "Guidance July 2026; applicable from April 2026",
+      "measurement": [
+        {
+          "metric": "payment inclusion threshold",
+          "value": 30000,
+          "unit": "GBP incl VAT",
+          "basis": "strictly greater than"
+        },
+        {
+          "metric": "reporting deadline",
+          "value": 30,
+          "unit": "calendar days",
+          "basis": "from last day of quarter"
+        }
+      ],
+      "perimeter": "Government contract-payment publication regime",
+      "limitation": "Net-VAT displayed amounts differ from test threshold; missing disclosure not proof non-payment, non-contract or no relationship. Framework establishment not a payment; qualifying call-offs separately.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-payment",
+          "identity": "DOT16-S-f783fadba6e566fef51c",
+          "exact_locator": "Paras 3–8, 15–17, 29 official guidance",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-23",
+      "field": "supplier/customer/contract role and state",
+      "observation": "Quarterly payment-report mechanism separately identifies actual payment and published contract details using linked identifiers, optional internal payment identifier to avoid duplicates; compliance notices and >£25k transparency remain separate regimes.",
+      "period": "Guidance 2026",
+      "measurement": [],
+      "perimeter": "UK central digital procurement platform, qualifying payments",
+      "limitation": "Transaction, award, maximum contract and historic spend file distinct; no double count, no implication of renewal or future buyer intent. Never assume payment data total market.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-payment",
+          "identity": "DOT16-S-f783fadba6e566fef51c",
+          "exact_locator": "Paras 11–14,25–34",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-24",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "2025 evaluation audit found 34% of GMPP projects had good-quality evaluation plans; affected remaining projects represented £456bn whole-life cost. May 2026 plan mentions 213 and £996.3bn narrative historical portfolio basis; R4 March 189 and April 81 different snapshots.",
+      "period": "April 2025 evaluation review; May 2026 report; 1 Apr 2026 reset context",
+      "measurement": [
+        {
+          "metric": "good-quality evaluation plan share",
+          "value": 34,
+          "unit": "%",
+          "basis": "April 2025 review"
+        },
+        {
+          "metric": "remaining project total cost",
+          "value": 456,
+          "unit": "GBPbn",
+          "basis": "whole-life cost, review basis"
+        }
+      ],
+      "perimeter": "ETF cross-government major project evaluation",
+      "limitation": "Do not interpret £456bn as unspent budget or savings, or join portfolio denominators. No individual delivery quality inference. Prior 81 portfolio anchor reused, not recounted.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-eval",
+          "identity": "DOT16-S-f74ac5f6491ac1a54adc",
+          "exact_locator": "Introduction; April 2025 review/action plan",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-25",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "ETF reports Treasury approval/business-case evaluation requirement and quarterly SRO GRIP returns; registry created for planned/ongoing/completed evaluations. NISTA assurance capability incomplete; target follow-up formal report March 2028. Attendance and training are activity, not outcomes.",
+      "period": "May 2026 progress; next report target March 2028",
+      "measurement": [],
+      "perimeter": "Cross-government evaluation governance",
+      "limitation": "No inferred current compliance; threshold/definition changes and portfolio reset preclude trend from historic cohort. No hypothetical contract.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-eval",
+          "identity": "DOT16-S-f74ac5f6491ac1a54adc",
+          "exact_locator": "Table 1 action plan; outstanding commitments",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-CTX-S-nista",
+          "identity": "DOT16-S-dd1b3d6e31add21575aa",
+          "exact_locator": "Publication and snapshot date",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D16-CTX-26",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "NAO separately lists DWP and HMRC amongst 2025–26 regularity qualifications. WGA consolidated disclaimer is different. Qualification type confirms audit issue scope only; annual auditor certificates give precise basis.",
+      "period": "FY25/26; NAO update 24 Aug 2026",
+      "measurement": [],
+      "perimeter": "Departmental audit overview",
+      "limitation": "Not true-and-fair disclaimer for the two departmental statements; use exact department certificate for type and scope, not duplicated claim count of audit findings.",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-naoaudit",
+          "identity": "DOT16-S-298dceb44361e5e6b7d5",
+          "exact_locator": "Modified 2025–26 opinions list, 24 August 2026",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "context_or_retained_revalidation"
+    }
+  ],
+  "acceptance": "Review candidate handoff only; no P6.1 artefact/code change, no new official weights, source approval or render. Explicit governance hold unchanged."
+}

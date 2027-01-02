@@ -1,0 +1,409 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R110-UKB-bank-tax-gap",
+  "group_links": [
+    {
+      "group_id": "R110-UKB-FY2021-BANK-TAX",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R110-UKB-FY2022-BANK-TAX",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R110-UKB-FY2023-BANK-TAX",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R110-UKB-FY2024-BANK-TAX",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R110-UKB-FY2025-BANK-TAX",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R110-UKB-FY2026-BANK-TAX",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R110-UKB-C-SCOPE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R110-UKB-FY2021-BANK-TAX",
+        "R110-UKB-FY2022-BANK-TAX",
+        "R110-UKB-FY2023-BANK-TAX",
+        "R110-UKB-FY2024-BANK-TAX",
+        "R110-UKB-FY2025-BANK-TAX",
+        "R110-UKB-FY2026-BANK-TAX"
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-03",
+        "UKB-05",
+        "UKB-15"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-ODS",
+          "location": "Table_1A, A1:G15; Table 1A, cells A3, A5:G5, A9:G10; printed amounts in £ millions"
+        },
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-GUIDANCE",
+          "location": "Guidance on specific tables, Table 1A; receipts gross of company tax credits and tax type partition"
+        }
+      ],
+      "text": "Table 1A is a UK aggregate by tax type. Bank Levy and Bank Surcharge are separately reported cash receipt components of the corporate-tax table; not a census of payer entities or firm-level liability."
+    },
+    {
+      "id": "R110-UKB-C-BASIS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R110-UKB-FY2021-BANK-TAX",
+        "R110-UKB-FY2022-BANK-TAX",
+        "R110-UKB-FY2023-BANK-TAX",
+        "R110-UKB-FY2024-BANK-TAX",
+        "R110-UKB-FY2025-BANK-TAX",
+        "R110-UKB-FY2026-BANK-TAX"
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-GUIDANCE",
+          "location": "Guidance on specific tables, Table 1A; receipts gross of company tax credits and tax type partition"
+        }
+      ],
+      "text": "The publisher explains the gross-of-company-tax-credit receipts basis and excludes Bank Levy and Bank Surcharge from onshore Corporation Tax. Thus neither adding a supposed banking onshore amount nor allocating a total to institutions is justified by this table."
+    },
+    {
+      "id": "R110-UKB-C-PRECISION",
+      "kind": "context",
+      "group_ids": [
+        "R110-UKB-FY2021-BANK-TAX",
+        "R110-UKB-FY2022-BANK-TAX",
+        "R110-UKB-FY2023-BANK-TAX",
+        "R110-UKB-FY2024-BANK-TAX",
+        "R110-UKB-FY2025-BANK-TAX",
+        "R110-UKB-FY2026-BANK-TAX"
+      ],
+      "requirement_ids": [
+        "UKB-06",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-ODS",
+          "location": "Table_1A, A1:G15; Table 1A, cells A3, A5:G5, A9:G10; printed amounts in £ millions"
+        }
+      ],
+      "text": "The workbook displays whole £ millions even though ODS cells carry unrounded numeric values; the 12 values use the shown integers, not hidden precision or the separate rounded £bn banking receipts publication. Revision is frozen to verified matching ODS bytes."
+    },
+    {
+      "id": "R110-UKB-C-CHANGE",
+      "kind": "analysis",
+      "group_ids": [
+        "R110-UKB-FY2021-BANK-TAX",
+        "R110-UKB-FY2022-BANK-TAX",
+        "R110-UKB-FY2023-BANK-TAX",
+        "R110-UKB-FY2024-BANK-TAX",
+        "R110-UKB-FY2025-BANK-TAX",
+        "R110-UKB-FY2026-BANK-TAX"
+      ],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-06",
+        "UKB-16",
+        "UKB-18",
+        "UKB-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-ODS",
+          "location": "Table_1A, A1:G15; Table 1A, cells A3, A5:G5, A9:G10; printed amounts in £ millions"
+        }
+      ],
+      "text": "The series distinguishes the two fiscal flows: displayed receipts move differently across years (surcharge higher than levy in 2021-22 and 2022-23; levy higher in 2024-25 and 2025-26). Timing of payment, scope/rate changes and taxable base may all affect receipts; these totals alone do not attribute causes or incidence."
+    },
+    {
+      "id": "R110-UKB-C-TAXONOMY",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R110-UKB-FY2021-BANK-TAX",
+        "R110-UKB-FY2022-BANK-TAX",
+        "R110-UKB-FY2023-BANK-TAX",
+        "R110-UKB-FY2024-BANK-TAX",
+        "R110-UKB-FY2025-BANK-TAX",
+        "R110-UKB-FY2026-BANK-TAX"
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-03",
+        "UKB-05",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-ODS",
+          "location": "Table_1A, A1:G15; Table 1A, cells A3, A5:G5, A9:G10; printed amounts in £ millions"
+        },
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-GUIDANCE",
+          "location": "Guidance on specific tables, Table 1A; receipts gross of company tax credits and tax type partition"
+        }
+      ],
+      "text": "Fiscal flows to government offer a bounded banking-regulation/economic mechanism on the existing industry route; the tax population is not the ONS SIC K population. No value added, revenue, profit, worker count or industry total is implied; no allocation to Lloyds, NatWest or a wider finance/insurance population."
+    },
+    {
+      "id": "R110-UKB-C-VISUAL",
+      "kind": "presentation",
+      "group_ids": [
+        "R110-UKB-FY2021-BANK-TAX",
+        "R110-UKB-FY2022-BANK-TAX",
+        "R110-UKB-FY2023-BANK-TAX",
+        "R110-UKB-FY2024-BANK-TAX",
+        "R110-UKB-FY2025-BANK-TAX",
+        "R110-UKB-FY2026-BANK-TAX"
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-16",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-ODS",
+          "location": "Table_1A, A1:G15; Table 1A, cells A3, A5:G5, A9:G10; printed amounts in £ millions"
+        }
+      ],
+      "text": "Proposed Landscape/evidence view: a grouped bar series with two independently labelled receipt categories, all six HMRC financial-year dates, GBP million y-axis and hover/drilldown to the exact cell, published precision and revision. Subtitle UK cash receipts by tax type (not bank earnings or GVA). No stacked group finance graphic or unsupported trend attribution."
+    },
+    {
+      "id": "R110-UKB-C-RIGHTS",
+      "kind": "context",
+      "group_ids": [
+        "R110-UKB-FY2021-BANK-TAX",
+        "R110-UKB-FY2022-BANK-TAX",
+        "R110-UKB-FY2023-BANK-TAX",
+        "R110-UKB-FY2024-BANK-TAX",
+        "R110-UKB-FY2025-BANK-TAX",
+        "R110-UKB-FY2026-BANK-TAX"
+      ],
+      "requirement_ids": [
+        "UKB-22",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-LANDING",
+          "location": "Published 24 September 2026; Documents, data tables ODS; footer Open Government Licence v3.0"
+        }
+      ],
+      "text": "The GOV.UK publication links the exact ODS and provides Open Government Licence v3.0 except where otherwise stated; no applicable third-party exception identified in this table. Research captures candidate facts/links only. Verify the owner-approved standing policy exact current Source scope, operation, purpose, audience and original/lifecycle before review; statutory publication is not itself admission."
+    },
+    {
+      "id": "R110-UKB-C-INTERIM",
+      "kind": "exception",
+      "group_ids": [
+        "R110-UKB-FY2021-BANK-TAX",
+        "R110-UKB-FY2022-BANK-TAX",
+        "R110-UKB-FY2023-BANK-TAX",
+        "R110-UKB-FY2024-BANK-TAX",
+        "R110-UKB-FY2025-BANK-TAX",
+        "R110-UKB-FY2026-BANK-TAX"
+      ],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-ODS",
+          "location": "Table_1A, A1:G15; Table 1A, cells A3, A5:G5, A9:G10; printed amounts in £ millions"
+        }
+      ],
+      "text": "Latest applicable comparable interim/latest monthly fiscal receipts for these distinct tax types and a consistently reconciled historical receipt series beyond this six-year original remain to be independently checked; do not combine liability periods, aggregate receipts or interim year-to-date with full-year figures."
+    },
+    {
+      "id": "R110-UKB-C-ECONOMIC-BOUNDARY",
+      "kind": "exception",
+      "group_ids": [
+        "R110-UKB-FY2021-BANK-TAX",
+        "R110-UKB-FY2022-BANK-TAX",
+        "R110-UKB-FY2023-BANK-TAX",
+        "R110-UKB-FY2024-BANK-TAX",
+        "R110-UKB-FY2025-BANK-TAX",
+        "R110-UKB-FY2026-BANK-TAX"
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-03",
+        "UKB-05",
+        "UKB-07",
+        "UKB-10"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-ODS",
+          "location": "Table_1A, A1:G15; Table 1A, cells A3, A5:G5, A9:G10; printed amounts in £ millions"
+        }
+      ],
+      "text": "UK output, intermediate consumption, compensation, official SIC partition and scope/role census still missing as independently accepted atoms; tax cash receipts do not close those obligations. Query-bearing ONS workbook remains held."
+    },
+    {
+      "id": "R110-UKB-C-PAYER-DETAIL",
+      "kind": "exception",
+      "group_ids": [
+        "R110-UKB-FY2021-BANK-TAX",
+        "R110-UKB-FY2022-BANK-TAX",
+        "R110-UKB-FY2023-BANK-TAX",
+        "R110-UKB-FY2024-BANK-TAX",
+        "R110-UKB-FY2025-BANK-TAX",
+        "R110-UKB-FY2026-BANK-TAX"
+      ],
+      "requirement_ids": [
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-19",
+        "UKB-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-ODS",
+          "location": "Table_1A, A1:G15; Table 1A, cells A3, A5:G5, A9:G10; printed amounts in £ millions"
+        }
+      ],
+      "text": "Specific taxpayer-entity attribution, bank-specific tax payments, actual operating/customer/supplier/contract flows and technology dependencies remain missing on this source; no entity allocation or inferred supplier contract."
+    },
+    {
+      "id": "R110-UKB-C-REVIEW",
+      "kind": "exception",
+      "group_ids": [
+        "R110-UKB-FY2021-BANK-TAX",
+        "R110-UKB-FY2022-BANK-TAX",
+        "R110-UKB-FY2023-BANK-TAX",
+        "R110-UKB-FY2024-BANK-TAX",
+        "R110-UKB-FY2025-BANK-TAX",
+        "R110-UKB-FY2026-BANK-TAX"
+      ],
+      "requirement_ids": [
+        "UKB-15",
+        "UKB-16",
+        "UKB-18",
+        "UKB-21",
+        "UKB-22",
+        "UKB-23",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-LANDING",
+          "location": "Published 24 September 2026; Documents, data tables ODS; footer Open Government Licence v3.0"
+        }
+      ],
+      "text": "Independent current Source/identity/novelty review, accepted force analysis, served readback and certification assessment are not exposed. Standing policy commissioning is separate under issue #841. Source withdrawal/currentness, primary evidence and exact whole-fact group qualification still require reviewer action."
+    },
+    {
+      "id": "R110-UKB-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [
+        "R110-UKB-FY2021-BANK-TAX",
+        "R110-UKB-FY2022-BANK-TAX",
+        "R110-UKB-FY2023-BANK-TAX",
+        "R110-UKB-FY2024-BANK-TAX",
+        "R110-UKB-FY2025-BANK-TAX",
+        "R110-UKB-FY2026-BANK-TAX"
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-22",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-ODS",
+          "location": "Table_1A, A1:G15; Table 1A, cells A3, A5:G5, A9:G10; printed amounts in £ millions"
+        },
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-GUIDANCE",
+          "location": "Guidance on specific tables, Table 1A; receipts gross of company tax credits and tax type partition"
+        },
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-LANDING",
+          "location": "Published 24 September 2026; Documents, data tables ODS; footer Open Government Licence v3.0"
+        }
+      ],
+      "text": "Independent reviewer: replay ODS sheet and printed row/period/unit selectors, verify each whole group and both exact values, check any same-period canonical facts for equivalence or correction, approve lawful scoped operations and bind correct industry subject; then reconcile separately to HMRC banking-sector receipt series and official SIC mapping. No auto admission."
+    }
+  ]
+}

@@ -1,0 +1,2255 @@
+{
+  "run_index": 110,
+  "wave": 7,
+  "scheduled_slot_local": "2027-01-01T18:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "652b5470c7cd117a928e24c27e1ea4dc527e1292",
+  "exact_expected_parent": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research candidate only; independent source, binding, model, served and certification gates open.",
+  "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+  "prior_exact": {
+    "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+    "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+    "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+    "json_pointer": "$"
+  },
+  "requirements_crosswalk": {
+    "UKB": [
+      {
+        "requirement_id": "UKB-01",
+        "name": "Geographic/economic perimeter and exclusions",
+        "section": "I01",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[0]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-SCOPE",
+              "R104-UKB-C-SERVICE-CENSUS",
+              "R104-UKB-C-OVERSEAS-BOUNDARY",
+              "R104-UKB-C-CROSS-SECTOR-HEDGING"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-HISTORY",
+              "R104-UKB-C-HELD-CENSUS-CONTRACT",
+              "R104-UKB-C-HELD-SOURCE-REVIEW"
+            ],
+            "analysis_hypothesis_refs": [
+              "R104-UKB-C-COMPARABILITY"
+            ],
+            "other_context_refs": [
+              "R104-UKB-C-MOSAIC",
+              "R104-UKB-C-NATIVE",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Verify geography and domestic/overseas CCP perimeter vs official establishment scope. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [
+            "R110-UKB-C-SCOPE"
+          ],
+          "held_exception_refs": [
+            "R110-UKB-C-ECONOMIC-BOUNDARY"
+          ],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": [
+            "R110-UKB-C-TAXONOMY"
+          ]
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Verify geography and domestic/overseas CCP perimeter vs official establishment scope. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-02",
+        "name": "Official classifications and overlap",
+        "section": "I01",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[1]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-SERVICE-CENSUS",
+              "R104-UKB-C-OVERSEAS-BOUNDARY"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-CENSUS-CONTRACT",
+              "R104-UKB-C-HELD-SOURCE-REVIEW"
+            ],
+            "analysis_hypothesis_refs": [],
+            "other_context_refs": [
+              "R104-UKB-C-MOSAIC",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Independent official SIC K and auxiliary mapping, non-additive roles, no GVA from margin or notional. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [],
+          "held_exception_refs": [
+            "R110-UKB-C-ECONOMIC-BOUNDARY"
+          ],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": [
+            "R110-UKB-C-TAXONOMY"
+          ]
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Independent official SIC K and auxiliary mapping, non-additive roles, no GVA from margin or notional. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-03",
+        "name": "Economic size and contribution",
+        "section": "I02",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[2]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-WATERFALL",
+              "R104-UKB-C-SECOND-SKIN"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-HISTORY"
+            ],
+            "analysis_hypothesis_refs": [
+              "R104-UKB-C-STRESS-2022",
+              "R104-UKB-C-STRESS-2023",
+              "R104-UKB-C-STRESS-2024",
+              "R104-UKB-C-STRESS-2025",
+              "R104-UKB-C-MARGIN-2025",
+              "R104-UKB-C-COMPARABILITY",
+              "R104-UKB-C-LOC-CBA"
+            ],
+            "other_context_refs": [
+              "R104-UKB-C-MOSAIC",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Obtain actual audited UK revenue/output, cost/intermediate consumption and GVA-compatible measures. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [
+            "R110-UKB-FY2021-BANK-TAX",
+            "R110-UKB-FY2022-BANK-TAX",
+            "R110-UKB-FY2023-BANK-TAX",
+            "R110-UKB-FY2024-BANK-TAX",
+            "R110-UKB-FY2025-BANK-TAX",
+            "R110-UKB-FY2026-BANK-TAX"
+          ],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [
+            "R110-UKB-C-SCOPE",
+            "R110-UKB-C-BASIS"
+          ],
+          "held_exception_refs": [
+            "R110-UKB-C-ECONOMIC-BOUNDARY"
+          ],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": [
+            "R110-UKB-C-TAXONOMY",
+            "R110-UKB-C-VISUAL",
+            "R110-UKB-C-NEXT"
+          ]
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Obtain actual audited UK revenue/output, cost/intermediate consumption and GVA-compatible measures. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-04",
+        "name": "Demand and activity time series",
+        "section": "I02",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[3]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-TIMELINE"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-HISTORY"
+            ],
+            "analysis_hypothesis_refs": [
+              "R104-UKB-C-STRESS-2022",
+              "R104-UKB-C-STRESS-2023",
+              "R104-UKB-C-LIQUIDITY-2023",
+              "R104-UKB-C-STRESS-2024",
+              "R104-UKB-C-STRESS-2025",
+              "R104-UKB-C-MARGIN-2025",
+              "R104-UKB-C-COMPARABILITY"
+            ],
+            "other_context_refs": [
+              "R104-UKB-C-NATIVE",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Comparable real activity and quarter/year-end datasets, not stress windows. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [],
+          "held_exception_refs": [
+            "R110-UKB-C-INTERIM"
+          ],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": []
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Comparable real activity and quarter/year-end datasets, not stress windows. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-05",
+        "name": "Economic mechanisms by major role",
+        "section": "I02",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[4]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-WATERFALL",
+              "R104-UKB-C-PAYMENT-DEPENDENCIES",
+              "R104-UKB-C-SECOND-SKIN",
+              "R104-UKB-C-CROSS-SECTOR-HEDGING",
+              "R104-UKB-C-LOC-PROPOSAL",
+              "R104-UKB-C-TOKENISED-COLLATERAL"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-HISTORY"
+            ],
+            "analysis_hypothesis_refs": [
+              "R104-UKB-C-STRESS-2022",
+              "R104-UKB-C-LIQUIDITY-2022",
+              "R104-UKB-C-STRESS-2023",
+              "R104-UKB-C-LIQUIDITY-2023",
+              "R104-UKB-C-STRESS-2024",
+              "R104-UKB-C-STRESS-2025",
+              "R104-UKB-C-MARGIN-2025",
+              "R104-UKB-C-COMPARABILITY",
+              "R104-UKB-C-LOC-CBA",
+              "R104-UKB-C-HYPOTHESIS"
+            ],
+            "other_context_refs": [
+              "R104-UKB-C-MOSAIC",
+              "R104-UKB-C-NATIVE",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Validate actual fees, operational expenses, financial resources and margin mechanisms without balance-sheet/flow conflation. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [
+            "R110-UKB-FY2021-BANK-TAX",
+            "R110-UKB-FY2022-BANK-TAX",
+            "R110-UKB-FY2023-BANK-TAX",
+            "R110-UKB-FY2024-BANK-TAX",
+            "R110-UKB-FY2025-BANK-TAX",
+            "R110-UKB-FY2026-BANK-TAX"
+          ],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [
+            "R110-UKB-C-SCOPE",
+            "R110-UKB-C-BASIS"
+          ],
+          "held_exception_refs": [
+            "R110-UKB-C-ECONOMIC-BOUNDARY"
+          ],
+          "analysis_hypothesis_refs": [
+            "R110-UKB-C-CHANGE"
+          ],
+          "other_context_refs": [
+            "R110-UKB-C-TAXONOMY",
+            "R110-UKB-C-VISUAL",
+            "R110-UKB-C-NEXT"
+          ]
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Validate actual fees, operational expenses, financial resources and margin mechanisms without balance-sheet/flow conflation. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-06",
+        "name": "Historical comparable periods",
+        "section": "I02",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[5]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-TIMELINE"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-HISTORY"
+            ],
+            "analysis_hypothesis_refs": [
+              "R104-UKB-C-STRESS-2022",
+              "R104-UKB-C-LIQUIDITY-2022",
+              "R104-UKB-C-STRESS-2023",
+              "R104-UKB-C-LIQUIDITY-2023",
+              "R104-UKB-C-STRESS-2024",
+              "R104-UKB-C-STRESS-2025",
+              "R104-UKB-C-MARGIN-2025",
+              "R104-UKB-C-COMPARABILITY"
+            ],
+            "other_context_refs": [
+              "R104-UKB-C-NATIVE",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Three annual and latest applicable interim actual reported series; preserve 2022 service, 2024/25 methodology and date breaks. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [
+            "R110-UKB-FY2021-BANK-TAX",
+            "R110-UKB-FY2022-BANK-TAX",
+            "R110-UKB-FY2023-BANK-TAX",
+            "R110-UKB-FY2024-BANK-TAX",
+            "R110-UKB-FY2025-BANK-TAX",
+            "R110-UKB-FY2026-BANK-TAX"
+          ],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [
+            "R110-UKB-C-BASIS"
+          ],
+          "held_exception_refs": [
+            "R110-UKB-C-INTERIM"
+          ],
+          "analysis_hypothesis_refs": [
+            "R110-UKB-C-CHANGE"
+          ],
+          "other_context_refs": [
+            "R110-UKB-C-PRECISION",
+            "R110-UKB-C-VISUAL",
+            "R110-UKB-C-NEXT"
+          ]
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Three annual and latest applicable interim actual reported series; preserve 2022 service, 2024/25 methodology and date breaks. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-07",
+        "name": "Material participant population and tier approvals",
+        "section": "I03",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[6]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-SCOPE",
+              "R104-UKB-C-SERVICE-CENSUS",
+              "R104-UKB-C-OVERSEAS-BOUNDARY",
+              "R104-UKB-C-PAYMENT-DEPENDENCIES",
+              "R104-UKB-C-CROSS-SECTOR-HEDGING"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-CENSUS-CONTRACT"
+            ],
+            "analysis_hypothesis_refs": [],
+            "other_context_refs": [
+              "R104-UKB-C-MOSAIC",
+              "R104-UKB-C-NATIVE",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Complete approved domestic/overseas participant and enabling role census; legal canonical binding. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [],
+          "held_exception_refs": [
+            "R110-UKB-C-ECONOMIC-BOUNDARY",
+            "R110-UKB-C-PAYER-DETAIL"
+          ],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": [
+            "R110-UKB-C-TAXONOMY"
+          ]
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Complete approved domestic/overseas participant and enabling role census; legal canonical binding. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-08",
+        "name": "Core role profiles",
+        "section": "I03",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[7]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-SCOPE",
+              "R104-UKB-C-SERVICE-CENSUS",
+              "R104-UKB-C-WATERFALL",
+              "R104-UKB-C-PAYMENT-DEPENDENCIES"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-CENSUS-CONTRACT"
+            ],
+            "analysis_hypothesis_refs": [],
+            "other_context_refs": [
+              "R104-UKB-C-MOSAIC",
+              "R104-UKB-C-NATIVE",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Core legal entity/service role profiles; actual outcomes and operating model. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [],
+          "held_exception_refs": [
+            "R110-UKB-C-PAYER-DETAIL"
+          ],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": [
+            "R110-UKB-C-TAXONOMY"
+          ]
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Core legal entity/service role profiles; actual outcomes and operating model. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-09",
+        "name": "Enabling and oversight role profiles",
+        "section": "I03",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[8]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-SCOPE",
+              "R104-UKB-C-OVERSEAS-BOUNDARY",
+              "R104-UKB-C-WATERFALL",
+              "R104-UKB-C-PAYMENT-DEPENDENCIES",
+              "R104-UKB-C-NEAR-FINAL-STATUS",
+              "R104-UKB-C-MARGIN-TRANSPARENCY",
+              "R104-UKB-C-SECOND-SKIN",
+              "R104-UKB-C-CROSS-SECTOR-HEDGING",
+              "R104-UKB-C-LOC-PROPOSAL",
+              "R104-UKB-C-TOKENISED-COLLATERAL"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-CENSUS-CONTRACT",
+              "R104-UKB-C-HELD-REGULATION"
+            ],
+            "analysis_hypothesis_refs": [],
+            "other_context_refs": [
+              "R104-UKB-C-MOSAIC",
+              "R104-UKB-C-NATIVE",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Regulator, member, CSD, custodian, payment, guarantee and other enabler identity; exact role/customer contract. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [],
+          "held_exception_refs": [
+            "R110-UKB-C-PAYER-DETAIL"
+          ],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": [
+            "R110-UKB-C-TAXONOMY"
+          ]
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Regulator, member, CSD, custodian, payment, guarantee and other enabler identity; exact role/customer contract. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-10",
+        "name": "Competition and structure",
+        "section": "I03",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[9]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-SCOPE",
+              "R104-UKB-C-SERVICE-CENSUS",
+              "R104-UKB-C-OVERSEAS-BOUNDARY",
+              "R104-UKB-C-CROSS-SECTOR-HEDGING"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-HISTORY",
+              "R104-UKB-C-HELD-CENSUS-CONTRACT"
+            ],
+            "analysis_hypothesis_refs": [],
+            "other_context_refs": [
+              "R104-UKB-C-MOSAIC",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Independent market structure, competitive alternatives and compatible share denominator; not modelled flow percentage. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [],
+          "held_exception_refs": [
+            "R110-UKB-C-ECONOMIC-BOUNDARY"
+          ],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": []
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Independent market structure, competitive alternatives and compatible share denominator; not modelled flow percentage. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-11",
+        "name": "Role value chains",
+        "section": "I04",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[10]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-SCOPE",
+              "R104-UKB-C-SERVICE-CENSUS",
+              "R104-UKB-C-WATERFALL",
+              "R104-UKB-C-PAYMENT-DEPENDENCIES",
+              "R104-UKB-C-MARGIN-TRANSPARENCY",
+              "R104-UKB-C-SECOND-SKIN",
+              "R104-UKB-C-CROSS-SECTOR-HEDGING",
+              "R104-UKB-C-LOC-PROPOSAL",
+              "R104-UKB-C-TOKENISED-COLLATERAL"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-CENSUS-CONTRACT"
+            ],
+            "analysis_hypothesis_refs": [
+              "R104-UKB-C-STRESS-2022",
+              "R104-UKB-C-LIQUIDITY-2022",
+              "R104-UKB-C-STRESS-2023",
+              "R104-UKB-C-LIQUIDITY-2023",
+              "R104-UKB-C-STRESS-2024",
+              "R104-UKB-C-STRESS-2025",
+              "R104-UKB-C-MARGIN-2025"
+            ],
+            "other_context_refs": [
+              "R104-UKB-C-MOSAIC",
+              "R104-UKB-C-NATIVE",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Verify end-to-end actual cleared transaction and collateral/default lifecycle; roles, timing, service contracts. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [],
+          "held_exception_refs": [
+            "R110-UKB-C-PAYER-DETAIL"
+          ],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": []
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Verify end-to-end actual cleared transaction and collateral/default lifecycle; roles, timing, service contracts. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-12",
+        "name": "Dependencies and control points",
+        "section": "I04",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[11]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-SCOPE",
+              "R104-UKB-C-OVERSEAS-BOUNDARY",
+              "R104-UKB-C-WATERFALL",
+              "R104-UKB-C-PAYMENT-DEPENDENCIES",
+              "R104-UKB-C-NEAR-FINAL-STATUS",
+              "R104-UKB-C-MARGIN-TRANSPARENCY",
+              "R104-UKB-C-SECOND-SKIN",
+              "R104-UKB-C-CROSS-SECTOR-HEDGING",
+              "R104-UKB-C-LOC-PROPOSAL",
+              "R104-UKB-C-TOKENISED-COLLATERAL"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-HISTORY",
+              "R104-UKB-C-HELD-CENSUS-CONTRACT",
+              "R104-UKB-C-HELD-REGULATION"
+            ],
+            "analysis_hypothesis_refs": [
+              "R104-UKB-C-STRESS-2022",
+              "R104-UKB-C-LIQUIDITY-2022",
+              "R104-UKB-C-STRESS-2023",
+              "R104-UKB-C-LIQUIDITY-2023",
+              "R104-UKB-C-STRESS-2024",
+              "R104-UKB-C-STRESS-2025",
+              "R104-UKB-C-MARGIN-2025",
+              "R104-UKB-C-INTERNAL-MODEL",
+              "R104-UKB-C-HYPOTHESIS"
+            ],
+            "other_context_refs": [
+              "R104-UKB-C-NATIVE",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Verify actual concentration, member payment/settlement, porting and liquidity controls; comparative operational measures. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [],
+          "held_exception_refs": [
+            "R110-UKB-C-PAYER-DETAIL"
+          ],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": []
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Verify actual concentration, member payment/settlement, porting and liquidity controls; comparative operational measures. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-13",
+        "name": "Customers and demand alternatives",
+        "section": "I05",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[12]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-SCOPE",
+              "R104-UKB-C-SERVICE-CENSUS",
+              "R104-UKB-C-WATERFALL",
+              "R104-UKB-C-PAYMENT-DEPENDENCIES",
+              "R104-UKB-C-MARGIN-TRANSPARENCY",
+              "R104-UKB-C-CROSS-SECTOR-HEDGING",
+              "R104-UKB-C-LOC-PROPOSAL",
+              "R104-UKB-C-TOKENISED-COLLATERAL"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-CENSUS-CONTRACT"
+            ],
+            "analysis_hypothesis_refs": [
+              "R104-UKB-C-LIQUIDITY-2022",
+              "R104-UKB-C-LIQUIDITY-2023",
+              "R104-UKB-C-MARGIN-2025"
+            ],
+            "other_context_refs": [
+              "R104-UKB-C-MOSAIC",
+              "R104-UKB-C-NATIVE",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Actual named clients/member cohorts and market alternatives; no implied contracts or intent. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [],
+          "held_exception_refs": [
+            "R110-UKB-C-PAYER-DETAIL"
+          ],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": []
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Actual named clients/member cohorts and market alternatives; no implied contracts or intent. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-14",
+        "name": "Suppliers and inter-industry dependencies",
+        "section": "I05",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[13]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-SCOPE",
+              "R104-UKB-C-WATERFALL",
+              "R104-UKB-C-PAYMENT-DEPENDENCIES",
+              "R104-UKB-C-MARGIN-TRANSPARENCY",
+              "R104-UKB-C-CROSS-SECTOR-HEDGING",
+              "R104-UKB-C-LOC-PROPOSAL",
+              "R104-UKB-C-TOKENISED-COLLATERAL"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-CENSUS-CONTRACT"
+            ],
+            "analysis_hypothesis_refs": [
+              "R104-UKB-C-LIQUIDITY-2022",
+              "R104-UKB-C-LIQUIDITY-2023",
+              "R104-UKB-C-MARGIN-2025",
+              "R104-UKB-C-LOC-CBA",
+              "R104-UKB-C-HYPOTHESIS"
+            ],
+            "other_context_refs": [
+              "R104-UKB-C-MOSAIC",
+              "R104-UKB-C-NATIVE",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Named supplier/custody/payment/guarantee relationship and current contract state; actual KPIs. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [],
+          "held_exception_refs": [
+            "R110-UKB-C-PAYER-DETAIL"
+          ],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": []
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Named supplier/custody/payment/guarantee relationship and current contract state; actual KPIs. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-15",
+        "name": "Regulatory landscape and dated obligations",
+        "section": "I06",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[14]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-SCOPE",
+              "R104-UKB-C-OVERSEAS-BOUNDARY",
+              "R104-UKB-C-WATERFALL",
+              "R104-UKB-C-TIMELINE",
+              "R104-UKB-C-NEAR-FINAL-STATUS",
+              "R104-UKB-C-MARGIN-TRANSPARENCY",
+              "R104-UKB-C-SECOND-SKIN",
+              "R104-UKB-C-LOC-PROPOSAL",
+              "R104-UKB-C-TOKENISED-COLLATERAL"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-REGULATION"
+            ],
+            "analysis_hypothesis_refs": [],
+            "other_context_refs": [
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Current final law, recognition, supervision and commencement readback; near-final text no operative inference. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [
+            "R110-UKB-FY2021-BANK-TAX",
+            "R110-UKB-FY2022-BANK-TAX",
+            "R110-UKB-FY2023-BANK-TAX",
+            "R110-UKB-FY2024-BANK-TAX",
+            "R110-UKB-FY2025-BANK-TAX",
+            "R110-UKB-FY2026-BANK-TAX"
+          ],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [
+            "R110-UKB-C-SCOPE"
+          ],
+          "held_exception_refs": [
+            "R110-UKB-C-REVIEW"
+          ],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": [
+            "R110-UKB-C-NEXT"
+          ]
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Current final law, recognition, supervision and commencement readback; near-final text no operative inference. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-16",
+        "name": "Economic, societal and environmental forces",
+        "section": "I06",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[15]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-PAYMENT-DEPENDENCIES",
+              "R104-UKB-C-NEAR-FINAL-STATUS",
+              "R104-UKB-C-SECOND-SKIN",
+              "R104-UKB-C-CROSS-SECTOR-HEDGING",
+              "R104-UKB-C-LOC-PROPOSAL",
+              "R104-UKB-C-TOKENISED-COLLATERAL"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-HISTORY"
+            ],
+            "analysis_hypothesis_refs": [
+              "R104-UKB-C-STRESS-2022",
+              "R104-UKB-C-LIQUIDITY-2022",
+              "R104-UKB-C-STRESS-2023",
+              "R104-UKB-C-LIQUIDITY-2023",
+              "R104-UKB-C-STRESS-2024",
+              "R104-UKB-C-STRESS-2025",
+              "R104-UKB-C-MARGIN-2025",
+              "R104-UKB-C-INTERNAL-MODEL",
+              "R104-UKB-C-COMPARABILITY",
+              "R104-UKB-C-LOC-CBA",
+              "R104-UKB-C-HYPOTHESIS"
+            ],
+            "other_context_refs": [
+              "R104-UKB-C-NATIVE",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Accepted model/counterevidence and actual measured macro/market force outcomes separate from scenarios. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [
+            "R110-UKB-FY2021-BANK-TAX",
+            "R110-UKB-FY2022-BANK-TAX",
+            "R110-UKB-FY2023-BANK-TAX",
+            "R110-UKB-FY2024-BANK-TAX",
+            "R110-UKB-FY2025-BANK-TAX",
+            "R110-UKB-FY2026-BANK-TAX"
+          ],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [],
+          "held_exception_refs": [
+            "R110-UKB-C-REVIEW"
+          ],
+          "analysis_hypothesis_refs": [
+            "R110-UKB-C-CHANGE"
+          ],
+          "other_context_refs": [
+            "R110-UKB-C-VISUAL"
+          ]
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Accepted model/counterevidence and actual measured macro/market force outcomes separate from scenarios. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-17",
+        "name": "Technology and competitive disruption",
+        "section": "I06",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[16]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-PAYMENT-DEPENDENCIES",
+              "R104-UKB-C-NEAR-FINAL-STATUS",
+              "R104-UKB-C-MARGIN-TRANSPARENCY",
+              "R104-UKB-C-TOKENISED-COLLATERAL"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-REGULATION"
+            ],
+            "analysis_hypothesis_refs": [
+              "R104-UKB-C-STRESS-2024",
+              "R104-UKB-C-STRESS-2025",
+              "R104-UKB-C-INTERNAL-MODEL",
+              "R104-UKB-C-HYPOTHESIS"
+            ],
+            "other_context_refs": [
+              "R104-UKB-C-NATIVE",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Actual adoption, cyber/technology, simulator or tokenisation outcomes; no proposed implementation assumption. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [],
+          "held_exception_refs": [],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": []
+        },
+        "disposition": "Carry prior missing/held obligations unchanged",
+        "remaining_action": "Actual adoption, cyber/technology, simulator or tokenisation outcomes; no proposed implementation assumption. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-18",
+        "name": "PESTLE, Five Forces, SWOT synthesis",
+        "section": "I06",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[17]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-HISTORY"
+            ],
+            "analysis_hypothesis_refs": [
+              "R104-UKB-C-STRESS-2022",
+              "R104-UKB-C-STRESS-2023",
+              "R104-UKB-C-STRESS-2024",
+              "R104-UKB-C-STRESS-2025",
+              "R104-UKB-C-MARGIN-2025",
+              "R104-UKB-C-INTERNAL-MODEL",
+              "R104-UKB-C-COMPARABILITY",
+              "R104-UKB-C-LOC-CBA",
+              "R104-UKB-C-HYPOTHESIS"
+            ],
+            "other_context_refs": [
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Independently validated sector synthesis and counterevidence; no unsupported PESTLE/SWOT/score. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [],
+          "held_exception_refs": [
+            "R110-UKB-C-REVIEW"
+          ],
+          "analysis_hypothesis_refs": [
+            "R110-UKB-C-CHANGE"
+          ],
+          "other_context_refs": []
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Independently validated sector synthesis and counterevidence; no unsupported PESTLE/SWOT/score. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-19",
+        "name": "Structural change and programmes",
+        "section": "I07",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[18]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-TIMELINE",
+              "R104-UKB-C-NEAR-FINAL-STATUS",
+              "R104-UKB-C-MARGIN-TRANSPARENCY",
+              "R104-UKB-C-SECOND-SKIN",
+              "R104-UKB-C-LOC-PROPOSAL",
+              "R104-UKB-C-TOKENISED-COLLATERAL"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-REGULATION"
+            ],
+            "analysis_hypothesis_refs": [
+              "R104-UKB-C-INTERNAL-MODEL",
+              "R104-UKB-C-LOC-CBA",
+              "R104-UKB-C-HYPOTHESIS"
+            ],
+            "other_context_refs": [
+              "R104-UKB-C-NATIVE",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Verify proposed policy/technology programme progress, final decisions and measured outcomes. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [],
+          "held_exception_refs": [
+            "R110-UKB-C-PAYER-DETAIL"
+          ],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": []
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Verify proposed policy/technology programme progress, final decisions and measured outcomes. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-20",
+        "name": "Disclosed contracts, partnerships and commercial questions",
+        "section": "I07",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[19]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-WATERFALL",
+              "R104-UKB-C-PAYMENT-DEPENDENCIES",
+              "R104-UKB-C-SECOND-SKIN",
+              "R104-UKB-C-CROSS-SECTOR-HEDGING",
+              "R104-UKB-C-LOC-PROPOSAL",
+              "R104-UKB-C-TOKENISED-COLLATERAL"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-CENSUS-CONTRACT",
+              "R104-UKB-C-HELD-REGULATION"
+            ],
+            "analysis_hypothesis_refs": [
+              "R104-UKB-C-LOC-CBA"
+            ],
+            "other_context_refs": [
+              "R104-UKB-C-MOSAIC",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Named disclosed contracting and economics with exact supplier/customer identity and actual state; no opportunity invention. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [],
+          "held_exception_refs": [
+            "R110-UKB-C-PAYER-DETAIL"
+          ],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": []
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Named disclosed contracting and economics with exact supplier/customer identity and actual state; no opportunity invention. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-21",
+        "name": "Scenarios and decision triggers",
+        "section": "I07",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[20]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-WATERFALL",
+              "R104-UKB-C-PAYMENT-DEPENDENCIES",
+              "R104-UKB-C-NEAR-FINAL-STATUS",
+              "R104-UKB-C-MARGIN-TRANSPARENCY",
+              "R104-UKB-C-SECOND-SKIN",
+              "R104-UKB-C-CROSS-SECTOR-HEDGING",
+              "R104-UKB-C-LOC-PROPOSAL",
+              "R104-UKB-C-TOKENISED-COLLATERAL"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-HISTORY",
+              "R104-UKB-C-HELD-REGULATION"
+            ],
+            "analysis_hypothesis_refs": [
+              "R104-UKB-C-STRESS-2022",
+              "R104-UKB-C-LIQUIDITY-2022",
+              "R104-UKB-C-STRESS-2023",
+              "R104-UKB-C-LIQUIDITY-2023",
+              "R104-UKB-C-STRESS-2024",
+              "R104-UKB-C-STRESS-2025",
+              "R104-UKB-C-MARGIN-2025",
+              "R104-UKB-C-INTERNAL-MODEL",
+              "R104-UKB-C-COMPARABILITY",
+              "R104-UKB-C-LOC-CBA",
+              "R104-UKB-C-HYPOTHESIS"
+            ],
+            "other_context_refs": [
+              "R104-UKB-C-NATIVE",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Validate model scope, actual comparison, counterevidence and assumptions; no scenario probability/forecast or causal claim. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [],
+          "held_exception_refs": [
+            "R110-UKB-C-REVIEW"
+          ],
+          "analysis_hypothesis_refs": [
+            "R110-UKB-C-CHANGE"
+          ],
+          "other_context_refs": []
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Validate model scope, actual comparison, counterevidence and assumptions; no scenario probability/forecast or causal claim. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-22",
+        "name": "Temporal revision and conflicts",
+        "section": "I08",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[21]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-SCOPE",
+              "R104-UKB-C-SERVICE-CENSUS",
+              "R104-UKB-C-OVERSEAS-BOUNDARY",
+              "R104-UKB-C-TIMELINE",
+              "R104-UKB-C-NEAR-FINAL-STATUS",
+              "R104-UKB-C-SECOND-SKIN",
+              "R104-UKB-C-LOC-PROPOSAL"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-HISTORY",
+              "R104-UKB-C-HELD-CENSUS-CONTRACT",
+              "R104-UKB-C-HELD-REGULATION",
+              "R104-UKB-C-HELD-SOURCE-REVIEW"
+            ],
+            "analysis_hypothesis_refs": [
+              "R104-UKB-C-STRESS-2022",
+              "R104-UKB-C-LIQUIDITY-2022",
+              "R104-UKB-C-STRESS-2023",
+              "R104-UKB-C-LIQUIDITY-2023",
+              "R104-UKB-C-STRESS-2024",
+              "R104-UKB-C-STRESS-2025",
+              "R104-UKB-C-MARGIN-2025",
+              "R104-UKB-C-INTERNAL-MODEL",
+              "R104-UKB-C-COMPARABILITY",
+              "R104-UKB-C-LOC-CBA"
+            ],
+            "other_context_refs": [
+              "R104-UKB-C-MOSAIC",
+              "R104-UKB-C-NATIVE",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Reconcile changing service scope, reporting dates and methods; currentness/withdrawal and contradictions. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [
+            "R110-UKB-FY2021-BANK-TAX",
+            "R110-UKB-FY2022-BANK-TAX",
+            "R110-UKB-FY2023-BANK-TAX",
+            "R110-UKB-FY2024-BANK-TAX",
+            "R110-UKB-FY2025-BANK-TAX",
+            "R110-UKB-FY2026-BANK-TAX"
+          ],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [
+            "R110-UKB-C-BASIS"
+          ],
+          "held_exception_refs": [
+            "R110-UKB-C-INTERIM",
+            "R110-UKB-C-REVIEW"
+          ],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": [
+            "R110-UKB-C-PRECISION",
+            "R110-UKB-C-RIGHTS",
+            "R110-UKB-C-NEXT"
+          ]
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Reconcile changing service scope, reporting dates and methods; currentness/withdrawal and contradictions. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-23",
+        "name": "Industry user journey and provenance",
+        "section": "I08",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[22]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-TIMELINE"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-SOURCE-REVIEW"
+            ],
+            "analysis_hypothesis_refs": [],
+            "other_context_refs": [
+              "R104-UKB-C-NATIVE",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Independently verify native Landscape/Inside/Forces and evidence drilldown accessibility/withdrawal. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [
+            "R110-UKB-FY2021-BANK-TAX",
+            "R110-UKB-FY2022-BANK-TAX",
+            "R110-UKB-FY2023-BANK-TAX",
+            "R110-UKB-FY2024-BANK-TAX",
+            "R110-UKB-FY2025-BANK-TAX",
+            "R110-UKB-FY2026-BANK-TAX"
+          ],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [],
+          "held_exception_refs": [
+            "R110-UKB-C-REVIEW"
+          ],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": [
+            "R110-UKB-C-PRECISION",
+            "R110-UKB-C-VISUAL"
+          ]
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Independently verify native Landscape/Inside/Forces and evidence drilldown accessibility/withdrawal. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      },
+      {
+        "requirement_id": "UKB-24",
+        "name": "Scope and independent release review",
+        "section": "I08",
+        "schedule_tier": "industry",
+        "applicability": "Applicable/conditional per accepted schedule and approved scope; missing evidence not non-applicability; no denominator",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+          "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+          "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+          "json_pointer": "$.requirements_crosswalk.UKB[23]"
+        },
+        "before": {
+          "prior_disposition": "Research/context-only candidate links; no gate pass or independent gap closure.",
+          "prior_after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R104-UKB-C-NEAR-FINAL-STATUS"
+            ],
+            "held_exception_refs": [
+              "R104-UKB-C-HELD-HISTORY",
+              "R104-UKB-C-HELD-CENSUS-CONTRACT",
+              "R104-UKB-C-HELD-REGULATION",
+              "R104-UKB-C-HELD-SOURCE-REVIEW"
+            ],
+            "analysis_hypothesis_refs": [],
+            "other_context_refs": [
+              "R104-UKB-C-MOSAIC",
+              "R104-UKB-C-NEXT"
+            ]
+          },
+          "prior_remaining_action": "Read trusted current certification assessment and independent proof after exact source, model, canonical, served gates; no changes now. Preserve exact R98 obligations and source/workbook controls."
+        },
+        "after": {
+          "new_candidate_group_refs": [],
+          "revalidation_candidate_group_refs": [],
+          "reported_fact_other_route_refs": [],
+          "held_exception_refs": [
+            "R110-UKB-C-REVIEW"
+          ],
+          "analysis_hypothesis_refs": [],
+          "other_context_refs": [
+            "R110-UKB-C-RIGHTS",
+            "R110-UKB-C-NEXT"
+          ]
+        },
+        "disposition": "Partial candidate research only; no independent gate closure",
+        "remaining_action": "Read trusted current certification assessment and independent proof after exact source, model, canonical, served gates; no changes now. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure.",
+        "stages": {
+          "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+          "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+          "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+          "model_acceptance": "open; separately approved analysis and counterevidence",
+          "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+          "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+        }
+      }
+    ]
+  },
+  "industry_before_after_fields": [
+    {
+      "domain": "identity and legal/reporting perimeter",
+      "subject": "UK Banking and wider Financial Services",
+      "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+        "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+        "json_pointer": "$.industry_before_after_fields[0]"
+      },
+      "requirement_links": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09"
+      ],
+      "before": {
+        "new_candidate_group_refs": [],
+        "revalidation_candidate_group_refs": [],
+        "reported_fact_other_route_refs": [
+          "R104-UKB-C-SCOPE",
+          "R104-UKB-C-SERVICE-CENSUS",
+          "R104-UKB-C-OVERSEAS-BOUNDARY",
+          "R104-UKB-C-WATERFALL",
+          "R104-UKB-C-PAYMENT-DEPENDENCIES",
+          "R104-UKB-C-NEAR-FINAL-STATUS",
+          "R104-UKB-C-MARGIN-TRANSPARENCY",
+          "R104-UKB-C-SECOND-SKIN",
+          "R104-UKB-C-CROSS-SECTOR-HEDGING",
+          "R104-UKB-C-LOC-PROPOSAL",
+          "R104-UKB-C-TOKENISED-COLLATERAL"
+        ],
+        "held_exception_refs": [
+          "R104-UKB-C-HELD-HISTORY",
+          "R104-UKB-C-HELD-CENSUS-CONTRACT",
+          "R104-UKB-C-HELD-REGULATION",
+          "R104-UKB-C-HELD-SOURCE-REVIEW"
+        ],
+        "analysis_hypothesis_refs": [
+          "R104-UKB-C-COMPARABILITY"
+        ],
+        "other_context_refs": [
+          "R104-UKB-C-MOSAIC",
+          "R104-UKB-C-NATIVE",
+          "R104-UKB-C-NEXT"
+        ]
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "revalidation_candidate_group_refs": [],
+        "reported_fact_other_route_refs": [
+          "R110-UKB-C-SCOPE"
+        ],
+        "held_exception_refs": [
+          "R110-UKB-C-ECONOMIC-BOUNDARY",
+          "R110-UKB-C-PAYER-DETAIL"
+        ],
+        "analysis_hypothesis_refs": [],
+        "other_context_refs": [
+          "R110-UKB-C-TAXONOMY"
+        ]
+      },
+      "remaining_action": "Verify geography and domestic/overseas CCP perimeter vs official establishment scope. Independent official SIC K and auxiliary mapping, non-additive roles, no GVA from margin or notional. Complete approved domestic/overseas participant and enabling role census; legal canonical binding. Core legal entity/service role profiles; actual outcomes and operating model. Regulator, member, CSD, custodian, payment, guarantee and other enabler identity; exact role/customer contract.",
+      "native_target": "Landscape; exact candidate revision drill-down after independent review; no plot of UK GVA or risk/readiness score.",
+      "current_explanation_graphic_drilldown": "Landscape fiscal-flow bar chart only where six receipt groups apply; no unsupported graph or claims for other fields. Independent native evidence view must resolve source and exact selectors.",
+      "independent_stages": {
+        "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+        "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+        "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+        "model_acceptance": "open; separately approved analysis and counterevidence",
+        "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+        "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+      }
+    },
+    {
+      "domain": "multi-period economics and reconciliations",
+      "subject": "UK Banking and wider Financial Services",
+      "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+        "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+        "json_pointer": "$.industry_before_after_fields[1]"
+      },
+      "requirement_links": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-22"
+      ],
+      "before": {
+        "new_candidate_group_refs": [],
+        "revalidation_candidate_group_refs": [],
+        "reported_fact_other_route_refs": [
+          "R104-UKB-C-SCOPE",
+          "R104-UKB-C-SERVICE-CENSUS",
+          "R104-UKB-C-OVERSEAS-BOUNDARY",
+          "R104-UKB-C-WATERFALL",
+          "R104-UKB-C-PAYMENT-DEPENDENCIES",
+          "R104-UKB-C-TIMELINE",
+          "R104-UKB-C-NEAR-FINAL-STATUS",
+          "R104-UKB-C-SECOND-SKIN",
+          "R104-UKB-C-CROSS-SECTOR-HEDGING",
+          "R104-UKB-C-LOC-PROPOSAL",
+          "R104-UKB-C-TOKENISED-COLLATERAL"
+        ],
+        "held_exception_refs": [
+          "R104-UKB-C-HELD-HISTORY",
+          "R104-UKB-C-HELD-CENSUS-CONTRACT",
+          "R104-UKB-C-HELD-REGULATION",
+          "R104-UKB-C-HELD-SOURCE-REVIEW"
+        ],
+        "analysis_hypothesis_refs": [
+          "R104-UKB-C-STRESS-2022",
+          "R104-UKB-C-LIQUIDITY-2022",
+          "R104-UKB-C-STRESS-2023",
+          "R104-UKB-C-LIQUIDITY-2023",
+          "R104-UKB-C-STRESS-2024",
+          "R104-UKB-C-STRESS-2025",
+          "R104-UKB-C-MARGIN-2025",
+          "R104-UKB-C-INTERNAL-MODEL",
+          "R104-UKB-C-COMPARABILITY",
+          "R104-UKB-C-LOC-CBA",
+          "R104-UKB-C-HYPOTHESIS"
+        ],
+        "other_context_refs": [
+          "R104-UKB-C-MOSAIC",
+          "R104-UKB-C-NATIVE",
+          "R104-UKB-C-NEXT"
+        ]
+      },
+      "after": {
+        "new_candidate_group_refs": [
+          "R110-UKB-FY2021-BANK-TAX",
+          "R110-UKB-FY2022-BANK-TAX",
+          "R110-UKB-FY2023-BANK-TAX",
+          "R110-UKB-FY2024-BANK-TAX",
+          "R110-UKB-FY2025-BANK-TAX",
+          "R110-UKB-FY2026-BANK-TAX"
+        ],
+        "revalidation_candidate_group_refs": [],
+        "reported_fact_other_route_refs": [
+          "R110-UKB-C-SCOPE",
+          "R110-UKB-C-BASIS"
+        ],
+        "held_exception_refs": [
+          "R110-UKB-C-INTERIM",
+          "R110-UKB-C-ECONOMIC-BOUNDARY",
+          "R110-UKB-C-REVIEW"
+        ],
+        "analysis_hypothesis_refs": [
+          "R110-UKB-C-CHANGE"
+        ],
+        "other_context_refs": [
+          "R110-UKB-C-PRECISION",
+          "R110-UKB-C-TAXONOMY",
+          "R110-UKB-C-VISUAL",
+          "R110-UKB-C-RIGHTS",
+          "R110-UKB-C-NEXT"
+        ]
+      },
+      "remaining_action": "Obtain actual audited UK revenue/output, cost/intermediate consumption and GVA-compatible measures. Comparable real activity and quarter/year-end datasets, not stress windows. Validate actual fees, operational expenses, financial resources and margin mechanisms without balance-sheet/flow conflation. Three annual and latest applicable interim actual reported series; preserve 2022 service, 2024/25 methodology and date breaks. Reconcile changing service scope, reporting dates and methods; currentness/withdrawal and contradictions.",
+      "native_target": "Inside; exact candidate revision drill-down after independent review; no plot of UK GVA or risk/readiness score.",
+      "current_explanation_graphic_drilldown": "Landscape fiscal-flow bar chart only where six receipt groups apply; no unsupported graph or claims for other fields. Independent native evidence view must resolve source and exact selectors.",
+      "independent_stages": {
+        "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+        "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+        "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+        "model_acceptance": "open; separately approved analysis and counterevidence",
+        "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+        "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+      }
+    },
+    {
+      "domain": "functions/customer and service flows",
+      "subject": "UK Banking and wider Financial Services",
+      "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+        "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+        "json_pointer": "$.industry_before_after_fields[2]"
+      },
+      "requirement_links": [
+        "UKB-08",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14"
+      ],
+      "before": {
+        "new_candidate_group_refs": [],
+        "revalidation_candidate_group_refs": [],
+        "reported_fact_other_route_refs": [
+          "R104-UKB-C-SCOPE",
+          "R104-UKB-C-SERVICE-CENSUS",
+          "R104-UKB-C-OVERSEAS-BOUNDARY",
+          "R104-UKB-C-WATERFALL",
+          "R104-UKB-C-PAYMENT-DEPENDENCIES",
+          "R104-UKB-C-NEAR-FINAL-STATUS",
+          "R104-UKB-C-MARGIN-TRANSPARENCY",
+          "R104-UKB-C-SECOND-SKIN",
+          "R104-UKB-C-CROSS-SECTOR-HEDGING",
+          "R104-UKB-C-LOC-PROPOSAL",
+          "R104-UKB-C-TOKENISED-COLLATERAL"
+        ],
+        "held_exception_refs": [
+          "R104-UKB-C-HELD-HISTORY",
+          "R104-UKB-C-HELD-CENSUS-CONTRACT",
+          "R104-UKB-C-HELD-REGULATION"
+        ],
+        "analysis_hypothesis_refs": [
+          "R104-UKB-C-STRESS-2022",
+          "R104-UKB-C-LIQUIDITY-2022",
+          "R104-UKB-C-STRESS-2023",
+          "R104-UKB-C-LIQUIDITY-2023",
+          "R104-UKB-C-STRESS-2024",
+          "R104-UKB-C-STRESS-2025",
+          "R104-UKB-C-MARGIN-2025",
+          "R104-UKB-C-INTERNAL-MODEL",
+          "R104-UKB-C-LOC-CBA",
+          "R104-UKB-C-HYPOTHESIS"
+        ],
+        "other_context_refs": [
+          "R104-UKB-C-MOSAIC",
+          "R104-UKB-C-NATIVE",
+          "R104-UKB-C-NEXT"
+        ]
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "revalidation_candidate_group_refs": [],
+        "reported_fact_other_route_refs": [],
+        "held_exception_refs": [
+          "R110-UKB-C-PAYER-DETAIL"
+        ],
+        "analysis_hypothesis_refs": [],
+        "other_context_refs": [
+          "R110-UKB-C-TAXONOMY"
+        ]
+      },
+      "remaining_action": "Core legal entity/service role profiles; actual outcomes and operating model. Regulator, member, CSD, custodian, payment, guarantee and other enabler identity; exact role/customer contract. Verify end-to-end actual cleared transaction and collateral/default lifecycle; roles, timing, service contracts. Verify actual concentration, member payment/settlement, porting and liquidity controls; comparative operational measures. Actual named clients/member cohorts and market alternatives; no implied contracts or intent. Named supplier/custody/payment/guarantee relationship and current contract state; actual KPIs.",
+      "native_target": "Inside; exact candidate revision drill-down after independent review; no plot of UK GVA or risk/readiness score.",
+      "current_explanation_graphic_drilldown": "Landscape fiscal-flow bar chart only where six receipt groups apply; no unsupported graph or claims for other fields. Independent native evidence view must resolve source and exact selectors.",
+      "independent_stages": {
+        "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+        "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+        "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+        "model_acceptance": "open; separately approved analysis and counterevidence",
+        "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+        "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+      }
+    },
+    {
+      "domain": "leadership and accountability",
+      "subject": "UK Banking and wider Financial Services",
+      "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+        "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+        "json_pointer": "$.industry_before_after_fields[3]"
+      },
+      "requirement_links": [
+        "UKB-07",
+        "UKB-09",
+        "UKB-15",
+        "UKB-24"
+      ],
+      "before": {
+        "new_candidate_group_refs": [],
+        "revalidation_candidate_group_refs": [],
+        "reported_fact_other_route_refs": [
+          "R104-UKB-C-SCOPE",
+          "R104-UKB-C-SERVICE-CENSUS",
+          "R104-UKB-C-OVERSEAS-BOUNDARY",
+          "R104-UKB-C-WATERFALL",
+          "R104-UKB-C-PAYMENT-DEPENDENCIES",
+          "R104-UKB-C-TIMELINE",
+          "R104-UKB-C-NEAR-FINAL-STATUS",
+          "R104-UKB-C-MARGIN-TRANSPARENCY",
+          "R104-UKB-C-SECOND-SKIN",
+          "R104-UKB-C-CROSS-SECTOR-HEDGING",
+          "R104-UKB-C-LOC-PROPOSAL",
+          "R104-UKB-C-TOKENISED-COLLATERAL"
+        ],
+        "held_exception_refs": [
+          "R104-UKB-C-HELD-HISTORY",
+          "R104-UKB-C-HELD-CENSUS-CONTRACT",
+          "R104-UKB-C-HELD-REGULATION",
+          "R104-UKB-C-HELD-SOURCE-REVIEW"
+        ],
+        "analysis_hypothesis_refs": [],
+        "other_context_refs": [
+          "R104-UKB-C-MOSAIC",
+          "R104-UKB-C-NATIVE",
+          "R104-UKB-C-NEXT"
+        ]
+      },
+      "after": {
+        "new_candidate_group_refs": [
+          "R110-UKB-FY2021-BANK-TAX",
+          "R110-UKB-FY2022-BANK-TAX",
+          "R110-UKB-FY2023-BANK-TAX",
+          "R110-UKB-FY2024-BANK-TAX",
+          "R110-UKB-FY2025-BANK-TAX",
+          "R110-UKB-FY2026-BANK-TAX"
+        ],
+        "revalidation_candidate_group_refs": [],
+        "reported_fact_other_route_refs": [
+          "R110-UKB-C-SCOPE"
+        ],
+        "held_exception_refs": [
+          "R110-UKB-C-ECONOMIC-BOUNDARY",
+          "R110-UKB-C-PAYER-DETAIL",
+          "R110-UKB-C-REVIEW"
+        ],
+        "analysis_hypothesis_refs": [],
+        "other_context_refs": [
+          "R110-UKB-C-TAXONOMY",
+          "R110-UKB-C-RIGHTS",
+          "R110-UKB-C-NEXT"
+        ]
+      },
+      "remaining_action": "Complete approved domestic/overseas participant and enabling role census; legal canonical binding. Regulator, member, CSD, custodian, payment, guarantee and other enabler identity; exact role/customer contract. Current final law, recognition, supervision and commencement readback; near-final text no operative inference. Read trusted current certification assessment and independent proof after exact source, model, canonical, served gates; no changes now.",
+      "native_target": "Inside; exact candidate revision drill-down after independent review; no plot of UK GVA or risk/readiness score.",
+      "current_explanation_graphic_drilldown": "Landscape fiscal-flow bar chart only where six receipt groups apply; no unsupported graph or claims for other fields. Independent native evidence view must resolve source and exact selectors.",
+      "independent_stages": {
+        "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+        "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+        "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+        "model_acceptance": "open; separately approved analysis and counterevidence",
+        "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+        "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+      }
+    },
+    {
+      "domain": "technology and dependencies",
+      "subject": "UK Banking and wider Financial Services",
+      "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+        "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+        "json_pointer": "$.industry_before_after_fields[4]"
+      },
+      "requirement_links": [
+        "UKB-12",
+        "UKB-14",
+        "UKB-17",
+        "UKB-19"
+      ],
+      "before": {
+        "new_candidate_group_refs": [],
+        "revalidation_candidate_group_refs": [],
+        "reported_fact_other_route_refs": [
+          "R104-UKB-C-SCOPE",
+          "R104-UKB-C-OVERSEAS-BOUNDARY",
+          "R104-UKB-C-WATERFALL",
+          "R104-UKB-C-PAYMENT-DEPENDENCIES",
+          "R104-UKB-C-TIMELINE",
+          "R104-UKB-C-NEAR-FINAL-STATUS",
+          "R104-UKB-C-MARGIN-TRANSPARENCY",
+          "R104-UKB-C-SECOND-SKIN",
+          "R104-UKB-C-CROSS-SECTOR-HEDGING",
+          "R104-UKB-C-LOC-PROPOSAL",
+          "R104-UKB-C-TOKENISED-COLLATERAL"
+        ],
+        "held_exception_refs": [
+          "R104-UKB-C-HELD-HISTORY",
+          "R104-UKB-C-HELD-CENSUS-CONTRACT",
+          "R104-UKB-C-HELD-REGULATION"
+        ],
+        "analysis_hypothesis_refs": [
+          "R104-UKB-C-STRESS-2022",
+          "R104-UKB-C-LIQUIDITY-2022",
+          "R104-UKB-C-STRESS-2023",
+          "R104-UKB-C-LIQUIDITY-2023",
+          "R104-UKB-C-STRESS-2024",
+          "R104-UKB-C-STRESS-2025",
+          "R104-UKB-C-MARGIN-2025",
+          "R104-UKB-C-INTERNAL-MODEL",
+          "R104-UKB-C-LOC-CBA",
+          "R104-UKB-C-HYPOTHESIS"
+        ],
+        "other_context_refs": [
+          "R104-UKB-C-MOSAIC",
+          "R104-UKB-C-NATIVE",
+          "R104-UKB-C-NEXT"
+        ]
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "revalidation_candidate_group_refs": [],
+        "reported_fact_other_route_refs": [],
+        "held_exception_refs": [
+          "R110-UKB-C-PAYER-DETAIL"
+        ],
+        "analysis_hypothesis_refs": [],
+        "other_context_refs": []
+      },
+      "remaining_action": "Verify actual concentration, member payment/settlement, porting and liquidity controls; comparative operational measures. Named supplier/custody/payment/guarantee relationship and current contract state; actual KPIs. Actual adoption, cyber/technology, simulator or tokenisation outcomes; no proposed implementation assumption. Verify proposed policy/technology programme progress, final decisions and measured outcomes.",
+      "native_target": "Inside; exact candidate revision drill-down after independent review; no plot of UK GVA or risk/readiness score.",
+      "current_explanation_graphic_drilldown": "Landscape fiscal-flow bar chart only where six receipt groups apply; no unsupported graph or claims for other fields. Independent native evidence view must resolve source and exact selectors.",
+      "independent_stages": {
+        "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+        "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+        "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+        "model_acceptance": "open; separately approved analysis and counterevidence",
+        "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+        "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+      }
+    },
+    {
+      "domain": "supplier/customer/contract role and state",
+      "subject": "UK Banking and wider Financial Services",
+      "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+        "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+        "json_pointer": "$.industry_before_after_fields[5]"
+      },
+      "requirement_links": [
+        "UKB-13",
+        "UKB-14",
+        "UKB-20"
+      ],
+      "before": {
+        "new_candidate_group_refs": [],
+        "revalidation_candidate_group_refs": [],
+        "reported_fact_other_route_refs": [
+          "R104-UKB-C-SCOPE",
+          "R104-UKB-C-SERVICE-CENSUS",
+          "R104-UKB-C-WATERFALL",
+          "R104-UKB-C-PAYMENT-DEPENDENCIES",
+          "R104-UKB-C-MARGIN-TRANSPARENCY",
+          "R104-UKB-C-SECOND-SKIN",
+          "R104-UKB-C-CROSS-SECTOR-HEDGING",
+          "R104-UKB-C-LOC-PROPOSAL",
+          "R104-UKB-C-TOKENISED-COLLATERAL"
+        ],
+        "held_exception_refs": [
+          "R104-UKB-C-HELD-CENSUS-CONTRACT",
+          "R104-UKB-C-HELD-REGULATION"
+        ],
+        "analysis_hypothesis_refs": [
+          "R104-UKB-C-LIQUIDITY-2022",
+          "R104-UKB-C-LIQUIDITY-2023",
+          "R104-UKB-C-MARGIN-2025",
+          "R104-UKB-C-LOC-CBA",
+          "R104-UKB-C-HYPOTHESIS"
+        ],
+        "other_context_refs": [
+          "R104-UKB-C-MOSAIC",
+          "R104-UKB-C-NATIVE",
+          "R104-UKB-C-NEXT"
+        ]
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "revalidation_candidate_group_refs": [],
+        "reported_fact_other_route_refs": [],
+        "held_exception_refs": [
+          "R110-UKB-C-PAYER-DETAIL"
+        ],
+        "analysis_hypothesis_refs": [],
+        "other_context_refs": []
+      },
+      "remaining_action": "Actual named clients/member cohorts and market alternatives; no implied contracts or intent. Named supplier/custody/payment/guarantee relationship and current contract state; actual KPIs. Named disclosed contracting and economics with exact supplier/customer identity and actual state; no opportunity invention.",
+      "native_target": "Inside; exact candidate revision drill-down after independent review; no plot of UK GVA or risk/readiness score.",
+      "current_explanation_graphic_drilldown": "Landscape fiscal-flow bar chart only where six receipt groups apply; no unsupported graph or claims for other fields. Independent native evidence view must resolve source and exact selectors.",
+      "independent_stages": {
+        "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+        "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+        "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+        "model_acceptance": "open; separately approved analysis and counterevidence",
+        "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+        "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+      }
+    },
+    {
+      "domain": "dated strategy/forces/mechanisms, measured outcomes and uncertainty",
+      "subject": "UK Banking and wider Financial Services",
+      "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+        "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+        "json_pointer": "$.industry_before_after_fields[6]"
+      },
+      "requirement_links": [
+        "UKB-10",
+        "UKB-15",
+        "UKB-16",
+        "UKB-17",
+        "UKB-18",
+        "UKB-19",
+        "UKB-21",
+        "UKB-22",
+        "UKB-23",
+        "UKB-24"
+      ],
+      "before": {
+        "new_candidate_group_refs": [],
+        "revalidation_candidate_group_refs": [],
+        "reported_fact_other_route_refs": [
+          "R104-UKB-C-SCOPE",
+          "R104-UKB-C-SERVICE-CENSUS",
+          "R104-UKB-C-OVERSEAS-BOUNDARY",
+          "R104-UKB-C-WATERFALL",
+          "R104-UKB-C-PAYMENT-DEPENDENCIES",
+          "R104-UKB-C-TIMELINE",
+          "R104-UKB-C-NEAR-FINAL-STATUS",
+          "R104-UKB-C-MARGIN-TRANSPARENCY",
+          "R104-UKB-C-SECOND-SKIN",
+          "R104-UKB-C-CROSS-SECTOR-HEDGING",
+          "R104-UKB-C-LOC-PROPOSAL",
+          "R104-UKB-C-TOKENISED-COLLATERAL"
+        ],
+        "held_exception_refs": [
+          "R104-UKB-C-HELD-HISTORY",
+          "R104-UKB-C-HELD-CENSUS-CONTRACT",
+          "R104-UKB-C-HELD-REGULATION",
+          "R104-UKB-C-HELD-SOURCE-REVIEW"
+        ],
+        "analysis_hypothesis_refs": [
+          "R104-UKB-C-STRESS-2022",
+          "R104-UKB-C-LIQUIDITY-2022",
+          "R104-UKB-C-STRESS-2023",
+          "R104-UKB-C-LIQUIDITY-2023",
+          "R104-UKB-C-STRESS-2024",
+          "R104-UKB-C-STRESS-2025",
+          "R104-UKB-C-MARGIN-2025",
+          "R104-UKB-C-INTERNAL-MODEL",
+          "R104-UKB-C-COMPARABILITY",
+          "R104-UKB-C-LOC-CBA",
+          "R104-UKB-C-HYPOTHESIS"
+        ],
+        "other_context_refs": [
+          "R104-UKB-C-MOSAIC",
+          "R104-UKB-C-NATIVE",
+          "R104-UKB-C-NEXT"
+        ]
+      },
+      "after": {
+        "new_candidate_group_refs": [
+          "R110-UKB-FY2021-BANK-TAX",
+          "R110-UKB-FY2022-BANK-TAX",
+          "R110-UKB-FY2023-BANK-TAX",
+          "R110-UKB-FY2024-BANK-TAX",
+          "R110-UKB-FY2025-BANK-TAX",
+          "R110-UKB-FY2026-BANK-TAX"
+        ],
+        "revalidation_candidate_group_refs": [],
+        "reported_fact_other_route_refs": [
+          "R110-UKB-C-SCOPE",
+          "R110-UKB-C-BASIS"
+        ],
+        "held_exception_refs": [
+          "R110-UKB-C-INTERIM",
+          "R110-UKB-C-ECONOMIC-BOUNDARY",
+          "R110-UKB-C-PAYER-DETAIL",
+          "R110-UKB-C-REVIEW"
+        ],
+        "analysis_hypothesis_refs": [
+          "R110-UKB-C-CHANGE"
+        ],
+        "other_context_refs": [
+          "R110-UKB-C-PRECISION",
+          "R110-UKB-C-VISUAL",
+          "R110-UKB-C-RIGHTS",
+          "R110-UKB-C-NEXT"
+        ]
+      },
+      "remaining_action": "Independent market structure, competitive alternatives and compatible share denominator; not modelled flow percentage. Current final law, recognition, supervision and commencement readback; near-final text no operative inference. Accepted model/counterevidence and actual measured macro/market force outcomes separate from scenarios. Actual adoption, cyber/technology, simulator or tokenisation outcomes; no proposed implementation assumption. Independently validated sector synthesis and counterevidence; no unsupported PESTLE/SWOT/score. Verify proposed policy/technology programme progress, final decisions and measured outcomes. Validate model scope, actual comparison, counterevidence and assumptions; no scenario probability/forecast or causal claim. Reconcile changing service scope, reporting dates and methods; currentness/withdrawal and contradictions. Independently verify native Landscape/Inside/Forces and evidence drilldown accessibility/withdrawal. Read trusted current certification assessment and independent proof after exact source, model, canonical, served gates; no changes now.",
+      "native_target": "Forces; exact candidate revision drill-down after independent review; no plot of UK GVA or risk/readiness score.",
+      "current_explanation_graphic_drilldown": "Landscape fiscal-flow bar chart only where six receipt groups apply; no unsupported graph or claims for other fields. Independent native evidence view must resolve source and exact selectors.",
+      "independent_stages": {
+        "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+        "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+        "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+        "model_acceptance": "open; separately approved analysis and counterevidence",
+        "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+        "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+      }
+    }
+  ],
+  "stages": {
+    "original_verification": "Exact source bytes and displayed selectors captured/replayed by researcher; independent reviewer still open; no independent proof.",
+    "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+    "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+    "model_acceptance": "open; separately approved analysis and counterevidence",
+    "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+    "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+  },
+  "counts": {
+    "factual_groups": 6,
+    "new_candidate_groups": 6,
+    "revalidation_candidate_groups": 0,
+    "metric_positions": 12,
+    "measure_positions": 12,
+    "context_items": 12,
+    "source_pairs": 3,
+    "held_gaps": 4,
+    "other_route_facts": 2,
+    "industry_profiles_strengthened_partial_candidate": 1,
+    "enterprise_profiles_strengthened": 0,
+    "eligible_retained_reused": 0
+  },
+  "industry_role_census": {
+    "prior_exact_pointer": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json",
+      "blob": "24dcd1a1292d5d3157412c7cb67530f133370c9c",
+      "ref": "a0a9211fafeb3cc1efd2526ba82d310ae4a84b94",
+      "json_pointer": "$.industry_role_census"
+    },
+    "role_additions": [],
+    "qualification": "Tax populations not official SIC K or material-role census; no taxpayer identity attribution. Prior roles continue unchanged."
+  },
+  "comparative_history": {
+    "periods": [
+      "2020-04-01/2021-03-31",
+      "2021-04-01/2022-03-31",
+      "2022-04-01/2023-03-31",
+      "2023-04-01/2024-03-31",
+      "2024-04-01/2025-03-31",
+      "2025-04-01/2026-03-31"
+    ],
+    "qualification": "6 annual periods in one exact revision; no interim verified; do not imply actual completeness."
+  },
+  "qualification": "Independent scope, Source eligibility, claim novelty, model, served and certification remain open."
+}

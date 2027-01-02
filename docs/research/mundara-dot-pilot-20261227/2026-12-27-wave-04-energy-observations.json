@@ -1,0 +1,1926 @@
+{
+  "wave": 4,
+  "run_index": 4,
+  "as_of": "2026-12-27",
+  "definitions": "Observation groups may contain multiple matched metrics or event details; direct original retrieval does not imply eligibility. New-element groups exclude specifically held and web-only groups; retained anchors within a new-element group are explicitly not new facts. Distinguish dated source assertions, formal decisions, supplier-reported outcomes, and conditional plans. Do not sum heterogeneous metrics.",
+  "counts": {
+    "observation_groups": 66,
+    "non_specifically_held_direct_original_new_element_groups": 59,
+    "held_groups": 5,
+    "web_rendered_primary_only_unhashed_groups": 2,
+    "direct_captures_attempted": 70,
+    "direct_successful_responses": 60,
+    "clean_nonheld_direct_successes": 57,
+    "exact_retained_pin_revalidations": [
+      "riiotx",
+      "spt"
+    ],
+    "exact_P61_series_matches": 9,
+    "retained_current_unique": 10,
+    "retained_conditional_unique": 11,
+    "retained_claim_records": 28,
+    "source_admissions": 0
+  },
+  "observations": [
+    {
+      "id": "EN04-NG01",
+      "entities": [
+        "National Grid"
+      ],
+      "source_id": "ngfd",
+      "locator": "PDF p5, table 1",
+      "scope": "NGET regulated licensee, GBP m 2023/24 prices",
+      "reporting_period": "1 Apr 2026–31 Mar 2031, NGET monopoly network",
+      "observation": "Ofgem allowed core baseline totex 5,215 against 5,919 submitted; ex ante allowance 8,257.6 is a broader perimeter.",
+      "metrics": {
+        "submitted_core": 5919,
+        "allowed_core": 5215,
+        "ex_ante": 8257.6,
+        "unit": "GBP m, 2023/24 prices"
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Price-control FD not actual investment; do not sum with group capex or across core/ex ante. Review appeals/errata.",
+      "original_url": "https://www.ofgem.gov.uk/sites/default/files/2025-12/RIIO-3-Final-Determinations-NGET.pdf",
+      "publisher": "Ofgem",
+      "document_date": "2025-12-04",
+      "retrieved_at": "2026-12-27T16:06:33.988614+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-NG02",
+      "entities": [
+        "National Grid"
+      ],
+      "source_id": "ngfd",
+      "locator": "PDF p30–31, paragraph 4.40 and Table 11",
+      "scope": "NGET connection volume-driver mechanism",
+      "reporting_period": "1 Apr 2026–31 Mar 2031, NGET monopoly network",
+      "observation": "For generation below 300 MW/MVA the atypical cost threshold starts at ±£1.484m and grows by ±£0.020m per MW/MVA; at least 300 MW/MVA ±£7.422m, demand projects ±£12.251m. Projects outside thresholds use separate Load UIOLI or re-opener.",
+      "metrics": {
+        "threshold_intercept_GBP_m": 1.484,
+        "threshold_gradient_GBP_m_per_MW_or_MVA": 0.02,
+        "generation_ge_300_threshold_GBP_m": 7.422,
+        "demand_threshold_GBP_m": 12.251
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Not a quote to a named customer; verify exact project and regulator mechanism.",
+      "original_url": "https://www.ofgem.gov.uk/sites/default/files/2025-12/RIIO-3-Final-Determinations-NGET.pdf",
+      "publisher": "Ofgem",
+      "document_date": "2025-12-04",
+      "retrieved_at": "2026-12-27T16:06:33.988614+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-SSE01",
+      "entities": [
+        "SSE"
+      ],
+      "source_id": "sse",
+      "locator": "PDF p2, financial highlights; p5",
+      "scope": "SSE consolidated group, six months, matched prior restated where stated",
+      "reporting_period": "6m to 30 Sep 2026; group and segment, comparatives restated where indicated",
+      "observation": "Adjusted operating profit increased from 655.0 to 1,103.4; reported profit from 634.2 to 946.5.",
+      "metrics": {
+        "adjusted_operating_profit": [
+          1103.4,
+          655.0
+        ],
+        "reported_operating_profit": [
+          946.5,
+          634.2
+        ],
+        "unit": "GBP m current/prior"
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "APM and IFRS reported not interchangeable; note 2.5 comparatives.",
+      "original_url": "https://www.sse.com/media/jufdibx4/hy26-27-interim-results-statement.pdf",
+      "publisher": "SSE plc",
+      "document_date": "2026-11-18",
+      "retrieved_at": "2026-12-27T16:05:42.822080+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-SSE02",
+      "entities": [
+        "SSE"
+      ],
+      "source_id": "sse",
+      "locator": "PDF p5–6, Key Financial Metrics",
+      "scope": "Group units, adjusted operating profit",
+      "reporting_period": "6m to 30 Sep 2026; group and segment, comparatives restated where indicated",
+      "observation": "Networks total 716.0 versus 420.0; SSEN Transmission 584.0 vs 292.1, Distribution 132.0 vs 127.9; Renewables 332.1 vs 275.6, Flexibility 103.4 vs 13.4, corporate −48.1 vs −54.0.",
+      "metrics": {
+        "transmission": [
+          584,
+          292.1
+        ],
+        "distribution": [
+          132,
+          127.9
+        ],
+        "renewables": [
+          332.1,
+          275.6
+        ],
+        "flexibility": [
+          103.4,
+          13.4
+        ],
+        "corporate": [
+          -48.1,
+          -54.0
+        ],
+        "unit": "GBP m current/prior adjusted"
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Sum of rounded current rows 1,103.4. Networks subtotal excludes other activities; 25% NCI treatment differs on reported basis.",
+      "original_url": "https://www.sse.com/media/jufdibx4/hy26-27-interim-results-statement.pdf",
+      "publisher": "SSE plc",
+      "document_date": "2026-11-18",
+      "retrieved_at": "2026-12-27T16:05:42.822080+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-SSE03",
+      "entities": [
+        "SSE"
+      ],
+      "source_id": "sse",
+      "locator": "PDF p7, adjusted investment and capex table",
+      "scope": "Group adjusted basis, net of SHET 25% NCI",
+      "reporting_period": "6m to 30 Sep 2026; group and segment, comparatives restated where indicated",
+      "observation": "Total 2,563.6 vs 1,570.1; 1,833.1 was networks (1,360.9 Transmission, 472.2 Distribution); Renewables 527.8, Thermal 151.0, Customer Solutions 20.4, Markets 5.3, corporate 26.0.",
+      "metrics": {
+        "group": [
+          2563.6,
+          1570.1
+        ],
+        "transmission": 1360.9,
+        "distribution": 472.2,
+        "renewables": 527.8,
+        "thermal": 151.0,
+        "customer_solutions": 20.4,
+        "markets": 5.3,
+        "corporate": 26.0,
+        "unit": "GBP m adjusted capex plus acquisitions"
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Current child values total 2,563.6; excludes minority interest, unlike 3,306.8 reported capex. Not UK GVA.",
+      "original_url": "https://www.sse.com/media/jufdibx4/hy26-27-interim-results-statement.pdf",
+      "publisher": "SSE plc",
+      "document_date": "2026-11-18",
+      "retrieved_at": "2026-12-27T16:05:42.822080+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-SSE04",
+      "entities": [
+        "SSE"
+      ],
+      "source_id": "sse",
+      "locator": "PDF p4, operational KPIs",
+      "scope": "SSEN asset and capacity measures; group renewables",
+      "reporting_period": "6m to 30 Sep 2026; group and segment, comparatives restated where indicated",
+      "observation": "Gross network RAV 17,874 at 100% basis (Transmission 10,765, Distribution 7,109); half-year renewable output 6.5 TWh vs 5.4 TWh comparator; connected renewables in transmission network area 10.9 GW.",
+      "metrics": {
+        "network_rav": 17874,
+        "tx_rav": 10765,
+        "distribution_rav": 7109,
+        "unit": "GBP m gross RAV",
+        "renewable_output_current_prior_TWh": [
+          6.5,
+          5.4
+        ],
+        "connected_capacity_GW": 10.9
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "RAV stock different than spend. Output period and capacity stock not additive; footnotes include storage and constrained-off wind.",
+      "original_url": "https://www.sse.com/media/jufdibx4/hy26-27-interim-results-statement.pdf",
+      "publisher": "SSE plc",
+      "document_date": "2026-11-18",
+      "retrieved_at": "2026-12-27T16:05:42.822080+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-SSE05",
+      "entities": [
+        "SSE"
+      ],
+      "source_id": "sse",
+      "locator": "PDF p2–3, p8 strategic plan",
+      "scope": "Group 5-year plan to 2029/30; CEO Martin Pibworth at release",
+      "reporting_period": "6m to 30 Sep 2026; group and segment, comparatives restated where indicated",
+      "observation": "All 11 major transmission projects under construction wholly or partly; Dogger Bank A commissioning, 52 turbines installed on B, C cable installation nearing completion. £33bn plan with ~£27bn regulated networks; FY27 capex forecast >£5bn.",
+      "metrics": {
+        "transmission_projects": 11,
+        "Dogger_B_turbines": 52,
+        "plan_GBP_bn": 33,
+        "regulated_GBP_bn_approx": 27,
+        "FY27_capex_expectation_GBP_bn_gt": 5
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported progress and management plan",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Project stage, group target and operational installed turbines distinct; not full commissioning or spend forecast realised.",
+      "original_url": "https://www.sse.com/media/jufdibx4/hy26-27-interim-results-statement.pdf",
+      "publisher": "SSE plc",
+      "document_date": "2026-11-18",
+      "retrieved_at": "2026-12-27T16:05:42.822080+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-SSE06",
+      "entities": [
+        "SSE"
+      ],
+      "source_id": "ssefd",
+      "locator": "PDF p6, table 1",
+      "scope": "Scottish Hydro Electric Transmission licensee, not all SSE",
+      "reporting_period": "2026–31 SHET regulated licensee",
+      "observation": "Ofgem allowed 3,460.7 core baseline against 4,025.5 submitted; separate pre-construction, pass-through, innovation and UIOLI funding.",
+      "metrics": {
+        "core_allowed": 3460.7,
+        "submitted": 4025.5,
+        "unit": "GBP m 2023/24 prices"
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Not same denominator as SSE plan or gross RAV.",
+      "original_url": "https://www.ofgem.gov.uk/sites/default/files/2025-12/RIIO-3-Final-Determinations-SHET.pdf",
+      "publisher": "Ofgem",
+      "document_date": "2025-12-04",
+      "retrieved_at": "2026-12-27T16:06:33.988973+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-EDF01",
+      "entities": [
+        "EDF Energy"
+      ],
+      "source_id": "edf",
+      "locator": "UK results; nuclear production section",
+      "scope": "UK EDF businesses CY2025; generating stations",
+      "reporting_period": "CY2025 UK business, plans 2026–28",
+      "observation": "UK EBITDA £1.9bn vs £2.9bn; total nuclear output 32.9 TWh, 12% below previous year, principally Hartlepool outage; issuer identifies lower realised prices as other earnings driver.",
+      "metrics": {
+        "UK_EBITDA_GBP_bn": [
+          1.9,
+          2.9
+        ],
+        "nuclear_output_TWh": 32.9,
+        "decline_percent": 12
+      },
+      "classification": "new elements from previously retained source",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "candidate current response differs from retained revision; do not replace or reactivate",
+      "limitation": "Retained P5.9 EBITDA/output anchors not new facts; additional outage/price mechanism and scope. EDF demand denominator differs from DESNZ total demand.",
+      "original_url": "https://www.edfenergy.com/media-centre/edf-backing-electric-britain-15bn-investment-planned-2026",
+      "publisher": "EDF",
+      "document_date": "2026-02-20",
+      "retrieved_at": "2026-12-27T16:05:42.822544+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-EDF02",
+      "entities": [
+        "EDF Energy"
+      ],
+      "source_id": "edf",
+      "locator": "Major projects / Hinkley Point C and Sizewell C sections",
+      "scope": "UK nuclear new build, project shares and supply roles",
+      "reporting_period": "CY2025 UK business, plans 2026–28",
+      "observation": "HPC 76.7% EDF share in issuer release; Unit 2 dome lifted July 2025; Unit 1 operating target 2030. Sizewell C 12.5% stake, supply via Framatome, Arabelle Solutions, EPR Engineering and EDF Nuclear Services.",
+      "metrics": {
+        "HPC_EDF_pct": 76.7,
+        "SZC_EDF_pct": 12.5,
+        "HPC_Unit1_target_year": 2030
+      },
+      "classification": "new elements from previously retained source",
+      "measurement_or_event_state": "reported milestone/target and announced role",
+      "source_status": "candidate current response differs from retained revision; do not replace or reactivate",
+      "limitation": "No workshare value or project completion. Named group suppliers, not necessarily arm-length contracts or procurement opportunity.",
+      "original_url": "https://www.edfenergy.com/media-centre/edf-backing-electric-britain-15bn-investment-planned-2026",
+      "publisher": "EDF",
+      "document_date": "2026-02-20",
+      "retrieved_at": "2026-12-27T16:05:42.822544+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-EDF03",
+      "entities": [
+        "EDF Energy"
+      ],
+      "source_id": "edf",
+      "locator": "Customers / Sunday Saver programme",
+      "scope": "EDF UK reported scheme, CY2025",
+      "reporting_period": "CY2025 UK business, plans 2026–28",
+      "observation": "Supplier reports more than 260,000 participants, £5.2m bill savings and over 17m free hours through demand shifting.",
+      "metrics": {
+        "participants_gt": 260000,
+        "savings_GBP_m": 5.2,
+        "free_hours_gt_m": 17
+      },
+      "classification": "new elements from previously retained source",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "candidate current response differs from retained revision; do not replace or reactivate",
+      "limitation": "Issuer estimates; no household/control-group denominator or audited attribution.",
+      "original_url": "https://www.edfenergy.com/media-centre/edf-backing-electric-britain-15bn-investment-planned-2026",
+      "publisher": "EDF",
+      "document_date": "2026-02-20",
+      "retrieved_at": "2026-12-27T16:05:42.822544+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-EDF04",
+      "entities": [
+        "EDF Energy"
+      ],
+      "source_id": "edf",
+      "locator": "Existing nuclear fleet; lifetime section",
+      "scope": "UK operating assets",
+      "reporting_period": "CY2025 UK business, plans 2026–28",
+      "observation": "Heysham 1 and Hartlepool forecast lifetimes extended to March 2028; Sizewell B 20-year potential extension 2035–55 depends on commercial arrangement and would unlock £800m investment.",
+      "metrics": {
+        "target_start": 2035,
+        "target_end": 2055,
+        "conditional_investment_GBP_m": 800
+      },
+      "classification": "new elements from previously retained source",
+      "measurement_or_event_state": "reported plan, conditional",
+      "source_status": "candidate current response differs from retained revision; do not replace or reactivate",
+      "limitation": "Life-extension dates as announced February 2026; not confirmed regulatory consent or realised spend.",
+      "original_url": "https://www.edfenergy.com/media-centre/edf-backing-electric-britain-15bn-investment-planned-2026",
+      "publisher": "EDF",
+      "document_date": "2026-02-20",
+      "retrieved_at": "2026-12-27T16:05:42.822544+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-EDF05",
+      "entities": [
+        "EDF Energy"
+      ],
+      "source_id": "edfnew",
+      "locator": "Page body, 8 Dec 2026",
+      "scope": "Hinkley Point C project",
+      "reporting_period": "2026 project progress",
+      "observation": "Project CEO Mark Hartley gives dated update on 2026 construction. No measured progress from video itself extracted.",
+      "metrics": {},
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Do not infer milestone or commercial operation; leadership specific to project only.",
+      "original_url": "https://www.edfenergy.com/energy/nuclear-new-build-projects/hinkley-point-c/news-views/new-video-hinkley-point-c-update",
+      "publisher": "EDF",
+      "document_date": "2026-12-08",
+      "retrieved_at": "2026-12-27T16:06:37.437670+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-EDF06",
+      "entities": [
+        "EDF Energy"
+      ],
+      "source_id": "edfsup",
+      "locator": "Supplier/local business page, value and local spend paragraphs",
+      "scope": "HPC project; UK supplier share and South West spend",
+      "reporting_period": "undated page as inspected; construction project, not annual results",
+      "observation": "Issuer says 64% of project value goes to British businesses and £5.3bn spent directly with South West firms.",
+      "metrics": {
+        "UK_value_share_pct": 64,
+        "South_West_spend_GBP_bn": 5.3
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Undated promotional cumulative spend, not current period GVA or independently confirmed; no named supplier inferred.",
+      "original_url": "https://www.edfenergy.com/energy/nuclear-new-build-projects/hinkley-point-c/for-suppliers-and-local-businesses",
+      "publisher": "EDF",
+      "document_date": null,
+      "retrieved_at": "2026-12-27T16:06:37.562569+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-NES01",
+      "entities": [
+        "NESO"
+      ],
+      "source_id": "neso",
+      "locator": "PDF p31, income statement commentary",
+      "scope": "NESO group/regulatory FY to 31 March, UK statutory GBP",
+      "reporting_period": "year to 31 Mar 2026; approval 8 Dec 2026, later events separately",
+      "observation": "Revenue £3,824m vs £2,904m; operating costs £3,945m vs £3,314m; operating loss £127m vs £409m. £3,720m vs £2,820m revenue from balancing/operation including recovery of internal costs.",
+      "metrics": {
+        "revenue": [
+          3824,
+          2904
+        ],
+        "operating_costs": [
+          3945,
+          3314
+        ],
+        "operating_loss": [
+          -127,
+          -409
+        ],
+        "balancing_operation_revenue": [
+          3720,
+          2820
+        ],
+        "unit": "GBP m current/prior"
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Regulated cost recovery/timing difference, not competitive margin. Financial year and ownership history differ from predecessors.",
+      "original_url": "https://www.neso.energy/document/391866/download",
+      "publisher": "National Energy System Operator Ltd",
+      "document_date": "2026-12-08",
+      "retrieved_at": "2026-12-27T16:05:42.822917+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-NES02",
+      "entities": [
+        "NESO"
+      ],
+      "source_id": "neso",
+      "locator": "PDF p29–30, Financial Review",
+      "scope": "NESO cost recovery and network operation",
+      "reporting_period": "year to 31 Mar 2026; approval 8 Dec 2026, later events separately",
+      "observation": "Transition to 100% fast-money financing fund; bill component from £6.46 to £9.32; legacy RAV at separation ~£477m run off over seven years. BSUoS forecast tariffs may create temporary over/under recoveries.",
+      "metrics": {
+        "annual_domestic_bill_component_GBP": [
+          9.32,
+          6.46
+        ],
+        "prior_RAV_GBP_m_approx": 477,
+        "runoff_years": 7
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Bill estimate not wholesale energy total; no new addition to legacy RAV other than indexation; not shareholder margin.",
+      "original_url": "https://www.neso.energy/document/391866/download",
+      "publisher": "National Energy System Operator Ltd",
+      "document_date": "2026-12-08",
+      "retrieved_at": "2026-12-27T16:05:42.822917+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-NES03",
+      "entities": [
+        "NESO"
+      ],
+      "source_id": "neso",
+      "locator": "PDF p12, Connections Reform",
+      "scope": "GB queue reforms FY26",
+      "reporting_period": "year to 31 Mar 2026; approval 8 Dec 2026, later events separately",
+      "observation": "Reordering unlocked progression of approx 283 GW generation/storage and 99 GW demand; aggregate metric 381.5 GW.",
+      "metrics": {
+        "generation_storage_GW_approx": 283,
+        "demand_GW_approx": 99,
+        "reported_total_GW": 381.5
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Queue progression not energised or firm connection. Rounded children 382 vs 381.5; do not add supply and demand to infer installed capacity.",
+      "original_url": "https://www.neso.energy/document/391866/download",
+      "publisher": "National Energy System Operator Ltd",
+      "document_date": "2026-12-08",
+      "retrieved_at": "2026-12-27T16:05:42.822917+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-NES04",
+      "entities": [
+        "NESO"
+      ],
+      "source_id": "neso",
+      "locator": "PDF p35 going concern; p124 accounts approval; p74 board",
+      "scope": "NESO, post-reporting events",
+      "reporting_period": "year to 31 Mar 2026; approval 8 Dec 2026, later events separately",
+      "observation": "DESNZ working capital facility raised from £700m to £1.7bn; Oct/Nov 2026 balancing costs exceeded forecast, directors identified possible further facility increases/tariff reset. CEO Fintan Slye stepped down 2 Dec 2026.",
+      "metrics": {
+        "prior_facility_GBP_m": 700,
+        "increased_GBP_m": 1700
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "post-reporting event and conditional response",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Not FY26 actual spend or failure. Going concern judgement as of 8 Dec. Verify successor effective leadership.",
+      "original_url": "https://www.neso.energy/document/391866/download",
+      "publisher": "National Energy System Operator Ltd",
+      "document_date": "2026-12-08",
+      "retrieved_at": "2026-12-27T16:05:42.822917+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-NES05",
+      "entities": [
+        "NESO"
+      ],
+      "source_id": "bal",
+      "locator": "PDF p11 section 4, figure 1",
+      "scope": "GB licence C9 Balancing Services RY25/26 subset",
+      "reporting_period": "regulatory year 1 Apr 2025–31 Mar 2026",
+      "observation": "Spend £956,875,304.55 vs £891,887,599.01; reserve spend −3%, stability approx +30%.",
+      "metrics": {
+        "spend_GBP": [
+          956875304.55,
+          891887599.01
+        ],
+        "reserve_change_pct": -3,
+        "stability_change_pct_approx": 30
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Subset of all balancing costs, not additional amount to £3.1bn; report scope and adjustment differ.",
+      "original_url": "https://www.neso.energy/document/390951/download",
+      "publisher": "NESO",
+      "document_date": "2026-10-27 (effective date, v2.0)",
+      "retrieved_at": "2026-12-27T16:05:42.823949+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-NES06",
+      "entities": [
+        "NESO"
+      ],
+      "source_id": "balblog",
+      "locator": "3 Nov 2026 article; costs and constraints paragraphs",
+      "scope": "GB total balancing costs FY25/26 and constraint mechanism",
+      "reporting_period": "2025/26 GB balancing costs; forecasts to 2030 separate",
+      "observation": "Chief economist describes £3.1bn total cost, ~two-thirds thermal constraints; regional generation/demand and network capacity drive redispatch. Example: north/south bottleneck, high gas prices affect offers.",
+      "metrics": {
+        "all_balancing_cost_GBP_bn": 3.1,
+        "approx_constraint_share": "two thirds",
+        "typical_bill_share_pct": 4.3
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Issuer analysis, not causal estimate for a specific project. Future decline after new network conditional. Distinguish £956.9m C9 subset.",
+      "original_url": "https://www.neso.energy/news/balancing-act",
+      "publisher": "NESO",
+      "document_date": "2026-11-03",
+      "retrieved_at": "2026-12-27T16:05:42.824337+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-CEN01",
+      "entities": [
+        "Centrica"
+      ],
+      "source_id": "centricaara",
+      "locator": "PDF p2 and p4–5, results tables",
+      "scope": "Group H1 2026/25, adjusted vs statutory",
+      "reporting_period": "six months to 30 Jun 2026; group / named units; check statement date from p2",
+      "observation": "Adjusted EBITDA 737 vs 900; adjusted operating profit 497 vs 549; statutory operating profit 710 vs −69; free cash flow −570 vs 244; capital investment cash outflow 698 vs 244.",
+      "metrics": {
+        "adj_EBITDA": [
+          737,
+          900
+        ],
+        "adj_op_profit": [
+          497,
+          549
+        ],
+        "stat_op_profit": [
+          710,
+          -69
+        ],
+        "FCF": [
+          -570,
+          244
+        ],
+        "capex_outflow": [
+          698,
+          244
+        ],
+        "unit": "GBP m current/prior"
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Different accounting bases; global Group not UK energy supply GVA.",
+      "original_url": "https://www.centrica.com/media/5ynb1icj/centrica-plc-2026-interim-results-announcement.pdf",
+      "publisher": "Centrica plc",
+      "document_date": "2026-07-23",
+      "retrieved_at": "2026-12-27T16:06:33.989771+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-CEN02",
+      "entities": [
+        "Centrica"
+      ],
+      "source_id": "centricaara",
+      "locator": "PDF p2–4, strategic and operating results",
+      "scope": "Group retail, optimisation, infrastructure portfolios",
+      "reporting_period": "six months to 30 Jun 2026; group / named units; check statement date from p2",
+      "observation": "Retail APM £0.3bn, Optimisation £0.1bn, Infrastructure £0.4bn; infrastructure affected by Spirit Energy divestments and output outages. Regulated/contracted portfolio expands through Meter Asset Provider, Grain LNG, Sizewell C and Severn CCGT.",
+      "metrics": {
+        "rounded_segment_EBITDA_GBP_bn": [
+          0.3,
+          0.1,
+          0.4
+        ],
+        "rateable_infrastructure_EBITDA_GBP_m": 88
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Rounded units not exact group sum; no individual contract values; dates/ownership distinct.",
+      "original_url": "https://www.centrica.com/media/5ynb1icj/centrica-plc-2026-interim-results-announcement.pdf",
+      "publisher": "Centrica plc",
+      "document_date": "2026-07-23",
+      "retrieved_at": "2026-12-27T16:06:33.989771+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-CEN03",
+      "entities": [
+        "Centrica"
+      ],
+      "source_id": "centricaara",
+      "locator": "PDF p2, p5 transformation programme; p4 outlook",
+      "scope": "Group transformation and strategy",
+      "reporting_period": "six months to 30 Jun 2026; group / named units; check statement date from p2",
+      "observation": "£92m H1 transformation investment; 2030 adjusted EBITDA target £2bn; Chris O’Shea Group CEO at release.",
+      "metrics": {
+        "transformation_investment_GBP_m": 92,
+        "2030_adj_EBITDA_target_GBP_bn": 2
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "actual investment and future target",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Management plan; existing SAP project is a distinct supplier announcement. No assertion of realised savings or CIO buyer.",
+      "original_url": "https://www.centrica.com/media/5ynb1icj/centrica-plc-2026-interim-results-announcement.pdf",
+      "publisher": "Centrica plc",
+      "document_date": "2026-07-23",
+      "retrieved_at": "2026-12-27T16:06:33.989771+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-OCT01",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "source_id": "oct",
+      "locator": "PDF p4 and p8, CFO review",
+      "scope": "FY25 consolidated group global",
+      "reporting_period": "year to 30 Apr 2025, group and explicitly scoped UK / international measures",
+      "observation": "Revenue £13.7bn (+10%); EBITDA −£93m vs +£136m, adjusted underlying £90m vs £290m; net loss £255m vs net income £83m; cash/net assets each ~£1.5bn.",
+      "metrics": {
+        "revenue_GBP_bn": 13.7,
+        "reported_EBITDA_GBP_m": [
+          -93,
+          136
+        ],
+        "underlying_EBITDA_GBP_m": [
+          90,
+          290
+        ],
+        "net_income_GBP_m": [
+          -255,
+          83
+        ],
+        "cash_GBP_bn": 1.5,
+        "net_assets_GBP_bn": 1.5
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Reported/underlying bridge includes EPG £70m and WAMA £74m plus other adjustments; do not assume exact bridge from these two items alone.",
+      "original_url": "https://octopusenergy.group/static/documents/OEGL_Financial_statements_Annual_Report_FY25.pdf",
+      "publisher": "Octopus Energy Group Ltd",
+      "document_date": "2025-10-31 (accounts approval)",
+      "retrieved_at": "2026-12-27T16:05:42.828834+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-OCT02",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "source_id": "oct",
+      "locator": "PDF p6, strategy and UK retail, footnote 4",
+      "scope": "30 Apr 2025 domestic UK vs global counts",
+      "reporting_period": "year to 30 Apr 2025, group and explicitly scoped UK / international measures",
+      "observation": "UK 7.6m customers vs 6.7m; 13.9m domestic UK meters vs 12.5m; total 16.4m global meters; 24% Jan 2025 reported share meter basis; Intelligent Octopus distributed capacity ~1.7 GW.",
+      "metrics": {
+        "UK_customers_m": [
+          7.6,
+          6.7
+        ],
+        "UK_meters_m": [
+          13.9,
+          12.5
+        ],
+        "global_meters_m": 16.4,
+        "market_share_meters_pct_Jan2025": 24,
+        "flex_capacity_GW": 1.7
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Meter count not household count; market share dated and cited secondary basis; later E.ON/OVO combination changes market, no current rank extrapolated.",
+      "original_url": "https://octopusenergy.group/static/documents/OEGL_Financial_statements_Annual_Report_FY25.pdf",
+      "publisher": "Octopus Energy Group Ltd",
+      "document_date": "2025-10-31 (accounts approval)",
+      "retrieved_at": "2026-12-27T16:05:42.828834+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-OCT03",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "source_id": "oct",
+      "locator": "PDF p7–8, low-carbon services and OE Gen",
+      "scope": "Group and UK EV fleet, FY25; portfolio global",
+      "reporting_period": "year to 30 Apr 2025, group and explicitly scoped UK / international measures",
+      "observation": "Approximately 903k smart meters and 65k low carbon devices installed across UK/Europe; UK leased EV fleet >27,500; metering revenue £164m vs £83m, other services £222m vs £72m; OE Gen AUM £6.8bn in 21 countries, not owned generation revenue.",
+      "metrics": {
+        "installed_meters_approx": 903000,
+        "devices_approx": 65000,
+        "UK_EV_fleet_gt": 27500,
+        "metering_revenue_GBP_m": [
+          164,
+          83
+        ],
+        "other_services_revenue_GBP_m": [
+          222,
+          72
+        ],
+        "AUM_GBP_bn": 6.8
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Installed flows vs owned assets vs third-party managed funds; never add to sector output.",
+      "original_url": "https://octopusenergy.group/static/documents/OEGL_Financial_statements_Annual_Report_FY25.pdf",
+      "publisher": "Octopus Energy Group Ltd",
+      "document_date": "2025-10-31 (accounts approval)",
+      "retrieved_at": "2026-12-27T16:05:42.828834+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-OCT04",
+      "entities": [
+        "Octopus Energy Group",
+        "Kraken"
+      ],
+      "source_id": "oct",
+      "locator": "PDF p6–7, Kraken; footnotes 5–6; p3",
+      "scope": "FY25 group subsidiary Kraken before planned split",
+      "reporting_period": "year to 30 Apr 2025, group and explicitly scoped UK / international measures",
+      "observation": "44.2m live accounts including 19m group internal; cARR £422m includes £112m internal; third-party recurring licensing revenue £102m. Named completions EDF Energy, Portsmouth Water, Energy Queensland; National Grid partnership explicitly US NY/MA, TalkTalk UK signed Feb 2025.",
+      "metrics": {
+        "live_accounts_m": 44.2,
+        "internal_live_accounts_m": 19,
+        "cARR_GBP_m": 422,
+        "internal_cARR_GBP_m": 112,
+        "non_group_licensing_revenue_GBP_m": 102
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "p3 describes 73m contracted and footnote inconsistently calls them live; do not substitute for dated FY25 44.2m. cARR ≠ realised revenue; no UK National Grid customer binding.",
+      "original_url": "https://octopusenergy.group/static/documents/OEGL_Financial_statements_Annual_Report_FY25.pdf",
+      "publisher": "Octopus Energy Group Ltd",
+      "document_date": "2025-10-31 (accounts approval)",
+      "retrieved_at": "2026-12-27T16:05:42.828834+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-OCT05",
+      "entities": [
+        "Octopus Energy Group",
+        "Kraken"
+      ],
+      "source_id": "krakendeal",
+      "locator": "29 Dec 2025 announcement, funding and ownership paragraphs",
+      "scope": "Group proposed demerger and investment round",
+      "reporting_period": "dated investment round/de-merger announcement, expected split",
+      "observation": "Kraken announced ~$1bn equity round at $8.65bn valuation; another $320m into Octopus; expected Octopus stake 13.7% after split. Investors led by D1 Capital Partners; Ontario Teachers, Fidelity International, Durable Capital named.",
+      "metrics": {
+        "Kraken_round_USD_bn_approx": 1,
+        "valuation_USD_bn": 8.65,
+        "Octopus_round_USD_m": 320,
+        "post_split_stake_pct": 13.7
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "announced round and expected share",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Not proof demerger completed or valuation current; obtain legal completion and current shareholder register.",
+      "original_url": "https://www.kraken.tech/press-releases/octopus-energy-group-to-spin-out-kraken-at-valuation-of-usd8-65bn",
+      "publisher": "Kraken",
+      "document_date": "2025-12-29",
+      "retrieved_at": "2026-12-27T16:06:37.103966+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-EON01",
+      "entities": [
+        "E.ON Next",
+        "Kraken"
+      ],
+      "source_id": "krakeneon",
+      "locator": "Case study, Getting the foundation right / migration model",
+      "scope": "E.ON Next UK platform migration June 2020–June 2022",
+      "reporting_period": "June 2020–June 2022, supplier-authored undated",
+      "observation": "Vendor reports 5.8m customers migrated to Kraken Customer via iterative cohort rollout.",
+      "metrics": {
+        "migrated_customers_m": 5.8
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Vendor self-report; not current account size or contractual price.",
+      "original_url": "https://www.kraken.tech/case-studies/eon-next",
+      "publisher": "Kraken",
+      "document_date": null,
+      "retrieved_at": "2026-12-27T16:06:37.272441+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-EON02",
+      "entities": [
+        "E.ON Next",
+        "Kraken"
+      ],
+      "source_id": "krakenflex",
+      "locator": "Case study, scaling flexibility and early results",
+      "scope": "E.ON Next residential flex UK, April 2025 launch and initial period",
+      "reporting_period": "April 2025 launch and early delivery, supplier-authored undated",
+      "observation": "Vendor reports 12,000 assets onboarded in 9 months and 80% tariff customer satisfaction; EV optimisation linked to wholesale prices and integrated billing.",
+      "metrics": {
+        "assets_onboarded": 12000,
+        "months": 9,
+        "customer_satisfaction_pct": 80
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Sample/definition and independently audited savings unknown; not group-wide rollout or actual margin.",
+      "original_url": "https://www.kraken.tech/case-studies/eon-next-residential-flexibility",
+      "publisher": "Kraken",
+      "document_date": null,
+      "retrieved_at": "2026-12-27T16:06:37.252134+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-EON03",
+      "entities": [
+        "E.ON Next",
+        "OVO"
+      ],
+      "source_id": "eoncma",
+      "locator": "Statutory timetable, Phase 1 clearance 1 Oct",
+      "scope": "E.ON SE via E.ON UK Ltd; OVO Energy Ltd acquisition",
+      "reporting_period": "clearance decision; case page subsequently updated",
+      "observation": "CMA cleared anticipated acquisition on 1 Oct 2026; full decision published 6 Oct.",
+      "metrics": {},
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Clearance not completion; E.ON Next brand not necessarily acquiring legal entity. OVO prior redirect hold remains.",
+      "related_source_ids": [
+        "eondecision"
+      ],
+      "original_url": "https://www.gov.uk/cma-cases/eon-slash-ovo-merger-inquiry",
+      "publisher": "Competition and Markets Authority",
+      "document_date": "2026-10-01",
+      "retrieved_at": "2026-12-27T16:08:34.451673+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-EON04",
+      "entities": [
+        "E.ON Next",
+        "OVO"
+      ],
+      "source_id": "eonweb",
+      "locator": "Issuer press release 8 Oct 2026, opening",
+      "scope": "E.ON UK and OVO — issuer says transaction closed",
+      "reporting_period": "UK issuer announcement, explicit publication restriction",
+      "observation": "E.ON reported completion on 8 Oct 2026; no immediate tariff/service changes; Chris Norbury CEO of E.ON UK at date.",
+      "metrics": {},
+      "classification": "held web-rendered candidate",
+      "measurement_or_event_state": "reported completed event, governance hold",
+      "source_status": "HELD for primary bytes and rights/claim review",
+      "limitation": "Web-only and explicit issuer rights restriction — reference held pending Source owner, seek register or unrestricted primary corroboration. No shared customer count.",
+      "original_url": "https://news.eonenergy.com/news/e-on-completes-acquisition-of-ovo",
+      "publisher": "E.ON UK",
+      "document_date": "2026-10-08",
+      "retrieved_at": "2026-12-27",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-GAS01",
+      "entities": [
+        "National Gas"
+      ],
+      "source_id": "gasara",
+      "locator": "PDF p98 consolidated income statement, p3 capex/RAV",
+      "scope": "National Gas Transmission plc group FY26/25",
+      "reporting_period": "year ended 31 Mar 2026; approval date; consolidated reporting perimeter",
+      "observation": "Revenue 1,625 vs 1,551; statutory operating profit 695 vs 595; pre-exceptional 691 vs 654. Capex 690 vs 576; RAV 7,953 vs 7,612.",
+      "metrics": {
+        "revenue": [
+          1625,
+          1551
+        ],
+        "stat_op_profit": [
+          695,
+          595
+        ],
+        "pre_exceptional_profit": [
+          691,
+          654
+        ],
+        "capex": [
+          690,
+          576
+        ],
+        "RAV": [
+          7953,
+          7612
+        ],
+        "unit": "GBP m current/prior"
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Regulated RAV balance, capex flow and regulated vs group economics separate; no UK output conversion.",
+      "original_url": "https://www.nationalgas.com/sites/default/files/documents/National%20Gas%20Annual%20Report%20and%20Accounts%202025-26.pdf",
+      "publisher": "National Gas Transmission plc",
+      "document_date": "2026-07-15",
+      "retrieved_at": "2026-12-27T16:06:33.986930+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-GAS02",
+      "entities": [
+        "National Gas"
+      ],
+      "source_id": "gasara",
+      "locator": "PDF p3, p6, p10–11 main operating scope",
+      "scope": "GB NTS and separate metering business",
+      "reporting_period": "year ended 31 Mar 2026; approval date; consolidated reporting perimeter",
+      "observation": "99.99% network reliability; c.4.6m managed gas meters vs 5.4m, 2,245 employees vs 2,124 (including specified workforce scope). Operates NTS with four GDN interface operators Cadent, SGN, WWU and NGN. Jon Butterworth CEO at signing.",
+      "metrics": {
+        "reliability_pct": 99.99,
+        "managed_meters_m": [
+          4.6,
+          5.4
+        ],
+        "employees": [
+          2245,
+          2124
+        ]
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Meter counts are not households; GDN interfaces not named supply contracts. CEO approval date not assurance of present role.",
+      "original_url": "https://www.nationalgas.com/sites/default/files/documents/National%20Gas%20Annual%20Report%20and%20Accounts%202025-26.pdf",
+      "publisher": "National Gas Transmission plc",
+      "document_date": "2026-07-15",
+      "retrieved_at": "2026-12-27T16:06:33.986930+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-GAS03",
+      "entities": [
+        "National Gas"
+      ],
+      "source_id": "gasara",
+      "locator": "Printed pp6, 10–11, Chair and CEO reviews",
+      "scope": "Hydrogen trial and Project Union development",
+      "reporting_period": "year ended 31 Mar 2026; approval date; consolidated reporting perimeter",
+      "observation": "Company reports a 2% green hydrogen blend trial and £165m (2025/26 prices) early-design funding for first three phases of Project Union; separately identifies Centrica, Equinor and SSE Thermal as partners for the Humber hydrogen-development concept.",
+      "metrics": {
+        "test_blend_pct": 2,
+        "project_development_funding_GBP_m_2025_26_prices": 165
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Development funding not commercial deployment or a contract; check exact project and currency price bases for component split.",
+      "original_url": "https://www.nationalgas.com/sites/default/files/documents/National%20Gas%20Annual%20Report%20and%20Accounts%202025-26.pdf",
+      "publisher": "National Gas Transmission plc",
+      "document_date": "2026-07-15",
+      "retrieved_at": "2026-12-27T16:06:33.986930+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-GAS04",
+      "entities": [
+        "National Gas"
+      ],
+      "source_id": "gasfd",
+      "locator": "PDF p86–87, tables 6–7",
+      "scope": "Regulated national gas transmission RIIO-GT3",
+      "reporting_period": "2026–31 GT; price base 2023/24",
+      "observation": "Baseline totex FD 3,197.6 vs 4,052.4 submission; ex-UIOLI core 3,156.9; broader ex ante 4,868.2.",
+      "metrics": {
+        "submitted_baseline": 4052.4,
+        "FD_baseline": 3197.6,
+        "core_ex_UIOLI": 3156.9,
+        "ex_ante": 4868.2,
+        "unit": "GBP m at 2023/24 prices"
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Differing totex perimeters, not actual cash or sector GVA; baseline and ex ante not additive.",
+      "original_url": "https://www.ofgem.gov.uk/sites/default/files/2025-12/RIIO-3-Final-Determinations-GT.pdf",
+      "publisher": "Ofgem",
+      "document_date": "2025-12-04",
+      "retrieved_at": "2026-12-27T16:06:33.988285+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-CAD01",
+      "entities": [
+        "Cadent"
+      ],
+      "source_id": "cadentfd",
+      "locator": "PDF p5 table 1",
+      "scope": "Cadent regulated gas distribution licensee RIIO-GD3",
+      "reporting_period": "2026–31 GD; 2023/24 prices",
+      "observation": "Allowed core baseline 7,284.4; innovation 18.4; pass-through/UIOLI/other 2,827.8; ex ante total 10,130.6.",
+      "metrics": {
+        "core": 7284.4,
+        "innovation": 18.4,
+        "other": 2827.8,
+        "total": 10130.6,
+        "unit": "GBP m 2023/24 prices"
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Different regulatory denominator than upfront core; not spend; no electricity distribution.",
+      "original_url": "https://www.ofgem.gov.uk/sites/default/files/2025-12/RIIO-3-Final-Determinations-Cadent.pdf",
+      "publisher": "Ofgem",
+      "document_date": "2025-12-04",
+      "retrieved_at": "2026-12-27T16:06:33.987867+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-CAD02",
+      "entities": [
+        "Cadent"
+      ],
+      "source_id": "cadentfd",
+      "locator": "Printed pp10–13, paragraphs 2.3–2.4 and 2.10–2.11",
+      "scope": "Cadent PCD regulatory delivery controls",
+      "reporting_period": "2026–31 GD; 2023/24 prices",
+      "observation": "FWACV metering PCD: 28 metering installations, £53.9m. London Medium Pressure PCD: 15.9km mains replacement, 3.3km abandonment and five governor rebuilds, £88.5m. Both allowances pre ongoing efficiency adjustment; London deliverables due by price-control period end.",
+      "metrics": {
+        "FWACV_installations": 28,
+        "FWACV_allowance_GBP_m": 53.9,
+        "London_mains_replaced_km": 15.9,
+        "London_mains_abandoned_km": 3.3,
+        "London_governors": 5,
+        "London_allowance_GBP_m": 88.5
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Use as evidence of delivery-conditioned cost controls only; verify exact licence deliverable IDs before any profile display; do not infer completion.",
+      "original_url": "https://www.ofgem.gov.uk/sites/default/files/2025-12/RIIO-3-Final-Determinations-Cadent.pdf",
+      "publisher": "Ofgem",
+      "document_date": "2025-12-04",
+      "retrieved_at": "2026-12-27T16:06:33.987867+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-CAD03",
+      "entities": [
+        "Cadent"
+      ],
+      "source_id": "cadentara",
+      "locator": "PDF p4, financial highlights; p14 digital leakage",
+      "scope": "FY26 Cadent Gas group, explicitly query-bearing source",
+      "reporting_period": "year to 31 Mar 2026; approval date; query-bearing official linked original — hold",
+      "observation": "Candidate disclosure revenue £2,490m vs £2,172m; operating profit £889m vs £645m; adjusted EBITDA £1,421m vs £1,180m. Digital analytics and detection model targets leakage management.",
+      "metrics": {
+        "revenue": [
+          2490,
+          2172
+        ],
+        "op_profit": [
+          889,
+          645
+        ],
+        "adjusted_EBITDA": [
+          1421,
+          1180
+        ],
+        "unit": "GBP m current/prior"
+      },
+      "classification": "held primary candidate",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "HELD — query-bearing locator, not admitted; no normalised substitution",
+      "limitation": "Exact linked source query-bearing, held entirely; no figures admitted or claimed nonheld; find approved non-query original.",
+      "original_url": "https://cadentgas.com/getContentAsset/b89af1b9-6c8c-487d-9978-36c898d5f380/1edc10b3-193a-4a87-9cfc-cbb68531e06b/Cadent-Gas-Ltd-Annual-Report-and-Accounts-2025_26.pdf?language=en",
+      "publisher": "Cadent Gas Ltd",
+      "document_date": "2026-06-25",
+      "retrieved_at": "2026-12-27T16:06:33.987383+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-SPT01",
+      "entities": [
+        "Scottish Power Transmission"
+      ],
+      "source_id": "spt",
+      "locator": "PDF p5 table 1",
+      "scope": "SPT licensee, 2023/24 price base, 2026–31",
+      "reporting_period": "2026–31 SPT; regulator not issuer financials",
+      "observation": "Ofgem allowed core 1,999.4 vs 2,224.2 submitted; broader ex ante 3,548.3. Other components include 154.9 preconstruction, 22.5 NIA, 470.9 pass through, 572.9 UIOLI and 327.6 volume drivers.",
+      "metrics": {
+        "core": 1999.4,
+        "submitted": 2224.2,
+        "ex_ante": 3548.3,
+        "unit": "GBP m 2023/24 prices"
+      },
+      "classification": "new elements from previously retained source",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "exact retained original revalidated; effective owned Source status and claim-level scope still require review",
+      "limitation": "P5.9 already retained baseline regulatory anchor; new component distinction. SPT not entire ScottishPower group or ENWL.",
+      "original_url": "https://www.ofgem.gov.uk/sites/default/files/2025-12/RIIO-3-Final-Determinations-SPT.pdf",
+      "publisher": "Ofgem",
+      "document_date": "2025-12-04",
+      "retrieved_at": "2026-12-27T16:05:46.714455+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-UU01",
+      "entities": [
+        "United Utilities"
+      ],
+      "source_id": "uu",
+      "locator": "PDF p1 and p9 Financial Review",
+      "scope": "UU Group HY27 / HY26 consolidated, pro forma separate",
+      "reporting_period": "6m to 30 Sep 2026, consolidated group/UU Water RCV explicitly separate",
+      "observation": "Reported revenue 1462.0 vs 1309.2; EBITDA 904.3 vs 803.7; op profit 633.8 vs 561.5. Underlying op profit 578.7 vs 561.5 reported prior, 541.6 pro forma prior.",
+      "metrics": {
+        "reported_revenue": [
+          1462,
+          1309.2
+        ],
+        "reported_EBITDA": [
+          904.3,
+          803.7
+        ],
+        "reported_op_profit": [
+          633.8,
+          561.5
+        ],
+        "underlying_op_profit_current_prior_prior_proforma": [
+          578.7,
+          561.5,
+          541.6
+        ],
+        "unit": "GBP m"
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "+6.9% against pro forma, not prior reported; calendar period not energy GDP; water economics separate.",
+      "original_url": "https://www.unitedutilities.com/globalassets/documents/corporate-documents/1h27-rns-final-combined-website.pdf",
+      "publisher": "United Utilities Group plc",
+      "document_date": "2026-11-12",
+      "retrieved_at": "2026-12-27T16:05:46.864316+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-UU02",
+      "entities": [
+        "United Utilities"
+      ],
+      "source_id": "uu",
+      "locator": "PDF p1–3 highlights and footnote 4; p14 cash flows",
+      "scope": "Group capex, regulated UU Water RCV, balance sheet",
+      "reporting_period": "6m to 30 Sep 2026, consolidated group/UU Water RCV explicitly separate",
+      "observation": "Capex delivered £993m; net capital expenditure £992m and cash from operating activities £696m. UU Water adjusted RCV £17,492m vs £15,980m; group net debt £9,805m vs £9,610m.",
+      "metrics": {
+        "capex_GBP_m": 993,
+        "net_capex_GBP_m": 992,
+        "operating_cash_GBP_m": 696,
+        "water_RCV_GBP_m": [
+          17492,
+          15980
+        ],
+        "net_debt_GBP_m": [
+          9805,
+          9610
+        ]
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Gross versus net capex definitions; RCV not group assets; no assumption of cash conversion.",
+      "original_url": "https://www.unitedutilities.com/globalassets/documents/corporate-documents/1h27-rns-final-combined-website.pdf",
+      "publisher": "United Utilities Group plc",
+      "document_date": "2026-11-12",
+      "retrieved_at": "2026-12-27T16:05:46.864316+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-UU03",
+      "entities": [
+        "United Utilities"
+      ],
+      "source_id": "uu",
+      "locator": "PDF p2, p4 operational review",
+      "scope": "North West water/wastewater issuer reported H1 outcomes",
+      "reporting_period": "6m to 30 Sep 2026, consolidated group/UU Water RCV explicitly separate",
+      "observation": "14 Ml/day further leakage reduction and zero serious pollution incidents in half; CEO Louise Beardmore at release. Company targets ~£11.5bn AMP8 programme and FY27 >£2bn capex.",
+      "metrics": {
+        "leakage_reduction_Ml_per_day": 14,
+        "serious_pollution_incidents": 0,
+        "AMP8_capex_plan_GBP_bn_approx": 11.5,
+        "FY27_capex_guidance_GBP_bn_gt": 2
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Leakage flow reduction not absolute leakage; issuer-defined serious incident, not absence of any incident. Plan not realised.",
+      "original_url": "https://www.unitedutilities.com/globalassets/documents/corporate-documents/1h27-rns-final-combined-website.pdf",
+      "publisher": "United Utilities Group plc",
+      "document_date": "2026-11-12",
+      "retrieved_at": "2026-12-27T16:05:46.864316+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-UU04",
+      "entities": [
+        "United Utilities"
+      ],
+      "source_id": "uuf",
+      "locator": "15 Dec 2026 announcement",
+      "scope": "North West water/wastewater infrastructure",
+      "reporting_period": "additional approved investment, not incurred spend",
+      "observation": "Issuer says additional £750m approved investment after interim results.",
+      "metrics": {
+        "approved_investment_GBP_m": 750
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "approved future investment",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Confirm whether incremental to the £11.5bn and/or £2.5bn reopeners before any addition; not realised spend.",
+      "original_url": "https://corporate.unitedutilities.com/corporate/newsroom/latest-news/united-utilities-to-invest-a-further-750-million-across-the-north-west/",
+      "publisher": "United Utilities",
+      "document_date": "2026-12-15",
+      "retrieved_at": "2026-12-27T16:05:46.938685+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-ENW01",
+      "entities": [
+        "Electricity North West"
+      ],
+      "source_id": "enwlprior",
+      "locator": "PDF p2, p5–6, p10",
+      "scope": "ENWL regulated DNO FY to 31 Mar 2025, NW England",
+      "reporting_period": "year ended 31 Mar 2025; group",
+      "observation": "Network supplies ~2.4m domestic/industrial locations, with around 2,200 staff. Chair described CMA clearance of the Iberdrola transaction near March 2025; Ian Smyth CEO and Chris Johns CFO at period. Cyber resilience and RIIO-ED2 work disclosed.",
+      "metrics": {
+        "locations_m_approx": 2.4,
+        "employees_approx": 2200
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Historical clean PDF; do not infer leadership/current legal ownership without newer clean source.",
+      "original_url": "https://www.enwl.co.uk/globalassets/investor-relations/documents/financial-reports/enw-limited/electricity-north-west-annual-report-and-financial-statements-31-march-2025.pdf",
+      "publisher": "Electricity North West Limited",
+      "document_date": null,
+      "retrieved_at": "2026-12-27T16:06:37.091738+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-ENW02",
+      "entities": [
+        "Electricity North West"
+      ],
+      "source_id": "enwl",
+      "locator": "PDF p3–5 financial review; note 1",
+      "scope": "9m 1 Apr–31 Dec 2025 compared with 12m FY Mar 2025; current ENWL group",
+      "reporting_period": "9m 1 Apr–31 Dec 2025; issuer index dated 1 Apr 2026; query-bearing locator held",
+      "observation": "Company changed financial year to align with Iberdrola; 9m capex additions £310m PPE + £15.4m intangibles (not comparable with 12m); group net debt £1,475.3m vs £1,445.5m restated; separate SPUK RCF £250m and Iberdrola EIB loan guarantee.",
+      "metrics": {
+        "PPE_additions_GBP_m": 310,
+        "intangibles_GBP_m": 15.4,
+        "net_debt_GBP_m": [
+          1475.3,
+          1445.5
+        ],
+        "SPUK_RCF_GBP_m": 250
+      },
+      "classification": "held primary candidate",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "HELD — query-bearing locator, not admitted; no normalised substitution",
+      "limitation": "HELD query-bearing publisher download; no period growth rate, legal entity / ultimate parent mapping verify.",
+      "original_url": "https://www.enwl.co.uk/api/securedownload/download?id=105926",
+      "publisher": "Electricity North West Limited",
+      "document_date": "2026-04-01",
+      "retrieved_at": "2026-12-27T16:06:33.990572+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-SER01",
+      "entities": [
+        "Serica Energy"
+      ],
+      "source_id": "serica",
+      "locator": "PDF p1, results summary",
+      "scope": "Serica Group H1 2026 vs H1 2025, UKCS net production, USD",
+      "reporting_period": "6m to 30 Jun 2026; USD group; net production boepd",
+      "observation": "Production 44,700 vs 24,700 boepd; revenue $677m vs $305m; operating costs 239 vs 156; EBITDAX 301 vs 118; FCF 184 vs 26; net cash 26 vs −57.",
+      "metrics": {
+        "production_boepd": [
+          44700,
+          24700
+        ],
+        "revenue": [
+          677,
+          305
+        ],
+        "operating_costs": [
+          239,
+          156
+        ],
+        "EBITDAX": [
+          301,
+          118
+        ],
+        "FCF": [
+          184,
+          26
+        ],
+        "net_cash": [
+          26,
+          -57
+        ],
+        "unit": "USD m except production"
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Matched periods, group includes acquisitions; non-IFRS EBITDAX/FCF; not GBP or UK GVA.",
+      "original_url": "https://www.serica-energy.com/media/ecnpmcts/2026-interim-results.pdf",
+      "publisher": "Serica Energy plc",
+      "document_date": "2026-08-06",
+      "retrieved_at": "2026-12-27T16:05:46.954073+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-SER02",
+      "entities": [
+        "Serica Energy"
+      ],
+      "source_id": "serica",
+      "locator": "PDF p2–3, Highlights; p5 production table",
+      "scope": "Serica UKCS asset and transaction chronology",
+      "reporting_period": "6m to 30 Jun 2026; USD group; net production boepd",
+      "observation": "Greater Laggan interest 40% purchased from TotalEnergies in March; Q2 Triton net output 20,300 boepd and >95% uptime; Spirit Energy completion planned 1 Oct 2026 at statement date; Chris Cox CEO in August.",
+      "metrics": {
+        "Greater_Laggan_interest_pct": 40,
+        "Triton_Q2_net_boepd": 20300,
+        "Triton_uptime_pct_gt": 95
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Spirit planned completion as of Aug, obtain independent subsequent completion and post-deal legal/fiscal perimeter. No addition of Triton subset to total.",
+      "original_url": "https://www.serica-energy.com/media/ecnpmcts/2026-interim-results.pdf",
+      "publisher": "Serica Energy plc",
+      "document_date": "2026-08-06",
+      "retrieved_at": "2026-12-27T16:05:46.954073+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-SER03",
+      "entities": [
+        "Serica Energy",
+        "bp"
+      ],
+      "source_id": "sericabpupdate",
+      "locator": "PDF p1, 10 November 2025 update",
+      "scope": "2025 Culzean P111/P2544 — distinct deal",
+      "reporting_period": "2025 pre-emption update; distinct from Dec 2026 deal",
+      "observation": "NEO NEXT exercised pre-emption rights after 13 October 2025 proposal for BP 32% stake; do not confuse with December 2026 sale.",
+      "metrics": {},
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "historical pre-emption",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Historical negative stage evidence; neither 2025 Culzean proposed consideration nor 2026 proposed sale recognised as completed current group ownership.",
+      "related_source_ids": [
+        "sericabp"
+      ],
+      "original_url": "https://www.serica-energy.com/media/4wtpifpn/serica-update-on-proposed-acquisition-of-uk-north-sea-assets-from-bp-final.pdf",
+      "publisher": "Serica Energy plc",
+      "document_date": "2025-11-10",
+      "retrieved_at": "2026-12-27T16:09:22.025791+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-BP01",
+      "entities": [
+        "bp",
+        "Serica Energy"
+      ],
+      "source_id": "bpsaleweb",
+      "locator": "Primary issuer release, opening and notes to editors, metadata date 13 Dec 2026",
+      "scope": "bp North Sea four producing assets transaction to Serica, not entire bp UK/global business",
+      "reporting_period": "December 2026 announced transaction; exact calendar date from page datePublished 1797120000 UTC",
+      "observation": "Agreement up to $3.6bn: ~$2.45bn base at completion plus up to $1.15bn contingent. ETAP, Glen Lyon, Clair and Clair Ridge included; Andrew excluded. Closing expected by end 2027 subject to approvals; economic effective date July 2026 is not close.",
+      "metrics": {
+        "max_consideration_USD_bn": 3.6,
+        "base_USD_bn_approx": 2.45,
+        "contingent_USD_bn_max": 1.15
+      },
+      "classification": "web-rendered primary candidate",
+      "measurement_or_event_state": "agreement; subject to approvals",
+      "source_status": "primary web-rendered candidate, no original hash, not admitted; obtain exact original for review",
+      "limitation": "Web-rendered primary only; direct primary URL returned 403; buyer portal gated, not bypassed. Obtain exact permitted original and subsequent approval. No transfer claimed.",
+      "original_url": "https://www.bp.com/en-GB/press-and-publications/press-releases/bp-agrees-sale-of-north-sea-business-to-serica-energy",
+      "publisher": "bp plc",
+      "document_date": "2026-12-13",
+      "retrieved_at": "2026-12-27",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-BP02",
+      "entities": [
+        "bp",
+        "Serica Energy"
+      ],
+      "source_id": "bpsaleweb",
+      "locator": "Notes to editors, lines 19–35",
+      "scope": "Proposed bp assets, not total current production / liabilities",
+      "reporting_period": "December 2026 announced transaction; exact calendar date from page datePublished 1797120000 UTC",
+      "observation": "Transaction describes ~$1.3bn decommissioning provision transferring at close, ~$2.8bn provision retained for other assets; 2026 entitlement expected ~80,000 boepd, reserves 296m boe 2P PRMS at 30 Jun 2026 versus 113m boe SEC proved at YE25; ~1,000 employees in scope.",
+      "metrics": {
+        "transferred_provision_USD_bn_approx": 1.3,
+        "retained_provision_USD_bn_approx": 2.8,
+        "expected_entitlement_boepd_approx": 80000,
+        "PRMS_2P_mboe": 296,
+        "SEC_proved_mboe": 113,
+        "people_in_scope_approx": 1000
+      },
+      "classification": "web-rendered primary candidate",
+      "measurement_or_event_state": "anticipated proposal",
+      "source_status": "primary web-rendered candidate, no original hash, not admitted; obtain exact original for review",
+      "limitation": "Projected entitlement, distinct reserve bases, no addition to Serica actuals or automatic transfer of staff/provisions. Exact original not captured.",
+      "original_url": "https://www.bp.com/en-GB/press-and-publications/press-releases/bp-agrees-sale-of-north-sea-business-to-serica-energy",
+      "publisher": "bp plc",
+      "document_date": "2026-12-13",
+      "retrieved_at": "2026-12-27",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-ORS01",
+      "entities": [
+        "Ørsted"
+      ],
+      "source_id": "orstedslides",
+      "locator": "PDF p5; p11, operating results",
+      "scope": "Ørsted global 9m 2026",
+      "reporting_period": "9m to 30 Sep 2026, global; separately named Hornsea 3 project",
+      "observation": "EBITDA excluding new partnerships/cancellation fees DKK 20.2bn vs 17bn; offshore output 15.7 TWh. Growth linked to generation/price/new assets; not UK result.",
+      "metrics": {
+        "adjusted_EBITDA_DKK_bn": [
+          20.2,
+          17.0
+        ],
+        "offshore_output_TWh": 15.7
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Global scope, FX and management measure; no comparison to SSE GBP or UK generation aggregate.",
+      "original_url": "https://cdn.orsted.com/-/media/q32026/q3-2026---orsted---ir-presentation.pdf",
+      "publisher": "Ørsted A/S",
+      "document_date": "2026-11-05",
+      "retrieved_at": "2026-12-27T16:06:38.808750+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-ORS02",
+      "entities": [
+        "Ørsted"
+      ],
+      "source_id": "orstedslides",
+      "locator": "PDF p9 Hornsea 3",
+      "scope": "Hornsea 3 UK offshore project, November reporting",
+      "reporting_period": "9m to 30 Sep 2026, global; separately named Hornsea 3 project",
+      "observation": "2,852 MW rated project; approx 40% works completion compared ~30% Q2; 95 of 197 foundation positions installed; CfD inflation-indexed; commercial-operation target Q4 2027/Q1 2028.",
+      "metrics": {
+        "project_capacity_MW": 2852,
+        "completion_pct_approx": [
+          40,
+          30
+        ],
+        "foundations_installed": 95,
+        "positions": 197
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Capacity/design and works progress vs electricity actually delivered; planned operation date not achieved.",
+      "original_url": "https://cdn.orsted.com/-/media/q32026/q3-2026---orsted---ir-presentation.pdf",
+      "publisher": "Ørsted A/S",
+      "document_date": "2026-11-05",
+      "retrieved_at": "2026-12-27T16:06:38.808750+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-ORS03",
+      "entities": [
+        "Ørsted"
+      ],
+      "source_id": "hornseaweb",
+      "locator": "Issuer dated Dec 17 release, paragraphs 142–159",
+      "scope": "Hornsea 3 UK project; post-quarter progress",
+      "reporting_period": "UK asset milestone",
+      "observation": "Issuer reports first electricity on grid, Ørsted/Apollo-managed funds joint owners; named Hitachi Energy HVDC converter stations, Aibel platforms, Omterra (formerly Siemens Gamesa) turbines. Richard Bodal Hansen country manager; Luke Bridgman project MD.",
+      "metrics": {},
+      "classification": "held web-rendered candidate",
+      "measurement_or_event_state": "reported milestone",
+      "source_status": "HELD for primary bytes and rights/claim review",
+      "limitation": "Web-rendered primary only; raw 403. First power not commercial operation or full capacity; vendor named roles not contract values. Exact source/rights review needed.",
+      "original_url": "https://orsted.com/en/media/news/2026/12/first-power-generated-at-hornsea-3-worlds-biggest-offshore-wind-farm",
+      "publisher": "Ørsted A/S",
+      "document_date": "2026-12-17",
+      "retrieved_at": "2026-12-27",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-AGG01",
+      "entities": [
+        "Aggreko"
+      ],
+      "source_id": "aggreko",
+      "locator": "6 Nov 2025 article body, supplier and customer sourcing lead statements",
+      "scope": "Sizewell C temporary power construction contract",
+      "reporting_period": "supplier contract statement for construction, no amount or end date",
+      "observation": "Aggreko states multi-year primary power contract as tier 1 supplier; equipment Stage V generators with BESS and Aggreko Remote Monitoring, Connect reporting; client sourcing lead Claudia Elliott quoted. Alan Dunne UK&I MD at time.",
+      "metrics": {},
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Supplier announcement includes customer acknowledgement, no end date/value or realised emission/efficiency outcome; historic contract not new opportunity.",
+      "original_url": "https://www.aggreko.com/en-gb/news/2025/europe-news/aggreko-named-primary-power-provider-for-sizewell-c-construction-project",
+      "publisher": "Aggreko",
+      "document_date": "2025-11-06",
+      "retrieved_at": "2026-12-27T16:05:48.985434+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-OFG01",
+      "entities": [
+        "Ofgem"
+      ],
+      "source_id": "riiooverview",
+      "locator": "PDF pp7–9 executive overview",
+      "scope": "GB RIIO-3 upfront allowances / investment pipeline",
+      "reporting_period": "2026–31 GB electricity/gas transmission and gas distribution",
+      "observation": "Written overview says £28.7bn upfront, £10.7bn electricity transmission, £3.2bn gas transmission, £14.8bn gas distribution, ~£90bn wider pipeline. Conflicts with retained same-date investor transcript £28.1/10.3/3.2/14.6 and ~£100bn pipeline.",
+      "metrics": {
+        "overview_total_GBP_bn": 28.7,
+        "ET": 10.7,
+        "GT": 3.2,
+        "GD": 14.8,
+        "overview_pipeline_GBP_bn_approx": 90,
+        "transcript_total_GBP_bn": 28.1,
+        "transcript_ET": 10.3,
+        "transcript_GT": 3.2,
+        "transcript_GD": 14.6
+      },
+      "classification": "held contradiction / new primary comparison",
+      "measurement_or_event_state": "regulatory determination",
+      "source_status": "HELD contradiction between clean original overview and retained exact transcript; Source-owner reconciliation required",
+      "limitation": "HOLD conflicting headline until source owner confirms price/base/errata and scope. Do not revise P5.7 runtime or silently substitute. Both sum arithmetically; not realised spending or GVA.",
+      "related_source_ids": [
+        "riiotx"
+      ],
+      "original_url": "https://www.ofgem.gov.uk/sites/default/files/2025-12/RIIO-3-Final-Determinations-overview.pdf",
+      "publisher": "Ofgem",
+      "document_date": "2025-12-04",
+      "retrieved_at": "2026-12-27T16:06:33.989487+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-OFG02",
+      "entities": [
+        "Ofgem"
+      ],
+      "source_id": "storage",
+      "locator": "PDF pp10–12, Table 1; sections 5–6",
+      "scope": "GB LDES window 1 conditional awards 4 Dec 2026",
+      "reporting_period": "GB cap/floor 16 conditional project awards, not operational",
+      "observation": "Selected 16 projects with 7,645 MW; licence implementation follows conditional awards subject to revocation. NESO advisory range 2,700–7,700 MW.",
+      "metrics": {
+        "projects": 16,
+        "selected_MW": 7645,
+        "range_low_MW": 2700,
+        "range_high_MW": 7700
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Not operational capacity or delivered energy; cap/floor mechanism not grant or named procurement.",
+      "original_url": "https://consult.ofgem.gov.uk/energy-generation/ldes-window-1-minded-to-decision/results/window1ldesfinaldecision.pdf",
+      "publisher": "Ofgem",
+      "document_date": "2026-12-04",
+      "retrieved_at": "2026-12-27T16:05:49.216898+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-FIELD01",
+      "entities": [
+        "Field"
+      ],
+      "source_id": "storage",
+      "locator": "PDF p11, Table 1",
+      "scope": "Five Field-labelled projects selected for cap/floor support in GB",
+      "reporting_period": "GB cap/floor 16 conditional project awards, not operational",
+      "observation": "Netherton 400 MW/16.3h, New Deer 400/18.03h, Rigifa 200/18.03h, Fyrish 200/16.5h, Long Stratton 400/16.05h. Total 1,600 MW and derived 27,058 MWh (rounded inputs).",
+      "metrics": {
+        "MW": [
+          400,
+          400,
+          200,
+          200,
+          400
+        ],
+        "duration_h": [
+          16.3,
+          18.03,
+          18.03,
+          16.5,
+          16.05
+        ],
+        "sum_MW": 1600,
+        "derived_MWh": 27058
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Project names not corporate legal ownership. Capacity times duration approximate; June developer estimate was 26.8GWh, 0.258GWh below this derived final-table total; reason not established, not realised.",
+      "related_source_ids": [
+        "field"
+      ],
+      "original_url": "https://consult.ofgem.gov.uk/energy-generation/ldes-window-1-minded-to-decision/results/window1ldesfinaldecision.pdf",
+      "publisher": "Ofgem",
+      "document_date": "2026-12-04",
+      "retrieved_at": "2026-12-27T16:05:49.216898+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-FIELD02",
+      "entities": [
+        "Field"
+      ],
+      "source_id": "field",
+      "locator": "26 June 2026 issuer announcement",
+      "scope": "Five UK storage projects, minded-to stage then December selection",
+      "reporting_period": "June minded-to consultation; updated by December Ofgem award, no operating asset claims",
+      "observation": "Developer says five projects in late development, construction planned from late 2027; lithium-ion technology. June issuer anticipated 1.6GW/26.8GWh, now final selection in December separate observation.",
+      "metrics": {
+        "planned_GW": 1.6,
+        "planned_GWh": 26.8,
+        "construction_from_year": 2027
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Consultation stage superseded by later regulator selection; dates conditional; applicant legal company/financing, suppliers/current operations unknown.",
+      "original_url": "https://www.field.energy/views/five-field-projects-included-in-landmark-ofgem-cap-and-floor-scheme-for-long-duration-energy-storage",
+      "publisher": "Field",
+      "document_date": "2026-06-26",
+      "retrieved_at": "2026-12-27T16:08:34.451234+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-DCC01",
+      "entities": [
+        "Smart DCC / DCC2 (identity boundary)"
+      ],
+      "source_id": "dccara",
+      "locator": "PDF p2–3, highlights",
+      "scope": "Smart DCC Ltd (predecessor) as at 31 Mar 2026, GB",
+      "reporting_period": "year to 31 Mar 2026; approved 27 Aug; predecessor DCC1",
+      "observation": "37.2m connected meters (21.9m electricity, 15.3m gas); 22.9m homes and small businesses, 99.95% service availability; management reports £36.2m enduring efficiencies.",
+      "metrics": {
+        "meters_m": 37.2,
+        "electricity_m": 21.9,
+        "gas_m": 15.3,
+        "premises_m": 22.9,
+        "availability_pct": 99.95,
+        "reported_efficiencies_GBP_m": 36.2
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Stock/availability/issuer benefit separate; no automatic transfer to current DCC2 legal entity.",
+      "original_url": "https://www.smartdcc.co.uk/media/fb3bkrtp/dcc-annual-report-2026.pdf",
+      "publisher": "Smart DCC Ltd",
+      "document_date": "2026-08-27",
+      "retrieved_at": "2026-12-27T16:09:17.381416+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-DCC02",
+      "entities": [
+        "Smart DCC / DCC2 (identity boundary)"
+      ],
+      "source_id": "dccara",
+      "locator": "PDF p46 statement of profit/loss; p51 note 1",
+      "scope": "Smart DCC Ltd FY26 and FY25, statutory single GB core communication segment",
+      "reporting_period": "year to 31 Mar 2026; approved 27 Aug; predecessor DCC1",
+      "observation": "Revenue 589.181m vs 514.266m, cost of sales 447.162m vs 354.664m, operating loss 1.272m vs 0.518m; pre-tax zero. 88 customers vs 98; four anonymised major customers total £398.4m.",
+      "metrics": {
+        "revenue": [
+          589.181,
+          514.266
+        ],
+        "cost_of_sales": [
+          447.162,
+          354.664
+        ],
+        "operating_loss": [
+          -1.272,
+          -0.518
+        ],
+        "customer_count": [
+          88,
+          98
+        ],
+        "major_customer_revenue_current": 398.4,
+        "unit": "GBP m except counts"
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "GB regulated cost pass-through, customer anonymity preserved; no guess of suppliers/clients by name. FY26 is predecessor not DCC2 accounts.",
+      "original_url": "https://www.smartdcc.co.uk/media/fb3bkrtp/dcc-annual-report-2026.pdf",
+      "publisher": "Smart DCC Ltd",
+      "document_date": "2026-08-27",
+      "retrieved_at": "2026-12-27T16:09:17.381416+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-DCC03",
+      "entities": [
+        "Smart DCC / DCC2 (identity boundary)"
+      ],
+      "source_id": "dccara",
+      "locator": "PDF p23 Board decisions; p53 note 9",
+      "scope": "Smart DCC predecessor board and technology",
+      "reporting_period": "year to 31 Mar 2026; approved 27 Aug; predecessor DCC1",
+      "observation": "Board approved Vodafone 2G WAN £199.4m to 2033, SMETS1 FOC ANSO up to £93.2m over 8.5 years, DSP2 drawdown £44.8m, £110m financing. 4G comms hubs £109.194m additions.",
+      "metrics": {
+        "Vodafone_2G_WAN_GBP_m": 199.4,
+        "to_year": 2033,
+        "SMETS1_max_GBP_m": 93.2,
+        "DSP_drawdown_GBP_m": 44.8,
+        "financing_GBP_m": 110,
+        "4G_PPE_additions_GBP_m": 109.194
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Board approval and accounts evidence not new Pipeline or opportunity; confirm specific contract transfer/variations under successor. No unidentified supplier inferred.",
+      "original_url": "https://www.smartdcc.co.uk/media/fb3bkrtp/dcc-annual-report-2026.pdf",
+      "publisher": "Smart DCC Ltd",
+      "document_date": "2026-08-27",
+      "retrieved_at": "2026-12-27T16:09:17.381416+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-DCC04",
+      "entities": [
+        "Smart DCC / DCC2 (identity boundary)"
+      ],
+      "source_id": "dcclicence",
+      "locator": "PDF p1, p7 successor licence decision",
+      "scope": "GB licence successor, statutory transfer terms",
+      "reporting_period": "successor licence awarded Apr 2026; scheduled 2 Nov transfer",
+      "observation": "DCC2 Ltd wholly owned by SECCo; licence awarded 14 Apr 2026, transfer scheduled 2 Nov. Predecessor and successor licences coexist until first expires Sept 2027; authorised business/contractual rights, obligations and assets transfer at designated date.",
+      "metrics": {},
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Licence decision does not independently prove executed transfer; not same corporate legal entity.",
+      "original_url": "https://www.ofgem.gov.uk/sites/default/files/2026-04/Successor-Smart-Meter-Communication-Licence-Decision.pdf",
+      "publisher": "Ofgem",
+      "document_date": "2026-05-01 (licence awarded 14 Apr)",
+      "retrieved_at": "2026-12-27T16:10:07.578977+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-DCC05",
+      "entities": [
+        "Smart DCC / DCC2 (identity boundary)"
+      ],
+      "source_id": "dcctransfer",
+      "locator": "Business transfer page, Why this is happening",
+      "scope": "DCC2 GB operating business",
+      "reporting_period": "operative transfer 2 Nov 2026; issuer page as inspected",
+      "observation": "Issuer confirms completed service transfer effective 2 Nov 2026, successor billing entity, not-for-profit model and ex ante price control. Residual DCC1 remains prior legal entity.",
+      "metrics": {},
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Current successor accounts and current operational outcome/ownership register still needed; no duplicate historic turnover or automatic assignment of Capita financial metrics.",
+      "related_source_ids": [
+        "dccresidual"
+      ],
+      "original_url": "https://www.smartdcc.co.uk/about-dcc/licence-renewal-business-transfer-to-dcc-2-ltd/",
+      "publisher": "Smart DCC",
+      "document_date": null,
+      "retrieved_at": "2026-12-27T16:10:07.578510+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-IND01",
+      "entities": [
+        "Energy & Utilities industry"
+      ],
+      "source_id": "dukes",
+      "locator": "PDF p4–5, chart 5.4 and DUKES table 5.6",
+      "scope": "UK calendar 2025 domestic gross electricity generation",
+      "reporting_period": "calendar year 2025 national electricity balances, published July 2026; exact release date not established in original PDF",
+      "observation": "Total 293.6 TWh, renewables 153.0 (52.1%), fossil fuels 94.9 (32.3%), nuclear 35.9 (12.2%); renewable share +1.6pp but low-carbon fell to 64.3% (−0.4pp) because nuclear declined.",
+      "metrics": {
+        "total_TWh": 293.6,
+        "renewables_TWh": 153,
+        "fossil_TWh": 94.9,
+        "nuclear_TWh": 35.9,
+        "renewables_pct": 52.1,
+        "fossil_pct": 32.3,
+        "nuclear_pct": 12.2,
+        "low_carbon_pct": 64.3
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Residual 9.8 TWh (~3.34%) other fuels/storage calculated from rounded total; separate from imports/demand and from GDP output weights. Do not assign to named enterprises.",
+      "original_url": "https://assets.publishing.service.gov.uk/media/6aba96e8997a4b2950ccf02c/DUKES_2026_Chapter_5.pdf",
+      "publisher": "DESNZ",
+      "document_date": null,
+      "retrieved_at": "2026-12-27T16:06:37.274181+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    },
+    {
+      "id": "EN04-IND02",
+      "entities": [
+        "Energy & Utilities industry"
+      ],
+      "source_id": "dukes",
+      "locator": "PDF p1–2, chart 5.1 / DUKES 5.1",
+      "scope": "UK electricity demand and end use, CY2025",
+      "reporting_period": "calendar year 2025 national electricity balances, published July 2026; exact release date not established in original PDF",
+      "observation": "Total demand 323 TWh, +1.2%; industrial consumption 76.7 TWh, −2%.",
+      "metrics": {
+        "UK_demand_TWh": 323,
+        "growth_pct": 1.2,
+        "industrial_consumption_TWh": 76.7,
+        "industrial_change_pct": -2
+      },
+      "classification": "new original factual observation",
+      "measurement_or_event_state": "reported actual / dated fact",
+      "source_status": "new or revalidated primary candidate; not admitted",
+      "limitation": "Demand includes distinct flows, national vs EDF demand definition; consumption is not generation, turnover, GDP or adjusted GVA.",
+      "original_url": "https://assets.publishing.service.gov.uk/media/6aba96e8997a4b2950ccf02c/DUKES_2026_Chapter_5.pdf",
+      "publisher": "DESNZ",
+      "document_date": null,
+      "retrieved_at": "2026-12-27T16:06:37.274181+00:00",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently"
+    }
+  ]
+}

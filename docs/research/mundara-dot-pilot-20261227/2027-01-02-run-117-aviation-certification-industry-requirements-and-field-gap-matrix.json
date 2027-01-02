@@ -1,0 +1,3180 @@
+{
+  "run_index": 117,
+  "wave": 7,
+  "slot_local": "2027-01-02T01:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only candidate, no Source admission, permission, canonical, model, served, deployment, portfolio promotion or certification action. 1 January ongoing direction supersedes old stop.",
+  "scope": "Existing UK Commercial Aviation industry Twin; distinct UK ETS-covered aircraft operations (including foreign operators in scope), regulatory duties, role and account populations, environmental evidence and restrictions. No legal entity binding, total UK aviation or UK economic/GVA assertion.",
+  "native_industry_schedule": [
+    {
+      "requirement_id": "UKA-01",
+      "name": "Geographic/economic perimeter and exclusions",
+      "section": "I01",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[0]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [
+            "R111-UKA-G-WORKFORCE-2019",
+            "R111-UKA-G-WORKFORCE-2020",
+            "R111-UKA-G-WORKFORCE-2021",
+            "R111-UKA-G-WORKFORCE-2022",
+            "R111-UKA-G-WORKFORCE-2023",
+            "R111-UKA-G-WORKFORCE-2024",
+            "R111-UKA-G-WORKFORCE-2025"
+          ],
+          "context_refs_by_kind": {
+            "fact_requiring_other_route": [
+              "R111-UKA-C-PERSONNEL-8",
+              "R111-UKA-C-PERSONNEL-9",
+              "R111-UKA-C-PERSONNEL-10",
+              "R111-UKA-C-PERSONNEL-11",
+              "R111-UKA-C-PERSONNEL-12",
+              "R111-UKA-C-PERSONNEL-13",
+              "R111-UKA-C-CARGO"
+            ],
+            "analysis": [
+              "R111-UKA-C-WORKFORCE-SCOPE",
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "presentation": [
+              "R111-UKA-C-VISUAL"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Reconcile worldwide carrier employees with UK geographic employment separately; retain distinct airport/airline service perimeters.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-ROUTE-SCOPE",
+            "R117-UKA-C-REGISTRY-POP-2023",
+            "R117-UKA-C-REGISTRY-POP-2024",
+            "R117-UKA-C-REGISTRY-POP-2025",
+            "R117-UKA-C-EMISSIONS-2023",
+            "R117-UKA-C-EMISSIONS-2024",
+            "R117-UKA-C-EMISSIONS-2025",
+            "R117-UKA-C-REGULATORS-ROLES"
+          ],
+          "exception": [
+            "R117-UKA-C-RECONCILIATION-HOLD",
+            "R117-UKA-C-COMPLIANCE-HOLD",
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Resolve UK ETS activity geography, nationality and exemptions separately from UK aviation economic/legal perimeter.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-02",
+      "name": "Official classifications and overlap",
+      "section": "I01",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[1]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [
+            "R111-UKA-G-WORKFORCE-2019",
+            "R111-UKA-G-WORKFORCE-2020",
+            "R111-UKA-G-WORKFORCE-2021",
+            "R111-UKA-G-WORKFORCE-2022",
+            "R111-UKA-G-WORKFORCE-2023",
+            "R111-UKA-G-WORKFORCE-2024",
+            "R111-UKA-G-WORKFORCE-2025"
+          ],
+          "context_refs_by_kind": {
+            "fact_requiring_other_route": [
+              "R111-UKA-C-PERSONNEL-8",
+              "R111-UKA-C-PERSONNEL-9",
+              "R111-UKA-C-PERSONNEL-10",
+              "R111-UKA-C-PERSONNEL-11",
+              "R111-UKA-C-PERSONNEL-12",
+              "R111-UKA-C-PERSONNEL-13",
+              "R111-UKA-C-CARGO",
+              "R111-UKA-C-SOURCE-LICENCE"
+            ],
+            "analysis": [
+              "R111-UKA-C-WORKFORCE-SCOPE",
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "presentation": [
+              "R111-UKA-C-VISUAL"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Map airline employed MRO vs external MRO, airports and access transport SIC and role overlaps.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-ROUTE-SCOPE",
+            "R117-UKA-C-REGISTRY-POP-2023",
+            "R117-UKA-C-REGISTRY-POP-2024",
+            "R117-UKA-C-REGISTRY-POP-2025",
+            "R117-UKA-C-REGULATORS-ROLES"
+          ],
+          "exception": [
+            "R117-UKA-C-RECONCILIATION-HOLD",
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Map regulated operator, oversight, registry, platform and intermediaries without conflation with SIC or economic contribution.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-03",
+      "name": "Economic size and contribution",
+      "section": "I02",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[2]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [
+            "R111-UKA-G-WORKFORCE-2019",
+            "R111-UKA-G-WORKFORCE-2020",
+            "R111-UKA-G-WORKFORCE-2021",
+            "R111-UKA-G-WORKFORCE-2022",
+            "R111-UKA-G-WORKFORCE-2023",
+            "R111-UKA-G-WORKFORCE-2024",
+            "R111-UKA-G-WORKFORCE-2025"
+          ],
+          "context_refs_by_kind": {
+            "analysis": [
+              "R111-UKA-C-WORKFORCE-SCOPE"
+            ],
+            "fact_requiring_other_route": [
+              "R111-UKA-C-CARGO"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Seek UK output, intermediate consumption/GVA and employment in UK, exact compatible period; headcount and cargo not GVA.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-EMISSIONS-2023",
+            "R117-UKA-C-EMISSIONS-2024",
+            "R117-UKA-C-EMISSIONS-2025"
+          ],
+          "exception": [
+            "R117-UKA-C-RECONCILIATION-HOLD",
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Seek UK output, intermediate inputs and GVA, employment and actual allowance cash/cost data by approved perimeter; no emission-number proxy.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-04",
+      "name": "Demand and activity time series",
+      "section": "I02",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[3]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [
+            "R111-UKA-G-WORKFORCE-2019",
+            "R111-UKA-G-WORKFORCE-2020",
+            "R111-UKA-G-WORKFORCE-2021",
+            "R111-UKA-G-WORKFORCE-2022",
+            "R111-UKA-G-WORKFORCE-2023",
+            "R111-UKA-G-WORKFORCE-2024",
+            "R111-UKA-G-WORKFORCE-2025"
+          ],
+          "context_refs_by_kind": {
+            "fact_requiring_other_route": [
+              "R111-UKA-C-PERSONNEL-8",
+              "R111-UKA-C-PERSONNEL-9",
+              "R111-UKA-C-PERSONNEL-10",
+              "R111-UKA-C-PERSONNEL-11",
+              "R111-UKA-C-PERSONNEL-12",
+              "R111-UKA-C-PERSONNEL-13",
+              "R111-UKA-C-TRANSFER-GATWICK",
+              "R111-UKA-C-TRANSFER-HEATHROW",
+              "R111-UKA-C-TRANSFER-LUTON",
+              "R111-UKA-C-TRANSFER-MANCHESTER",
+              "R111-UKA-C-TRANSFER-STANSTED",
+              "R111-UKA-C-SURFACE-GATWICK",
+              "R111-UKA-C-SURFACE-HEATHROW",
+              "R111-UKA-C-SURFACE-LUTON",
+              "R111-UKA-C-SURFACE-MANCHESTER",
+              "R111-UKA-C-SURFACE-STANSTED",
+              "R111-UKA-C-CARGO"
+            ],
+            "presentation": [
+              "R111-UKA-C-VISUAL"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING",
+              "R111-UKA-C-SURVEY-HOLD"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Obtain latest source for same cohorts and annual/interim period; no extrapolation from survey.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-REGISTRY-POP-2023",
+            "R117-UKA-C-REGISTRY-POP-2024",
+            "R117-UKA-C-REGISTRY-POP-2025",
+            "R117-UKA-C-EMISSIONS-2023",
+            "R117-UKA-C-EMISSIONS-2024",
+            "R117-UKA-C-EMISSIONS-2025"
+          ],
+          "exception": [
+            "R117-UKA-C-RECONCILIATION-HOLD",
+            "R117-UKA-C-COMPLIANCE-HOLD",
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Verify latest comparable reporting cycle and exact corrected official values; annual vs cumulative registry populations distinct.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-05",
+      "name": "Economic mechanisms by major role",
+      "section": "I02",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[4]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [
+            "R111-UKA-G-WORKFORCE-2019",
+            "R111-UKA-G-WORKFORCE-2020",
+            "R111-UKA-G-WORKFORCE-2021",
+            "R111-UKA-G-WORKFORCE-2022",
+            "R111-UKA-G-WORKFORCE-2023",
+            "R111-UKA-G-WORKFORCE-2024",
+            "R111-UKA-G-WORKFORCE-2025"
+          ],
+          "context_refs_by_kind": {
+            "fact_requiring_other_route": [
+              "R111-UKA-C-PERSONNEL-8",
+              "R111-UKA-C-PERSONNEL-9",
+              "R111-UKA-C-PERSONNEL-10",
+              "R111-UKA-C-PERSONNEL-11",
+              "R111-UKA-C-PERSONNEL-12",
+              "R111-UKA-C-PERSONNEL-13",
+              "R111-UKA-C-CARGO"
+            ],
+            "analysis": [
+              "R111-UKA-C-WORKFORCE-SCOPE"
+            ],
+            "presentation": [
+              "R111-UKA-C-VISUAL"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Link carrier vs independent supplier workforce, airport and cargo economic mechanisms to actual cost/revenue.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-EMISSIONS-2023",
+            "R117-UKA-C-EMISSIONS-2024",
+            "R117-UKA-C-EMISSIONS-2025",
+            "R117-UKA-C-ALLOCATION-CHANGE",
+            "R117-UKA-C-ALLOWANCE-FLOW"
+          ],
+          "exception": [
+            "R117-UKA-C-RECONCILIATION-HOLD",
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Link allocation change to real expenditure and service mechanisms using actual reported carrier economics; no inferred cost.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-06",
+      "name": "Historical comparable periods",
+      "section": "I02",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[5]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [
+            "R111-UKA-G-WORKFORCE-2019",
+            "R111-UKA-G-WORKFORCE-2020",
+            "R111-UKA-G-WORKFORCE-2021",
+            "R111-UKA-G-WORKFORCE-2022",
+            "R111-UKA-G-WORKFORCE-2023",
+            "R111-UKA-G-WORKFORCE-2024",
+            "R111-UKA-G-WORKFORCE-2025"
+          ],
+          "context_refs_by_kind": {
+            "fact_requiring_other_route": [
+              "R111-UKA-C-PERSONNEL-8",
+              "R111-UKA-C-PERSONNEL-9",
+              "R111-UKA-C-PERSONNEL-10",
+              "R111-UKA-C-PERSONNEL-11",
+              "R111-UKA-C-PERSONNEL-12",
+              "R111-UKA-C-PERSONNEL-13",
+              "R111-UKA-C-TRANSFER-GATWICK",
+              "R111-UKA-C-TRANSFER-HEATHROW",
+              "R111-UKA-C-TRANSFER-LUTON",
+              "R111-UKA-C-TRANSFER-MANCHESTER",
+              "R111-UKA-C-TRANSFER-STANSTED",
+              "R111-UKA-C-SURFACE-GATWICK",
+              "R111-UKA-C-SURFACE-HEATHROW",
+              "R111-UKA-C-SURFACE-LUTON",
+              "R111-UKA-C-SURFACE-MANCHESTER",
+              "R111-UKA-C-SURFACE-STANSTED",
+              "R111-UKA-C-CARGO",
+              "R111-UKA-C-SOURCE-LICENCE"
+            ],
+            "presentation": [
+              "R111-UKA-C-VISUAL"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING",
+              "R111-UKA-C-SURVEY-HOLD"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Preserve point-date and annual scopes, survey revisions, 2020 missing/2021 partial; latest applicable interim and 3 annual comparable periods in each scope.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-REGISTRY-POP-2023",
+            "R117-UKA-C-REGISTRY-POP-2024",
+            "R117-UKA-C-REGISTRY-POP-2025",
+            "R117-UKA-C-EMISSIONS-2023",
+            "R117-UKA-C-EMISSIONS-2024",
+            "R117-UKA-C-EMISSIONS-2025"
+          ],
+          "exception": [
+            "R117-UKA-C-RECONCILIATION-HOLD",
+            "R117-UKA-C-COMPLIANCE-HOLD",
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Resolve annual/revised emissions with precise units and reporting snapshots; obtain latest applicable interim and three comparable annual periods where published.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-07",
+      "name": "Material participant population and tier approvals",
+      "section": "I03",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[6]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [
+            "R111-UKA-G-WORKFORCE-2019",
+            "R111-UKA-G-WORKFORCE-2020",
+            "R111-UKA-G-WORKFORCE-2021",
+            "R111-UKA-G-WORKFORCE-2022",
+            "R111-UKA-G-WORKFORCE-2023",
+            "R111-UKA-G-WORKFORCE-2024",
+            "R111-UKA-G-WORKFORCE-2025"
+          ],
+          "context_refs_by_kind": {
+            "fact_requiring_other_route": [
+              "R111-UKA-C-PERSONNEL-8",
+              "R111-UKA-C-PERSONNEL-9",
+              "R111-UKA-C-PERSONNEL-10",
+              "R111-UKA-C-PERSONNEL-11",
+              "R111-UKA-C-PERSONNEL-12",
+              "R111-UKA-C-PERSONNEL-13"
+            ],
+            "analysis": [
+              "R111-UKA-C-WORKFORCE-SCOPE",
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Validate current material participants, legal identity, role census and UK workforce boundary.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-ROUTE-SCOPE",
+            "R117-UKA-C-REGISTRY-POP-2023",
+            "R117-UKA-C-REGISTRY-POP-2024",
+            "R117-UKA-C-REGISTRY-POP-2025",
+            "R117-UKA-C-REGULATORS-ROLES"
+          ],
+          "exception": [
+            "R117-UKA-C-COMPLIANCE-HOLD",
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Validate material legal-entity/role population, open registry account vs actual regulated operator vs UK legal entity.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-08",
+      "name": "Core role profiles",
+      "section": "I03",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[7]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [
+            "R111-UKA-G-WORKFORCE-2019",
+            "R111-UKA-G-WORKFORCE-2020",
+            "R111-UKA-G-WORKFORCE-2021",
+            "R111-UKA-G-WORKFORCE-2022",
+            "R111-UKA-G-WORKFORCE-2023",
+            "R111-UKA-G-WORKFORCE-2024",
+            "R111-UKA-G-WORKFORCE-2025"
+          ],
+          "context_refs_by_kind": {
+            "fact_requiring_other_route": [
+              "R111-UKA-C-PERSONNEL-8",
+              "R111-UKA-C-PERSONNEL-9",
+              "R111-UKA-C-PERSONNEL-10",
+              "R111-UKA-C-PERSONNEL-11",
+              "R111-UKA-C-PERSONNEL-12",
+              "R111-UKA-C-PERSONNEL-13",
+              "R111-UKA-C-TRANSFER-GATWICK",
+              "R111-UKA-C-TRANSFER-HEATHROW",
+              "R111-UKA-C-TRANSFER-LUTON",
+              "R111-UKA-C-TRANSFER-MANCHESTER",
+              "R111-UKA-C-TRANSFER-STANSTED",
+              "R111-UKA-C-SURFACE-GATWICK",
+              "R111-UKA-C-SURFACE-HEATHROW",
+              "R111-UKA-C-SURFACE-LUTON",
+              "R111-UKA-C-SURFACE-MANCHESTER",
+              "R111-UKA-C-SURFACE-STANSTED",
+              "R111-UKA-C-CARGO"
+            ],
+            "analysis": [
+              "R111-UKA-C-WORKFORCE-SCOPE",
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "presentation": [
+              "R111-UKA-C-VISUAL"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Bind airline and airports as different roles, verify legal entity and reporting scope.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-ROUTE-SCOPE",
+            "R117-UKA-C-REGISTRY-POP-2023",
+            "R117-UKA-C-REGISTRY-POP-2024",
+            "R117-UKA-C-REGISTRY-POP-2025",
+            "R117-UKA-C-REGULATORS-ROLES",
+            "R117-UKA-C-ALLOCATION-CHANGE",
+            "R117-UKA-C-ALLOWANCE-FLOW"
+          ],
+          "exception": [
+            "R117-UKA-C-COMPLIANCE-HOLD",
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Retain carrier duties and their independent reporting perimeters; obtain precise operator evidence.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-09",
+      "name": "Enabling and oversight role profiles",
+      "section": "I03",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[8]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [
+            "R111-UKA-G-WORKFORCE-2019",
+            "R111-UKA-G-WORKFORCE-2020",
+            "R111-UKA-G-WORKFORCE-2021",
+            "R111-UKA-G-WORKFORCE-2022",
+            "R111-UKA-G-WORKFORCE-2023",
+            "R111-UKA-G-WORKFORCE-2024",
+            "R111-UKA-G-WORKFORCE-2025"
+          ],
+          "context_refs_by_kind": {
+            "fact_requiring_other_route": [
+              "R111-UKA-C-PERSONNEL-8",
+              "R111-UKA-C-PERSONNEL-9",
+              "R111-UKA-C-PERSONNEL-10",
+              "R111-UKA-C-PERSONNEL-11",
+              "R111-UKA-C-PERSONNEL-12",
+              "R111-UKA-C-PERSONNEL-13",
+              "R111-UKA-C-TRANSFER-GATWICK",
+              "R111-UKA-C-TRANSFER-HEATHROW",
+              "R111-UKA-C-TRANSFER-LUTON",
+              "R111-UKA-C-TRANSFER-MANCHESTER",
+              "R111-UKA-C-TRANSFER-STANSTED",
+              "R111-UKA-C-SURFACE-GATWICK",
+              "R111-UKA-C-SURFACE-HEATHROW",
+              "R111-UKA-C-SURFACE-LUTON",
+              "R111-UKA-C-SURFACE-MANCHESTER",
+              "R111-UKA-C-SURFACE-STANSTED",
+              "R111-UKA-C-CARGO"
+            ],
+            "analysis": [
+              "R111-UKA-C-WORKFORCE-SCOPE",
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "presentation": [
+              "R111-UKA-C-VISUAL"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Extend MRO, cargo ground handling, ANSP and surface-access role evidence without inventing new entities.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-ROUTE-SCOPE",
+            "R117-UKA-C-REGISTRY-POP-2023",
+            "R117-UKA-C-REGISTRY-POP-2024",
+            "R117-UKA-C-REGISTRY-POP-2025",
+            "R117-UKA-C-REGULATORS-ROLES",
+            "R117-UKA-C-ALLOCATION-CHANGE",
+            "R117-UKA-C-ALLOWANCE-FLOW"
+          ],
+          "exception": [
+            "R117-UKA-C-COMPLIANCE-HOLD",
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Verify oversight regulators/registry/auction platform roles, external MRO, airports and other enabling roles, no overlap inflation.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-10",
+      "name": "Competition and structure",
+      "section": "I03",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[9]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [],
+          "context_refs_by_kind": {
+            "analysis": [
+              "R111-UKA-C-WORKFORCE-SCOPE",
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "fact_requiring_other_route": [
+              "R111-UKA-C-TRANSFER-GATWICK",
+              "R111-UKA-C-TRANSFER-HEATHROW",
+              "R111-UKA-C-TRANSFER-LUTON",
+              "R111-UKA-C-TRANSFER-MANCHESTER",
+              "R111-UKA-C-TRANSFER-STANSTED",
+              "R111-UKA-C-SURFACE-GATWICK",
+              "R111-UKA-C-SURFACE-HEATHROW",
+              "R111-UKA-C-SURFACE-LUTON",
+              "R111-UKA-C-SURFACE-MANCHESTER",
+              "R111-UKA-C-SURFACE-STANSTED"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Require official comparable competition measures, avoid comparing transfer shares as rank of performance.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "exception": [
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Seek comparable actual competition metrics; no rank or market share from ETS participation.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-11",
+      "name": "Role value chains",
+      "section": "I04",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[10]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [
+            "R111-UKA-G-WORKFORCE-2019",
+            "R111-UKA-G-WORKFORCE-2020",
+            "R111-UKA-G-WORKFORCE-2021",
+            "R111-UKA-G-WORKFORCE-2022",
+            "R111-UKA-G-WORKFORCE-2023",
+            "R111-UKA-G-WORKFORCE-2024",
+            "R111-UKA-G-WORKFORCE-2025"
+          ],
+          "context_refs_by_kind": {
+            "fact_requiring_other_route": [
+              "R111-UKA-C-PERSONNEL-8",
+              "R111-UKA-C-PERSONNEL-9",
+              "R111-UKA-C-PERSONNEL-10",
+              "R111-UKA-C-PERSONNEL-11",
+              "R111-UKA-C-PERSONNEL-12",
+              "R111-UKA-C-PERSONNEL-13",
+              "R111-UKA-C-TRANSFER-GATWICK",
+              "R111-UKA-C-TRANSFER-HEATHROW",
+              "R111-UKA-C-TRANSFER-LUTON",
+              "R111-UKA-C-TRANSFER-MANCHESTER",
+              "R111-UKA-C-TRANSFER-STANSTED",
+              "R111-UKA-C-SURFACE-GATWICK",
+              "R111-UKA-C-SURFACE-HEATHROW",
+              "R111-UKA-C-SURFACE-LUTON",
+              "R111-UKA-C-SURFACE-MANCHESTER",
+              "R111-UKA-C-SURFACE-STANSTED",
+              "R111-UKA-C-CARGO"
+            ],
+            "analysis": [
+              "R111-UKA-C-WORKFORCE-SCOPE",
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "presentation": [
+              "R111-UKA-C-VISUAL"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING",
+              "R111-UKA-C-SURVEY-HOLD"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Verify passenger transfer and terminal distinct service flows, freight and access dependencies.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-ROUTE-SCOPE",
+            "R117-UKA-C-REGULATORS-ROLES",
+            "R117-UKA-C-ALLOCATION-CHANGE",
+            "R117-UKA-C-ALLOWANCE-FLOW"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ],
+          "exception": [
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Trace evidenced reporting, allocation/auction, surrender and enforcement roles; reconcile into service value chain with actual outcomes.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-12",
+      "name": "Dependencies and control points",
+      "section": "I04",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[11]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [
+            "R111-UKA-G-WORKFORCE-2019",
+            "R111-UKA-G-WORKFORCE-2020",
+            "R111-UKA-G-WORKFORCE-2021",
+            "R111-UKA-G-WORKFORCE-2022",
+            "R111-UKA-G-WORKFORCE-2023",
+            "R111-UKA-G-WORKFORCE-2024",
+            "R111-UKA-G-WORKFORCE-2025"
+          ],
+          "context_refs_by_kind": {
+            "fact_requiring_other_route": [
+              "R111-UKA-C-PERSONNEL-8",
+              "R111-UKA-C-PERSONNEL-9",
+              "R111-UKA-C-PERSONNEL-10",
+              "R111-UKA-C-PERSONNEL-11",
+              "R111-UKA-C-PERSONNEL-12",
+              "R111-UKA-C-PERSONNEL-13",
+              "R111-UKA-C-TRANSFER-GATWICK",
+              "R111-UKA-C-TRANSFER-HEATHROW",
+              "R111-UKA-C-TRANSFER-LUTON",
+              "R111-UKA-C-TRANSFER-MANCHESTER",
+              "R111-UKA-C-TRANSFER-STANSTED",
+              "R111-UKA-C-SURFACE-GATWICK",
+              "R111-UKA-C-SURFACE-HEATHROW",
+              "R111-UKA-C-SURFACE-LUTON",
+              "R111-UKA-C-SURFACE-MANCHESTER",
+              "R111-UKA-C-SURFACE-STANSTED",
+              "R111-UKA-C-CARGO"
+            ],
+            "analysis": [
+              "R111-UKA-C-WORKFORCE-SCOPE",
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "presentation": [
+              "R111-UKA-C-VISUAL"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING",
+              "R111-UKA-C-SURVEY-HOLD"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Seek quantified service control points/outcomes and exact scope; no inferred causal benefit.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-REGISTRY-POP-2023",
+            "R117-UKA-C-REGISTRY-POP-2024",
+            "R117-UKA-C-REGISTRY-POP-2025",
+            "R117-UKA-C-EMISSIONS-2023",
+            "R117-UKA-C-EMISSIONS-2024",
+            "R117-UKA-C-EMISSIONS-2025",
+            "R117-UKA-C-REGULATORS-ROLES",
+            "R117-UKA-C-ALLOCATION-CHANGE",
+            "R117-UKA-C-ALLOWANCE-FLOW"
+          ],
+          "exception": [
+            "R117-UKA-C-RECONCILIATION-HOLD",
+            "R117-UKA-C-COMPLIANCE-HOLD",
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Verify annual monitoring/review control points and measurable service outcomes, independent accountability and exact data.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-13",
+      "name": "Customers and demand alternatives",
+      "section": "I05",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[12]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [],
+          "context_refs_by_kind": {
+            "fact_requiring_other_route": [
+              "R111-UKA-C-TRANSFER-GATWICK",
+              "R111-UKA-C-TRANSFER-HEATHROW",
+              "R111-UKA-C-TRANSFER-LUTON",
+              "R111-UKA-C-TRANSFER-MANCHESTER",
+              "R111-UKA-C-TRANSFER-STANSTED",
+              "R111-UKA-C-SURFACE-GATWICK",
+              "R111-UKA-C-SURFACE-HEATHROW",
+              "R111-UKA-C-SURFACE-LUTON",
+              "R111-UKA-C-SURFACE-MANCHESTER",
+              "R111-UKA-C-SURFACE-STANSTED",
+              "R111-UKA-C-CARGO"
+            ],
+            "analysis": [
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "presentation": [
+              "R111-UKA-C-VISUAL"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING",
+              "R111-UKA-C-SURVEY-HOLD"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Confirm customer segments and demand alternatives; survey modes not bookings or supplier contracts.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-ALLOCATION-CHANGE"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "exception": [
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Seek actual service demand and customers; do not infer consumer behavior from allowance obligations.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-14",
+      "name": "Suppliers and inter-industry dependencies",
+      "section": "I05",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[13]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [],
+          "context_refs_by_kind": {
+            "analysis": [
+              "R111-UKA-C-WORKFORCE-SCOPE",
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "fact_requiring_other_route": [
+              "R111-UKA-C-TRANSFER-GATWICK",
+              "R111-UKA-C-TRANSFER-HEATHROW",
+              "R111-UKA-C-TRANSFER-LUTON",
+              "R111-UKA-C-TRANSFER-MANCHESTER",
+              "R111-UKA-C-TRANSFER-STANSTED",
+              "R111-UKA-C-SURFACE-GATWICK",
+              "R111-UKA-C-SURFACE-HEATHROW",
+              "R111-UKA-C-SURFACE-LUTON",
+              "R111-UKA-C-SURFACE-MANCHESTER",
+              "R111-UKA-C-SURFACE-STANSTED",
+              "R111-UKA-C-CARGO"
+            ],
+            "presentation": [
+              "R111-UKA-C-VISUAL"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING",
+              "R111-UKA-C-SURVEY-HOLD"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Seek legal supplier, access operator and MRO relationship proof with service, term, value, scope.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-REGULATORS-ROLES",
+            "R117-UKA-C-ALLOCATION-CHANGE",
+            "R117-UKA-C-ALLOWANCE-FLOW"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ],
+          "exception": [
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Review lawful named supplier roles and exact contracts, quantities and term; no carrier-specific intermediary implied.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-15",
+      "name": "Regulatory landscape and dated obligations",
+      "section": "I06",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[14]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [],
+          "context_refs_by_kind": {
+            "analysis": [
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Preserve R105 regulated role/designations; seek current duties/licences and accountable parties.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-ROUTE-SCOPE",
+            "R117-UKA-C-REGISTRY-POP-2023",
+            "R117-UKA-C-REGISTRY-POP-2024",
+            "R117-UKA-C-REGISTRY-POP-2025",
+            "R117-UKA-C-EMISSIONS-2023",
+            "R117-UKA-C-EMISSIONS-2024",
+            "R117-UKA-C-EMISSIONS-2025",
+            "R117-UKA-C-REGULATORS-ROLES",
+            "R117-UKA-C-ALLOCATION-CHANGE",
+            "R117-UKA-C-ALLOWANCE-FLOW"
+          ],
+          "exception": [
+            "R117-UKA-C-RECONCILIATION-HOLD",
+            "R117-UKA-C-COMPLIANCE-HOLD",
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Verify regulatory legal coverage, named authority, 2026 free allocation termination, exact current obligations and subsequent practice.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-16",
+      "name": "Economic, societal and environmental forces",
+      "section": "I06",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[15]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [
+            "R111-UKA-G-WORKFORCE-2019",
+            "R111-UKA-G-WORKFORCE-2020",
+            "R111-UKA-G-WORKFORCE-2021",
+            "R111-UKA-G-WORKFORCE-2022",
+            "R111-UKA-G-WORKFORCE-2023",
+            "R111-UKA-G-WORKFORCE-2024",
+            "R111-UKA-G-WORKFORCE-2025"
+          ],
+          "context_refs_by_kind": {
+            "fact_requiring_other_route": [
+              "R111-UKA-C-PERSONNEL-8",
+              "R111-UKA-C-PERSONNEL-9",
+              "R111-UKA-C-PERSONNEL-10",
+              "R111-UKA-C-PERSONNEL-11",
+              "R111-UKA-C-PERSONNEL-12",
+              "R111-UKA-C-PERSONNEL-13",
+              "R111-UKA-C-TRANSFER-GATWICK",
+              "R111-UKA-C-TRANSFER-HEATHROW",
+              "R111-UKA-C-TRANSFER-LUTON",
+              "R111-UKA-C-TRANSFER-MANCHESTER",
+              "R111-UKA-C-TRANSFER-STANSTED",
+              "R111-UKA-C-SURFACE-GATWICK",
+              "R111-UKA-C-SURFACE-HEATHROW",
+              "R111-UKA-C-SURFACE-LUTON",
+              "R111-UKA-C-SURFACE-MANCHESTER",
+              "R111-UKA-C-SURFACE-STANSTED",
+              "R111-UKA-C-CARGO"
+            ],
+            "analysis": [
+              "R111-UKA-C-WORKFORCE-SCOPE",
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "presentation": [
+              "R111-UKA-C-VISUAL"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING",
+              "R111-UKA-C-SURVEY-HOLD"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Verify actual drivers, employment/traffic causality, measured social/environment impact.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-ROUTE-SCOPE",
+            "R117-UKA-C-REGISTRY-POP-2023",
+            "R117-UKA-C-REGISTRY-POP-2024",
+            "R117-UKA-C-REGISTRY-POP-2025",
+            "R117-UKA-C-EMISSIONS-2023",
+            "R117-UKA-C-EMISSIONS-2024",
+            "R117-UKA-C-EMISSIONS-2025",
+            "R117-UKA-C-REGULATORS-ROLES",
+            "R117-UKA-C-ALLOCATION-CHANGE",
+            "R117-UKA-C-ALLOWANCE-FLOW"
+          ],
+          "exception": [
+            "R117-UKA-C-RECONCILIATION-HOLD",
+            "R117-UKA-C-COMPLIANCE-HOLD",
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Reconcile actual carbon quantities and regulatory effects; substantiate economic, environmental and societal forces with boundaries.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-17",
+      "name": "Technology and competitive disruption",
+      "section": "I06",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[16]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [],
+          "context_refs_by_kind": {
+            "fact_requiring_other_route": [
+              "R111-UKA-C-SURFACE-GATWICK",
+              "R111-UKA-C-SURFACE-HEATHROW",
+              "R111-UKA-C-SURFACE-LUTON",
+              "R111-UKA-C-SURFACE-MANCHESTER",
+              "R111-UKA-C-SURFACE-STANSTED"
+            ],
+            "analysis": [
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Seek current technology and disruption evidence; no assumed DART/Elizabeth Line causal outcome.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-REGULATORS-ROLES",
+            "R117-UKA-C-ALLOCATION-CHANGE",
+            "R117-UKA-C-ALLOWANCE-FLOW"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ],
+          "exception": [
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Seek technology dependencies, verification/reporting systems and measured impacts, no invented digital procurement or efficiencies.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-18",
+      "name": "PESTLE, Five Forces, SWOT synthesis",
+      "section": "I06",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[17]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [],
+          "context_refs_by_kind": {
+            "analysis": [
+              "R111-UKA-C-WORKFORCE-SCOPE",
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Require accepted evidence-led models with uncertainty and explicit counterevidence; no unsupported scores.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-ALLOCATION-CHANGE"
+          ],
+          "exception": [
+            "R117-UKA-C-RECONCILIATION-HOLD",
+            "R117-UKA-C-COMPLIANCE-HOLD",
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Develop evidence-led PESTLE/Five Forces/SWOT only after revised emissions and exposure are resolved; no unsupported scores.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-19",
+      "name": "Structural change and programmes",
+      "section": "I07",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[18]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [
+            "R111-UKA-G-WORKFORCE-2019",
+            "R111-UKA-G-WORKFORCE-2020",
+            "R111-UKA-G-WORKFORCE-2021",
+            "R111-UKA-G-WORKFORCE-2022",
+            "R111-UKA-G-WORKFORCE-2023",
+            "R111-UKA-G-WORKFORCE-2024",
+            "R111-UKA-G-WORKFORCE-2025"
+          ],
+          "context_refs_by_kind": {
+            "fact_requiring_other_route": [
+              "R111-UKA-C-PERSONNEL-8",
+              "R111-UKA-C-PERSONNEL-9",
+              "R111-UKA-C-PERSONNEL-10",
+              "R111-UKA-C-PERSONNEL-11",
+              "R111-UKA-C-PERSONNEL-12",
+              "R111-UKA-C-PERSONNEL-13",
+              "R111-UKA-C-SURFACE-GATWICK",
+              "R111-UKA-C-SURFACE-HEATHROW",
+              "R111-UKA-C-SURFACE-LUTON",
+              "R111-UKA-C-SURFACE-MANCHESTER",
+              "R111-UKA-C-SURFACE-STANSTED",
+              "R111-UKA-C-CARGO"
+            ],
+            "analysis": [
+              "R111-UKA-C-WORKFORCE-SCOPE",
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "presentation": [
+              "R111-UKA-C-VISUAL"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING",
+              "R111-UKA-C-SURVEY-HOLD"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Seek dated outcomes of workforce/transport change, not inference from share movement.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-EMISSIONS-2023",
+            "R117-UKA-C-EMISSIONS-2024",
+            "R117-UKA-C-EMISSIONS-2025",
+            "R117-UKA-C-ALLOCATION-CHANGE",
+            "R117-UKA-C-ALLOWANCE-FLOW"
+          ],
+          "exception": [
+            "R117-UKA-C-RECONCILIATION-HOLD",
+            "R117-UKA-C-COMPLIANCE-HOLD",
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Trace actual post-2026 change outcomes, investments, costs and measured causal impact, not forecast as fact.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-20",
+      "name": "Disclosed contracts, partnerships and commercial questions",
+      "section": "I07",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[19]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [],
+          "context_refs_by_kind": {
+            "analysis": [
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Identify actual disclosed contracts and exact legal counterparties/term; mode labels not contracts.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-REGULATORS-ROLES",
+            "R117-UKA-C-ALLOCATION-CHANGE",
+            "R117-UKA-C-ALLOWANCE-FLOW"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ],
+          "exception": [
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Verify platform provider contractual scope, dates and actual counterparty before contract enrichment; no airline hedges inferred.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-21",
+      "name": "Scenarios and decision triggers",
+      "section": "I07",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[20]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [],
+          "context_refs_by_kind": {
+            "analysis": [
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Monitor next reporting-cycle source and actual changes; no invented scenario.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-ALLOCATION-CHANGE",
+            "R117-UKA-C-ALLOWANCE-FLOW"
+          ],
+          "exception": [
+            "R117-UKA-C-RECONCILIATION-HOLD",
+            "R117-UKA-C-COMPLIANCE-HOLD",
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Monitor 2026 scheme-year reporting and correction triggers; separate scenario from realized outcome.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-22",
+      "name": "Temporal revision and conflicts",
+      "section": "I08",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[21]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [
+            "R111-UKA-G-WORKFORCE-2019",
+            "R111-UKA-G-WORKFORCE-2020",
+            "R111-UKA-G-WORKFORCE-2021",
+            "R111-UKA-G-WORKFORCE-2022",
+            "R111-UKA-G-WORKFORCE-2023",
+            "R111-UKA-G-WORKFORCE-2024",
+            "R111-UKA-G-WORKFORCE-2025"
+          ],
+          "context_refs_by_kind": {
+            "fact_requiring_other_route": [
+              "R111-UKA-C-PERSONNEL-8",
+              "R111-UKA-C-PERSONNEL-9",
+              "R111-UKA-C-PERSONNEL-10",
+              "R111-UKA-C-PERSONNEL-11",
+              "R111-UKA-C-PERSONNEL-12",
+              "R111-UKA-C-PERSONNEL-13",
+              "R111-UKA-C-TRANSFER-GATWICK",
+              "R111-UKA-C-TRANSFER-HEATHROW",
+              "R111-UKA-C-TRANSFER-LUTON",
+              "R111-UKA-C-TRANSFER-MANCHESTER",
+              "R111-UKA-C-TRANSFER-STANSTED",
+              "R111-UKA-C-SURFACE-GATWICK",
+              "R111-UKA-C-SURFACE-HEATHROW",
+              "R111-UKA-C-SURFACE-LUTON",
+              "R111-UKA-C-SURFACE-MANCHESTER",
+              "R111-UKA-C-SURFACE-STANSTED",
+              "R111-UKA-C-CARGO",
+              "R111-UKA-C-SOURCE-LICENCE"
+            ],
+            "analysis": [
+              "R111-UKA-C-WORKFORCE-SCOPE",
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "presentation": [
+              "R111-UKA-C-VISUAL"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING",
+              "R111-UKA-C-SURVEY-HOLD"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Check original revisions, sampling/rounding, half-year and source lifecycle, retain contradictions.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-ROUTE-SCOPE",
+            "R117-UKA-C-REGISTRY-POP-2023",
+            "R117-UKA-C-REGISTRY-POP-2024",
+            "R117-UKA-C-REGISTRY-POP-2025",
+            "R117-UKA-C-EMISSIONS-2023",
+            "R117-UKA-C-EMISSIONS-2024",
+            "R117-UKA-C-EMISSIONS-2025",
+            "R117-UKA-C-REGULATORS-ROLES",
+            "R117-UKA-C-ALLOCATION-CHANGE"
+          ],
+          "exception": [
+            "R117-UKA-C-RECONCILIATION-HOLD",
+            "R117-UKA-C-COMPLIANCE-HOLD",
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Reconcile 2023/24 comparator revisions, 2025 discrepancy, 2024 incomplete clause and denominators; exact independent review; prior holds untouched.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-23",
+      "name": "Industry user journey and provenance",
+      "section": "I08",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[22]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [
+            "R111-UKA-G-WORKFORCE-2019",
+            "R111-UKA-G-WORKFORCE-2020",
+            "R111-UKA-G-WORKFORCE-2021",
+            "R111-UKA-G-WORKFORCE-2022",
+            "R111-UKA-G-WORKFORCE-2023",
+            "R111-UKA-G-WORKFORCE-2024",
+            "R111-UKA-G-WORKFORCE-2025"
+          ],
+          "context_refs_by_kind": {
+            "fact_requiring_other_route": [
+              "R111-UKA-C-PERSONNEL-8",
+              "R111-UKA-C-PERSONNEL-9",
+              "R111-UKA-C-PERSONNEL-10",
+              "R111-UKA-C-PERSONNEL-11",
+              "R111-UKA-C-PERSONNEL-12",
+              "R111-UKA-C-PERSONNEL-13",
+              "R111-UKA-C-TRANSFER-GATWICK",
+              "R111-UKA-C-TRANSFER-HEATHROW",
+              "R111-UKA-C-TRANSFER-LUTON",
+              "R111-UKA-C-TRANSFER-MANCHESTER",
+              "R111-UKA-C-TRANSFER-STANSTED",
+              "R111-UKA-C-SURFACE-GATWICK",
+              "R111-UKA-C-SURFACE-HEATHROW",
+              "R111-UKA-C-SURFACE-LUTON",
+              "R111-UKA-C-SURFACE-MANCHESTER",
+              "R111-UKA-C-SURFACE-STANSTED",
+              "R111-UKA-C-CARGO",
+              "R111-UKA-C-SOURCE-LICENCE"
+            ],
+            "analysis": [
+              "R111-UKA-C-WORKFORCE-SCOPE",
+              "R111-UKA-C-DEPENDENCIES"
+            ],
+            "presentation": [
+              "R111-UKA-C-VISUAL"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING",
+              "R111-UKA-C-SURVEY-HOLD"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Independent review of precise source/basis/drilldown and scope-safe native visualization.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R117-UKA-C-ROUTE-SCOPE",
+            "R117-UKA-C-REGISTRY-POP-2023",
+            "R117-UKA-C-REGISTRY-POP-2024",
+            "R117-UKA-C-REGISTRY-POP-2025",
+            "R117-UKA-C-EMISSIONS-2023",
+            "R117-UKA-C-EMISSIONS-2024",
+            "R117-UKA-C-EMISSIONS-2025",
+            "R117-UKA-C-REGULATORS-ROLES",
+            "R117-UKA-C-ALLOCATION-CHANGE",
+            "R117-UKA-C-ALLOWANCE-FLOW"
+          ],
+          "exception": [
+            "R117-UKA-C-RECONCILIATION-HOLD",
+            "R117-UKA-C-COMPLIANCE-HOLD",
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ],
+          "industry_aggregation": [
+            "R117-UKA-C-ECOSYSTEM-ECONOMICS"
+          ],
+          "presentation": [
+            "R117-UKA-C-VISUAL"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Native Forces/Inside role flow; hold disputed time series; preserve exact source, unit, dates and population drill-down.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-24",
+      "name": "Scope and independent release review",
+      "section": "I08",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.native_industry_schedule[23]"
+      },
+      "applicability": "Applicable planning obligation, no independent exclusion or closure",
+      "before": {
+        "R111_after": {
+          "new_candidate_group_refs": [],
+          "context_refs_by_kind": {
+            "fact_requiring_other_route": [
+              "R111-UKA-C-SOURCE-LICENCE"
+            ],
+            "exception": [
+              "R111-UKA-C-MISSING"
+            ]
+          },
+          "disposition": "Candidate/hold link only; no accepted closure"
+        },
+        "R111_remaining_action": {
+          "prior": "All prior applicable requirements retained via exact prior pointer.",
+          "current": "Trusted current assessment unavailable; all applicable prior proof obligations live.",
+          "independent": {
+            "research_authoring": "candidate shape check only",
+            "independent_original_review": "open exact displayed unit, scope, basis, revision, actual novelty/currentness and conflicts",
+            "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+            "canonical_binding": "open exact role/entity scope and overlapping populations",
+            "model_acceptance": "open reconcile comparable populations, scopes and uncertainty",
+            "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+            "certification_review": "trusted current independent readback absent; no seal or denominator"
+          }
+        }
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "exception": [
+            "R117-UKA-C-RECONCILIATION-HOLD",
+            "R117-UKA-C-COMPLIANCE-HOLD",
+            "R117-UKA-C-ASSESSMENT-OPEN"
+          ]
+        },
+        "disposition": "Context/hold link only; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior applicable requirements retained via exact prior pointer.",
+        "current": "Trusted current independent assessment unavailable; no independent requirement accepted closed.",
+        "independent": {
+          "research_authoring": "context and explicit hold shape only; no closed groups",
+          "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+          "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+          "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+          "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+          "certification_review": "trusted current independent readback absent; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    }
+  ],
+  "field_before_after": {
+    "identity_perimeter": {
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.field_before_after.identity_perimeter"
+      },
+      "before": {
+        "R111_after_group_refs": [
+          "R111-UKA-G-WORKFORCE-2019",
+          "R111-UKA-G-WORKFORCE-2020",
+          "R111-UKA-G-WORKFORCE-2021",
+          "R111-UKA-G-WORKFORCE-2022",
+          "R111-UKA-G-WORKFORCE-2023",
+          "R111-UKA-G-WORKFORCE-2024",
+          "R111-UKA-G-WORKFORCE-2025"
+        ],
+        "R111_after_context_refs": [
+          "R111-UKA-C-PERSONNEL-8",
+          "R111-UKA-C-PERSONNEL-9",
+          "R111-UKA-C-PERSONNEL-10",
+          "R111-UKA-C-PERSONNEL-11",
+          "R111-UKA-C-PERSONNEL-12",
+          "R111-UKA-C-PERSONNEL-13",
+          "R111-UKA-C-WORKFORCE-SCOPE",
+          "R111-UKA-C-TRANSFER-GATWICK",
+          "R111-UKA-C-TRANSFER-HEATHROW",
+          "R111-UKA-C-TRANSFER-LUTON",
+          "R111-UKA-C-TRANSFER-MANCHESTER",
+          "R111-UKA-C-TRANSFER-STANSTED",
+          "R111-UKA-C-SURFACE-GATWICK",
+          "R111-UKA-C-SURFACE-HEATHROW",
+          "R111-UKA-C-SURFACE-LUTON",
+          "R111-UKA-C-SURFACE-MANCHESTER",
+          "R111-UKA-C-SURFACE-STANSTED",
+          "R111-UKA-C-CARGO",
+          "R111-UKA-C-SOURCE-LICENCE",
+          "R111-UKA-C-DEPENDENCIES",
+          "R111-UKA-C-VISUAL",
+          "R111-UKA-C-MISSING"
+        ],
+        "R111_remaining_action": [
+          "Reconcile worldwide carrier employees with UK geographic employment separately; retain distinct airport/airline service perimeters.",
+          "Map airline employed MRO vs external MRO, airports and access transport SIC and role overlaps.",
+          "Validate current material participants, legal identity, role census and UK workforce boundary.",
+          "Extend MRO, cargo ground handling, ANSP and surface-access role evidence without inventing new entities.",
+          "Preserve R105 regulated role/designations; seek current duties/licences and accountable parties."
+        ]
+      },
+      "requirements": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-07",
+        "UKA-09",
+        "UKA-15"
+      ],
+      "after_group_refs": [],
+      "after_context_refs": [
+        "R117-UKA-C-ROUTE-SCOPE",
+        "R117-UKA-C-REGISTRY-POP-2023",
+        "R117-UKA-C-REGISTRY-POP-2024",
+        "R117-UKA-C-REGISTRY-POP-2025",
+        "R117-UKA-C-EMISSIONS-2023",
+        "R117-UKA-C-EMISSIONS-2024",
+        "R117-UKA-C-EMISSIONS-2025",
+        "R117-UKA-C-REGULATORS-ROLES",
+        "R117-UKA-C-ALLOCATION-CHANGE",
+        "R117-UKA-C-ALLOWANCE-FLOW",
+        "R117-UKA-C-RECONCILIATION-HOLD",
+        "R117-UKA-C-COMPLIANCE-HOLD",
+        "R117-UKA-C-ECOSYSTEM-ECONOMICS",
+        "R117-UKA-C-VISUAL",
+        "R117-UKA-C-ASSESSMENT-OPEN"
+      ],
+      "applicability": "Applicable; no exclusion or accepted closed field.",
+      "remaining_action": [
+        "Resolve UK ETS activity geography, nationality and exemptions separately from UK aviation economic/legal perimeter.",
+        "Map regulated operator, oversight, registry, platform and intermediaries without conflation with SIC or economic contribution.",
+        "Validate material legal-entity/role population, open registry account vs actual regulated operator vs UK legal entity.",
+        "Verify oversight regulators/registry/auction platform roles, external MRO, airports and other enabling roles, no overlap inflation.",
+        "Verify regulatory legal coverage, named authority, 2026 free allocation termination, exact current obligations and subsequent practice."
+      ],
+      "target_native_view": "Landscape / evidence / Forces",
+      "presentation": "Forces allowance change and Inside service/control roles with explicit perimeter; suppress conflicted emissions trend, account-as-firm, unsupported costs or contractual claims.",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    "economic_performance": {
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.field_before_after.economic_performance"
+      },
+      "before": {
+        "R111_after_group_refs": [
+          "R111-UKA-G-WORKFORCE-2019",
+          "R111-UKA-G-WORKFORCE-2020",
+          "R111-UKA-G-WORKFORCE-2021",
+          "R111-UKA-G-WORKFORCE-2022",
+          "R111-UKA-G-WORKFORCE-2023",
+          "R111-UKA-G-WORKFORCE-2024",
+          "R111-UKA-G-WORKFORCE-2025"
+        ],
+        "R111_after_context_refs": [
+          "R111-UKA-C-PERSONNEL-8",
+          "R111-UKA-C-PERSONNEL-9",
+          "R111-UKA-C-PERSONNEL-10",
+          "R111-UKA-C-PERSONNEL-11",
+          "R111-UKA-C-PERSONNEL-12",
+          "R111-UKA-C-PERSONNEL-13",
+          "R111-UKA-C-WORKFORCE-SCOPE",
+          "R111-UKA-C-TRANSFER-GATWICK",
+          "R111-UKA-C-TRANSFER-HEATHROW",
+          "R111-UKA-C-TRANSFER-LUTON",
+          "R111-UKA-C-TRANSFER-MANCHESTER",
+          "R111-UKA-C-TRANSFER-STANSTED",
+          "R111-UKA-C-SURFACE-GATWICK",
+          "R111-UKA-C-SURFACE-HEATHROW",
+          "R111-UKA-C-SURFACE-LUTON",
+          "R111-UKA-C-SURFACE-MANCHESTER",
+          "R111-UKA-C-SURFACE-STANSTED",
+          "R111-UKA-C-CARGO",
+          "R111-UKA-C-SOURCE-LICENCE",
+          "R111-UKA-C-DEPENDENCIES",
+          "R111-UKA-C-VISUAL",
+          "R111-UKA-C-MISSING",
+          "R111-UKA-C-SURVEY-HOLD"
+        ],
+        "R111_remaining_action": [
+          "Seek UK output, intermediate consumption/GVA and employment in UK, exact compatible period; headcount and cargo not GVA.",
+          "Obtain latest source for same cohorts and annual/interim period; no extrapolation from survey.",
+          "Link carrier vs independent supplier workforce, airport and cargo economic mechanisms to actual cost/revenue.",
+          "Preserve point-date and annual scopes, survey revisions, 2020 missing/2021 partial; latest applicable interim and 3 annual comparable periods in each scope.",
+          "Check original revisions, sampling/rounding, half-year and source lifecycle, retain contradictions."
+        ]
+      },
+      "requirements": [
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-22"
+      ],
+      "after_group_refs": [],
+      "after_context_refs": [
+        "R117-UKA-C-ROUTE-SCOPE",
+        "R117-UKA-C-REGISTRY-POP-2023",
+        "R117-UKA-C-REGISTRY-POP-2024",
+        "R117-UKA-C-REGISTRY-POP-2025",
+        "R117-UKA-C-EMISSIONS-2023",
+        "R117-UKA-C-EMISSIONS-2024",
+        "R117-UKA-C-EMISSIONS-2025",
+        "R117-UKA-C-REGULATORS-ROLES",
+        "R117-UKA-C-ALLOCATION-CHANGE",
+        "R117-UKA-C-ALLOWANCE-FLOW",
+        "R117-UKA-C-RECONCILIATION-HOLD",
+        "R117-UKA-C-COMPLIANCE-HOLD",
+        "R117-UKA-C-ECOSYSTEM-ECONOMICS",
+        "R117-UKA-C-VISUAL",
+        "R117-UKA-C-ASSESSMENT-OPEN"
+      ],
+      "applicability": "Applicable; no exclusion or accepted closed field.",
+      "remaining_action": [
+        "Seek UK output, intermediate inputs and GVA, employment and actual allowance cash/cost data by approved perimeter; no emission-number proxy.",
+        "Verify latest comparable reporting cycle and exact corrected official values; annual vs cumulative registry populations distinct.",
+        "Link allocation change to real expenditure and service mechanisms using actual reported carrier economics; no inferred cost.",
+        "Resolve annual/revised emissions with precise units and reporting snapshots; obtain latest applicable interim and three comparable annual periods where published.",
+        "Reconcile 2023/24 comparator revisions, 2025 discrepancy, 2024 incomplete clause and denominators; exact independent review; prior holds untouched."
+      ],
+      "target_native_view": "Landscape / evidence / Forces",
+      "presentation": "Forces allowance change and Inside service/control roles with explicit perimeter; suppress conflicted emissions trend, account-as-firm, unsupported costs or contractual claims.",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    "functions_customer_flows": {
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.field_before_after.functions_customer_flows"
+      },
+      "before": {
+        "R111_after_group_refs": [
+          "R111-UKA-G-WORKFORCE-2019",
+          "R111-UKA-G-WORKFORCE-2020",
+          "R111-UKA-G-WORKFORCE-2021",
+          "R111-UKA-G-WORKFORCE-2022",
+          "R111-UKA-G-WORKFORCE-2023",
+          "R111-UKA-G-WORKFORCE-2024",
+          "R111-UKA-G-WORKFORCE-2025"
+        ],
+        "R111_after_context_refs": [
+          "R111-UKA-C-PERSONNEL-8",
+          "R111-UKA-C-PERSONNEL-9",
+          "R111-UKA-C-PERSONNEL-10",
+          "R111-UKA-C-PERSONNEL-11",
+          "R111-UKA-C-PERSONNEL-12",
+          "R111-UKA-C-PERSONNEL-13",
+          "R111-UKA-C-WORKFORCE-SCOPE",
+          "R111-UKA-C-TRANSFER-GATWICK",
+          "R111-UKA-C-TRANSFER-HEATHROW",
+          "R111-UKA-C-TRANSFER-LUTON",
+          "R111-UKA-C-TRANSFER-MANCHESTER",
+          "R111-UKA-C-TRANSFER-STANSTED",
+          "R111-UKA-C-SURFACE-GATWICK",
+          "R111-UKA-C-SURFACE-HEATHROW",
+          "R111-UKA-C-SURFACE-LUTON",
+          "R111-UKA-C-SURFACE-MANCHESTER",
+          "R111-UKA-C-SURFACE-STANSTED",
+          "R111-UKA-C-CARGO",
+          "R111-UKA-C-DEPENDENCIES",
+          "R111-UKA-C-VISUAL",
+          "R111-UKA-C-MISSING",
+          "R111-UKA-C-SURVEY-HOLD"
+        ],
+        "R111_remaining_action": [
+          "Bind airline and airports as different roles, verify legal entity and reporting scope.",
+          "Extend MRO, cargo ground handling, ANSP and surface-access role evidence without inventing new entities.",
+          "Verify passenger transfer and terminal distinct service flows, freight and access dependencies.",
+          "Seek quantified service control points/outcomes and exact scope; no inferred causal benefit.",
+          "Confirm customer segments and demand alternatives; survey modes not bookings or supplier contracts."
+        ]
+      },
+      "requirements": [
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13"
+      ],
+      "after_group_refs": [],
+      "after_context_refs": [
+        "R117-UKA-C-ROUTE-SCOPE",
+        "R117-UKA-C-REGISTRY-POP-2023",
+        "R117-UKA-C-REGISTRY-POP-2024",
+        "R117-UKA-C-REGISTRY-POP-2025",
+        "R117-UKA-C-EMISSIONS-2023",
+        "R117-UKA-C-EMISSIONS-2024",
+        "R117-UKA-C-EMISSIONS-2025",
+        "R117-UKA-C-REGULATORS-ROLES",
+        "R117-UKA-C-ALLOCATION-CHANGE",
+        "R117-UKA-C-ALLOWANCE-FLOW",
+        "R117-UKA-C-RECONCILIATION-HOLD",
+        "R117-UKA-C-COMPLIANCE-HOLD",
+        "R117-UKA-C-ECOSYSTEM-ECONOMICS",
+        "R117-UKA-C-VISUAL",
+        "R117-UKA-C-ASSESSMENT-OPEN"
+      ],
+      "applicability": "Applicable; no exclusion or accepted closed field.",
+      "remaining_action": [
+        "Retain carrier duties and their independent reporting perimeters; obtain precise operator evidence.",
+        "Verify oversight regulators/registry/auction platform roles, external MRO, airports and other enabling roles, no overlap inflation.",
+        "Trace evidenced reporting, allocation/auction, surrender and enforcement roles; reconcile into service value chain with actual outcomes.",
+        "Verify annual monitoring/review control points and measurable service outcomes, independent accountability and exact data.",
+        "Seek actual service demand and customers; do not infer consumer behavior from allowance obligations."
+      ],
+      "target_native_view": "Landscape / evidence / Forces",
+      "presentation": "Forces allowance change and Inside service/control roles with explicit perimeter; suppress conflicted emissions trend, account-as-firm, unsupported costs or contractual claims.",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    "leadership": {
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.field_before_after.leadership"
+      },
+      "before": {
+        "R111_after_group_refs": [
+          "R111-UKA-G-WORKFORCE-2019",
+          "R111-UKA-G-WORKFORCE-2020",
+          "R111-UKA-G-WORKFORCE-2021",
+          "R111-UKA-G-WORKFORCE-2022",
+          "R111-UKA-G-WORKFORCE-2023",
+          "R111-UKA-G-WORKFORCE-2024",
+          "R111-UKA-G-WORKFORCE-2025"
+        ],
+        "R111_after_context_refs": [
+          "R111-UKA-C-PERSONNEL-8",
+          "R111-UKA-C-PERSONNEL-9",
+          "R111-UKA-C-PERSONNEL-10",
+          "R111-UKA-C-PERSONNEL-11",
+          "R111-UKA-C-PERSONNEL-12",
+          "R111-UKA-C-PERSONNEL-13",
+          "R111-UKA-C-WORKFORCE-SCOPE",
+          "R111-UKA-C-TRANSFER-GATWICK",
+          "R111-UKA-C-TRANSFER-HEATHROW",
+          "R111-UKA-C-TRANSFER-LUTON",
+          "R111-UKA-C-TRANSFER-MANCHESTER",
+          "R111-UKA-C-TRANSFER-STANSTED",
+          "R111-UKA-C-SURFACE-GATWICK",
+          "R111-UKA-C-SURFACE-HEATHROW",
+          "R111-UKA-C-SURFACE-LUTON",
+          "R111-UKA-C-SURFACE-MANCHESTER",
+          "R111-UKA-C-SURFACE-STANSTED",
+          "R111-UKA-C-CARGO",
+          "R111-UKA-C-SOURCE-LICENCE",
+          "R111-UKA-C-DEPENDENCIES",
+          "R111-UKA-C-VISUAL",
+          "R111-UKA-C-MISSING",
+          "R111-UKA-C-SURVEY-HOLD"
+        ],
+        "R111_remaining_action": [
+          "Validate current material participants, legal identity, role census and UK workforce boundary.",
+          "Extend MRO, cargo ground handling, ANSP and surface-access role evidence without inventing new entities.",
+          "Seek quantified service control points/outcomes and exact scope; no inferred causal benefit.",
+          "Preserve R105 regulated role/designations; seek current duties/licences and accountable parties.",
+          "Trusted current assessment unavailable; all applicable prior proof obligations live."
+        ]
+      },
+      "requirements": [
+        "UKA-07",
+        "UKA-09",
+        "UKA-12",
+        "UKA-15",
+        "UKA-24"
+      ],
+      "after_group_refs": [],
+      "after_context_refs": [
+        "R117-UKA-C-ROUTE-SCOPE",
+        "R117-UKA-C-REGISTRY-POP-2023",
+        "R117-UKA-C-REGISTRY-POP-2024",
+        "R117-UKA-C-REGISTRY-POP-2025",
+        "R117-UKA-C-EMISSIONS-2023",
+        "R117-UKA-C-EMISSIONS-2024",
+        "R117-UKA-C-EMISSIONS-2025",
+        "R117-UKA-C-REGULATORS-ROLES",
+        "R117-UKA-C-ALLOCATION-CHANGE",
+        "R117-UKA-C-ALLOWANCE-FLOW",
+        "R117-UKA-C-RECONCILIATION-HOLD",
+        "R117-UKA-C-COMPLIANCE-HOLD",
+        "R117-UKA-C-ECOSYSTEM-ECONOMICS",
+        "R117-UKA-C-VISUAL",
+        "R117-UKA-C-ASSESSMENT-OPEN"
+      ],
+      "applicability": "Applicable; no exclusion or accepted closed field.",
+      "remaining_action": [
+        "Validate material legal-entity/role population, open registry account vs actual regulated operator vs UK legal entity.",
+        "Verify oversight regulators/registry/auction platform roles, external MRO, airports and other enabling roles, no overlap inflation.",
+        "Verify annual monitoring/review control points and measurable service outcomes, independent accountability and exact data.",
+        "Verify regulatory legal coverage, named authority, 2026 free allocation termination, exact current obligations and subsequent practice.",
+        "Trusted current independent assessment unavailable; no independent requirement accepted closed."
+      ],
+      "target_native_view": "Landscape / evidence / Forces",
+      "presentation": "Forces allowance change and Inside service/control roles with explicit perimeter; suppress conflicted emissions trend, account-as-firm, unsupported costs or contractual claims.",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    "technology_dependencies": {
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.field_before_after.technology_dependencies"
+      },
+      "before": {
+        "R111_after_group_refs": [
+          "R111-UKA-G-WORKFORCE-2019",
+          "R111-UKA-G-WORKFORCE-2020",
+          "R111-UKA-G-WORKFORCE-2021",
+          "R111-UKA-G-WORKFORCE-2022",
+          "R111-UKA-G-WORKFORCE-2023",
+          "R111-UKA-G-WORKFORCE-2024",
+          "R111-UKA-G-WORKFORCE-2025"
+        ],
+        "R111_after_context_refs": [
+          "R111-UKA-C-PERSONNEL-8",
+          "R111-UKA-C-PERSONNEL-9",
+          "R111-UKA-C-PERSONNEL-10",
+          "R111-UKA-C-PERSONNEL-11",
+          "R111-UKA-C-PERSONNEL-12",
+          "R111-UKA-C-PERSONNEL-13",
+          "R111-UKA-C-WORKFORCE-SCOPE",
+          "R111-UKA-C-TRANSFER-GATWICK",
+          "R111-UKA-C-TRANSFER-HEATHROW",
+          "R111-UKA-C-TRANSFER-LUTON",
+          "R111-UKA-C-TRANSFER-MANCHESTER",
+          "R111-UKA-C-TRANSFER-STANSTED",
+          "R111-UKA-C-SURFACE-GATWICK",
+          "R111-UKA-C-SURFACE-HEATHROW",
+          "R111-UKA-C-SURFACE-LUTON",
+          "R111-UKA-C-SURFACE-MANCHESTER",
+          "R111-UKA-C-SURFACE-STANSTED",
+          "R111-UKA-C-CARGO",
+          "R111-UKA-C-DEPENDENCIES",
+          "R111-UKA-C-VISUAL",
+          "R111-UKA-C-MISSING",
+          "R111-UKA-C-SURVEY-HOLD"
+        ],
+        "R111_remaining_action": [
+          "Seek legal supplier, access operator and MRO relationship proof with service, term, value, scope.",
+          "Seek current technology and disruption evidence; no assumed DART/Elizabeth Line causal outcome.",
+          "Seek dated outcomes of workforce/transport change, not inference from share movement."
+        ]
+      },
+      "requirements": [
+        "UKA-14",
+        "UKA-17",
+        "UKA-19"
+      ],
+      "after_group_refs": [],
+      "after_context_refs": [
+        "R117-UKA-C-EMISSIONS-2023",
+        "R117-UKA-C-EMISSIONS-2024",
+        "R117-UKA-C-EMISSIONS-2025",
+        "R117-UKA-C-REGULATORS-ROLES",
+        "R117-UKA-C-ALLOCATION-CHANGE",
+        "R117-UKA-C-ALLOWANCE-FLOW",
+        "R117-UKA-C-RECONCILIATION-HOLD",
+        "R117-UKA-C-COMPLIANCE-HOLD",
+        "R117-UKA-C-ECOSYSTEM-ECONOMICS",
+        "R117-UKA-C-VISUAL",
+        "R117-UKA-C-ASSESSMENT-OPEN"
+      ],
+      "applicability": "Applicable; no exclusion or accepted closed field.",
+      "remaining_action": [
+        "Review lawful named supplier roles and exact contracts, quantities and term; no carrier-specific intermediary implied.",
+        "Seek technology dependencies, verification/reporting systems and measured impacts, no invented digital procurement or efficiencies.",
+        "Trace actual post-2026 change outcomes, investments, costs and measured causal impact, not forecast as fact."
+      ],
+      "target_native_view": "Landscape / evidence / Forces",
+      "presentation": "Forces allowance change and Inside service/control roles with explicit perimeter; suppress conflicted emissions trend, account-as-firm, unsupported costs or contractual claims.",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    "supplier_customer_contract": {
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.field_before_after.supplier_customer_contract"
+      },
+      "before": {
+        "R111_after_group_refs": [],
+        "R111_after_context_refs": [
+          "R111-UKA-C-WORKFORCE-SCOPE",
+          "R111-UKA-C-TRANSFER-GATWICK",
+          "R111-UKA-C-TRANSFER-HEATHROW",
+          "R111-UKA-C-TRANSFER-LUTON",
+          "R111-UKA-C-TRANSFER-MANCHESTER",
+          "R111-UKA-C-TRANSFER-STANSTED",
+          "R111-UKA-C-SURFACE-GATWICK",
+          "R111-UKA-C-SURFACE-HEATHROW",
+          "R111-UKA-C-SURFACE-LUTON",
+          "R111-UKA-C-SURFACE-MANCHESTER",
+          "R111-UKA-C-SURFACE-STANSTED",
+          "R111-UKA-C-CARGO",
+          "R111-UKA-C-DEPENDENCIES",
+          "R111-UKA-C-VISUAL",
+          "R111-UKA-C-MISSING",
+          "R111-UKA-C-SURVEY-HOLD"
+        ],
+        "R111_remaining_action": [
+          "Confirm customer segments and demand alternatives; survey modes not bookings or supplier contracts.",
+          "Seek legal supplier, access operator and MRO relationship proof with service, term, value, scope.",
+          "Identify actual disclosed contracts and exact legal counterparties/term; mode labels not contracts."
+        ]
+      },
+      "requirements": [
+        "UKA-13",
+        "UKA-14",
+        "UKA-20"
+      ],
+      "after_group_refs": [],
+      "after_context_refs": [
+        "R117-UKA-C-REGULATORS-ROLES",
+        "R117-UKA-C-ALLOCATION-CHANGE",
+        "R117-UKA-C-ALLOWANCE-FLOW",
+        "R117-UKA-C-ECOSYSTEM-ECONOMICS",
+        "R117-UKA-C-VISUAL",
+        "R117-UKA-C-ASSESSMENT-OPEN"
+      ],
+      "applicability": "Applicable; no exclusion or accepted closed field.",
+      "remaining_action": [
+        "Seek actual service demand and customers; do not infer consumer behavior from allowance obligations.",
+        "Review lawful named supplier roles and exact contracts, quantities and term; no carrier-specific intermediary implied.",
+        "Verify platform provider contractual scope, dates and actual counterparty before contract enrichment; no airline hedges inferred."
+      ],
+      "target_native_view": "Landscape / evidence / Forces",
+      "presentation": "Forces allowance change and Inside service/control roles with explicit perimeter; suppress conflicted emissions trend, account-as-firm, unsupported costs or contractual claims.",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    },
+    "dated_strategy_mechanism_outcomes": {
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "blob": "570412fb651f4fe55ea966d18c55d5fc6f9322cb",
+        "ref": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+        "json_pointer": "$.field_before_after.dated_strategy_mechanism_outcomes"
+      },
+      "before": {
+        "R111_after_group_refs": [
+          "R111-UKA-G-WORKFORCE-2019",
+          "R111-UKA-G-WORKFORCE-2020",
+          "R111-UKA-G-WORKFORCE-2021",
+          "R111-UKA-G-WORKFORCE-2022",
+          "R111-UKA-G-WORKFORCE-2023",
+          "R111-UKA-G-WORKFORCE-2024",
+          "R111-UKA-G-WORKFORCE-2025"
+        ],
+        "R111_after_context_refs": [
+          "R111-UKA-C-PERSONNEL-8",
+          "R111-UKA-C-PERSONNEL-9",
+          "R111-UKA-C-PERSONNEL-10",
+          "R111-UKA-C-PERSONNEL-11",
+          "R111-UKA-C-PERSONNEL-12",
+          "R111-UKA-C-PERSONNEL-13",
+          "R111-UKA-C-WORKFORCE-SCOPE",
+          "R111-UKA-C-TRANSFER-GATWICK",
+          "R111-UKA-C-TRANSFER-HEATHROW",
+          "R111-UKA-C-TRANSFER-LUTON",
+          "R111-UKA-C-TRANSFER-MANCHESTER",
+          "R111-UKA-C-TRANSFER-STANSTED",
+          "R111-UKA-C-SURFACE-GATWICK",
+          "R111-UKA-C-SURFACE-HEATHROW",
+          "R111-UKA-C-SURFACE-LUTON",
+          "R111-UKA-C-SURFACE-MANCHESTER",
+          "R111-UKA-C-SURFACE-STANSTED",
+          "R111-UKA-C-CARGO",
+          "R111-UKA-C-SOURCE-LICENCE",
+          "R111-UKA-C-DEPENDENCIES",
+          "R111-UKA-C-VISUAL",
+          "R111-UKA-C-MISSING",
+          "R111-UKA-C-SURVEY-HOLD"
+        ],
+        "R111_remaining_action": [
+          "Require official comparable competition measures, avoid comparing transfer shares as rank of performance.",
+          "Preserve R105 regulated role/designations; seek current duties/licences and accountable parties.",
+          "Verify actual drivers, employment/traffic causality, measured social/environment impact.",
+          "Seek current technology and disruption evidence; no assumed DART/Elizabeth Line causal outcome.",
+          "Require accepted evidence-led models with uncertainty and explicit counterevidence; no unsupported scores.",
+          "Seek dated outcomes of workforce/transport change, not inference from share movement.",
+          "Monitor next reporting-cycle source and actual changes; no invented scenario.",
+          "Check original revisions, sampling/rounding, half-year and source lifecycle, retain contradictions.",
+          "Independent review of precise source/basis/drilldown and scope-safe native visualization.",
+          "Trusted current assessment unavailable; all applicable prior proof obligations live."
+        ]
+      },
+      "requirements": [
+        "UKA-10",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "after_group_refs": [],
+      "after_context_refs": [
+        "R117-UKA-C-ROUTE-SCOPE",
+        "R117-UKA-C-REGISTRY-POP-2023",
+        "R117-UKA-C-REGISTRY-POP-2024",
+        "R117-UKA-C-REGISTRY-POP-2025",
+        "R117-UKA-C-EMISSIONS-2023",
+        "R117-UKA-C-EMISSIONS-2024",
+        "R117-UKA-C-EMISSIONS-2025",
+        "R117-UKA-C-REGULATORS-ROLES",
+        "R117-UKA-C-ALLOCATION-CHANGE",
+        "R117-UKA-C-ALLOWANCE-FLOW",
+        "R117-UKA-C-RECONCILIATION-HOLD",
+        "R117-UKA-C-COMPLIANCE-HOLD",
+        "R117-UKA-C-ECOSYSTEM-ECONOMICS",
+        "R117-UKA-C-VISUAL",
+        "R117-UKA-C-ASSESSMENT-OPEN"
+      ],
+      "applicability": "Applicable; no exclusion or accepted closed field.",
+      "remaining_action": [
+        "Seek comparable actual competition metrics; no rank or market share from ETS participation.",
+        "Verify regulatory legal coverage, named authority, 2026 free allocation termination, exact current obligations and subsequent practice.",
+        "Reconcile actual carbon quantities and regulatory effects; substantiate economic, environmental and societal forces with boundaries.",
+        "Seek technology dependencies, verification/reporting systems and measured impacts, no invented digital procurement or efficiencies.",
+        "Develop evidence-led PESTLE/Five Forces/SWOT only after revised emissions and exposure are resolved; no unsupported scores.",
+        "Trace actual post-2026 change outcomes, investments, costs and measured causal impact, not forecast as fact.",
+        "Monitor 2026 scheme-year reporting and correction triggers; separate scenario from realized outcome.",
+        "Reconcile 2023/24 comparator revisions, 2025 discrepancy, 2024 incomplete clause and denominators; exact independent review; prior holds untouched.",
+        "Native Forces/Inside role flow; hold disputed time series; preserve exact source, unit, dates and population drill-down.",
+        "Trusted current independent assessment unavailable; no independent requirement accepted closed."
+      ],
+      "target_native_view": "Landscape / evidence / Forces",
+      "presentation": "Forces allowance change and Inside service/control roles with explicit perimeter; suppress conflicted emissions trend, account-as-firm, unsupported costs or contractual claims.",
+      "independent_stages": {
+        "research_authoring": "context and explicit hold shape only; no closed groups",
+        "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+        "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+        "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+        "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+        "certification_review": "trusted current independent readback absent; no seal or denominator"
+      }
+    }
+  },
+  "counts": {
+    "requirements": 24,
+    "field_domains": 7,
+    "candidate_groups": 0,
+    "new_candidate_groups": 0,
+    "typed_metric_positions": 0,
+    "contexts": 15,
+    "context_kinds": {
+      "fact_requiring_other_route": 10,
+      "exception": 3,
+      "industry_aggregation": 1,
+      "presentation": 1
+    },
+    "verified_eligible_retained_reuse": 0
+  },
+  "independent_stages": {
+    "research_authoring": "context and explicit hold shape only; no closed groups",
+    "independent_original_review": "open exact displayed units, populations, contradictory revisions, actual novelty/currentness and operation",
+    "source_admission": "open exact owner operation, rights, audience, purpose, lifecycle",
+    "canonical_binding": "open exact aviation activity vs carrier legal-entity and role scopes; no new subject",
+    "model_acceptance": "open reconcile revised and contradictory emissions, multi-year vs annual compliance populations, impacts and uncertainty",
+    "served_coverage": "unchanged/unverified; independent native evidence/drilldown and HUS",
+    "certification_review": "trusted current independent readback absent; no seal or denominator"
+  },
+  "limitations": "R111 prior matrix and seven fields carried unchanged; no unsupported closed predicates; comparative revisions and 2025 conflicting values retained as holds, no emissions harmonization nor certification."
+}

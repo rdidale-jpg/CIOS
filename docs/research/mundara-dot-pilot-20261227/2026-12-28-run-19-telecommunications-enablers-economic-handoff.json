@@ -1,0 +1,202 @@
+{
+  "run_index": 19,
+  "date": "2026-12-28",
+  "retained_statistical_basis": "SIC 2007 Section J (Information and communication), division J61 Telecommunications. Existing exact P6.1 ONS KZZ5 2024 13.7/1,000; L4PP total 1,000; J 65.8/1,000; prior recaptured Wave06 not refetched this run. Analytical J61/J geometry 20.82%, no new GVA fraction, no change P6.1.",
+  "original_refs": [
+    "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzz5/wgdp",
+    "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4pp/wgdp"
+  ],
+  "prior_exact_handoff": "2026-12-28-run-11-telecommunications-depth-economics-handoff.json",
+  "prior_partitions": [
+    {
+      "role": "Mobile network and retail service",
+      "evidence": [
+        "DOT11-VT-12",
+        "DOT11-VT-14",
+        "R11-REG-005",
+        "R11-REG-007"
+      ],
+      "boundary": "MNOs serve retail/wholesale; brands, EUR segment and GBP standalone overlap; no direct SIC assignment or summed turnover."
+    },
+    {
+      "role": "Fixed wholesale access & network build",
+      "evidence": [
+        "DOT11-CF-06",
+        "DOT11-CF-07",
+        "R11-REG-017",
+        "DOT11-BD-01"
+      ],
+      "boundary": "Network build/passed/ready/connect distinct; household service relationship may overlap with retail ISP; footprint not market share or additive population."
+    },
+    {
+      "role": "Retail ISP and MVNO distribution",
+      "evidence": [
+        "DOT11-CF-21",
+        "DOT11-VT-22",
+        "DOT11-VT-23",
+        "R11-REG-007"
+      ],
+      "boundary": "Customer and wholesale exposure interlock; no double counting output."
+    },
+    {
+      "role": "Network supply, software/technical support and PIA",
+      "evidence": [
+        "DOT11-CF-17",
+        "R11-REG-015",
+        "DOT11-VT-24"
+      ],
+      "boundary": "Distinct enabling activities may span C, J, M and other sections; registered entity SIC codes administrative evidence, not actual production allocation."
+    },
+    {
+      "role": "Government/regulator and funding",
+      "evidence": [
+        "DOT11-BD-02",
+        "DOT11-BD-04",
+        "DOT11-BD-05",
+        "DOT11-BD-06",
+        "R11-REG-002"
+      ],
+      "boundary": "Payer grant/expenditure and company grant liability/cash/recognition not the same measure; no GVA, revenue, margin or savings inference."
+    }
+  ],
+  "crosswalk_rules": [
+    {
+      "partition": "Cellnex UK",
+      "scope": "Passive/shared tower and neutral-host infrastructure, owned vs managed assets, customer tenancy and project flows. Parent country cluster not UK statutory subgroup; sites, PoPs and tenancy ratios differ; subleases and consolidation matter.",
+      "p61_recommendation": "Map separately physical asset, occupancy, active MNO/service sold and actual scope. No adding site counts or country EBITDA to UK GVA."
+    },
+    {
+      "partition": "PlatformX Communications",
+      "scope": "Wholesale aggregation across access networks and reseller/ISP handovers; current new legal company vs original brand perimeter now held apart. BT acquired 5 Oct via administration; inherited contracts/current legal ownership distinct from old PXC accounts.",
+      "p61_recommendation": "One service charge edge; upstream access charges and downstream WBA not additive gross output. No historic legal entity figures assigned to 17131162."
+    },
+    {
+      "partition": "nexfibre",
+      "scope": "Wholesale fixed XGS-PON altnet, asset ownership/construction/funding, distinct VMO2 retail sale/customer, parent equity share and transfer plans. CMA prohibition of proposed Substantial transaction is not closure of existing network.",
+      "p61_recommendation": "Premises passed and RFS availability distinct from connections, anchor retail subscriber counts and overlapping footprints. Standalone accounting and shareholder equity results not additive."
+    },
+    {
+      "partition": "giffgaff",
+      "scope": "MVNO mobile brand with group supplied radio connectivity, retail broadband stopped new orders Dec 2026 (end-Apr27 closure planned), refurbishment, logistics/credit intermediation.",
+      "p61_recommendation": "Keep retail brand and underlying infrastructure roles distinct; lifecycle dates; no stacking VMED group, brand revenue and underlying nexfibre footprint. Retail exit not infrastructure capacity loss."
+    },
+    {
+      "partition": "P6.1 nomenclature and official crosswalk",
+      "scope": "J61 is UK telecom activity division; connected ecosystem includes passive infrastructure, property leases, electronic device retail, repair/logistics, financing and digital services, not all in J61.",
+      "p61_recommendation": "Classify by eligible actual producer activity, reporting period and territory, use non-overlapping partitions and reconciliations. No route rename or new SIC coding from role alone."
+    },
+    {
+      "partition": "Source and lifecycle",
+      "scope": "ONS query-bearing workbook held, prior exact retained output weight geometry only. Historic/current/announced states must be distinguished.",
+      "p61_recommendation": "No new calculation of UK GVA, no statistical source admission, no workaround, no changes to economic mosaic/runtime. GSI separate legal entity hold unchanged."
+    }
+  ],
+  "candidate_group_refs": {
+    "Cellnex UK": [
+      "D19-CEL-01",
+      "D19-CEL-02",
+      "D19-CEL-03",
+      "D19-CEL-04",
+      "D19-CEL-05",
+      "D19-CEL-06",
+      "D19-CEL-11",
+      "D19-CEL-12",
+      "D19-CEL-13",
+      "D19-CEL-14",
+      "D19-CEL-15",
+      "D19-CEL-16",
+      "D19-CEL-17",
+      "D19-CEL-18",
+      "D19-CEL-19",
+      "D19-CEL-20",
+      "D19-CEL-21",
+      "D19-CEL-22",
+      "D19-CEL-23",
+      "D19-CEL-25",
+      "D19-CEL-26",
+      "D19-CEL-27",
+      "D19-CEL-28",
+      "D19-CEL-30",
+      "D19-CEL-31",
+      "D19-CEL-32"
+    ],
+    "PlatformX Communications": [
+      "D19-PXC-01",
+      "D19-PXC-02",
+      "D19-PXC-03",
+      "D19-PXC-04",
+      "D19-PXC-05",
+      "D19-PXC-06",
+      "D19-PXC-07",
+      "D19-PXC-08",
+      "D19-PXC-09",
+      "D19-PXC-12",
+      "D19-PXC-13",
+      "D19-PXC-14",
+      "D19-PXC-17",
+      "D19-PXC-18",
+      "D19-PXC-19",
+      "D19-PXC-20",
+      "D19-PXC-21",
+      "D19-PXC-22",
+      "D19-PXC-23",
+      "D19-PXC-24",
+      "D19-PXC-25",
+      "D19-PXC-26",
+      "D19-PXC-28",
+      "D19-PXC-30",
+      "D19-PXC-31",
+      "D19-PXC-32",
+      "D19-PXC-34",
+      "D19-PXC-35",
+      "D19-PXC-36"
+    ],
+    "nexfibre": [
+      "D19-NEX-01",
+      "D19-NEX-02",
+      "D19-NEX-03",
+      "D19-NEX-04",
+      "D19-NEX-05",
+      "D19-NEX-06",
+      "D19-NEX-07",
+      "D19-NEX-08",
+      "D19-NEX-09",
+      "D19-NEX-10",
+      "D19-NEX-11",
+      "D19-NEX-12",
+      "D19-NEX-13",
+      "D19-NEX-14",
+      "D19-NEX-15",
+      "D19-NEX-17",
+      "D19-NEX-18",
+      "D19-NEX-23",
+      "D19-NEX-24",
+      "D19-NEX-25",
+      "D19-NEX-26",
+      "D19-NEX-27"
+    ],
+    "giffgaff": [
+      "D19-GIFF-01",
+      "D19-GIFF-02",
+      "D19-GIFF-03",
+      "D19-GIFF-05",
+      "D19-GIFF-06",
+      "D19-GIFF-07",
+      "D19-GIFF-08",
+      "D19-GIFF-09",
+      "D19-GIFF-10",
+      "D19-GIFF-11",
+      "D19-GIFF-12",
+      "D19-GIFF-13",
+      "D19-GIFF-14",
+      "D19-GIFF-15",
+      "D19-GIFF-16",
+      "D19-GIFF-17",
+      "D19-GIFF-18",
+      "D19-GIFF-19",
+      "D19-GIFF-20",
+      "D19-GIFF-21"
+    ]
+  },
+  "acceptance": "Research candidate only. No new weights, Source admission, statistical estimate or implementation. KZZ5 13.7/1000, L4PP 1000, J 65.8/1000 retained; ratio 20.82% analytical geometry only. No workbook access; UK GVA not enterprise turnover, EBITDA, site/PoP count, footprint or wholesale price."
+}

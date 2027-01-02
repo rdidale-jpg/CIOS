@@ -1,0 +1,179 @@
+{
+  "run_index": 76,
+  "wave": 7,
+  "slot_local": "2026-12-31T08:00:00+00:00",
+  "retrieval_date": "2026-12-31",
+  "main": "5583a76ebb1e33e96caa565690aacbe2184bae06",
+  "exact_expected_parent": "14fc624a3273ffd7581e9162cca0edd78d091ccd",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authority": "Research only; no certification gate, Source admission, canonical/model/served acceptance or deployment.",
+  "group_counts": {
+    "new_or_materially_extended_candidate": 44,
+    "held_whole_group": 5,
+    "analytical_inference_candidate": 1
+  },
+  "by_sector": {
+    "DEF": {
+      "new_or_materially_extended_candidate": 15,
+      "held_whole_group": 2
+    },
+    "HMRC": {
+      "new_or_materially_extended_candidate": 14,
+      "held_whole_group": 1
+    },
+    "UKG": {
+      "new_or_materially_extended_candidate": 15,
+      "held_whole_group": 2,
+      "analytical_inference_candidate": 1
+    }
+  },
+  "typed_pointers": {
+    "candidate_only": 237,
+    "held_whole_group": 5,
+    "revalidation_only": 2
+  },
+  "total_metric_pointers": 244,
+  "retained_counts": {
+    "R70_inherited_exact_candidate_pairs": 983,
+    "R70_manifest_exact_revision_pairs": 57,
+    "R70_exact_pair_matches": 3,
+    "R70_exact_pair_increments": 54,
+    "exact_retained_revision_pair_count": 1037,
+    "retained_exact_revision_pair_count": 1037,
+    "same_literal_url_other_digest_pair_count": 46,
+    "same_digest_other_literal_url_pair_count": 4,
+    "current_main_bundled_pair_lifecycle_counts": {
+      "not_listed": 953,
+      "current": 84
+    },
+    "current_main_all_bundled_source_lifecycle_counts": {
+      "current": 301,
+      "superseded": 3
+    },
+    "prior_group_records": 771,
+    "prior_group_records_by_run": {
+      "3": 59,
+      "16": 144,
+      "17": 132,
+      "22": 69,
+      "28": 49,
+      "34": 51,
+      "40": 45,
+      "46": 46,
+      "52": 44,
+      "58": 47,
+      "64": 43,
+      "70": 42
+    },
+    "historical_group_without_resolved_pair_refs": 49,
+    "prior_typed_metric_pointer_count": 4169,
+    "total_typed_metric_pointers": 4169,
+    "distinct_prior_typed_metric_pointer_ids": 4169,
+    "historical_typed_pointer_with_source_pair_ref": 1213,
+    "historical_typed_pointer_unmapped": 2956,
+    "R70_added_typed_metric_pointers": 263,
+    "prior_requirement_trace_rows": 1725,
+    "R70_added_native_requirement_trace_rows": 155,
+    "prior_requirement_trace_rows_without_exposed_historic_id": 408,
+    "R70_prior_government_artifact_paths_same_current_parent": 204,
+    "prior_government_artifact_paths_exact_parent_tree": 215,
+    "R76_current_local_repository_blob_reads": 68,
+    "R70_previous_download_ledger_nonmutable_rows_current_match": 66,
+    "R76_current_authority_rehash_rows": 140,
+    "R76_main_change_full_delta_paths": 26,
+    "R76_earlier_main_authority_unchanged": 78,
+    "R76_earlier_main_authority_changed_exact_read": 7,
+    "R70_75_capture_attempts_accounted_for": 588,
+    "all_prior_hold_or_nonreliance_pointer_rows": 5346,
+    "hold_comparator_rows_all": 5346,
+    "held_literal_urls_distinct": 1931,
+    "hold_comparator_classes": {
+      "held_or_nonclaim_no_reopen_pending_exact_review": 4393,
+      "no_repeat_or_reliance_comparator": 256,
+      "hard_lifecycle_hold": 3,
+      "carried_R61_telecom_older_hold_no_repeat_or_reliance_pending_exact_scope_review": 694
+    },
+    "hold_exact_pair_matches": 5,
+    "hold_exact_pair_no_repeat_matches": 5,
+    "hold_exact_pair_held_or_nonclaim_review_matches": 0,
+    "hold_literal_url_or_digest_matches": 313,
+    "intervening_R71_75_cross_sector_groups_screened": 301,
+    "intervening_R71_75_cross_sector_typed_pointers_screened": 906,
+    "intervening_R71_75_cross_sector_revision_rows_screened": 346,
+    "R53_57_R59_63_R65_69_R71_75_group_rows_screened": 970,
+    "R53_57_R59_63_R65_69_R71_75_typed_metric_pointers_screened": 3784,
+    "R53_57_R59_63_R65_69_R71_75_revision_rows_exact_compared": 1029,
+    "cross_sector_exact_pair_overlaps": 0,
+    "cross_sector_literal_url_or_digest_overlap_rows": 4,
+    "R71_75_related_context_group_rows": 8,
+    "live_eligibility_verified": 0,
+    "source_admissions": 0,
+    "new_claims_captured_this_strand": 0
+  },
+  "source_counts": {
+    "unique_exact_original_url_sha256_pairs": 44,
+    "exact_retained_revalidated_pairs": 0,
+    "not_in_prior_pair_index": 44,
+    "same_literal_url_changed_revision_pairs": 0,
+    "held_source_alias_matches": 0,
+    "held_source_pairs": 0,
+    "exact_current_bundled_matches_not_eligibility": 0,
+    "source_pairs_with_candidate_group": 43,
+    "capture_attempt_rows": 70,
+    "http_200": 65,
+    "retained_local_original_rehash_rows": 0,
+    "unopened_rows": 0,
+    "local_or_no_retrieval_rows": 0,
+    "capture_attempt_http_status_breakdown": {
+      "200": 65,
+      "403": 4,
+      "503": 1
+    }
+  },
+  "requirements_counts": {
+    "enterprise_factual_each": 31,
+    "enterprise_analytical_each": 20,
+    "enterprise_role_each": 7,
+    "industry_requirement_rows": 24,
+    "assurance_rows": 15,
+    "total_planning_rows_not_denominator": 155,
+    "field_domains": 14,
+    "no_approved_nonapplicability": true
+  },
+  "checks": {
+    "all_original_sha256_rehashed": true,
+    "all_group_ids_unique": true,
+    "all_group_source_and_requirement_refs_resolve": true,
+    "all_native_requirement_rows_resolve": true,
+    "typed_pointer_ids_unique": true,
+    "all_metric_sources_in_group": true,
+    "historical_exact_source_hold_screen": "1037 Government pairs, 5346 held/nonclaim/no-repeat controls, 1029 cross-sector revision comparators. No inference of eligibility.",
+    "independent_lifecycle_screen": true,
+    "no_raw_originals_in_deliverables": true,
+    "no_candidate_as_admitted_or_served": true,
+    "no_held_group_candidate_credit": true,
+    "dedup_semantic": "771 historical groups and 4169 metric pointers indexed. Preserve exact scope, periods and basis; new URL alone not novelty. Historical pointer-only and unresolved group bindings remain gaps. GPA financial qualification, transfer and benefits period and survey scale hold prevent false comparison. Canonical claim-level identity independent.",
+    "annual_and_interim_floor": "Enterprise comparable annual and interim obligations carry; particular service series do not establish entire operating scope. Latest GPA actual interim not located; forward plan cannot substitute. FY24 qualification separate.",
+    "requirement_completeness": "31 factual +20 analytical +7 role per enterprise; 24 industry schedule plus 15 assurance worklist items, no atomic denominator or gate result.",
+    "native_quality": "Independent Intelligence, Design, Experience, Impact and HUS open; no unsupported scores or publication.",
+    "gates": {
+      "source_admission": "open; exact revision, subject, lifecycle, permitted operation, purpose and audience approval required",
+      "canonical_binding": "open; bind existing IDs and material population with owner; no new shell",
+      "model_acceptance": "open; independent factual/analytical evidence and reconciliation; no inferred analytical completion",
+      "served_coverage": "unchanged/unverified; no publication or renderer change",
+      "independent_review": "open; independent researcher/architect, HUS and certification review",
+      "native_QA": "Intelligence, Design, Experience and Impact all open on same eligible version; no research-only gate pass"
+    }
+  },
+  "profile_counts": {
+    "existing_revisited": 2,
+    "distinct_new_profiles": 0,
+    "deep_partial_research_candidates_strengthened": 2,
+    "role_only_upgrades": 0,
+    "full_twin_candidates_claimed": 0,
+    "source_admissions": 0,
+    "accepted_new_claims": 0,
+    "new_served_coverage": 0
+  },
+  "limitations": "Source purpose, audience, rights, canonical binding, currentness, full population and served state independent. No reliable usage/cost measure."
+}

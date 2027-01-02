@@ -1,0 +1,664 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R128-UKB-FSCS-consumer-protection-funding-gap",
+  "group_links": [
+    {
+      "group_id": "R128-UKB-F-FSCS-SA01-FY2024",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R128-UKB-F-FSCS-CLHFI1-FY2024",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R128-UKB-F-FSCS-SA01-FY2025",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R128-UKB-F-FSCS-CLHFI1-FY2025",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R128-UKB-F-FSCS-SA01-FY2026",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R128-UKB-F-FSCS-CLHFI1-FY2026",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R128-UKB-C-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R128-UKB-F-FSCS-SA01-FY2024",
+        "R128-UKB-F-FSCS-CLHFI1-FY2024",
+        "R128-UKB-F-FSCS-SA01-FY2025",
+        "R128-UKB-F-FSCS-CLHFI1-FY2025",
+        "R128-UKB-F-FSCS-SA01-FY2026",
+        "R128-UKB-F-FSCS-CLHFI1-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-15",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKB-S-FSCS26",
+          "location": "Physical PDF pages 27,28,29,30; §07 Notes 1 and 2, class scope, accounting and statutory framework"
+        }
+      ],
+      "text": "Existing native subject UK Banking (BK-IND-002, groe-industry-gb-banking); exact #862 policy scope deposit-taking/credit/payment intermediation excludes whole SIC K insurance/pensions/asset management. FSCS is the statutory consumer-protection and industry-funded compensation mechanism; these two funding classes map to covered deposit takers (including credit unions) and FCA home-finance intermediaries as distinct role populations. They do not enumerate all banks, all mortgage providers, the wider financial-services industry or British bank GVA; no enterprise financial attribution or new role identity asserted."
+    },
+    {
+      "id": "R128-UKB-C-LEGAL-AND-OWNERSHIP",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R128-UKB-F-FSCS-SA01-FY2024",
+        "R128-UKB-F-FSCS-CLHFI1-FY2024",
+        "R128-UKB-F-FSCS-SA01-FY2025",
+        "R128-UKB-F-FSCS-CLHFI1-FY2025",
+        "R128-UKB-F-FSCS-SA01-FY2026",
+        "R128-UKB-F-FSCS-CLHFI1-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-07",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-15",
+        "UKB-22",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKB-S-FSCS26",
+          "location": "Physical PDF pages 27,28,29,30; §07 Notes 1 and 2, class scope, accounting and statutory framework"
+        }
+      ],
+      "text": "FSCS Limited is the scheme manager. Section 218 Financial Services and Markets Act 2000 requires class fund-value statements under the FCA Handbook and PRA Rulebook; separate statutory accounts are prepared on IFRS basis. Class Statements’ recognition of levies/recoveries differs from statutory accounts; not IFRS financial statements, target-bank expenses, balance-sheet measures or a levy-rate schedule."
+    },
+    {
+      "id": "R128-UKB-C-LEVY-BASIS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R128-UKB-F-FSCS-SA01-FY2024",
+        "R128-UKB-F-FSCS-CLHFI1-FY2024",
+        "R128-UKB-F-FSCS-SA01-FY2025",
+        "R128-UKB-F-FSCS-CLHFI1-FY2025",
+        "R128-UKB-F-FSCS-SA01-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKB-S-FSCS26",
+          "location": "Physical PDF pages 27,28,29,30; §07 Notes 1 and 2, class scope, accounting and statutory framework"
+        },
+        {
+          "source_id": "R128-UKB-S-FSCS24",
+          "location": "Physical PDF pages 26,27 (printed 26/27); §06 Fund movements; Deposits SA01 and Home Finance Intermediation CLHFI1 rows, respective annual columns, £’000"
+        },
+        {
+          "source_id": "R128-UKB-S-FSCS25",
+          "location": "Physical PDF pages 27 (printed 28/29); §06 Fund movements; Deposits SA01 and Home Finance Intermediation CLHFI1 rows, respective annual columns, £’000"
+        }
+      ],
+      "text": "Class levies are recognised on receipts, refunds/remissions on payment; FCA invoices on FSCS behalf and limits/retail-pool support differ by PRA and FCA class. Signed opening/closing balances do not mean bank funding liquidity. The negative CLHFI1 receipts in FY2023/24 and FY2024/25 are negative net fund movements as published; do not turn them into positive levies charged. No inferred breakdown for a particular payer, provider contribution, rebate or invoice."
+    },
+    {
+      "id": "R128-UKB-C-COMP-BASIS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R128-UKB-F-FSCS-SA01-FY2024",
+        "R128-UKB-F-FSCS-CLHFI1-FY2024",
+        "R128-UKB-F-FSCS-SA01-FY2025",
+        "R128-UKB-F-FSCS-CLHFI1-FY2025",
+        "R128-UKB-F-FSCS-SA01-FY2026",
+        "R128-UKB-F-FSCS-CLHFI1-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKB-S-FSCS26",
+          "location": "Physical PDF pages 27,28,29,30; §07 Notes 1 and 2, class scope, accounting and statutory framework; Physical PDF p16 (printed p16), PRA classes Deposits commentary"
+        }
+      ],
+      "text": "The selected compensation and interest column is a signed class-fund movement and combines compensation and interest; compensation recognition uses known/valued claims, and recognised expense when the firm is declared in default in applicable deposits cases. It is not pure cash paid or firm profitability. FY2025/26 Deposits commentary gives lower rounded compensation costs than prior year while the exact table provides its own compensation-plus-interest column. Distinguish these measurement definitions rather than subtract or equate them."
+    },
+    {
+      "id": "R128-UKB-C-RECOVERY-BASIS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R128-UKB-F-FSCS-SA01-FY2024",
+        "R128-UKB-F-FSCS-SA01-FY2025",
+        "R128-UKB-F-FSCS-SA01-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKB-S-FSCS26",
+          "location": "Physical PDF pages 27,28,29,30; §07 Notes 1 and 2, class scope, accounting and statutory framework"
+        }
+      ],
+      "text": "The deposits recovery column is credited when dividends or agreed recoveries are notified and, absent notification, when received. Its values are not a pure cash recovery series; no invented recovery-rate denominator or recovery expectation. Some levies and recovery amounts may arise from different default years."
+    },
+    {
+      "id": "R128-UKB-C-DEPOSIT-OUTCOMES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R128-UKB-F-FSCS-SA01-FY2024",
+        "R128-UKB-F-FSCS-SA01-FY2025",
+        "R128-UKB-F-FSCS-SA01-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-08",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKB-S-FSCS26",
+          "location": "Physical PDF p16 (printed p16), PRA classes Deposits narrative and Payments/Average compensation table"
+        }
+      ],
+      "text": "FY2025/26 Deposits commentary reports three credit-union failures: Waltham Forest Council Employee Credit Union Ltd (August 2025), Cheshire Neighbours Credit Union Ltd (October 2025), Tullycarnet Credit Union Ltd (November 2025), with approximately £1.1m collectively of compensation costs. Deposits payments were 1,570 in FY2025/26 vs 21,208 in FY2024/25; mean compensation displayed £779 vs £821. Counts are payments, not distinct customers, bank failures, balance exposure or a service quality ranking. Keep lower-precision narrative and unsupported count/average semantics outside monetary observations."
+    },
+    {
+      "id": "R128-UKB-C-HFI-OUTCOMES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R128-UKB-F-FSCS-CLHFI1-FY2024",
+        "R128-UKB-F-FSCS-CLHFI1-FY2025",
+        "R128-UKB-F-FSCS-CLHFI1-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-08",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKB-S-FSCS26",
+          "location": "Physical PDF p11 (printed p11), Home Finance Intermediation commentary; p12 provider contribution explanation"
+        }
+      ],
+      "text": "2025/26 Home Finance Intermediation commentary attributes compensation to past unsuitable re-mortgaging advice, including claims linked to Principal Mortgage Services Ltd (default 2011). It describes increased upheld decisions and lower mean compensation against 2024/25; prior fund surplus was used and no new levy needed. Annual claim costs are not mortgage lending or bank losses. Provider contributions from Home Finance Providers may support the HFI class when needed; no named bank payer relationship inferred."
+    },
+    {
+      "id": "R128-UKB-C-HFI-DASH",
+      "kind": "exception",
+      "group_ids": [
+        "R128-UKB-F-FSCS-CLHFI1-FY2024",
+        "R128-UKB-F-FSCS-CLHFI1-FY2025",
+        "R128-UKB-F-FSCS-CLHFI1-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-15",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKB-S-FSCS26",
+          "location": "Physical PDF p26 (printed p27) §06 row CLHFI1, Levies received and Recoveries received 2025/26 display dash; p11 Home Finance Intermediation narrative"
+        },
+        {
+          "source_id": "R128-UKB-S-FSCS25",
+          "location": "Physical PDF pages 27 (printed 28/29); §06 Fund movements; Deposits SA01 and Home Finance Intermediation CLHFI1 rows, respective annual columns, £’000"
+        },
+        {
+          "source_id": "R128-UKB-S-FSCS24",
+          "location": "Physical PDF pages 26,27 (printed 26/27); §06 Fund movements; Deposits SA01 and Home Finance Intermediation CLHFI1 rows, respective annual columns, £’000"
+        }
+      ],
+      "text": "FY2025/26 HFI Levies received cell is a printed dash, not an integer; the commentary says levy was not needed. Do not turn dash into zero, backfill the time series, or type a forecast for the next levy. The recovery row for HFI FY2023/24 through FY2025/26 likewise displays dashes; no fabricated observations."
+    },
+    {
+      "id": "R128-UKB-C-REC-STRUCTURAL-CHANGE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R128-UKB-F-FSCS-SA01-FY2024",
+        "R128-UKB-F-FSCS-SA01-FY2025",
+        "R128-UKB-F-FSCS-SA01-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-15",
+        "UKB-16",
+        "UKB-18",
+        "UKB-19",
+        "UKB-21",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKB-S-FSCS26",
+          "location": "Physical PDF p27 (printed p28), §07 opening class changes; p24 auditor procedures and findings on A2"
+        }
+      ],
+      "text": "Bank Resolution (Recapitalisation) Act 2025 came into force in July 2025 according to the Class Statements. FSCS may fund recapitalisation of a failing bank/building society, with new A2 specific levy class to recover recapitalisation costs; credit unions and management expenses are excluded from A2. The report says no A2 transactions in 2025/26. Deposit coverage limit increased to £120,000 from 1 December 2025. These are dated rule/role facts, not observed recapitalisation, current certificate, specific issuer impact or forecast."
+    },
+    {
+      "id": "R128-UKB-C-ACCOUNTING-RECONCILIATION",
+      "kind": "context",
+      "group_ids": [
+        "R128-UKB-F-FSCS-SA01-FY2024",
+        "R128-UKB-F-FSCS-CLHFI1-FY2024",
+        "R128-UKB-F-FSCS-SA01-FY2025",
+        "R128-UKB-F-FSCS-CLHFI1-FY2025",
+        "R128-UKB-F-FSCS-SA01-FY2026",
+        "R128-UKB-F-FSCS-CLHFI1-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-15",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKB-S-FSCS24",
+          "location": "Physical PDF pages 26,27 (printed 26/27); §06 Fund movements; Deposits SA01 and Home Finance Intermediation CLHFI1 rows, respective annual columns, £’000"
+        },
+        {
+          "source_id": "R128-UKB-S-FSCS25",
+          "location": "Physical PDF pages 27 (printed 28/29); §06 Fund movements; Deposits SA01 and Home Finance Intermediation CLHFI1 rows, respective annual columns, £’000"
+        },
+        {
+          "source_id": "R128-UKB-S-FSCS26",
+          "location": "Physical PDF pages 26 (printed 26/27); §06 Fund movements; Deposits SA01 and Home Finance Intermediation CLHFI1 rows, respective annual columns, £’000"
+        }
+      ],
+      "text": "Exact original signed non-typed specific-cost movements (£’000) for SA01 FY24/FY25/FY26 are (13,719)/(12,387)/(12,072), with carried-forward balances 13,110/(1,589)/19,388. CLHFI1 specific costs are (964)/(366)/(1,603), carried-forward balances 1,527/707/(2,495). These are class-accounting cost allocations and period-end balances, not bank OPEX or deposit stocks; base costs are only allocated by fee blocks. The complete original rows are contextual selectors in the detailed manifest and can be independently considered via proper accounting/stock routes. No invented cash-flow statement or recomputed total."
+    },
+    {
+      "id": "R128-UKB-C-HISTORICAL-CHECK",
+      "kind": "context",
+      "group_ids": [
+        "R128-UKB-F-FSCS-SA01-FY2024",
+        "R128-UKB-F-FSCS-CLHFI1-FY2024",
+        "R128-UKB-F-FSCS-SA01-FY2025",
+        "R128-UKB-F-FSCS-CLHFI1-FY2025",
+        "R128-UKB-F-FSCS-SA01-FY2026",
+        "R128-UKB-F-FSCS-CLHFI1-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKB-S-FSCS23",
+          "location": "Physical PDF pages 24,25 (printed 24/25); §06 Fund movements; Deposits SA01 and Home Finance Intermediation CLHFI1 rows, respective annual columns, £’000"
+        },
+        {
+          "source_id": "R128-UKB-S-FSCS24",
+          "location": "Physical PDF pages 26,27 (printed 26/27); §06 Fund movements; Deposits SA01 and Home Finance Intermediation CLHFI1 rows, respective annual columns, £’000"
+        },
+        {
+          "source_id": "R128-UKB-S-FSCS25",
+          "location": "Physical PDF pages 27 (printed 28/29); §06 Fund movements; Deposits SA01 and Home Finance Intermediation CLHFI1 rows, respective annual columns, £’000"
+        },
+        {
+          "source_id": "R128-UKB-S-FSCS26",
+          "location": "Physical PDF pages 26 (printed 26/27); §06 Fund movements; Deposits SA01 and Home Finance Intermediation CLHFI1 rows, respective annual columns, £’000"
+        }
+      ],
+      "text": "FY2022/23 baseline held as comparative context, not additional volume. SA01 original compensation/interest (4,496), recovery 2,424 and levy 20,829 £’000; CLHFI1 compensation/interest (676), recoveries (8), levy 136 £’000. FY2022/23 whole rows equal 2023/24 publication comparison columns; FY2023/24 and FY2024/25 whole rows match following releases exactly. The selected three annual periods are each authored from that period’s own parliamentary document; cross-vintage duplicates are not new claims."
+    },
+    {
+      "id": "R128-UKB-C-ASSURANCE-LIMIT",
+      "kind": "exception",
+      "group_ids": [
+        "R128-UKB-F-FSCS-SA01-FY2024",
+        "R128-UKB-F-FSCS-CLHFI1-FY2024",
+        "R128-UKB-F-FSCS-SA01-FY2025",
+        "R128-UKB-F-FSCS-CLHFI1-FY2025",
+        "R128-UKB-F-FSCS-SA01-FY2026",
+        "R128-UKB-F-FSCS-CLHFI1-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-22",
+        "UKB-23",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKB-S-FSCS26",
+          "location": "Physical PDF pp22–25, printed pp22–25, §05 Auditor report including procedures/finding on fee block opening balances; Physical PDF pages 27,28,29,30; §07 Notes 1 and 2, class scope, accounting and statutory framework"
+        }
+      ],
+      "text": "Class Statements are not statutory IFRS accounts. The auditor describes agreed-upon procedures and specific findings, including verification of extraction from accounting records subject to statutory audit, not an audit opinion on this Class Statement as a whole. Latest report flags FCA/PRA fee-block opening balances not reconciling to prior closing balances; not these SA01/CLHFI1 rows, which independently match displayed preceding periods. Keep fee-block exception isolated and no whole-scheme reconciliation, no claims of independent CIOS review."
+    },
+    {
+      "id": "R128-UKB-C-HMRC-SCOPE-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-07",
+        "UKB-15",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKB-S-CTODS",
+          "location": "Table_7 A1, A3–A6, A60:I62; SIC 2007 64/65/66 labels and annual £m liability values; Table_1A and Tables_2A,B prior exact candidate routes only"
+        }
+      ],
+      "text": "Owner fiscal source priority first tested. HMRC 2026 corporate tax ODS re-acquired twice at exact R110/R113/R116 SHA; Table_7 SIC 64 is broader financial service activities, including activities not mapped to approved core bank scope, SIC 65 insurance/pensions and SIC 66 auxiliary activities. Preserve full labels and exact period/£m selectors in context/hold; no UK Banking aggregate from a broad classification and no new candidate group. R110/R113 precise levy/surcharge receipts, R116 liability series and R122 bank-population PAYE/CT are distinct and retained. Table 2B rounded companies, FY2024/25 liability first-estimate and previously held sources not re-authored."
+    },
+    {
+      "id": "R128-UKB-C-SME-DEMAND",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-10",
+        "UKB-11",
+        "UKB-13",
+        "UKB-16",
+        "UKB-18",
+        "UKB-21",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKB-S-SME26",
+          "location": "§6.1 Types of external finance currently used; §3 What you need to know; §15 Technical information"
+        },
+        {
+          "source_id": "R128-UKB-S-SMENO",
+          "location": "§6.1 Types of external finance currently used; §3 What you need to know; technical information"
+        }
+      ],
+      "text": "Official Longitudinal Small Business Survey 2025 reports self-reported current finance use from surveyed UK private-sector SME employers (1–249 employees): 38% credit cards, 26% bank overdrafts, 21% loans from bank/building society/other financial institution. The separate no-employees population reports 25%, 18%, 12% respectively. These are distinct survey populations and possibly overlapping finance types (not a bank-loan census, market share, exact monetary demand, probability, named customers or causal model); no aggregation. See exact original HTML §6.1, §§3 and 15 for sampling/definitions and weighting. No unsupported XLSX used; percentage predicate/denominator review remains distinct."
+    },
+    {
+      "id": "R128-UKB-C-SOURCE-DISCOVERY-HOLDS",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-02",
+        "UKB-03",
+        "UKB-06",
+        "UKB-15",
+        "UKB-22",
+        "UKB-23",
+        "UKB-24"
+      ],
+      "source_refs": [],
+      "text": "Other official BoE consolidated worldwide claims HTML candidates (latest 2026 Q3 and annual comparator releases) have unstable original source bytes between captures. Do not substitute normalized HTML, citation snippets or XLSX. HMRC landing/methodology HTML earlier retained hashes differ; original ODS remains stable but these HTML updates are held. Exact capture metadata preserved separately. No claim sourced from unstable pages."
+    },
+    {
+      "id": "R128-UKB-C-LICENCE-AND-REVIEW",
+      "kind": "context",
+      "group_ids": [
+        "R128-UKB-F-FSCS-SA01-FY2024",
+        "R128-UKB-F-FSCS-CLHFI1-FY2024",
+        "R128-UKB-F-FSCS-SA01-FY2025",
+        "R128-UKB-F-FSCS-CLHFI1-FY2025",
+        "R128-UKB-F-FSCS-SA01-FY2026",
+        "R128-UKB-F-FSCS-CLHFI1-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-15",
+        "UKB-22",
+        "UKB-23",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKB-S-FSCSLAND23",
+          "location": "Documents: direct Class Statements PDF attachment; published date/publisher; OGL v3.0 footer"
+        },
+        {
+          "source_id": "R128-UKB-S-FSCSLAND24",
+          "location": "Documents: direct Class Statements PDF attachment; published date/publisher; OGL v3.0 footer"
+        },
+        {
+          "source_id": "R128-UKB-S-FSCSLAND25",
+          "location": "Documents: direct Class Statements PDF attachment; published date/publisher; OGL v3.0 footer"
+        },
+        {
+          "source_id": "R128-UKB-S-FSCSLAND26",
+          "location": "Documents: direct Class Statements PDF attachment; published date/publisher; OGL v3.0 footer"
+        }
+      ],
+      "text": "Parliamentary PDF copyright notices explicitly license publisher-owned material under OGL v3.0 with third-party exceptions; GOV.UK publication pages point directly to exact attachments and identify HM Treasury. Extracted facts are publisher-owned class-accounting figures (no logos, imagery, third-party text or raw docs republished). New FSCS originals do not match current finite #861/#862 banking source prefix and semantic axes; discovery and legally open reuse are not current CIOS Source grants or semantic plans."
+    },
+    {
+      "id": "R128-UKB-C-PRESENTATION",
+      "kind": "presentation",
+      "group_ids": [
+        "R128-UKB-F-FSCS-SA01-FY2024",
+        "R128-UKB-F-FSCS-CLHFI1-FY2024",
+        "R128-UKB-F-FSCS-SA01-FY2025",
+        "R128-UKB-F-FSCS-CLHFI1-FY2025",
+        "R128-UKB-F-FSCS-SA01-FY2026",
+        "R128-UKB-F-FSCS-CLHFI1-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-15",
+        "UKB-16",
+        "UKB-19",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R128-UKB-S-FSCS26",
+          "location": "Physical PDF pages 27,28,29,30; §07 Notes 1 and 2, class scope, accounting and statutory framework; Physical PDF pages 26 (printed 26/27); §06 Fund movements; Deposits SA01 and Home Finance Intermediation CLHFI1 rows, respective annual columns, £’000"
+        }
+      ],
+      "text": "Proposed Landscape: two clearly titled class-specific small multiples over FY24–FY26 for signed class levy movements and compensation+interest, separate recovery panel for Deposits only; link exact year/row/column and accounting basis. Never stack cash receipt and recovery notifications as one profit/cost metric. Inside: sourced role-flow schematic FCA invoices/levies, legal funding classes, FSCS compensation on eligible default, recoveries credited where notified; not a bank transaction topology or current contract. Forces: date rule changes July and December 2025, explicitly separate newly authorised A2 mechanism from zero activity. No user-facing display until independent Source, model, access, currentness and evidence QA."
+    },
+    {
+      "id": "R128-UKB-C-INDEPENDENT-GATES",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-15",
+        "UKB-16",
+        "UKB-19",
+        "UKB-20",
+        "UKB-22",
+        "UKB-23",
+        "UKB-24"
+      ],
+      "source_refs": [],
+      "text": "Actual #861 deployed startup aggregate HOLD exact_current_twin_inventory_unavailable; #862 merged on current main but not observed live. No trusted exact current UK Banking subject inventory, accepted scope/materiality/atomic denominator, Source/semantic disposition of new FSCS axes, canonical/model readback, actual served coverage or independent current assessment available. Do not equate new source capture or candidate count with certification. Continue gap-led research; current Source/use and ONS workbook holds unchanged. Independent reviewer to decide all groups, not this author."
+    },
+    {
+      "id": "R128-UKB-C-UNRESOLVED-ROLES",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-10",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-17",
+        "UKB-18",
+        "UKB-19",
+        "UKB-20",
+        "UKB-21",
+        "UKB-23",
+        "UKB-24"
+      ],
+      "source_refs": [],
+      "text": "No approved role/participant census, complete regulated enterprise inventory, bank current governance, technologies, customers/suppliers/contracts/programme state, data dependency/competition mapping or quantified GVA/operating economics closure. Regulated classes are partial role evidence, not enterprise full-Twin or an exhaustive banking population. The actual FY2025/26 class statements are latest annual source; FY2026/27 interim comparable class-accounting statement not observed (do not substitute forecasts). Preserve earlier worklists; qualified missing evidence is not non-applicability."
+    }
+  ]
+}

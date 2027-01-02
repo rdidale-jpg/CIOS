@@ -1,0 +1,192 @@
+{
+  "run_index": 61,
+  "wave": 7,
+  "slot_local": "2026-12-30T17:00:00+00:00",
+  "retrieval_date": "2026-12-30",
+  "main": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+  "exact_expected_parent": "ebd275b6735edf494d7008d81f6c79a123b7520d",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authority": "Research only; no certification gate, Source admission, canonical/model/served acceptance or deployment.",
+  "group_counts": {
+    "new_or_materially_extended_candidate": 33,
+    "held_whole_group": 5,
+    "analytical_inference_candidate": 2,
+    "revalidation_only": 1
+  },
+  "original_group_dispositions": {
+    "new_candidate_vs_retained_inventory": 20,
+    "held_whole_group": 5,
+    "analytical_inference_candidate": 2,
+    "revised_candidate_subset": 3,
+    "revalidation_only": 1,
+    "new_candidate": 10
+  },
+  "by_sector": {
+    "BT": {
+      "new_or_materially_extended_candidate": 11,
+      "held_whole_group": 3,
+      "analytical_inference_candidate": 1
+    },
+    "V3": {
+      "new_or_materially_extended_candidate": 12,
+      "revalidation_only": 1
+    },
+    "UKTEL": {
+      "new_or_materially_extended_candidate": 10,
+      "held_whole_group": 2,
+      "analytical_inference_candidate": 1
+    }
+  },
+  "typed_pointers": {
+    "candidate_only": 47,
+    "held_whole_group": 10
+  },
+  "total_metric_pointers": 57,
+  "retained_counts": {
+    "R55_inherited_path_ledger_rows": 490,
+    "R55_inherited_exact_path_rows_reverified": 490,
+    "R55_prior_paths_same_current_parent": 389,
+    "prior_telecom_artifact_paths_exact_parent_tree": 147,
+    "pre_R55_telecom_artifact_paths": 123,
+    "R55_artifacts_rehashed": 24,
+    "R58_60_full_cross_observation_artifacts_rehashed": 9,
+    "R61_retained_repository_blob_rehash_records": 53,
+    "R55_inventory_members_verified": 8,
+    "R55_inventory_shards_verified": 12,
+    "R55_prior_exact_candidate_revision_pairs": 674,
+    "R55_manifest_evidence_linked_exact_pairs": 37,
+    "R55_exact_pair_matches": 3,
+    "R55_exact_new_revision_pairs": 34,
+    "exact_retained_revision_pair_count": 708,
+    "retained_exact_revision_pair_count": 708,
+    "retained_source_trace_occurrences_historical_reported": 2296,
+    "retained_source_trace_occurrences_including_R55_pointers": 2333,
+    "same_literal_url_other_digest_pair_count": 63,
+    "same_digest_other_literal_url_pair_count": 0,
+    "current_main_bundled_pair_lifecycle_counts": {
+      "not_listed": 692,
+      "current": 16
+    },
+    "current_main_all_bundled_source_lifecycle_counts": {
+      "current": 301,
+      "superseded": 3
+    },
+    "prior_group_records": 698,
+    "prior_group_records_total": 698,
+    "prior_group_records_by_run": {
+      "6": 81,
+      "11": 90,
+      "18": 138,
+      "19": 116,
+      "25": 62,
+      "31": 47,
+      "37": 47,
+      "43": 38,
+      "49": 42,
+      "55": 37
+    },
+    "prior_typed_metric_pointer_count": 789,
+    "total_typed_metric_pointers": 789,
+    "distinct_prior_typed_metric_pointer_ids": 789,
+    "prior_requirement_trace_rows": 1260,
+    "R25_historical_requirement_baseline_rows_separate": 252,
+    "prior_claim_relationship_index_rows_including_R55": 1278,
+    "prior_claim_relationship_trace_pointers_including_R55": 1287,
+    "prior_claim_relationship_index_rows": 1188,
+    "prior_claim_and_relationship_trace_pointers_reported": 1197,
+    "telecom_hold_comparator_rows": 788,
+    "telecom_exact_pair_hold_matches": 0,
+    "telecom_hold_literal_url_or_digest_matches": 94,
+    "cross_sector_hold_comparator_rows_all": 921,
+    "cross_sector_exact_pair_source_matches": 0,
+    "cross_sector_hold_exact_pair_matches": 0,
+    "cross_sector_hold_literal_url_or_digest_matches": 0,
+    "R56_60_cross_sector_groups_screened": 225,
+    "R56_60_cross_sector_typed_pointers_screened": 1220,
+    "R56_60_cross_sector_revision_rows_screened": 240,
+    "R56_60_cross_sector_hold_comparator_rows_screened": 420,
+    "R56_60_related_context_groups": 2,
+    "R56_60_related_context_source_rows": 5,
+    "R56_60_related_hold_rows": 0,
+    "all_R50_60_except_R55_cross_sector_groups_screened": 450,
+    "all_R50_60_except_R55_cross_sector_pointer_rows_screened": 2635,
+    "all_R50_60_except_R55_cross_sector_source_rows_screened": 431,
+    "all_R50_60_except_R55_related_context_group_rows": 6,
+    "all_R50_60_except_R55_related_context_source_rows": 12,
+    "all_R50_60_except_R55_related_context_hold_rows": 3,
+    "current_main_prior_authority_rows_same": 186,
+    "current_main_prior_authority_rows_changed": 4,
+    "R55_to_current_main_complete_changed_blob_paths": 61,
+    "current_main_exact_authority_read_records": 49,
+    "live_eligibility_verified": 0,
+    "source_admissions": 0,
+    "new_claims_captured_this_strand": 0
+  },
+  "source_counts": {
+    "unique_exact_original_url_sha256_pairs": 50,
+    "exact_retained_revalidated_pairs": 1,
+    "not_in_prior_pair_index": 49,
+    "same_literal_url_changed_revision_pairs": 4,
+    "held_source_alias_matches_in_evidence_linked_pairs": 0,
+    "exact_current_bundled_matches_not_eligibility": 0,
+    "source_pairs_with_candidate_group": 45,
+    "capture_attempt_rows": 66,
+    "http_200": 55,
+    "http_other_or_unopened": 11
+  },
+  "requirements_counts": {
+    "field_domains": 14,
+    "native_worklist_by_enterprise": {
+      "BT": 58,
+      "V3": 58
+    },
+    "common_factual_families_each": 31,
+    "common_analytical_models_each": 20,
+    "role_overlays_each": 7,
+    "industry_schedule_rows": 24,
+    "assurance_rows_by_subject": {
+      "BT": 5,
+      "V3": 5,
+      "UKTEL": 5
+    },
+    "total_planning_rows_not_denominator": 155
+  },
+  "checks": {
+    "all_evidence_linked_original_sha256_rehashed": true,
+    "all_groups_unique": true,
+    "all_group_requirement_refs_resolve": true,
+    "all_140_native_requirement_rows_resolve": true,
+    "typed_metric_pointer_ids_unique": true,
+    "every_group_and_metric_source_ref_resolves": true,
+    "exact_retained_and_cross_sector_source_screen": true,
+    "historical_held_url_or_digest_screen": "788 Telecom +921 cross-sector comparison rows screened; excluded held/failed origins; no assumption of permission.",
+    "exact_bundled_lifecycle_screen": true,
+    "no_raw_originals_in_deliverables": true,
+    "no_eligible_reuse_inferred": true,
+    "no_held_group_candidate_credit": true,
+    "no_source_admission": true,
+    "no_runtime_other_pr_change_intended": true,
+    "annual_and_interim_floor": "Carry exact R25 BT and R55 V3 economics history and latest comparable interim obligations; latest scoped legal annual/interim reconciliation not waived. ESN three separate Q4 reports provide confidence vintage history; monetary and end-date series held because basis/schedule conflict. No latest actual interim matched.",
+    "requirement_completeness": "31/20/7 each + 24 industry rows + 15 assurance only; no percentage or denominator.",
+    "native_quality": "All independent gates remain open; preserve artwork/design and functions; no unsupported claims, false completeness or uncontrolled publication.",
+    "gates": {
+      "source_admission": "open; exact revision, subject, lifecycle, permitted operation, purpose and audience approval required",
+      "canonical_binding": "open; bind existing IDs and material population with owner; no new shell",
+      "model_acceptance": "open; independent factual/analytical evidence and reconciliation; no inferred analytical completion",
+      "served_coverage": "unchanged/unverified; no publication or renderer change",
+      "independent_review": "open; independent researcher/architect, HUS and certification review",
+      "native_QA": "Intelligence, Design, Experience and Impact all open on same eligible version; no research-only gate pass"
+    }
+  },
+  "profile_counts": {
+    "existing_revisited": 2,
+    "distinct_new_profiles": 0,
+    "deep_partial_research_candidates_strengthened": 2,
+    "role_only_upgrades": 0,
+    "full_twin_candidates_claimed": 0,
+    "source_admissions": 0,
+    "accepted_new_claims": 0,
+    "new_served_coverage": 0
+  },
+  "limitations": "Failed/unopened and held attempts and conflicts in manifest; source identity, rights, canonical IDs and served/live inventory not established. No reliable usage/cost measure."
+}

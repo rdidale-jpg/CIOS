@@ -1,0 +1,55 @@
+{
+  "mission_id": "R128-EZY",
+  "counts": {
+    "groups": 2,
+    "measure_positions": 2,
+    "new_candidate_groups": 2,
+    "revalidation_candidate_groups": 0,
+    "context_items": 13,
+    "fact_context": 6,
+    "held_exceptions": 3,
+    "source_pairs": 6,
+    "requirement_rows": 58,
+    "field_rows": 7,
+    "eligible_reuse": 0,
+    "new_profiles": 0,
+    "partial_profile_deepened": 1
+  },
+  "reported_fact_scope": "Two exact UKEF historical maximum-liability candidate groups: FY2020/21 £1,228,019,858 and FY2023/24 £1,378,375,687, pre-issue exposure ceiling maximum claims including interest, distinct named easyJet plc exporter/borrower source fields, no cash/outstanding or additive comparison. Spanish exact EUR29,094,441.00 historic legal entity fine forced context-only revalidation of retained D21-EZJ-17, plus administrative dismissal and 2025 judicial challenge notice; current outcome and legal scope acceptance held.",
+  "exact_sources": [
+    {
+      "source_id": "R128-EZY-S-UKEFFULL21",
+      "url": "https://assets.publishing.service.gov.uk/media/60d210618fa8f57cecdab10a/UK_Export_Finance_Annual_Report_and_Accounts_2020_to_2021.pdf",
+      "sha256": "cdd10c6031b7d47d399fd7855d799f5230a590aa1ed9ed653eb02a6b1c32ed89"
+    },
+    {
+      "source_id": "R128-EZY-S-UKEFFULL24",
+      "url": "https://assets.publishing.service.gov.uk/media/66a9fd2d49b9c0597fdb07fd/UK_Export_Finance_Annual_Report_and_Accounts_2023-24.pdf",
+      "sha256": "eb98b02639c0fbd5798e1b7e46318f8b5ad81bf758077691cecf1666dd3ae902"
+    },
+    {
+      "source_id": "R128-EZY-S-UKEFFULL22",
+      "url": "https://assets.publishing.service.gov.uk/media/62bc7fade90e075f21bbf11d/UK_Export_Finance_Annual_Report_and_Accounts_2021_to_2022.pdf",
+      "sha256": "667188565389ae79c1826e626ef5419b003f008c62ac3cea1a2cfea7269b3320"
+    },
+    {
+      "source_id": "R128-EZY-S-ESFINE",
+      "url": "https://www.dsca.gob.es/sites/default/files/noticias/RA%2092-24%20RES%20REV%20EASYJET.pdf",
+      "sha256": "74771a5b9b426eb84c0b6dd00d8094b9f77c5233254c3a5c46f5a03012eba76b"
+    },
+    {
+      "source_id": "R128-EZY-S-ESBOEPDF",
+      "url": "https://www.boe.es/boe/dias/2025/03/10/pdfs/BOE-A-2025-4749.pdf",
+      "sha256": "2c888bd81ce38b698d395b50a852578b7c35b53812d098f9821195eb57623709"
+    },
+    {
+      "source_id": "R128-EZY-S-ESARTPDF",
+      "url": "https://www.boe.es/buscar/pdf/1996/BOE-A-1996-8930-consolidado.pdf",
+      "sha256": "42458597f9ea311636f3a757e6636b24c68876433af599fd77a08f0894b675c0"
+    }
+  ],
+  "current_certification_readback": "Trusted current authoritative denominator, independently reviewed Source, semantic plan, canonical/model and served proof unavailable; no individual production receipt or certification closure claimed.",
+  "accepted_gap_closure": "No independently accepted gap closure observed. Two material historical UKEF public support originals now exact candidate; original Spanish ministerial decision precision/party/date/context and official judicial challenge source now exact for revalidation review.",
+  "held_source_attempts": 20,
+  "contextual_revalidation_links": 1
+}

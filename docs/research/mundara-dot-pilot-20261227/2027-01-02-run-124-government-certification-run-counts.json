@@ -1,0 +1,226 @@
+{
+  "run_index": 124,
+  "wave": 7,
+  "slot_local": "2027-01-02T08:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "research_start_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "publication_main_verified": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "77c0e99aa104b5785b58bab9fd279e54ab668bff",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "research_waves": [
+    "Enterprise depth: complementary Defra and HMRC distinct scoped source worklists",
+    "Industry depth: UK Central Government enabling-role economics and perimeter"
+  ],
+  "acceleration_commission": "Owner 2 Jan 2027: double bounded work per run, 16–24 whole groups target when supported, no filler, single hourly slot and one lease",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "factual_groups": 37,
+  "new_candidate_groups": 35,
+  "revalidation_candidate_groups": 2,
+  "metric_positions": 92,
+  "context_items": 52,
+  "reported_fact_context_items": 26,
+  "held_exception_items": 10,
+  "all_capture_metadata_positions": 26,
+  "held_capture_metadata_positions": 5,
+  "distinct_held_source_urls": 5,
+  "new_source_revision_drift_holds": 1,
+  "context_kinds": {
+    "context": 5,
+    "fact_requiring_other_route": 26,
+    "exception": 10,
+    "analysis": 3,
+    "industry_aggregation": 2,
+    "recommendation": 3,
+    "presentation": 3
+  },
+  "exact_source_revisions": 28,
+  "distinct_source_urls": 28,
+  "cross_capture_revision_stability_holds": 0,
+  "source_aliases": 28,
+  "source_no_exact_url_or_digest_match": 28,
+  "source_prior_url_or_digest_matches": 0,
+  "retained_source_pairs_screened": 1235,
+  "retained_source_pointer_positions_overlapping": {
+    "pairs": 1235,
+    "cross": 33990,
+    "holds": 37335
+  },
+  "retained_historical_artifacts": {
+    "context_files": 18,
+    "context_positions": 341,
+    "observation_files": 61,
+    "observation_positions": 1173
+  },
+  "retained_historical_typed_axes": 9046,
+  "eligible_retained_claim_reuse": 0,
+  "existing_partial_profiles_strengthened": 2,
+  "additional_industry_role_enrichments": 1,
+  "new_unique_profiles": 0,
+  "role_only_new_profiles": 0,
+  "requirement_anchors": 140,
+  "assurance_positions": 18,
+  "enterprise_field_domains": 14,
+  "industry_field_domains": 7,
+  "counts_by_mission": {
+    "DEF": {
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "factual_groups": 13,
+      "new_candidate_groups": 13,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 13,
+      "context_items": 17,
+      "reported_fact_context_items": 5,
+      "exception_items": 4,
+      "exact_sources": 21,
+      "files": [
+        "2027-01-02-run-124-government-certification-defra-atomic-index-source-manifest.json",
+        "2027-01-02-run-124-government-certification-defra-context.json",
+        "2027-01-02-run-124-government-certification-defra-handover.md",
+        "2027-01-02-run-124-government-certification-defra-lint.json",
+        "2027-01-02-run-124-government-certification-defra-mission.json",
+        "2027-01-02-run-124-government-certification-defra-observations.json",
+        "2027-01-02-run-124-government-certification-defra-requirements-and-field-gap-matrix.json",
+        "2027-01-02-run-124-government-certification-defra-source-manifest.json",
+        "2027-01-02-run-124-government-certification-defra-summary.json"
+      ]
+    },
+    "HMRC": {
+      "enterprise": "HM Revenue & Customs",
+      "factual_groups": 12,
+      "new_candidate_groups": 10,
+      "revalidation_candidate_groups": 2,
+      "metric_positions": 12,
+      "context_items": 18,
+      "reported_fact_context_items": 10,
+      "exception_items": 3,
+      "exact_sources": 4,
+      "files": [
+        "2027-01-02-run-124-government-certification-hmrc-atomic-index-source-manifest.json",
+        "2027-01-02-run-124-government-certification-hmrc-context.json",
+        "2027-01-02-run-124-government-certification-hmrc-handover.md",
+        "2027-01-02-run-124-government-certification-hmrc-lint.json",
+        "2027-01-02-run-124-government-certification-hmrc-mission.json",
+        "2027-01-02-run-124-government-certification-hmrc-observations.json",
+        "2027-01-02-run-124-government-certification-hmrc-requirements-and-field-gap-matrix.json",
+        "2027-01-02-run-124-government-certification-hmrc-source-manifest.json",
+        "2027-01-02-run-124-government-certification-hmrc-summary.json"
+      ]
+    },
+    "UKG": {
+      "enterprise": "UK Central Government",
+      "factual_groups": 12,
+      "new_candidate_groups": 12,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 67,
+      "context_items": 17,
+      "reported_fact_context_items": 11,
+      "exception_items": 3,
+      "exact_sources": 3,
+      "files": [
+        "2027-01-02-run-124-government-certification-industry-atomic-index-source-manifest.json",
+        "2027-01-02-run-124-government-certification-industry-context.json",
+        "2027-01-02-run-124-government-certification-industry-handover.md",
+        "2027-01-02-run-124-government-certification-industry-lint.json",
+        "2027-01-02-run-124-government-certification-industry-mission.json",
+        "2027-01-02-run-124-government-certification-industry-observations.json",
+        "2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+        "2027-01-02-run-124-government-certification-industry-source-manifest.json",
+        "2027-01-02-run-124-government-certification-industry-summary.json"
+      ]
+    }
+  },
+  "registered_atomic_delivery_activity_R87_through_R124": {
+    "basis": "Exact R123 cumulative rollup plus R124 actual prospective atomic handoff counts from R87 inclusive, no extrapolation to older legacy records or unmatched status. Counts are delivery positions, not distinct or accepted claims; revalidation remains separate. R113 supplemental identity-calibration files separately retained, no double count added.",
+    "by_sector": {
+      "Banking/wider Financial Services": {
+        "runs_counted": 6,
+        "new_candidate_groups": 99,
+        "revalidation_candidate_groups": 12,
+        "factual_groups": 111,
+        "metric_positions": 386,
+        "context_items": 269,
+        "context_only_runs": 1
+      },
+      "Commercial Aviation": {
+        "runs_counted": 7,
+        "new_candidate_groups": 94,
+        "revalidation_candidate_groups": 7,
+        "factual_groups": 101,
+        "metric_positions": 373,
+        "context_items": 373,
+        "context_only_runs": 1
+      },
+      "Central Government": {
+        "runs_counted": 7,
+        "new_candidate_groups": 248,
+        "revalidation_candidate_groups": 93,
+        "factual_groups": 341,
+        "metric_positions": 1738,
+        "context_items": 393,
+        "context_only_runs": 0
+      },
+      "Energy & Utilities": {
+        "runs_counted": 6,
+        "new_candidate_groups": 205,
+        "revalidation_candidate_groups": 16,
+        "factual_groups": 221,
+        "metric_positions": 724,
+        "context_items": 329,
+        "context_only_runs": 0
+      },
+      "Technology": {
+        "runs_counted": 6,
+        "new_candidate_groups": 79,
+        "revalidation_candidate_groups": 10,
+        "factual_groups": 89,
+        "metric_positions": 172,
+        "context_items": 380,
+        "context_only_runs": 0
+      },
+      "Telecommunications": {
+        "runs_counted": 6,
+        "new_candidate_groups": 30,
+        "revalidation_candidate_groups": 0,
+        "factual_groups": 30,
+        "metric_positions": 39,
+        "context_items": 359,
+        "context_only_runs": 2
+      }
+    }
+  },
+  "throughput": {
+    "measurement_at_authoring_utc": "2027-01-02T08:17:39.967101+00:00",
+    "elapsed_seconds_to_run_assembly": 1047.2,
+    "elapsed_qualification": "Measured to local authoring assembly, excludes later exact lease/readback; scheduler completion separately recorded on next run.",
+    "owner_baseline_R123": {
+      "groups": 10,
+      "metric_positions": 16,
+      "context_items": 41,
+      "owner_reported_elapsed_seconds": 758
+    },
+    "groups_target_when_supported": [
+      16,
+      24
+    ],
+    "group_multiple_of_baseline": 3.7,
+    "typed_position_multiple_of_baseline": 5.75,
+    "context_multiple_of_baseline": 1.27,
+    "actual_target_disposition": "evidence-supported delivery above ambition; no filler or target cap",
+    "duplicate_group_axes_detected_current": 0,
+    "historical_exact_axis_matches": 0,
+    "new_original_source_completeness": {
+      "exact_detailed_and_index_alias_agreement": 28,
+      "raw_rehashed": 28,
+      "candidate_groups_with_source_refs": 37
+    },
+    "backlog_reviewer_navigation": {
+      "artifact": "2027-01-02-run-124-government-certification-retained-review-navigation.json",
+      "previous_groups_only": 12,
+      "previous_typed_positions_only": 81,
+      "previous_exact_pdfs_reacquired_twice": 3,
+      "no_new_counts_or_proof": true
+    }
+  }
+}

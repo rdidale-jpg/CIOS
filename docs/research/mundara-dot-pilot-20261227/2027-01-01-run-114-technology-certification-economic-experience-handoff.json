@@ -1,0 +1,167 @@
+{
+  "run_index": 114,
+  "wave": 7,
+  "slot_local": "2027-01-01T22:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "75fcae31de3efd3fb205bbe3354f5babb4b358e0",
+  "research_start_main": "75fcae31de3efd3fb205bbe3354f5babb4b358e0",
+  "publication_main_verified": "75fcae31de3efd3fb205bbe3354f5babb4b358e0",
+  "exact_expected_parent": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "P6_1": {
+    "host": "Technology host J and adjacent C/G/M roles; data product main/supporting, website development/platform, cloud ownership and colocation, outsourced IT and customer usage distinct; survey estimates and buyer-side procurement payments not additive UK GVA or seller revenue. No operational or revenue inference from official regulatory materials.",
+    "linked_industry_matrix": "2027-01-01-run-114-technology-certification-industry-requirements-and-field-gap-matrix.json",
+    "enterprise_scope": {
+      "ARM": "Existing Arm Holdings global design and IP route; US court original licensing and historical dispute, and dated patent grant evidence; UK legal perimeter still held, no inference of consolidated economics, current rights, product use or commercial outcomes.",
+      "MS": "Existing Microsoft group route; separately scoped buyer-side UK public body actual individual expenditure and provider roles; no conflation with seller revenue, contract totals or group operations.",
+      "UKT": "UK data economy and adoption: official DSIT UK Business Data Survey 2026, all business/UK company/digitised-data/AI-user conditional populations and SIC J. Distinct technology supplier role and end-market user populations, not UK GVA."
+    },
+    "held_ONS": "No change."
+  },
+  "P6_2": {
+    "existing_subjects": {
+      "ARM": "Arm Holdings",
+      "MS": "Microsoft",
+      "UKT": "UK Technology"
+    },
+    "native_explanation_candidates": [
+      {
+        "strand": "ARM",
+        "id": "R114-ARM-C-P62",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "P6.2 candidate Inside contract-lane diagram with distinct Arm Ltd–Qualcomm design licence and Arm Ltd–Nuvia design licence; dated acquisition and disputed transfer route, separate verdict questions and 2025 order, current appeal status unresolved. Evidence drill-down to exact clause and judicial locator. Separate IP timeline of two granted patent records with prosecution dates, no performance graph or product arrows. Forces event annotation only, no qualified force, ranking or modeled outcome.",
+        "record": {
+          "artifact": "2027-01-01-run-114-technology-certification-arm-context.json",
+          "json_pointer": "$.context_items[18]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R114-ARM-S-COURT",
+            "location": "Printed pp2–3, 7–12, 14–17 and Order"
+          },
+          {
+            "source_id": "R114-ARM-S-PATENT1",
+            "location": "Grant and application bibliographic chronology"
+          },
+          {
+            "source_id": "R114-ARM-S-PATENT2",
+            "location": "Grant and application bibliographic chronology"
+          }
+        ],
+        "requirement_ids": [
+          "R72-ARM-F04",
+          "R72-ARM-F08",
+          "R72-ARM-F15",
+          "R72-ARM-F18",
+          "R72-ARM-F19",
+          "R72-ARM-F23",
+          "R72-ARM-F24",
+          "R72-ARM-F26",
+          "R72-ARM-F29",
+          "R72-ARM-F30",
+          "R72-ARM-F31",
+          "R72-ARM-M02",
+          "R72-ARM-M04",
+          "R72-ARM-M07",
+          "R72-ARM-M10",
+          "R72-ARM-M14",
+          "R72-ARM-M17",
+          "R72-ARM-M19",
+          "R72-ARM-P03",
+          "R72-ARM-P04",
+          "R72-ARM-P05",
+          "R72-ARM-P06"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "MS",
+        "id": "R114-MS-C-PRESENT",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Propose Inside buyer/counterparty evidence timeline: two lanes Cafcass May and MoJ HQ July plus discrete MoJ AI-cost entry; labeled buyer-reported GBP exact amount, transaction dates and classification, no continuous connecting line across annual or missing months. Drill down to original document revision, row and source rights. No chart of total spend or annual company economics; no rendered/publication change. EA exception evidence only, not mapped as live infrastructure.",
+        "record": {
+          "artifact": "2027-01-01-run-114-technology-certification-microsoft-context.json",
+          "json_pointer": "$.context_items[11]"
+        },
+        "source_refs": [],
+        "requirement_ids": [
+          "R72-MS-F04",
+          "R72-MS-F05",
+          "R72-MS-F06",
+          "R72-MS-F08",
+          "R72-MS-F19",
+          "R72-MS-F21",
+          "R72-MS-F26",
+          "R72-MS-F31",
+          "R72-MS-M01",
+          "R72-MS-M02",
+          "R72-MS-M04",
+          "R72-MS-M05",
+          "R72-MS-M09",
+          "R72-MS-P02",
+          "R72-MS-P03",
+          "R72-MS-P05",
+          "R72-MS-P07"
+        ],
+        "group_ids": [
+          "R114-MS-G-1142533",
+          "R114-MS-G-1156788",
+          "R114-MS-G-1171107",
+          "R114-MS-G-2020827137",
+          "R114-MS-G-2020828402",
+          "R114-MS-G-2020829738",
+          "R114-MS-G-2020829974",
+          "R114-MS-G-2020829431"
+        ]
+      },
+      {
+        "strand": "UKT",
+        "id": "R114-UKT-C23",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Native Landscape: paired survey panels “all UK businesses” (35% AI use) and “digitised-data handlers” (41%) and separate integration/policy panels among AI users, with denominators and 95% bounds, date and uncertainty. An independent reviewer must resolve the policy wording conflict before display. Inside: user → data acquisition/analytics → internal+external platform/cloud operation → compliance roles; no fabricated flow thickness or supplier assignments. Forces: separately labelled reported outage impact and subjective burden, no scores or prediction.",
+        "record": {
+          "artifact": "2027-01-01-run-114-technology-certification-industry-context.json",
+          "json_pointer": "$.context_items[22]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R114-UKT-S-tables",
+            "location": "Tables 41/42/48/49/50/65/67/73/80"
+          },
+          {
+            "source_id": "R114-UKT-S-confidence",
+            "location": "Corresponding 95% bound tables"
+          },
+          {
+            "source_id": "R114-UKT-S-report",
+            "location": "Headline vs policy section conflict"
+          }
+        ],
+        "requirement_ids": [
+          "UKT-08",
+          "UKT-11",
+          "UKT-12",
+          "UKT-13",
+          "UKT-14",
+          "UKT-15",
+          "UKT-16",
+          "UKT-17",
+          "UKT-18",
+          "UKT-19",
+          "UKT-21",
+          "UKT-23",
+          "UKT-24"
+        ],
+        "group_ids": []
+      }
+    ],
+    "field_matrix": "2027-01-01-run-114-technology-certification-requirements-and-field-gap-matrix.json",
+    "qualification": "Candidate wording/graphics only; HUS, exact drilldown, scope and period; no unsupported scores, rankings, commercial intent or cross-denominator comparisons."
+  },
+  "handoff_only": true
+}

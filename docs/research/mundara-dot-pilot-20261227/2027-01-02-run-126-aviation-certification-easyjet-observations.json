@@ -1,0 +1,70 @@
+{
+  "records": [
+    {
+      "id": "R126-EZY-G-AESA-COMPLAINTS-2021",
+      "enterprise": "easyJet plc",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "complaints_received",
+          "scope": "AESA Spain passenger-rights regulatory incoming complaints attributable jointly to EASYJET UK / EUROPE as displayed (same IATA commercial code grouping; excludes easyJet Switzerland); Regulation 261/2004 and 1107/2006 only, not Group internal complaints or unique passengers.",
+          "period": "2021-01-01/2021-12-31",
+          "basis": "Published AESA Table 11 incoming regulatory complaint count, original column Nº RECLAMACIONES and displayed integer 325; grouped UK/Europe common IATA carrier label; includes NEB transfers and multiple case statuses, outside Reg. 261/1107 excluded.",
+          "unit": "count",
+          "value": "325"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA21",
+          "location": "Physical/printed PDF p29, Appendix II, Table 11, row EASYJET UK / EUROPE, column Nº RECLAMACIONES, displayed integer 325; footnotes *, **; p28 combined IATA code note; p3 edition date."
+        }
+      ]
+    },
+    {
+      "id": "R126-EZY-G-AESA-COMPLAINTS-2022",
+      "enterprise": "easyJet plc",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "complaints_received",
+          "scope": "AESA Spain passenger-rights regulatory incoming complaints for literal EASYJET EUROPE Airlines GmbH legal operating carrier, Regulations 261/2004 and 1107/2006 only; not easyJet plc Group, easyJet UK or internal complaints.",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Published AESA Table 11 incoming regulatory complaint count, original column Nº RECLAMACIONES and displayed integer 347; single Europe carrier row; includes NEB transfers and multiple case statuses, outside Reg. 261/1107 excluded.",
+          "unit": "count",
+          "value": "347"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA22",
+          "location": "Physical/printed PDF p33, Appendix II, Table 11, row EASYJET EUROPE Airlines GmbH, column Nº RECLAMACIONES, displayed integer 347; footnotes *, **; p31 2021 comparator grouping warning."
+        }
+      ]
+    },
+    {
+      "id": "R126-EZY-G-AESA-COMPLAINTS-2024",
+      "enterprise": "easyJet plc",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "complaints_received",
+          "scope": "AESA Spain passenger-rights regulatory incoming complaints within AESA competence for literal EASYJET EUROPE operating-carrier row, Regulations 261/2004 and 1107/2006, Spain-origin or eligible EU-carrier third-country-arrival flights; not easyJet plc Group, easyJet UK or internal complaints.",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Published AESA Table 16 bis complaints received within regulator competence, original column Nº RECLAMACIONES and displayed integer 211; not adjacent 449 passenger claimants, not company internal complaint volume; statutory informational/ADR reporting changed for flights from 2023-06-02.",
+          "unit": "count",
+          "value": "211"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA2324",
+          "location": "Physical/printed PDF p40, Appendix IV, Table 16 bis, row EASYJET EUROPE, column Nº RECLAMACIONES, displayed integer 211 (not passenger claimants 449); footnotes *, **; p3 edition correction, p5 ADR change; pp34–36 distinct 2024 operating-carrier ratios; p39 CY2023 omission under threshold."
+        }
+      ]
+    }
+  ]
+}

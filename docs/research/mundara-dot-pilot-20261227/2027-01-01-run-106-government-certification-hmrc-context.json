@@ -1,0 +1,1034 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R106-HMRC-WMBC",
+  "group_links": [
+    {
+      "group_id": "R106-HMRC-F001",
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R106-HMRC-F002",
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R106-HMRC-F003",
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R106-HMRC-F004",
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R106-HMRC-F005",
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R106-HMRC-F006",
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R106-HMRC-F007",
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ]
+    },
+    {
+      "group_id": "R106-HMRC-F008",
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F13",
+        "R76-HMRC-F21",
+        "R76-HMRC-M03",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03"
+      ]
+    },
+    {
+      "group_id": "R106-HMRC-F009",
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M13",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R106-HMRC-C001",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F01",
+        "R76-HMRC-F02",
+        "R76-HMRC-F03",
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M08",
+        "R76-HMRC-P01",
+        "R76-HMRC-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S01",
+          "location": "About WMBC"
+        },
+        {
+          "source_id": "R106-HMRC-S02",
+          "location": "About WMBC"
+        },
+        {
+          "source_id": "R106-HMRC-S03",
+          "location": "About WMBC"
+        },
+        {
+          "source_id": "R106-HMRC-S06",
+          "location": "Part Three, paras 3.1–3.7"
+        }
+      ],
+      "text": "Existing HMRC function WMBC responds by customer and tax risks, not separate legal entity. Roles: wealthy people, mid-sized businesses, trusts, charities and public bodies, connected business/entity structures, employment status/intermediary risk, IHT, incentives and reliefs. Distinguish wealthy team in Customer Compliance Group, wider directorate, other specialist teams (including assets team and FIS) and all-HMRC customer-segment data. NAO audit excludes tax debt and customer service. No complete role or service census."
+    },
+    {
+      "id": "R106-HMRC-C002",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S01",
+          "location": "WMBC Directorate compliance yield table"
+        },
+        {
+          "source_id": "R106-HMRC-S02",
+          "location": "WMBC Directorate compliance yield table"
+        },
+        {
+          "source_id": "R106-HMRC-S03",
+          "location": "WMBC Directorate compliance yield table"
+        }
+      ],
+      "text": "WMBC fiscal years ending 2024/25/26 reported yield GBP million: narrative 9364/9147/9962; table total 9365/9147/9962. Tax-regime cells in same order (Corporation Tax, excise, Income Tax, VAT, other): 1676/0/4218/2249/1221; 2126/0/2732/1788/2501; 2831/7/2536/1827/2763. NAO definition includes revenue collected or protected; methodology includes modeled components. Context only; no actual cash, revenue or GVA atom."
+    },
+    {
+      "id": "R106-HMRC-C003",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S01",
+          "location": "WMBC yield narrative and table"
+        },
+        {
+          "source_id": "R106-HMRC-S03",
+          "location": "WMBC yield table"
+        }
+      ],
+      "text": "HOLD reconciliation: FY24 printed total exceeds narrative and sum of regime cells by GBP1m. FY26 components sum to GBP9964m, exceeding reported total by GBP2m. Potential rounding or other source issue; no correction inferred or silently overwritten. Seek publisher basis and unrounded source; preserve both original values. No latest interim directorate actual published in captured sources."
+    },
+    {
+      "id": "R106-HMRC-C004",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F09",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M14",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S01",
+          "location": "Tax under consideration, category table at 31 Mar 2024"
+        },
+        {
+          "source_id": "R106-HMRC-S02",
+          "location": "Tax under consideration, category table at 31 Mar 2025"
+        },
+        {
+          "source_id": "R106-HMRC-S03",
+          "location": "Tax under consideration, category table at 31 Mar 2026"
+        }
+      ],
+      "text": "Tax under consideration (TUC) WMBC outstanding investigation snapshot, GBP million converted from exact reported GBP: total 11865.721962/14298.762595/16823.342282; international 2217.362112/3168.538954/4453.484480; avoidance 1387.180224/889.281580/996.759653. These maximum potential exposures vary with enquiries and may settle at lower or zero; no debt, loss, expected receipt or revenue claim. No additive category overlap with tax gap."
+    },
+    {
+      "id": "R106-HMRC-C005",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F02",
+        "R76-HMRC-F04",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F08",
+        "R76-HMRC-F21",
+        "R76-HMRC-M01",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S07",
+          "location": "Wealthy individuals and Mid-sized businesses, charities and public bodies; Notes"
+        },
+        {
+          "source_id": "R106-HMRC-S08",
+          "location": "Same customer-group sections; Notes"
+        },
+        {
+          "source_id": "R106-HMRC-S09",
+          "location": "Same customer-group sections; Notes"
+        }
+      ],
+      "text": "Whole-HMRC customer-group estimates, not the WMBC directorate: fiscal FY24/25/26 wealthy populations 850k/950k/1.3m; estimated PAYE/NIC GBP70/70/95bn, other taxes GBP50/55/65bn; yield GBP5.2/3.7/3.8bn; estimated HMRC compliance cost GBP350/290/300m; lagged prior fiscal-year tax gap GBP1.9/2.1/3.6bn. Mid-sized businesses including charities/public bodies CT-registered entities 340k/380k/380k; estimated PAYE/NIC 215/230/255bn, other tax70/70/75bn, yield6.3/7.4/7.7bn, cost310/350/430m, lagged tax gap4.2/4.4/4.1bn. Estimates rounded; PAYE/NIC counted both in payer and beneficiary groups, tax-gap allocation to businesses, no adding populations or receipts across roles. Do not attribute segment values to directorate."
+    },
+    {
+      "id": "R106-HMRC-C006",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F01",
+        "R76-HMRC-F02",
+        "R76-HMRC-F03",
+        "R76-HMRC-F04",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M01",
+        "R76-HMRC-M05",
+        "R76-HMRC-M08",
+        "R76-HMRC-M09",
+        "R76-HMRC-P01",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S07",
+          "location": "Wealthy individuals; Mid-sized businesses; Notes"
+        },
+        {
+          "source_id": "R106-HMRC-S09",
+          "location": "Wealthy individuals; Mid-sized businesses; Notes"
+        },
+        {
+          "source_id": "R106-HMRC-S04",
+          "location": "Context and customer segmentation"
+        },
+        {
+          "source_id": "R106-HMRC-S06",
+          "location": "Figure 13 note 1"
+        }
+      ],
+      "text": "HOLD exact group boundary: annual technical notes say income at least GBP200k or assets at least GBP2m in any of the prior three years, but Oct strategy uses over thresholds; NAO FY18/19 former qualifying GBP150k/GBP1m. Mid-sized definition GBP10m–200m turnover or ordinarily at least 20 employees, CT population includes charities/public bodies. Population source refreshed in FY24. Changes in population, reporting basis and tax-gap methods not causal; preserve threshold ambiguity, no comparison as constant population."
+    },
+    {
+      "id": "R106-HMRC-C007",
+      "kind": "context",
+      "group_ids": [
+        "R106-HMRC-F001",
+        "R106-HMRC-F002",
+        "R106-HMRC-F003",
+        "R106-HMRC-F004",
+        "R106-HMRC-F005",
+        "R106-HMRC-F006",
+        "R106-HMRC-F007",
+        "R106-HMRC-F008",
+        "R106-HMRC-F009"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M03",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S06",
+          "location": "Printed pp37, 41–45, paras 3.5, 3.17–3.21 and Figures 12–14"
+        }
+      ],
+      "text": "NAO wealthy-team counts closed FY19/20–23/24 14,792/10,400/10,060/7,844/8,807; FY18/19 15,569 excluded from comparable closed rows due earlier threshold. FY23/24 opened 8,110, not cohort of closures; 673 no investigation after potential risk identified; 40 late notifications against 12-month deadline. Penalties FY23 1,747 GBP20.5m and FY24 456 GBP5.8m issued, not collected. FY24 wealthy-team paybill GBP56m, separate from modeled all-wealthy compliance cost GBP350m (FY20 GBP190m). FIS FY24 45 civil opened, 34 closed; do not combine with wealthy-team cases or criminal prosecutions (FY20 30, FY22 5, FY24 25)."
+    },
+    {
+      "id": "R106-HMRC-C008",
+      "kind": "context",
+      "group_ids": [
+        "R106-HMRC-F001",
+        "R106-HMRC-F002",
+        "R106-HMRC-F003",
+        "R106-HMRC-F004",
+        "R106-HMRC-F005"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M03",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S06",
+          "location": "Printed p44 (PDF p46), Figure 14; p42 Figure 13; paras 3.13–3.16"
+        }
+      ],
+      "text": "Average closed investigation duration months for fiscal years ending 2020/21/22/23/24 all cases 11/12/19/20/14; higher-value (yield >GBP100k) 27/26/27/35/40, lower value 10/11/18/19/12; no-month predicate, contextual only. No-yield closures FY23 63%, FY24 46%; FY24 213 cases (2.4%) with at least GBP0.5m yield accounted for 77% of reported downstream yield, collectively GBP626m. Yield includes modeled/protected revenue, not actual collections. Duration is case timing, not SLA or live backlog."
+    },
+    {
+      "id": "R106-HMRC-C009",
+      "kind": "context",
+      "group_ids": [
+        "R106-HMRC-F008"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S06",
+          "location": "Printed p37 paras 3.4–3.5; p41 Fig 12"
+        }
+      ],
+      "text": "Wealthy team FY22 upstream/downstream yield GBP123/419m (total542), FY23 164/546m (710), FY24 710/826m (1536); these modeled/protected yield measures are not atoms. Team FY24 around 30% of the much larger estimated all-HMRC wealthy-customer GBP5.2bn yield. Upstream prevention and downstream correction distinct. No extrapolation of returns on staff, no comparison modeled cost against actual paybill as efficiency proof."
+    },
+    {
+      "id": "R106-HMRC-C010",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F13",
+        "R76-HMRC-F22",
+        "R76-HMRC-F29",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M20",
+        "R76-HMRC-P01",
+        "R76-HMRC-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S06",
+          "location": "Printed p37 paras 3.6–3.8"
+        },
+        {
+          "source_id": "R106-HMRC-S04",
+          "location": "Theme on tailored compliance relationships and CCMs"
+        }
+      ],
+      "text": "Customer compliance manager (CCM) single point of contact for taxpayer and agent. NAO reports about 910 wealthy-team FTE, 90% at nine operational sites, about 100 CCMs and roughly 15,000 allocated taxpayers (2%) at Feb2025; roughly half of high-income/capital-gains top groups had a CCM. Oct2026 HMRC reports annual review of about 8,000 customers, around 2,400 allocated with about 100 permanent CCMs. Counts differ in time, stock vs flow and basis; not evidence of decline or headcount change."
+    },
+    {
+      "id": "R106-HMRC-C011",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F13",
+        "R76-HMRC-F20",
+        "R76-HMRC-F22",
+        "R76-HMRC-F24",
+        "R76-HMRC-F30",
+        "R76-HMRC-M03",
+        "R76-HMRC-M10",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S04",
+          "location": "Themes on specialist expertise; High Risk Wealth Programme; Complex Cross-Tax and Offshore team"
+        }
+      ],
+      "text": "HMRC reports establishing Complex Cross-Tax and Offshore (CCTO) team April 2025, >100 specialists from different regimes, with external hires bringing relevant experience. High Risk Wealth Programme coordinates severe cases. 244 people recruited across functions reported in Oct2026, versus intended recruit/redeploy 400 specialists by 2030; different activity and population, not a closed FTE/target realization atom. Government ambition for related additional GBP500m yield within wider GBP10bn commitment not realized revenue."
+    },
+    {
+      "id": "R106-HMRC-C012",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F14",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S04",
+          "location": "Data and digital theme; Case study 2 Trust Registration Service and Register of Overseas Entities"
+        }
+      ],
+      "text": "Case study reports connecting Trust Registration Service and Register of Overseas Entities information with customer/entity information inside compliance officers’ systems. Plan expands matching and analytics; AI to support summaries, search and risk discovery, human judgement retained. It evidences named data roles and current reported integration example, not verified architecture, hosting, algorithm effectiveness or data access approval."
+    },
+    {
+      "id": "R106-HMRC-C013",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F08",
+        "R76-HMRC-F09",
+        "R76-HMRC-F14",
+        "R76-HMRC-F16",
+        "R76-HMRC-F20",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-F30",
+        "R76-HMRC-M04",
+        "R76-HMRC-M06",
+        "R76-HMRC-M13",
+        "R76-HMRC-M14",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S04",
+          "location": "Data and international exchange theme"
+        }
+      ],
+      "text": "HMRC reports receiving information on around 12m offshore accounts annually from >100 jurisdictions (not exact reporting period). Dated prospective data milestones: 2027 Crypto-Asset Reporting Framework and enhanced CRS use, 2028 better financial-account/card-sales data matching and prefill, 2030 international exchange for overseas real estate. Interoperability and source lineage are dependencies; no implemented future outcome, access rights, vendor or contract inferred."
+    },
+    {
+      "id": "R106-HMRC-C014",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F09",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F16",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-F30",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M06",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S04",
+          "location": "Case studies: non-domicile regime and cryptoasset compliance"
+        }
+      ],
+      "text": "Publisher describes non-domicile regime change April2025 and data-led education: 176k potentially affected people identified, >100k messages, >3k attendees at webinars; exact reporting periods and measured behavioral outcome missing. Dedicated Crypto Sector Team uses education, disclosure, intelligence and FIS cooperation; >180k communications, >800 disclosures reported, FY26 yield GBP188.4m incl upstream >GBP168m, no actual cash or causal proof; remain context because scope, period or blended basis unsupported. No named taxpayer data."
+    },
+    {
+      "id": "R106-HMRC-C015",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F22",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-F30",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M06",
+        "R76-HMRC-M20",
+        "R76-HMRC-P01",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S04",
+          "location": "Customer segmentation; collaborative approach and agent regulation; interventions"
+        }
+      ],
+      "text": "Summer2026 HMRC estimates identified >200 billionaires with UK Self Assessment footprint (not necessarily resident); reports allocating CCMs to all identified and offering voluntary discussion. Not exhaustive list or measured tax outcome. Tax agents/professional bodies engagement twice-year forum; agent registration phased from 18 May2026, stronger agent sanctions Finance Act 2026 dated Apr1 as publisher states. Public compliance roles and officials, not named customers or commercial suppliers. Verify legal/currentness independently."
+    },
+    {
+      "id": "R106-HMRC-C016",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-F30",
+        "R76-HMRC-M06",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P01",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S10",
+          "location": "Printed pp30–32, Fortieth Report response 1.1–1.2, 2.1–2.5, 3.1–3.6"
+        },
+        {
+          "source_id": "R106-HMRC-S04",
+          "location": "Ministerial foreword; customer segmentation; priorities"
+        }
+      ],
+      "text": "PAC HC827 July2025 scrutiny and Treasury Minutes September2025 accepted plan publication by Spring2026 and risk-segmentation analysis/estimates by Autumn2026; stated First Permanent Secretary wrote to committee and annual review assurance due Autumn2026. Published plan Oct28 2026 is later than Spring milestone; no independent PAC status readback or proof of all recommendations implemented. James Murray authored ministerial foreword, not evidence for named WMBC director/accountable system owner."
+    },
+    {
+      "id": "R106-HMRC-C017",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F01",
+        "R76-HMRC-F09",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F30",
+        "R76-HMRC-M06",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-P01",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S04",
+          "location": "Background: NAO report described as May 2026"
+        },
+        {
+          "source_id": "R106-HMRC-S05",
+          "location": "Publication date 16 May 2025"
+        },
+        {
+          "source_id": "R106-HMRC-S06",
+          "location": "Front cover: 16 May 2025, HC876"
+        },
+        {
+          "source_id": "R106-HMRC-S10",
+          "location": "Fortieth report response, printed p30"
+        }
+      ],
+      "text": "HOLD citation conflict: Oct2026 HMRC strategy dates the NAO audit May2026; actual NAO HC876 cover and original landing date 16 May2025, HMT response references 2025 oversight. Retain original dates without silently correcting HMRC source. Verify publisher correction/currentness and whether date affects claimed evidence of progress."
+    },
+    {
+      "id": "R106-HMRC-C018",
+      "kind": "hypothesis",
+      "group_ids": [
+        "R106-HMRC-F001",
+        "R106-HMRC-F002",
+        "R106-HMRC-F003",
+        "R106-HMRC-F004",
+        "R106-HMRC-F005"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F13",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-M06",
+        "R76-HMRC-M10",
+        "R76-HMRC-M13",
+        "R76-HMRC-M14",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S06",
+          "location": "Printed pp42–44 Figures 13–14 and para 3.20"
+        },
+        {
+          "source_id": "R106-HMRC-S04",
+          "location": "Specialist and data strategic themes"
+        }
+      ],
+      "text": "Hypothesis: case selection, staff and cross-tax data may shift investigation mix and time; fewer closures and longer high-value cases alongside higher modeled average yield are associations, not causal productivity effects. Test comparable risk and case-cohort duration, initiation/closure stock, workload FTE/cost, penalties assessed/paid/appealed, quality checks and independent yield methodology. Do not score strategy, commercial intent, SWOT or PESTLE from news."
+    },
+    {
+      "id": "R106-HMRC-C019",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F02",
+        "R76-HMRC-F03",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F08",
+        "R76-HMRC-F26",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M05",
+        "R76-HMRC-M08",
+        "R76-HMRC-M09",
+        "R76-HMRC-P01",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S07",
+          "location": "Notes and wealthy/mid-sized customer-group tables"
+        },
+        {
+          "source_id": "R106-HMRC-S09",
+          "location": "Notes and wealthy/mid-sized customer-group tables"
+        },
+        {
+          "source_id": "R106-HMRC-S03",
+          "location": "WMBC compliance yield and tax under consideration"
+        }
+      ],
+      "text": "P6.1: statutory UK tax administration public service; customers span many market/nonmarket industries and asset holders, not SIC categories. PAYE/NIC dual assignment, separate tax gap allocation, TUC pipeline and mixed compliance yield are explicitly non-additive. Only actual HMRC payroll in its defined team scope is operating cost evidence, not GVA. No external industry allocation or UK GVA from receipts, penalties, estimated spend or globally connected assets."
+    },
+    {
+      "id": "R106-HMRC-C020",
+      "kind": "presentation",
+      "group_ids": [
+        "R106-HMRC-F001",
+        "R106-HMRC-F002",
+        "R106-HMRC-F003",
+        "R106-HMRC-F004",
+        "R106-HMRC-F005",
+        "R106-HMRC-F006",
+        "R106-HMRC-F007",
+        "R106-HMRC-F008",
+        "R106-HMRC-F009"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M03",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S06",
+          "location": "Printed pp37, 42–45; Figures 13–14 and cases/penalties paragraphs"
+        }
+      ],
+      "text": "Landscape/Inside native candidate: line of comparable closed-case counts FY20–24 with FY18/19 break explicitly annotated; FY24 opened count separate point not subtraction/backlog; two bars penalties issued (distinct unit/axis and dates), FY24 paybill as isolated reported figure. FIS separate panel, count of civil cases by open/closed status not shared wealthy-team total. Contextual duration/yield plots in separate clearly labeled analytical panel only after owner verification; no cross-period attribution."
+    },
+    {
+      "id": "R106-HMRC-C021",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F13",
+        "R76-HMRC-F14",
+        "R76-HMRC-F16",
+        "R76-HMRC-F20",
+        "R76-HMRC-F22",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-F30",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S06",
+          "location": "Printed p37 CCM role and pp43–45 case investigation stages"
+        },
+        {
+          "source_id": "R106-HMRC-S04",
+          "location": "Themes on segmentation, data, specialists, interventions and agents"
+        }
+      ],
+      "text": "Inside service flow: taxpayer/agents and connected entities → customer/risk segmentation → CCM assistance or wider compliance team → prevention, review/enquiry and possible penalty, FIS serious cases; annotated public registry/data and foreign tax-data roles, no arrows implying known interfaces, ownership or transactions. Forces dated mechanism timeline Apr2025 CCTO; Apr2025 checks; Oct2026 announced priorities; prospective data exchange milestones visually distinct with unresolved outcome and source drill-down. No commercial scores or extra named contracts."
+    },
+    {
+      "id": "R106-HMRC-C022",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F08",
+        "R76-HMRC-F13",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F25",
+        "R76-HMRC-F26",
+        "R76-HMRC-F27",
+        "R76-HMRC-F28",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M07",
+        "R76-HMRC-M08",
+        "R76-HMRC-M09",
+        "R76-HMRC-M12",
+        "R76-HMRC-M13",
+        "R76-HMRC-M17",
+        "R76-HMRC-M18",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05",
+        "R76-HMRC-P06",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S06",
+          "location": "Scope and paras 3.5–3.8, 3.17–3.21"
+        },
+        {
+          "source_id": "R106-HMRC-S04",
+          "location": "Strategic themes and case studies"
+        }
+      ],
+      "text": "HOLD missing current FY25–26/further interim wealth-team actual counts and duration, 3 comparable annual paybill and penalty issue/cash histories, current court outcomes and outstanding stock; actual cost allocation, team FTE/owner accountability, material named taxpayer/customer/supplier contracts and awards, service SLA/case quality, appeals, intervention outcomes and role-specific controls. Existing whole-HMRC/SDIL/Gift Aid obligations not resolved. No unavailable evidence deemed inapplicable."
+    },
+    {
+      "id": "R106-HMRC-C023",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F14",
+        "R76-HMRC-F15",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M13",
+        "R76-HMRC-M16",
+        "R76-HMRC-M20",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S04",
+          "location": "Data and digital theme, registry integration case study; AI and cyber references"
+        },
+        {
+          "source_id": "R106-HMRC-S10",
+          "location": "Government responses re data and wealthy segmentation"
+        }
+      ],
+      "text": "HOLD technology dependency: actual hosting, service interface, source rights/retention, data classifications, AI model/vendor/control inventory, independent security assessment, privacy audit and operational resilience; public strategy is not current implementation contract, permitted data operation or evidence of supplier lifecycle. No contract, performance or expiry invented."
+    },
+    {
+      "id": "R106-HMRC-C024",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F01",
+        "R76-HMRC-F06",
+        "R76-HMRC-F09",
+        "R76-HMRC-F14",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-F31",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M05",
+        "R76-HMRC-M06",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M14",
+        "R76-HMRC-M19",
+        "R76-HMRC-P01",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S03",
+          "location": "Compliance yield and TUC tables"
+        },
+        {
+          "source_id": "R106-HMRC-S04",
+          "location": "Strategy and case studies"
+        },
+        {
+          "source_id": "R106-HMRC-S06",
+          "location": "Case, cost and findings"
+        },
+        {
+          "source_id": "R106-HMRC-S10",
+          "location": "Fortieth report government response"
+        }
+      ],
+      "text": "Next independent review: exact HMRC canonical identity and WMBC/wealthy-team/FIS role scope, recapture originals and novelty/currentness; seek authoritative reconciliation of printed yield totals, annual/interim case, penalty and payroll actuals and audit of intervention measures; verify PAC progress, current legal definition and system/contract owners. Source permissions, model gate, experience QA and independent certification/readback remain open; no TPC-004 or issue #841 activation."
+    },
+    {
+      "id": "R106-HMRC-C025",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F14",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S06",
+          "location": "Figures 13–14; casework paras"
+        },
+        {
+          "source_id": "R106-HMRC-S03",
+          "location": "WMBC yield/TUC tables"
+        }
+      ],
+      "text": "Cumulative exact screens 1179 Government pairs, 31953 cross-sector pointers and 36522 hold pointers; no exact URL/SHA hit for ten originals, including static owner Source register, P70 and public revision registry. Distinct WMBC operational segment from earlier HMRC fiscal/SDIL and service work; previous artifacts untouched. No owner-approved eligible reuse proved. Independent novelty and semantic scope review required; ONS workbook hold preserved."
+    },
+    {
+      "id": "R106-HMRC-C026",
+      "kind": "context",
+      "group_ids": [
+        "R106-HMRC-F006",
+        "R106-HMRC-F007"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-M03",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R106-HMRC-S04",
+          "location": "Intervention and enforcement theme: penalties charged"
+        },
+        {
+          "source_id": "R106-HMRC-S06",
+          "location": "Printed p43 para 3.17"
+        }
+      ],
+      "text": "HMRC reports 803 penalties charged to wealthy individuals FY26 compared with 456 FY24, matching NAO FY24 count at face value. No evidence of FY25 count, FY26 value or collections and scope consistency pending; unsupported count predicate, retained in context. No inference of improved compliance or greater offending."
+    }
+  ]
+}

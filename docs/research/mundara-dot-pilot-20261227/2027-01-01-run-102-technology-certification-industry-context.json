@@ -1,0 +1,749 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "run-102-technology-certification-industry",
+  "group_links": [
+    {
+      "group_id": "R102-UKT-PB-FY2021",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-15",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R102-UKT-PB-FY2022",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-15",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R102-UKT-PB-FY2023",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-15",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R102-UKT-PB-FY2024",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-15",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R102-UKT-PB-C-FY2024",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-15",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R102-UKT-PB-G-FY2024",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-15",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R102-UKT-PB-J-FY2024",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-15",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R102-UKT-PB-M-FY2024",
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-15",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R102-UKT-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-17",
+        "UKT-19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-programme",
+          "location": "Programme overview; Scope; Objectives; Opportunities"
+        }
+      ],
+      "text": "UKRI Robotics Adoption Programme lists April 2026–March 2030 and £52m funding, for UK businesses and public services adopting practical robotics, including national coordination, one-stop adoption hubs and workforce skills. Scope includes autonomous plant and service robots, drones on land, sea and air, and sensor-actuator-control machinery; software-only systems explicitly excluded. UKRI/Innovate UK enable demand and translation rather than manufacture or purchase every robot. Funding envelope is not expenditure, industry turnover or output."
+    },
+    {
+      "id": "R102-UKT-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-funding",
+          "location": "Funding opportunity; dates; summary"
+        },
+        {
+          "source_id": "R102-UKT-S-hubs",
+          "location": "Opening and Notes to Editors, AURA and skills"
+        }
+      ],
+      "text": "UKRI announced a competition opening 24 Feb 2026 and closing 15 Apr 2026, offering up to £38m. Government 9 Oct 2026 subsequently announced eight hubs backed by £40m. Both figures and the £52m wider envelope are different document stages; no additive sum, awarded amounts reconciliation or actual payment inferred. AURA national convening £1.7m, delivered by The Welding Institute with Anglia Ruskin University; £2.5m skills programme across 12 projects. Named roles in announcement are funded delivery/collaboration roles, not procurement contracts."
+    },
+    {
+      "id": "R102-UKT-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-17",
+        "UKT-19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-hubs",
+          "location": "Notes to Editors, eight new Robotics Adoption Hubs"
+        }
+      ],
+      "text": "Eight selected adoption hubs and end-user populations from government list: SHARP (surgery), Greater Southwest (businesses), HARVEST Lincoln (agri-food), Milton Keynes (public-space autonomous and service systems), Hwb Llwybr Roboteg Cymru (Welsh manufacturers), national waste/recycling, Yorkshire (manufacturing), South Wales (business uptake). Two Welsh initiatives retained distinctly; no assumed duplicate. This is programme coverage, not a census of robot makers, SIC establishments, market shares, or eligible enterprise canonical records."
+    },
+    {
+      "id": "R102-UKT-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-17",
+        "UKT-19",
+        "UKT-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-somerset",
+          "location": "Article body; leadership, partner roles, funding and operational timetable"
+        }
+      ],
+      "text": "Somerset Council announced 6 Nov 2026 that it participates in Greater Southwest adoption hub, led by University of Bristol/Bristol Robotics Laboratory, with 23 partners. £9.8m project funding includes £7.2m Innovate UK and £2.6m partner contributions; National Composites Centre leads advisory work. Expected full operation from Jan 2027 is planned, not confirmed operation; no spend, named commercial transaction, legal contract term, outcome or accepted canonical relation."
+    },
+    {
+      "id": "R102-UKT-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-17",
+        "UKT-19",
+        "UKT-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-norah",
+          "location": "Article body, lead and project funding; trial and role description"
+        }
+      ],
+      "text": "West London Waste Authority disclosed on 13 Oct 2026 its participation in Kingston University-led national waste and recycling hub, a £3.6m Innovate UK-funded project. This is a named adoption/testbed relationship, not confirmed product purchase. Waste sorting and material classification trials using live waste streams are planned; proposed measures include throughput, classification accuracy, contamination and disposal/recovery. No observed result or universal automation level taken from article."
+    },
+    {
+      "id": "R102-UKT-C06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-17",
+        "UKT-19",
+        "UKT-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-mk",
+          "location": "9 October 2026; article paragraphs on consortium, ROBOPASS and Smart City Experience Centre"
+        }
+      ],
+      "text": "Milton Keynes council identifies Smart City MK CIC as consortium lead and delivery partners including council, Cranfield University, Open University, Beverly Clarke Consulting, Ohmio UK and Smart City Consultancy. Founding partner centre:mk hosts experience centre. Council developed ROBOPASS governance/licensing framework for robot deployment. Named parties relate to the announced hub membership and support, not evidence of purchases, supplier dependency, commercial contracts or granted operating rights. No 2027 deployment status confirmed."
+    },
+    {
+      "id": "R102-UKT-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-13",
+        "UKT-14",
+        "UKT-17",
+        "UKT-19"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-hubs",
+          "location": "Notes to Editors, 12 skills projects; paragraph existing facilities and supplier connections"
+        }
+      ],
+      "text": "Adoption capability layer: government announcement identifies National Robotarium apprenticeship framework, PORTaL port/logistics skills and Automate UK/Cranfield leadership training; existing RAICo, National Robotarium and manufacturing Catapult facilities. Programme aims to bridge discovery, feasibility, integration, implementation, workforce skills and servicing; finance providers, integrators and technology suppliers are relevant role populations, not named buyer intentions or commercially qualified opportunities."
+    },
+    {
+      "id": "R102-UKT-C08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-10",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-ifr24",
+          "location": "Pages 1–2, annual installations chart and industry breakdown, operational stock"
+        }
+      ],
+      "text": "IFR World Robotics 2024 UK release (24 Sep 2024, pp 1–2) reports industrial robot installations CY2021 2,467; CY2022 2,534; CY2023 3,830; 2023 automotive 1,924, food/beverage 555, metal 324; UK operational stock at 2023 year-end 28,831. These are physical installation flows and stock, not UK robot production, total service robots, expenditure, vendor market share, manufacturing turnover or value added. Keep context pending approved quantity predicate and data rights."
+    },
+    {
+      "id": "R102-UKT-C09",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-10",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-ifr25",
+          "location": "Europe; United Kingdom paragraph"
+        },
+        {
+          "source_id": "R102-UKT-S-ifr26",
+          "location": "Europe section; global release and scope"
+        },
+        {
+          "source_id": "R102-UKT-S-ifr24",
+          "location": "Page 1; exact 2023 data"
+        }
+      ],
+      "text": "IFR 25 Sep 2025 release rounds UK industrial robot installations to 2,500 in 2024 and 3,800 in 2023, reporting 35% decline; not exact integer annual series and no contradiction inferred between rounded 3,800 and exact prior 3,830. 24 Sep 2026 latest global release does not supply UK 2025 installation data in this captured revision. UK exact CY2024/25, comparable service-robot series, latest interim and full rights are missing; avoid global substitution or extrapolating installations into UK GVA."
+    },
+    {
+      "id": "R102-UKT-C10",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-05",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-14",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-rta",
+          "location": "Technology overview; applications; challenges; UK context"
+        },
+        {
+          "source_id": "R102-UKT-S-hubs",
+          "location": "Opening and practical guidance role"
+        }
+      ],
+      "text": "Government Office for Science rapid assessment describes heterogeneous sensing, control, autonomy, physical manipulation and engineering constraints, with differing finance, supply and skills adoption barriers. Inference: adoption institutions may reduce information and integration frictions between component suppliers, integrators, site operators and finance providers; no claim of demonstrated mitigation or causal productivity. Acquisition of sensors, actuators, controls and integration services must be separately evidenced; no model rating or causal PESTLE/SWOT force from policy announcement."
+    },
+    {
+      "id": "R102-UKT-C11",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-15",
+        "UKT-16",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-hubs",
+          "location": "Opening policy rationale; estimates and potential benefit paragraphs"
+        }
+      ],
+      "text": "9 Oct announcement cites £150bn contribution scenario by 2035 given maximised uptake versus £6.4bn at current adoption, explicitly estimates. Original scenario assumptions and economic basis not authenticated from this disclosure; do not encode as actual or as comparable UK GVA. Example surgical recovery, harvest output and productivity benefits are intentions, not measured outcome. Missing adoption-service actual costs, trials/results, procurement state, causal evaluation and denominator."
+    },
+    {
+      "id": "R102-UKT-C12",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R102-UKT-PB-FY2021",
+        "R102-UKT-PB-FY2022",
+        "R102-UKT-PB-FY2023",
+        "R102-UKT-PB-FY2024"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-12",
+        "UKT-15",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-patent-report",
+          "location": "Summary; About Patent Box; statistics by year; methodology"
+        },
+        {
+          "source_id": "R102-UKT-S-patent-quality",
+          "location": "Sections Relevance, Accuracy and reliability; definitions and data source"
+        }
+      ],
+      "text": "Separate IP commercialisation fiscal comparator, not robotics programme linkage: UK Patent Box rate 10% on eligible profits from qualifying patents and equivalent forms of IP; companies elect and can claim within up to two years. HMRC reports complete FY2023/24 after lag, revised from prior release. Main corporation tax rate changed 19%→25% 1 Apr 2023; financial reporting and companies accounting periods need not match. Relief increases can reflect rate or deduction effects rather than more activity. Patent Box is corporation-tax relief calculated from returns, not cash subsidy, patent sales or R&D spending."
+    },
+    {
+      "id": "R102-UKT-C13",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R102-UKT-PB-FY2021",
+        "R102-UKT-PB-FY2022",
+        "R102-UKT-PB-FY2023",
+        "R102-UKT-PB-FY2024"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-15",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-patent-tables",
+          "location": "Table_1!A12:D16; notes above table"
+        },
+        {
+          "source_id": "R102-UKT-S-patent-report",
+          "location": "Statistics by year; Data sources and methodology"
+        }
+      ],
+      "text": "Table 1 actual published claimant counts FY21–24: 1,610 / 1,635 / 1,645 / 1,695 (round nearest 5). FY2024/25 estimated/provisional: 1,735 companies, relief £2,283m, eligible profits £15,223m; kept context not closed. Latest full actual FY24 vs estimates for FY25 explicit; HMRC expects next annual revision Autumn 2027, no invented date or expiry. FY2023/24 revised from earlier publication, conservatively marked revalidation; no assertion prior canonical known. Financial year refers to CT accounting periods ending April–March, not consolidated company financial year or receipt date."
+    },
+    {
+      "id": "R102-UKT-C14",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R102-UKT-PB-C-FY2024",
+        "R102-UKT-PB-G-FY2024",
+        "R102-UKT-PB-J-FY2024",
+        "R102-UKT-PB-M-FY2024"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-13",
+        "UKT-15",
+        "UKT-16",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-patent-tables",
+          "location": "Table_4!A7:E7,A11:E11,A14:E14,A17:E17; Table_5 corresponding rows; disclosure notes"
+        },
+        {
+          "source_id": "R102-UKT-S-patent-report",
+          "location": "Patent Box relief by industry sector; methodology"
+        },
+        {
+          "source_id": "R102-UKT-S-patent-quality",
+          "location": "Accuracy, data compilation, confidentiality and rounding"
+        }
+      ],
+      "text": "FY2023/24 broad SIC host groups claimant counts and published relief shares: C manufacturing 1,040 and 40%; G wholesale and retail 165 and 6%; J information and communication 70 and 10%; M professional scientific technical 145 and 22%. Counts rounded nearest 5 and shares rounded; relief group totals rounded individually to GBPm. Claiming-group main industry is not the invention/product, R&D site, geography, or technology business role. FY25 projected relief C £819m, G £163m, J £171m and M suppressed; do not infer suppressed values. No technology industry sum or denominator from these broad hosts."
+    },
+    {
+      "id": "R102-UKT-C15",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R102-UKT-PB-C-FY2024",
+        "R102-UKT-PB-G-FY2024",
+        "R102-UKT-PB-J-FY2024",
+        "R102-UKT-PB-M-FY2024"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-13",
+        "UKT-14",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-hubs",
+          "location": "Eight hub roles and suppliers/integrators"
+        },
+        {
+          "source_id": "R102-UKT-S-rta",
+          "location": "Technology overview and applications"
+        },
+        {
+          "source_id": "R102-UKT-S-patent-report",
+          "location": "Relief by industry sector"
+        },
+        {
+          "source_id": "R102-UKT-S-patent-quality",
+          "location": "Data collection, grouping, and classification"
+        }
+      ],
+      "text": "P6.1 nonadditive taxonomy candidate only: robotics value chain spans C26 sensor/control electronics and other C machinery, J58–63 software/data, M71 engineering/M72 R&D, G46 distribution, F/installation/service support as independently applicable. Demand includes agriculture, healthcare, manufacturing, logistics, public spaces and waste management; do not relabel those as tech production or duplicate their economic contribution. Patent Box broad C/G/J/M principal-activity partitions are fiscal claimant classifications, not official tech mosaic attribution. No numerical additive contribution, no substitute for held ONS workbook; maintain cross-industry role distinctions."
+    },
+    {
+      "id": "R102-UKT-C16",
+      "kind": "analysis",
+      "group_ids": [
+        "R102-UKT-PB-FY2021",
+        "R102-UKT-PB-FY2022",
+        "R102-UKT-PB-FY2023",
+        "R102-UKT-PB-FY2024"
+      ],
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-10",
+        "UKT-15",
+        "UKT-16",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-patent-tables",
+          "location": "Table_1!A14:D15"
+        },
+        {
+          "source_id": "R102-UKT-S-patent-report",
+          "location": "Statistics by year; FY24 accounting periods and rate"
+        },
+        {
+          "source_id": "R102-UKT-S-ifr24",
+          "location": "Page 1 annual counts"
+        },
+        {
+          "source_id": "R102-UKT-S-ifr25",
+          "location": "Europe UK paragraph"
+        }
+      ],
+      "text": "Reported FY24 relief rose from £1,428m to £1,857m while eligible profits declined £15,872m→£13,761m; this divergence is compatible with changed tax rates and relief calculations, not proof of more technology innovation. HMRC itself notes the corporation-tax rate change; no causal econometric model, adoption effect or source-approved force score. Robot installation count trends do not causally validate the new programme or correlate to broad Patent Box series."
+    },
+    {
+      "id": "R102-UKT-C17",
+      "kind": "presentation",
+      "group_ids": [
+        "R102-UKT-PB-FY2021",
+        "R102-UKT-PB-FY2022",
+        "R102-UKT-PB-FY2023",
+        "R102-UKT-PB-FY2024",
+        "R102-UKT-PB-C-FY2024",
+        "R102-UKT-PB-G-FY2024",
+        "R102-UKT-PB-J-FY2024",
+        "R102-UKT-PB-M-FY2024"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-16",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-hubs",
+          "location": "Notes to Editors and timing"
+        },
+        {
+          "source_id": "R102-UKT-S-patent-tables",
+          "location": "Table_1 and Table_4"
+        },
+        {
+          "source_id": "R102-UKT-S-ifr24",
+          "location": "Page 1"
+        },
+        {
+          "source_id": "R102-UKT-S-ifr25",
+          "location": "Europe UK"
+        },
+        {
+          "source_id": "R102-UKT-S-programme",
+          "location": "Overview"
+        }
+      ],
+      "text": "Native proposal only: Landscape small multiples for UK industrial installations (2021–23 exact, 2024 rounded marker, 2025 unavailable) and separate all-sector Patent Box relief and eligible profits lines with FY24 revision and FY25 projection visually separated; no shared causal axes or UK technology output line. Inside programme role map (funding agency → consortium lead → service hub/testbed → adopting sector; distinct support and procurement); named roles drill down exact original source alias, date, location, scope and evidence status. Forces timeline of programme, tax-rate and reported adoption features, no force strength score or causal arrows; no served proof. If source/model review fails, hide or show explicit unavailable, never substitute zero."
+    },
+    {
+      "id": "R102-UKT-C18",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-patent-quality",
+          "location": "Coverage; Timeliness, data limitations and disclosure; July 2026 cutoff"
+        },
+        {
+          "source_id": "R102-UKT-S-patent-report",
+          "location": "Statistics alignment; July 2025 cutoff"
+        },
+        {
+          "source_id": "R102-UKT-S-hubs",
+          "location": "Notes to Editors"
+        },
+        {
+          "source_id": "R102-UKT-S-ifr26",
+          "location": "Europe scope"
+        }
+      ],
+      "text": "HMRC report statistics-alignment paragraph says projected FY25 uses deductions through July 2025 but quality report says July 2026; unresolved original-document conflict, so projection kept context only and no exact cutoff claimed. Missing: actual approved material population (component, robot OEM, software/control, integrator, testbed, maintenance, funding/finance, end-user and training provider); independent legal identity, contracts, supplier concentration, current adoption rates, currentness, audited costs and realised benefits; canonical binding, rights and lifecycle. Original HMRC table is static ODS with internal navigation formulas only; no external queries followed or formula execution. Prior ONS held query workbook untouched. No source-owner admission or reuse, no acceptance of models/served evidence, no certification or Integration Dot. Latest FY25 completed Patent Box and UK 2025 industrial robot installations/annual interim not available in captures."
+    },
+    {
+      "id": "R102-UKT-C19",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-06",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R102-UKT-S-programme",
+          "location": "Programme overview and objectives"
+        },
+        {
+          "source_id": "R102-UKT-S-hubs",
+          "location": "Notes to Editors"
+        },
+        {
+          "source_id": "R102-UKT-S-patent-quality",
+          "location": "Data collection and timeliness"
+        },
+        {
+          "source_id": "R102-UKT-S-ifr26",
+          "location": "Europe"
+        }
+      ],
+      "text": "Independent review: authenticate exact revisions and rights/purpose/audience, semantic novelty and withdrawals; reconcile three funding scopes, legal award/invoicing state and verified operating outcomes; confirm named participants against existing canonical legal entities, approved UK role/exclusion boundaries; obtain current original robot installation and adoption denominators, actual FY25 Patent Box once complete and distinct national industry measures. Keep current research handoff separate from P6.1/P6.2. No new industry scope, Source admission, permission, live integration, model or served state, seal or reviewer evidence."
+    }
+  ]
+}

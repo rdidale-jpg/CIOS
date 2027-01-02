@@ -1,0 +1,870 @@
+{
+  "records": [
+    {
+      "id": "R119-NG-G-INCOME-2023",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "revenue",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported FERC Form 1 total current-year regulatory income statement",
+          "unit": "USD million",
+          "value": "555.405748"
+        },
+        {
+          "metric": "maintenance_expense",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported FERC Form 1 total current-year regulatory income statement",
+          "unit": "USD million",
+          "value": "23.865961"
+        },
+        {
+          "metric": "depreciation_expense",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported FERC Form 1 total current-year regulatory income statement",
+          "unit": "USD million",
+          "value": "132.221923"
+        },
+        {
+          "metric": "total_operating_expense",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported FERC Form 1 total current-year regulatory income statement",
+          "unit": "USD million",
+          "value": "369.141982"
+        },
+        {
+          "metric": "net_utility_operating_income",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported FERC Form 1 total current-year regulatory income statement",
+          "unit": "USD million",
+          "value": "186.263766"
+        },
+        {
+          "metric": "interest_charges",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported FERC Form 1 total current-year regulatory income statement",
+          "unit": "USD million",
+          "value": "46.549912"
+        },
+        {
+          "metric": "net_income",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported FERC Form 1 total current-year regulatory income statement",
+          "unit": "USD million",
+          "value": "166.45722"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP23",
+          "location": "Physical PDF pp28–30; FERC Form 1 printed 114–117, total current-year USD, lines 2, 5, 6, 25, 27, 70, 78; operation expense held due USD3 source discrepancy"
+        }
+      ]
+    },
+    {
+      "id": "R119-NG-G-BALANCE-2023",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "total_assets",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported FERC Form 1 regulatory balance as at 31 December, current year",
+          "unit": "USD million",
+          "value": "4241.976392"
+        },
+        {
+          "metric": "proprietary_capital",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported FERC Form 1 regulatory balance as at 31 December, current year",
+          "unit": "USD million",
+          "value": "1989.355353"
+        },
+        {
+          "metric": "long_term_debt",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported FERC Form 1 regulatory balance as at 31 December, current year",
+          "unit": "USD million",
+          "value": "1097.805239"
+        },
+        {
+          "metric": "cash",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported FERC Form 1 regulatory balance as at 31 December, current year",
+          "unit": "USD million",
+          "value": "0.040254"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP23",
+          "location": "Physical PDF pp22–25; FERC Form 1 printed 110–113, current year end balances; cash line35, assets line85, proprietary capital line16, debt line24"
+        }
+      ]
+    },
+    {
+      "id": "R119-NG-G-FUNCTIONS-2023",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "power_production_expenses",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported Massachusetts DPU condensed functional electric operation and maintenance expenses total column",
+          "unit": "USD million",
+          "value": "1.161404"
+        },
+        {
+          "metric": "transmission_expenses",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported Massachusetts DPU condensed functional electric operation and maintenance expenses total column",
+          "unit": "USD million",
+          "value": "69.509304"
+        },
+        {
+          "metric": "distribution_expenses",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported Massachusetts DPU condensed functional electric operation and maintenance expenses total column",
+          "unit": "USD million",
+          "value": "0.087005"
+        },
+        {
+          "metric": "customer_accounts_expenses",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported Massachusetts DPU condensed functional electric operation and maintenance expenses total column",
+          "unit": "USD million",
+          "value": "-0.869189"
+        },
+        {
+          "metric": "administrative_general_expenses",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported Massachusetts DPU condensed functional electric operation and maintenance expenses total column",
+          "unit": "USD million",
+          "value": "46.628405"
+        },
+        {
+          "metric": "total_electric_operation_maintenance_expenses",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported Massachusetts DPU condensed functional electric operation and maintenance expenses total column",
+          "unit": "USD million",
+          "value": "116.516929"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP23",
+          "location": "Physical PDF p157, printed p3, Summary of Electric Operation and Maintenance Expenses, Total USD column; signed credits preserved"
+        }
+      ]
+    },
+    {
+      "id": "R119-NG-G-REVENUE-MIX-2023",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "other_electric_revenues",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported Massachusetts DPU condensed electric revenue components amount for year",
+          "unit": "USD million",
+          "value": "549.227425"
+        },
+        {
+          "metric": "miscellaneous_service_revenues",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported Massachusetts DPU condensed electric revenue components amount for year",
+          "unit": "USD million",
+          "value": "0.147135"
+        },
+        {
+          "metric": "rent_from_electric_property",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported Massachusetts DPU condensed electric revenue components amount for year",
+          "unit": "USD million",
+          "value": "6.031188"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP23",
+          "location": "Physical PDF p157, printed p3, Electric Operating Revenues, amount-for-year USD; three labelled other operating revenue rows"
+        }
+      ]
+    },
+    {
+      "id": "R119-NG-G-AFFILIATE-2023",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "associated_service_electric_operation_maintenance_charges",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported DPU outside-service schedule associated company National Grid USA Service Company charges, includes plant and other accounts, not cash payments",
+          "unit": "USD million",
+          "value": "56.839282"
+        },
+        {
+          "metric": "associated_service_other_account_charges",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported DPU outside-service schedule associated company National Grid USA Service Company charges, includes plant and other accounts, not cash payments",
+          "unit": "USD million",
+          "value": "76.566798"
+        },
+        {
+          "metric": "associated_service_total_charges",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "reported DPU outside-service schedule associated company National Grid USA Service Company charges, includes plant and other accounts, not cash payments",
+          "unit": "USD million",
+          "value": "133.40608"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP23",
+          "location": "Physical PDF p182, printed S18C, Total $ column, lines 147, 170, 172; subtotals plus grand total not additive"
+        }
+      ]
+    },
+    {
+      "id": "R119-NG-G-INCOME-2024",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "revenue",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory income statement current year",
+          "unit": "USD million",
+          "value": "569.148626"
+        },
+        {
+          "metric": "operation_expense",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory income statement current year",
+          "unit": "USD million",
+          "value": "100.864712"
+        },
+        {
+          "metric": "maintenance_expense",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory income statement current year",
+          "unit": "USD million",
+          "value": "25.374093"
+        },
+        {
+          "metric": "depreciation_expense",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory income statement current year",
+          "unit": "USD million",
+          "value": "144.316635"
+        },
+        {
+          "metric": "total_operating_expense",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory income statement current year",
+          "unit": "USD million",
+          "value": "356.96804"
+        },
+        {
+          "metric": "net_utility_operating_income",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory income statement current year",
+          "unit": "USD million",
+          "value": "212.180586"
+        },
+        {
+          "metric": "interest_charges",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory income statement current year",
+          "unit": "USD million",
+          "value": "46.54208"
+        },
+        {
+          "metric": "net_income",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory income statement current year",
+          "unit": "USD million",
+          "value": "182.493903"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP24",
+          "location": "Physical PDF p3, printed p1, Statement of Income, amount for year column (USD), eight labelled rows; signed integer selectors in detailed manifest"
+        }
+      ]
+    },
+    {
+      "id": "R119-NG-G-BALANCE-2024",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "total_assets",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory balance as at 31 December, current year",
+          "unit": "USD million",
+          "value": "4579.094037"
+        },
+        {
+          "metric": "proprietary_capital",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory balance as at 31 December, current year",
+          "unit": "USD million",
+          "value": "1987.331608"
+        },
+        {
+          "metric": "long_term_debt",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory balance as at 31 December, current year",
+          "unit": "USD million",
+          "value": "1097.69211"
+        },
+        {
+          "metric": "cash",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory balance as at 31 December, current year",
+          "unit": "USD million",
+          "value": "0.02037"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP24",
+          "location": "Physical PDF p4, printed p2, year-end Balance Sheet USD column; exact row selectors in detailed manifest"
+        }
+      ]
+    },
+    {
+      "id": "R119-NG-G-FUNCTIONS-2024",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "power_production_expenses",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed functional electric operation and maintenance expenses total column",
+          "unit": "USD million",
+          "value": "4.985771"
+        },
+        {
+          "metric": "transmission_expenses",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed functional electric operation and maintenance expenses total column",
+          "unit": "USD million",
+          "value": "74.499389"
+        },
+        {
+          "metric": "distribution_expenses",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed functional electric operation and maintenance expenses total column",
+          "unit": "USD million",
+          "value": "0.716452"
+        },
+        {
+          "metric": "customer_accounts_expenses",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed functional electric operation and maintenance expenses total column",
+          "unit": "USD million",
+          "value": "-0.060063"
+        },
+        {
+          "metric": "administrative_general_expenses",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed functional electric operation and maintenance expenses total column",
+          "unit": "USD million",
+          "value": "46.097256"
+        },
+        {
+          "metric": "total_electric_operation_maintenance_expenses",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed functional electric operation and maintenance expenses total column",
+          "unit": "USD million",
+          "value": "126.238805"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP24",
+          "location": "Physical PDF p5, printed p3, Summary of Electric Operation and Maintenance Expenses, Total USD column; signed credits preserved"
+        }
+      ]
+    },
+    {
+      "id": "R119-NG-G-REVENUE-MIX-2024",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "other_electric_revenues",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed electric revenue components amount for year",
+          "unit": "USD million",
+          "value": "560.894302"
+        },
+        {
+          "metric": "miscellaneous_service_revenues",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed electric revenue components amount for year",
+          "unit": "USD million",
+          "value": "1.747454"
+        },
+        {
+          "metric": "rent_from_electric_property",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported Massachusetts DPU condensed electric revenue components amount for year",
+          "unit": "USD million",
+          "value": "6.50687"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP24",
+          "location": "Physical PDF p5, printed p3, Electric Operating Revenues, amount-for-year USD; three labelled other operating revenue rows"
+        }
+      ]
+    },
+    {
+      "id": "R119-NG-G-AFFILIATE-2024",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "associated_service_electric_operation_maintenance_charges",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported DPU outside-service schedule associated company National Grid USA Service Company charges, includes plant and other accounts, not cash payments",
+          "unit": "USD million",
+          "value": "58.443518"
+        },
+        {
+          "metric": "associated_service_other_account_charges",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported DPU outside-service schedule associated company National Grid USA Service Company charges, includes plant and other accounts, not cash payments",
+          "unit": "USD million",
+          "value": "96.616642"
+        },
+        {
+          "metric": "associated_service_total_charges",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported DPU outside-service schedule associated company National Grid USA Service Company charges, includes plant and other accounts, not cash payments",
+          "unit": "USD million",
+          "value": "155.06016"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP24",
+          "location": "Physical PDF p29, printed S18C, Total $ column, lines 144, 167, 169; subtotals plus grand total not additive"
+        }
+      ]
+    },
+    {
+      "id": "R119-NG-G-ASSESSMENT-MA-2024",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "revenue",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US) — precise assessment revenue partition: Massachusetts intrastate",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported signed Massachusetts annual assessment statement of operating revenues pursuant to G.L. c.25 section 18",
+          "unit": "USD million",
+          "value": "365.995354"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP24",
+          "location": "Physical PDF p2, signed Statement of Operating Revenues, year 2024, Massachusetts Operating Revenues (Intrastate) USD integer; not geographic GVA"
+        }
+      ]
+    },
+    {
+      "id": "R119-NG-G-ASSESSMENT-OTHER-2024",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "revenue",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US) — precise assessment revenue partition: outside Massachusetts",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "reported signed Massachusetts annual assessment statement of operating revenues pursuant to G.L. c.25 section 18",
+          "unit": "USD million",
+          "value": "203.153272"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP24",
+          "location": "Physical PDF p2, signed Statement of Operating Revenues, year 2024, Other Revenues (outside Massachusetts) USD integer; not geographic GVA"
+        }
+      ]
+    },
+    {
+      "id": "R119-NG-G-INCOME-2025",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "revenue",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory income statement current year",
+          "unit": "USD million",
+          "value": "684.664808"
+        },
+        {
+          "metric": "operation_expense",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory income statement current year",
+          "unit": "USD million",
+          "value": "95.272521"
+        },
+        {
+          "metric": "maintenance_expense",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory income statement current year",
+          "unit": "USD million",
+          "value": "30.506542"
+        },
+        {
+          "metric": "depreciation_expense",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory income statement current year",
+          "unit": "USD million",
+          "value": "158.722341"
+        },
+        {
+          "metric": "total_operating_expense",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory income statement current year",
+          "unit": "USD million",
+          "value": "430.297387"
+        },
+        {
+          "metric": "net_utility_operating_income",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory income statement current year",
+          "unit": "USD million",
+          "value": "254.367421"
+        },
+        {
+          "metric": "interest_charges",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory income statement current year",
+          "unit": "USD million",
+          "value": "55.900832"
+        },
+        {
+          "metric": "net_income",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory income statement current year",
+          "unit": "USD million",
+          "value": "203.384156"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP25",
+          "location": "Physical PDF p2, printed p1, Statement of Income, amount for year column (USD), eight labelled rows; signed integer selectors in detailed manifest"
+        }
+      ]
+    },
+    {
+      "id": "R119-NG-G-BALANCE-2025",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "total_assets",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory balance as at 31 December, current year",
+          "unit": "USD million",
+          "value": "5189.626337"
+        },
+        {
+          "metric": "proprietary_capital",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory balance as at 31 December, current year",
+          "unit": "USD million",
+          "value": "2494.354538"
+        },
+        {
+          "metric": "long_term_debt",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory balance as at 31 December, current year",
+          "unit": "USD million",
+          "value": "1447.756007"
+        },
+        {
+          "metric": "cash",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed regulatory balance as at 31 December, current year",
+          "unit": "USD million",
+          "value": "0.086357"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP25",
+          "location": "Physical PDF p3, printed p2, year-end Balance Sheet USD column; exact row selectors in detailed manifest"
+        }
+      ]
+    },
+    {
+      "id": "R119-NG-G-FUNCTIONS-2025",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "power_production_expenses",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed functional electric operation and maintenance expenses total column",
+          "unit": "USD million",
+          "value": "3.370755"
+        },
+        {
+          "metric": "transmission_expenses",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed functional electric operation and maintenance expenses total column",
+          "unit": "USD million",
+          "value": "78.886817"
+        },
+        {
+          "metric": "distribution_expenses",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed functional electric operation and maintenance expenses total column",
+          "unit": "USD million",
+          "value": "0.045217"
+        },
+        {
+          "metric": "customer_accounts_expenses",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed functional electric operation and maintenance expenses total column",
+          "unit": "USD million",
+          "value": "-0.456303"
+        },
+        {
+          "metric": "administrative_general_expenses",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed functional electric operation and maintenance expenses total column",
+          "unit": "USD million",
+          "value": "43.932577"
+        },
+        {
+          "metric": "total_electric_operation_maintenance_expenses",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed functional electric operation and maintenance expenses total column",
+          "unit": "USD million",
+          "value": "125.779063"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP25",
+          "location": "Physical PDF p4, printed p3, Summary of Electric Operation and Maintenance Expenses, Total USD column; signed credits preserved"
+        }
+      ]
+    },
+    {
+      "id": "R119-NG-G-REVENUE-MIX-2025",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "other_electric_revenues",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed electric revenue components amount for year",
+          "unit": "USD million",
+          "value": "677.318426"
+        },
+        {
+          "metric": "miscellaneous_service_revenues",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed electric revenue components amount for year",
+          "unit": "USD million",
+          "value": "0.362523"
+        },
+        {
+          "metric": "rent_from_electric_property",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported Massachusetts DPU condensed electric revenue components amount for year",
+          "unit": "USD million",
+          "value": "6.983859"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP25",
+          "location": "Physical PDF p4, printed p3, Electric Operating Revenues, amount-for-year USD; three labelled other operating revenue rows"
+        }
+      ]
+    },
+    {
+      "id": "R119-NG-G-AFFILIATE-2025",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "associated_service_electric_operation_maintenance_charges",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported DPU outside-service schedule associated company National Grid USA Service Company charges, includes plant and other accounts, not cash payments",
+          "unit": "USD million",
+          "value": "56.357315"
+        },
+        {
+          "metric": "associated_service_other_account_charges",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported DPU outside-service schedule associated company National Grid USA Service Company charges, includes plant and other accounts, not cash payments",
+          "unit": "USD million",
+          "value": "62.888707"
+        },
+        {
+          "metric": "associated_service_total_charges",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported DPU outside-service schedule associated company National Grid USA Service Company charges, includes plant and other accounts, not cash payments",
+          "unit": "USD million",
+          "value": "119.246022"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP25",
+          "location": "Physical PDF p28, printed S18C, Total $ column, lines 144, 167, 169; subtotals plus grand total not additive"
+        }
+      ]
+    },
+    {
+      "id": "R119-NG-G-ASSESSMENT-MA-2025",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "revenue",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US) — precise assessment revenue partition: Massachusetts intrastate",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported signed Massachusetts annual assessment statement of operating revenues pursuant to G.L. c.25 section 18",
+          "unit": "USD million",
+          "value": "449.627549"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP25",
+          "location": "Physical PDF p1, signed Statement of Operating Revenues, year 2025, Massachusetts Operating Revenues (Intrastate) USD integer; not geographic GVA"
+        }
+      ]
+    },
+    {
+      "id": "R119-NG-G-ASSESSMENT-OTHER-2025",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "revenue",
+          "scope": "New England Power Company legal regulated electricity transmission utility (US) — precise assessment revenue partition: outside Massachusetts",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "reported signed Massachusetts annual assessment statement of operating revenues pursuant to G.L. c.25 section 18",
+          "unit": "USD million",
+          "value": "235.037259"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-NG-S-NEP25",
+          "location": "Physical PDF p1, signed Statement of Operating Revenues, year 2025, Other Revenues (outside Massachusetts) USD integer; not geographic GVA"
+        }
+      ]
+    }
+  ]
+}

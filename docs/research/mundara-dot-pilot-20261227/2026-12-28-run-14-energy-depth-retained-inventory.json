@@ -1,0 +1,657 @@
+{
+  "date": "2026-12-28",
+  "run_index": 14,
+  "main": "00fc830375dddd464a96946c6c344573afe9323d",
+  "expected_parent": "95ee05c4a2cf359a16c8e31d082165c973726d65",
+  "retained_scope_reuse": {
+    "wave04_prior_observations": 66,
+    "wave04_prior_capture_rows": 73,
+    "wave04_prior_adapter_trace_rows": 22,
+    "p61_prior_exact_candidate_pairs": 9,
+    "trace_rows": 242,
+    "unique_exact_pairs": 124,
+    "current_exact_pairs": 32,
+    "superseded_exact_pairs": 0,
+    "noncurrent_or_unlisted_pairs": 92,
+    "claim_relationship_pointers": 200,
+    "all_bundled_lifecycle_rows_checked": 304,
+    "bundled_states": {
+      "current": 301,
+      "superseded": 3
+    },
+    "p70_total_reviewed": 346,
+    "p70_wave04_dispositions": 66,
+    "p70_cross_sector_relevant_dispositions": 19,
+    "p70_profile_rows_inspected": 110,
+    "p70_wave04_profile_rows": 21
+  },
+  "prior_inventory_reference": {
+    "file": "2026-12-28-run-12-energy-depth-retained-inventory.json",
+    "sha": "43573160b448c2c640573b325d98be7fc330ca32",
+    "ref": "95ee05c4a2cf359a16c8e31d082165c973726d65",
+    "unchanged_arrays_exact_equality": [
+      "source_trace_rows",
+      "unique_exact_pairs",
+      "claim_relationship_pointers",
+      "adapter_literal_inventory",
+      "p70_context_dispositions",
+      "wave4_profile_role_inventory",
+      "wave4_gap_records"
+    ],
+    "decision": "Recomputed complete material scope current immutable main, exact branch; seven arrays equal Run12, link rather than duplicate 411KB. No new custody or eligibility."
+  },
+  "target_prior_observation_groups": [
+    {
+      "id": "EN04-EDF01",
+      "source_id": "edf",
+      "entities": [
+        "EDF Energy"
+      ],
+      "period": "CY2025 UK business, plans 2026–28",
+      "locator": "UK results; nuclear production section",
+      "provenance_status": "candidate current response differs from retained revision; do not replace or reactivate",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-EDF02",
+      "source_id": "edf",
+      "entities": [
+        "EDF Energy"
+      ],
+      "period": "CY2025 UK business, plans 2026–28",
+      "locator": "Major projects / Hinkley Point C and Sizewell C sections",
+      "provenance_status": "candidate current response differs from retained revision; do not replace or reactivate",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-EDF03",
+      "source_id": "edf",
+      "entities": [
+        "EDF Energy"
+      ],
+      "period": "CY2025 UK business, plans 2026–28",
+      "locator": "Customers / Sunday Saver programme",
+      "provenance_status": "candidate current response differs from retained revision; do not replace or reactivate",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-EDF04",
+      "source_id": "edf",
+      "entities": [
+        "EDF Energy"
+      ],
+      "period": "CY2025 UK business, plans 2026–28",
+      "locator": "Existing nuclear fleet; lifetime section",
+      "provenance_status": "candidate current response differs from retained revision; do not replace or reactivate",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-EDF05",
+      "source_id": "edfnew",
+      "entities": [
+        "EDF Energy"
+      ],
+      "period": "2026 project progress",
+      "locator": "Page body, 8 Dec 2026",
+      "provenance_status": "new or revalidated primary candidate; not admitted",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-EDF06",
+      "source_id": "edfsup",
+      "entities": [
+        "EDF Energy"
+      ],
+      "period": "undated page as inspected; construction project, not annual results",
+      "locator": "Supplier/local business page, value and local spend paragraphs",
+      "provenance_status": "new or revalidated primary candidate; not admitted",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-UU01",
+      "source_id": "uu",
+      "entities": [
+        "United Utilities"
+      ],
+      "period": "6m to 30 Sep 2026, consolidated group/UU Water RCV explicitly separate",
+      "locator": "PDF p1 and p9 Financial Review",
+      "provenance_status": "new or revalidated primary candidate; not admitted",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-UU02",
+      "source_id": "uu",
+      "entities": [
+        "United Utilities"
+      ],
+      "period": "6m to 30 Sep 2026, consolidated group/UU Water RCV explicitly separate",
+      "locator": "PDF p1–3 highlights and footnote 4; p14 cash flows",
+      "provenance_status": "new or revalidated primary candidate; not admitted",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-UU03",
+      "source_id": "uu",
+      "entities": [
+        "United Utilities"
+      ],
+      "period": "6m to 30 Sep 2026, consolidated group/UU Water RCV explicitly separate",
+      "locator": "PDF p2, p4 operational review",
+      "provenance_status": "new or revalidated primary candidate; not admitted",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    },
+    {
+      "id": "EN04-UU04",
+      "source_id": "uuf",
+      "entities": [
+        "United Utilities"
+      ],
+      "period": "additional approved investment, not incurred spend",
+      "locator": "15 Dec 2026 announcement",
+      "provenance_status": "new or revalidated primary candidate; not admitted",
+      "claim_review": "not admitted; retained claim scope and candidate revision must be reviewed independently",
+      "disposition": "Prior baseline only; no second new group"
+    }
+  ],
+  "target_retained_adapter_claims": [
+    {
+      "id": "p59-edf-energy",
+      "publisher": "EDF",
+      "url": "https://www.edfenergy.com/media-centre/edf-backing-electric-britain-15bn-investment-planned-2026",
+      "title": "UK investment and performance update",
+      "document_date": "2026-02-20",
+      "reporting_period": "2025 results and 2026–28 plan",
+      "sha256": "30972a6c47e36ba4326ea7956790a5df1de357cde85b903861e8f5026e26e99a",
+      "retrieved_at": "2026-12-26T19:17:33.411036+00:00",
+      "source_status": "not in bundled register; conditional or context only",
+      "repo_path": "cios/applications/flora/mundara_p59_evidence.py",
+      "claim_records": [
+        {
+          "claim_id": "p59-edf-energy-investment",
+          "topic": "finance",
+          "title": "UK investment and a forward commitment",
+          "observation": "EDF reported over £5bn invested in Britain during 2025 and £1.9bn EBITDA. It plans a further £15bn across UK businesses during 2026–28; planned funds are not delivered investment or supplier spend.",
+          "scope": "EDF UK activities · issuer-reported amounts",
+          "locator": "Opening performance and investment section",
+          "metrics": []
+        },
+        {
+          "claim_id": "p59-edf-energy-generation",
+          "topic": "operations",
+          "title": "Generation and customer supply span different markets",
+          "observation": "EDF said its nuclear fleet supplied around 12% of UK total power demand in 2025 and that it served around five million residential accounts. A demand share and account count do not have a common denominator.",
+          "scope": "EDF UK activities · 2025 nuclear production and residential accounts",
+          "locator": "Performance overview",
+          "metrics": []
+        }
+      ],
+      "limitation": "Original public publisher bytes retrieved on 26 December 2026; isolated facts and original analytical paraphrases only. No canonical binding."
+    },
+    {
+      "id": "p510-united-utilities",
+      "publisher": "United Utilities",
+      "url": "https://www.unitedutilities.com/corporate/about-us/",
+      "title": "About us",
+      "document_date": null,
+      "reporting_period": "Public description inspected 2026-12-26",
+      "sha256": "2d104daf45ee366b5ffb2febb5e670d5405fc111f165653451dbe34dda97f6db",
+      "retrieved_at": "2026-12-26T20:18:48.132161+00:00",
+      "source_status": "not in bundled register; conditional or context only",
+      "repo_path": "cios/applications/flora/mundara_p510_evidence.py",
+      "claim_records": [
+        {
+          "claim_id": "p510-united-utilities-role",
+          "topic": "operations",
+          "title": "Water and wastewater (adjacent utility)",
+          "observation": "United Utilities describes responsibility for water and wastewater in north-west England. These utility operations are outside the Ofgem gas and electricity allowances displayed on the energy overview.",
+          "scope": "Water and wastewater services; North West England; outside RIIO-3 energy funding",
+          "locator": "About Us",
+          "metrics": []
+        }
+      ],
+      "limitation": "Public factual role description; Water and wastewater services; North West England; outside RIIO-3 energy funding. No reproduced expression, figures, canonical binding or inferred contracts."
+    }
+  ],
+  "P70_target_dispositions": [
+    {
+      "wave": 4,
+      "candidate_id": "EN04-EDF01",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "edf",
+      "locator": "UK results; nuclear production section",
+      "source_trace": {
+        "manifest_status": "candidate current response differs from retained revision; do not replace or reactivate",
+        "original_url": "https://www.edfenergy.com/media-centre/edf-backing-electric-britain-15bn-investment-planned-2026",
+        "original_sha256": "a1aa775f4cb3984f097b55e89fdc74ce96b2f17c17ac0eb90b818ce7d6eefe97",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": true,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new elements from previously retained source",
+      "author_source_disposition": "candidate current response differs from retained revision; do not replace or reactivate",
+      "mapped_route_references": [
+        "/mundara/uk/energy/edf-energy"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-EDF02",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "edf",
+      "locator": "Major projects / Hinkley Point C and Sizewell C sections",
+      "source_trace": {
+        "manifest_status": "candidate current response differs from retained revision; do not replace or reactivate",
+        "original_url": "https://www.edfenergy.com/media-centre/edf-backing-electric-britain-15bn-investment-planned-2026",
+        "original_sha256": "a1aa775f4cb3984f097b55e89fdc74ce96b2f17c17ac0eb90b818ce7d6eefe97",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": true,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new elements from previously retained source",
+      "author_source_disposition": "candidate current response differs from retained revision; do not replace or reactivate",
+      "mapped_route_references": [
+        "/mundara/uk/energy/edf-energy"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-EDF03",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "edf",
+      "locator": "Customers / Sunday Saver programme",
+      "source_trace": {
+        "manifest_status": "candidate current response differs from retained revision; do not replace or reactivate",
+        "original_url": "https://www.edfenergy.com/media-centre/edf-backing-electric-britain-15bn-investment-planned-2026",
+        "original_sha256": "a1aa775f4cb3984f097b55e89fdc74ce96b2f17c17ac0eb90b818ce7d6eefe97",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": true,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new elements from previously retained source",
+      "author_source_disposition": "candidate current response differs from retained revision; do not replace or reactivate",
+      "mapped_route_references": [
+        "/mundara/uk/energy/edf-energy"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-EDF04",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "edf",
+      "locator": "Existing nuclear fleet; lifetime section",
+      "source_trace": {
+        "manifest_status": "candidate current response differs from retained revision; do not replace or reactivate",
+        "original_url": "https://www.edfenergy.com/media-centre/edf-backing-electric-britain-15bn-investment-planned-2026",
+        "original_sha256": "a1aa775f4cb3984f097b55e89fdc74ce96b2f17c17ac0eb90b818ce7d6eefe97",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": true,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new elements from previously retained source",
+      "author_source_disposition": "candidate current response differs from retained revision; do not replace or reactivate",
+      "mapped_route_references": [
+        "/mundara/uk/energy/edf-energy"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-EDF05",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "edfnew",
+      "locator": "Page body, 8 Dec 2026",
+      "source_trace": {
+        "manifest_status": "new or revalidated primary candidate; not admitted",
+        "original_url": "https://www.edfenergy.com/energy/nuclear-new-build-projects/hinkley-point-c/news-views/new-video-hinkley-point-c-update",
+        "original_sha256": "260266daeabbc4130c29917a9ba07f46887db7dcde9ffff274d1f50b31a45e10",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new original factual observation",
+      "author_source_disposition": "new or revalidated primary candidate; not admitted",
+      "mapped_route_references": [
+        "/mundara/uk/energy/edf-energy"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-EDF06",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "edfsup",
+      "locator": "Supplier/local business page, value and local spend paragraphs",
+      "source_trace": {
+        "manifest_status": "new or revalidated primary candidate; not admitted",
+        "original_url": "https://www.edfenergy.com/energy/nuclear-new-build-projects/hinkley-point-c/for-suppliers-and-local-businesses",
+        "original_sha256": "be1f3df5f362868406f2c07027d8f398995014e929bd0f5ca5c326f70f05249b",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new original factual observation",
+      "author_source_disposition": "new or revalidated primary candidate; not admitted",
+      "mapped_route_references": [
+        "/mundara/uk/energy/edf-energy"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-UU01",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "uu",
+      "locator": "PDF p1 and p9 Financial Review",
+      "source_trace": {
+        "manifest_status": "new or revalidated primary candidate; not admitted",
+        "original_url": "https://www.unitedutilities.com/globalassets/documents/corporate-documents/1h27-rns-final-combined-website.pdf",
+        "original_sha256": "80b269a6672569b63bf6db2b4f77b7d6f9f13f9d92a0042665d5be03328a5f33",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new original factual observation",
+      "author_source_disposition": "new or revalidated primary candidate; not admitted",
+      "mapped_route_references": [
+        "/mundara/uk/energy/united-utilities"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-UU02",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "uu",
+      "locator": "PDF p1–3 highlights and footnote 4; p14 cash flows",
+      "source_trace": {
+        "manifest_status": "new or revalidated primary candidate; not admitted",
+        "original_url": "https://www.unitedutilities.com/globalassets/documents/corporate-documents/1h27-rns-final-combined-website.pdf",
+        "original_sha256": "80b269a6672569b63bf6db2b4f77b7d6f9f13f9d92a0042665d5be03328a5f33",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new original factual observation",
+      "author_source_disposition": "new or revalidated primary candidate; not admitted",
+      "mapped_route_references": [
+        "/mundara/uk/energy/united-utilities"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-UU03",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "uu",
+      "locator": "PDF p2, p4 operational review",
+      "source_trace": {
+        "manifest_status": "new or revalidated primary candidate; not admitted",
+        "original_url": "https://www.unitedutilities.com/globalassets/documents/corporate-documents/1h27-rns-final-combined-website.pdf",
+        "original_sha256": "80b269a6672569b63bf6db2b4f77b7d6f9f13f9d92a0042665d5be03328a5f33",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new original factual observation",
+      "author_source_disposition": "new or revalidated primary candidate; not admitted",
+      "mapped_route_references": [
+        "/mundara/uk/energy/united-utilities"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    },
+    {
+      "wave": 4,
+      "candidate_id": "EN04-UU04",
+      "candidate_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "source_file": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "source_id": "uuf",
+      "locator": "15 Dec 2026 announcement",
+      "source_trace": {
+        "manifest_status": "new or revalidated primary candidate; not admitted",
+        "original_url": "https://corporate.unitedutilities.com/corporate/newsroom/latest-news/united-utilities-to-invest-a-further-750-million-across-the-north-west/",
+        "original_sha256": "06034b9180b37a05c4070a229af7b78e8a0c19cd3705211b389d6d1108ff93e4",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "author_research_disposition": "new original factual observation",
+      "author_source_disposition": "new or revalidated primary candidate; not admitted",
+      "mapped_route_references": [
+        "/mundara/uk/energy/united-utilities"
+      ],
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "new_dot_connection": "not established",
+      "new_dot_publication": "not established"
+    }
+  ],
+  "baseline_public_audit_rows": [
+    {
+      "industry": "Banking",
+      "profile": "Lloyds Banking Group",
+      "route": "/mundara/uk/banking/lloyds",
+      "role": "Native reference/provider",
+      "live_depth": "Detailed",
+      "live_evidence_topics": "Economics · Suppliers and relationships · Strategy and forces · Market and customers",
+      "native_calibration": "True",
+      "dedicated_p54_art": "False",
+      "landscape_status": "200",
+      "landscape_images": "/mundara/art/bank-cutaway | /mundara/art/lloyds",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "1",
+      "landscape_text_words": "843",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "3",
+      "inside_status": "200",
+      "inside_images": "/mundara/art/bank-cutaway",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "2",
+      "inside_text_words": "283",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "10",
+      "forces_status": "200",
+      "forces_images": "/mundara/art/banking-topics | /mundara/art/lloyds",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "271",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "6"
+    },
+    {
+      "industry": "Energy & Utilities",
+      "profile": "EDF Energy (UK activities)",
+      "route": "/mundara/uk/energy/edf-energy",
+      "role": "Energy production and supply",
+      "live_depth": "Focused",
+      "live_evidence_topics": "Economics · Operations",
+      "native_calibration": "False",
+      "dedicated_p54_art": "False",
+      "landscape_status": "200",
+      "landscape_images": "",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "0",
+      "landscape_text_words": "92",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "0",
+      "inside_status": "200",
+      "inside_images": "",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "0",
+      "inside_text_words": "82",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "0",
+      "forces_status": "200",
+      "forces_images": "",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "84",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "0"
+    },
+    {
+      "industry": "Energy & Utilities",
+      "profile": "United Utilities",
+      "route": "/mundara/uk/energy/united-utilities",
+      "role": "Water and wastewater (adjacent utility)",
+      "live_depth": "Focused",
+      "live_evidence_topics": "Operations",
+      "native_calibration": "False",
+      "dedicated_p54_art": "False",
+      "landscape_status": "200",
+      "landscape_images": "",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "0",
+      "landscape_text_words": "89",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "0",
+      "inside_status": "200",
+      "inside_images": "",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "0",
+      "inside_text_words": "79",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "0",
+      "forces_status": "200",
+      "forces_images": "",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "81",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "0"
+    },
+    {
+      "industry": "Commercial Aviation",
+      "profile": "easyJet",
+      "route": "/mundara/uk/aviation/easyjet",
+      "role": "Native reference/provider",
+      "live_depth": "Detailed",
+      "live_evidence_topics": "Economics · Operations · Suppliers and relationships · Strategy and forces · Market and customers",
+      "native_calibration": "True",
+      "dedicated_p54_art": "False",
+      "landscape_status": "200",
+      "landscape_images": "/mundara/art/airport-cutaway | /mundara/art/easyjet",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "1",
+      "landscape_text_words": "1081",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "1",
+      "inside_status": "200",
+      "inside_images": "/mundara/art/airport-cutaway",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "2",
+      "inside_text_words": "271",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "8",
+      "forces_status": "200",
+      "forces_images": "/mundara/art/aviation-topics | /mundara/art/easyjet",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "262",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "6"
+    }
+  ],
+  "current_authority": {
+    "pr808": "merged; main authoritative",
+    "pr816": "merged audit and gap-planning context; #816 now merged into main; audit only, EDF Focused Economics and Operations, UU Focused Operations",
+    "pr817": "PR remains draft; separately main P7.3 documentation and role projections now present, exact main read; no new Source approval or proof of rendering",
+    "authoritative_standard": "v1.0 Production Contract accepted #713; v2 proposed explicitly not authority, 31 families, 20 models, schedules, authority / source gates, benchmark reference journeys, doctrine all read at verified main",
+    "P70": "66 Wave04 adjudications within 346; document identity never claim equivalence, no live admission",
+    "P71": "8 actual reference journeys checked from current trace; not evidence for Energy rendering"
+  },
+  "source_boundary": "No live Source status or permission; all 304 lifecycle records checked; 32 bundled current exact pairs not evidence of new eligibility. Existing ONS nine pairs prior reference, no query workbook access. Retained entity routes not added. PR #817 draft no authority."
+}

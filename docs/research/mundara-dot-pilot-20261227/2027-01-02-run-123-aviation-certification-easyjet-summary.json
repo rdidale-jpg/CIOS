@@ -1,0 +1,69 @@
+{
+  "mission_id": "R123-EZY",
+  "counts": {
+    "groups": 4,
+    "measure_positions": 4,
+    "new_candidate_groups": 4,
+    "revalidation_candidate_groups": 0,
+    "context_items": 14,
+    "fact_context": 8,
+    "held_exceptions": 2,
+    "source_pairs": 9,
+    "requirement_rows": 58,
+    "field_rows": 7,
+    "eligible_reuse": 0,
+    "new_profiles": 0,
+    "partial_profile_deepened": 1
+  },
+  "reported_fact_scope": "Four direct official DGAC reported market-share groups: French metropolitan domestic direct grouped three-operator economic carrier CY2022 24.4%, CY2023 23.7%, CY2024 22%; separate CY2024 low-cost market touching metropolitan France 32.1%. Context-only passenger counts for CY2023–25 and Italy legal remedy approval and agreement state. Exact binding, novelty and Source admission remain open.",
+  "exact_sources": [
+    {
+      "source_id": "R123-EZY-S-COMP22B",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2022_V-11-25.pdf",
+      "sha256": "23191f56c7d9186dd33039669aa56c2919dc465f6279668fdca900c4033d3bbc"
+    },
+    {
+      "source_id": "R123-EZY-S-COMP23B",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2023_V-11-25.pdf",
+      "sha256": "ac6873cddba02633a7aa1170f57403741cc4e739f905d7df875942cb429f9dc8"
+    },
+    {
+      "source_id": "R123-EZY-S-COMP24",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2024_0.pdf",
+      "sha256": "4ef1b480b3aa4c0e1e98d6d511828b434dae3bae292cf9cb18c563a27a881258"
+    },
+    {
+      "source_id": "R123-EZY-S-LOW24",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/eclairages_27_juillet_2025.pdf",
+      "sha256": "bda5e8b5f44ec596c879b3c197de7bfe375efb04f633a2426cc190112a9eae94"
+    },
+    {
+      "source_id": "R123-EZY-S-FR23",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/publications/Bulletin_Statistiques_trafic_aerien_2023.pdf",
+      "sha256": "6954b5d29a8fdbd1fc1f61d824b6c53fa85de990e510dc7102c587e853566a10"
+    },
+    {
+      "source_id": "R123-EZY-S-FR24",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/bulletin_statistiques_2024_vweb.pdf",
+      "sha256": "508b32e02160b2d31e26b2e2a7180258ad24ca571a43dc28bac080bd208a0382"
+    },
+    {
+      "source_id": "R123-EZY-S-FR25",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf",
+      "sha256": "0378d3d3d8cb14e245daef185f716cb07dbed617df092cfe48edda8125c20837"
+    },
+    {
+      "source_id": "R123-EZY-S-ECDEC",
+      "url": "https://ec.europa.eu/competition/mergers/cases1/202521/M_11071_10629026_20256_3.pdf",
+      "sha256": "8f26d2f1f3042531e172382cd9bf26ed4385388d0a824edc584a148a82c8f891"
+    },
+    {
+      "source_id": "R123-EZY-S-ECPR",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_24_6123/IP_24_6123_EN.pdf",
+      "sha256": "a031c66f3c70f20d5a57110182789d1334a7c04bb93daeb61f016d762da008c6"
+    }
+  ],
+  "current_certification_readback": "Unavailable; no trusted accepted current assessment",
+  "accepted_gap_closure": "Not independently assessed; no accepted closure claimed",
+  "held_source_attempts": 8
+}

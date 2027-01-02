@@ -1,0 +1,3143 @@
+{
+  "run_index": 16,
+  "date": "2026-12-28",
+  "strand": "Department for Work and Pensions",
+  "disposition": "research-only, no eligible or rendered claim",
+  "observations": [
+    {
+      "id": "D16-DWP-01",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "identity/legal perimeter",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed pp183–184 / PDF pp177–178, The departmental group and table; Note 1.4 printed p348 / PDF p342"
+        }
+      ],
+      "observation": "DWP’s Accounting Officer at 31 March 2026 held financial responsibility for the core department and ten public bodies. Of these the public-corporation class (Pension Protection Fund, NEST Corporation, Office for Nuclear Regulation) sits outside the financial reporting boundary; seven other bodies are The Pensions Regulator, HSE, Money and Pensions Service, Pensions Ombudsman, Industrial Injuries Advisory Council, Social Security Advisory Committee and Remploy Pension Scheme Trustees Ltd. Consolidated statements include only in-boundary ALBs, excluding material intra-group transactions. Net public-body expenditure excluding public corporations was about £478m.",
+      "reporting_period": "2026-03-31",
+      "scope": "Financial responsibility vs stewardship / consolidation",
+      "metrics": [
+        {
+          "name": "Financial responsibility public bodies",
+          "value": 10,
+          "unit": "bodies",
+          "basis": "as reported"
+        },
+        {
+          "name": "Net public-body expenditure excluding public corporations",
+          "value": 478,
+          "unit": "GBP million",
+          "basis": "rounded"
+        }
+      ],
+      "limitations": "Ten sponsored bodies are not ten consolidated companies. Validate whether individual advisory bodies form standalone accounting units before entity record; £478m is not extra to group total.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Boundary tree with sponsored-but-outside branch and distinction to core; no artificial subgroup revenue",
+        "explanatory_wording": "DWP’s Accounting Officer at 31 March 2026 held financial responsibility for the core department and ten public bodies. Of these the public-corporation class (Pension Protection Fund, NEST Corporation, Office for Nuclear Regulation) sits outside the financial reporting boundary; seven other bodies are The Pensions Regulator, HSE, Money and Pensions Service, Pensions Ombudsman, Industrial Injuries Advisory Council, Social Security Advisory Committee and Remploy Pension Scheme Trustees Ltd. Consolidated statements include only in-boundary ALBs, excluding material intra-group transactions. Net public-body expenditure excluding public corporations was about £478m.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [
+        "r4-priority-02",
+        "CG03-S02"
+      ],
+      "canonical_measure_key": "D16-DWP-01",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed pp183–184 / PDF pp177–178, The departmental group and table; Note 1.4 printed p348 / PDF p342",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Ten sponsored bodies are not ten consolidated companies. Validate whether individual advisory bodies form standalone accounting units before entity record; £478m is not extra to group total.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Boundary tree with sponsored-but-outside branch and distinction to core; no artificial subgroup revenue",
+        "explanatory_wording": "DWP’s Accounting Officer at 31 March 2026 held financial responsibility for the core department and ten public bodies. Of these the public-corporation class (Pension Protection Fund, NEST Corporation, Office for Nuclear Regulation) sits outside the financial reporting boundary; seven other bodies are The Pensions Regulator, HSE, Money and Pensions Service, Pensions Ombudsman, Industrial Injuries Advisory Council, Social Security Advisory Committee and Remploy Pension Scheme Trustees Ltd. Consolidated statements include only in-boundary ALBs, excluding material intra-group transactions. Net public-body expenditure excluding public corporations was about £478m.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-02",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "identity/legal perimeter",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed pp183,199–200 / PDF pp177,193–194; Machinery of Government change governance"
+        }
+      ],
+      "observation": "Policy responsibility for adult apprenticeships, further education, skills training and careers transferred from DfE to DWP in September 2025 (policy responsibility explicitly from 16 September); financial responsibility, budgets, staff and resources transferred on 1 April 2026. Skills England, CITB and ECITB join the oversight perimeter. The joint transition forums closed in May 2026.",
+      "reporting_period": "Sep 2025–May 2026",
+      "scope": "DWP and DfE machinery-of-government transfer",
+      "metrics": [
+        {
+          "name": "Current oversight bodies after policy transfer",
+          "value": 13,
+          "unit": "bodies",
+          "basis": "as reported"
+        }
+      ],
+      "limitations": "Do not add their FY26 budgets to DWP or compare FY27 without a bridge. Current oversight 13 public bodies vs ten financial responsibility at FY26 year-end.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Two-date perimeter timeline",
+        "explanatory_wording": "Policy responsibility for adult apprenticeships, further education, skills training and careers transferred from DfE to DWP in September 2025 (policy responsibility explicitly from 16 September); financial responsibility, budgets, staff and resources transferred on 1 April 2026. Skills England, CITB and ECITB join the oversight perimeter. The joint transition forums closed in May 2026.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [
+        "CG03-S02"
+      ],
+      "canonical_measure_key": "D16-DWP-02",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed pp183,199–200 / PDF pp177,193–194; Machinery of Government change governance",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not add their FY26 budgets to DWP or compare FY27 without a bridge. Current oversight 13 public bodies vs ten financial responsibility at FY26 year-end.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Two-date perimeter timeline",
+        "explanatory_wording": "Policy responsibility for adult apprenticeships, further education, skills training and careers transferred from DfE to DWP in September 2025 (policy responsibility explicitly from 16 September); financial responsibility, budgets, staff and resources transferred on 1 April 2026. Skills England, CITB and ECITB join the oversight perimeter. The joint transition forums closed in May 2026.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-03",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "leadership/accountability",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-govgov",
+          "location": "Departmental Board, Executive Team, governance opening paragraphs"
+        },
+        {
+          "source_id": "D16-DWP-S-healey",
+          "location": "Appointment and anticipated start"
+        },
+        {
+          "source_id": "D16-DWP-S-healeyprofile",
+          "location": "Biography / appointment"
+        },
+        {
+          "source_id": "D16-DWP-S-minister",
+          "location": "Responsibilities and current holder"
+        }
+      ],
+      "observation": "Current governance lists Pat McFadden as Secretary of State and Dame Sarah Healey as Permanent Secretary. Appointment announcement dated 11 June envisaged start on 1 August 2026; official personal profile says appointed in July 2026. Keep precise commencement date held pending authoritative reconciliation, but incumbent role is clear at capture. Secretary of State is accountable for the policy portfolio; Permanent Secretary is the Accounting Officer accountable directly to Parliament for expenditure and management.",
+      "reporting_period": "2026-06-11 to 2026-12-28",
+      "scope": "Current political and administrative accountability",
+      "metrics": [],
+      "limitations": "Distinguish current incumbents from historical FY26 signatories; no guessing start.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Accountability tree with dated role and commencement hold",
+        "explanatory_wording": "Current governance lists Pat McFadden as Secretary of State and Dame Sarah Healey as Permanent Secretary. Appointment announcement dated 11 June envisaged start on 1 August 2026; official personal profile says appointed in July 2026. Keep precise commencement date held pending authoritative reconciliation, but incumbent role is clear at capture. Secretary of State is accountable for the policy portfolio; Permanent Secretary is the Accounting Officer accountable directly to Parliament for expenditure and management.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-03",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-govgov",
+          "identity": "DOT16-S-761d3426ed7bc9cc0146",
+          "exact_locator": "Departmental Board, Executive Team, governance opening paragraphs",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-DWP-S-healey",
+          "identity": "DOT16-S-95f74f46ae2d970b4ebe",
+          "exact_locator": "Appointment and anticipated start",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-DWP-S-healeyprofile",
+          "identity": "DOT16-S-5d75bc184bcb1aeeea9b",
+          "exact_locator": "Biography / appointment",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-DWP-S-minister",
+          "identity": "DOT16-S-d742e3832d00a44ba339",
+          "exact_locator": "Responsibilities and current holder",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Distinguish current incumbents from historical FY26 signatories; no guessing start.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Accountability tree with dated role and commencement hold",
+        "explanatory_wording": "Current governance lists Pat McFadden as Secretary of State and Dame Sarah Healey as Permanent Secretary. Appointment announcement dated 11 June envisaged start on 1 August 2026; official personal profile says appointed in July 2026. Keep precise commencement date held pending authoritative reconciliation, but incumbent role is clear at capture. Secretary of State is accountable for the policy portfolio; Permanent Secretary is the Accounting Officer accountable directly to Parliament for expenditure and management.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D16-DWP-04",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "leadership/accountability",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-govgov",
+          "location": "Executive Team members and Investment Committee, Outcomes Board, Strategic Transformation Board; Departmental Board"
+        }
+      ],
+      "observation": "Executive Team identifies Catherine Vaughan (Finance), Neil Couling (Services and Fraud), Sophie Dean (Welfare and Pensions Policy), Katherine Green (Labour Market and Skills Policy), Helen Wylie (Digital and Transformation), Sarah Homer (People and Place) and Martin Brown (interim Jobs and Careers Service Operations). Investment Committee is Finance-led; Outcomes Board policy-led; Strategic Transformation Board Digital and Transformation-led for Strategy 2030 oversight. Departmental Board chaired by Secretary of State oversees direction and risk.",
+      "reporting_period": "Current as at retrieval",
+      "scope": "Department-level role, not budget or delegated contract authority",
+      "metrics": [],
+      "limitations": "Role-based accountability; no inferred individual approval of any given procurement.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Function/accountability map with interim label",
+        "explanatory_wording": "Executive Team identifies Catherine Vaughan (Finance), Neil Couling (Services and Fraud), Sophie Dean (Welfare and Pensions Policy), Katherine Green (Labour Market and Skills Policy), Helen Wylie (Digital and Transformation), Sarah Homer (People and Place) and Martin Brown (interim Jobs and Careers Service Operations). Investment Committee is Finance-led; Outcomes Board policy-led; Strategic Transformation Board Digital and Transformation-led for Strategy 2030 oversight. Departmental Board chaired by Secretary of State oversees direction and risk.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-04",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-govgov",
+          "identity": "DOT16-S-761d3426ed7bc9cc0146",
+          "exact_locator": "Executive Team members and Investment Committee, Outcomes Board, Strategic Transformation Board; Departmental Board",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Role-based accountability; no inferred individual approval of any given procurement.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Function/accountability map with interim label",
+        "explanatory_wording": "Executive Team identifies Catherine Vaughan (Finance), Neil Couling (Services and Fraud), Sophie Dean (Welfare and Pensions Policy), Katherine Green (Labour Market and Skills Policy), Helen Wylie (Digital and Transformation), Sarah Homer (People and Place) and Martin Brown (interim Jobs and Careers Service Operations). Investment Committee is Finance-led; Outcomes Board policy-led; Strategic Transformation Board Digital and Transformation-led for Strategy 2030 oversight. Departmental Board chaired by Secretary of State oversees direction and risk.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-05",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "multi-period economics/reconciliation",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed p336 / PDF p330, Statement of Comprehensive Net Expenditure"
+        }
+      ],
+      "observation": "FY26 group gross operating expenditure was £319,897.311m, FY25 restated £298,010.468m; net operating costs £319,270.297m vs £296,715.730m. Core gross operating expenditure £319,813.061m vs £297,944.190m. Group benefits and social fund £311,169.446m vs £290,681.189m; staff £4,906.656m vs £4,466.666m; purchase of goods/services £2,777.068m vs £3,159.330m. Group operating income £534.503m vs £998.509m.",
+      "reporting_period": "FY ended 31 March 2026 and restated 2025",
+      "scope": "DWP departmental group, supply-financed accounting boundary; GBP accrual",
+      "metrics": [
+        {
+          "name": "gross op expenditure FY26",
+          "value": 319897.311,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "gross op expenditure FY25",
+          "value": 298010.468,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "net op cost FY26",
+          "value": 319270.297,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "net op cost FY25",
+          "value": 296715.73,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "core gross op expenditure FY26",
+          "value": 319813.061,
+          "unit": "GBP million",
+          "basis": "core accrual"
+        },
+        {
+          "name": "core gross op expenditure FY25",
+          "value": 297944.19,
+          "unit": "GBP million",
+          "basis": "core accrual"
+        },
+        {
+          "name": "benefit and social fund FY26",
+          "value": 311169.446,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "benefit and social fund FY25",
+          "value": 290681.189,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "staff FY26",
+          "value": 4906.656,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "staff FY25",
+          "value": 4466.666,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "purchase of goods/services FY26",
+          "value": 2777.068,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "purchase of goods/services FY25",
+          "value": 3159.33,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "operating income FY26",
+          "value": 534.503,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "operating income FY25",
+          "value": 998.509,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        }
+      ],
+      "limitations": "Benefits transfers dominate but are not turnover or GVA. Purchases not entire technology or supplier spend. Income and finance lines distinguish net from gross. Core and group overlap.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Gross benefit / staff / purchase / residual-cost stacked bars with net costs separate",
+        "explanatory_wording": "FY26 group gross operating expenditure was £319,897.311m, FY25 restated £298,010.468m; net operating costs £319,270.297m vs £296,715.730m. Core gross operating expenditure £319,813.061m vs £297,944.190m. Group benefits and social fund £311,169.446m vs £290,681.189m; staff £4,906.656m vs £4,466.666m; purchase of goods/services £2,777.068m vs £3,159.330m. Group operating income £534.503m vs £998.509m.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [
+        "CG03-S02",
+        "r4-priority-02"
+      ],
+      "canonical_measure_key": "D16-DWP-05",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed p336 / PDF p330, Statement of Comprehensive Net Expenditure",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Benefits transfers dominate but are not turnover or GVA. Purchases not entire technology or supplier spend. Income and finance lines distinguish net from gross. Core and group overlap.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Gross benefit / staff / purchase / residual-cost stacked bars with net costs separate",
+        "explanatory_wording": "FY26 group gross operating expenditure was £319,897.311m, FY25 restated £298,010.468m; net operating costs £319,270.297m vs £296,715.730m. Core gross operating expenditure £319,813.061m vs £297,944.190m. Group benefits and social fund £311,169.446m vs £290,681.189m; staff £4,906.656m vs £4,466.666m; purchase of goods/services £2,777.068m vs £3,159.330m. Group operating income £534.503m vs £998.509m.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-06",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "multi-period economics/reconciliation",
+      "classification": "reported facts and arithmetic reconciliation",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-ar25",
+          "location": "Statement of Comprehensive Net Expenditure, benefits and social fund / total operating expenditure"
+        },
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed pp347–348 / PDF pp341–342, Note 1.2; p336 / PDF p330 SoCNE; printed p338 / PDF p332 balance-sheet adjustment"
+        }
+      ],
+      "observation": "Original FY25 group benefits and social fund £290,769.165m became £290,681.189m in FY26 restated comparator, decrease £87.976m (rounded £88m). Original FY25 gross operating expenditure £298,098.444m became £298,010.468m. Note 1.2 also records a £1,699m prior equity/payable effect. Timing of accrual recognition changed, not underlying obligations.",
+      "reporting_period": "FY25 original to FY26-restated FY25",
+      "scope": "DWP departmental group, supply-financed accounting boundary; GBP accrual",
+      "metrics": [
+        {
+          "name": "FY25 original benefits",
+          "value": 290769.165,
+          "unit": "GBP million",
+          "basis": "as reported"
+        },
+        {
+          "name": "restated benefits",
+          "value": 290681.189,
+          "unit": "GBP million",
+          "basis": "as reported"
+        },
+        {
+          "name": "derived difference",
+          "value": -87.976,
+          "unit": "GBP million",
+          "basis": "restated minus original"
+        },
+        {
+          "name": "original gross expense",
+          "value": 298098.444,
+          "unit": "GBP million",
+          "basis": "as reported"
+        },
+        {
+          "name": "restated gross expense",
+          "value": 298010.468,
+          "unit": "GBP million",
+          "basis": "as reported"
+        }
+      ],
+      "limitations": "Use latest restated comparative for charts, not original alongside as if new year. £1,699m balance-sheet timing adjustment is not £88m expenditure movement.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Restatement bridge only",
+        "explanatory_wording": "Original FY25 group benefits and social fund £290,769.165m became £290,681.189m in FY26 restated comparator, decrease £87.976m (rounded £88m). Original FY25 gross operating expenditure £298,098.444m became £298,010.468m. Note 1.2 also records a £1,699m prior equity/payable effect. Timing of accrual recognition changed, not underlying obligations.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-06",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-ar25",
+          "identity": "DOT16-S-66fae83b06584987ab80",
+          "exact_locator": "Statement of Comprehensive Net Expenditure, benefits and social fund / total operating expenditure",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed pp347–348 / PDF pp341–342, Note 1.2; p336 / PDF p330 SoCNE; printed p338 / PDF p332 balance-sheet adjustment",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Use latest restated comparative for charts, not original alongside as if new year. £1,699m balance-sheet timing adjustment is not £88m expenditure movement.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Restatement bridge only",
+        "explanatory_wording": "Original FY25 group benefits and social fund £290,769.165m became £290,681.189m in FY26 restated comparator, decrease £87.976m (rounded £88m). Original FY25 gross operating expenditure £298,098.444m became £298,010.468m. Note 1.2 also records a £1,699m prior equity/payable effect. Timing of accrual recognition changed, not underlying obligations.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-07",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "multi-period economics/reconciliation",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed pp337–338 / PDF pp331–332, Statement of Financial Position"
+        }
+      ],
+      "observation": "Group total assets £15,961.328m vs £13,859.096m; current liabilities £17,556.546m vs £16,442.790m; non-current liabilities £4,411.524m vs £4,531.467m; taxpayers’ equity negative £6,006.742m vs negative £7,115.161m. Net costs are funded through parliamentary supply, not a commercial operating-margin metric.",
+      "reporting_period": "FY25–26 vs FY24–25",
+      "scope": "DWP departmental group, supply-financed accounting boundary; GBP accrual",
+      "metrics": [
+        {
+          "name": "assets FY26",
+          "value": 15961.328,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "assets FY25",
+          "value": 13859.096,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "current liabilities FY26",
+          "value": 17556.546,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "current liabilities FY25",
+          "value": 16442.79,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "noncurrent liabilities FY26",
+          "value": 4411.524,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "noncurrent liabilities FY25",
+          "value": 4531.467,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "taxpayer equity FY26",
+          "value": -6006.742,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "taxpayer equity FY25",
+          "value": -7115.161,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        }
+      ],
+      "limitations": "Balance at dates, not annual expenditure. Negative taxpayer equity is not evidence of private-sector insolvency.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Assets and liabilities balance sheet with equity bridge, no margin",
+        "explanatory_wording": "Group total assets £15,961.328m vs £13,859.096m; current liabilities £17,556.546m vs £16,442.790m; non-current liabilities £4,411.524m vs £4,531.467m; taxpayers’ equity negative £6,006.742m vs negative £7,115.161m. Net costs are funded through parliamentary supply, not a commercial operating-margin metric.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-07",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed pp337–338 / PDF pp331–332, Statement of Financial Position",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Balance at dates, not annual expenditure. Negative taxpayer equity is not evidence of private-sector insolvency.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Assets and liabilities balance sheet with equity bridge, no margin",
+        "explanatory_wording": "Group total assets £15,961.328m vs £13,859.096m; current liabilities £17,556.546m vs £16,442.790m; non-current liabilities £4,411.524m vs £4,531.467m; taxpayers’ equity negative £6,006.742m vs negative £7,115.161m. Net costs are funded through parliamentary supply, not a commercial operating-margin metric.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-08",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "multi-period economics/reconciliation",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed pp339–340 / PDF pp333–334, Statement of Cash Flows"
+        }
+      ],
+      "observation": "Group net operating cash outflow was £321,680.229m vs £296,073.139m. Property, plant and equipment cash acquisitions £170.982m vs £194.185m; intangible assets £118.237m vs £115.986m.",
+      "reporting_period": "FY25–26 vs FY24–25",
+      "scope": "DWP departmental group, supply-financed accounting boundary; GBP accrual",
+      "metrics": [
+        {
+          "name": "net operating outflow FY26",
+          "value": 321680.229,
+          "unit": "GBP million",
+          "basis": "reported cash magnitudes"
+        },
+        {
+          "name": "net operating outflow FY25",
+          "value": 296073.139,
+          "unit": "GBP million",
+          "basis": "reported cash magnitudes"
+        },
+        {
+          "name": "PPE acquisition FY26",
+          "value": 170.982,
+          "unit": "GBP million",
+          "basis": "cash movements"
+        },
+        {
+          "name": "PPE acquisition FY25",
+          "value": 194.185,
+          "unit": "GBP million",
+          "basis": "cash movements"
+        },
+        {
+          "name": "intangible acquisition FY26",
+          "value": 118.237,
+          "unit": "GBP million",
+          "basis": "cash movements"
+        },
+        {
+          "name": "intangible acquisition FY25",
+          "value": 115.986,
+          "unit": "GBP million",
+          "basis": "cash movements"
+        }
+      ],
+      "limitations": "Cash activity differs from accrual costs, budgets and capital-delivery outcomes. No free cash flow comparison to a commercial business.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Operating cash and capital acquisition panels, not additive to accrual exp.",
+        "explanatory_wording": "Group net operating cash outflow was £321,680.229m vs £296,073.139m. Property, plant and equipment cash acquisitions £170.982m vs £194.185m; intangible assets £118.237m vs £115.986m.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-08",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed pp339–340 / PDF pp333–334, Statement of Cash Flows",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Cash activity differs from accrual costs, budgets and capital-delivery outcomes. No free cash flow comparison to a commercial business.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Operating cash and capital acquisition panels, not additive to accrual exp.",
+        "explanatory_wording": "Group net operating cash outflow was £321,680.229m vs £296,073.139m. Property, plant and equipment cash acquisitions £170.982m vs £194.185m; intangible assets £118.237m vs £115.986m.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-09",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "multi-period economics/reconciliation",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed pp363–365 / PDF pp357–359, Note 2; printed p31 / PDF p25, departmental budgets"
+        }
+      ],
+      "observation": "Departmental expenditure limits (DEL) £10,622.899m vs £9,941.951m; annually managed expenditure (AME) £309,547.244m vs £287,853.659m; budget total £320,170.142m vs £297,795.610m. Note 2 reconciles budget to SoCNE using capital and other adjustments; approximately £0.8bn capital excluded. Annual Main Estimates RDEL including depreciation was £10.7bn, reduced at supplementary to £10.3bn; £63m transferred to DfE for skills bootcamps, £370m future budget transfer. Capital budget £756m included provision for £15m budget exchange.",
+      "reporting_period": "FY25–26 vs FY24–25",
+      "scope": "Departmental group budgets; Main/Supplementary Estimates separate from outturn",
+      "metrics": [
+        {
+          "name": "DEL FY26",
+          "value": 10622.899,
+          "unit": "GBP million",
+          "basis": "budget outturn"
+        },
+        {
+          "name": "DEL FY25",
+          "value": 9941.951,
+          "unit": "GBP million",
+          "basis": "budget outturn"
+        },
+        {
+          "name": "AME FY26",
+          "value": 309547.244,
+          "unit": "GBP million",
+          "basis": "budget outturn"
+        },
+        {
+          "name": "AME FY25",
+          "value": 287853.659,
+          "unit": "GBP million",
+          "basis": "budget outturn"
+        },
+        {
+          "name": "budget total FY26",
+          "value": 320170.142,
+          "unit": "GBP million",
+          "basis": "published total"
+        },
+        {
+          "name": "budget total FY25",
+          "value": 297795.61,
+          "unit": "GBP million",
+          "basis": "published total"
+        },
+        {
+          "name": "main RDEL",
+          "value": 10.7,
+          "unit": "GBP billion",
+          "basis": "incl depreciation"
+        },
+        {
+          "name": "supplementary RDEL",
+          "value": 10.3,
+          "unit": "GBP billion",
+          "basis": "incl depreciation"
+        }
+      ],
+      "limitations": "DEL and AME FY26 components differ from published total by £0.001m; leave reporting discrepancy, do not force total. Budget outturn is not sales or sector GVA; main estimate not outturn.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Budget outturn DEL/AME panel with separate main/supplementary budget annotation",
+        "explanatory_wording": "Departmental expenditure limits (DEL) £10,622.899m vs £9,941.951m; annually managed expenditure (AME) £309,547.244m vs £287,853.659m; budget total £320,170.142m vs £297,795.610m. Note 2 reconciles budget to SoCNE using capital and other adjustments; approximately £0.8bn capital excluded. Annual Main Estimates RDEL including depreciation was £10.7bn, reduced at supplementary to £10.3bn; £63m transferred to DfE for skills bootcamps, £370m future budget transfer. Capital budget £756m included provision for £15m budget exchange.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-09",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed pp363–365 / PDF pp357–359, Note 2; printed p31 / PDF p25, departmental budgets",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "DEL and AME FY26 components differ from published total by £0.001m; leave reporting discrepancy, do not force total. Budget outturn is not sales or sector GVA; main estimate not outturn.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Budget outturn DEL/AME panel with separate main/supplementary budget annotation",
+        "explanatory_wording": "Departmental expenditure limits (DEL) £10,622.899m vs £9,941.951m; annually managed expenditure (AME) £309,547.244m vs £287,853.659m; budget total £320,170.142m vs £297,795.610m. Note 2 reconciles budget to SoCNE using capital and other adjustments; approximately £0.8bn capital excluded. Annual Main Estimates RDEL including depreciation was £10.7bn, reduced at supplementary to £10.3bn; £63m transferred to DfE for skills bootcamps, £370m future budget transfer. Capital budget £756m included provision for £15m budget exchange.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D16-DWP-10",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "functions/customer/service flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed pp363–365 / PDF pp357–359, Note 2 Statement of Operating Costs by Operating Segment and explanatory notes"
+        }
+      ],
+      "observation": "Organisational budget note allocates FY26 Services and Fraud £1,637.463m versus FY25 £1,223.312m; Jobs and Careers £2,276.990m vs £2,418.990m; Finance £2,335.955m vs £2,436.409m. Child Maintenance and retirement functions moved from former Jobs and Careers to Services and Fraud during FY26. Digital and Transformation £1,910.844m compared with prior Digital £955.171m plus Strategy and Transformation £797.019m. Separate Corporate Transformation expenditure £1,408.997m vs £1,222.199m.",
+      "reporting_period": "FY25–26 vs FY24–25",
+      "scope": "Note 2 administrative allocation; not commercial segments",
+      "metrics": [
+        {
+          "name": "Services/Fraud FY26",
+          "value": 1637.463,
+          "unit": "GBP million",
+          "basis": "reported segment budget; restructure"
+        },
+        {
+          "name": "Services/Fraud FY25",
+          "value": 1223.312,
+          "unit": "GBP million",
+          "basis": "reported segment budget; restructure"
+        },
+        {
+          "name": "Jobs/Careers FY26",
+          "value": 2276.99,
+          "unit": "GBP million",
+          "basis": "reported segment budget; restructure"
+        },
+        {
+          "name": "Jobs/Careers FY25",
+          "value": 2418.99,
+          "unit": "GBP million",
+          "basis": "reported segment budget; restructure"
+        },
+        {
+          "name": "Finance FY26",
+          "value": 2335.955,
+          "unit": "GBP million",
+          "basis": "reported segment budget"
+        },
+        {
+          "name": "Finance FY25",
+          "value": 2436.409,
+          "unit": "GBP million",
+          "basis": "reported segment budget"
+        },
+        {
+          "name": "Digital and Transformation vs combined prior Digital and Strategy/Transformation FY26",
+          "value": 1910.844,
+          "unit": "GBP million",
+          "basis": "derived previous combination, not validated like-for-like"
+        },
+        {
+          "name": "Digital and Transformation vs combined prior Digital and Strategy/Transformation FY25",
+          "value": 1752.19,
+          "unit": "GBP million",
+          "basis": "derived previous combination, not validated like-for-like"
+        },
+        {
+          "name": "Corporate Transformation FY26",
+          "value": 1408.997,
+          "unit": "GBP million",
+          "basis": "reported segment budget"
+        },
+        {
+          "name": "Corporate Transformation FY25",
+          "value": 1222.199,
+          "unit": "GBP million",
+          "basis": "reported segment budget"
+        }
+      ],
+      "limitations": "Neither raw trend nor sum of digital reorganisation establishes organic growth; chart current org bars only and comparability warning. Budget allocation is not segment sales.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Current function/expenditure map; historic bars withheld until responsibility bridge",
+        "explanatory_wording": "Organisational budget note allocates FY26 Services and Fraud £1,637.463m versus FY25 £1,223.312m; Jobs and Careers £2,276.990m vs £2,418.990m; Finance £2,335.955m vs £2,436.409m. Child Maintenance and retirement functions moved from former Jobs and Careers to Services and Fraud during FY26. Digital and Transformation £1,910.844m compared with prior Digital £955.171m plus Strategy and Transformation £797.019m. Separate Corporate Transformation expenditure £1,408.997m vs £1,222.199m.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-10",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed pp363–365 / PDF pp357–359, Note 2 Statement of Operating Costs by Operating Segment and explanatory notes",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Neither raw trend nor sum of digital reorganisation establishes organic growth; chart current org bars only and comparability warning. Budget allocation is not segment sales.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Current function/expenditure map; historic bars withheld until responsibility bridge",
+        "explanatory_wording": "Organisational budget note allocates FY26 Services and Fraud £1,637.463m versus FY25 £1,223.312m; Jobs and Careers £2,276.990m vs £2,418.990m; Finance £2,335.955m vs £2,436.409m. Child Maintenance and retirement functions moved from former Jobs and Careers to Services and Fraud during FY26. Digital and Transformation £1,910.844m compared with prior Digital £955.171m plus Strategy and Transformation £797.019m. Separate Corporate Transformation expenditure £1,408.997m vs £1,222.199m.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D16-DWP-11",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "multi-period economics/reconciliation",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed p366 / PDF p360, Note 4 Purchase of goods and services"
+        }
+      ],
+      "observation": "Group IT services purchase expense £658.756m versus £586.342m; core IT services expense £625.450m versus £544.528m. Group accommodation expense £503.559m versus £562.046m. Note 4 classifies them within purchases of goods and services.",
+      "reporting_period": "FY25–26 vs FY24–25",
+      "scope": "Note 4 group and core category accruals",
+      "metrics": [
+        {
+          "name": "group IT services FY26",
+          "value": 658.756,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "group IT services FY25",
+          "value": 586.342,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "core IT services FY26",
+          "value": 625.45,
+          "unit": "GBP million",
+          "basis": "core accrual"
+        },
+        {
+          "name": "core IT services FY25",
+          "value": 544.528,
+          "unit": "GBP million",
+          "basis": "core accrual"
+        },
+        {
+          "name": "group accommodation FY26",
+          "value": 503.559,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "group accommodation FY25",
+          "value": 562.046,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        }
+      ],
+      "limitations": "Not total ICT funding, spend with particular suppliers, or procurement addressable expenditure; group includes core.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Comparable group IT services category bars, separate accommodation",
+        "explanatory_wording": "Group IT services purchase expense £658.756m versus £586.342m; core IT services expense £625.450m versus £544.528m. Group accommodation expense £503.559m versus £562.046m. Note 4 classifies them within purchases of goods and services.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-11",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed p366 / PDF p360, Note 4 Purchase of goods and services",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not total ICT funding, spend with particular suppliers, or procurement addressable expenditure; group includes core.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Comparable group IT services category bars, separate accommodation",
+        "explanatory_wording": "Group IT services purchase expense £658.756m versus £586.342m; core IT services expense £625.450m versus £544.528m. Group accommodation expense £503.559m versus £562.046m. Note 4 classifies them within purchases of goods and services.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-12",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "multi-period economics/reconciliation",
+      "classification": "reported facts and arithmetic reconciliation",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed pp367–369 / PDF pp361–363, Note 5 Benefits and Social Fund"
+        }
+      ],
+      "observation": "Benefits/social fund expense comprises voted benefits £156,627.268m vs £146,237.903m; non-voted NIF benefits £152,085.114m vs £143,627.086m; social fund £1,969.101m vs £360.130m; debt balances written off £487.963m vs £456.070m. These categories sum to £311,169.446m and £290,681.189m.",
+      "reporting_period": "FY25–26 vs FY24–25",
+      "scope": "Note 5 accounting classification, group",
+      "metrics": [
+        {
+          "name": "voted benefits FY26",
+          "value": 156627.268,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "voted benefits FY25",
+          "value": 146237.903,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "non-voted NIF FY26",
+          "value": 152085.114,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "non-voted NIF FY25",
+          "value": 143627.086,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "social fund FY26",
+          "value": 1969.101,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "social fund FY25",
+          "value": 360.13,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "balances written off FY26",
+          "value": 487.963,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "balances written off FY25",
+          "value": 456.07,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        }
+      ],
+      "limitations": "Social fund and balances written off are distinct from individual benefit amounts. Voted/non-voted classification must not be interpreted as household spending partitions.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Stacked composition of accounting benefit expense",
+        "explanatory_wording": "Benefits/social fund expense comprises voted benefits £156,627.268m vs £146,237.903m; non-voted NIF benefits £152,085.114m vs £143,627.086m; social fund £1,969.101m vs £360.130m; debt balances written off £487.963m vs £456.070m. These categories sum to £311,169.446m and £290,681.189m.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-12",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed pp367–369 / PDF pp361–363, Note 5 Benefits and Social Fund",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Social fund and balances written off are distinct from individual benefit amounts. Voted/non-voted classification must not be interpreted as household spending partitions.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Stacked composition of accounting benefit expense",
+        "explanatory_wording": "Benefits/social fund expense comprises voted benefits £156,627.268m vs £146,237.903m; non-voted NIF benefits £152,085.114m vs £143,627.086m; social fund £1,969.101m vs £360.130m; debt balances written off £487.963m vs £456.070m. These categories sum to £311,169.446m and £290,681.189m.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-13",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "multi-period economics/reconciliation",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed pp367–369 / PDF pp361–363, Note 5; printed pp28–29 / PDF pp22–23, Benefit spending"
+        }
+      ],
+      "observation": "Accrued Universal Credit £79,858.392m vs £66,132.254m; PIP £28,486.535m vs £25,956.672m; State Pension non-voted £145,849.129m vs £137,363.255m; ESA voted and non-voted combined £7,081.736m vs £12,275.412m. Separately performance report resource-AME measures put UC at £80.5bn and State Pension £146.2bn. Official accounts attribute movement in legacy benefit spending partly to migration to UC. Keep statutory accrual and resource AME series separate.",
+      "reporting_period": "FY25–26 vs FY24–25",
+      "scope": "Specific benefit lines Note 5, group; resource AME performance separately",
+      "metrics": [
+        {
+          "name": "Universal Credit FY26",
+          "value": 79858.392,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "Universal Credit FY25",
+          "value": 66132.254,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "PIP FY26",
+          "value": 28486.535,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "PIP FY25",
+          "value": 25956.672,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "State Pension NIF FY26",
+          "value": 145849.129,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "State Pension NIF FY25",
+          "value": 137363.255,
+          "unit": "GBP million",
+          "basis": "group accrual; FY25 restated FY26 comparison"
+        },
+        {
+          "name": "ESA voted/nonvoted total FY26",
+          "value": 7081.736,
+          "unit": "GBP million",
+          "basis": "arithmetic sum of reported lines"
+        },
+        {
+          "name": "ESA voted/nonvoted total FY25",
+          "value": 12275.412,
+          "unit": "GBP million",
+          "basis": "arithmetic sum of reported lines"
+        },
+        {
+          "name": "UC resource AME FY26",
+          "value": 80.5,
+          "unit": "GBP billion",
+          "basis": "as reported"
+        },
+        {
+          "name": "State Pension resource AME FY26",
+          "value": 146.2,
+          "unit": "GBP billion",
+          "basis": "as reported"
+        }
+      ],
+      "limitations": "Not same measure as fraud-statistic expenditure denominator or group budget. Migration means cross-benefit growth/decline cannot identify causal aggregate demand change.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Individual benefit bars on accrual basis; no blended denominator",
+        "explanatory_wording": "Accrued Universal Credit £79,858.392m vs £66,132.254m; PIP £28,486.535m vs £25,956.672m; State Pension non-voted £145,849.129m vs £137,363.255m; ESA voted and non-voted combined £7,081.736m vs £12,275.412m. Separately performance report resource-AME measures put UC at £80.5bn and State Pension £146.2bn. Official accounts attribute movement in legacy benefit spending partly to migration to UC. Keep statutory accrual and resource AME series separate.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-13",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed pp367–369 / PDF pp361–363, Note 5; printed pp28–29 / PDF pp22–23, Benefit spending",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not same measure as fraud-statistic expenditure denominator or group budget. Migration means cross-benefit growth/decline cannot identify causal aggregate demand change.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Individual benefit bars on accrual basis; no blended denominator",
+        "explanatory_wording": "Accrued Universal Credit £79,858.392m vs £66,132.254m; PIP £28,486.535m vs £25,956.672m; State Pension non-voted £145,849.129m vs £137,363.255m; ESA voted and non-voted combined £7,081.736m vs £12,275.412m. Separately performance report resource-AME measures put UC at £80.5bn and State Pension £146.2bn. Official accounts attribute movement in legacy benefit spending partly to migration to UC. Keep statutory accrual and resource AME series separate.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D16-DWP-14",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "multi-period economics/reconciliation",
+      "classification": "independent assurance finding",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-naoaudit",
+          "location": "Modified audit opinion; Financial statements; Regularity"
+        }
+      ],
+      "observation": "C&AG’s FY26 opinion found financial statements true and fair under the Government Resources and Accounts Act, while qualifying regularity over fraud/error in benefit expenditure other than State Pension. Subject to qualification, voted control totals not exceeded. This is not a qualification of the overall financial statement accuracy.",
+      "reporting_period": "2026-07-09 audit of FY26",
+      "scope": "Audit scope DWP group and Parliament",
+      "metrics": [],
+      "limitations": "No conclusion of fraud by all recipients. Do not reclassify the finding as commercial credit score.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Separate financial opinion and regularity badges; no numerical score",
+        "explanatory_wording": "C&AG’s FY26 opinion found financial statements true and fair under the Government Resources and Accounts Act, while qualifying regularity over fraud/error in benefit expenditure other than State Pension. Subject to qualification, voted control totals not exceeded. This is not a qualification of the overall financial statement accuracy.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-14",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-naoaudit",
+          "identity": "DOT16-S-87203febb5b8c48b97d1",
+          "exact_locator": "Modified audit opinion; Financial statements; Regularity",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No conclusion of fraud by all recipients. Do not reclassify the finding as commercial credit score.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Separate financial opinion and regularity badges; no numerical score",
+        "explanatory_wording": "C&AG’s FY26 opinion found financial statements true and fair under the Government Resources and Accounts Act, while qualifying regularity over fraud/error in benefit expenditure other than State Pension. Subject to qualification, voted control totals not exceeded. This is not a qualification of the overall financial statement accuracy.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-15",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "functions/customer/service flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed pp79–81 / PDF pp73–75, Timeliness performance, Table and narrative"
+        }
+      ],
+      "observation": "Overall timeliness 76.7% vs 69.7% was measured against changed target definitions for Child Maintenance, DLA child and PIP. Applying previous thresholds gives 69.8%, only +0.1 percentage point. Operational measures: UC 83.5 vs 80.8%, State Pension 96.4 vs 97.0%, Pension Credit 84.4 vs 62.4%, JSA 14.3 vs 51.5%, ESA 19.6 vs 22.8%.",
+      "reporting_period": "FY25–26 vs FY24–25",
+      "scope": "DWP operational processing targets for individual benefits; reported KPI denominators vary",
+      "metrics": [
+        {
+          "name": "overall published FY26",
+          "value": 76.7,
+          "unit": "percent",
+          "basis": "thresholds changed"
+        },
+        {
+          "name": "overall published FY25",
+          "value": 69.7,
+          "unit": "percent",
+          "basis": "thresholds changed"
+        },
+        {
+          "name": "FY26 old thresholds",
+          "value": 69.8,
+          "unit": "percent",
+          "basis": "recomputed by department"
+        },
+        {
+          "name": "UC FY26",
+          "value": 83.5,
+          "unit": "percent",
+          "basis": "reported service threshold"
+        },
+        {
+          "name": "UC FY25",
+          "value": 80.8,
+          "unit": "percent",
+          "basis": "reported service threshold"
+        },
+        {
+          "name": "State Pension FY26",
+          "value": 96.4,
+          "unit": "percent",
+          "basis": "reported service threshold"
+        },
+        {
+          "name": "State Pension FY25",
+          "value": 97,
+          "unit": "percent",
+          "basis": "reported service threshold"
+        },
+        {
+          "name": "Pension Credit FY26",
+          "value": 84.4,
+          "unit": "percent",
+          "basis": "reported service threshold"
+        },
+        {
+          "name": "Pension Credit FY25",
+          "value": 62.4,
+          "unit": "percent",
+          "basis": "reported service threshold"
+        },
+        {
+          "name": "JSA FY26",
+          "value": 14.3,
+          "unit": "percent",
+          "basis": "reported service threshold"
+        },
+        {
+          "name": "JSA FY25",
+          "value": 51.5,
+          "unit": "percent",
+          "basis": "reported service threshold"
+        },
+        {
+          "name": "ESA FY26",
+          "value": 19.6,
+          "unit": "percent",
+          "basis": "reported service threshold"
+        },
+        {
+          "name": "ESA FY25",
+          "value": 22.8,
+          "unit": "percent",
+          "basis": "reported service threshold"
+        }
+      ],
+      "limitations": "No aggregate uplift attribution from changed thresholds. No cross-service ranking without different SLA duration and cohorts.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Paired aggregate OLD definition vs separately labelled new threshold; same-service month trends only",
+        "explanatory_wording": "Overall timeliness 76.7% vs 69.7% was measured against changed target definitions for Child Maintenance, DLA child and PIP. Applying previous thresholds gives 69.8%, only +0.1 percentage point. Operational measures: UC 83.5 vs 80.8%, State Pension 96.4 vs 97.0%, Pension Credit 84.4 vs 62.4%, JSA 14.3 vs 51.5%, ESA 19.6 vs 22.8%.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-15",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed pp79–81 / PDF pp73–75, Timeliness performance, Table and narrative",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No aggregate uplift attribution from changed thresholds. No cross-service ranking without different SLA duration and cohorts.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Paired aggregate OLD definition vs separately labelled new threshold; same-service month trends only",
+        "explanatory_wording": "Overall timeliness 76.7% vs 69.7% was measured against changed target definitions for Child Maintenance, DLA child and PIP. Applying previous thresholds gives 69.8%, only +0.1 percentage point. Operational measures: UC 83.5 vs 80.8%, State Pension 96.4 vs 97.0%, Pension Credit 84.4 vs 62.4%, JSA 14.3 vs 51.5%, ESA 19.6 vs 22.8%.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D16-DWP-16",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "functions/customer/service flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed p82 / PDF p76, Telephony performance"
+        }
+      ],
+      "observation": "Telephony received 51.4m calls vs 50.1m, answered 45.7m vs 43m, reported answer rate 88.9% vs 86.0%. Mean answer time 5:36 vs 7:22. Reported blocked calls 0.7m/1.34% vs 1.69m/3.26%. Outsourced calls included. Contact centre modernisation initial rollout was planned to finish by end September 2026, not confirmed delivered in FY26.",
+      "reporting_period": "FY25–26 vs FY24–25",
+      "scope": "Department contact channel, outsourced telephony included",
+      "metrics": [
+        {
+          "name": "incoming calls FY26",
+          "value": 51.4,
+          "unit": "million calls",
+          "basis": "reported rounded"
+        },
+        {
+          "name": "incoming calls FY25",
+          "value": 50.1,
+          "unit": "million calls",
+          "basis": "reported rounded"
+        },
+        {
+          "name": "answered FY26",
+          "value": 45.7,
+          "unit": "million calls",
+          "basis": "reported rounded"
+        },
+        {
+          "name": "answered FY25",
+          "value": 43,
+          "unit": "million calls",
+          "basis": "reported rounded"
+        },
+        {
+          "name": "answer rate FY26",
+          "value": 88.9,
+          "unit": "percent",
+          "basis": "reported"
+        },
+        {
+          "name": "answer rate FY25",
+          "value": 86,
+          "unit": "percent",
+          "basis": "reported"
+        },
+        {
+          "name": "answer wait FY26",
+          "value": 336,
+          "unit": "seconds",
+          "basis": "minutes converted to seconds"
+        },
+        {
+          "name": "answer wait FY25",
+          "value": 442,
+          "unit": "seconds",
+          "basis": "minutes converted to seconds"
+        },
+        {
+          "name": "blocked FY26",
+          "value": 0.7,
+          "unit": "million calls",
+          "basis": "reported rounded"
+        },
+        {
+          "name": "blocked FY25",
+          "value": 1.69,
+          "unit": "million calls",
+          "basis": "reported rounded"
+        }
+      ],
+      "limitations": "Call events not distinct claimants; blocked percentages reported, not forced from rounded volumes. Planned start not proof of go-live.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Call funnel, rate and wait time independent KPI; planned rollout timeline",
+        "explanatory_wording": "Telephony received 51.4m calls vs 50.1m, answered 45.7m vs 43m, reported answer rate 88.9% vs 86.0%. Mean answer time 5:36 vs 7:22. Reported blocked calls 0.7m/1.34% vs 1.69m/3.26%. Outsourced calls included. Contact centre modernisation initial rollout was planned to finish by end September 2026, not confirmed delivered in FY26.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-16",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed p82 / PDF p76, Telephony performance",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Call events not distinct claimants; blocked percentages reported, not forced from rounded volumes. Planned start not proof of go-live.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Call funnel, rate and wait time independent KPI; planned rollout timeline",
+        "explanatory_wording": "Telephony received 51.4m calls vs 50.1m, answered 45.7m vs 43m, reported answer rate 88.9% vs 86.0%. Mean answer time 5:36 vs 7:22. Reported blocked calls 0.7m/1.34% vs 1.69m/3.26%. Outsourced calls included. Contact centre modernisation initial rollout was planned to finish by end September 2026, not confirmed delivered in FY26.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-17",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "functions/customer/service flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed p83 / PDF p77, Customer satisfaction"
+        }
+      ],
+      "observation": "Customer satisfaction reported 87% for April–December 2025, matching FY25 full-year 87%; target 85%. Sample represents eight service lines. The survey-period change means no direct annual improvement assertion.",
+      "reporting_period": "Apr–Dec 2025 vs full FY25",
+      "scope": "Customer experience survey, covered services only",
+      "metrics": [
+        {
+          "name": "survey rating current partial year",
+          "value": 87,
+          "unit": "percent",
+          "basis": "as reported"
+        },
+        {
+          "name": "FY25 rating",
+          "value": 87,
+          "unit": "percent",
+          "basis": "as reported"
+        },
+        {
+          "name": "target",
+          "value": 85,
+          "unit": "percent",
+          "basis": "as reported"
+        }
+      ],
+      "limitations": "Different periods and sampled population; not population census.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "No trend graphic until aligned periods; display factual period-card and target",
+        "explanatory_wording": "Customer satisfaction reported 87% for April–December 2025, matching FY25 full-year 87%; target 85%. Sample represents eight service lines. The survey-period change means no direct annual improvement assertion.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-17",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed p83 / PDF p77, Customer satisfaction",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Different periods and sampled population; not population census.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "No trend graphic until aligned periods; display factual period-card and target",
+        "explanatory_wording": "Customer satisfaction reported 87% for April–December 2025, matching FY25 full-year 87%; target 85%. Sample represents eight service lines. The survey-period change means no direct annual improvement assertion.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D16-DWP-18",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "functions/customer/service flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-complaints",
+          "location": "Main messages; complaints received and closed, by business area; outcome of closed complaints"
+        }
+      ],
+      "observation": "Quarter to Sep 2026 DWP received 10,450 complaints (+31% annual, +18% quarterly). Closed 13,675 (+103% annual), 38% upheld/partly upheld. UC received 5,165; Retirement Services 735. Received and closed counts are distinct cohorts and complaint incidence is not the entire customer base.",
+      "reporting_period": "Quarter ending 2026-09-30",
+      "scope": "DWP formal complaints, published 2026-12-15",
+      "metrics": [
+        {
+          "name": "received",
+          "value": 10450,
+          "unit": "complaints",
+          "basis": "as reported"
+        },
+        {
+          "name": "closed",
+          "value": 13675,
+          "unit": "complaints",
+          "basis": "as reported"
+        },
+        {
+          "name": "upheld/partly closed",
+          "value": 38,
+          "unit": "percent",
+          "basis": "as reported"
+        },
+        {
+          "name": "UC received",
+          "value": 5165,
+          "unit": "complaints",
+          "basis": "as reported"
+        },
+        {
+          "name": "Retirement received",
+          "value": 735,
+          "unit": "complaints",
+          "basis": "as reported"
+        }
+      ],
+      "limitations": "Do not divide closed by received as completion rate or infer unique customers from complaint count. Retirement vs UC denominators differ.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Dual non-cohort KPI panel, complaints by service counts not rates",
+        "explanatory_wording": "Quarter to Sep 2026 DWP received 10,450 complaints (+31% annual, +18% quarterly). Closed 13,675 (+103% annual), 38% upheld/partly upheld. UC received 5,165; Retirement Services 735. Received and closed counts are distinct cohorts and complaint incidence is not the entire customer base.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-18",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-complaints",
+          "identity": "DOT16-S-8cee80c0bb47e70ed99a",
+          "exact_locator": "Main messages; complaints received and closed, by business area; outcome of closed complaints",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not divide closed by received as completion rate or infer unique customers from complaint count. Retirement vs UC denominators differ.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Dual non-cohort KPI panel, complaints by service counts not rates",
+        "explanatory_wording": "Quarter to Sep 2026 DWP received 10,450 complaints (+31% annual, +18% quarterly). Closed 13,675 (+103% annual), 38% upheld/partly upheld. UC received 5,165; Retirement Services 735. Received and closed counts are distinct cohorts and complaint incidence is not the entire customer base.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-19",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "functions/customer/service flows",
+      "classification": "independent audit-reported facts",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-atwreport",
+          "location": "printed p4 / PDF p6 key facts; Part Two Figures 3,4,6"
+        }
+      ],
+      "observation": "The Access to Work scheme received 157,000 applications FY25 vs 76,100 FY19; people funded 74,200 vs 37,700; provision spending £321m vs £163m in FY25 prices. Support-worker spending £227m vs £101m. This illustrates case assessment, grant and payment service flows rather than all labour market benefits.",
+      "reporting_period": "FY2018–19 to FY2024–25",
+      "scope": "Great Britain Access to Work scheme independently reported",
+      "metrics": [
+        {
+          "name": "applications FY25",
+          "value": 157000,
+          "unit": "applications",
+          "basis": "as reported"
+        },
+        {
+          "name": "applications FY19",
+          "value": 76100,
+          "unit": "applications",
+          "basis": "as reported"
+        },
+        {
+          "name": "funded people FY25",
+          "value": 74200,
+          "unit": "people",
+          "basis": "as reported"
+        },
+        {
+          "name": "funded people FY19",
+          "value": 37700,
+          "unit": "people",
+          "basis": "as reported"
+        },
+        {
+          "name": "provision FY25",
+          "value": 321,
+          "unit": "GBP million",
+          "basis": "2024–25 prices"
+        },
+        {
+          "name": "support workers FY25",
+          "value": 227,
+          "unit": "GBP million",
+          "basis": "2024–25 prices"
+        },
+        {
+          "name": "support workers FY19",
+          "value": 101,
+          "unit": "GBP million",
+          "basis": "2024–25 prices"
+        },
+        {
+          "name": "provision FY19",
+          "value": 163,
+          "unit": "GBP million",
+          "basis": "2024–25 prices"
+        }
+      ],
+      "limitations": "Applications and people are unlike cohorts; no implied conversion. Real-terms spend not nominal budget; no VfM conclusion.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Demand, recipients and real spend panels, distinct units",
+        "explanatory_wording": "The Access to Work scheme received 157,000 applications FY25 vs 76,100 FY19; people funded 74,200 vs 37,700; provision spending £321m vs £163m in FY25 prices. Support-worker spending £227m vs £101m. This illustrates case assessment, grant and payment service flows rather than all labour market benefits.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-19",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-atwreport",
+          "identity": "DOT16-S-c0f193eca60f2f2faf4e",
+          "exact_locator": "printed p4 / PDF p6 key facts; Part Two Figures 3,4,6",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Applications and people are unlike cohorts; no implied conversion. Real-terms spend not nominal budget; no VfM conclusion.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Demand, recipients and real spend panels, distinct units",
+        "explanatory_wording": "The Access to Work scheme received 157,000 applications FY25 vs 76,100 FY19; people funded 74,200 vs 37,700; provision spending £321m vs £163m in FY25 prices. Support-worker spending £227m vs £101m. This illustrates case assessment, grant and payment service flows rather than all labour market benefits.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-20",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "strategy/forces/mechanisms/outcomes",
+      "classification": "independent observation and official target",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-atwreport",
+          "location": "printed pp29–30 / PDF pp31–32, Part Three para 3.3 and Figure 9; key facts p4"
+        },
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed pp32–33 / PDF pp26–27, Access to Work performance"
+        }
+      ],
+      "observation": "Access to Work average decision time 28 working days FY22, 66 FY25, 109 in November 2025 versus 25-day target. Decision backlog at March 2025 was 62,100 vs 21,700 at March 2022; pending payments 31,700 vs 6,900. DWP reported March 2026 outstanding cases 56,000 above acceptable levels and target clearing by September 2027. Independent report and later annual report are different dates/measures.",
+      "reporting_period": "FY22–FY26 and Sept 2027 target",
+      "scope": "Access to Work scheme, backlog as at financial-year ends",
+      "metrics": [
+        {
+          "name": "decision duration FY22",
+          "value": 28,
+          "unit": "working days",
+          "basis": "as reported"
+        },
+        {
+          "name": "FY25",
+          "value": 66,
+          "unit": "working days",
+          "basis": "as reported"
+        },
+        {
+          "name": "Nov 2025",
+          "value": 109,
+          "unit": "working days",
+          "basis": "as reported"
+        },
+        {
+          "name": "target",
+          "value": 25,
+          "unit": "working days",
+          "basis": "as reported"
+        },
+        {
+          "name": "Mar25 total decision queue",
+          "value": 62100,
+          "unit": "applications",
+          "basis": "as reported"
+        },
+        {
+          "name": "Mar22",
+          "value": 21700,
+          "unit": "applications",
+          "basis": "as reported"
+        },
+        {
+          "name": "Mar25 pending payments",
+          "value": 31700,
+          "unit": "requests",
+          "basis": "as reported"
+        },
+        {
+          "name": "Mar22",
+          "value": 6900,
+          "unit": "requests",
+          "basis": "as reported"
+        },
+        {
+          "name": "Mar26 excess over threshold",
+          "value": 56000,
+          "unit": "cases",
+          "basis": "as reported"
+        }
+      ],
+      "limitations": "Do not treat March 2026 above-threshold excess as total queue. DWP plan not achieved; no estimate of cause/value for money.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Time series of same decision duration; separate backlog panels; dated target dashed",
+        "explanatory_wording": "Access to Work average decision time 28 working days FY22, 66 FY25, 109 in November 2025 versus 25-day target. Decision backlog at March 2025 was 62,100 vs 21,700 at March 2022; pending payments 31,700 vs 6,900. DWP reported March 2026 outstanding cases 56,000 above acceptable levels and target clearing by September 2027. Independent report and later annual report are different dates/measures.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-20",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-atwreport",
+          "identity": "DOT16-S-c0f193eca60f2f2faf4e",
+          "exact_locator": "printed pp29–30 / PDF pp31–32, Part Three para 3.3 and Figure 9; key facts p4",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed pp32–33 / PDF pp26–27, Access to Work performance",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not treat March 2026 above-threshold excess as total queue. DWP plan not achieved; no estimate of cause/value for money.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Time series of same decision duration; separate backlog panels; dated target dashed",
+        "explanatory_wording": "Access to Work average decision time 28 working days FY22, 66 FY25, 109 in November 2025 versus 25-day target. Decision backlog at March 2025 was 62,100 vs 21,700 at March 2022; pending payments 31,700 vs 6,900. DWP reported March 2026 outstanding cases 56,000 above acceptable levels and target clearing by September 2027. Independent report and later annual report are different dates/measures.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-21",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "strategy/forces/mechanisms/outcomes",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-fraudstats",
+          "location": "Net loss from overpayments; scope and methodology"
+        }
+      ],
+      "observation": "FYE26 total net loss rate after recoveries was 2.8% (£8.6bn) vs FYE25 2.8% (£8.1bn). Recoveries reported UC £0.6bn vs £0.4bn, other DWP benefits £0.2bn vs £0.3bn, Housing Benefit £0.4bn vs £0.4bn. Net loss estimate excludes recoveries of items outside fraud/error frame including tax credits and advances. The already retained gross overpayment rate remains context only.",
+      "reporting_period": "FY25–26 vs FY24–25",
+      "scope": "GB official fraud/error statistical frame; benefit expenditure denominator, not group expense",
+      "metrics": [
+        {
+          "name": "net loss FY26",
+          "value": 8.6,
+          "unit": "GBP billion",
+          "basis": "estimated net; rounded"
+        },
+        {
+          "name": "net loss FY25",
+          "value": 8.1,
+          "unit": "GBP billion",
+          "basis": "estimated net; rounded"
+        },
+        {
+          "name": "net loss rate FY26",
+          "value": 2.8,
+          "unit": "percent",
+          "basis": "estimate"
+        },
+        {
+          "name": "net loss rate FY25",
+          "value": 2.8,
+          "unit": "percent",
+          "basis": "estimate"
+        },
+        {
+          "name": "UC recoveries FY26",
+          "value": 0.6,
+          "unit": "GBP billion",
+          "basis": "rounded"
+        },
+        {
+          "name": "UC recoveries FY25",
+          "value": 0.4,
+          "unit": "GBP billion",
+          "basis": "rounded"
+        },
+        {
+          "name": "other DWP recovery FY26",
+          "value": 0.2,
+          "unit": "GBP billion",
+          "basis": "rounded"
+        },
+        {
+          "name": "other DWP recovery FY25",
+          "value": 0.3,
+          "unit": "GBP billion",
+          "basis": "rounded"
+        },
+        {
+          "name": "housing benefits recovery FY26",
+          "value": 0.4,
+          "unit": "GBP billion",
+          "basis": "rounded"
+        },
+        {
+          "name": "housing benefits recovery FY25",
+          "value": 0.4,
+          "unit": "GBP billion",
+          "basis": "rounded"
+        }
+      ],
+      "limitations": "Rounded components cannot be forced to difference; recoveries and estimated overpayments are not necessarily same cases or periods of overpayment, and gross 3.2% already counted.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Net loss rate and rounded recovery categories; no duplicate gross anchor",
+        "explanatory_wording": "FYE26 total net loss rate after recoveries was 2.8% (£8.6bn) vs FYE25 2.8% (£8.1bn). Recoveries reported UC £0.6bn vs £0.4bn, other DWP benefits £0.2bn vs £0.3bn, Housing Benefit £0.4bn vs £0.4bn. Net loss estimate excludes recoveries of items outside fraud/error frame including tax credits and advances. The already retained gross overpayment rate remains context only.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [
+        "CG03-O006"
+      ],
+      "canonical_measure_key": "D16-DWP-21",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-fraudstats",
+          "identity": "DOT16-S-16459b161831a93a2f60",
+          "exact_locator": "Net loss from overpayments; scope and methodology",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Rounded components cannot be forced to difference; recoveries and estimated overpayments are not necessarily same cases or periods of overpayment, and gross 3.2% already counted.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Net loss rate and rounded recovery categories; no duplicate gross anchor",
+        "explanatory_wording": "FYE26 total net loss rate after recoveries was 2.8% (£8.6bn) vs FYE25 2.8% (£8.1bn). Recoveries reported UC £0.6bn vs £0.4bn, other DWP benefits £0.2bn vs £0.3bn, Housing Benefit £0.4bn vs £0.4bn. Net loss estimate excludes recoveries of items outside fraud/error frame including tax credits and advances. The already retained gross overpayment rate remains context only.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-22",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "strategy/forces/mechanisms/outcomes",
+      "classification": "measurement-basis reconciliation",
+      "novelty": "new_candidate_vs_prior_wave03_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-fraudstats",
+          "location": "Section 4, amount of fraud and error for all benefits; introduction scope and 2024 change"
+        },
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "C&AG Report, printed p327 / PDF p321, Claimants do not always receive all that they are entitled to"
+        }
+      ],
+      "observation": "Official statistical underpayment estimate £1.2bn (0.4%) in both FYE26 and FYE25; statutory benefit expenditure denominators £308.6bn vs £286.6bn. Separately the C&AG report says estimated amounts claimants received below their eligibility £4.9bn, 1.6% vs £4.9bn,1.7%, because it includes wider unfulfilled eligibility. These two measures are not interchangeable.",
+      "reporting_period": "FY25–26 vs FY24–25",
+      "scope": "GB statistical underpayment vs C&AG wider unfulfilled eligibility",
+      "metrics": [
+        {
+          "name": "official underpayment FY26",
+          "value": 1.2,
+          "unit": "GBP billion",
+          "basis": "official error scope"
+        },
+        {
+          "name": "official underpayment FY25",
+          "value": 1.2,
+          "unit": "GBP billion",
+          "basis": "official error scope"
+        },
+        {
+          "name": "statistical benefit denominator FY26",
+          "value": 308.6,
+          "unit": "GBP billion",
+          "basis": "statistical frame"
+        },
+        {
+          "name": "statistical benefit denominator FY25",
+          "value": 286.6,
+          "unit": "GBP billion",
+          "basis": "statistical frame"
+        },
+        {
+          "name": "wider eligibility shortfall FY26",
+          "value": 4.9,
+          "unit": "GBP billion",
+          "basis": "broader eligibility"
+        },
+        {
+          "name": "wider eligibility shortfall FY25",
+          "value": 4.9,
+          "unit": "GBP billion",
+          "basis": "broader eligibility"
+        }
+      ],
+      "limitations": "Official underpayment excludes claimant-error unfulfilled eligibility moved to separate series since 2024. Do not add the measures. These are estimates with uncertainty, not direct audit of every claimant.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Separate basis-labelled cards only",
+        "explanatory_wording": "Official statistical underpayment estimate £1.2bn (0.4%) in both FYE26 and FYE25; statutory benefit expenditure denominators £308.6bn vs £286.6bn. Separately the C&AG report says estimated amounts claimants received below their eligibility £4.9bn, 1.6% vs £4.9bn,1.7%, because it includes wider unfulfilled eligibility. These two measures are not interchangeable.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-22",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-fraudstats",
+          "identity": "DOT16-S-16459b161831a93a2f60",
+          "exact_locator": "Section 4, amount of fraud and error for all benefits; introduction scope and 2024 change",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "C&AG Report, printed p327 / PDF p321, Claimants do not always receive all that they are entitled to",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Official underpayment excludes claimant-error unfulfilled eligibility moved to separate series since 2024. Do not add the measures. These are estimates with uncertainty, not direct audit of every claimant.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Separate basis-labelled cards only",
+        "explanatory_wording": "Official statistical underpayment estimate £1.2bn (0.4%) in both FYE26 and FYE25; statutory benefit expenditure denominators £308.6bn vs £286.6bn. Separately the C&AG report says estimated amounts claimants received below their eligibility £4.9bn, 1.6% vs £4.9bn,1.7%, because it includes wider unfulfilled eligibility. These two measures are not interchangeable.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D16-DWP-23",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "technology/dependencies",
+      "classification": "independent report of implementation and DWP estimates",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-naoinnov",
+          "location": "printed p20 / PDF p22, Figure 3"
+        }
+      ],
+      "observation": "NAO documents the Whitemail Insights and Vulnerability Scanner: design April 2023, PIP test from Dec 2023, ESA April 2024, business-as-usual April 2025. Processes approximately 25,000 incoming non-form documents per day, flagging potential vulnerabilities to trained staff and directing topics to service teams. By Sep 2026 over 1,500 interventions prompted. DWP estimated nearly 300 FTE would be required to process screened volume manually.",
+      "reporting_period": "Apr 2023–Sep 2026",
+      "scope": "DWP Intelligent Automation Garage scanner, PIP and ESA described",
+      "metrics": [
+        {
+          "name": "daily volume",
+          "value": 25000,
+          "unit": "documents/day",
+          "basis": "approx"
+        },
+        {
+          "name": "interventions",
+          "value": 1500,
+          "unit": "interventions",
+          "basis": "more than; by Sep 2026"
+        },
+        {
+          "name": "manual equivalent",
+          "value": 300,
+          "unit": "FTE",
+          "basis": "nearly; DWP estimate"
+        }
+      ],
+      "limitations": "Human review remains; no counterfactual or proved harm prevention; FTE estimate is not actual job reduction; cost commercially sensitive.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Input→AI triage→trained staff→intervention flow, status timeline",
+        "explanatory_wording": "NAO documents the Whitemail Insights and Vulnerability Scanner: design April 2023, PIP test from Dec 2023, ESA April 2024, business-as-usual April 2025. Processes approximately 25,000 incoming non-form documents per day, flagging potential vulnerabilities to trained staff and directing topics to service teams. By Sep 2026 over 1,500 interventions prompted. DWP estimated nearly 300 FTE would be required to process screened volume manually.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-23",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-naoinnov",
+          "identity": "DOT16-S-d5b6c7c26e1aca6eeb7f",
+          "exact_locator": "printed p20 / PDF p22, Figure 3",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Human review remains; no counterfactual or proved harm prevention; FTE estimate is not actual job reduction; cost commercially sensitive.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Input→AI triage→trained staff→intervention flow, status timeline",
+        "explanatory_wording": "NAO documents the Whitemail Insights and Vulnerability Scanner: design April 2023, PIP test from Dec 2023, ESA April 2024, business-as-usual April 2025. Processes approximately 25,000 incoming non-form documents per day, flagging potential vulnerabilities to trained staff and directing topics to service teams. By Sep 2026 over 1,500 interventions prompted. DWP estimated nearly 300 FTE would be required to process screened volume manually.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-24",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "technology/dependencies",
+      "classification": "independent report of implementation and DWP estimates",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-naoinnov",
+          "location": "printed p24 / PDF p26, Figure 4"
+        }
+      ],
+      "observation": "Child Maintenance predictive analytics development Sep 2023–Mar 2024 £625k, annual running cost about £460k from FY25; operational March 2024 in Early Intervention Team. Proof-of-concept accuracy 65% in May 2022, 70% in final 2023 test. Uses payment-breakdown likelihood/explanation to inform caseworker intervention. DWP estimates 715 extra cases monthly prevented from entering arrears and 49 FTE-equivalent time released; full evaluation planned after further data in late 2027.",
+      "reporting_period": "May 2022–Mar 2024 implementation; plans 2027",
+      "scope": "Child Maintenance Service specific analytic model",
+      "metrics": [
+        {
+          "name": "development",
+          "value": 625,
+          "unit": "GBP thousand",
+          "basis": "as reported"
+        },
+        {
+          "name": "annual run",
+          "value": 460,
+          "unit": "GBP thousand",
+          "basis": "approx"
+        },
+        {
+          "name": "initial POC accuracy",
+          "value": 65,
+          "unit": "percent",
+          "basis": "as reported"
+        },
+        {
+          "name": "final POC accuracy",
+          "value": 70,
+          "unit": "percent",
+          "basis": "as reported"
+        },
+        {
+          "name": "additional cases estimated prevented",
+          "value": 715,
+          "unit": "cases/month",
+          "basis": "as reported"
+        },
+        {
+          "name": "time release estimated",
+          "value": 49,
+          "unit": "FTE equivalent",
+          "basis": "as reported"
+        }
+      ],
+      "limitations": "Accuracy definition not suitable for comparison with other models. Case and FTE outcome estimates not causal independent evaluation; no cashable savings.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Development-to-live timeline, human-in-the-loop; outcome estimates visibly marked",
+        "explanatory_wording": "Child Maintenance predictive analytics development Sep 2023–Mar 2024 £625k, annual running cost about £460k from FY25; operational March 2024 in Early Intervention Team. Proof-of-concept accuracy 65% in May 2022, 70% in final 2023 test. Uses payment-breakdown likelihood/explanation to inform caseworker intervention. DWP estimates 715 extra cases monthly prevented from entering arrears and 49 FTE-equivalent time released; full evaluation planned after further data in late 2027.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-24",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-naoinnov",
+          "identity": "DOT16-S-d5b6c7c26e1aca6eeb7f",
+          "exact_locator": "printed p24 / PDF p26, Figure 4",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Accuracy definition not suitable for comparison with other models. Case and FTE outcome estimates not causal independent evaluation; no cashable savings.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Development-to-live timeline, human-in-the-loop; outcome estimates visibly marked",
+        "explanatory_wording": "Child Maintenance predictive analytics development Sep 2023–Mar 2024 £625k, annual running cost about £460k from FY25; operational March 2024 in Early Intervention Team. Proof-of-concept accuracy 65% in May 2022, 70% in final 2023 test. Uses payment-breakdown likelihood/explanation to inform caseworker intervention. DWP estimates 715 extra cases monthly prevented from entering arrears and 49 FTE-equivalent time released; full evaluation planned after further data in late 2027.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-25",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "technology/dependencies",
+      "classification": "independent report of planned mechanism",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-naoinnov",
+          "location": "printed p28 / PDF p30, Figure 5"
+        }
+      ],
+      "observation": "Benefits Administration Programme began discovery May 2025. Oct 2025 executive approval for Strategy 2030 plans; oversight board Dec 2025; supplier procurement Jan–Oct 2026 to develop/test technology. £4m Oct25–Mar26 for team and proof of solution; £10m FY27 feasibility. Target end-to-end platform for benefits application, decisions and management; at NAO review an evaluation strategy was in development.",
+      "reporting_period": "May 2025–Oct 2026; FY27 funding",
+      "scope": "Specific prospective platform, not UC production environment",
+      "metrics": [
+        {
+          "name": "early proof funding",
+          "value": 4,
+          "unit": "GBP million",
+          "basis": "as reported"
+        },
+        {
+          "name": "FY27 feasibility funding",
+          "value": 10,
+          "unit": "GBP million",
+          "basis": "as reported"
+        }
+      ],
+      "limitations": "No confirmed production rollout, supplier identity or realized savings; later funding conditional. Procurement concluded status beyond report not established.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Stage-gated road map with discovery/proof/feasibility, production unchecked",
+        "explanatory_wording": "Benefits Administration Programme began discovery May 2025. Oct 2025 executive approval for Strategy 2030 plans; oversight board Dec 2025; supplier procurement Jan–Oct 2026 to develop/test technology. £4m Oct25–Mar26 for team and proof of solution; £10m FY27 feasibility. Target end-to-end platform for benefits application, decisions and management; at NAO review an evaluation strategy was in development.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-25",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-naoinnov",
+          "identity": "DOT16-S-d5b6c7c26e1aca6eeb7f",
+          "exact_locator": "printed p28 / PDF p30, Figure 5",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No confirmed production rollout, supplier identity or realized savings; later funding conditional. Procurement concluded status beyond report not established.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Stage-gated road map with discovery/proof/feasibility, production unchecked",
+        "explanatory_wording": "Benefits Administration Programme began discovery May 2025. Oct 2025 executive approval for Strategy 2030 plans; oversight board Dec 2025; supplier procurement Jan–Oct 2026 to develop/test technology. £4m Oct25–Mar26 for team and proof of solution; £10m FY27 feasibility. Target end-to-end platform for benefits application, decisions and management; at NAO review an evaluation strategy was in development.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-26",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "supplier/customer/contract",
+      "classification": "independent report of partner role and DWP test outcomes",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-naoinnov",
+          "location": "printed p30 / PDF p32, Figure 6; para 2.28"
+        }
+      ],
+      "observation": "GAIL generative AI training-content tool: DWP proof-of-concept funding £428k Jan–May 2024, MVP live to some staff Mar 2025, phased broader rollout Mar 2026. IBM provided technical expertise alongside other commercial partners. Investment Committee approved £10m for various AI/digital initiatives including GAIL, not dedicated to GAIL alone. Early testing indicated much faster tasks, but long-term evaluation not completed at NAO review.",
+      "reporting_period": "Jan 2024–Mar 2026 and Oct 2026 review",
+      "scope": "DWP Generative AI in Learning; supplier role, not contract terms",
+      "metrics": [
+        {
+          "name": "GAIL proof funding",
+          "value": 428,
+          "unit": "GBP thousand",
+          "basis": "as reported"
+        },
+        {
+          "name": "wider investment committee funding",
+          "value": 10,
+          "unit": "GBP million",
+          "basis": "multiple AI activities"
+        }
+      ],
+      "limitations": "Named IBM is evidenced delivery role only. No contract, supplier spend or causal productivity measure; £10m is wider funding. Distinct from Microsoft Copilot run15 anchor.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Partner/function edge and staged timeline, no supplier value arrow",
+        "explanatory_wording": "GAIL generative AI training-content tool: DWP proof-of-concept funding £428k Jan–May 2024, MVP live to some staff Mar 2025, phased broader rollout Mar 2026. IBM provided technical expertise alongside other commercial partners. Investment Committee approved £10m for various AI/digital initiatives including GAIL, not dedicated to GAIL alone. Early testing indicated much faster tasks, but long-term evaluation not completed at NAO review.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-26",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-naoinnov",
+          "identity": "DOT16-S-d5b6c7c26e1aca6eeb7f",
+          "exact_locator": "printed p30 / PDF p32, Figure 6; para 2.28",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Named IBM is evidenced delivery role only. No contract, supplier spend or causal productivity measure; £10m is wider funding. Distinct from Microsoft Copilot run15 anchor.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Partner/function edge and staged timeline, no supplier value arrow",
+        "explanatory_wording": "GAIL generative AI training-content tool: DWP proof-of-concept funding £428k Jan–May 2024, MVP live to some staff Mar 2025, phased broader rollout Mar 2026. IBM provided technical expertise alongside other commercial partners. Investment Committee approved £10m for various AI/digital initiatives including GAIL, not dedicated to GAIL alone. Early testing indicated much faster tasks, but long-term evaluation not completed at NAO review.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-27",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "strategy/forces/mechanisms/outcomes",
+      "classification": "independent report of experiment and decision",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-naoinnov",
+          "location": "printed p35 / PDF p37, Figure 8"
+        }
+      ],
+      "observation": "DWP Carer’s Allowance texting trials: July 2024 reviewed about 13,800 cases flagged by HMRC earnings/pensions verification; sent over 3,500 texts; more than half responded; around 70% candidate cases unsuitable. April 2025 sent around 4,500 reminders; delay meant overlap with routine annual letters; no significant measured changes. DWP decided not to proceed in July 2025. Spending Review bid of £20.5m first year and £15m each of following three years was not investment approval.",
+      "reporting_period": "2024–Jul 2025",
+      "scope": "Small DWP Carer’s Allowance trials; HMRC data-sharing role",
+      "metrics": [
+        {
+          "name": "reviewed cases",
+          "value": 13800,
+          "unit": "cases",
+          "basis": "approx"
+        },
+        {
+          "name": "pilot 1 texts",
+          "value": 3500,
+          "unit": "texts",
+          "basis": "more than"
+        },
+        {
+          "name": "unsuitable candidate cases",
+          "value": 70,
+          "unit": "percent",
+          "basis": "approx"
+        },
+        {
+          "name": "pilot 2 texts",
+          "value": 4500,
+          "unit": "texts",
+          "basis": "approx"
+        }
+      ],
+      "limitations": "Confounded trial, not evidence that texting generally fails; do not infer award, spending or commercial opportunity. HMRC partner role is flow not contract.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Two-pilot timeline with decision stopped and evidence limits",
+        "explanatory_wording": "DWP Carer’s Allowance texting trials: July 2024 reviewed about 13,800 cases flagged by HMRC earnings/pensions verification; sent over 3,500 texts; more than half responded; around 70% candidate cases unsuitable. April 2025 sent around 4,500 reminders; delay meant overlap with routine annual letters; no significant measured changes. DWP decided not to proceed in July 2025. Spending Review bid of £20.5m first year and £15m each of following three years was not investment approval.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-27",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-naoinnov",
+          "identity": "DOT16-S-d5b6c7c26e1aca6eeb7f",
+          "exact_locator": "printed p35 / PDF p37, Figure 8",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Confounded trial, not evidence that texting generally fails; do not infer award, spending or commercial opportunity. HMRC partner role is flow not contract.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Two-pilot timeline with decision stopped and evidence limits",
+        "explanatory_wording": "DWP Carer’s Allowance texting trials: July 2024 reviewed about 13,800 cases flagged by HMRC earnings/pensions verification; sent over 3,500 texts; more than half responded; around 70% candidate cases unsuitable. April 2025 sent around 4,500 reminders; delay meant overlap with routine annual letters; no significant measured changes. DWP decided not to proceed in July 2025. Spending Review bid of £20.5m first year and £15m each of following three years was not investment approval.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-28",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "supplier/customer/contract",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-synergybc",
+          "location": "Executive Summary; 1.2; 3 Commercial case; BPS contract"
+        },
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed p154 / PDF p148, Corporate Performance: Synergy"
+        }
+      ],
+      "observation": "Synergy ERP/SI procurement completed under FBC1 approved Aug 2024, published contract value £443m and named consortium Deloitte, Oracle and IBM; Oracle cloud ERP SaaS procured. FY26 annual report states DWP-led Synergy signed a BPS contract with Capita, exited Common Design and entered DWP build phase after Local Design by end March 2026. FBC2 records maximum possible BPS contract value £873.4m, initial seven years plus up to three extension years including optional services; milestone-based implementation, capped cost-plus operations and capped volumetric tech pricing.",
+      "reporting_period": "Aug 2024–Mar 2026; FBC2 published 8 Apr",
+      "scope": "Shared-service programme led by DWP; named consortium and BPS supplier",
+      "metrics": [
+        {
+          "name": "ERP/SI disclosed contract",
+          "value": 443,
+          "unit": "GBP million",
+          "basis": "as reported"
+        },
+        {
+          "name": "BPS maximum potential",
+          "value": 873.4,
+          "unit": "GBP million",
+          "basis": "as reported"
+        },
+        {
+          "name": "BPS initial term",
+          "value": 7,
+          "unit": "years",
+          "basis": "as reported"
+        },
+        {
+          "name": "BPS optional extensions",
+          "value": 3,
+          "unit": "years",
+          "basis": "as reported"
+        }
+      ],
+      "limitations": "£443m and £873.4m are contractual programme amounts for different services but cannot infer provider-specific revenue or actual cash; no signed legal entity identifiers or precise calendar contract life from summary. No double count DWP vs shared cluster.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Distinct awarded ERP/SI and BPS edges labelled scope and maximum, no supplier split",
+        "explanatory_wording": "Synergy ERP/SI procurement completed under FBC1 approved Aug 2024, published contract value £443m and named consortium Deloitte, Oracle and IBM; Oracle cloud ERP SaaS procured. FY26 annual report states DWP-led Synergy signed a BPS contract with Capita, exited Common Design and entered DWP build phase after Local Design by end March 2026. FBC2 records maximum possible BPS contract value £873.4m, initial seven years plus up to three extension years including optional services; milestone-based implementation, capped cost-plus operations and capped volumetric tech pricing.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [
+        "CG03-O005",
+        "r4-priority-02"
+      ],
+      "canonical_measure_key": "D16-DWP-28",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-synergybc",
+          "identity": "DOT16-S-299a40502d303ac0a57b",
+          "exact_locator": "Executive Summary; 1.2; 3 Commercial case; BPS contract",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed p154 / PDF p148, Corporate Performance: Synergy",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "£443m and £873.4m are contractual programme amounts for different services but cannot infer provider-specific revenue or actual cash; no signed legal entity identifiers or precise calendar contract life from summary. No double count DWP vs shared cluster.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Distinct awarded ERP/SI and BPS edges labelled scope and maximum, no supplier split",
+        "explanatory_wording": "Synergy ERP/SI procurement completed under FBC1 approved Aug 2024, published contract value £443m and named consortium Deloitte, Oracle and IBM; Oracle cloud ERP SaaS procured. FY26 annual report states DWP-led Synergy signed a BPS contract with Capita, exited Common Design and entered DWP build phase after Local Design by end March 2026. FBC2 records maximum possible BPS contract value £873.4m, initial seven years plus up to three extension years including optional services; milestone-based implementation, capped cost-plus operations and capped volumetric tech pricing.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-29",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "technology/dependencies",
+      "classification": "independent service-standard assessment",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-synergyassess",
+          "location": "Assessment details; points 1–14; decision and conditions"
+        }
+      ],
+      "observation": "DWP Synergy Absence & Expenses alpha reassessment on 28 July 2026 reported Amber, with joined-up guidance, Oracle transaction and human support improvements, but usability coverage and accessibility evidence still incomplete. Recommendation proceeding to private beta is conditional on Amber items being addressed within three months and GDS spend approval. Report published 14 Oct 2026.",
+      "reporting_period": "2026-07-28 assessment; 2026-10-14 release",
+      "scope": "Specific shared-service absence/expenses journeys, not whole Synergy",
+      "metrics": [],
+      "limitations": "No inference of later remediation or production. Amber status is official assessment, not CIOS maturity score.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Stage/assessment card with conditional gate, no progress percentage",
+        "explanatory_wording": "DWP Synergy Absence & Expenses alpha reassessment on 28 July 2026 reported Amber, with joined-up guidance, Oracle transaction and human support improvements, but usability coverage and accessibility evidence still incomplete. Recommendation proceeding to private beta is conditional on Amber items being addressed within three months and GDS spend approval. Report published 14 Oct 2026.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-29",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-synergyassess",
+          "identity": "DOT16-S-89157921238b1545419c",
+          "exact_locator": "Assessment details; points 1–14; decision and conditions",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No inference of later remediation or production. Amber status is official assessment, not CIOS maturity score.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Stage/assessment card with conditional gate, no progress percentage",
+        "explanatory_wording": "DWP Synergy Absence & Expenses alpha reassessment on 28 July 2026 reported Amber, with joined-up guidance, Oracle transaction and human support improvements, but usability coverage and accessibility evidence still incomplete. Recommendation proceeding to private beta is conditional on Amber items being addressed within three months and GDS spend approval. Report published 14 Oct 2026.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-30",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "strategy/forces/mechanisms/outcomes",
+      "classification": "forecast and arithmetic reconciliation",
+      "novelty": "new_candidate_vs_prior_wave03_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-synergybc",
+          "location": "Executive summary; 4.2 Investment costs and funding; 4.3 Operational costs and savings; table 4.4"
+        }
+      ],
+      "observation": "Synergy FBC2 disclosed forward-looking programme cost £746.4m investment plus £1,315.4m running = £2,061.8m excluding sunk £258.9m. Undiscounted programme savings/benefits £2,411.6m; forecast net £349.8m (derived). Model NPV £582m = £1,238m discounted benefits less £656m discounted costs; earlier FBC1 £124m, BCR 1.2 changed to 1.9. Funding shortfall £64.2m in SR25 period and £107.3m full period. Payback forecast Jan 2034 excluding sunk, Aug 2035 including sunk.",
+      "reporting_period": "FBC2 approved Dec 2025; released Apr 2026",
+      "scope": "All Synergy programme cost/model including partner departments, not DWP standalone",
+      "metrics": [
+        {
+          "name": "investment",
+          "value": 746.4,
+          "unit": "GBP million",
+          "basis": "as reported"
+        },
+        {
+          "name": "running",
+          "value": 1315.4,
+          "unit": "GBP million",
+          "basis": "as reported"
+        },
+        {
+          "name": "total derived",
+          "value": 2061.8,
+          "unit": "GBP million",
+          "basis": "as reported"
+        },
+        {
+          "name": "undiscounted benefits",
+          "value": 2411.6,
+          "unit": "GBP million",
+          "basis": "as reported"
+        },
+        {
+          "name": "derived net undiscounted",
+          "value": 349.8,
+          "unit": "GBP million",
+          "basis": "as reported"
+        },
+        {
+          "name": "NPV",
+          "value": 582,
+          "unit": "GBP million",
+          "basis": "discounted"
+        },
+        {
+          "name": "earlier NPV",
+          "value": 124,
+          "unit": "GBP million",
+          "basis": "discounted"
+        },
+        {
+          "name": "SR25 potential shortfall",
+          "value": 64.2,
+          "unit": "GBP million",
+          "basis": "as reported"
+        },
+        {
+          "name": "full-period potential shortfall",
+          "value": 107.3,
+          "unit": "GBP million",
+          "basis": "as reported"
+        }
+      ],
+      "limitations": "Programme-wide forecasts not realized costs or DWP savings. Narrative £300.7m cashable benefits and table 4.4 differ; breakdown held until model alignment. Root handles cross-cluster allocations; no count toward DWP economics or GVA.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Forecast and sensitivity card separately from DWP reported spend; no supplier or cluster allocation",
+        "explanatory_wording": "Synergy FBC2 disclosed forward-looking programme cost £746.4m investment plus £1,315.4m running = £2,061.8m excluding sunk £258.9m. Undiscounted programme savings/benefits £2,411.6m; forecast net £349.8m (derived). Model NPV £582m = £1,238m discounted benefits less £656m discounted costs; earlier FBC1 £124m, BCR 1.2 changed to 1.9. Funding shortfall £64.2m in SR25 period and £107.3m full period. Payback forecast Jan 2034 excluding sunk, Aug 2035 including sunk.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [
+        "CG03-O005"
+      ],
+      "canonical_measure_key": "D16-DWP-30",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-synergybc",
+          "identity": "DOT16-S-299a40502d303ac0a57b",
+          "exact_locator": "Executive summary; 4.2 Investment costs and funding; 4.3 Operational costs and savings; table 4.4",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Programme-wide forecasts not realized costs or DWP savings. Narrative £300.7m cashable benefits and table 4.4 differ; breakdown held until model alignment. Root handles cross-cluster allocations; no count toward DWP economics or GVA.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Forecast and sensitivity card separately from DWP reported spend; no supplier or cluster allocation",
+        "explanatory_wording": "Synergy FBC2 disclosed forward-looking programme cost £746.4m investment plus £1,315.4m running = £2,061.8m excluding sunk £258.9m. Undiscounted programme savings/benefits £2,411.6m; forecast net £349.8m (derived). Model NPV £582m = £1,238m discounted benefits less £656m discounted costs; earlier FBC1 £124m, BCR 1.2 changed to 1.9. Funding shortfall £64.2m in SR25 period and £107.3m full period. Payback forecast Jan 2034 excluding sunk, Aug 2035 including sunk.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D16-DWP-31",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "supplier/customer/contract",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-clinical",
+          "location": "Introduction and Clinical governance in DWP; Figure 1 workforce denominator"
+        },
+        {
+          "source_id": "D16-DWP-S-pipgloss",
+          "location": "Assessment Provider definition"
+        },
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed p199 / PDF p193, Clinical Governance"
+        }
+      ],
+      "observation": "Clinical assessment delivery is a blended model. Timms Review glossary identifies Ingeus, Capita, Serco and Maximus as current assessment providers. Clinical Governance annual report says >1.6m health assessments in FY26 and around 5,500 registered clinicians in scope; 96% work for health assessment suppliers, 4% department. Chief Medical Advisor clinical governance role and DWP Clinical Governance and Excellence Board connect providers and internal oversight.",
+      "reporting_period": "FY25–26; provider glossary Nov 2026",
+      "scope": "Functional Assessment Service provider role and DWP clinical workforce",
+      "metrics": [
+        {
+          "name": "FY26 assessments",
+          "value": 1600000,
+          "unit": "assessments",
+          "basis": "more than; clinical governance frame"
+        },
+        {
+          "name": "active clinicians",
+          "value": 5500,
+          "unit": "people",
+          "basis": "approx"
+        },
+        {
+          "name": "provider clinician share",
+          "value": 96,
+          "unit": "percent",
+          "basis": "as reported"
+        },
+        {
+          "name": "DWP share",
+          "value": 4,
+          "unit": "percent",
+          "basis": "as reported"
+        }
+      ],
+      "limitations": "No provider-to-lot, named legal entity, current signed term, spend or customer-specific allocations inferred. Accounts approximate 2m assessments annually uses broader/unclear frame; hold bridge with clinical report. No per-provider share.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Provider-function diagram plus split of active clinicians only",
+        "explanatory_wording": "Clinical assessment delivery is a blended model. Timms Review glossary identifies Ingeus, Capita, Serco and Maximus as current assessment providers. Clinical Governance annual report says >1.6m health assessments in FY26 and around 5,500 registered clinicians in scope; 96% work for health assessment suppliers, 4% department. Chief Medical Advisor clinical governance role and DWP Clinical Governance and Excellence Board connect providers and internal oversight.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-31",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-clinical",
+          "identity": "DOT16-S-3b8b80107ad83d943082",
+          "exact_locator": "Introduction and Clinical governance in DWP; Figure 1 workforce denominator",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-DWP-S-pipgloss",
+          "identity": "DOT16-S-94c58636cf0fe03aa5d9",
+          "exact_locator": "Assessment Provider definition",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed p199 / PDF p193, Clinical Governance",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No provider-to-lot, named legal entity, current signed term, spend or customer-specific allocations inferred. Accounts approximate 2m assessments annually uses broader/unclear frame; hold bridge with clinical report. No per-provider share.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Provider-function diagram plus split of active clinicians only",
+        "explanatory_wording": "Clinical assessment delivery is a blended model. Timms Review glossary identifies Ingeus, Capita, Serco and Maximus as current assessment providers. Clinical Governance annual report says >1.6m health assessments in FY26 and around 5,500 registered clinicians in scope; 96% work for health assessment suppliers, 4% department. Chief Medical Advisor clinical governance role and DWP Clinical Governance and Excellence Board connect providers and internal oversight.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D16-DWP-32",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "functions/customer/service flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-clinical",
+          "location": "Figures 1 and 2 and surrounding denominator notes; Annex C"
+        }
+      ],
+      "observation": "As at March 2026 mandatory training completion rate among all active clinicians across suppliers and DWP 82%; employees in role six months or more 90%. All-active denominator includes onboarders, some people not independently assessing and returners. Independent assessors are expected to complete mandatory training before serving the public.",
+      "reporting_period": "March 2026",
+      "scope": "Clinical governance training and assurance workforce",
+      "metrics": [
+        {
+          "name": "all active",
+          "value": 82,
+          "unit": "percent",
+          "basis": "as reported"
+        },
+        {
+          "name": "active employed >=6 months",
+          "value": 90,
+          "unit": "percent",
+          "basis": "as reported"
+        }
+      ],
+      "limitations": "Not a breach count or individual fitness finding; not comparable supplier rankings because onboarding mix differs.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Two denominator cards; no provider league table",
+        "explanatory_wording": "As at March 2026 mandatory training completion rate among all active clinicians across suppliers and DWP 82%; employees in role six months or more 90%. All-active denominator includes onboarders, some people not independently assessing and returners. Independent assessors are expected to complete mandatory training before serving the public.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-32",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-clinical",
+          "identity": "DOT16-S-3b8b80107ad83d943082",
+          "exact_locator": "Figures 1 and 2 and surrounding denominator notes; Annex C",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not a breach count or individual fitness finding; not comparable supplier rankings because onboarding mix differs.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Two denominator cards; no provider league table",
+        "explanatory_wording": "As at March 2026 mandatory training completion rate among all active clinicians across suppliers and DWP 82%; employees in role six months or more 90%. All-active denominator includes onboarders, some people not independently assessing and returners. Independent assessors are expected to complete mandatory training before serving the public.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-33",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "supplier/customer/contract",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-contactocid",
+          "location": "releases 019483-2026, 022121-2026, 022124-2026: contracts.value, contract.period, amendments, suppliers"
+        },
+        {
+          "source_id": "D16-DWP-S-contactnotice",
+          "location": "release 019483-2026 award, supplier, signed date and value"
+        }
+      ],
+      "observation": "DWP procurement notice for Phase 2 Contact Centre Services, OCID ocds-h6vhtk-066218, Project 24623 / Itt_21709, identifies G4S Facilities Management (UK) Ltd (FTS GB-FTS-176081). Award 019483-2026 signed 3 Mar 2026, published 4 Mar, stated £200m. Modifications 022121 and 022124 both released 12 Mar recorded same £235.100394m and 13 Mar 2026 to 12 Mar 2028 extension; both explain exercising two-year option in one step. Count one contract family, not three values; same extension record not double counted.",
+      "reporting_period": "Mar 2026 award and two published modifications; 2028 scheduled expiry",
+      "scope": "DWP buyer; one call-centre contract family at published release state",
+      "metrics": [
+        {
+          "name": "published original",
+          "value": 200,
+          "unit": "GBP million",
+          "basis": "as reported"
+        },
+        {
+          "name": "published modified",
+          "value": 235.100394,
+          "unit": "GBP million",
+          "basis": "as reported"
+        }
+      ],
+      "limitations": "PDF 403 and original term text inconsistent with amendment dates; original term and signed commercial details held. £200m original and £235.100394m modification public value, not incremental or payment; no current spend, cancellation or operational volume allocated.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Single contract state timeline with values labelled as disclosed, not sum",
+        "explanatory_wording": "DWP procurement notice for Phase 2 Contact Centre Services, OCID ocds-h6vhtk-066218, Project 24623 / Itt_21709, identifies G4S Facilities Management (UK) Ltd (FTS GB-FTS-176081). Award 019483-2026 signed 3 Mar 2026, published 4 Mar, stated £200m. Modifications 022121 and 022124 both released 12 Mar recorded same £235.100394m and 13 Mar 2026 to 12 Mar 2028 extension; both explain exercising two-year option in one step. Count one contract family, not three values; same extension record not double counted.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "ocds-h6vhtk-066218",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-contactocid",
+          "identity": "DOT16-S-6615a2019619eab28d09",
+          "exact_locator": "releases 019483-2026, 022121-2026, 022124-2026: contracts.value, contract.period, amendments, suppliers",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-DWP-S-contactnotice",
+          "identity": "DOT16-S-49b104c90886374ad3f2",
+          "exact_locator": "release 019483-2026 award, supplier, signed date and value",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "PDF 403 and original term text inconsistent with amendment dates; original term and signed commercial details held. £200m original and £235.100394m modification public value, not incremental or payment; no current spend, cancellation or operational volume allocated.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Single contract state timeline with values labelled as disclosed, not sum",
+        "explanatory_wording": "DWP procurement notice for Phase 2 Contact Centre Services, OCID ocds-h6vhtk-066218, Project 24623 / Itt_21709, identifies G4S Facilities Management (UK) Ltd (FTS GB-FTS-176081). Award 019483-2026 signed 3 Mar 2026, published 4 Mar, stated £200m. Modifications 022121 and 022124 both released 12 Mar recorded same £235.100394m and 13 Mar 2026 to 12 Mar 2028 extension; both explain exercising two-year option in one step. Count one contract family, not three values; same extension record not double counted.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D16-DWP-34",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "technology/dependencies",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed p184 / PDF p178, Data Incidents table"
+        }
+      ],
+      "observation": "DWP notified the ICO of 15 personal data incidents FY26 versus 14 FY25 and 19 FY24. Aggregate reported unauthorised staff access was 5 vs 3 vs 2 in these respective periods.",
+      "reporting_period": "FY24–FY26",
+      "scope": "DWP notifications to ICO; aggregate governance reporting",
+      "metrics": [
+        {
+          "name": "FY26 notifications",
+          "value": 15,
+          "unit": "incidents",
+          "basis": "as reported"
+        },
+        {
+          "name": "FY25",
+          "value": 14,
+          "unit": "incidents",
+          "basis": "as reported"
+        },
+        {
+          "name": "FY24",
+          "value": 19,
+          "unit": "incidents",
+          "basis": "as reported"
+        }
+      ],
+      "limitations": "Disclosure notification metric only, not total incidents, technical vulnerabilities, attacks or broader operational risk score.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Three-year reported-notifications bars; no vulnerability score",
+        "explanatory_wording": "DWP notified the ICO of 15 personal data incidents FY26 versus 14 FY25 and 19 FY24. Aggregate reported unauthorised staff access was 5 vs 3 vs 2 in these respective periods.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-34",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed p184 / PDF p178, Data Incidents table",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Disclosure notification metric only, not total incidents, technical vulnerabilities, attacks or broader operational risk score.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Three-year reported-notifications bars; no vulnerability score",
+        "explanatory_wording": "DWP notified the ICO of 15 personal data incidents FY26 versus 14 FY25 and 19 FY24. Aggregate reported unauthorised staff access was 5 vs 3 vs 2 in these respective periods.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-35",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "leadership/accountability",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "printed p200 / PDF p194, Change portfolio governance"
+        }
+      ],
+      "observation": "FY26 Change Portfolio Board provided portfolio assurance and approval below Investment Committee threshold. Four GMPP programmes within DWP oversight were Health Transformation, Service Modernisation, Workplace Transformation, Connect to Work. Pensions Dashboards delivered by MaPS and Core Synergy delivered outside departmental line remain AO responsibilities. NISTA undertook five independent reviews in FY26 across listed programmes.",
+      "reporting_period": "FY25–26",
+      "scope": "DWP portfolio accountability, internal and external delivery bodies",
+      "metrics": [
+        {
+          "name": "GMPP within DWP oversight",
+          "value": 4,
+          "unit": "programmes",
+          "basis": "as reported"
+        },
+        {
+          "name": "NISTA reviews",
+          "value": 5,
+          "unit": "reviews",
+          "basis": "as reported"
+        }
+      ],
+      "limitations": "Review count not evidence of favourable findings; no individual project cost, delivery or completion claim. Avoid duplicate MaPS/Synergy provider counting.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Programme assurance map with accountable vs delivery owner; no score",
+        "explanatory_wording": "FY26 Change Portfolio Board provided portfolio assurance and approval below Investment Committee threshold. Four GMPP programmes within DWP oversight were Health Transformation, Service Modernisation, Workplace Transformation, Connect to Work. Pensions Dashboards delivered by MaPS and Core Synergy delivered outside departmental line remain AO responsibilities. NISTA undertook five independent reviews in FY26 across listed programmes.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-DWP-35",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "printed p200 / PDF p194, Change portfolio governance",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Review count not evidence of favourable findings; no individual project cost, delivery or completion claim. Avoid duplicate MaPS/Synergy provider counting.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Programme assurance map with accountable vs delivery owner; no score",
+        "explanatory_wording": "FY26 Change Portfolio Board provided portfolio assurance and approval below Investment Committee threshold. Four GMPP programmes within DWP oversight were Health Transformation, Service Modernisation, Workplace Transformation, Connect to Work. Pensions Dashboards delivered by MaPS and Core Synergy delivered outside departmental line remain AO responsibilities. NISTA undertook five independent reviews in FY26 across listed programmes.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-DWP-36",
+      "enterprise": "Department for Work and Pensions",
+      "existing_route": "/mundara/uk/central-government/dwp",
+      "field": "strategy/forces/mechanisms/outcomes",
+      "classification": "reported fact",
+      "novelty": "context_or_revalidation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-DWP-S-ar26",
+          "location": "Wave03 CG03-S02 exact revision; anchor locations recorded in wave03 register"
+        }
+      ],
+      "observation": "Retained Wave03 CG03-O005/O006/O007/O008/O057: Synergy provision; UC fraud/errors and review savings; intended Netcompany Future Debt award; cancelled GovVoice conversational AI; welfare cap forecasts. Retain source and state as recorded, not newly asserted. Prior P6.2 £340m cashable commercial savings and separate £186m programme savings remain distinct; HPE consumption model and Microsoft Copilot case not counted again.",
+      "reporting_period": "Prior retained research from 27–28 Dec 2026",
+      "scope": "Existing DWP route historical candidate/retained records",
+      "metrics": [],
+      "limitations": "No current eligibility asserted; do not add savings or infer signed Netcompany award. Separate DWP Digital operating role.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "No new graphic; linked retained research provenance only",
+        "explanatory_wording": "Retained Wave03 CG03-O005/O006/O007/O008/O057: Synergy provision; UC fraud/errors and review savings; intended Netcompany Future Debt award; cancelled GovVoice conversational AI; welfare cap forecasts. Retain source and state as recorded, not newly asserted. Prior P6.2 £340m cashable commercial savings and separate £186m programme savings remain distinct; HPE consumption model and Microsoft Copilot case not counted again.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [
+        "CG03-O005",
+        "CG03-O006",
+        "CG03-O007",
+        "CG03-O008",
+        "CG03-O057",
+        "r4-priority-02",
+        "p59-dwp",
+        "dwp-hpe",
+        "run15 Microsoft DWP Copilot evaluation"
+      ],
+      "canonical_measure_key": "D16-DWP-36",
+      "source_identity_refs": [
+        {
+          "alias": "D16-DWP-S-ar26",
+          "identity": "DOT16-S-2e82ae53d19fd99a2c71",
+          "exact_locator": "Wave03 CG03-S02 exact revision; anchor locations recorded in wave03 register",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No current eligibility asserted; do not add savings or infer signed Netcompany award. Separate DWP Digital operating role.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "No new graphic; linked retained research provenance only",
+        "explanatory_wording": "Retained Wave03 CG03-O005/O006/O007/O008/O057: Synergy provision; UC fraud/errors and review savings; intended Netcompany Future Debt award; cancelled GovVoice conversational AI; welfare cap forecasts. Retain source and state as recorded, not newly asserted. Prior P6.2 £340m cashable commercial savings and separate £186m programme savings remain distinct; HPE consumption model and Microsoft Copilot case not counted again.",
+        "drill_down": "Observation → exact document/revision SHA and cited locator → date, perimeter, definition, denominator and limitations; source-owner review first",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "Department for Work and Pensions"
+      ],
+      "group_disposition": "context_or_retained_revalidation"
+    }
+  ],
+  "qa": {
+    "arithmetic_checks": [
+      "FY25 restatement -£87.976m; benefit Note 5 components exact each period; group assets less liabilities equals equity in both periods; FBC2 investment+run forecast, net undiscounted, NPV arithmetic exact; budget component £1k discrepancy explicitly left",
+      "All primary refs join to exact clean URI+hash manifest; no raw documents in artifact. All claims candidate not admitted."
+    ],
+    "semantic_dedup_notes": [
+      "One retained DWP annual report exact SHA; new passages scoped separately, no repetition of Wave03 anchors or Copilot/HPE",
+      "Group and core overlap, no addition; no benefit transfers as UK GVA; no blanket spend or customer/supplier opportunities",
+      "G4S same OCID modification duplicates collapsed as single family; announced vs signed and forecast vs outcomes explicit",
+      "Clinical providers and GAIL named partner role only; Synergy contract state specific, parent owns cross-government cluster allocations; no duplicate aggregates in P6.1"
+    ],
+    "held": [
+      "Sarah Healey precise commencement date (profile July vs announced Aug 1)",
+      "G4S notice PDF HTTP 403: OCDS releases independently captured; same extension twice; original term/full agreement and payments unresolved",
+      "Synergy £300.7m narrative cashable vs £261m table 4.4; hold detailed bridge, forecasts not outcomes",
+      "Clinical report over 1.6m assessment scope vs AR approx 2m annually; hold bridge",
+      "Resource AME vs benefits accrual differences and FY26 reported budget total £1k component difference",
+      "New threshold aggregate processing KPI not comparable; old definition supplied",
+      "DWP operational gross fraud/UC and prior commercial savings retained, not re-counted; current Source eligibility unverified",
+      "Published DWP role and contract chains only; named supplier legal entity/individual spend undisclosed; future debt signature not verified"
+    ],
+    "authority": [
+      "Parent verified main/head exact refs above and prior Wave03/retained registers; P6.2 and P7.2 planning/historic context only; existing accepted completeness, architecture, doctrine and Source controls apply; no repository writes by this strand."
+    ],
+    "dedup_pending": "Independent Source owner and researcher/architect cross-strand review; not candidate full Twin."
+  },
+  "next_actions": [
+    "Reconcile held matters in seven domain matrix and retrieve clean primary current contract/legal instruments as candidates.",
+    "Retain exact source revision and withdrawal controls; independently verify live lifecycle/owner before any claim use.",
+    "P6.2 handoff only: scoped Finance/Operating/Forces candidate deltas with defined units and denominators, no render change."
+  ],
+  "economic_handoff": "P6.1 may consider a non-additive public-administration service/benefit transfer distinction against accepted economic crosswalk. DEL and AME funding categories, accruals, financial expense, service activity and forecast cost not UK GVA; DWP and ALBs and shared cluster overlap; no official SIC allocation inferred; workbook hold unaltered.",
+  "retained_inventory": {
+    "retained_wave03_observation_ids": [
+      "CG03-O005",
+      "CG03-O006",
+      "CG03-O007",
+      "CG03-O008",
+      "CG03-O057"
+    ],
+    "retained_Wave03_sources": [
+      "CG03-S02",
+      "CG03-S42",
+      "CG03-S43",
+      "CG03-S26"
+    ],
+    "retained_profile": "r4-priority-02 / p59-dwp exact URL and SHA recaptured; no fresh admission; p59-r4-priority-02 commercial cashable £340m and separately scoped £186m programme savings not combined or recounted",
+    "other_context": [
+      "r2 dwp-hpe",
+      "Wave05 and run15 Microsoft DWP Copilot",
+      "Wave03 dwp-future-debt (UK6 only); dwp-conversational-ai cancelled; synergy-shared-services"
+    ],
+    "programme_refs": [
+      "DWP_0028_1819-Q3",
+      "DWP_0013_2122-Q2",
+      "DWP_0217_2223-Q4",
+      "DWP_0029_2021-Q4",
+      "DWP_0304_2324-Q3",
+      "DFE_0017_2021-Q3",
+      "DWP_0042_2122-Q3"
+    ],
+    "eligibility": "One exact retained original revised evidence pin, no active Source owner/live approval verified. Historical PESA £14,759m/£14,890m outturn/plan only not statutory expense; no new claims from this."
+  },
+  "prior_authority": {
+    "prior_wave": 3,
+    "historical_audit": "P7.2 DWP Focused, Strategy and forces, 0 topic links; historical, not live verified",
+    "completeness": "Accepted current production contract and Source controls; proposed v2/PR audit as planning only; no claimed score",
+    "benchmark": "Reference discipline Lloyds/easyJet, not borrowed maturity"
+  }
+}

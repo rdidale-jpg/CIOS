@@ -1,0 +1,70 @@
+{
+  "run_index": 122,
+  "mission_id": "R122-NWG-dormant-assets-participant-flows",
+  "enterprise": "NatWest Group",
+  "candidate_binding": "Existing BK-ENT-002 NatWest Group. Three distinct named legal participants under RFL report NatWest Group heading; retain Coutts and Adam label/dash exceptions, no new enterprise identity.",
+  "counts": {
+    "groups": 9,
+    "new_candidate_groups": 9,
+    "revalidation_candidate_groups": 0,
+    "measure_positions": 18,
+    "context_items": 12,
+    "fact_context_items": 5,
+    "exception_items": 3,
+    "held_metadata_issues": 5,
+    "source_pairs": 3,
+    "requirement_rows": 58,
+    "field_domains": 7,
+    "verified_eligible_reuse_rows": 0,
+    "existing_profiles_strengthened_partial": 1,
+    "profile_full": 0,
+    "profile_role_only": 0
+  },
+  "closed_groups": 9,
+  "candidate_measure_positions": 18,
+  "context_items": 12,
+  "fact_context_items": 5,
+  "exact_sources": 3,
+  "requirements": 58,
+  "retained_reuse": "Same 3 R116 Lloyds exact original revisions with distinct NatWest legal participant selectors, 58 stable requirement anchors and seven fields; no eligible retained claim reuse.",
+  "retained_comparator_screen": {
+    "pairs": 983,
+    "cross": 33857,
+    "holds": 37279
+  },
+  "held_ids": [
+    "R122-NWG-H01",
+    "R122-NWG-H02",
+    "R122-NWG-H03",
+    "R122-NWG-H04",
+    "R122-NWG-H05"
+  ],
+  "prior_semantic_screen": {
+    "method": "Screened exact R122 parent historical typed metrics and R116 prior candidate rows. Matched R116 Lloyds originals with new distinct NatWest legal party scope, no same NatWest subject/participant/period/proposed metric axis; R110 HMT prior scheme role already contextual and is linked unchanged. Canonical novelty independent.",
+    "typed_axes_screened": 4628,
+    "retained_role_prior": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-natwest-context.json",
+      "qualification": "Prior HMT FY2022/23–24/25 reported scheme and dormant account transfer role but lack named participant and throughput; not re-authored."
+    },
+    "retained_R116_lloyds_observation_pointer": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-116-banking-certification-lloyds-observations.json",
+      "blob": "07df535af85cfd5e2392da49f3c11945896cdf2f",
+      "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+      "json_pointer": "$.records"
+    },
+    "source_screen_counts": {
+      "pairs": 983,
+      "cross": 33857,
+      "holds": 37279
+    }
+  },
+  "stages": {
+    "research": "Three exact official open original PDFs freshly double captured; nine whole factual candidate groups, 18 measure positions, 12 context items and five explicit held metadata issues; subject/period/scope distinct from R116 Lloyds. Existing partial depth only.",
+    "independent_original_review": "Open independent original checks: byte/hash, displayed integer/£ thousand and annual columns/period, exact role and scope, basis, duplication and conflicts.",
+    "source_admission": "Open independent Source owner/standing category scope, permitted operation, purpose/audience, rights, withdrawal/currentness; no grant by research.",
+    "canonical_binding": "Open independent exact current BK-ENT-002 subject and legal-entity bindings, dimensions and protected attribute catalogue.",
+    "model_acceptance": "Open independent historical process, accounting scope and role/relationship, industry model and conditional chart validation.",
+    "served_coverage": "Unchanged/unverified; native Landscape/Inside/Forces actual experience and source control readback pending.",
+    "certification_review": "Current trusted accepted independent assessment not exposed; gap-led planning only."
+  }
+}

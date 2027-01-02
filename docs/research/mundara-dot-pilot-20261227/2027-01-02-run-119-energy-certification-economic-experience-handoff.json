@@ -1,0 +1,211 @@
+{
+  "run_index": 119,
+  "wave": 7,
+  "slot_local": "2027-01-02T03:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "research_start_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "publication_main_verified": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "21925d6c4944b1c7173320ce0b152032eaeb2b7b",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "P6_1": {
+    "host": "Separate electricity and gas transmission, distribution, supply/generation, regulated and unregulated activities, policy and enabling roles. Preserve distinct group, legal licence, UK/GB/US reporting geography, actual vs allowed/estimated and monetary/physical bases. No global revenue or network totals as UK GVA or official SIC partition. Prior R113 US utility, Foyers/Sloy and retrofit holds unchanged. See exact strand scope and industry matrix.",
+    "linked_industry_matrix": "2027-01-02-run-119-energy-certification-industry-requirements-and-field-gap-matrix.json",
+    "enterprise_scope": {
+      "NG": "Existing National Grid group research route; separate New England Power Company legal electric transmission utility and US regulatory returns, not Boston Gas, UK business or consolidated group; rights/operation and comparable basis held independently.",
+      "SSE": "Existing SSE group route; scoped SSEN licensed distribution service/outage, response and remediation evidence; no attribution to SSE plc direct liability or other generation/business segments.",
+      "UKE": "UK Energy & Utilities industry route; separate Coal Authority (Mining Remediation Authority operating name) statutory legacy mining remediation, public safety/environment function and associated accounting scope, not current coal production, sector revenue or UK GVA."
+    },
+    "held_ONS": "No change."
+  },
+  "P6_2": {
+    "existing_subjects": {
+      "NG": "National Grid",
+      "SSE": "SSE",
+      "UKE": "UK Energy & Utilities"
+    },
+    "native_explanation_candidates": [
+      {
+        "strand": "NG",
+        "id": "R119-NG-C-VIEW",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Candidate Landscape: 2023–25 three discrete regulatory periods, separately labelled FERC/state basis, net income and assets with USD labels and exact drilldown; show assessment partition only 2024–25 with basis annotation, not GVA. Inside: associate service provider → utility transmission/maintenance roles → named payer relationship candidates, avoid implying topology or actual cash flows. Forces: dated historical personnel changes and mutual-assistance extension, no inferred strategic pressure, score or realised impact. No graphic for held/basis-mismatched values or unverified currentness. Require independent Source, model and served QA before implementation.",
+        "record": {
+          "artifact": "2027-01-02-run-119-energy-certification-national-grid-context.json",
+          "json_pointer": "$.context_items[11]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R119-NG-S-NEP23",
+            "location": "Physical PDF pp22–30, p157, pp179–182"
+          },
+          {
+            "source_id": "R119-NG-S-NEP24",
+            "location": "Physical PDF pp2–5,8,26–29"
+          },
+          {
+            "source_id": "R119-NG-S-NEP25",
+            "location": "Physical PDF pp1–4,8,25–28"
+          }
+        ],
+        "requirement_ids": [
+          "R77-NG-F02",
+          "R77-NG-F05",
+          "R77-NG-F06",
+          "R77-NG-F08",
+          "R77-NG-F11",
+          "R77-NG-F18",
+          "R77-NG-F19",
+          "R77-NG-F21",
+          "R77-NG-F22",
+          "R77-NG-M02",
+          "R77-NG-M03",
+          "R77-NG-M04",
+          "R77-NG-M05",
+          "R77-NG-M13",
+          "R77-NG-M19",
+          "R77-NG-M20",
+          "R77-NG-P02",
+          "R77-NG-P03",
+          "R77-NG-P04",
+          "R77-NG-P05",
+          "R77-NG-P06"
+        ],
+        "group_ids": [
+          "R119-NG-G-INCOME-2023",
+          "R119-NG-G-BALANCE-2023",
+          "R119-NG-G-FUNCTIONS-2023",
+          "R119-NG-G-REVENUE-MIX-2023",
+          "R119-NG-G-AFFILIATE-2023",
+          "R119-NG-G-INCOME-2024",
+          "R119-NG-G-BALANCE-2024",
+          "R119-NG-G-FUNCTIONS-2024",
+          "R119-NG-G-REVENUE-MIX-2024",
+          "R119-NG-G-AFFILIATE-2024",
+          "R119-NG-G-ASSESSMENT-MA-2024",
+          "R119-NG-G-ASSESSMENT-OTHER-2024",
+          "R119-NG-G-INCOME-2025",
+          "R119-NG-G-BALANCE-2025",
+          "R119-NG-G-FUNCTIONS-2025",
+          "R119-NG-G-REVENUE-MIX-2025",
+          "R119-NG-G-AFFILIATE-2025",
+          "R119-NG-G-ASSESSMENT-MA-2025",
+          "R119-NG-G-ASSESSMENT-OTHER-2025"
+        ]
+      },
+      {
+        "strand": "SSE",
+        "id": "R119-SSE-C-NATIVE",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "P6.2 candidate explanation: Landscape event card separates £13.10m already paid from £2.30m agreed (not paid); Inside role flow between DNO, consumers and supplier data dependency, with 36,168 due / 2,899 missing-record subset, call workload and average wait period. Forces dated incident → 2022 review → 2023 rules → 2025 determination → 2026 erratum; retain estimated benefits and corrected licence allocations as HOLD. Use clear labels, unit and period, no stacked subsets, no ranking or generic claim of present compliance. Drill to exact original row, source rights, revision, reviewed scope. No graphic until reviewed/model/served evidence accepted.",
+        "record": {
+          "artifact": "2027-01-02-run-119-energy-certification-sse-context.json",
+          "json_pointer": "$.context_items[18]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R119-SSE-S-FINAL22",
+            "location": "p9 and p36 group facts"
+          },
+          {
+            "source_id": "R119-SSE-S-E3C22",
+            "location": "p30 table"
+          },
+          {
+            "source_id": "R119-SSE-S-ERR26",
+            "location": "pp3–5 correction"
+          }
+        ],
+        "requirement_ids": [
+          "R77-SSE-F04",
+          "R77-SSE-F05",
+          "R77-SSE-F12",
+          "R77-SSE-F20",
+          "R77-SSE-F21",
+          "R77-SSE-F22",
+          "R77-SSE-F24",
+          "R77-SSE-F29",
+          "R77-SSE-F30",
+          "R77-SSE-M03",
+          "R77-SSE-M05",
+          "R77-SSE-M13",
+          "R77-SSE-M19",
+          "R77-SSE-M20",
+          "R77-SSE-P02",
+          "R77-SSE-P03",
+          "R77-SSE-P07"
+        ],
+        "group_ids": [
+          "R119-SSE-G-PAID",
+          "R119-SSE-G-CALLS",
+          "R119-SSE-G-DUE",
+          "R119-SSE-G-RECORDS"
+        ]
+      },
+      {
+        "strand": "UKE",
+        "id": "R119-UKE-C18",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Landscape: separate bars for yearly ordinary operating expenditure before provision changes and financing grant, labelled accounting/financing and legal body scope; no single additive stream or entire industry spending. Separate point-in-time stacked provision categories with carrying basis and explicit non-cash caveat; drill-down by year to exact rows. Inside: map statutory sponsor→remediation/permissions→environment/water/rail partners and data-monitoring/heat-enabling lane, no unsupported suppliers or customer volumes. Forces: distinguish climate/legacy hazard changes, actual workload and denominator caveats, long-term funded obligations; explain why gross account movements differ from cash. No cross-year timeliness trend graphic with incompatible denominator.",
+        "record": {
+          "artifact": "2027-01-02-run-119-energy-certification-industry-context.json",
+          "json_pointer": "$.context_items[17]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R119-UKE-S-fin24",
+            "location": "Printed pp93–95,121"
+          },
+          {
+            "source_id": "R119-UKE-S-fin25",
+            "location": "SoCNE, SoCF, Note_13"
+          },
+          {
+            "source_id": "R119-UKE-S-fin26",
+            "location": "SoCNE, SoCF, Note_12"
+          },
+          {
+            "source_id": "R119-UKE-S-perf26",
+            "location": "Operational roles, heat case study; actual resolution scorecard"
+          }
+        ],
+        "requirement_ids": [
+          "UKE-03",
+          "UKE-04",
+          "UKE-05",
+          "UKE-06",
+          "UKE-11",
+          "UKE-12",
+          "UKE-16",
+          "UKE-17",
+          "UKE-18",
+          "UKE-19",
+          "UKE-21",
+          "UKE-22",
+          "UKE-23"
+        ],
+        "group_ids": [
+          "R119-UKE-G-FY2024-ACCRUAL",
+          "R119-UKE-G-FY2024-CASH",
+          "R119-UKE-G-FY2024-STOCK",
+          "R119-UKE-G-FY2024-TIMELINESS",
+          "R119-UKE-G-FY2024-FTE",
+          "R119-UKE-G-FY2025-ACCRUAL",
+          "R119-UKE-G-FY2025-CASH",
+          "R119-UKE-G-FY2025-STOCK",
+          "R119-UKE-G-FY2026-ACCRUAL",
+          "R119-UKE-G-FY2026-CASH",
+          "R119-UKE-G-FY2026-STOCK"
+        ]
+      }
+    ],
+    "field_matrix": "2027-01-02-run-119-energy-certification-requirements-and-field-gap-matrix.json",
+    "qualification": "Candidate wording/graphics only; HUS, exact drilldown, scope and period; no unsupported scores, rankings, commercial intent or cross-denominator comparisons."
+  },
+  "handoff_only": true
+}

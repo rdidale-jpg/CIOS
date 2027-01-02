@@ -1,0 +1,116 @@
+{
+  "records": [
+    {
+      "id": "R99-UKA-G-FY23-CDRL",
+      "enterprise": "UK Commercial Aviation",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "cases_opened",
+          "scope": "CAA scheme subtotal: CDRL (AviationADR)",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "CAA reported total cases opened, excluding the separately stated opened-and-rejected column",
+          "unit": "cases",
+          "value": "35147"
+        },
+        {
+          "metric": "cases_closed",
+          "scope": "CAA scheme subtotal: CDRL (AviationADR)",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "CAA reported total cases closed, including adjudicated and rejected/discontinued case closures",
+          "unit": "cases",
+          "value": "19363"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-FY23",
+          "location": "p.1 Total CDRL row; Total cases opened and Total cases closed columns"
+        }
+      ]
+    },
+    {
+      "id": "R99-UKA-G-FY23-CEDR",
+      "enterprise": "UK Commercial Aviation",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "cases_opened",
+          "scope": "CAA scheme subtotal: CEDR",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "CAA reported total cases opened, excluding the separately stated opened-and-rejected column",
+          "unit": "cases",
+          "value": "6930"
+        },
+        {
+          "metric": "cases_closed",
+          "scope": "CAA scheme subtotal: CEDR",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "CAA reported total cases closed, including adjudicated and rejected/discontinued case closures",
+          "unit": "cases",
+          "value": "6850"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-FY23",
+          "location": "p.1 Total CEDR row; Total cases opened and Total cases closed columns"
+        }
+      ]
+    },
+    {
+      "id": "R99-UKA-G-FY23-PACT",
+      "enterprise": "UK Commercial Aviation",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "cases_opened",
+          "scope": "CAA scheme subtotal: CAA Passenger Advice and Complaints Team (PACT)",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "CAA reported total cases opened, excluding the separately stated opened-and-rejected column",
+          "unit": "cases",
+          "value": "3534"
+        },
+        {
+          "metric": "cases_closed",
+          "scope": "CAA scheme subtotal: CAA Passenger Advice and Complaints Team (PACT)",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "CAA reported total cases closed, including adjudicated and rejected/discontinued case closures",
+          "unit": "cases",
+          "value": "3028"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-FY23",
+          "location": "p.2 Total PACT row; Total cases opened and Total cases closed columns"
+        }
+      ]
+    },
+    {
+      "id": "R99-UKA-G-FY25-CEDR-SERVICE",
+      "enterprise": "UK Commercial Aviation",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "complaints_received",
+          "scope": "CEDR aviation ADR scheme own-service complaints (not underlying complaints against airlines/airports)",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "Reviewer Table 12 reported number of service complaints about the ADR scheme",
+          "unit": "count",
+          "value": "24"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R99-UKA-S-review",
+          "location": "printed p.63 Table 12 Number of service complaints received by CEDR by type"
+        }
+      ]
+    }
+  ]
+}

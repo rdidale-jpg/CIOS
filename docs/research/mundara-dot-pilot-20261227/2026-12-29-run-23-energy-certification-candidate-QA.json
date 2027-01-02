@@ -1,0 +1,88 @@
+{
+  "source_counts": {
+    "exact_revision_pairs": 69,
+    "evidence_linked_pairs": 65,
+    "previously_indexed_exact_pairs": 5,
+    "new_exact_pairs_not_in_prior_index": 64,
+    "current_bundled_exact_pairs": 0,
+    "same_literal_url_changed_digest_pairs": 2,
+    "within_slot_same_digest_different_url_pairs": 2,
+    "unresolved_aliases": 0,
+    "candidate_only": true
+  },
+  "group_records": 60,
+  "group_dispositions": {
+    "NG": {
+      "materially_new_revised_or_mixed_candidate": 19,
+      "revalidation_only": 1
+    },
+    "SSE": {
+      "materially_new_revised_or_mixed_candidate": 28
+    },
+    "UKE": {
+      "materially_new_revised_or_mixed_candidate": 9,
+      "held_only": 3
+    }
+  },
+  "group_missing_locator_or_revision": [],
+  "typed_indexes": {
+    "NG": {
+      "metric_rows": 342,
+      "distinct_local_pointers": 342,
+      "candidate_review": 334,
+      "retained_or_revalidation": 8
+    },
+    "SSE": {
+      "metric_rows": 274,
+      "distinct_local_pointers": 274,
+      "candidate_review": 221,
+      "retained_or_revalidation": 44,
+      "historical_superseded_excluded": 5,
+      "held_or_missing": 4
+    },
+    "UKE": {
+      "metric_rows": 926,
+      "distinct_local_pointers": 926,
+      "retained_or_revalidation": 106,
+      "candidate_review": 652,
+      "held_or_missing": 168
+    }
+  },
+  "retained_counts": {
+    "verified_repository_paths": 237,
+    "main_paths": 179,
+    "pilot_paths": 45,
+    "calibration_paths": 13,
+    "local_exact_hash_reuse_paths": 110,
+    "prior_energy_observation_groups": 442,
+    "distinct_prior_energy_observation_group_ids": 442,
+    "national_grid_prior_primary_groups": 34,
+    "sse_prior_primary_groups": 53,
+    "focus_linked_observation_groups": 137,
+    "archival_pointer_records": 606,
+    "archival_pointer_trace_count": 1009,
+    "prior_exact_source_pairs": 451,
+    "incomplete_source_url_keys": 70,
+    "source_trace_occurrences": 1653,
+    "bundled_exact_state_count": {
+      "not_listed": 434,
+      "current": 17
+    },
+    "all_current_main_bundled_lifecycle_rows": {
+      "current": 301,
+      "superseded": 3
+    },
+    "exact_p70_energy_source_rows": 66,
+    "p70_energy_existing_routes": 17,
+    "p70_energy_profile_role_records": 21,
+    "p72_historical_energy_routes": 17,
+    "retained_conditional_projection_rows": 36,
+    "direct_or_linked_energy_projection_rows": 29,
+    "cross_context_projection_rows": 7,
+    "wave04_archive_retained_records": 22,
+    "wave04_archive_retained_claims": 28,
+    "retained_relationship_pointers": 9,
+    "prior_field_gap_rows": 42
+  },
+  "candidate_only": "No coverage percentage, independent admission/model/served/review not established. Only records not held-only or revalidation-only count as materially new/revised/mixed groups, individual metrics retain separate dispositions. Cannot assert global unique new claims until live/archival semantic owner review."
+}

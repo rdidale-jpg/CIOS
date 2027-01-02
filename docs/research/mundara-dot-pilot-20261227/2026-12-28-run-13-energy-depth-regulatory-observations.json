@@ -1,0 +1,2885 @@
+{
+  "run_index": 13,
+  "date": "2026-12-28",
+  "strand": "Ofgem",
+  "disposition": "research-only, no eligible or rendered claim",
+  "observations": [
+    {
+      "id": "D13-REG-SSE01",
+      "entities": [
+        "SSE"
+      ],
+      "field": "identity and legal/reporting perimeter",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-licences",
+          "locator": "PDF pp1,26–27, licensee rows"
+        },
+        {
+          "source_id": "D13-REG-S-edannual",
+          "locator": "PDF p4; appendix licence mapping"
+        },
+        {
+          "source_id": "D13-REG-S-shetfd",
+          "locator": "PDF p5 §1.1"
+        },
+        {
+          "source_id": "D13-REG-S-octsurvey",
+          "locator": "PDF pp6–7 sample base (OVO including SSE brand)"
+        }
+      ],
+      "reporting_period": "2026-09-30 as-of licence register",
+      "scope": "GB licensed network legal holders and SSE non-domestic supply route",
+      "observation": "Distinguish Scottish Hydro Electric Transmission plc (SC213461, transmission) from Scottish Hydro Electric Power Distribution plc (SC213460, distribution) and Southern Electric Power Distribution plc (04094290, distribution). SSE Energy Supply Ltd (03757502) is listed as non-domestic electricity supply. OVO group consumer survey brand includes SSE but is not SSE plc network performance.",
+      "metrics": [],
+      "limitations": "Licence grant/listing is not current activity volume or parent ownership proof. Do not map SSE legacy retail brand to SSE plc supply, or transmission to distribution. Legal accounts and ownership percentages separate.",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "Three licence boxes linked to SSE existing profile, plus separate non-domestic supply; no ownership edge not already verified.",
+        "explanatory_wording": "Different legal licence holders perform different network and retail roles.",
+        "drill_down": "Licence list pp1,26–27; company accounts and corporate structure; Octopus survey base p6 for OVO legacy brand."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-licences",
+          "identity": "DOT13-S-d3c98d197f57ed65b2b8",
+          "exact_locator": "PDF pp1,26–27, licensee rows",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-edannual",
+          "identity": "DOT13-S-3273ddebf1cd163a6dee",
+          "exact_locator": "PDF p4; appendix licence mapping",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-shetfd",
+          "identity": "DOT13-S-dfcb4736774a0ab3ca5a",
+          "exact_locator": "PDF p5 §1.1",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-octsurvey",
+          "identity": "DOT13-S-7bd7cafb0a35cf555379",
+          "exact_locator": "PDF pp6–7 sample base (OVO including SSE brand)",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Licence grant/listing is not current activity volume or parent ownership proof. Do not map SSE legacy retail brand to SSE plc supply, or transmission to distribution. Legal accounts and ownership percentages separate.",
+      "presentation_candidate": {
+        "screen": "Landscape",
+        "graphic": "Three licence boxes linked to SSE existing profile, plus separate non-domestic supply; no ownership edge not already verified.",
+        "explanatory_wording": "Different legal licence holders perform different network and retail roles.",
+        "drill_down": "Licence list pp1,26–27; company accounts and corporate structure; Octopus survey base p6 for OVO legacy brand."
+      },
+      "deduplication_note": "Independent regulator role and distinct distribution/supply legal licences; SHET legal identifier already D13-SSE-01, no duplicate identity. OVO survey legacy SSE brand separate.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE02",
+      "entities": [
+        "SSE"
+      ],
+      "field": "multi-period economics and reconciliations",
+      "classification": "dated regulator determination, additional cost structure from retained exact source",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-shetfd",
+          "locator": "PDF pp6,31–32 Tables 1,14; §5.2"
+        },
+        {
+          "source_id": "D13-REG-S-errata",
+          "locator": "FD Errata [trailing space] rows 34,173"
+        }
+      ],
+      "reporting_period": "2026-04-01–2031-03-31",
+      "scope": "SHET electricity transmission licence, north Scotland; not SSE consolidated group",
+      "observation": "Beyond the previously captured core baseline, final cost activities are non-load capex 1,293.3; non-operational capex 390.1; network operating 341.3; business support 698.3; closely associated indirects 607.8; other 130.0. Separate ex ante allowances include pre-construction 492.3, innovation 24.0, pass-through 487.5, UIOLI 874.9 and volume drivers 350.8; published ex ante total 5,690.4.",
+      "metrics": [
+        {
+          "measure": "core allowance composition",
+          "value": [
+            1293.3,
+            390.1,
+            341.3,
+            698.3,
+            607.8,
+            130
+          ],
+          "unit": "GBP million",
+          "basis": "2023/24 prices; forecast controllable excluding RPEs; above order"
+        },
+        {
+          "measure": "additional ex ante categories",
+          "value": [
+            492.3,
+            24,
+            487.5,
+            874.9,
+            350.8
+          ],
+          "unit": "GBP million",
+          "basis": "2023/24 prices; above order"
+        },
+        {
+          "measure": "ex ante total",
+          "value": 5690.4,
+          "unit": "GBP million",
+          "basis": "regulator-determined allowance; includes core"
+        }
+      ],
+      "limitations": "Do not count prior EN04-SSE06 core 3,460.7 anew. Rounded child sum 3,460.8 vs 3,460.7 source; ex ante children plus core 5,690.2 vs 5,690.4. Use published totals; no spend/contract/revenue. Errata updated PCF and cost tables; exact source bytes match Wave04 corrected PDF.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Separate bar chart ex ante categories with core inset; avoid adding nested totals.",
+        "explanatory_wording": "Regulated network funding has baseline and distinct conditional components.",
+        "drill_down": "Tables 1 and 14, errata, ASTI and later modifications."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-shetfd",
+          "identity": "DOT13-S-dfcb4736774a0ab3ca5a",
+          "exact_locator": "PDF pp6,31–32 Tables 1,14; §5.2",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-errata",
+          "identity": "DOT13-S-291a106c0034ddf74a38",
+          "exact_locator": "FD Errata [trailing space] rows 34,173",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not count prior EN04-SSE06 core 3,460.7 anew. Rounded child sum 3,460.8 vs 3,460.7 source; ex ante children plus core 5,690.2 vs 5,690.4. Use published totals; no spend/contract/revenue. Errata updated PCF and cost tables; exact source bytes match Wave04 corrected PDF.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Separate bar chart ex ante categories with core inset; avoid adding nested totals.",
+        "explanatory_wording": "Regulated network funding has baseline and distinct conditional components.",
+        "drill_down": "Tables 1 and 14, errata, ASTI and later modifications."
+      },
+      "deduplication_note": "New Ofgem final cost activity and ex ante components; EN04-SSE06 core allowance baseline retained, exact source revalidated.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE03",
+      "entities": [
+        "SSE"
+      ],
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-shetfd",
+          "locator": "PDF p9 Table 5; errata corrected financing table"
+        },
+        {
+          "source_id": "D13-REG-S-errata",
+          "locator": "FD Errata row 258"
+        }
+      ],
+      "reporting_period": "2026-04-01–2031-03-31",
+      "scope": "SHET electricity transmission licence, north Scotland; not SSE consolidated group",
+      "observation": "SHET’s regulatory capital structure uses 55% notional gearing, 5.70% equity return and 5.61% semi-nominal cost of debt; published semi-nominal WACC is 5.65%.",
+      "metrics": [
+        {
+          "measure": "notional gearing",
+          "value": 55,
+          "unit": "%",
+          "basis": "regulatory assumption"
+        },
+        {
+          "measure": "cost equity",
+          "value": 5.7,
+          "unit": "%",
+          "basis": "regulatory real equity"
+        },
+        {
+          "measure": "cost debt",
+          "value": 5.61,
+          "unit": "%",
+          "basis": "semi nominal"
+        },
+        {
+          "measure": "WACC",
+          "value": 5.65,
+          "unit": "%",
+          "basis": "semi nominal"
+        }
+      ],
+      "limitations": "Not actual SSE financing cost, gearing, equity return or market discount rate. Errata removed RoRE ranges; no range reconstructed.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Two financing legs with notional weights; no actual valuation chart.",
+        "explanatory_wording": "Regulatory financing assumptions are not actual group funding costs.",
+        "drill_down": "Table 5 and Finance Annex, other separate legal statements."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-shetfd",
+          "identity": "DOT13-S-dfcb4736774a0ab3ca5a",
+          "exact_locator": "PDF p9 Table 5; errata corrected financing table",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-errata",
+          "identity": "DOT13-S-291a106c0034ddf74a38",
+          "exact_locator": "FD Errata row 258",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not actual SSE financing cost, gearing, equity return or market discount rate. Errata removed RoRE ranges; no range reconstructed.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Two financing legs with notional weights; no actual valuation chart.",
+        "explanatory_wording": "Regulatory financing assumptions are not actual group funding costs.",
+        "drill_down": "Table 5 and Finance Annex, other separate legal statements."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE04",
+      "entities": [
+        "SSE"
+      ],
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-rore",
+          "locator": "SHET!D102:H107,J102:K107; header D100:K101"
+        },
+        {
+          "source_id": "D13-REG-S-etannual",
+          "locator": "PDF pp36–38 regulatory adjustment context"
+        }
+      ],
+      "reporting_period": "FY2021/22–FY2024/25 actual; FY2025/26 forecast",
+      "scope": "SHET electricity transmission licence, north Scotland; not SSE consolidated group",
+      "observation": "RFPR cumulative actual to March 2025 was 3,467.485826 versus adjusted allowance 4,029.511945; gross outperformance 562.026119 before enduring-value adjustments of −229.538068, yielding 332.488052. FY2024/25 alone adjusted underperformance was −62.608834. Full five-year 2025/26 forecast adjusted outperformance was 106.745513, not actual final.",
+      "metrics": [
+        {
+          "measure": "actual annual totex FY22–25",
+          "value": [
+            602.421864,
+            531.603253,
+            867.204412,
+            1466.256297
+          ],
+          "unit": "GBP million",
+          "basis": "2018/19 prices; four actual periods"
+        },
+        {
+          "measure": "annual adjusted allowance FY22–25",
+          "value": [
+            727.119683,
+            770.449147,
+            962.882133,
+            1569.060983
+          ],
+          "unit": "GBP million",
+          "basis": "2018/19 prices; regulatory allowance"
+        },
+        {
+          "measure": "cumulative actual less allowances sign-adjusted",
+          "value": 562.026119,
+          "unit": "GBP million",
+          "basis": "allowance minus actual; pre adjustments"
+        },
+        {
+          "measure": "enduring-value adjustments",
+          "value": -229.538068,
+          "unit": "GBP million",
+          "basis": "2018/19 prices; cumulative actual"
+        },
+        {
+          "measure": "net regulatory adjusted outperformance",
+          "value": 332.488052,
+          "unit": "GBP million",
+          "basis": "actual cumulative; positive = under allowance"
+        },
+        {
+          "measure": "full period adjusted outperformance",
+          "value": 106.745513,
+          "unit": "GBP million",
+          "basis": "forecast; not final outturn"
+        }
+      ],
+      "limitations": "RFPR adjustments differ from operational performance annual report forecasts; do not equate to realised savings, cash or profit, or sum with ED2 using other price basis. March 2026 outturn not present.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Waterfall only for allowance minus actual plus adjustments; actual and forecast separated.",
+        "explanatory_wording": "Transmission regulatory outperformance must account for timing and enduring-value adjustments.",
+        "drill_down": "Named RFPR cells; annual report narrative; updated final RFPR when available."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-rore",
+          "identity": "DOT13-S-3ca875a9fba6aeb85a8d",
+          "exact_locator": "SHET!D102:H107,J102:K107; header D100:K101",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-etannual",
+          "identity": "DOT13-S-06b8b5b0aec47c2e4586",
+          "exact_locator": "PDF pp36–38 regulatory adjustment context",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "RFPR adjustments differ from operational performance annual report forecasts; do not equate to realised savings, cash or profit, or sum with ED2 using other price basis. March 2026 outturn not present.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Waterfall only for allowance minus actual plus adjustments; actual and forecast separated.",
+        "explanatory_wording": "Transmission regulatory outperformance must account for timing and enduring-value adjustments.",
+        "drill_down": "Named RFPR cells; annual report narrative; updated final RFPR when available."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE05",
+      "entities": [
+        "SSE"
+      ],
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-rore",
+          "locator": "SHET!D11:H34,J11:K34 rows 11,31–34; SSE!D12:H35,J12:K35 rows 12,32–35"
+        }
+      ],
+      "reporting_period": "FY2021/22–FY2024/25 actual; FY2025/26 forecast; FY2023/24–FY2024/25 actual, FY2025/26–FY2027/28 forecast",
+      "scope": "Separate SHET transmission and SSE distribution regulatory group (notional gearing)",
+      "observation": "SHET cumulative operational RoRE 6.82%, including financing and tax 11.40%; its FY2024/25 values 4.58%, 7.15%. ED group cumulative operational RoRE 4.18%, including financing/tax 10.66%; FY2024/25 2.50%, 6.47%. Difference reflects allowed return, totex, incentives, finance and tax.",
+      "metrics": [
+        {
+          "measure": "SHET allowed equity/operational/all-in cumulative",
+          "value": [
+            4.7161,
+            6.8204,
+            11.3974
+          ],
+          "unit": "%",
+          "basis": "notional gearing; cumulative to FY25"
+        },
+        {
+          "measure": "SHET operational/all-in FY25",
+          "value": [
+            4.5757,
+            7.1505
+          ],
+          "unit": "%",
+          "basis": "notional gearing; year actual"
+        },
+        {
+          "measure": "ED allowed equity/operational/all-in cumulative",
+          "value": [
+            5.4389,
+            4.1762,
+            10.6604
+          ],
+          "unit": "%",
+          "basis": "notional gearing cumulative; different control period"
+        },
+        {
+          "measure": "ED operational/all-in FY25",
+          "value": [
+            2.4984,
+            6.4658
+          ],
+          "unit": "%",
+          "basis": "notional gearing actual"
+        }
+      ],
+      "limitations": "Separate price controls and periods; not group ROI or equity market performance. Ofgem notes debt allowance effects from high inflation; do not infer execution strength from all-in return. Values converted percentages from workbook decimal.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Paired regulatory return components; no cross-period aggregate.",
+        "explanatory_wording": "Operational and financing returns tell different stories.",
+        "drill_down": "RFPR source tabs and methodology; actual-gear figures separate."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-rore",
+          "identity": "DOT13-S-3ca875a9fba6aeb85a8d",
+          "exact_locator": "SHET!D11:H34,J11:K34 rows 11,31–34; SSE!D12:H35,J12:K35 rows 12,32–35",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Separate price controls and periods; not group ROI or equity market performance. Ofgem notes debt allowance effects from high inflation; do not infer execution strength from all-in return. Values converted percentages from workbook decimal.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Paired regulatory return components; no cross-period aggregate.",
+        "explanatory_wording": "Operational and financing returns tell different stories.",
+        "drill_down": "RFPR source tabs and methodology; actual-gear figures separate."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE06",
+      "entities": [
+        "SSE"
+      ],
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-rore",
+          "locator": "SSE!D103:H126,J103:K126, group rows 103–108; SSEH 112–117; SSES 121–126"
+        },
+        {
+          "source_id": "D13-REG-S-edannual",
+          "locator": "PDF pp33–34 Table 15; narrative"
+        }
+      ],
+      "reporting_period": "FY2023/24–FY2024/25 actual, FY2025/26–FY2027/28 forecast",
+      "scope": "SSEN electricity distribution: SSEH and SSES licences; separate from SHET and SSE group",
+      "observation": "RFPR actual FY24/25 annual totex 811.026906 versus allowance 720.985441; two-year cumulative actual 1,482.830094 versus allowance 1,432.978574, underperformance −49.851519. SSEH cumulative underperformance −27.440571 and SSES −22.410949. Full period forecast −221.149675, not delivered. Ofgem annual report associates early overspend with transformation/enabling works and requires better outputs.",
+      "metrics": [
+        {
+          "measure": "annual cumulative actuals FY24,FY25",
+          "value": [
+            671.803187,
+            811.026906
+          ],
+          "unit": "GBP million",
+          "basis": "2020/21 prices"
+        },
+        {
+          "measure": "annual allowance FY24,FY25",
+          "value": [
+            711.993133,
+            720.985441
+          ],
+          "unit": "GBP million",
+          "basis": "2020/21 prices"
+        },
+        {
+          "measure": "group cumulative underperformance",
+          "value": -49.851519,
+          "unit": "GBP million",
+          "basis": "allowance minus actual; no enduring adjustments"
+        },
+        {
+          "measure": "licence underperformance",
+          "value": [
+            -27.440571,
+            -22.410949
+          ],
+          "unit": "GBP million",
+          "basis": "SSEH,SSES same basis"
+        },
+        {
+          "measure": "full ED2 forecast",
+          "value": -221.149675,
+          "unit": "GBP million",
+          "basis": "not actual"
+        }
+      ],
+      "limitations": "Annual report Table15 values £1,482m vs £1,432m are rounded/different workbook version (not exact same). RFPR precision preserved, distinguish source resolution; no extrapolation to group spend.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Actual-year allowance vs totex bars, forecast in separate panel.",
+        "explanatory_wording": "Distribution overspend to date is concentrated in both local licences, not an SSE group profit figure.",
+        "drill_down": "RFPR exact licence cells; ED annual narrative and next reporting year."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-rore",
+          "identity": "DOT13-S-3ca875a9fba6aeb85a8d",
+          "exact_locator": "SSE!D103:H126,J103:K126, group rows 103–108; SSEH 112–117; SSES 121–126",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-edannual",
+          "identity": "DOT13-S-3273ddebf1cd163a6dee",
+          "exact_locator": "PDF pp33–34 Table 15; narrative",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Annual report Table15 values £1,482m vs £1,432m are rounded/different workbook version (not exact same). RFPR precision preserved, distinguish source resolution; no extrapolation to group spend.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Actual-year allowance vs totex bars, forecast in separate panel.",
+        "explanatory_wording": "Distribution overspend to date is concentrated in both local licences, not an SSE group profit figure.",
+        "drill_down": "RFPR exact licence cells; ED annual narrative and next reporting year."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE07",
+      "entities": [
+        "SSE"
+      ],
+      "field": "functions/customer and service flows",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-edannual",
+          "locator": "PDF pp17–18 Tables 8,9; Figure 6/7 and service standards"
+        }
+      ],
+      "reporting_period": "FY2023/24–FY2024/25",
+      "scope": "SSEN electricity distribution: SSEH and SSES licences; separate from SHET and SSE group",
+      "observation": "SSES major connections score improved from 7.14 to 7.92 against penalty threshold 7.41, moving from £0.74m penalty to none; meanwhile SSES failure rate on guaranteed connection standards worsened from 4.03% to 4.11%. New minor-connection self-service was introduced FY25 and expansion to service alterations planned FY26. SSEN GSoP compensation £0.86m, 18% lower.",
+      "metrics": [
+        {
+          "measure": "major connection score",
+          "value": [
+            7.14,
+            7.92
+          ],
+          "unit": "score",
+          "basis": "Ofgem MCI FY24,FY25"
+        },
+        {
+          "measure": "MCI threshold",
+          "value": 7.41,
+          "unit": "score",
+          "basis": "penalty-only regulatory mechanism"
+        },
+        {
+          "measure": "major connection penalty",
+          "value": [
+            0.74,
+            0
+          ],
+          "unit": "GBP million",
+          "basis": "FY24,FY25"
+        },
+        {
+          "measure": "GSoP failed cases",
+          "value": [
+            4.03,
+            4.11
+          ],
+          "unit": "%",
+          "basis": "SSES FY24,FY25"
+        },
+        {
+          "measure": "group GSoP payments",
+          "value": 0.86,
+          "unit": "GBP million",
+          "basis": "FY25 group approximate"
+        }
+      ],
+      "limitations": "Separate complex connection survey from guaranteed service standard case count; no net compensation/profit inference. Self-service current production scope not checked after 2025.",
+      "presentation": {
+        "screen": "Inside/Forces",
+        "graphic": "Two small-multiple trend panels (scores and failure rate) plus regulatory thresholds.",
+        "explanatory_wording": "Complex connection service improved while another obligation worsened; self-service is one intervention.",
+        "drill_down": "Tables 8/9; future year outcome and accountable executive."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-edannual",
+          "identity": "DOT13-S-3273ddebf1cd163a6dee",
+          "exact_locator": "PDF pp17–18 Tables 8,9; Figure 6/7 and service standards",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Separate complex connection survey from guaranteed service standard case count; no net compensation/profit inference. Self-service current production scope not checked after 2025.",
+      "presentation_candidate": {
+        "screen": "Inside/Forces",
+        "graphic": "Two small-multiple trend panels (scores and failure rate) plus regulatory thresholds.",
+        "explanatory_wording": "Complex connection service improved while another obligation worsened; self-service is one intervention.",
+        "drill_down": "Tables 8/9; future year outcome and accountable executive."
+      },
+      "deduplication_note": "Regulatory SSES major connection score and service guarantee rather than issuer aggregate service score D13-SSE-24.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE08",
+      "entities": [
+        "SSE"
+      ],
+      "field": "functions/customer and service flows",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-edannual",
+          "locator": "PDF pp16–17 TTC discussion; pp20–22 CSS and complaint metric; Table 5 p12"
+        }
+      ],
+      "reporting_period": "FY2023/24–FY2024/25",
+      "scope": "SSEN electricity distribution: SSEH and SSES licences; separate from SHET and SSE group",
+      "observation": "SSEH earned 100% of possible time-to-connect rewards in each year; SSES earned only 9% per report narrative. SSES customer satisfaction scores decreased 8.46→8.39. Ofgem records highest SSES complaint volumes but threshold performance met; SSEN attributes volume partly to inclusive logging, and complaints-reduction initiatives show reported early 14% YoY reduction.",
+      "metrics": [
+        {
+          "measure": "SSEH TTC reward share",
+          "value": 100,
+          "unit": "%",
+          "basis": "possible reward each year"
+        },
+        {
+          "measure": "SSES TTC reward share",
+          "value": 9,
+          "unit": "%",
+          "basis": "as reported in FY25 narrative"
+        },
+        {
+          "measure": "SSES customer satisfaction score",
+          "value": [
+            8.46,
+            8.39
+          ],
+          "unit": "score",
+          "basis": "FY24,FY25"
+        }
+      ],
+      "limitations": "National geography differences and complaint categorisation prevent simple performance ranking. Early reduction issuer explanation cited by regulator, not audited causal finding. No full customer journey or resolved volumes. The 9% TTC share is stated in regulatory narrative; verify precise cumulative/annual basis in supporting data before comparisons.",
+      "presentation": {
+        "screen": "Inside/Forces",
+        "graphic": "Parallel target-relative TTC and CSS charts; no complaint rank unless definitions match.",
+        "explanatory_wording": "SSEN has different regional outcomes; complaint counts depend on logging practices.",
+        "drill_down": "Tables 5/7 and Figures 5/10/12; complaint definitions and transformation outcome."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-edannual",
+          "identity": "DOT13-S-3273ddebf1cd163a6dee",
+          "exact_locator": "PDF pp16–17 TTC discussion; pp20–22 CSS and complaint metric; Table 5 p12",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "National geography differences and complaint categorisation prevent simple performance ranking. Early reduction issuer explanation cited by regulator, not audited causal finding. No full customer journey or resolved volumes. The 9% TTC share is stated in regulatory narrative; verify precise cumulative/annual basis in supporting data before comparisons.",
+      "presentation_candidate": {
+        "screen": "Inside/Forces",
+        "graphic": "Parallel target-relative TTC and CSS charts; no complaint rank unless definitions match.",
+        "explanatory_wording": "SSEN has different regional outcomes; complaint counts depend on logging practices.",
+        "drill_down": "Tables 5/7 and Figures 5/10/12; complaint definitions and transformation outcome."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE09",
+      "entities": [
+        "SSE"
+      ],
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-edannual",
+          "locator": "PDF p12 Table 5 cumulative incentive breakdown; pp7,11 FY25 summary"
+        }
+      ],
+      "reporting_period": "FY2023/24–FY2024/25",
+      "scope": "SSEN electricity distribution: SSEH and SSES licences; separate from SHET and SSE group",
+      "observation": "Cumulative Ofgem distribution incentive outcome −£12.26m: interruption −17.98, time-to-connect +2.18, major connection −0.74, satisfaction −5.92, complaints 0, vulnerability +2.74, distribution-system operation +7.46; FY25 net −0.82m improved from prior.",
+      "metrics": [
+        {
+          "measure": "cumulative incentive components",
+          "value": [
+            -17.98,
+            2.18,
+            -0.74,
+            -5.92,
+            0,
+            2.74,
+            7.46
+          ],
+          "unit": "GBP million",
+          "basis": "2020/21 price base unless indicated, as reported; above order"
+        },
+        {
+          "measure": "cumulative net",
+          "value": -12.26,
+          "unit": "GBP million",
+          "basis": "rounded source total"
+        },
+        {
+          "measure": "FY25 net",
+          "value": -0.82,
+          "unit": "GBP million",
+          "basis": "indicative revenue incentive, not cash payment"
+        }
+      ],
+      "limitations": "Components sum −12.26; regulatory incentives not company operating profit; exact revenue workbook timing/later adjustments subject to review. The customer frustration evidence in SSE07/08 different measures, not separate financial totals.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Diverging bars additive only within Table 5.",
+        "explanatory_wording": "Network financial incentives reward or penalise specific outcomes.",
+        "drill_down": "Table 5 outcome-to-metric definitions; reopeners and actual accounts."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-edannual",
+          "identity": "DOT13-S-3273ddebf1cd163a6dee",
+          "exact_locator": "PDF p12 Table 5 cumulative incentive breakdown; pp7,11 FY25 summary",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Components sum −12.26; regulatory incentives not company operating profit; exact revenue workbook timing/later adjustments subject to review. The customer frustration evidence in SSE07/08 different measures, not separate financial totals.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Diverging bars additive only within Table 5.",
+        "explanatory_wording": "Network financial incentives reward or penalise specific outcomes.",
+        "drill_down": "Table 5 outcome-to-metric definitions; reopeners and actual accounts."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE10",
+      "entities": [
+        "SSE"
+      ],
+      "field": "technology and dependencies",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-edannual",
+          "locator": "PDF pp28–29 NARM section and bespoke PCDs"
+        }
+      ],
+      "reporting_period": "FY2024/25 through ED2 end 2028",
+      "scope": "SSEN electricity distribution: SSEH and SSES licences; separate from SHET and SSE group",
+      "observation": "SSEN delivered 30% of regulatory asset-risk target, with SSEH 51% and SSES 24%; schedule recovery anticipated through contracts. Two distribution control-room projects forecast £41.1m, sites secured and design/planning progressing; target end ED2.",
+      "metrics": [
+        {
+          "measure": "NARM delivered group/SSEH/SSES",
+          "value": [
+            30,
+            51,
+            24
+          ],
+          "unit": "%",
+          "basis": "share of each own risk target, not asset count"
+        },
+        {
+          "measure": "control rooms",
+          "value": 2,
+          "unit": "count",
+          "basis": "planned distinct licence facilities"
+        },
+        {
+          "measure": "expected cost",
+          "value": 41.1,
+          "unit": "GBP million",
+          "basis": "2020/21 price base unless stated, forecast"
+        }
+      ],
+      "limitations": "NARM is monetised risk measure; not linearly expected 40% necessarily because plans are back-loaded. Control-room estimate and programme status as of report; not current completed, vendor or cyber architecture.",
+      "presentation": {
+        "screen": "Inside/Forces",
+        "graphic": "Progress-to-target strips by licence; control-room delivery stage only.",
+        "explanatory_wording": "Asset risk reduction and control-room projects are measurable dependencies, not evidence of completion.",
+        "drill_down": "NARM/PCD reporting and next annual review."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-edannual",
+          "identity": "DOT13-S-3273ddebf1cd163a6dee",
+          "exact_locator": "PDF pp28–29 NARM section and bespoke PCDs",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "NARM is monetised risk measure; not linearly expected 40% necessarily because plans are back-loaded. Control-room estimate and programme status as of report; not current completed, vendor or cyber architecture.",
+      "presentation_candidate": {
+        "screen": "Inside/Forces",
+        "graphic": "Progress-to-target strips by licence; control-room delivery stage only.",
+        "explanatory_wording": "Asset risk reduction and control-room projects are measurable dependencies, not evidence of completion.",
+        "drill_down": "NARM/PCD reporting and next annual review."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE11",
+      "entities": [
+        "SSE"
+      ],
+      "field": "dated strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-shetfd",
+          "locator": "PDF pp10–12 Table 6/7, §2.2–2.12; errata row43"
+        },
+        {
+          "source_id": "D13-REG-S-errata",
+          "locator": "FD Errata [trailing space], row 43"
+        }
+      ],
+      "reporting_period": "2026-04-01–2031-03-31",
+      "scope": "SHET electricity transmission licence, north Scotland; not SSE consolidated group",
+      "observation": "Ofgem’s final A1 NARM baseline network risk output is R£1,433.8m with baseline allowance £401.2m. The regulator recalibrates funded intervention volumes at final determination and requires annual reporting; discrete protection modernisation and flood mitigation have evaluative PCDs.",
+      "metrics": [
+        {
+          "measure": "risk output",
+          "value": 1433.8,
+          "unit": "R£ million",
+          "basis": "risk benefit metric; A1 not currency cash"
+        },
+        {
+          "measure": "associated A1 allowance",
+          "value": 401.2,
+          "unit": "GBP million",
+          "basis": "2023/24 prices incl ongoing efficiencies"
+        }
+      ],
+      "limitations": "Not monetary return, financial allowance separate. Do not expose redacted sensitive site/cost details. Errata changed allowances; exact corrected prior PDF. PCD outcomes remain targets, not measured delivery.",
+      "presentation": {
+        "screen": "Forces/Inside",
+        "graphic": "Risk → intervention → evidence → funding adjustment; no critical-site map.",
+        "explanatory_wording": "Funding is attached to evidenced reductions in network asset risk.",
+        "drill_down": "§2.3–2.12 and annual RRP; revised outputs."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-shetfd",
+          "identity": "DOT13-S-dfcb4736774a0ab3ca5a",
+          "exact_locator": "PDF pp10–12 Table 6/7, §2.2–2.12; errata row43",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-errata",
+          "identity": "DOT13-S-291a106c0034ddf74a38",
+          "exact_locator": "FD Errata [trailing space], row 43",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not monetary return, financial allowance separate. Do not expose redacted sensitive site/cost details. Errata changed allowances; exact corrected prior PDF. PCD outcomes remain targets, not measured delivery.",
+      "presentation_candidate": {
+        "screen": "Forces/Inside",
+        "graphic": "Risk → intervention → evidence → funding adjustment; no critical-site map.",
+        "explanatory_wording": "Funding is attached to evidenced reductions in network asset risk.",
+        "drill_down": "§2.3–2.12 and annual RRP; revised outputs."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE12",
+      "entities": [
+        "SSE"
+      ],
+      "field": "technology and dependencies",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-shetfd",
+          "locator": "PDF pp38–39 §§7.3–7.8"
+        },
+        {
+          "source_id": "D13-REG-S-shetfd",
+          "locator": "PDF pp32–35 §§5.4–5.17"
+        }
+      ],
+      "reporting_period": "2026-04-01–2031-03-31",
+      "scope": "SHET electricity transmission licence, north Scotland; not SSE consolidated group",
+      "observation": "Ofgem awarded £175m of requested £222m data/digitalisation budget; £47.18m was treated as IT/telecom rather than data/digital, including £22.83m corporate services and £17.56m obsolescence/currency. Plan includes cloud-native data platform, digital engineering, information management, metadata/open interfaces and visualisation. Ofgem found non-lead asset information insufficiently detailed for future common methodology and expected improved collection and rationale.",
+      "metrics": [
+        {
+          "measure": "digitalisation requested/allowed",
+          "value": [
+            222,
+            175
+          ],
+          "unit": "GBP million",
+          "basis": "2023/24 prices; regulated not spend"
+        },
+        {
+          "measure": "misclassified amount",
+          "value": 47.18,
+          "unit": "GBP million",
+          "basis": "not necessarily denied overall programme; reassessed category"
+        }
+      ],
+      "limitations": "Misclassification not blanket rejected funding; no named platform/vendor, installation completion or commercial opportunity. Issuer strategy and regulator assessment distinguished.",
+      "presentation": {
+        "screen": "Inside/Forces",
+        "graphic": "Architecture capability blocks with dated proposed/allowed labels; no vendors/net topology.",
+        "explanatory_wording": "Regulator acknowledged planned digital architecture but requires stronger asset evidence.",
+        "drill_down": "§§7.3–7.8; IT category and annual data governance outcomes."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-shetfd",
+          "identity": "DOT13-S-dfcb4736774a0ab3ca5a",
+          "exact_locator": "PDF pp38–39 §§7.3–7.8",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-shetfd",
+          "identity": "DOT13-S-dfcb4736774a0ab3ca5a",
+          "exact_locator": "PDF pp32–35 §§5.4–5.17",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Misclassification not blanket rejected funding; no named platform/vendor, installation completion or commercial opportunity. Issuer strategy and regulator assessment distinguished.",
+      "presentation_candidate": {
+        "screen": "Inside/Forces",
+        "graphic": "Architecture capability blocks with dated proposed/allowed labels; no vendors/net topology.",
+        "explanatory_wording": "Regulator acknowledged planned digital architecture but requires stronger asset evidence.",
+        "drill_down": "§§7.3–7.8; IT category and annual data governance outcomes."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE13",
+      "entities": [
+        "SSE"
+      ],
+      "field": "dated strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-shetfd",
+          "locator": "PDF pp34–35 §§5.12–5.19"
+        },
+        {
+          "source_id": "D13-REG-S-shetfd",
+          "locator": "PDF pp20–25 Table 9 and Stage B/C"
+        },
+        {
+          "source_id": "D13-REG-S-errata",
+          "locator": "FD Errata rows 181–184"
+        }
+      ],
+      "reporting_period": "2026-04-01–2031-03-31",
+      "scope": "SHET electricity transmission licence, north Scotland; not SSE consolidated group",
+      "observation": "Ofgem reviewed 172 scheme references representing around £7.3bn of planned baseline and reopener work; 73 fully justified across need, option and scope, 168 fully justified on need alone, 165 fully on options, scope 73 high/66 medium/33 low. Stage A passed, B −0.1 bps, C +2.7 bps, net 2.6 bps (~£4.9m five-year equivalent).",
+      "metrics": [
+        {
+          "measure": "reviewed scheme references",
+          "value": 172,
+          "unit": "count",
+          "basis": "not separate projects"
+        },
+        {
+          "measure": "fully justified on all three",
+          "value": 73,
+          "unit": "count",
+          "basis": "Ofgem engineering assessment"
+        },
+        {
+          "measure": "need fully justified",
+          "value": 168,
+          "unit": "count",
+          "basis": "separate criterion"
+        },
+        {
+          "measure": "scope confidence",
+          "value": [
+            73,
+            66,
+            33
+          ],
+          "unit": "count",
+          "basis": "high/medium/low"
+        },
+        {
+          "measure": "business plan incentive result",
+          "value": 2.6,
+          "unit": "bps RoRE",
+          "basis": "regulatory score; not enterprise maturity"
+        }
+      ],
+      "limitations": "Stage B/C changed vs draft; assessment not execution. £7.3bn coverage overlaps other allowances, not incremental. No inflated intelligence score.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "Three separate assessment dimensions; no pooled score.",
+        "explanatory_wording": "Engineering assessment is a gate before funding and delivery, not actual completion.",
+        "drill_down": "Engineering references Appendix 1, BPI Table 9 and corrected cost model."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-shetfd",
+          "identity": "DOT13-S-dfcb4736774a0ab3ca5a",
+          "exact_locator": "PDF pp34–35 §§5.12–5.19",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-shetfd",
+          "identity": "DOT13-S-dfcb4736774a0ab3ca5a",
+          "exact_locator": "PDF pp20–25 Table 9 and Stage B/C",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-errata",
+          "identity": "DOT13-S-291a106c0034ddf74a38",
+          "exact_locator": "FD Errata rows 181–184",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Stage B/C changed vs draft; assessment not execution. £7.3bn coverage overlaps other allowances, not incremental. No inflated intelligence score.",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "Three separate assessment dimensions; no pooled score.",
+        "explanatory_wording": "Engineering assessment is a gate before funding and delivery, not actual completion.",
+        "drill_down": "Engineering references Appendix 1, BPI Table 9 and corrected cost model."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE14",
+      "entities": [
+        "SSE"
+      ],
+      "field": "dated strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-shetfd",
+          "locator": "PDF pp29–30 §§4.11–4.16, Tables 12/13"
+        },
+        {
+          "source_id": "D13-REG-S-errata",
+          "locator": "FD Errata row 176"
+        }
+      ],
+      "reporting_period": "2026-04-01–2031-03-31",
+      "scope": "SHET electricity transmission licence, north Scotland; not SSE consolidated group",
+      "observation": "Generation connection allowances follow measured repeatable work; unusual cost gaps ±£10.734m trigger alternate load mechanisms. Demand connections of forecast capex ≤£40m use load UIOLI; larger use load reopener. Generation allowances are phased across four years at 25% each.",
+      "metrics": [
+        {
+          "measure": "atypical threshold",
+          "value": 10.734,
+          "unit": "GBP million",
+          "basis": "absolute deviation ±; 2023/24 price basis"
+        },
+        {
+          "measure": "demand project threshold",
+          "value": 40,
+          "unit": "GBP million",
+          "basis": "forecast capex dividing funding mechanisms"
+        },
+        {
+          "measure": "four year allowance profile",
+          "value": [
+            25,
+            25,
+            25,
+            25
+          ],
+          "unit": "%",
+          "basis": "regulator allocation schedule"
+        }
+      ],
+      "limitations": "Unit rates redacted in inspected document, do not reconstruct. No named customers or billing contract implied.",
+      "presentation": {
+        "screen": "Inside/Forces",
+        "graphic": "Connection pathway decision diagram with funding thresholds; no monetary estimates.",
+        "explanatory_wording": "Different connection cases use different funding mechanisms.",
+        "drill_down": "Tables 12/13, licence terms and annual delivered volumes."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-shetfd",
+          "identity": "DOT13-S-dfcb4736774a0ab3ca5a",
+          "exact_locator": "PDF pp29–30 §§4.11–4.16, Tables 12/13",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-errata",
+          "identity": "DOT13-S-291a106c0034ddf74a38",
+          "exact_locator": "FD Errata row 176",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Unit rates redacted in inspected document, do not reconstruct. No named customers or billing contract implied.",
+      "presentation_candidate": {
+        "screen": "Inside/Forces",
+        "graphic": "Connection pathway decision diagram with funding thresholds; no monetary estimates.",
+        "explanatory_wording": "Different connection cases use different funding mechanisms.",
+        "drill_down": "Tables 12/13, licence terms and annual delivered volumes."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE15",
+      "entities": [
+        "SSE"
+      ],
+      "field": "dated strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-pcf",
+          "locator": "PDF pp1,4–6; project-code list and decision"
+        },
+        {
+          "source_id": "D13-REG-S-pcfnotice",
+          "locator": "PDF pp1–3 statutory notice"
+        }
+      ],
+      "reporting_period": "2026-03-05 decision effective 2026-04-30",
+      "scope": "SHET electricity transmission licence, north Scotland; not SSE consolidated group",
+      "observation": "Regulator approved pre-construction expenditure request for eight ASTI projects to support planning and development stages; six onshore and two offshore, with licence code change from 3.40 to 3.20 effective April. No public amount; updated confidential annex. Activities include engineering, survey and planning preparation rather than construction completion.",
+      "metrics": [
+        {
+          "measure": "projects",
+          "value": 8,
+          "unit": "count",
+          "basis": "six onshore, two offshore; regulatory scope"
+        },
+        {
+          "measure": "effective date",
+          "value": "2026-04-30",
+          "unit": "date",
+          "basis": "stated on cover"
+        }
+      ],
+      "limitations": "No confidential funding inferred or sum with £492.3m earlier PCF. No procurement award, spend or planning approval asserted.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "Preconstruction stage gate with confidential funding marked withheld.",
+        "explanatory_wording": "Pre-construction funding allows preparatory work, not construction certification.",
+        "drill_down": "Exact decision and statutory licence notice; project assessment and planning individually."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-pcf",
+          "identity": "DOT13-S-c02e9c9a73278148f063",
+          "exact_locator": "PDF pp1,4–6; project-code list and decision",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-pcfnotice",
+          "identity": "DOT13-S-aeac40a3580f8e8e1e82",
+          "exact_locator": "PDF pp1–3 statutory notice",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No confidential funding inferred or sum with £492.3m earlier PCF. No procurement award, spend or planning approval asserted.",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "Preconstruction stage gate with confidential funding marked withheld.",
+        "explanatory_wording": "Pre-construction funding allows preparatory work, not construction certification.",
+        "drill_down": "Exact decision and statutory licence notice; project assessment and planning individually."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE16",
+      "entities": [
+        "SSE"
+      ],
+      "field": "dated strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-ecf",
+          "locator": "PDF pp1,4–6, §4 and Annex2 SpC 3.21"
+        }
+      ],
+      "reporting_period": "2026-05-12 decision; 56-day effective rule",
+      "scope": "SHET electricity transmission licence, north Scotland; not SSE consolidated group",
+      "observation": "Early-construction funding on eight ASTI projects approved through SpC3.21; five projects (BLN4, SLU4, BDUP, BPNC, Western Isles) exempted from ordinary cap of 20% of total forecast project cost. Prior rounds existed; payment sizes confidential.",
+      "metrics": [
+        {
+          "measure": "approved project count",
+          "value": 8,
+          "unit": "count",
+          "basis": "same programme as PCF; do not count as 8 new profiles"
+        },
+        {
+          "measure": "projects with cap exception",
+          "value": 5,
+          "unit": "count",
+          "basis": "decision p4"
+        },
+        {
+          "measure": "ordinary ECF cap",
+          "value": 20,
+          "unit": "%",
+          "basis": "total forecast project cost except exemptions"
+        }
+      ],
+      "limitations": "Preconstruction and early construction distinct gates, projects overlapping not additive. Not realised investment or supplier contract. No confidential amounts.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "PCF → ECF → assessment → delivery stage line; highlight conditional exemption.",
+        "explanatory_wording": "Early construction funding has project-specific rules and confidential amounts.",
+        "drill_down": "Decision, Annex2 and subsequent project assessments."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-ecf",
+          "identity": "DOT13-S-f633c749bf1a028439e0",
+          "exact_locator": "PDF pp1,4–6, §4 and Annex2 SpC 3.21",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Preconstruction and early construction distinct gates, projects overlapping not additive. Not realised investment or supplier contract. No confidential amounts.",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "PCF → ECF → assessment → delivery stage line; highlight conditional exemption.",
+        "explanatory_wording": "Early construction funding has project-specific rules and confidential amounts.",
+        "drill_down": "Decision, Annex2 and subsequent project assessments."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE17",
+      "entities": [
+        "SSE"
+      ],
+      "field": "technology and dependencies",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-etannual",
+          "locator": "PDF p14 SIF project examples and spend"
+        },
+        {
+          "source_id": "D13-REG-S-etannual",
+          "locator": "PDF p12 IIG performance paragraph"
+        }
+      ],
+      "reporting_period": "FY2024/25, cumulative 2021/22–2024/25",
+      "scope": "SHET electricity transmission licence, north Scotland; not SSE consolidated group",
+      "observation": "Ofgem reports SHET has funded ten Strategic Innovation Fund projects; examples include offshore inertial support, system-strength measurement (Alpha Oct 2024), and dynamic circuit rating using local conditions. Annual spend £0.89m; cumulative £3.94m. Leakage rate 0.10% versus 0.39% target in FY25; regulator reports £0.64m reward and associates improvement with leak-identification processes plus high-risk asset interventions.",
+      "metrics": [
+        {
+          "measure": "SIF project portfolio count",
+          "value": 10,
+          "unit": "count",
+          "basis": "funded projects; not all delivered"
+        },
+        {
+          "measure": "SIF spend annual/cumulative",
+          "value": [
+            0.89,
+            3.94
+          ],
+          "unit": "GBP million",
+          "basis": "as published, annual vs first four years"
+        },
+        {
+          "measure": "IIG leakage rate/target",
+          "value": [
+            0.1,
+            0.39
+          ],
+          "unit": "%",
+          "basis": "FY25"
+        },
+        {
+          "measure": "IIG reward",
+          "value": 0.64,
+          "unit": "GBP million",
+          "basis": "FY25 regulatory incentive"
+        }
+      ],
+      "limitations": "Innovation tests are not fleet deployment or guaranteed capacity. Leak metric is distinct from distribution group leakage. Causation not independently proven beyond regulator narrative.",
+      "presentation": {
+        "screen": "Inside/Forces",
+        "graphic": "Separate innovation-stage table and actual leakage-v-target bar.",
+        "explanatory_wording": "Technology experimentation and measured environmental result have different evidence states.",
+        "drill_down": "SIF stages & final evaluation; IIG annual reporting."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-etannual",
+          "identity": "DOT13-S-06b8b5b0aec47c2e4586",
+          "exact_locator": "PDF p14 SIF project examples and spend",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-etannual",
+          "identity": "DOT13-S-06b8b5b0aec47c2e4586",
+          "exact_locator": "PDF p12 IIG performance paragraph",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Innovation tests are not fleet deployment or guaranteed capacity. Leak metric is distinct from distribution group leakage. Causation not independently proven beyond regulator narrative.",
+      "presentation_candidate": {
+        "screen": "Inside/Forces",
+        "graphic": "Separate innovation-stage table and actual leakage-v-target bar.",
+        "explanatory_wording": "Technology experimentation and measured environmental result have different evidence states.",
+        "drill_down": "SIF stages & final evaluation; IIG annual reporting."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE18",
+      "entities": [
+        "SSE"
+      ],
+      "field": "functions/customer and service flows",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-etannual",
+          "locator": "PDF p18 Table 13; generation connection volume driver discussion"
+        }
+      ],
+      "reporting_period": "FY2021/22–FY2024/25 actual; FY2025/26 forecast",
+      "scope": "SHET electricity transmission licence, north Scotland; not SSE consolidated group",
+      "observation": "SHET new generation connection capacity attributed to RIIO-ET2 volume driver: 0,0,50,106 MW actual FY22–25; 36 MW FY26 forecast, giving 192 MW expected over five years against original zero baseline. Not total generation connected in network.",
+      "metrics": [
+        {
+          "measure": "annual volume-driver generation actual",
+          "value": [
+            0,
+            0,
+            50,
+            106
+          ],
+          "unit": "MW",
+          "basis": "FY2021/22–FY2024/25"
+        },
+        {
+          "measure": "FY2025/26 forecast",
+          "value": 36,
+          "unit": "MW",
+          "basis": "forecast at prior reporting point"
+        },
+        {
+          "measure": "five-year forecast",
+          "value": 192,
+          "unit": "MW",
+          "basis": "actuals plus forecast"
+        }
+      ],
+      "limitations": "Not total connected renewables or RAV; no addition to Wave04 10.9GW installed capacity, and projected FY26 not current confirmed.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Actual bars and hatched forecast; clarify narrow volume-driver denominator.",
+        "explanatory_wording": "Capacity attributed to one incentive mechanism is not the full connected network.",
+        "drill_down": "Table 13 and updated final year actuals."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-etannual",
+          "identity": "DOT13-S-06b8b5b0aec47c2e4586",
+          "exact_locator": "PDF p18 Table 13; generation connection volume driver discussion",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not total connected renewables or RAV; no addition to Wave04 10.9GW installed capacity, and projected FY26 not current confirmed.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Actual bars and hatched forecast; clarify narrow volume-driver denominator.",
+        "explanatory_wording": "Capacity attributed to one incentive mechanism is not the full connected network.",
+        "drill_down": "Table 13 and updated final year actuals."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE19",
+      "entities": [
+        "SSE"
+      ],
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-connections",
+          "locator": "PDF p36 Appendix3 Table Six; p36–42 full list and p36 count"
+        }
+      ],
+      "reporting_period": "2026-12-17 consultation; proposed target dates",
+      "scope": "SHET electricity transmission licence, north Scotland; not SSE consolidated group",
+      "observation": "Ofgem proposes target dates for 205 SHET connections including 150 placeholders and 55 named rows. For example Dounreay Battery–Reay Power Limited: proposed target 31 July 2026, projected delayed to 1 Nov 2027 not from customer request; Forss BP Wind Farm proposed 1 Apr 2026 after customer-requested delay; Kincraig Energy Centre target 30 Apr 2026 retained. Named project entries are connection cases, not procurement customers with signed contracts.",
+      "metrics": [
+        {
+          "measure": "proposed total",
+          "value": [
+            205,
+            55,
+            150
+          ],
+          "unit": "count",
+          "basis": "total, named, placeholder; 205=55+150"
+        },
+        {
+          "measure": "Dounreay proposed/delayed date",
+          "value": [
+            "2026-07-31",
+            "2027-11-01"
+          ],
+          "unit": "date",
+          "basis": "consultation status, not delivery"
+        },
+        {
+          "measure": "Forss proposed date",
+          "value": "2026-04-01",
+          "unit": "date",
+          "basis": "customer requested delay"
+        },
+        {
+          "measure": "Kincraig target",
+          "value": "2026-04-30",
+          "unit": "date",
+          "basis": "protected date retained"
+        }
+      ],
+      "limitations": "Run12 general incentive explanation reused, SHET-specific names and denominator new. Consultation is not final legal obligation or live progress. No current connection status or contract value inferred.",
+      "presentation": {
+        "screen": "Inside/Forces",
+        "graphic": "Project table with proposed/retained/delayed and explicit state; not full customer map.",
+        "explanatory_wording": "Regulator’s proposed cohort names connection cases but does not certify their delivery.",
+        "drill_down": "Appendix3 and final consultation decision; exact connection offers and status."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-connections",
+          "identity": "DOT13-S-87631c6bf5aaff656e69",
+          "exact_locator": "PDF p36 Appendix3 Table Six; p36–42 full list and p36 count",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Run12 general incentive explanation reused, SHET-specific names and denominator new. Consultation is not final legal obligation or live progress. No current connection status or contract value inferred.",
+      "presentation_candidate": {
+        "screen": "Inside/Forces",
+        "graphic": "Project table with proposed/retained/delayed and explicit state; not full customer map.",
+        "explanatory_wording": "Regulator’s proposed cohort names connection cases but does not certify their delivery.",
+        "drill_down": "Appendix3 and final consultation decision; exact connection offers and status."
+      },
+      "deduplication_note": "Connection case names and consultation schedule increment, not procurement award; Run12 general regulation anchor retained.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-SSE20",
+      "entities": [
+        "SSE"
+      ],
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-apmsh",
+          "locator": "PDF pp1–2 §§1.1–1.6, Appendix1/2"
+        }
+      ],
+      "reporting_period": "2026-10-02 direction",
+      "scope": "SHET electricity transmission licence, north Scotland; not SSE consolidated group",
+      "observation": "Ofgem’s individual direction partly approves and partly declines SHET bespoke procurement increment, values redacted; adds permanent modular substation equipment to eligible APM categories (not bespoke-only), with contractual optionality required to reduce stranded-procurement risk.",
+      "metrics": [
+        {
+          "measure": "contract category requirement",
+          "value": "contract optionality",
+          "unit": "state",
+          "basis": "regulator condition; not contract award"
+        }
+      ],
+      "limitations": "Run12 sector aggregate £835m shared and not repeated; exact SHET allowance withheld. No named vendor or supplier contract deduced.",
+      "presentation": {
+        "screen": "Inside/Forces",
+        "graphic": "Decision gate from eligibility to option → evidence → actual procurement; no financial graphic.",
+        "explanatory_wording": "Procurement scope is regulated, not evidence of contracts executed.",
+        "drill_down": "Individual direction, conditions appendices; project contracts independently."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-apmsh",
+          "identity": "DOT13-S-ddd8489719c734e0e9a7",
+          "exact_locator": "PDF pp1–2 §§1.1–1.6, Appendix1/2",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Run12 sector aggregate £835m shared and not repeated; exact SHET allowance withheld. No named vendor or supplier contract deduced.",
+      "presentation_candidate": {
+        "screen": "Inside/Forces",
+        "graphic": "Decision gate from eligibility to option → evidence → actual procurement; no financial graphic.",
+        "explanatory_wording": "Procurement scope is regulated, not evidence of contracts executed.",
+        "drill_down": "Individual direction, conditions appendices; project contracts independently."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-OCT01",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "field": "identity and legal/reporting perimeter",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-licences",
+          "locator": "PDF p25 domestic/non-domestic supply rows"
+        },
+        {
+          "source_id": "D13-REG-S-css24idx",
+          "locator": "PDF pp2–3 Acquisition of Shell Energy Retail Limited"
+        },
+        {
+          "source_id": "D13-REG-S-css25",
+          "locator": "PDF pp1–2 footnote 1 and preparation basis"
+        }
+      ],
+      "reporting_period": "FY2024/25; licence register 2026-09-30",
+      "scope": "Octopus Energy Limited + Octopus Energy Operations Limited, UK licensed supply only; excludes global group/Kraken and other licensees",
+      "observation": "Ofgem lists Octopus Energy Ltd (09263424), Octopus Energy Operations Ltd (14415312), Octopus Energy Operations 2 Ltd (05070887) separately as electricity supply licensees. CSS aggregates only first two, with the second formerly known as Bulb UK Operations Limited. FY24 statement explicitly excluded third (former Shell Energy Retail), whose 1.2m acquired customers moved to Octopus Energy Ltd brand/licence from November 2023 acquisition upon migration.",
+      "metrics": [
+        {
+          "measure": "Shell ordinary share acquisition",
+          "value": 100,
+          "unit": "%",
+          "basis": "FY24 CSS issuer account, dated 2023-11-30"
+        },
+        {
+          "measure": "customers migrating",
+          "value": 1.2,
+          "unit": "million customers",
+          "basis": "issuer reported historic acquisition cohort"
+        }
+      ],
+      "limitations": "Exact corporate ownership and legal entity accounts need further verification; no addition of acquisition count to existing current customer total. CSS25 metadata DRAFT and alternate version issue reviewed separately. Licence existence not volume.",
+      "presentation": {
+        "screen": "Landscape/Inside",
+        "graphic": "Separate UK supply licence nodes and CSS brace around only two.",
+        "explanatory_wording": "UK supply economics cover two named companies, not all Octopus brands/licences.",
+        "drill_down": "Ofgem licence register and CSS acquisition note; Companies House separately."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-licences",
+          "identity": "DOT13-S-d3c98d197f57ed65b2b8",
+          "exact_locator": "PDF p25 domestic/non-domestic supply rows",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-css24idx",
+          "identity": "DOT13-S-08cb994eecc3a60a9fdf",
+          "exact_locator": "PDF pp2–3 Acquisition of Shell Energy Retail Limited",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-css25",
+          "identity": "DOT13-S-8e2be3a1b91c0e1f5a68",
+          "exact_locator": "PDF pp1–2 footnote 1 and preparation basis",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Exact corporate ownership and legal entity accounts need further verification; no addition of acquisition count to existing current customer total. CSS25 metadata DRAFT and alternate version issue reviewed separately. Licence existence not volume.",
+      "presentation_candidate": {
+        "screen": "Landscape/Inside",
+        "graphic": "Separate UK supply licence nodes and CSS brace around only two.",
+        "explanatory_wording": "UK supply economics cover two named companies, not all Octopus brands/licences.",
+        "drill_down": "Ofgem licence register and CSS acquisition note; Companies House separately."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-OCT02",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "field": "multi-period economics and reconciliations",
+      "classification": "issuer regulatory disclosure indexed by Ofgem; provisional candidate as published",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-css25",
+          "locator": "PDF pp1–2,4, main table and statutory reconciliation"
+        },
+        {
+          "source_id": "D13-REG-S-css24idx",
+          "locator": "PDF pp1–2,4, same tables"
+        },
+        {
+          "source_id": "D13-REG-S-css24",
+          "locator": "PDF pp1,4 same unchanged financial values"
+        },
+        {
+          "source_id": "D13-REG-S-cssidx",
+          "locator": "Octopus Energy consolidated statement links"
+        }
+      ],
+      "reporting_period": "FYs ended 2024-04-30 and 2025-04-30",
+      "scope": "Octopus Energy Limited + Octopus Energy Operations Limited, UK licensed supply only; excludes global group/Kraken and other licensees",
+      "observation": "Combined CSS revenue FY24 10,693.0→FY25 11,943.5m; EBITDA 199.6→269.1; EBIT 140.0→218.4. FY25 legal statements shown as OEL revenue 9,722.0/EBIT 223.3 and OEOL revenue 2,221.5/EBIT −4.9; FY24 OEL revenue 7,972.7/EBIT 186.7 and OEOL 2,720.3/−46.7.",
+      "metrics": [
+        {
+          "measure": "CSS total revenue",
+          "value": [
+            10693,
+            11943.5
+          ],
+          "unit": "GBP million",
+          "basis": "FY24,FY25 nominal issuer-stated"
+        },
+        {
+          "measure": "CSS EBITDA",
+          "value": [
+            199.6,
+            269.1
+          ],
+          "unit": "GBP million",
+          "basis": "FY24,FY25, supply segment"
+        },
+        {
+          "measure": "CSS EBIT",
+          "value": [
+            140,
+            218.4
+          ],
+          "unit": "GBP million",
+          "basis": "FY24,FY25"
+        },
+        {
+          "measure": "OEL revenue",
+          "value": [
+            7972.7,
+            9722.0
+          ],
+          "unit": "GBP million",
+          "basis": "FY24,FY25"
+        },
+        {
+          "measure": "OEOL revenue",
+          "value": [
+            2720.3,
+            2221.5
+          ],
+          "unit": "GBP million",
+          "basis": "FY24,FY25"
+        },
+        {
+          "measure": "OEL EBIT",
+          "value": [
+            186.7,
+            223.3
+          ],
+          "unit": "GBP million",
+          "basis": "FY24,FY25"
+        },
+        {
+          "measure": "OEOL EBIT",
+          "value": [
+            -46.7,
+            -4.9
+          ],
+          "unit": "GBP million",
+          "basis": "FY24,FY25"
+        }
+      ],
+      "limitations": "FY24 alternate original financial totals match but volumes conflict; FY25 PDF metadata DRAFT despite Ofgem direct link; numbers verified as disclosed text, final approved revision outstanding. UK GAAP FY24 FRS102 vs FY25 FRS101; acquisition migrations affect comparison. Not global FY25 revenue or GVA.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Paired revenue/EBIT bars with two-license reconciliation; provisional, no runtime rendering.",
+        "explanatory_wording": "UK licensed supply has a different perimeter and earnings pattern to the global group.",
+        "drill_down": "CSS reconciliation p4; issuer statutory statements; final version/approval check."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-css25",
+          "identity": "DOT13-S-8e2be3a1b91c0e1f5a68",
+          "exact_locator": "PDF pp1–2,4, main table and statutory reconciliation",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-css24idx",
+          "identity": "DOT13-S-08cb994eecc3a60a9fdf",
+          "exact_locator": "PDF pp1–2,4, same tables",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-css24",
+          "identity": "DOT13-S-d5b957541fcc9c1a67c0",
+          "exact_locator": "PDF pp1,4 same unchanged financial values",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-cssidx",
+          "identity": "DOT13-S-e445bc48a0508c099f74",
+          "exact_locator": "Octopus Energy consolidated statement links",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "FY24 alternate original financial totals match but volumes conflict; FY25 PDF metadata DRAFT despite Ofgem direct link; numbers verified as disclosed text, final approved revision outstanding. UK GAAP FY24 FRS102 vs FY25 FRS101; acquisition migrations affect comparison. Not global FY25 revenue or GVA.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Paired revenue/EBIT bars with two-license reconciliation; provisional, no runtime rendering.",
+        "explanatory_wording": "UK licensed supply has a different perimeter and earnings pattern to the global group.",
+        "drill_down": "CSS reconciliation p4; issuer statutory statements; final version/approval check."
+      },
+      "deduplication_note": "One combined GB supply CSS revenue/EBIT bridge and provisional FY25 source. OEL standalone accounts may corroborate individual components; count standalone different note fields, not same legal revenue/EBIT twice. FY25 metadata DRAFT and use/approval pending.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-OCT03",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-css25",
+          "locator": "PDF p1 main table"
+        },
+        {
+          "source_id": "D13-REG-S-css24idx",
+          "locator": "PDF p1 main table"
+        },
+        {
+          "source_id": "D13-REG-S-css24",
+          "locator": "PDF p1 identical revenue/EBIT figures"
+        }
+      ],
+      "reporting_period": "FYs ended 2024-04-30 and 2025-04-30",
+      "scope": "Octopus Energy Limited + Octopus Energy Operations Limited, UK licensed supply only; excludes global group/Kraken and other licensees",
+      "observation": "Segment revenues/EBIT: domestic electricity FY24 £6,412.2m/£396.4m and FY25 £7,120.2m/£231m; domestic gas £3,968.4m/−£326.4m and £4,540.0m/−£41.8m. Business electricity £294.4m/£68.3m→£262.6m/£25.4m; business gas £18.1m/£1.7m→£20.7m/£3.8m. Gas loss reduced while domestic electricity margin narrowed.",
+      "metrics": [
+        {
+          "measure": "segment revenues FY24",
+          "value": [
+            6412.2,
+            3968.4,
+            294.4,
+            18.1
+          ],
+          "unit": "GBP million",
+          "basis": "dom elec,dom gas,business elec,business gas"
+        },
+        {
+          "measure": "segment revenues FY25",
+          "value": [
+            7120.2,
+            4540,
+            262.6,
+            20.7
+          ],
+          "unit": "GBP million",
+          "basis": "same order"
+        },
+        {
+          "measure": "segment EBIT FY24",
+          "value": [
+            396.4,
+            -326.4,
+            68.3,
+            1.7
+          ],
+          "unit": "GBP million",
+          "basis": "same order"
+        },
+        {
+          "measure": "segment EBIT FY25",
+          "value": [
+            231,
+            -41.8,
+            25.4,
+            3.8
+          ],
+          "unit": "GBP million",
+          "basis": "same order"
+        }
+      ],
+      "limitations": "Source rounding e.g. FY24 segment revenue sum 10,693.1 vs total 10,693.0; FY25 EBIT sum 218.4. Different accounting standards/period acquisition; no exact driver attribution. Metadata/provisional caveat FY25 applies.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Diverging segment EBIT bars and revenue in separate facet, not additive percentages.",
+        "explanatory_wording": "Gas operations remained loss-making but narrowed losses; electricity profits fell despite revenue expansion.",
+        "drill_down": "CSS p1, cost allocations and current FY26 legal statements."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-css25",
+          "identity": "DOT13-S-8e2be3a1b91c0e1f5a68",
+          "exact_locator": "PDF p1 main table",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-css24idx",
+          "identity": "DOT13-S-08cb994eecc3a60a9fdf",
+          "exact_locator": "PDF p1 main table",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-css24",
+          "identity": "DOT13-S-d5b957541fcc9c1a67c0",
+          "exact_locator": "PDF p1 identical revenue/EBIT figures",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Source rounding e.g. FY24 segment revenue sum 10,693.1 vs total 10,693.0; FY25 EBIT sum 218.4. Different accounting standards/period acquisition; no exact driver attribution. Metadata/provisional caveat FY25 applies.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Diverging segment EBIT bars and revenue in separate facet, not additive percentages.",
+        "explanatory_wording": "Gas operations remained loss-making but narrowed losses; electricity profits fell despite revenue expansion.",
+        "drill_down": "CSS p1, cost allocations and current FY26 legal statements."
+      },
+      "deduplication_note": "Separate fuel and domestic/business segmentation within CSS. FY25 provisional values as disclosed; no certified final approved revision.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-OCT04",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-css25",
+          "locator": "PDF pp1–4 direct/indirect cost rows and allocation notes"
+        },
+        {
+          "source_id": "D13-REG-S-css24idx",
+          "locator": "PDF pp1,3–4 cost notes; prior metering classification"
+        },
+        {
+          "source_id": "D13-REG-S-css24",
+          "locator": "PDF pp1,3–4 alternate wording"
+        }
+      ],
+      "reporting_period": "FYs ended 2024-04-30 and 2025-04-30",
+      "scope": "Octopus Energy Limited + Octopus Energy Operations Limited, UK licensed supply only; excludes global group/Kraken and other licensees",
+      "observation": "Total operating costs 10,493.5→11,674.4; wholesale/direct fuel 5,472.6→5,205.7; transport 1,972.1→2,653.6. FY25 reclassified ~£95m managed services/IT licensing and £433m metering to indirect from statutory direct for CSS. FY24 Ofgem-linked note includes £298m meter rental/operating costs in other direct; FY24 alternate gives no amount in note. CSS category shifts span environmental obligations and industry fees; do not claim underlying growth.",
+      "metrics": [
+        {
+          "measure": "total operating costs",
+          "value": [
+            10493.5,
+            11674.4
+          ],
+          "unit": "GBP million",
+          "basis": "nominal FY24,FY25"
+        },
+        {
+          "measure": "direct fuel costs",
+          "value": [
+            5472.6,
+            5205.7
+          ],
+          "unit": "GBP million",
+          "basis": "nominal FY24,FY25"
+        },
+        {
+          "measure": "transport costs",
+          "value": [
+            1972.1,
+            2653.6
+          ],
+          "unit": "GBP million",
+          "basis": "nominal FY24,FY25"
+        },
+        {
+          "measure": "IT licensing/managed services reclassification approx",
+          "value": 95,
+          "unit": "GBP million",
+          "basis": "FY25 CSS narrative; no EBIT impact"
+        },
+        {
+          "measure": "metering reclassification",
+          "value": 433,
+          "unit": "GBP million",
+          "basis": "FY25 CSS indirect; no EBIT impact"
+        }
+      ],
+      "limitations": "FY25 category presentation, not supplier fees or new commercial contract. FY24 note variation and accounting standard change; do not use indirect/other direct category YoY unless reconciled. £95m mentioned twice in document, count once.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Total revenue/cost/EBIT waterfall only; no cost-category trend for disputed/reclassified groups.",
+        "explanatory_wording": "Accounting classifications shift; total costs and profit reconcile but direct and indirect slices do not.",
+        "drill_down": "Both exact FY24 revisions and FY25 CSS notes; establish like-for-like bridge."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-css25",
+          "identity": "DOT13-S-8e2be3a1b91c0e1f5a68",
+          "exact_locator": "PDF pp1–4 direct/indirect cost rows and allocation notes",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-css24idx",
+          "identity": "DOT13-S-08cb994eecc3a60a9fdf",
+          "exact_locator": "PDF pp1,3–4 cost notes; prior metering classification",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-css24",
+          "identity": "DOT13-S-d5b957541fcc9c1a67c0",
+          "exact_locator": "PDF pp1,3–4 alternate wording",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "FY25 category presentation, not supplier fees or new commercial contract. FY24 note variation and accounting standard change; do not use indirect/other direct category YoY unless reconciled. £95m mentioned twice in document, count once.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Total revenue/cost/EBIT waterfall only; no cost-category trend for disputed/reclassified groups.",
+        "explanatory_wording": "Accounting classifications shift; total costs and profit reconcile but direct and indirect slices do not.",
+        "drill_down": "Both exact FY24 revisions and FY25 CSS notes; establish like-for-like bridge."
+      },
+      "deduplication_note": "CSS direct/indirect cost reclassification and combined supply cost bridge new; avoid interpreting apparent growth as same classification.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-OCT05",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "field": "functions/customer and service flows",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-css25",
+          "locator": "PDF pp2–4 revenue, direct fuel costs, transport, environment, market participation, indirect cost, hedging definitions"
+        },
+        {
+          "source_id": "D13-REG-S-css24idx",
+          "locator": "PDF pp2–4 definitions and hedging"
+        }
+      ],
+      "reporting_period": "FYs ended 2024-04-30 and 2025-04-30",
+      "scope": "Octopus Energy Limited + Octopus Energy Operations Limited, UK licensed supply only; excludes global group/Kraken and other licensees",
+      "observation": "Customer supply revenue uses volume delivered plus end-period meter-read estimates. Wholesale/PPA, network transport, balancing and policy obligations flow into direct costs. Marketing, billing, customer service, debt, people and meters are indirect by CSS guidance; volume allocation for direct costs, meter-point allocation for indirect except bad debt by revenue; depreciation also allocated by meters.",
+      "metrics": [],
+      "limitations": "Issuer cost accounting model, not full operational process/contract map. Allocation methods do not imply named systems, actual workforce or cost-centre budgets.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Current Flow: procure → settle/transport → meter/bill → collection/service; overlay allocation key.",
+        "explanatory_wording": "Revenue and costs follow different operational and allocation mechanisms.",
+        "drill_down": "CSS methodology and internal service delivery, supplier roles and data ownership."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-css25",
+          "identity": "DOT13-S-8e2be3a1b91c0e1f5a68",
+          "exact_locator": "PDF pp2–4 revenue, direct fuel costs, transport, environment, market participation, indirect cost, hedging definitions",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-css24idx",
+          "identity": "DOT13-S-08cb994eecc3a60a9fdf",
+          "exact_locator": "PDF pp2–4 definitions and hedging",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Issuer cost accounting model, not full operational process/contract map. Allocation methods do not imply named systems, actual workforce or cost-centre budgets.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Current Flow: procure → settle/transport → meter/bill → collection/service; overlay allocation key.",
+        "explanatory_wording": "Revenue and costs follow different operational and allocation mechanisms.",
+        "drill_down": "CSS methodology and internal service delivery, supplier roles and data ownership."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-OCT06",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-css25",
+          "locator": "PDF pp3–4 market participation fees, transport, hedging"
+        }
+      ],
+      "reporting_period": "FYs ended 2024-04-30 and 2025-04-30",
+      "scope": "Octopus Energy Limited + Octopus Energy Operations Limited, UK licensed supply only; excludes global group/Kraken and other licensees",
+      "observation": "Primary issuer regulatory statement names Elexon and Xoserve as industry participation fee counterparties; total market participation fees £4.1m. Transmission/distribution/balancing charges and gas transport and policy obligations are roles, not specific supplier contracts. Variable tariff hedging follows observation window; default tariffs rolling against cap methodology; fixed offers forward hedge for term, with attrition allowance; domestic volume/shape/forecast/imbalance risks retained by supplier, some business users may bear volume risk.",
+      "metrics": [
+        {
+          "measure": "market participation fees total",
+          "value": 4.1,
+          "unit": "GBP million",
+          "basis": "FY25 total across supply, not apportioned by named counterparty"
+        }
+      ],
+      "limitations": "No named contract/commercial terms for Elexon/Xoserve; not customer contracts, not buying intention. CSS metadata provisional. Hedge statement is policy not measured effectiveness; no volumes/positions inferred.",
+      "presentation": {
+        "screen": "Inside/Forces",
+        "graphic": "Role-only industry fee nodes and hedge mechanism; no supplier contract matrix.",
+        "explanatory_wording": "Industry settlement dependencies and tariff risk management are described, not individual deal values.",
+        "drill_down": "CSS definitions, Elexon/Xoserve official roles, specific tariffs/hedge accounting."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-css25",
+          "identity": "DOT13-S-8e2be3a1b91c0e1f5a68",
+          "exact_locator": "PDF pp3–4 market participation fees, transport, hedging",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No named contract/commercial terms for Elexon/Xoserve; not customer contracts, not buying intention. CSS metadata provisional. Hedge statement is policy not measured effectiveness; no volumes/positions inferred.",
+      "presentation_candidate": {
+        "screen": "Inside/Forces",
+        "graphic": "Role-only industry fee nodes and hedge mechanism; no supplier contract matrix.",
+        "explanatory_wording": "Industry settlement dependencies and tariff risk management are described, not individual deal values.",
+        "drill_down": "CSS definitions, Elexon/Xoserve official roles, specific tariffs/hedge accounting."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-OCT07",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "field": "functions/customer and service flows",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-css25",
+          "locator": "PDF pp1–2 table and meter point definition"
+        },
+        {
+          "source_id": "D13-REG-S-css24idx",
+          "locator": "PDF pp1–2 table and meter point definition"
+        },
+        {
+          "source_id": "D13-REG-S-css24",
+          "locator": "PDF pp1–2 identical meter rows"
+        }
+      ],
+      "reporting_period": "FYs ended 2024-04-30 and 2025-04-30",
+      "scope": "Octopus Energy Limited + Octopus Energy Operations Limited, UK licensed supply only; excludes global group/Kraken and other licensees",
+      "observation": "Mean supplied meter points increased from 10,147.7k to 13,213k across FY24/FY25; FY25 segments domestic electricity 7,273k, domestic gas 5,844k, non-dom electricity 82k, non-dom gas 14k. FY25 monthly closing meter point average calculated over 12 months, not period-end global customers.",
+      "metrics": [
+        {
+          "measure": "mean supply meter points",
+          "value": [
+            10147.7,
+            13213
+          ],
+          "unit": "thousand meter points",
+          "basis": "FY24, FY25 annual average"
+        },
+        {
+          "measure": "FY25 segment meter points",
+          "value": [
+            7273,
+            5844,
+            82,
+            14
+          ],
+          "unit": "thousand",
+          "basis": "dom electricity,dom gas,business electricity,business gas"
+        }
+      ],
+      "limitations": "Prior Wave04 13.9m end-period domestic UK meters and 7.6m UK customers not same denominator. FY24 average precision different. No comparison to active households or global platform accounts. Provisional FY25.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Annual mean meter bars separately labelled, no household estimates.",
+        "explanatory_wording": "Supply licence average meter points rose; this is not unique customers or end-year meters.",
+        "drill_down": "CSS meter point note, DCC market shares and reported period-end count."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-css25",
+          "identity": "DOT13-S-8e2be3a1b91c0e1f5a68",
+          "exact_locator": "PDF pp1–2 table and meter point definition",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-css24idx",
+          "identity": "DOT13-S-08cb994eecc3a60a9fdf",
+          "exact_locator": "PDF pp1–2 table and meter point definition",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-css24",
+          "identity": "DOT13-S-d5b957541fcc9c1a67c0",
+          "exact_locator": "PDF pp1–2 identical meter rows",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Prior Wave04 13.9m end-period domestic UK meters and 7.6m UK customers not same denominator. FY24 average precision different. No comparison to active households or global platform accounts. Provisional FY25.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Annual mean meter bars separately labelled, no household estimates.",
+        "explanatory_wording": "Supply licence average meter points rose; this is not unique customers or end-year meters.",
+        "drill_down": "CSS meter point note, DCC market shares and reported period-end count."
+      },
+      "deduplication_note": "Average annual meter points not EN04-OCT02 period-end domestic meter or customer count. No chart of incompatible definitions.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-OCT08",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "field": "multi-period economics and reconciliations",
+      "classification": "contradiction and version hold, not factual economic series",
+      "novelty": "held_only",
+      "source_status": "HELD disputed volume/rate and final-version review; no admission",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-css24idx",
+          "locator": "PDF p1 volume and WACOE/G rows"
+        },
+        {
+          "source_id": "D13-REG-S-css24",
+          "locator": "PDF p1 corresponding rows"
+        },
+        {
+          "source_id": "D13-REG-S-css25",
+          "locator": "PDF p1–2 volume/weighted cost definitions"
+        }
+      ],
+      "reporting_period": "FYs ended 2024-04-30 and 2025-04-30",
+      "scope": "Octopus Energy Limited + Octopus Energy Operations Limited, UK licensed supply only; excludes global group/Kraken and other licensees",
+      "observation": "Two accessible exact FY24 issuer PDFs disagree on non-domestic electricity volume, domestic/non-domestic gas volumes and weighted procurement rates. Ofgem-linked FY24 lists volume 0.8 TWh non-dom electricity, 1,738.4/6.7m therms domestic/non-dom gas; alternate lists 0.6, 1,493.2/5.8. Rates respectively 148.2 versus 194.0 £/MWh, 143.3/143.4 versus 166.8/166.9 p/therm. Hold affected series. FY25 public-linked PDF metadata DRAFT; FY25 volumes 25.6/0.9TWh and 2346.7/8.9m therms appear in disclosed table, but final revision check required.",
+      "metrics": [
+        {
+          "measure": "FY24 disputed non-dom electricity volume",
+          "value": [
+            0.8,
+            0.6
+          ],
+          "unit": "TWh",
+          "basis": "Ofgem-linked versus alternate issuer original"
+        },
+        {
+          "measure": "FY24 disputed gas volumes",
+          "value": [
+            [
+              1738.4,
+              6.7
+            ],
+            [
+              1493.2,
+              5.8
+            ]
+          ],
+          "unit": "million therms",
+          "basis": "Ofgem-linked vs alternate; domestic,non-domestic"
+        },
+        {
+          "measure": "FY24 disputed non-dom electric cost",
+          "value": [
+            148.2,
+            194.0
+          ],
+          "unit": "GBP/MWh",
+          "basis": "Ofgem-linked vs alternate"
+        },
+        {
+          "measure": "FY24 disputed gas cost",
+          "value": [
+            [
+              143.3,
+              143.4
+            ],
+            [
+              166.8,
+              166.9
+            ]
+          ],
+          "unit": "pence/therm",
+          "basis": "Ofgem-linked vs alternate"
+        }
+      ],
+      "limitations": "Do not select revision based on URL/metadata alone. Affected values excluded from numerical comparison/rendering; exact hashes retained. Both FY24 reconcile identical revenues/EBIT; no restatement presumed.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "NO comparison graphic pending revision reconciliation.",
+        "explanatory_wording": "Published alternatives disagree; retain both as held evidence only.",
+        "drill_down": "Source owner and issuer verify canonical FY24/FY25 PDF version, publish date, corrected volumes and cost basis."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-css24idx",
+          "identity": "DOT13-S-08cb994eecc3a60a9fdf",
+          "exact_locator": "PDF p1 volume and WACOE/G rows",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-css24",
+          "identity": "DOT13-S-d5b957541fcc9c1a67c0",
+          "exact_locator": "PDF p1 corresponding rows",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-css25",
+          "identity": "DOT13-S-8e2be3a1b91c0e1f5a68",
+          "exact_locator": "PDF p1–2 volume/weighted cost definitions",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not select revision based on URL/metadata alone. Affected values excluded from numerical comparison/rendering; exact hashes retained. Both FY24 reconcile identical revenues/EBIT; no restatement presumed.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "NO comparison graphic pending revision reconciliation.",
+        "explanatory_wording": "Published alternatives disagree; retain both as held evidence only.",
+        "drill_down": "Source owner and issuer verify canonical FY24/FY25 PDF version, publish date, corrected volumes and cost basis."
+      },
+      "hold_boundary": "Two clean accessible FY24 PDFs conflict in exact volume and procurement rate values; hold affected claims regardless of transport. FY25 public-linked PDF marked DRAFT in metadata; approval and reconciliation remain open.",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "D13-REG-OCT09",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "field": "functions/customer and service flows",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-octsurvey",
+          "locator": "PDF pp3–8 Tables1–2 and base, significance"
+        },
+        {
+          "source_id": "D13-REG-S-surveyland",
+          "locator": "Full findings and methodology, date 3 Dec 2026"
+        },
+        {
+          "source_id": "D13-REG-S-surveytech",
+          "locator": "PDF p22 supplier publication and statistical method"
+        }
+      ],
+      "reporting_period": "2026-07-15–2026-08-07",
+      "scope": "GB domestic supplier group Octopus incl. Your Co-op Energy and London Power; not global group or individual licence",
+      "observation": "Ofgem/Citizens Advice commissioned survey found Octopus 91% overall satisfied vs GB 82%, 2% dissatisfied vs 5%; service 88% satisfied vs GB 78%, dissatisfied 3% vs 6%, differences significant at 95%. Octopus group base n=835 of GB 3,707; no supplier groups had statistically significant Jan→summer changes.",
+      "metrics": [
+        {
+          "measure": "overall satisfied Octopus/GB",
+          "value": [
+            91,
+            82
+          ],
+          "unit": "%",
+          "basis": "weighted quota sample, five-point total satisfied"
+        },
+        {
+          "measure": "overall dissatisfied Octopus/GB",
+          "value": [
+            2,
+            5
+          ],
+          "unit": "%",
+          "basis": "same"
+        },
+        {
+          "measure": "service satisfied Octopus/GB",
+          "value": [
+            88,
+            78
+          ],
+          "unit": "%",
+          "basis": "weighted sample all respondents"
+        },
+        {
+          "measure": "service dissatisfied Octopus/GB",
+          "value": [
+            3,
+            6
+          ],
+          "unit": "%",
+          "basis": "same"
+        },
+        {
+          "measure": "base Octopus/GB",
+          "value": [
+            835,
+            3707
+          ],
+          "unit": "respondents",
+          "basis": "unweighted base"
+        }
+      ],
+      "limitations": "Self-reported survey perceptions, not independent process audit, sample not customer population, comparisons not current market share. Includes white labels; statistical significance not universal performance. Do not conflate OVO survey SSE label with SSE plc.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Paired satisfaction and dissatisfaction bars, annotate sample/CI.",
+        "explanatory_wording": "Surveyed Octopus-group consumers reported above-average satisfaction, not verified process efficiency.",
+        "drill_down": "Tables1/2, statistical methodology and latest wave."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-octsurvey",
+          "identity": "DOT13-S-7bd7cafb0a35cf555379",
+          "exact_locator": "PDF pp3–8 Tables1–2 and base, significance",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-surveyland",
+          "identity": "DOT13-S-a0ac5dc246d3fd8cab87",
+          "exact_locator": "Full findings and methodology, date 3 Dec 2026",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-surveytech",
+          "identity": "DOT13-S-6f1fc1fbd689558bc861",
+          "exact_locator": "PDF p22 supplier publication and statistical method",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Self-reported survey perceptions, not independent process audit, sample not customer population, comparisons not current market share. Includes white labels; statistical significance not universal performance. Do not conflate OVO survey SSE label with SSE plc.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Paired satisfaction and dissatisfaction bars, annotate sample/CI.",
+        "explanatory_wording": "Surveyed Octopus-group consumers reported above-average satisfaction, not verified process efficiency.",
+        "drill_down": "Tables1/2, statistical methodology and latest wave."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-OCT10",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "field": "functions/customer and service flows",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-state",
+          "locator": "PDF p14 complaints charts 25Q3"
+        }
+      ],
+      "reporting_period": "Q3 2025 historical",
+      "scope": "Ofgem GB domestic retail supplier Octopus label; report chart denominator",
+      "observation": "Ofgem reported Octopus 0.6 complaints per 100 accounts vs market 0.9, and 47% resolved by end next working day vs market 52%. A low complaint rate and slower immediate resolution can coexist.",
+      "metrics": [
+        {
+          "measure": "complaints per 100 accounts Octopus/market",
+          "value": [
+            0.6,
+            0.9
+          ],
+          "unit": "complaints/100 account quarter",
+          "basis": "Q3 2025 source rounded"
+        },
+        {
+          "measure": "next-working-day resolution Octopus/market",
+          "value": [
+            47,
+            52
+          ],
+          "unit": "%",
+          "basis": "share of complaints resolved, different denominator"
+        }
+      ],
+      "limitations": "Older observation not current Q3 2026; market portal says FIT complaints excluded from revised series Aug 2025. Rounded chart, not derived 600 exact per 100k. No cause or platform efficacy.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Two different metric bars with Q3 2025 label; no conflating denominators.",
+        "explanatory_wording": "Complaint incidence and resolution speed measure distinct aspects of service.",
+        "drill_down": "State report p14 and latest exact source series, FIT exclusion and definitions."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-state",
+          "identity": "DOT13-S-3070b87fd7921817b30e",
+          "exact_locator": "PDF p14 complaints charts 25Q3",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Older observation not current Q3 2026; market portal says FIT complaints excluded from revised series Aug 2025. Rounded chart, not derived 600 exact per 100k. No cause or platform efficacy.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Two different metric bars with Q3 2025 label; no conflating denominators.",
+        "explanatory_wording": "Complaint incidence and resolution speed measure distinct aspects of service.",
+        "drill_down": "State report p14 and latest exact source series, FIT exclusion and definitions."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-OCT11",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-state",
+          "locator": "PDF pp17–18 market share tables 25Q2"
+        },
+        {
+          "source_id": "D13-REG-S-market",
+          "locator": "Domestic electricity and gas share chart metadata/methodology via public page"
+        }
+      ],
+      "reporting_period": "Q2 2025 as reported Jan 2026",
+      "scope": "GB domestic electricity and gas supplies separately",
+      "observation": "Ofgem’s January report gives Q2 2025 Octopus 25% electricity and 25% gas market shares. Ofgem portal says electricity meter-data basis switches from network-operator reports to DCC from Apr 2025. Latest portal summaries through Q2 2026 do not expose precise Octopus numeric chart series in retained HTML; no extrapolation.",
+      "metrics": [
+        {
+          "measure": "Q2 2025 electricity market share",
+          "value": 25,
+          "unit": "%",
+          "basis": "Ofgem chart rounded share domestic electricity separately"
+        },
+        {
+          "measure": "Q2 2025 gas market share",
+          "value": 25,
+          "unit": "%",
+          "basis": "Ofgem chart rounded share domestic gas separately"
+        }
+      ],
+      "limitations": "No summing fuels or using Wave04 24% Jan 2025 as identical measure. Different sources/revisions; no Q2 2026 estimate. Market share classified supplier entities aggregated, not households. Do not cross-compare the 25% fuel shares using old source denominator; from April 2025 government DCC source changed.",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "Two same-date share bars by fuel; no current trend or ranking.",
+        "explanatory_wording": "Historic regulator share verifies a dated footprint, not current market share.",
+        "drill_down": "Ofgem Q2 2025 chart, latest exact DCC dataset and fuel-specific definitions."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-state",
+          "identity": "DOT13-S-3070b87fd7921817b30e",
+          "exact_locator": "PDF pp17–18 market share tables 25Q2",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-market",
+          "identity": "DOT13-S-9f41f5e8a0273e04a0dc",
+          "exact_locator": "Domestic electricity and gas share chart metadata/methodology via public page",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No summing fuels or using Wave04 24% Jan 2025 as identical measure. Different sources/revisions; no Q2 2026 estimate. Market share classified supplier entities aggregated, not households. Do not cross-compare the 25% fuel shares using old source denominator; from April 2025 government DCC source changed.",
+      "presentation_candidate": {
+        "screen": "Landscape",
+        "graphic": "Two same-date share bars by fuel; no current trend or ranking.",
+        "explanatory_wording": "Historic regulator share verifies a dated footprint, not current market share.",
+        "drill_down": "Ofgem Q2 2025 chart, latest exact DCC dataset and fuel-specific definitions."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-OCT12",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "field": "dated strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-spr",
+          "locator": "PDF p15 (printed p13), Figure2 supplier improvements; pp5–6 scope"
+        },
+        {
+          "source_id": "D13-REG-S-sprland",
+          "locator": "Scheme coverage and non-compliance at a glance"
+        }
+      ],
+      "reporting_period": "H1 2025 vs H1 2026; data correct 2026-12-04",
+      "scope": "Octopus Energy Ltd only, Ofgem-administered low-carbon/social scheme material incidents",
+      "observation": "Ofgem records serious/material scheme non-compliance 3 in Jan–Jun 2025 and 0 in Jan–Jun 2026. Report identifies better engagement and timely submissions across listed improved licensees, but no GBIS compliance assessments in latest period; scope restricted to administered schemes.",
+      "metrics": [
+        {
+          "measure": "material scheme noncompliance count",
+          "value": [
+            3,
+            0
+          ],
+          "unit": "incidents",
+          "basis": "same six-month windows; scheme scope only"
+        }
+      ],
+      "limitations": "Zero recorded not assurance of zero issues, no GBIS compliance conclusions or all-licence status. Report reframed categories; independently verify comparable incidents. No company-specific causal proof from generic group comment.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "Two date-labelled counts with scope note; do not show score.",
+        "explanatory_wording": "Recorded material scheme incidents declined, but coverage has limitations.",
+        "drill_down": "SPR Figure2 and scheme definitions; exact dataset review."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-spr",
+          "identity": "DOT13-S-439fb7232c558696fe15",
+          "exact_locator": "PDF p15 (printed p13), Figure2 supplier improvements; pp5–6 scope",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-REG-S-sprland",
+          "identity": "DOT13-S-5926d9fabf2311012d3a",
+          "exact_locator": "Scheme coverage and non-compliance at a glance",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Zero recorded not assurance of zero issues, no GBIS compliance conclusions or all-licence status. Report reframed categories; independently verify comparable incidents. No company-specific causal proof from generic group comment.",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "Two date-labelled counts with scope note; do not show score.",
+        "explanatory_wording": "Recorded material scheme incidents declined, but coverage has limitations.",
+        "drill_down": "SPR Figure2 and scheme definitions; exact dataset review."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-OCT13",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "field": "technology and dependencies",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-smartcase",
+          "locator": "Compliance case description; outcome and 13 Nov 2026 update"
+        }
+      ],
+      "reporting_period": "2023–2026 compliance; closure 2026-11-13",
+      "scope": "Large named suppliers incl Octopus/Bulb; electricity and gas smart meters",
+      "observation": "Ofgem closed collective compliance engagement on smart-meter installation targets and meters failing smart mode after sufficient progress/assurance to close specific case. Not all nonoperating meters resolved. Successor framework continues and further action possible. Installation duties under electricity SLC39A/gas33A and reasonable steps to preserve smart functionality under electricity49/gas43.",
+      "metrics": [
+        {
+          "measure": "case state",
+          "value": "closed",
+          "unit": "state",
+          "basis": "13 Nov 2026 update; not blanket compliance finding"
+        }
+      ],
+      "limitations": "Collective case; no Octopus-specific remedial volume, root cause, installation count or current connectivity rate. Cannot assert full settlement or technology control.",
+      "presentation": {
+        "screen": "Forces/Inside",
+        "graphic": "State timeline open → closure → continuing monitoring, no invented pass rate.",
+        "explanatory_wording": "Case closed; the regulator continues monitoring under successor obligations.",
+        "drill_down": "Case page and supplier-specific installation/delivery performance."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-smartcase",
+          "identity": "DOT13-S-c2cc153fe4a023c59c3e",
+          "exact_locator": "Compliance case description; outcome and 13 Nov 2026 update",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Collective case; no Octopus-specific remedial volume, root cause, installation count or current connectivity rate. Cannot assert full settlement or technology control.",
+      "presentation_candidate": {
+        "screen": "Forces/Inside",
+        "graphic": "State timeline open → closure → continuing monitoring, no invented pass rate.",
+        "explanatory_wording": "Case closed; the regulator continues monitoring under successor obligations.",
+        "drill_down": "Case page and supplier-specific installation/delivery performance."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-OCT14",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "field": "functions/customer and service flows",
+      "classification": "reported factual observation from primary original",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-billing",
+          "locator": "Main body; notes to editors; SLC27.17 and GSoP paragraph"
+        }
+      ],
+      "reporting_period": "2016–Oct 2023 failure period; 2025-07-08 regulator outcome",
+      "scope": "Octopus prepayment accounts, historical final billing and redress",
+      "observation": "Ofgem established >34,000 PPM accounts missed six-week final-bill deadline. Agreed £1.483m total compensation/redress, including £231k account credit and £1.25m compensation; average £43. Octopus updated billing processes/systems, tried contacting affected consumers then unnamed tracing agency; direct payment/cheques and unclaimed transfer to redress fund envisaged.",
+      "metrics": [
+        {
+          "measure": "affected accounts",
+          "value": 34000,
+          "unit": "accounts",
+          "basis": "strictly greater than source threshold"
+        },
+        {
+          "measure": "total agreed redress",
+          "value": 1.483,
+          "unit": "GBP million",
+          "basis": "source rounded components not exact sum"
+        },
+        {
+          "measure": "credit refund",
+          "value": 0.231,
+          "unit": "GBP million",
+          "basis": "source rounded"
+        },
+        {
+          "measure": "compensation",
+          "value": 1.25,
+          "unit": "GBP million",
+          "basis": "source rounded"
+        },
+        {
+          "measure": "average affected consumer payment",
+          "value": 43,
+          "unit": "GBP",
+          "basis": "source rounded"
+        }
+      ],
+      "limitations": "Historical issue resolved per regulator, not evidence active defects or named CRM/platform failure. £1.481m components vs £1.483m stated total; no residual attribution. Final distribution timing not confirmed by this source. Unnamed supplier tracing role only.",
+      "presentation": {
+        "screen": "Inside/Forces",
+        "graphic": "Final bill/credit refund workflow and dated corrective action, no exact unclaimed amount.",
+        "explanatory_wording": "Regulator identified a historical billing failure and reported corrective actions/redress.",
+        "drill_down": "Ofgem rule and redress notes; later evidence of completed payment and controls."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-billing",
+          "identity": "DOT13-S-ea1056d02f9f9e28b1f7",
+          "exact_locator": "Main body; notes to editors; SLC27.17 and GSoP paragraph",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Historical issue resolved per regulator, not evidence active defects or named CRM/platform failure. £1.481m components vs £1.483m stated total; no residual attribution. Final distribution timing not confirmed by this source. Unnamed supplier tracing role only.",
+      "presentation_candidate": {
+        "screen": "Inside/Forces",
+        "graphic": "Final bill/credit refund workflow and dated corrective action, no exact unclaimed amount.",
+        "explanatory_wording": "Regulator identified a historical billing failure and reported corrective actions/redress.",
+        "drill_down": "Ofgem rule and redress notes; later evidence of completed payment and controls."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-REG-OCT15",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "field": "dated strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "external regulatory mechanism contextual; no company-specific forecast",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-cap",
+          "locator": "PDF pp1–4 cap update and Annex1"
+        }
+      ],
+      "reporting_period": "2026 Q4 to announced 2027 Q1",
+      "scope": "GB statutory default tariff medium-use annualised figures; contextual applicability to licensed Octopus supply",
+      "observation": "Ofgem announced Jan–Mar 2027 default tariff cap update; typical direct debit annualised £1,723→£2,166 (+26%) using 2,500kWh electricity/9,500kWh gas. Wholesale allowance +50% and share 47%→56%; gas wholesale allowance +59%, electricity +39%. Cap indexed allowances adjust with total, but no actual supplier profits inferred. Octopus CSS describes default tariff hedges aligned to cap method.",
+      "metrics": [
+        {
+          "measure": "annualised direct-debit cap",
+          "value": [
+            1723,
+            2166
+          ],
+          "unit": "GBP",
+          "basis": "Q4 2026, Q1 2027; medium TDCV; future cap period not annual bill"
+        },
+        {
+          "measure": "wholesale allowance share",
+          "value": [
+            47,
+            56
+          ],
+          "unit": "%",
+          "basis": "direct debit cap cost share"
+        },
+        {
+          "measure": "wholesale allowance increase",
+          "value": 50,
+          "unit": "%",
+          "basis": "Ofgem model inputs previous-quarter change"
+        }
+      ],
+      "limitations": "Not forecast of Octopus tariffs, profits, buying intent or costs; actual bill varies by payment, geography and usage; cap is not financial-contract/index benchmark. Future period announced not realised data. Cap letter model not fresh policy decision.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "Cap model comparison with wholesale share, annotate typical/announced; not financial contract index.",
+        "explanatory_wording": "Regulated default tariff is exposed to a scheduled change in cost allowance, not a company result.",
+        "drill_down": "Annex1 and Octopus CSS hedging, future operational exposure review."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-cap",
+          "identity": "DOT13-S-9c28d3c693d00e81488e",
+          "exact_locator": "PDF pp1–4 cap update and Annex1",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not forecast of Octopus tariffs, profits, buying intent or costs; actual bill varies by payment, geography and usage; cap is not financial-contract/index benchmark. Future period announced not realised data. Cap letter model not fresh policy decision.",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "Cap model comparison with wholesale share, annotate typical/announced; not financial contract index.",
+        "explanatory_wording": "Regulated default tariff is exposed to a scheduled change in cost allowance, not a company result.",
+        "drill_down": "Annex1 and Octopus CSS hedging, future operational exposure review."
+      },
+      "deduplication_note": "New exact external industry indicator and issuer exposure link, not a separate verified Octopus operating outcome; exclude from enterprise new-element group count conservatively.",
+      "group_disposition": "context_or_retained_revalidation"
+    },
+    {
+      "id": "D13-REG-OCT16",
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "field": "dated strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "dated regulatory mechanism not supplier-specific delivery",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no automatic Source or rendering eligibility",
+      "source_refs": [
+        {
+          "source_id": "D13-REG-S-mhhs",
+          "locator": "PDF pp1–4 decision, background and CR067 approved"
+        }
+      ],
+      "reporting_period": "Decision 2026-11-27; baseline 2027-05-07",
+      "scope": "Market-wide electricity supplier licence obligations; contextual applicability to Octopus UK electricity supply",
+      "observation": "Ofgem approved separating individual supplier migration deadline M15a from full market completion M15b. Both baseline 7 May 2027; restriction on new registration applies to nonexempt supplier failing migration, while overall completion may slip independent of others. Migration covers individual MPAN portfolios and settlement transition.",
+      "metrics": [
+        {
+          "measure": "individual/market baseline",
+          "value": "2027-05-07",
+          "unit": "date",
+          "basis": "both baselines; not guaranteed full market delivery"
+        }
+      ],
+      "limitations": "No named Octopus migration progress, issue, exemption or target miss established. Context applicable to supplier role; do not present as proven enterprise transformation delivery.",
+      "presentation": {
+        "screen": "Forces/Inside",
+        "graphic": "Two milestone lanes supplier compliance vs system completion; no project status.",
+        "explanatory_wording": "A settlement-system migration imposes a supplier-level deadline distinct from the system-wide milestone.",
+        "drill_down": "CR067, P487 and current participant-level migration evidence."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D13-REG-S-mhhs",
+          "identity": "DOT13-S-9ff312cb254cdb6bb7bf",
+          "exact_locator": "PDF pp1–4 decision, background and CR067 approved",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No named Octopus migration progress, issue, exemption or target miss established. Context applicable to supplier role; do not present as proven enterprise transformation delivery.",
+      "presentation_candidate": {
+        "screen": "Forces/Inside",
+        "graphic": "Two milestone lanes supplier compliance vs system completion; no project status.",
+        "explanatory_wording": "A settlement-system migration imposes a supplier-level deadline distinct from the system-wide milestone.",
+        "drill_down": "CR067, P487 and current participant-level migration evidence."
+      },
+      "deduplication_note": "Current regulator market migration plan, supplier applicability research context only; no Octopus-specific status or delivery.",
+      "group_disposition": "context_or_retained_revalidation"
+    }
+  ],
+  "qa": [
+    {
+      "check": "SSE ex ante and component basis",
+      "result": "rounded values differ from source totals by 0.1–0.2m; retain official totals; no addition of nesting",
+      "limit": "2023/24 prices and allowance only"
+    },
+    {
+      "check": "SHET cumulative regulatory spend bridge",
+      "calculation": "4029.511945−3467.485826=562.026119; minus 229.538068=332.488051 (rounding vs 332.488052)",
+      "result": "pass to 0.000001m",
+      "limit": "not profit; forecast separate"
+    },
+    {
+      "check": "ED licence bridge",
+      "calculation": "−27.440571−22.410949=−49.851520 (source −49.851519); 1432.978574−1482.830094=−49.851520",
+      "result": "pass rounding",
+      "limit": "2020/21 prices; no ET aggregation"
+    },
+    {
+      "check": "ED incentives",
+      "calculation": "−17.98+2.18−0.74−5.92+0+2.74+7.46=−12.26",
+      "result": "pass",
+      "limit": "regulatory incentive only"
+    },
+    {
+      "check": "CSS legal and earnings bridge",
+      "calculation": "9722+2221.5=11943.5, 223.3−4.9=218.4; 7972.7+2720.3=10693,186.7−46.7=140; 11943.5−11674.4=269.1; 269.1−50.7=218.4",
+      "result": "pass same reported totals; prior FY24 EBITDA rounding 10693−10493.5=199.5 vs199.6",
+      "limit": "provisional metadata; UK supply only"
+    },
+    {
+      "check": "CSS version conflict",
+      "result": "hold D13-REG-OCT08; no disputed volume or weighted procurement trend used; FY25 metadata DRAFT explicit; ask original owner for final revision",
+      "limit": "do not use alternate URL as replacement"
+    },
+    {
+      "check": "ED/SHE regulatory price basis",
+      "result": "ET2 2018/19, ET3 2023/24, ED2 2020/21; separate; Group nominal statement not joined",
+      "limit": "no GVA"
+    },
+    {
+      "check": "SHET source errata",
+      "result": "exact SHA matches earlier ssefd; errata rows 34,43,173,176,181–184,258 checked. Errata row164 property dates inconsistent with PDF (Apr 2027–Apr 2028 stated versus April 2027 month); property re-opener date not used.",
+      "limit": "retain hold until confirm current licence"
+    },
+    {
+      "check": "No duplicate metrics across strands",
+      "result": "Wave04 EN04-SSE01–06 and EN04-OCT01–05 read; Run12 shared contexts retained but SHET-specific rows new. CSS issuer/statutory overlap integrator must label corroboration not recount.",
+      "limit": "No admission; validate cross-agent semantic overlap"
+    },
+    {
+      "check": "Evidence scope and holds",
+      "result": "raw retained only scratch; no original docs committed; no query-bearing ONS workbook read. Source status all candidates; separate conflicted facts not eligible.",
+      "limit": "No new Source or Full Twin"
+    }
+  ]
+}

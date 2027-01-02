@@ -1,0 +1,29 @@
+# R122 NatWest Group — 2 January 2027 06:00 London
+Research-only certification-led gap closure for existing partial BK-ENT-002. Main `fe4b7ee61b23e83d042ff60632f2ee2885990fbb`; expected #809 research parent `9389c65e6ab7b4a90744e8b190566283881b6e18`; proposed #829 calibration only `04b4a1768890c6d960af77c7a19c9c919ec271ce`; pinned authoring `225f07e34e24678ae56e9c7644655ecc4eb9b558`. Trusted current independent assessment unavailable. Earlier R110 HMT related-party narrative confirmed scheme role but did not name participant-specific throughput; R116 Lloyds used these exact RFL originals for a different enterprise. New bounded factual candidates close that role/actual-flow research gap, not canonical admission.
+
+## Official exact candidate originals — RFL Dormant Assets Main Scheme
+- **FY2023/24** (2023-04-01/2024-03-31, published 2024-07-23): [Reclaim Fund Ltd Annual Report and Accounts 2023/24](https://assets.publishing.service.gov.uk/media/669e6ce50808eaf43b50d45e/RFL_AR2024.pdf) SHA-256 `90b8a987d36ff4f04e821a6a92a0e45ac738b974ff7886939ac91e52662d9e9c`; appendix PDF p85 (printed p81), NatWest Group heading and exact separate named legal participant rows; notes 4/9 PDF pp76, 81 corroborate. Current double captures exact and equal R116 original hash; PDF OGL notice p3.
+- **FY2024/25** (2024-04-01/2025-03-31, published 2025-07-17): [Reclaim Fund Ltd Annual Report and Accounts 2024/25](https://assets.publishing.service.gov.uk/media/687669a888da2e5804bb6a8f/RFL_AR2025.pdf) SHA-256 `2832b5655a17eea92161045cf8d9b23544bce46e97b204f8341510689b418f12`; appendix PDF p93 (printed p88), NatWest Group heading and exact separate named legal participant rows; notes 4/9 PDF pp84, 89 corroborate. Current double captures exact and equal R116 original hash; PDF OGL notice p4.
+- **FY2025/26** (2025-04-01/2026-03-31, published 2026-07-14): [Reclaim Fund Ltd Annual Report and Accounts 2025/26](https://assets.publishing.service.gov.uk/media/6a50f2c92467584757371d30/RFL_Annual_Report_2026.pdf) SHA-256 `206557d64b9e4ce96c68694268c6ea6732ee46948dd330df7042641471b4289a`; appendix PDF p95 (printed p90), NatWest Group heading and exact separate named legal participant rows; notes 4/9 PDF pp84, 90 corroborate. Current double captures exact and equal R116 original hash; PDF OGL notice p4.
+
+Nine separate legal-participant/annual fact candidates, two metrics each. Original displayed integer £’000, exact conversion in observations to GBP million (divide by 1,000).
+
+| Legal participant | FY ended 31 March | RFL assets received (£’000) | RFL reclaims paid (£’000) |
+|---|---:|---:|---:|
+| National Westminster Bank plc | 2024 | 15,196 | 484 |
+| The Royal Bank of Scotland plc | 2024 | 3,866 | 116 |
+| Ulster Bank Limited | 2024 | 1,180 | 26 |
+| National Westminster Bank plc | 2025 | 11,111 | 728 |
+| The Royal Bank of Scotland plc | 2025 | 3,597 | 359 |
+| Ulster Bank Limited | 2025 | 260 | 73 |
+| National Westminster Bank plc | 2026 | 13,999 | 1,299 |
+| The Royal Bank of Scotland plc | 2026 | 35,903 | 197 |
+| Ulster Bank Limited | 2026 | 229 | 54 |
+
+Subsequent note 4 and 9 comparative cells agree for all three legal participants for FY2023/24 and FY2024/25; no duplicate comparator records. This is RFL counterparty flow accounting, not NatWest group or legal-entity annual operating income, deposits, tax, capital, UK GVA or customer counts. Different reclaim cohorts preclude a same-year success ratio.
+
+**Relationship and mechanisms:** Three named bank legal participants are separately identified under NatWest Group. Original FY2025/26 PDF p17 describes RFL's statutory transfer/reclaim/customer-agency process, participant TAA framework, participant responsibility for customer relationship, HMT ownership and FCA oversight. The participant and RFL are separate entities, no commercial terms, SLAs, supplier, customer name or current operating system inferred. The same report PDF p44 names Donal Quaid as NatWest Group Treasurer since December 2019 and RFL Non-Executive Director appointed 30 August 2022, and p42 identifies RFL Investment Committee chair. Historic 2023/24 and 2024/25 bios corroborate; no current role certainty or control inferred. Coutts/Adam participant row dashes and name form changes remain in contextual/exception layer: do not invent zeros or aggregate with three legal participants.
+
+**Independent gates and remaining gaps:** Candidate originals physically carry OGL v3.0 (RFL/HMT attribution, exclusions/third-party rights). All three original bytes rehashed twice; exact same previous R116 Lloyds revision, distinct NatWest participants. Independent Source standing permitted operation/purpose/audience and lifecycle, exact subject/metric identity and novelty, analytic role/model, served view and current certification proof open. No source admission, model mutation, publication, runtime or certification by research. Three bank financial years and current interim remain separate from this RFL series. Current signed TAA/owners/SLAs, full technical estate/control, supplier/customer and strategy/forces evidence unresolved. R116 prior requirements and fields preserved, no query-bearing ONS workbook or restricted issuer used. P6.1 do not count statutory asset transfers as industry output; P6.2 conditional native small multiples and role/service map, exact source drilldown and attribution.
+
+**Result:** Nine new-candidate (not canonically novel) groups, 18 measure positions, twelve linked contextual items of which five are separately routed facts and three explicit exception items. Five held metadata issues; three exact original revisions; 58 stable requirement anchors/seven fields. One existing partial profile strengthened, no new identity. No eligible retained claim reuse and no trusted current certificate. GO for independent review only; NO GO for automatic promotion or production. Cost measure unavailable.

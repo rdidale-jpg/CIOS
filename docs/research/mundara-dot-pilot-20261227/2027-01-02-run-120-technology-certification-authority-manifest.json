@@ -1,0 +1,1828 @@
+{
+  "run_index": 120,
+  "wave": 7,
+  "slot_local": "2027-01-02T04:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "research_start_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "publication_main_verified": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Production Contract v1.0 accepted; subordinate family/model/industry schedules preserve stated proposed status; #829 calibration only, no definitive atomic denominator. Certification Standard independent accepted readback required. #808, #816, #817 planning only; P6/P70 retained Source/identity files read against exact current main. #841 separate standing Source commissioning approval, not researcher direct authority or deployed readback.",
+  "read_ledger": [
+    {
+      "path": "ARCHITECTURE.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "README.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "dc41335353a9f91a6e254e4c26eb0a39bccdce2b",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "architecture/reference-architecture/CIOS-Design-Doctrine.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "c762456b5fd921d06f390bbcb6caa08fc3955484",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_investment.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "1588563df074521188b90e6dbda0a8934f87a635",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p510.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "43b59f1d5c516f97afaa5ab92a8f0718cb6cdacc",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p510_evidence.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "b4747db072ccec19fc51e9f0dfb1f6171ffc15e8",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p58.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p59.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p59_evidence.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "efef18af3f9c3a1398a7513407d56ef81dfbd2c6",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p61_economic_evidence.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "834244ad67a2031b5a18ca455f1f853e94395edd",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p61_economics.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "8aa0d1a89ec664e38844983a69626d79b100cf47",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p62_enterprise_plans.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "8bdb95bcd3fdcdb3d8e99586a8e417e3ecf9eb3c",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p6_enterprise_evidence.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "3c62e4fb0eebefd4e9819d8c6711cf983a3cdc13",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p6_enterprises.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "9580c6308662cb4c0d949586ff55a8c44a4c2edf",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p6_taxonomy.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "5dd04642d50cf1954b55c77d6f826253cee1890e",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p73_depth.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "3f4120288f9f4c7d169905210511e3aa5f14546c",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_public_evidence.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "b75d47871f2862ba0412cc08930402e7fbafb95b",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_breadth.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "62bcdf0a88dc8fcff67b64df6b333f3d0043a289",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_customers.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "a6dd2323cbe620fe52a2b95192654cc1bd205f5b",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_economics.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "dc6cfb3e9e04a05602bae9ff3a401fe53bd7fce0",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_platforms.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "ee64a41bbd0c173762249d461f93b8e09e27f1b3",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_services.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "9306b1ca81bae306d9a64779e4e04745a4179125",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_twin_certification.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "316a8083a27ea6cc9d26eb9849530cf206f988b0",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/mundara_twin_evidence.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "87982e2edcca6ec85ae524583a05c9f3cdc9a51a",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/mundara_public_revisions.json",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "9461f04a000c4e00094a9b2179533cc58a01d74c",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/source_delivery.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "525d26075d3b46787134cd3c1d4444ae2e207029",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/source_lifecycle.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "425600963abd775abd95d847b429baf55d472df3",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/standing_source_commission.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "edb32b61377efed687b821b659233dd9f7f93260",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/standing_source_transition.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "119aaf27ae614b8a01b9d80896e712e84420f737",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/technology.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "65c1ce1d0ba2c82904d9108a9fbb800fc32ce18a",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/technology_alignment.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "7ee68e552b488b053134c811268c8721d7f351f8",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/technology_commercial.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "225e93bd32c30092815a17230b7b7099fc099b66",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/technology_experience.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "2b4159e4adad3c8c81442d41272ad7cad0705bf2",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/README.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/analytical-models.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/authority-and-factual-use.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/enterprise-intelligence-standard-v2.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/industry-schedules.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/lloyds-reference.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/presentation-and-quality.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/technology-commercial-intelligence.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "d4e4ae25eec70adecf9c529172f5922a081bf0bf",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/evidence/Telecommunications-Media-Sport-Executive-Research-Commission.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "6f10beed1a71f662df9c17776a68217aec472f1b",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/f3-646/Owner-Decisions.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "31fe2a6a2e05076a8d70f893e206a363e7346d8e",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/f3-646/Source-Use-Policy.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "f4a44944055fab3ac4c8824cdbff1040b116e636",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/f3-646/Source-Use-Register.json",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "3359f9ff71f7671db0f4844d62e357af2b59beb2",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/commissioning-evidence-20261231/README.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "a068807323b9d1331d6fa0599bd2f5ca3af32e5f",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/commissioning-evidence-20261231/certification-research-planning.json",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "1fbf3307a458c367986df3b8bfbefb446183de44",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/commissioning-evidence-20261231/joint-owner-acceptance.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "8b9f7fda570e12ffae1ded64e4b916d583e25d22",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/commissioning-evidence-20261231/structured-normalization-candidate.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "d5c3dcd6361bd4c46cb2464b3f8f9fdfc7f74194",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/managed-activation-configuration.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "f6651a6d5909fa7420447282efad3fe11ccea9da",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/release-operator-commission.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "5940c9ae33df6aa8a4fcf5ebf7043c0a1050689d",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/renewable-portfolio.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "ffbe946542afa9afe4b454f3c71ecbf1b4df33df",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/reviewer-dependency-isolation.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "9b9979f111b0c1eae249074889278533c18e4468",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p74-p75/DOT-enrichment.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "e133c981f6825668ded3487f89ed81284a9ba3f8",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc/Certification-Standard-v0.1.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "f73012364b3defb5e0601e9e7e5f6cde841408e8",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p510/README.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "c85cfd820718df14aba4c4021e1b41fa5ec6f205",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p58/README.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p59/README.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "be6af1288962d3602714cf2faf68f0f071cd76e8",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p61/README.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "f157e8c4e17a4f592a91668086f40b7b9fc04021",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/README.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "ee0cd28d3ad20bb5870e16cad4912180395b32c7",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/banking-aviation-audit.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "892405e2b27e7fbc94cbda24dcc50eaac8809cd5",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/government-energy-audit.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "dbf68c9c2158354b1838b5b272926b96a5d22bff",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/technology-telecom-audit.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "afd9c611ec3fa6655b3f3fa69e9b5ed6d9a5ea82",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p6/README.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "71905fbeb2af5a8894dee258da11b9be24cf494d",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p6/economic-composition.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "28b885f3c8339f477a1cb8bbf820d77d4247b1a9",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p6/enterprise-depth.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "ea6cbd15628c3a3a6898b4ea292f191adc9a68fc",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p70/README.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "72e535e262ef4e120454014b348fcfadee41fad0",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p70/dot-candidate-source-reconciliation.json",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "37fb0ec83165781befd550bc336b3a2494356065",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p70/dot-profile-reconciliation.json",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "18456a38fcf1d200a64fb97d887346cccf8f428a",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p70/route-reconciliation.json",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "e4bcb2bbd637d811b9e2798eb05dff81fc1505ff",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p72/README.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "629614390b3e58f70b21e25726e77f727e366567",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p72/profile-audit.csv",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p73/README.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "b7f3ef963d33aed62ee8438dc2cbaffb51bb55bc",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/public-facts-policy/README.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "3216af1465f556f8c703bcd2c98898886df4e6af",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/public-facts-policy/lloyds-q3-disposition.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "4f5e4b2a720dd0465f1aa8624639195604a83036",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/public-facts-policy/validation.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "4ed7adb55ae5e88a9bc92268dbd376e4edd09123",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/research-enrich-all-w3-689/dossiers/arm.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "e06cbb048c4e125357c72eaabf5138b67858220d",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/research-enrich-all-w3-689/dossiers/microsoft.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "d217334022cbb068a91dc06f1a0244e5b64c54f8",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/technology-owner-journey/Source-Manifest.json",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "28978272b0ec25b850915752210e0cf2551d94a5",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/technology-visual-foundation/Coverage-and-Reconciliation.json",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "759fbc6e9ce885c4e32723054355680647f2bb4b",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/industry-twins/TEL-001-end-to-end-semantic-import-reconciliation.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "d268fa2d3fe1ee98bd3aebfc0dfcb0f884fa47aa",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/industry-twins/TEL-001-executive-field-loss-trace.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "f16126a58958c2a535603126b63523fad4b0a6f5",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/industry-twins/TEL-001-governed-identity-investigation.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "68ce38bdb367f98a2b334ec5dd73a7d30cf24494",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/industry-twins/TEL-001-runtime-trace-report.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "78f5531e61758825abef80e99de7a31325a9dc65",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/industry-twins/TEL-001-semantic-import-reconciliation.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "6ce7c2e625ebff872fb52412e1d06d4b5161a44e",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/industry-twins/TEL-001_OWNER_ASSESSMENT_BOUNDARY.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "009fe9bc7abc7bcc995bfe2d8e3c20ef80ce1232",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/industry-twins/TEL-001_UK-Telecoms-Twin_Wave5-Corrected-Research-Gap-and-Enrichment-Brief.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "9fe0c8d972a8f6098581f892cd6f1430e4f6b340",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/industry-twins/uk-central-government/Candidate-UK-Central-Government-Industry-Twin-Handover.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "81e850462a039701d0900e8697327aad8d2e41bc",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/industry-twins/uk-central-government/UKCG-CDT-00-Delivery-and-Input-Manifest-v1.0.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "1facf2dca9bf573459234b3de77f435460caf953",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/product/flora-delivery-acceleration/Human-Understanding-Standard-v1.0.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "92a8c6084e0f1aad4b1ca39e91aecac52dd9c522",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/product/flora-delivery-acceleration/README.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "9ab767b87ec239388a8dd2e067d5483d55d63dfa",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/Industry-Twin.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "b37a9be7d9c257b804f837e1b2d459c50ffd435e",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/MANIFEST.yaml",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "cb4bc57e16beed6a6c4a86fc8f07fcf24eb7242e",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/easyJet-Enterprise-Twin.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "a6b363815ab4296666374acbc799fea33fbd8f70",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/Assessment-Overlay.json",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "c4c573067cca24a535dd9002143a83c511ab3205",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/Living-Map.json",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "f4467ee41f2e41cdfcc99a106ff80dc581e7aac7",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/Research-Cycle-v2-Source.json",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "d2c987652c8334f12d9241a4c69cd4a099abfe7f",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/Understanding-Review.json",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "bae677bcca2161d7e60c8c676895a82cc19cabb7",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/Visual-Profile.json",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "c8329c1325ca25d41a980b93b6bd705c786c6e18",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-AI-SAFETY.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "9a7732f4048499bd0d170ad53227556f631299c3",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-AR25.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "c5a4a2f4261abde2c20aa79aa784df065d09c636",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-CAA25.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "3c7038fc1788c9ba52ce45fdc6cf168713acfe93",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-CHAT26.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "25e073fb079b9922d1080e1cf18c36e4a416c14d",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-HOL26.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "2f2b532c76edcb2f807a6289a93e19ef83d7ee05",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-IATA26.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "3f169eb9218427aed8922928124786158dbd0a73",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-ICC.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "9ce6b3ff95f0adfd23351472c53ba99abab2dd3b",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-OFFER26.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "88b6b3b3039ccd3085c67b7423659dfcc890a44d",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-Q326.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "a767dcfee5982a437917dfe2d40d4860d2acaa7a",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-RIGHTS.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "7b68ee94165698907c44d0d40c1c4e11e3c7c021",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-SAF.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "07e872287ab94deea29c8f0f9b0f2a8d3594021c",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-SFP.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "3be82289450c8e5366d7e0d597deeea672259d1c",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-AV-WIFI26.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "0778d1c46fc53bdfcb65d176288e0b21a6af83ef",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/SRC-V2-EJ-MODEL-20261110.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "8925eccbd3535e5cb72cf5194e7df5643d4d3947",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/V3-EJ-H126.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "03387e2c2cb9c03b971e80fe50eeee720db906a2",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/V3-EJ-ICC.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "d81503cd5fd7b264610bc10794a889cd3b7d5400",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/V3-EJ-MRO.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "c9ef7e3c5cb252d66e3d285f75b4c969f8ba1cd9",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/V3-EJ-OUTCOMES.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "00edd06230c4d3428fd0301fa5c256b70219b6c8",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/V3-UK-SAF.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "c499a0e3f7adfe2ab50ced5840f14e26a8461457",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/banking/MANIFEST.yaml",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "ddec8ef817ff198c201a79ce951d48153cec31c6",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/banking/README.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "879106f32dba7e1a084e6b465930e9aac84b1296",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/banking/enterprises/lloyds/Lloyds-Enterprise-Twin.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "0dd53188458f674d9ef5ff5010b3e978a2f2fb3c",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/banking/enterprises/natwest/NatWest-Enterprise-Twin.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "c634662e940132eb2ec9e34970b437e8d038f2a6",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/banking/industry/Banking-Industry-Foundation.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "20ba4762d9f26bbaf73273258f17c600a2041090",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/banking/industry/Banking-Industry-Twin.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "6dc7da62759dd5ef453dd56f4cfeab00caaec233",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/banking/industry/Banking-Mechanisms-and-Tensions-Model.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "0243557dd18945f9ae90a1d26bb94022ec3bb66a",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/banking/research-model/Living-Map.json",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "8938dd09408c81032b80a77900f2c40fc0d39882",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/banking/research-model/Research-Cycle-v2-Source.json",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "68cdf7ef96a6730d1587f65832e15da8e589633d",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/banking/research-model/source-snapshots/LL-LANDSCAPE-ANNUAL.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "8fba75dc65269bebf564b1c2d115e43cfff0b997",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/banking/research-model/source-snapshots/PFI-Lloyds-Q326.json",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "a16f35b83722c1ad6dda5aba3e26af5a74770e22",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/banking/research-model/source-snapshots/PR-LBG-AR25.txt",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "e933eedc1bff82368002f42fdc4613cc93ddf579",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "enterprise-knowledge/telecommunications/README.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "550ae1b7a66dc6a50043623bdaeb154f733fbbb9",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "knowledge-packs/researcher/missions/UK-Central-Government-Industry-Twin-Mission.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "37a20dee5ade2422936441541907f459555b58a0",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "tests/test_mundara_p61_economics.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "3500e00cfcc3326a8cce963731d1dcf48f1ec844",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "tests/test_mundara_p6_enterprises.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "90bb6a5bafbacee474bf44913634e964f6bee200",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "tests/test_mundara_p6_taxonomy.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "0bb1b9170c34c0d52048abb885c052f63962edab",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Calibration-inventories-v0.1.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "4fac140545e0b883d15a9239c8286a2179c67cdc",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.json",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "ec831035c311a3db7f8ccd13fea89269d16a34c8",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "a2efc8d10fd50876086c967cd733e0703fa86071",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/EasyJet-FY26-review-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "81c64aa7c8904daf81e7647f1b2ed31a5abec933",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Industry-population-calibration-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "4a658c8b7d2ce16babe0f961783b08e40bdf1d6f",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Live-evidence-pointer-snapshot-20261228.json",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "a163777bb82ce2da185f861639489dfb52e41ee2",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Live-evidence-reconciliation-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "69dd10f8fcfd66190d975a74f648789ab4f22e37",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Lloyds-Q326-reuse-review-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "6e4c4510bd59f9dfcc6e65896ec3badd5ecaff9a",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.json",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "29769ac8e3551c6da0d54595cfda8b744e8f9273",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "cc877272ae5b558bc4362543d50428a4c082c3ed",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/easyjet-fy26-review-worklist-20261228.json",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "blob": "a3f754700a332af0c31c10f77bfe67319dc0f37d",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/memory/structured_facts.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "blob": "e04a3b4e65f1db309441a35b096820d543b3a29f",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/atomic-research-handoff/README.md",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "blob": "e72195259ec0c11afa9e084a1986fa1f3951baa2",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "tools/research/groe_atomic_research_handoff.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "blob": "32993b98efaa2b8c5d9d06e428a1fc39f330761a",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "tools/research/groe_factory_inventory.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "blob": "92199c39956067d21ee090a6894f64ca5467631b",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/on-demand-operator-cycle.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "1c33419b805d48cfc9a8a1ad270b1d6cd56f93b3",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/native-twin-commissioner.md",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "fc2fd27e4f55852656af3c93a17e44b2c3966b07",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "cios/applications/flora/integration_twin_commissioner.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "06f6c0faf843c4adfd1a644b76326945ef323637",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "tools/research/groe_twin_commissioner_evolution.py",
+      "ref": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "blob": "43f675d11d4a65051338fac5a8c24665359aca94",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "tools/research/groe_public_review_catalogue.json",
+      "ref": "04629a824320d40fb8fed896dad354bf2643f2bd",
+      "blob": "b407aaa815e96979b5d7a379aba0eb0212f1420f",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "tools/research/groe_public_review_catalogue.json",
+      "ref": "0573cf4a94a55cbb70eff953602b82d412e2963e",
+      "blob": "423d8e6027449c9fbaf20e1d8f88df0c85c3bf74",
+      "qualification": "Exact local bytes matched current verified tree (or pinned immutable authoring read)"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-arm-atomic-index-source-manifest.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "1c25959117678a7433f649883ca34ac465b7babc",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-arm-context.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "4268d8834bf33fdc8fc19576c58f087030a27061",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-arm-handover.md",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "58e2c3c8681a1f7cee213c0a35a898a4dadd0b45",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-arm-lint.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "928d4af1b80690850f719f141676f1eddbda8992",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-arm-mission.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "718083bf8f2ba42ff92862bd97ead1c8b506ea45",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-arm-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "aa38702b8836631ee440235128a8f09ce74897d0",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-arm-requirements-and-field-gap-matrix.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "8a03bac7a54e08e23f6c590c3a67fceca7b27b9f",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-arm-source-manifest.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "6d04016da13e55fc8bae531e1058bf785cb9919d",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-arm-summary.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "74e0174bd2b135793e1a6129f41782feda066709",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-authoring-qa.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "aff554d50b5f812e97f6aa689ddef88fb5383d04",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-authority-manifest.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "6f02c23229953a467911c001b64fbbed3cb062fa",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-candidate-delta-index.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "b1399b8ac464d68c4f80ef3a8cba6d5d2b2027f1",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-comparative-history-worklist.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "525dbeb7ba3b508ed7a206fce195451a53a45588",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-economic-experience-handoff.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "a45abd42b61db66de6b60876e95066a02fcfa39a",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-handover.md",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "f684d74f5b8a258cfbb37bccdd3fa8c18ca50ad1",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-industry-atomic-index-source-manifest.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "8ea4051568b0540a9d5fb2d66102ec092bd34d39",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-industry-context.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "7c9dace5be83d8ce430c65e4e245c3bdf3932c95",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-industry-handover.md",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "d1a07e82888d4314d62c1144020dc0dd35ca595f",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-industry-lint.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "e0cba603ca1773384f22df0e6af16edbcec54e13",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-industry-mission.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "075a74bbe2e637a39fc8d6424c7cf9fb9b1b341d",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-industry-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "aa38702b8836631ee440235128a8f09ce74897d0",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-industry-requirements-and-field-gap-matrix.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "2b3141b6fe9e86e6189a46890296679e248674ce",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-industry-source-manifest.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "8da445a21b97dca6fc4fb695571df53a57d389d2",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-industry-summary.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "ebeee5f009502782142364d89f89ac748ef703a0",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-microsoft-atomic-index-source-manifest.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "f5454671ec013737353cb4767d7f4ad878b84566",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-microsoft-context.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "d470799cb6652f54a50b853feac1cf008dd05675",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-microsoft-handover.md",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "33f55119c8a65ad6c4efabf39ea33c7a43626837",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-microsoft-lint.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "330ae6c2a41659ef042af73c7ff7f8eaf231e515",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-microsoft-mission.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "5e8cc0c6e66ed7bc110bba3efeb67aa0058f5643",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-microsoft-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "ed4748bdbac89f4703cd989eb7cf490fda5e70dc",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-microsoft-requirements-and-field-gap-matrix.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "2c66df4a001af4f287f7b8fb1be79f1220331d4f",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-microsoft-source-manifest.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "c7285b9232ba7274a84b032e3a2517b93aaad017",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-microsoft-summary.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "84ee9a9f0eb6b4f1af8ba339e915c933f45b8956",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-requirements-and-field-gap-matrix.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "f3ac7a384bcee8196faf588691e2720fad555e35",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-retained-inventory.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "ec0e105eaac674f1ebdca56c1f29ba8330bbfadb",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-run-counts.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "dd8569def02afa11202ce4d8d3ce70d7d8c3adb9",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-114-technology-certification-source-manifest.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "c1badf04addf7df6bebb0f1ef9dba658a858d4f8",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-authoring-qa.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "245cb50b912c104c247a2d4cae28540e5863c501",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-authority-manifest.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "d1edb872f0622182a2d1cc8f6dceb8dc6ba4e9d7",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-candidate-delta-index.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "d795acbe4abfb49cdf933728b91a50c951ca8d71",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-comparative-history-worklist.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "ccd8bdd2857edbc4d206357bdd55a849a68b5423",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-economic-experience-handoff.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "3d215cabffa0026b906eb2aaf6db8d27477959fb",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-handover.md",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "ad691cb5770aafcaabf7601f49a968adadbe76ca",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-atomic-index-source-manifest.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "196382180f5c725649faa92f3e8f205c5ce57e03",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-context.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "53e8e5b8180a5a03ebe0fa3302f2ab3d11dc2320",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-handover.md",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "4868d7840eff7b9c602757b32edbbae553228f8e",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-lint.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "128a872810d9dd9a4f7e6408b626e16dc8325def",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-mission.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "3f33ce960e7e17de1ef3ed0cd1c93aaeb6adfe50",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-requirements-and-field-gap-matrix.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "5cdead125e1f5618fb68bc22751eec62f8df63a7",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-summary.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "b9eb6d9fc500cce69446d754621cb11030bd47b2",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-national-grid-atomic-index-source-manifest.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "61ebce89fa07d1e0b2cefa0fa5b7aaa59e144507",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-national-grid-context.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "24fc170c9fb52a8b58282481bf73a380301981ab",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-national-grid-handover.md",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "0f8022006784d7b8c267fec8daf1833eba560597",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-national-grid-lint.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "00489a3c51516311e498a369a82fadc20a0568da",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-national-grid-mission.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "cf6c1c8f1757875d5c605bd547d347c797cb0325",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-national-grid-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "ff42450d40124e8ae8426f7baf440cbec4a57c23",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-national-grid-requirements-and-field-gap-matrix.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "5ded1d21ab861ad163c153efc69e5325221ad722",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-national-grid-source-manifest.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "3eed0cfbfbe6677de8b7f6b56f78d40153ec2c65",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-national-grid-summary.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "95ae81421ea0af1f58519df647ec1ff9ca481092",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-requirements-and-field-gap-matrix.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "d621c9ac28e4fb31b00d9521023a62bff3f6e4dc",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-retained-inventory.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "bb1f52ed8017d3685fabf6b0473d544032f0f2c1",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-run-counts.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "edb934bf1489cd9df27a31d5831eb4cb4d08bb8e",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-source-manifest.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "9ef83abbcadf3a0e651d184a8ecf2362fa5ae978",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-sse-atomic-index-source-manifest.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "a0a748b1a25032a7b143c0b7145e14c6d6e4e102",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-sse-context.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "fdf990175f9eefc25d8e05bf0cd1db723f8b7de2",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-sse-handover.md",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "1ecb017f743ab8ae15d946ba0cbc41230280fc75",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-sse-lint.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "61117afc4de744919864021385b504a9dfdfa5d7",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-sse-mission.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "e70166265e64a121d20a5b17f8404b086454b830",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-sse-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "12f7cf525498f45e7c9e1728606a48eed9f39b6d",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-sse-requirements-and-field-gap-matrix.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "115961ae7cc0d8fc518e2955542f122818b84082",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-sse-source-manifest.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "841d10689b758c9560235cba5aeec20002b774bd",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-sse-summary.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "f8f09fe86b295041fcbea892162d5153a1931e9c",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/README.md",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "c7f105f882772ed97079066a860f83e874cde8eb",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/wave-register.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "8a48365f23971e82aa5135bb382eec7d57114350",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-05-technology-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "affa230bbb207dc8ae9383be10724967e9cd0de4",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-15-technology-depth-arm-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "14373bc50ca6f0d4082d382565a3ab5d4ea97d01",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-15-technology-depth-aws-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "e65c9cf4390e2dd0e4a06f72c6c2520d8cba7700",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-15-technology-depth-microsoft-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "95cfb8c490a2a94c81cb3b74782db1d562b0da7b",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-15-technology-depth-regulatory-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "98505b915d0c11c9ab3edcbe5863f99b6f28f953",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-24-technology-certification-arm-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "c26eae33ea6aa277b64c6df198e908bb1d8b6971",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-24-technology-certification-industry-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "0cfb687618bf2d82ce4e1187460462e1131ecf51",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-24-technology-certification-microsoft-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "b35714bd58c967982b8dbd2e80c4d8ceab2b7fae",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-30-technology-certification-arm-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "fe4faed9338c07df0fd31f74c52200cad8074676",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-30-technology-certification-industry-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "d61701c3ca1fafcff39a3837d5920216342cdc1b",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-30-technology-certification-microsoft-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "c8f0dca95d6c2132bedac0691a2c40b6c148c200",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-36-technology-certification-arm-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "00819f0f04bfdee140aca83645e6747bee2430c2",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-36-technology-certification-industry-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "2dcc7f8c6a45945d4891e4ad882ca2904c325ad1",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-36-technology-certification-microsoft-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "368646ca8c3c2663b1767e973264dd6f43c767cd",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-42-technology-certification-arm-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "94e4e6491475bc057d167421b96ffac9d1a2a409",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-42-technology-certification-industry-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "0798fafca6ab05773726f5591c0fb536ce889e7c",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-42-technology-certification-microsoft-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "2f982ca098d074ebb849a8d7dbc32c591fe9eb7b",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-48-technology-certification-arm-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "c6ecdd36ba20e1f990f294e981d4934a4c06af39",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-48-technology-certification-industry-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "5e6e496e18777d090701d6981e1b54064aba14b9",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-48-technology-certification-microsoft-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "57a901e1bdce6c1df6c80990e6e39d92f71b8e2c",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-54-technology-certification-arm-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "5ff815c94820da348155236c6d3980a7428d2b10",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-54-technology-certification-industry-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "2c5210381cb9fa572b1c237f6bfacd8f423b9df2",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-54-technology-certification-microsoft-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "98168282f1af85566215254e0f61bf6495e053d9",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-60-technology-certification-arm-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "ba730fb18e65b584826c70885e0595e25051263b",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-60-technology-certification-industry-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "52e603c41bcece57c6dd74df27de74be13ec5e29",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-60-technology-certification-microsoft-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "1634346fea2c9c099af76ab1359ccd9392d49f88",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-66-technology-certification-arm-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "bb9191f4e6d5fd2997e3904446beb6744404f4ff",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-66-technology-certification-industry-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "9e5c5ddc869e61ae9c392c757caf2824a4f191c4",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-66-technology-certification-microsoft-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "32a4f656d42ea735a530d9e966d4d43d8626ba7b",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-72-technology-certification-arm-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "ec0eaab3d49b862682071a023eb4f3e2c54cc06e",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-72-technology-certification-industry-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "ee73c4c7fc13a2012c30dd5b4aa11faece6ad2b2",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-72-technology-certification-microsoft-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "32408f9add8184a4871812a923ef64c10d627b24",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-78-technology-certification-arm-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "b43c0b5fd6104f6d89cd8ec7c7cc5bd2cb4c7be6",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-78-technology-certification-industry-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "51c1ab15b95202c18585df1bdb93b96df9012dd7",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-78-technology-certification-microsoft-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "ab526d903f3bd254cca3132b0ff57060de546133",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-84-technology-certification-arm-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "3b63cd8feb36780774dd46d1e8c1c6ddbff22f73",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-84-technology-certification-industry-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "6a0e31a82e57a6add6585e1d32ac024bef369d49",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-84-technology-certification-microsoft-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "d6b61bb1fd89f595cf621231af9b4dc40a892ec5",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-90-technology-certification-arm-context.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "73042c4d634ecf5df25b0ab61789544a135afa80",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-90-technology-certification-arm-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "72bbb54c5bc26b68ad8d251b4404b370387d2bda",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-90-technology-certification-industry-context.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "8ac0c786e99d9e1f4afb6e20ab6e17f43e9257f6",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-90-technology-certification-industry-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "f4267ed22889efd596a778148b8d0cb86138ff26",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-90-technology-certification-microsoft-context.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "ddcf420cdcddbd05b8cdd036a50af552a9d59d4a",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-90-technology-certification-microsoft-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "e4e5c26a8aa881be63cf1d3fb83965ae091c5b38",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-arm-context.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "045d077c37f7c4320fd12b83a6da5b244de8417f",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-arm-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "aa38702b8836631ee440235128a8f09ce74897d0",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-industry-context.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "bc8db837993b1fc55c7f7fa9862b0982d7189114",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-industry-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "61eb07eb3ada90b8b2fce9cf1b0829245eb2f447",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-microsoft-context.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "d7dd868da9a3a9d9313b86a08cbd54bd7efe26e1",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-102-technology-certification-microsoft-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "ceb19342dfd08fd715d1f1090cfacfa8b73fa76e",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-arm-context.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "3d0fb8369568cde60a527c403980523a6087eac5",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-arm-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "aa38702b8836631ee440235128a8f09ce74897d0",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-industry-context.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "279c7be5e0c9380a52a9767da9f3a50eec1744ee",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-industry-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "59e8406b86b7a4bf566cbb7018b0a813ddcf3d86",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-microsoft-context.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "f417c9f8ea522701d0fbc363061e5e6bcf8c3bc3",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-108-technology-certification-microsoft-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "7be3dd725a0681c70c26d20c8d27dc23d4f349e3",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-96-technology-certification-arm-context.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "6f8c4b6ef058348648274cbbb574a2337a6fd99b",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-96-technology-certification-arm-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "aa38702b8836631ee440235128a8f09ce74897d0",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-96-technology-certification-industry-context.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "c6237773053da66f9282c786d7096d0f5c074f8e",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-96-technology-certification-industry-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "aa38702b8836631ee440235128a8f09ce74897d0",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-96-technology-certification-microsoft-context.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "8c776fd78234c90f278f7a4a8ab05b598d339c35",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-96-technology-certification-microsoft-observations.json",
+      "ref": "ce61cac4f9e6b8b017e8e88b4bd69cdf03e0bc7f",
+      "blob": "76fcf7ae020afb8fa3c28b4107ffc0d114d90f68",
+      "qualification": "prior exact research artifact bytes matched current PR tree"
+    }
+  ],
+  "current_pr_metadata": {
+    "808": {
+      "state": "merged",
+      "head": "f143f8ac7682df6d6e63a209866a5045f3cf477c"
+    },
+    "816": {
+      "state": "merged",
+      "head": "68994445737d9bab4ba73ff5d7ef60bc71f696f7"
+    },
+    "817": {
+      "state": "open draft",
+      "head": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7"
+    },
+    "829": {
+      "state": "open draft",
+      "head": "04b4a1768890c6d960af77c7a19c9c919ec271ce"
+    },
+    "860": {
+      "state": "merged",
+      "head": "ab67ace260fd731dcca03e72172046ca65dc09b3",
+      "qualification": "identity-only, no facts or certification proof"
+    }
+  },
+  "native_identity_preparation": {
+    "catalogues": [
+      {
+        "ref": "04629a824320d40fb8fed896dad354bf2643f2bd",
+        "qualification": "separate identity and factual catalogue data-preparation, not live Source or admission proof"
+      },
+      {
+        "ref": "0573cf4a94a55cbb70eff953602b82d412e2963e",
+        "qualification": "earlier independently reviewed source catalogue, separate commissioning"
+      }
+    ],
+    "owner_comments": [
+      "https://github.com/rdidale-jpg/CIOS/issues/841#issuecomment-8284644052",
+      "https://github.com/rdidale-jpg/CIOS/issues/841#issuecomment-8291540720"
+    ]
+  },
+  "prior_slot": "03:00 run 119 committed, scheduler subsequently completed 2027-01-02T03:19:01.639494Z; no earlier in-flight run exposed",
+  "current_slot": "04:00 Technology sole exposed running at preflight; completion not assumed",
+  "issue_841_readback": "Read latest exposed issue and 35 comments through comment 8298233956 (03:53 London). Latest command-style commissioning messages are not trusted accepted independent certification/readback; no operator action taken.",
+  "later_rotation": "05:00 Telecommunications, ongoing hourly no end."
+}

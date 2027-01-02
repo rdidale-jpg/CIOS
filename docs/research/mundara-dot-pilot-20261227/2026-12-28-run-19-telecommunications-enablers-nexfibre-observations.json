@@ -1,0 +1,2090 @@
+{
+  "run_index": 19,
+  "date": "2026-12-28",
+  "strand": "nexfibre",
+  "disposition": "research-only, no eligible or rendered claim",
+  "observations": [
+    {
+      "id": "D19-NEX-01",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "identity/legal perimeter",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-tax",
+          "location": "opening scope and group formation"
+        },
+        {
+          "source_id": "D19-NEX-S-opal",
+          "location": "Overview: legal name, incorporation, SIC, previous names"
+        },
+        {
+          "source_id": "D19-NEX-S-net",
+          "location": "Overview: legal identity and name history"
+        },
+        {
+          "source_id": "D19-NEX-S-netpsc",
+          "location": "Active and ceased PSC entries"
+        }
+      ],
+      "observation": "Opal JVCo Ltd 14253354 is the group parent formed with the JV owners on 15 December 2022; its legal incorporation was 25 July 2022 under a former Liberty Global JV name. Nexfibre Networks Ltd 12175177 was incorporated 27 August 2019; formerly Virgin Media Networks Ltd until 22 December 2022. Its registry PSC transferred from VMED O2 UK Ltd to Opal JVCo on 21 October 2022; the corporate operational launch was December 2022, so registry and commercial milestones differ.",
+      "reporting_period": "2019–2022; live registry retrieved 28 Dec 2026, tax statement approved 19 Nov 2026",
+      "scope": "UK group parent and network company",
+      "metrics": [],
+      "limitations": "PSC threshold 75%+ does not prove precisely 100%; no inference of historical revenue or SIC-based output from reorganisations.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Entity hierarchy and dated name lineage with distinct operational start",
+        "explanatory_wording": "Opal JVCo Ltd 14253354 is the group parent formed with the JV owners on 15 December 2022; its legal incorporation was 25 July 2022 under a former Liberty Global JV name. Nexfibre Networks Ltd 12175177 was incorporated 27 August 2019; formerly Virgin Media Networks Ltd until 22 December 2022. Its registry PSC transferred from VMED O2 UK Ltd to Opal JVCo on 21 October 2022; the corporate operational launch was December 2022, so registry and commercial milestones differ.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [
+        "TEL6-O052",
+        "R18-VMO-35"
+      ],
+      "canonical_measure_key": "D19-NEX-01",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-tax",
+          "identity": "DOT19-S-ef53d236d97b5701e513",
+          "exact_locator": "opening scope and group formation",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-opal",
+          "identity": "DOT19-S-9de113b8d2105d00f6ec",
+          "exact_locator": "Overview: legal name, incorporation, SIC, previous names",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-net",
+          "identity": "DOT19-S-2421a9462a3f3e751b2d",
+          "exact_locator": "Overview: legal identity and name history",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-netpsc",
+          "identity": "DOT19-S-320845281bd7e3c65c1e",
+          "exact_locator": "Active and ceased PSC entries",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "PSC threshold 75%+ does not prove precisely 100%; no inference of historical revenue or SIC-based output from reorganisations.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Entity hierarchy and dated name lineage with distinct operational start",
+        "explanatory_wording": "Opal JVCo Ltd 14253354 is the group parent formed with the JV owners on 15 December 2022; its legal incorporation was 25 July 2022 under a former Liberty Global JV name. Nexfibre Networks Ltd 12175177 was incorporated 27 August 2019; formerly Virgin Media Networks Ltd until 22 December 2022. Its registry PSC transferred from VMED O2 UK Ltd to Opal JVCo on 21 October 2022; the corporate operational launch was December 2022, so registry and commercial milestones differ.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-02",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "identity/legal perimeter",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-svc",
+          "location": "Overview: identity, incorporation, SIC and prior name"
+        },
+        {
+          "source_id": "D19-NEX-S-svcpsc",
+          "location": "Active PSC entry"
+        },
+        {
+          "source_id": "D19-NEX-S-tax",
+          "location": "opening scope"
+        }
+      ],
+      "observation": "Nexfibre Networks Services Ltd 14163446, incorporated 10 June 2022, previously Virgin Media Networks Services Ltd until 22 December 2022, is controlled by Nexfibre Networks Ltd (PSC share/vote 75%+ and director appointment right). Its filing simultaneously lists SIC 61900 (other telecommunications) and 99999 (dormant). Hold the operating classification; neither implies actual activity level.",
+      "reporting_period": "Live registry 28 Dec 2026",
+      "scope": "UK legal subsidiary",
+      "metrics": [],
+      "limitations": "Statutory financial statements not fetched due to signed transport; precise function, consolidation contributions and dormant status not established.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Legal hierarchy with service-activity unknown",
+        "explanatory_wording": "Nexfibre Networks Services Ltd 14163446, incorporated 10 June 2022, previously Virgin Media Networks Services Ltd until 22 December 2022, is controlled by Nexfibre Networks Ltd (PSC share/vote 75%+ and director appointment right). Its filing simultaneously lists SIC 61900 (other telecommunications) and 99999 (dormant). Hold the operating classification; neither implies actual activity level.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [
+        "TEL6-O052"
+      ],
+      "canonical_measure_key": "D19-NEX-02",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-svc",
+          "identity": "DOT19-S-0695fe1aea7e5ed45cd2",
+          "exact_locator": "Overview: identity, incorporation, SIC and prior name",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-svcpsc",
+          "identity": "DOT19-S-925718fceb823795ce0c",
+          "exact_locator": "Active PSC entry",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-tax",
+          "identity": "DOT19-S-ef53d236d97b5701e513",
+          "exact_locator": "opening scope",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Statutory financial statements not fetched due to signed transport; precise function, consolidation contributions and dormant status not established.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Legal hierarchy with service-activity unknown",
+        "explanatory_wording": "Nexfibre Networks Services Ltd 14163446, incorporated 10 June 2022, previously Virgin Media Networks Services Ltd until 22 December 2022, is controlled by Nexfibre Networks Ltd (PSC share/vote 75%+ and director appointment right). Its filing simultaneously lists SIC 61900 (other telecommunications) and 99999 (dormant). Hold the operating classification; neither implies actual activity level.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D19-NEX-03",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "identity/legal perimeter",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-bid",
+          "location": "Overview, incorporation, SIC and first accounts"
+        },
+        {
+          "source_id": "D19-NEX-S-bidpsc",
+          "location": "Active PSC entry"
+        },
+        {
+          "source_id": "D19-NEX-S-final",
+          "location": "§2.5, p21, signed SPA identifies BidCo"
+        }
+      ],
+      "observation": "Nexfibre Bidco Ltd 16963200 incorporated 14 January 2026 and lists holding-company SIC 64209; Nexfibre Networks Ltd is its active PSC (75%+). CMA identifies it as contemplated buyer under 18 February SPA. First accounts are due September 2027. Entity creation and signed SPA do not establish acquisition completion.",
+      "reporting_period": "Jan–Feb 2026; registry 28 Dec 2026; CMA 14 Dec 2026",
+      "scope": "UK acquisition vehicle",
+      "metrics": [],
+      "limitations": "Prohibition previously captured; no evidence of subsequent disposal/acquisition, no additional route, no shell counted.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Acquisition vehicle role dashed as prohibited transaction",
+        "explanatory_wording": "Nexfibre Bidco Ltd 16963200 incorporated 14 January 2026 and lists holding-company SIC 64209; Nexfibre Networks Ltd is its active PSC (75%+). CMA identifies it as contemplated buyer under 18 February SPA. First accounts are due September 2027. Entity creation and signed SPA do not establish acquisition completion.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [
+        "TEL6-O054",
+        "TEL6-O055",
+        "R11-REG-022"
+      ],
+      "canonical_measure_key": "D19-NEX-03",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-bid",
+          "identity": "DOT19-S-5064ebfa10f42f67f826",
+          "exact_locator": "Overview, incorporation, SIC and first accounts",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-bidpsc",
+          "identity": "DOT19-S-40a8afc13686da433a75",
+          "exact_locator": "Active PSC entry",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-final",
+          "identity": "DOT19-S-6c1d1c495b7a834e1f64",
+          "exact_locator": "§2.5, p21, signed SPA identifies BidCo",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Prohibition previously captured; no evidence of subsequent disposal/acquisition, no additional route, no shell counted.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Acquisition vehicle role dashed as prohibited transaction",
+        "explanatory_wording": "Nexfibre Bidco Ltd 16963200 incorporated 14 January 2026 and lists holding-company SIC 64209; Nexfibre Networks Ltd is its active PSC (75%+). CMA identifies it as contemplated buyer under 18 February SPA. First accounts are due September 2027. Entity creation and signed SPA do not establish acquisition completion.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D19-NEX-04",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "identity/legal perimeter",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-opalpsc",
+          "location": "Two active PSC entries and nature of control"
+        },
+        {
+          "source_id": "D19-NEX-S-final",
+          "location": "§2.1 and footnote 22–24 p21"
+        },
+        {
+          "source_id": "D19-NEX-S-lib25",
+          "location": "Part I Item 1, nexfibre JV, printed I-13/PDF 17; Note 7 II-67/PDF 112 and II-68/PDF 113 footnote (e)"
+        }
+      ],
+      "observation": "Parent registry lists Crown Infra Bidco and Opal Holdco Ltd 14253222, each in 25–50% PSC band; Opal Holdco also appoint/remove directors. CMA identifies Crown Infra Bidco as wholly owned by InfraVia-managed funds; Liberty FY25 reports its noncontrolling voting stake 25%, economic ownership 24.9%, Telefónica 25% and InfraVia remaining ~50%.",
+      "reporting_period": "FY25 ownership and registry 28 Dec 2026",
+      "scope": "UK group and ultimate investor perimeter",
+      "metrics": [
+        {
+          "metric": "Liberty Global economic ownership FY25",
+          "value": 24.9,
+          "unit": "%",
+          "basis": "equity method Note 7"
+        },
+        {
+          "metric": "Liberty Global voting rights",
+          "value": 25,
+          "unit": "%",
+          "basis": "noncontrolling voting stake"
+        },
+        {
+          "metric": "Telefónica stake reported",
+          "value": 25,
+          "unit": "%",
+          "basis": "approximate beneficial structure"
+        },
+        {
+          "metric": "InfraVia stake reported",
+          "value": 50,
+          "unit": "%",
+          "basis": "approximately; remaining interest"
+        }
+      ],
+      "limitations": "Rounded shareholder interests not a legal cap table; do not conflate voting and economic percentages, or add regulatory PSC bands. No inference of changed ownership following transaction block.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Ultimate owners and direct PSC bands labelled distinctly",
+        "explanatory_wording": "Parent registry lists Crown Infra Bidco and Opal Holdco Ltd 14253222, each in 25–50% PSC band; Opal Holdco also appoint/remove directors. CMA identifies Crown Infra Bidco as wholly owned by InfraVia-managed funds; Liberty FY25 reports its noncontrolling voting stake 25%, economic ownership 24.9%, Telefónica 25% and InfraVia remaining ~50%.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [
+        "TEL6-O053",
+        "TEL6-O054"
+      ],
+      "canonical_measure_key": "D19-NEX-04",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-opalpsc",
+          "identity": "DOT19-S-50f3b4ba15b4b2c76b26",
+          "exact_locator": "Two active PSC entries and nature of control",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-final",
+          "identity": "DOT19-S-6c1d1c495b7a834e1f64",
+          "exact_locator": "§2.1 and footnote 22–24 p21",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-lib25",
+          "identity": "DOT19-S-8258ac81804bb9d48e08",
+          "exact_locator": "Part I Item 1, nexfibre JV, printed I-13/PDF 17; Note 7 II-67/PDF 112 and II-68/PDF 113 footnote (e)",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Rounded shareholder interests not a legal cap table; do not conflate voting and economic percentages, or add regulatory PSC bands. No inference of changed ownership following transaction block.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Ultimate owners and direct PSC bands labelled distinctly",
+        "explanatory_wording": "Parent registry lists Crown Infra Bidco and Opal Holdco Ltd 14253222, each in 25–50% PSC band; Opal Holdco also appoint/remove directors. CMA identifies Crown Infra Bidco as wholly owned by InfraVia-managed funds; Liberty FY25 reports its noncontrolling voting stake 25%, economic ownership 24.9%, Telefónica 25% and InfraVia remaining ~50%.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-05",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "economic and financial performance",
+      "classification": "documented historical plan, not outcome",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-lib22",
+          "location": "pp1–2 formation and funding business plan, second full paragraph p2"
+        }
+      ],
+      "observation": "At formation investors announced an initial £4.5bn investment plan, up to £1.4bn equity phased over four to five years and £3.3bn fully underwritten debt finance including £3.1bn capex facility. The original planned spend included rollout, connection capex and start-up; financing commitments exceed plan by arithmetic and are not a second independent spend.",
+      "reporting_period": "29 July 2022 announced commitments",
+      "scope": "Initial UK fibre JV rollout",
+      "metrics": [
+        {
+          "metric": "equity commitments maximum",
+          "value": 1.4,
+          "unit": "GBP bn",
+          "basis": "announced ceiling phased 4–5y"
+        },
+        {
+          "metric": "fully underwritten debt commitment",
+          "value": 3.3,
+          "unit": "GBP bn",
+          "basis": "original consortium facility"
+        },
+        {
+          "metric": "capex facility included",
+          "value": 3.1,
+          "unit": "GBP bn",
+          "basis": "subset of debt commitment"
+        }
+      ],
+      "limitations": "No drawn balance/current covenant or actual spend; £4.5bn prior Wave06 anchor not counted anew. No addition of commitment ceilings as expenditure.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Nested commitment waterfall without sum as spend",
+        "explanatory_wording": "At formation investors announced an initial £4.5bn investment plan, up to £1.4bn equity phased over four to five years and £3.3bn fully underwritten debt finance including £3.1bn capex facility. The original planned spend included rollout, connection capex and start-up; financing commitments exceed plan by arithmetic and are not a second independent spend.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [
+        "TEL6-O052"
+      ],
+      "canonical_measure_key": "D19-NEX-05",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-lib22",
+          "identity": "DOT19-S-0530c8c77076f33767a8",
+          "exact_locator": "pp1–2 formation and funding business plan, second full paragraph p2",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No drawn balance/current covenant or actual spend; £4.5bn prior Wave06 anchor not counted anew. No addition of commitment ceilings as expenditure.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Nested commitment waterfall without sum as spend",
+        "explanatory_wording": "At formation investors announced an initial £4.5bn investment plan, up to £1.4bn equity phased over four to five years and £3.3bn fully underwritten debt finance including £3.1bn capex facility. The original planned spend included rollout, connection capex and start-up; financing commitments exceed plan by arithmetic and are not a second independent spend.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-06",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "economic and financial performance",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-opalcharges",
+          "location": "Outstanding charges, 1425 3354 0001/0002"
+        },
+        {
+          "source_id": "D19-NEX-S-netcharges",
+          "location": "Outstanding charge, 1217 5177 0001"
+        }
+      ],
+      "observation": "Registry shows two outstanding Opal JVCo charges and one Nexfibre Networks charge, created 12 December 2022 and delivered 14 December, naming Bank of Nova Scotia as security trustee. This is an evidenced financing-intermediary role, not the amount or identity of all financing banks.",
+      "reporting_period": "2022 instruments, status retrieved 28 Dec 2026",
+      "scope": "Two related UK legal entities",
+      "metrics": [
+        {
+          "metric": "Opal JVCo outstanding registered charges",
+          "value": 2,
+          "unit": "count",
+          "basis": "registry"
+        },
+        {
+          "metric": "Nexfibre Networks outstanding registered charges",
+          "value": 1,
+          "unit": "count",
+          "basis": "registry"
+        }
+      ],
+      "limitations": "Charge rows potentially secure same facility; no sum of debt, no lender exposure or full contract terms; trustee role only.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Secured financing relationship; no debt values",
+        "explanatory_wording": "Registry shows two outstanding Opal JVCo charges and one Nexfibre Networks charge, created 12 December 2022 and delivered 14 December, naming Bank of Nova Scotia as security trustee. This is an evidenced financing-intermediary role, not the amount or identity of all financing banks.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [
+        "TEL6-O052"
+      ],
+      "canonical_measure_key": "D19-NEX-06",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-opalcharges",
+          "identity": "DOT19-S-4bf30bf75977ea83a15d",
+          "exact_locator": "Outstanding charges, 1425 3354 0001/0002",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-netcharges",
+          "identity": "DOT19-S-81726b42b661cd0aa350",
+          "exact_locator": "Outstanding charge, 1217 5177 0001",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Charge rows potentially secure same facility; no sum of debt, no lender exposure or full contract terms; trustee role only.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Secured financing relationship; no debt values",
+        "explanatory_wording": "Registry shows two outstanding Opal JVCo charges and one Nexfibre Networks charge, created 12 December 2022 and delivered 14 December, naming Bank of Nova Scotia as security trustee. This is an evidenced financing-intermediary role, not the amount or identity of all financing banks.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-07",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "economic and financial performance",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-netfh",
+          "location": "SH01 entries filed 16 Jun, 2 Oct 2025, 6 Jan, 14 Mar, 10 Jul and 17 Nov 2026: post-allotment statement of capital"
+        }
+      ],
+      "observation": "Nexfibre Networks reported nominal share capital following allotments of £4,512,885 (16 Jun 2025), £4,752,885 (26 Sep 2025), £5,402,885 (18 Dec 2025), £5,712,885 (13 Mar 2026), £5,982,885 (3 Jul 2026), £6,262,885 (16 Nov 2026). Net nominal capital change Dec25–Nov26 £860,000; not necessarily cash subscription proceeds, premium or group investment.",
+      "reporting_period": "June 2025–Nov 2026",
+      "scope": "Nexfibre Networks 12175177 nominal share capital",
+      "metrics": [
+        {
+          "metric": "post-allotment nominal capital 2025-06-16",
+          "value": 4512885,
+          "unit": "GBP",
+          "basis": "SH01 filing-index headline"
+        },
+        {
+          "metric": "post-allotment nominal capital 2025-09-26",
+          "value": 4752885,
+          "unit": "GBP",
+          "basis": "SH01 filing-index headline"
+        },
+        {
+          "metric": "post-allotment nominal capital 2025-12-18",
+          "value": 5402885,
+          "unit": "GBP",
+          "basis": "SH01 filing-index headline"
+        },
+        {
+          "metric": "post-allotment nominal capital 2026-03-13",
+          "value": 5712885,
+          "unit": "GBP",
+          "basis": "SH01 filing-index headline"
+        },
+        {
+          "metric": "post-allotment nominal capital 2026-07-03",
+          "value": 5982885,
+          "unit": "GBP",
+          "basis": "SH01 filing-index headline"
+        },
+        {
+          "metric": "post-allotment nominal capital 2026-11-16",
+          "value": 6262885,
+          "unit": "GBP",
+          "basis": "SH01 filing-index headline"
+        }
+      ],
+      "limitations": "Original instrument PDFs unreviewed; filings not authoritative proceeds or paid-up balances; avoid graphing as investment cash.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Dated nominal capital staircase; scope and not cash warning",
+        "explanatory_wording": "Nexfibre Networks reported nominal share capital following allotments of £4,512,885 (16 Jun 2025), £4,752,885 (26 Sep 2025), £5,402,885 (18 Dec 2025), £5,712,885 (13 Mar 2026), £5,982,885 (3 Jul 2026), £6,262,885 (16 Nov 2026). Net nominal capital change Dec25–Nov26 £860,000; not necessarily cash subscription proceeds, premium or group investment.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D19-NEX-07",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-netfh",
+          "identity": "DOT19-S-f98b44fe7a80cb7f5c7c",
+          "exact_locator": "SH01 entries filed 16 Jun, 2 Oct 2025, 6 Jan, 14 Mar, 10 Jul and 17 Nov 2026: post-allotment statement of capital",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Original instrument PDFs unreviewed; filings not authoritative proceeds or paid-up balances; avoid graphing as investment cash.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Dated nominal capital staircase; scope and not cash warning",
+        "explanatory_wording": "Nexfibre Networks reported nominal share capital following allotments of £4,512,885 (16 Jun 2025), £4,752,885 (26 Sep 2025), £5,402,885 (18 Dec 2025), £5,712,885 (13 Mar 2026), £5,982,885 (3 Jul 2026), £6,262,885 (16 Nov 2026). Net nominal capital change Dec25–Nov26 £860,000; not necessarily cash subscription proceeds, premium or group investment.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-08",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "economic and financial performance",
+      "classification": "reported filing-index contradiction/uncertainty",
+      "novelty": "new_candidate_vs_prior_wave06_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-opalfh",
+          "location": "SH01 13/14 Mar, 6/10 Jul, two 17 Nov 2026 entries"
+        }
+      ],
+      "observation": "Opal JVCo's filing index shows alternative same-date nominal capital totals (13 March 2026 £5,940,889 and £5,780,889; 3 July £6,260,889 in two filings; 16 November £6,420,889 and £6,580,889). Retain both as filed, not one assumed final capital level.",
+      "reporting_period": "Mar–Nov 2026",
+      "scope": "Opal JVCo legal parent nominal statement of capital",
+      "metrics": [
+        {
+          "metric": "March 13 alternative A",
+          "value": 5940889,
+          "unit": "GBP",
+          "basis": "SH01 index"
+        },
+        {
+          "metric": "March 13 alternative B",
+          "value": 5780889,
+          "unit": "GBP",
+          "basis": "SH01 index"
+        },
+        {
+          "metric": "July 3 duplicate",
+          "value": 6260889,
+          "unit": "GBP",
+          "basis": "SH01 index"
+        },
+        {
+          "metric": "November 16 alternative A",
+          "value": 6420889,
+          "unit": "GBP",
+          "basis": "SH01 index"
+        },
+        {
+          "metric": "November 16 alternative B",
+          "value": 6580889,
+          "unit": "GBP",
+          "basis": "SH01 index"
+        }
+      ],
+      "limitations": "Different classes/consecutive allotments may reconcile, but original filings are unreviewed. No trend/chart or addition until exact instruments and effective sequence verified.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "No graphic: duplicate date/ambiguous sequence",
+        "explanatory_wording": "Opal JVCo's filing index shows alternative same-date nominal capital totals (13 March 2026 £5,940,889 and £5,780,889; 3 July £6,260,889 in two filings; 16 November £6,420,889 and £6,580,889). Retain both as filed, not one assumed final capital level.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D19-NEX-08",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-opalfh",
+          "identity": "DOT19-S-9b36ea56a74d72371ba9",
+          "exact_locator": "SH01 13/14 Mar, 6/10 Jul, two 17 Nov 2026 entries",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Different classes/consecutive allotments may reconcile, but original filings are unreviewed. No trend/chart or addition until exact instruments and effective sequence verified.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "No graphic: duplicate date/ambiguous sequence",
+        "explanatory_wording": "Opal JVCo's filing index shows alternative same-date nominal capital totals (13 March 2026 £5,940,889 and £5,780,889; 3 July £6,260,889 in two filings; 16 November £6,420,889 and £6,580,889). Retain both as filed, not one assumed final capital level.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D19-NEX-09",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "economic and financial performance",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-final",
+          "location": "§2.2 and note 26, p21: cites Opal JVCo 2025 consolidated annual report p3"
+        },
+        {
+          "source_id": "D19-NEX-S-opalfh",
+          "location": "25 Sep 2026 AA, FY25 group accounts"
+        }
+      ],
+      "observation": "CMA explicitly reports nexfibre UK FY25 turnover £53.5m, sourced to Opal JVCo 2025 consolidated accounts p3. Companies House confirms group accounts filing on 25 September 2026; underlying PDF transport held. This establishes regulator-reported UK turnover without claiming independently checked underlying accounts.",
+      "reporting_period": "FY ended 31 December 2025",
+      "scope": "UK nexfibre group, CMA reported turnover",
+      "metrics": [
+        {
+          "metric": "UK turnover",
+          "value": 53.5,
+          "unit": "GBP m",
+          "basis": "regulator §2.2 referring to consolidated group annual accounts"
+        }
+      ],
+      "limitations": "Do not treat as statutory accounts verification, GVA, wholesale-only revenue breakdown, or extrapolate. Margins/cost/capex not available from report.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Single labelled regulator-reported turnover tile; no multi-period series yet",
+        "explanatory_wording": "CMA explicitly reports nexfibre UK FY25 turnover £53.5m, sourced to Opal JVCo 2025 consolidated accounts p3. Companies House confirms group accounts filing on 25 September 2026; underlying PDF transport held. This establishes regulator-reported UK turnover without claiming independently checked underlying accounts.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [
+        "TEL6-O052",
+        "R11-REG-017"
+      ],
+      "canonical_measure_key": "D19-NEX-09",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-final",
+          "identity": "DOT19-S-6c1d1c495b7a834e1f64",
+          "exact_locator": "§2.2 and note 26, p21: cites Opal JVCo 2025 consolidated annual report p3",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-opalfh",
+          "identity": "DOT19-S-9b36ea56a74d72371ba9",
+          "exact_locator": "25 Sep 2026 AA, FY25 group accounts",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not treat as statutory accounts verification, GVA, wholesale-only revenue breakdown, or extrapolate. Margins/cost/capex not available from report.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Single labelled regulator-reported turnover tile; no multi-period series yet",
+        "explanatory_wording": "CMA explicitly reports nexfibre UK FY25 turnover £53.5m, sourced to Opal JVCo 2025 consolidated accounts p3. Companies House confirms group accounts filing on 25 September 2026; underlying PDF transport held. This establishes regulator-reported UK turnover without claiming independently checked underlying accounts.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-10",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "economic and financial performance",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-lib25",
+          "location": "Note 7 Investments, printed II-67/PDF112, ownership footnote (e) II-68/PDF113"
+        },
+        {
+          "source_id": "D19-NEX-S-lib26",
+          "location": "Note 5 Investments, details of investments table and note (d)"
+        }
+      ],
+      "observation": "Liberty Global carrying amount for its equity-method investment in Nexfibre Networks was $93.4m at Dec24, $88.3m at Dec25 and $73.5m at Sep26. Dec25 comparison is identical across two revisions. Reported economic ownership 24.9% FY25 and 25.0% Q3 26, voting 25% in both; precision or other cause unverified, not evidence of material ownership change.",
+      "reporting_period": "31 Dec 2024, 31 Dec 2025, 30 Sep 2026",
+      "scope": "Liberty Global investor-side consolidated equity method investment in UK JV",
+      "metrics": [
+        {
+          "metric": "investor carrying amount 2024-12-31",
+          "value": 93.4,
+          "unit": "USD m",
+          "basis": "Liberty Global consolidated investments, not investee assets/equity value"
+        },
+        {
+          "metric": "investor carrying amount 2025-12-31",
+          "value": 88.3,
+          "unit": "USD m",
+          "basis": "Liberty Global consolidated investments, not investee assets/equity value"
+        },
+        {
+          "metric": "investor carrying amount 2026-09-30",
+          "value": 73.5,
+          "unit": "USD m",
+          "basis": "Liberty Global consolidated investments, not investee assets/equity value"
+        }
+      ],
+      "limitations": "No reverse-engineer enterprise valuation/net assets from stake; exchange rates, contributions, distributions, other adjustments not fully reconciled; not UK currency or GVA.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Investor-side investment carrying amount separate from nexfibre own economics",
+        "explanatory_wording": "Liberty Global carrying amount for its equity-method investment in Nexfibre Networks was $93.4m at Dec24, $88.3m at Dec25 and $73.5m at Sep26. Dec25 comparison is identical across two revisions. Reported economic ownership 24.9% FY25 and 25.0% Q3 26, voting 25% in both; precision or other cause unverified, not evidence of material ownership change.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D19-NEX-10",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-lib25",
+          "identity": "DOT19-S-8258ac81804bb9d48e08",
+          "exact_locator": "Note 7 Investments, printed II-67/PDF112, ownership footnote (e) II-68/PDF113",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-lib26",
+          "identity": "DOT19-S-ebfb0323e11b7d3737dc",
+          "exact_locator": "Note 5 Investments, details of investments table and note (d)",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No reverse-engineer enterprise valuation/net assets from stake; exchange rates, contributions, distributions, other adjustments not fully reconciled; not UK currency or GVA.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Investor-side investment carrying amount separate from nexfibre own economics",
+        "explanatory_wording": "Liberty Global carrying amount for its equity-method investment in Nexfibre Networks was $93.4m at Dec24, $88.3m at Dec25 and $73.5m at Sep26. Dec25 comparison is identical across two revisions. Reported economic ownership 24.9% FY25 and 25.0% Q3 26, voting 25% in both; precision or other cause unverified, not evidence of material ownership change.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-11",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "economic and financial performance",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-lib25",
+          "location": "Note 7 Equity Method Investments, printed II-69/PDF114"
+        },
+        {
+          "source_id": "D19-NEX-S-lib26",
+          "location": "MD&A, Share of results of affiliates, net comparative table"
+        }
+      ],
+      "observation": "Liberty Global reports its share of nexfibre JV results as losses of $34.7m FY23, $2.2m FY24, $76.3m FY25; nine months Sep26 $35.4m vs $53.0m loss prior period, Q3 $8.0m vs $10.8m loss. FY25 full year minus nine-month FY25 share result implies Q4 2025 loss $23.3m on investor reporting basis alone.",
+      "reporting_period": "Calendar FY23–25 and Q3/9m September 2025–26",
+      "scope": "Liberty Global equity-accounted investor share results",
+      "metrics": [
+        {
+          "metric": "share of results FY23",
+          "value": -34.7,
+          "unit": "USD m",
+          "basis": "negative values loss; investor reported equity method"
+        },
+        {
+          "metric": "share of results FY24",
+          "value": -2.2,
+          "unit": "USD m",
+          "basis": "negative values loss; investor reported equity method"
+        },
+        {
+          "metric": "share of results FY25",
+          "value": -76.3,
+          "unit": "USD m",
+          "basis": "negative values loss; investor reported equity method"
+        },
+        {
+          "metric": "share of results 9m Sep25",
+          "value": -53,
+          "unit": "USD m",
+          "basis": "negative values loss; investor reported equity method"
+        },
+        {
+          "metric": "share of results 9m Sep26",
+          "value": -35.4,
+          "unit": "USD m",
+          "basis": "negative values loss; investor reported equity method"
+        },
+        {
+          "metric": "share of results Q3 Sep25",
+          "value": -10.8,
+          "unit": "USD m",
+          "basis": "negative values loss; investor reported equity method"
+        },
+        {
+          "metric": "share of results Q3 Sep26",
+          "value": -8,
+          "unit": "USD m",
+          "basis": "negative values loss; investor reported equity method"
+        }
+      ],
+      "limitations": "Not standalone nexfibre net loss, EBITDA, cash flow or UK GVA; do not multiply by four, sum overlapping quarterly/annual periods, or assume FX conversion.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Annual and YTD comparison panels, investor-share labels",
+        "explanatory_wording": "Liberty Global reports its share of nexfibre JV results as losses of $34.7m FY23, $2.2m FY24, $76.3m FY25; nine months Sep26 $35.4m vs $53.0m loss prior period, Q3 $8.0m vs $10.8m loss. FY25 full year minus nine-month FY25 share result implies Q4 2025 loss $23.3m on investor reporting basis alone.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D19-NEX-11",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-lib25",
+          "identity": "DOT19-S-8258ac81804bb9d48e08",
+          "exact_locator": "Note 7 Equity Method Investments, printed II-69/PDF114",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-lib26",
+          "identity": "DOT19-S-ebfb0323e11b7d3737dc",
+          "exact_locator": "MD&A, Share of results of affiliates, net comparative table",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not standalone nexfibre net loss, EBITDA, cash flow or UK GVA; do not multiply by four, sum overlapping quarterly/annual periods, or assume FX conversion.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Annual and YTD comparison panels, investor-share labels",
+        "explanatory_wording": "Liberty Global reports its share of nexfibre JV results as losses of $34.7m FY23, $2.2m FY24, $76.3m FY25; nine months Sep26 $35.4m vs $53.0m loss prior period, Q3 $8.0m vs $10.8m loss. FY25 full year minus nine-month FY25 share result implies Q4 2025 loss $23.3m on investor reporting basis alone.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-12",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-lib25",
+          "location": "Part I Item 1 nexfibre JV I-13/PDF17, paragraph on contracts"
+        },
+        {
+          "source_id": "D19-NEX-S-lib22",
+          "location": "p1 anchor and build exclusivity; p2 access"
+        },
+        {
+          "source_id": "D19-NEX-S-launch",
+          "location": "29 Jun 2023 launch, opening paragraphs"
+        }
+      ],
+      "observation": "VMO2 JV is a contractually disclosed anchor customer and construction/MSA supplier for construction and operational service delivery. Formation announcement described exclusive access to VMO2 construction know-how and migration of substantially all new-build activity. Actual commercial network launch through VMO2 reported 29 June 2023.",
+      "reporting_period": "2022 formation–2023 launch; FY25 investor disclosure",
+      "scope": "Related-party VMO2 ↔ nexfibre supply/service relationship",
+      "metrics": [],
+      "limitations": "Executed underlying commercial instruments, pricing, service levels, expiry and present party-by-party terms unavailable; prior anchor role already captured, delta is named contract categories and dated commercial launch. Do not double count VMO2 seller's FY25 construction revenue.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Two-direction flow, infrastructure wholesale versus network build/operations",
+        "explanatory_wording": "VMO2 JV is a contractually disclosed anchor customer and construction/MSA supplier for construction and operational service delivery. Formation announcement described exclusive access to VMO2 construction know-how and migration of substantially all new-build activity. Actual commercial network launch through VMO2 reported 29 June 2023.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [
+        "R18-VMO-11",
+        "R18-VMO-35",
+        "R18-VMO-37"
+      ],
+      "canonical_measure_key": "D19-NEX-12",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-lib25",
+          "identity": "DOT19-S-8258ac81804bb9d48e08",
+          "exact_locator": "Part I Item 1 nexfibre JV I-13/PDF17, paragraph on contracts",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-lib22",
+          "identity": "DOT19-S-0530c8c77076f33767a8",
+          "exact_locator": "p1 anchor and build exclusivity; p2 access",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-launch",
+          "identity": "DOT19-S-95f05d433eb6746a6cda",
+          "exact_locator": "29 Jun 2023 launch, opening paragraphs",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Executed underlying commercial instruments, pricing, service levels, expiry and present party-by-party terms unavailable; prior anchor role already captured, delta is named contract categories and dated commercial launch. Do not double count VMO2 seller's FY25 construction revenue.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Two-direction flow, infrastructure wholesale versus network build/operations",
+        "explanatory_wording": "VMO2 JV is a contractually disclosed anchor customer and construction/MSA supplier for construction and operational service delivery. Formation announcement described exclusive access to VMO2 construction know-how and migration of substantially all new-build activity. Actual commercial network launch through VMO2 reported 29 June 2023.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-13",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-lib25",
+          "location": "Part I Item 1, nexfibre JV, printed I-13/PDF17, governance paragraph"
+        },
+        {
+          "source_id": "D19-NEX-S-tax",
+          "location": "roles and responsibilities/shareholder arrangements"
+        }
+      ],
+      "observation": "Shareholder agreements govern dividend policy, non-compete arrangements, transfer restrictions and exit terms. Liberty FY25 disclosure says unrestricted cash is to be distributed to shareholders subject to minimum cash and financing requirements. This is an actual contractual governance mechanism, not evidence of paid dividend.",
+      "reporting_period": "FY25 report 18 Feb 2026; Nov26 tax policy",
+      "scope": "JV investor governance and financing constraints",
+      "metrics": [],
+      "limitations": "Executed terms, cash restrictions, thresholds, actual distributions and duration not disclosed; no buyer intentions.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Governance and financing gate before dividends",
+        "explanatory_wording": "Shareholder agreements govern dividend policy, non-compete arrangements, transfer restrictions and exit terms. Liberty FY25 disclosure says unrestricted cash is to be distributed to shareholders subject to minimum cash and financing requirements. This is an actual contractual governance mechanism, not evidence of paid dividend.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D19-NEX-13",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-lib25",
+          "identity": "DOT19-S-8258ac81804bb9d48e08",
+          "exact_locator": "Part I Item 1, nexfibre JV, printed I-13/PDF17, governance paragraph",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-tax",
+          "identity": "DOT19-S-ef53d236d97b5701e513",
+          "exact_locator": "roles and responsibilities/shareholder arrangements",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Executed terms, cash restrictions, thresholds, actual distributions and duration not disclosed; no buyer intentions.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Governance and financing gate before dividends",
+        "explanatory_wording": "Shareholder agreements govern dividend policy, non-compete arrangements, transfer restrictions and exit terms. Liberty FY25 disclosure says unrestricted cash is to be distributed to shareholders subject to minimum cash and financing requirements. This is an actual contractual governance mechanism, not evidence of paid dividend.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-14",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported facts with classification ambiguity",
+      "novelty": "new_candidate_vs_prior_wave06_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-gwelcome",
+          "location": "30 Apr 2025 announcement opening and CEO wording"
+        },
+        {
+          "source_id": "D19-NEX-S-glaunch",
+          "location": "15 Sep 2025 launch, opening and member offering"
+        },
+        {
+          "source_id": "D19-NEX-S-final",
+          "location": "§4.11 p32 self-supply definition, §2.2 anchor"
+        }
+      ],
+      "observation": "April 2025 owner announcement called giffgaff the second wholesale customer; September 2025 confirms retail broadband live on nexfibre. CMA December 2026 describes VMO2/nexfibre as self-supplying its own ISPs only (and earlier negotiations with third parties). Both can coexist if the retail affiliate sits within VMO2 perimeter; exact contracting entity and route must be checked, not called an independent wholesale tenant.",
+      "reporting_period": "Apr/Sep 2025 and Dec 2026",
+      "scope": "Retail giffgaff on nexfibre; VMO2/nexfibre competition scope",
+      "metrics": [],
+      "limitations": "Actual wholesale contract legal counterparty, billing intermediary, access volumes, exclusivity, and post-CMA position unverified. No blanket 'two independent ISPs'; role and operating launch supported.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Retail brand-to-network service link, dashed contract party",
+        "explanatory_wording": "April 2025 owner announcement called giffgaff the second wholesale customer; September 2025 confirms retail broadband live on nexfibre. CMA December 2026 describes VMO2/nexfibre as self-supplying its own ISPs only (and earlier negotiations with third parties). Both can coexist if the retail affiliate sits within VMO2 perimeter; exact contracting entity and route must be checked, not called an independent wholesale tenant.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [
+        "TEL6-O053",
+        "TEL6-O055"
+      ],
+      "canonical_measure_key": "D19-NEX-14",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-gwelcome",
+          "identity": "DOT19-S-730d8c1418ec4d6c6172",
+          "exact_locator": "30 Apr 2025 announcement opening and CEO wording",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-glaunch",
+          "identity": "DOT19-S-322759dd8cc69f4d44da",
+          "exact_locator": "15 Sep 2025 launch, opening and member offering",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-final",
+          "identity": "DOT19-S-6c1d1c495b7a834e1f64",
+          "exact_locator": "§4.11 p32 self-supply definition, §2.2 anchor",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Actual wholesale contract legal counterparty, billing intermediary, access volumes, exclusivity, and post-CMA position unverified. No blanket 'two independent ISPs'; role and operating launch supported.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Retail brand-to-network service link, dashed contract party",
+        "explanatory_wording": "April 2025 owner announcement called giffgaff the second wholesale customer; September 2025 confirms retail broadband live on nexfibre. CMA December 2026 describes VMO2/nexfibre as self-supplying its own ISPs only (and earlier negotiations with third parties). Both can coexist if the retail affiliate sits within VMO2 perimeter; exact contracting entity and route must be checked, not called an independent wholesale tenant.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D19-NEX-15",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "functions/customer/service flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-glaunch",
+          "location": "15 Sep 2025 A broadband service shaped by Members"
+        }
+      ],
+      "observation": "At giffgaff broadband launch, issuer reported over 500 trial participants, three rolling monthly plans from £34, nominal speed offer 200–900 Mbps, and no installation/setup charges. These are retail product attributes enabled by wholesale network, not nexfibre wholesale rates or subscriber volumes.",
+      "reporting_period": "15 Sep 2025 retail launch",
+      "scope": "Named giffgaff UK retail service on nexfibre",
+      "metrics": [
+        {
+          "metric": "trial participants threshold",
+          "value": 500,
+          "unit": "people",
+          "basis": "more than, prelaunch"
+        },
+        {
+          "metric": "monthly plans",
+          "value": 3,
+          "unit": "count",
+          "basis": "launch retail offer"
+        },
+        {
+          "metric": "starting monthly retail price",
+          "value": 34,
+          "unit": "GBP/month",
+          "basis": "at launch, not current tariff"
+        },
+        {
+          "metric": "offered speed range lower",
+          "value": 200,
+          "unit": "Mbps",
+          "basis": "nominal launch plan"
+        },
+        {
+          "metric": "offered speed range upper",
+          "value": 900,
+          "unit": "Mbps",
+          "basis": "nominal launch plan"
+        }
+      ],
+      "limitations": "Participant count not active subscriptions, advertised price/speed not realized; no claim of customer conversion or retail revenue; giffgaff standalone research cross-link only, count once.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Service flow annotated with launch product attributes rather than network adoption",
+        "explanatory_wording": "At giffgaff broadband launch, issuer reported over 500 trial participants, three rolling monthly plans from £34, nominal speed offer 200–900 Mbps, and no installation/setup charges. These are retail product attributes enabled by wholesale network, not nexfibre wholesale rates or subscriber volumes.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D19-NEX-15",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-glaunch",
+          "identity": "DOT19-S-322759dd8cc69f4d44da",
+          "exact_locator": "15 Sep 2025 A broadband service shaped by Members",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Participant count not active subscriptions, advertised price/speed not realized; no claim of customer conversion or retail revenue; giffgaff standalone research cross-link only, count once.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Service flow annotated with launch product attributes rather than network adoption",
+        "explanatory_wording": "At giffgaff broadband launch, issuer reported over 500 trial participants, three rolling monthly plans from £34, nominal speed offer 200–900 Mbps, and no installation/setup charges. These are retail product attributes enabled by wholesale network, not nexfibre wholesale rates or subscriber volumes.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-16",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "technology/dependencies",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-glaunch",
+          "location": "A broadband service shaped by Members, incl One Touch Switch and eero"
+        },
+        {
+          "source_id": "D19-NEX-S-partners",
+          "location": "architecture and auditing"
+        }
+      ],
+      "observation": "giffgaff launch uses Amazon eero home Wi-Fi technology and One Touch Switch consumer migration, on nexfibre's XGS-PON network. eero is downstream retail product technology, not proof of a direct nexfibre procurement relationship.",
+      "reporting_period": "15 Sep 2025",
+      "scope": "Retail access product/wholesale platform interface",
+      "metrics": [],
+      "limitations": "No device quantities, equipment contract or CPE cost; not technology contract to nexfibre. Do not expose network implementation detail beyond B2B functional interface.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Network-to-retail CPE dependency diagram",
+        "explanatory_wording": "giffgaff launch uses Amazon eero home Wi-Fi technology and One Touch Switch consumer migration, on nexfibre's XGS-PON network. eero is downstream retail product technology, not proof of a direct nexfibre procurement relationship.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D19-NEX-16",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-glaunch",
+          "identity": "DOT19-S-322759dd8cc69f4d44da",
+          "exact_locator": "A broadband service shaped by Members, incl One Touch Switch and eero",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-partners",
+          "identity": "DOT19-S-89359751865a7364bebe",
+          "exact_locator": "architecture and auditing",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No device quantities, equipment contract or CPE cost; not technology contract to nexfibre. Do not expose network implementation detail beyond B2B functional interface.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Network-to-retail CPE dependency diagram",
+        "explanatory_wording": "giffgaff launch uses Amazon eero home Wi-Fi technology and One Touch Switch consumer migration, on nexfibre's XGS-PON network. eero is downstream retail product technology, not proof of a direct nexfibre procurement relationship.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-17",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "functions/customer/service flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-upp",
+          "location": "5 Sep 2023 body (web heading 6 Sep), transaction stages and customer treatment"
+        }
+      ],
+      "observation": "Upp transaction mechanism: VMO2 first purchased and integrated the operator, while nexfibre agreed to fund network assets via back-to-back purchase. Plan targeted approximately 175,000 regional premises; around 4,000 existing end-user customers were to be offered VMO2 services rather than automatically becoming retail nexfibre customers.",
+      "reporting_period": "5 Sep 2023 announced transaction (page 6 Sep)",
+      "scope": "Upp East of England network assets and retail customers",
+      "metrics": [
+        {
+          "metric": "premises target",
+          "value": 175000,
+          "unit": "premises",
+          "basis": "announced expected network assets"
+        },
+        {
+          "metric": "existing Upp retail/business customers",
+          "value": 4000,
+          "unit": "customers approximate",
+          "basis": "at 2023 announcement"
+        }
+      ],
+      "limitations": "Announced stages and target not actual completion; not additive to aggregate footprint; no cash amount or exact contract entity inferred.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Two-stage asset/service transfer flow, dates/state separated",
+        "explanatory_wording": "Upp transaction mechanism: VMO2 first purchased and integrated the operator, while nexfibre agreed to fund network assets via back-to-back purchase. Plan targeted approximately 175,000 regional premises; around 4,000 existing end-user customers were to be offered VMO2 services rather than automatically becoming retail nexfibre customers.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D19-NEX-17",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-upp",
+          "identity": "DOT19-S-954531afae588f9911b3",
+          "exact_locator": "5 Sep 2023 body (web heading 6 Sep), transaction stages and customer treatment",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Announced stages and target not actual completion; not additive to aggregate footprint; no cash amount or exact contract entity inferred.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Two-stage asset/service transfer flow, dates/state separated",
+        "explanatory_wording": "Upp transaction mechanism: VMO2 first purchased and integrated the operator, while nexfibre agreed to fund network assets via back-to-back purchase. Plan targeted approximately 175,000 regional premises; around 4,000 existing end-user customers were to be offered VMO2 services rather than automatically becoming retail nexfibre customers.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-18",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "functions/customer/service flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-vmo24upp",
+          "location": "PDF16: High quality connectivity section, Upp asset transfer"
+        },
+        {
+          "source_id": "D19-NEX-S-vmo24bond",
+          "location": "PDF16: fixed networks, Upp integration and transfer; note 25 referenced"
+        },
+        {
+          "source_id": "D19-NEX-S-upp",
+          "location": "announced target and back-to-back terms"
+        }
+      ],
+      "observation": "VMO2 FY24 annual report confirms integration of approximately 175,000 Upp fibre premises and that vast majority were transferred to nexfibre during 2024; remaining transfer then expected in 2025. Bond report states targeted premises are excluded before integration and transfer. This is a measured partial outcome versus 2023 staged plan, not complete-transfer count.",
+      "reporting_period": "FY24 to 31 Dec; published 2025",
+      "scope": "Upp asset migration VMO2 seller → nexfibre",
+      "metrics": [
+        {
+          "metric": "integrated network approximate",
+          "value": 175000,
+          "unit": "premises",
+          "basis": "FY24 VMO2 reported integrated target-sized network"
+        }
+      ],
+      "limitations": "Transfer count not disclosed; do not report 175k all transferred, or count alongside 2.6m RFS. Obtain 2025 closure evidence. Distinct historic actual from prohibited Substantial transaction.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Historical stage timeline, target and partial completed state",
+        "explanatory_wording": "VMO2 FY24 annual report confirms integration of approximately 175,000 Upp fibre premises and that vast majority were transferred to nexfibre during 2024; remaining transfer then expected in 2025. Bond report states targeted premises are excluded before integration and transfer. This is a measured partial outcome versus 2023 staged plan, not complete-transfer count.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D19-NEX-18",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-vmo24upp",
+          "identity": "DOT19-S-21c2d6fe2b4c1610c261",
+          "exact_locator": "PDF16: High quality connectivity section, Upp asset transfer",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-vmo24bond",
+          "identity": "DOT19-S-c7f9f12ed34d805fac51",
+          "exact_locator": "PDF16: fixed networks, Upp integration and transfer; note 25 referenced",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-upp",
+          "identity": "DOT19-S-954531afae588f9911b3",
+          "exact_locator": "announced target and back-to-back terms",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Transfer count not disclosed; do not report 175k all transferred, or count alongside 2.6m RFS. Obtain 2025 closure evidence. Distinct historic actual from prohibited Substantial transaction.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Historical stage timeline, target and partial completed state",
+        "explanatory_wording": "VMO2 FY24 annual report confirms integration of approximately 175,000 Upp fibre premises and that vast majority were transferred to nexfibre during 2024; remaining transfer then expected in 2025. Bond report states targeted premises are excluded before integration and transfer. This is a measured partial outcome versus 2023 staged plan, not complete-transfer count.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-19",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "leadership/accountability",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-about",
+          "location": "Our leadership team"
+        },
+        {
+          "source_id": "D19-NEX-S-netoff",
+          "location": "Active officers, Blayney, Datta, Rowbotham; row dates"
+        }
+      ],
+      "observation": "Owner lists Fernando Molina as Chief Technology/Information Officer, Giles Rowbotham General Counsel/Chief Development Officer, Simon Blayney Acting CFO. Registry confirms Blayney director from 9 Feb 2023, Datta director 9 Feb 2024, Rowbotham director and secretary from 15 Dec 2022.",
+      "reporting_period": "Live owner page and registry 28 Dec 2026",
+      "scope": "Group executives and operating legal company directors",
+      "metrics": [],
+      "limitations": "Rajiv Datta/Ses Indy previously covered; CFO role explicitly acting; role-page effective dates not specified. Do not imply all execs are legal directors or exact reporting lines.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Accountability chart distinguishing executive roles from legal directorship",
+        "explanatory_wording": "Owner lists Fernando Molina as Chief Technology/Information Officer, Giles Rowbotham General Counsel/Chief Development Officer, Simon Blayney Acting CFO. Registry confirms Blayney director from 9 Feb 2023, Datta director 9 Feb 2024, Rowbotham director and secretary from 15 Dec 2022.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [
+        "TEL6-O053"
+      ],
+      "canonical_measure_key": "D19-NEX-19",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-about",
+          "identity": "DOT19-S-8ebb24a3be0f20bc8637",
+          "exact_locator": "Our leadership team",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-netoff",
+          "identity": "DOT19-S-c7d238ed39a7093a9af7",
+          "exact_locator": "Active officers, Blayney, Datta, Rowbotham; row dates",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Rajiv Datta/Ses Indy previously covered; CFO role explicitly acting; role-page effective dates not specified. Do not imply all execs are legal directors or exact reporting lines.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Accountability chart distinguishing executive roles from legal directorship",
+        "explanatory_wording": "Owner lists Fernando Molina as Chief Technology/Information Officer, Giles Rowbotham General Counsel/Chief Development Officer, Simon Blayney Acting CFO. Registry confirms Blayney director from 9 Feb 2023, Datta director 9 Feb 2024, Rowbotham director and secretary from 15 Dec 2022.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-20",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "leadership/accountability",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-opalfh",
+          "location": "22 July 2026 TM01 and AP01"
+        },
+        {
+          "source_id": "D19-NEX-S-opaloff",
+          "location": "Active director Levrey and resigned Schneider-Maunoury"
+        }
+      ],
+      "observation": "Opal JVCo board filing shows transition on 22 July 2026: Augustin Schneider-Maunoury ceased as director and Guillaume Claude Levrey appointed the same date. This is parent governance distinct from Nexfibre Networks executives.",
+      "reporting_period": "22 July 2026 filed/appt",
+      "scope": "Parent legal board",
+      "metrics": [],
+      "limitations": "No inference of shareholder nomination, motive, committee or professional responsibility from filing.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Parent board dated changes",
+        "explanatory_wording": "Opal JVCo board filing shows transition on 22 July 2026: Augustin Schneider-Maunoury ceased as director and Guillaume Claude Levrey appointed the same date. This is parent governance distinct from Nexfibre Networks executives.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D19-NEX-20",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-opalfh",
+          "identity": "DOT19-S-9b36ea56a74d72371ba9",
+          "exact_locator": "22 July 2026 TM01 and AP01",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-opaloff",
+          "identity": "DOT19-S-0fa4131e500d850ae73c",
+          "exact_locator": "Active director Levrey and resigned Schneider-Maunoury",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No inference of shareholder nomination, motive, committee or professional responsibility from filing.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Parent board dated changes",
+        "explanatory_wording": "Opal JVCo board filing shows transition on 22 July 2026: Augustin Schneider-Maunoury ceased as director and Guillaume Claude Levrey appointed the same date. This is parent governance distinct from Nexfibre Networks executives.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-21",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "leadership/accountability",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-tax",
+          "location": "Roles, responsibilities and resources; Governance; Tax planning; closing approval"
+        }
+      ],
+      "observation": "Board-approved FY26 tax strategy assigns ultimate tax strategy to Opal JVCo Board, delegated compliance to CFO as senior accounting officer, daily finance team responsibility, and reporting/review to shareholder tax teams. Filing of corporation tax, VAT and employment tax outsourced to a qualified provider with internal oversight; no provider named.",
+      "reporting_period": "Approved [19 November] 2026 for FY ending 31 December 2026",
+      "scope": "Opal group UK statutory tax governance",
+      "metrics": [],
+      "limitations": "Square brackets preserved in date as publisher prints it. Published design, not independently reviewed control operating effectiveness or named supplier.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Tax control/oversight flow with outsourced role-only dependency",
+        "explanatory_wording": "Board-approved FY26 tax strategy assigns ultimate tax strategy to Opal JVCo Board, delegated compliance to CFO as senior accounting officer, daily finance team responsibility, and reporting/review to shareholder tax teams. Filing of corporation tax, VAT and employment tax outsourced to a qualified provider with internal oversight; no provider named.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D19-NEX-21",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-tax",
+          "identity": "DOT19-S-ef53d236d97b5701e513",
+          "exact_locator": "Roles, responsibilities and resources; Governance; Tax planning; closing approval",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Square brackets preserved in date as publisher prints it. Published design, not independently reviewed control operating effectiveness or named supplier.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Tax control/oversight flow with outsourced role-only dependency",
+        "explanatory_wording": "Board-approved FY26 tax strategy assigns ultimate tax strategy to Opal JVCo Board, delegated compliance to CFO as senior accounting officer, daily finance team responsibility, and reporting/review to shareholder tax teams. Filing of corporation tax, VAT and employment tax outsourced to a qualified provider with internal oversight; no provider named.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-22",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "technology/dependencies",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-partners",
+          "location": "Architecture and auditing, high-level capacity and quality, service acceptance"
+        }
+      ],
+      "observation": "Owner describes full XGS-PON wholesale architecture, resilience designed into the platform, network monitoring, non-high-risk vendor sourcing policy and in-house acceptance inspection against physical/build, infrastructure access, fibre test and inventory criteria.",
+      "reporting_period": "Undated live page 28 Dec 2026",
+      "scope": "UK nexfibre platform quality operating model",
+      "metrics": [],
+      "limitations": "Policy and process description not security assurance or independently measured compliance; no exact equipment suppliers, network topology or implied vulnerabilities. XGS-PON headline already retained, delta acceptance and quality model.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Process-level build design → validation → acceptance; no detailed network topology",
+        "explanatory_wording": "Owner describes full XGS-PON wholesale architecture, resilience designed into the platform, network monitoring, non-high-risk vendor sourcing policy and in-house acceptance inspection against physical/build, infrastructure access, fibre test and inventory criteria.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [
+        "TEL6-O052"
+      ],
+      "canonical_measure_key": "D19-NEX-22",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-partners",
+          "identity": "DOT19-S-89359751865a7364bebe",
+          "exact_locator": "Architecture and auditing, high-level capacity and quality, service acceptance",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Policy and process description not security assurance or independently measured compliance; no exact equipment suppliers, network topology or implied vulnerabilities. XGS-PON headline already retained, delta acceptance and quality model.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Process-level build design → validation → acceptance; no detailed network topology",
+        "explanatory_wording": "Owner describes full XGS-PON wholesale architecture, resilience designed into the platform, network monitoring, non-high-risk vendor sourcing policy and in-house acceptance inspection against physical/build, infrastructure access, fibre test and inventory criteria.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-23",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "functions/customer/service flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-hub",
+          "location": "26 Mar 2026 opening, Helping young people thrive and Notes to editors"
+        }
+      ],
+      "observation": "Confirmed Bentswood Hub CIC (end user in Haywards Heath) connected with VMO2 up to 2 Gbps free for two years through nexfibre and UK Youth initiative. The wider offer was for up to 1,000 youth centres with minimum 1 Gbps and upgrade options; programme capacity target is not measured uptake.",
+      "reporting_period": "26 Mar 2026 confirmed connection and programme offer",
+      "scope": "UK youth centre service and wholesale-retail-charity roles",
+      "metrics": [
+        {
+          "metric": "Bentswood advertised speed maximum",
+          "value": 2,
+          "unit": "Gbps",
+          "basis": "service offer"
+        },
+        {
+          "metric": "Bentswood free service duration",
+          "value": 2,
+          "unit": "years",
+          "basis": "announced benefit"
+        },
+        {
+          "metric": "programme reach target upper",
+          "value": 1000,
+          "unit": "centres",
+          "basis": "offer intent, not actual"
+        },
+        {
+          "metric": "programme initial speed minimum",
+          "value": 1,
+          "unit": "Gbps",
+          "basis": "offer basis"
+        }
+      ],
+      "limitations": "No direct-paying wholesale relationship with charity/centre; no demonstrated outcome, uptake or supplier fee; funding roles not priced.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "One named evidenced service-flow example, no uptake bar",
+        "explanatory_wording": "Confirmed Bentswood Hub CIC (end user in Haywards Heath) connected with VMO2 up to 2 Gbps free for two years through nexfibre and UK Youth initiative. The wider offer was for up to 1,000 youth centres with minimum 1 Gbps and upgrade options; programme capacity target is not measured uptake.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D19-NEX-23",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-hub",
+          "identity": "DOT19-S-b97e2ba242bbd9d271de",
+          "exact_locator": "26 Mar 2026 opening, Helping young people thrive and Notes to editors",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No direct-paying wholesale relationship with charity/centre; no demonstrated outcome, uptake or supplier fee; funding roles not priced.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "One named evidenced service-flow example, no uptake bar",
+        "explanatory_wording": "Confirmed Bentswood Hub CIC (end user in Haywards Heath) connected with VMO2 up to 2 Gbps free for two years through nexfibre and UK Youth initiative. The wider offer was for up to 1,000 youth centres with minimum 1 Gbps and upgrade options; programme capacity target is not measured uptake.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-24",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "economic and financial performance",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-quarter",
+          "location": "30 Oct 2024 quarterly update closing paragraph"
+        },
+        {
+          "source_id": "D19-NEX-S-coverage",
+          "location": "as at Dec25 p3 at-a-glance"
+        },
+        {
+          "source_id": "D19-NEX-S-network2",
+          "location": "Dec25 build progress"
+        }
+      ],
+      "observation": "Owner quarterly update 30 Oct 2024 reports 1,557,000 premises ready for service. Retained Dec25 report gives 2.6m RFS, an approximately +1.043m comparison over the interval; rounded endpoint and nonstandard October date preclude exact annual growth rate.",
+      "reporting_period": "30 Oct 2024 versus 31 Dec 2025",
+      "scope": "nexfibre UK ready-for-service footprint",
+      "metrics": [
+        {
+          "metric": "October 2024 RFS",
+          "value": 1557000,
+          "unit": "premises",
+          "basis": "issuer quarterly announcement 30 Oct"
+        },
+        {
+          "metric": "approximate change to Dec25",
+          "value": 1043000,
+          "unit": "premises",
+          "basis": "calculated 2,600,000−1,557,000, rounded endpoint"
+        }
+      ],
+      "limitations": "Coverage not active subscriptions, UK household share, GVA or incremental construction from all operators. Dec25 endpoint retained not counted anew.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Two dated points rather than annual trend; labels RFS",
+        "explanatory_wording": "Owner quarterly update 30 Oct 2024 reports 1,557,000 premises ready for service. Retained Dec25 report gives 2.6m RFS, an approximately +1.043m comparison over the interval; rounded endpoint and nonstandard October date preclude exact annual growth rate.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [
+        "TEL6-O052"
+      ],
+      "canonical_measure_key": "D19-NEX-24",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-quarter",
+          "identity": "DOT19-S-7957270f0f8ae67c13dd",
+          "exact_locator": "30 Oct 2024 quarterly update closing paragraph",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-coverage",
+          "identity": "DOT19-S-8d203c278c5e92f6089d",
+          "exact_locator": "as at Dec25 p3 at-a-glance",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-network2",
+          "identity": "DOT19-S-a99640bb05c834a4f28a",
+          "exact_locator": "Dec25 build progress",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Coverage not active subscriptions, UK household share, GVA or incremental construction from all operators. Dec25 endpoint retained not counted anew.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Two dated points rather than annual trend; labels RFS",
+        "explanatory_wording": "Owner quarterly update 30 Oct 2024 reports 1,557,000 premises ready for service. Retained Dec25 report gives 2.6m RFS, an approximately +1.043m comparison over the interval; rounded endpoint and nonstandard October date preclude exact annual growth rate.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-25",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "functions/customer/service flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave06_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-coverage",
+          "location": "p4 map and pp5–8 location listings"
+        },
+        {
+          "source_id": "D19-NEX-S-network",
+          "location": "coverage definition/availability limitation"
+        }
+      ],
+      "observation": "Dec25 coverage location listing includes examples across England, Wales, Scotland and Northern Ireland (e.g. Accrington, Cardiff Central, Biggar and Coleraine). Locations are not premises counts, may only partially be serviceable and cannot establish unique overlapping footprint.",
+      "reporting_period": "31 Dec 2025",
+      "scope": "nexfibre self-reported build location footprint",
+      "metrics": [],
+      "limitations": "No location counts or map reproductions, disaggregated RFS by local authority unavailable. Existing exact prior coverage source reused for geography meaning only.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Qualitative four-nation labels; no shaded penetration map",
+        "explanatory_wording": "Dec25 coverage location listing includes examples across England, Wales, Scotland and Northern Ireland (e.g. Accrington, Cardiff Central, Biggar and Coleraine). Locations are not premises counts, may only partially be serviceable and cannot establish unique overlapping footprint.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [
+        "TEL6-O052",
+        "R11-REG-017"
+      ],
+      "canonical_measure_key": "D19-NEX-25",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-coverage",
+          "identity": "DOT19-S-8d203c278c5e92f6089d",
+          "exact_locator": "p4 map and pp5–8 location listings",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-network",
+          "identity": "DOT19-S-5e53fab33feb43d351d8",
+          "exact_locator": "coverage definition/availability limitation",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No location counts or map reproductions, disaggregated RFS by local authority unavailable. Existing exact prior coverage source reused for geography meaning only.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Qualitative four-nation labels; no shaded penetration map",
+        "explanatory_wording": "Dec25 coverage location listing includes examples across England, Wales, Scotland and Northern Ireland (e.g. Accrington, Cardiff Central, Biggar and Coleraine). Locations are not premises counts, may only partially be serviceable and cannot establish unique overlapping footprint.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-NEX-26",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "strategy/forces/mechanisms/outcomes",
+      "classification": "reported historical conditional proposal",
+      "novelty": "new_candidate_vs_prior_wave06_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-libproposal",
+          "location": "18 Feb 2026 announced deal: funding and transaction details"
+        },
+        {
+          "source_id": "D19-NEX-S-final",
+          "location": "§2.6–2.8 pp22–23, CMA case context"
+        }
+      ],
+      "observation": "The 18 Feb shareholder proposal decomposes £1bn new net funding into £850m InfraVia and £150m jointly Liberty/Telefónica. Proposed consideration included VMO2 £1.1bn cash and indirect 15% stake in nexfibre in return for wholesale traffic commitments; CMA describes availability fee on 4.6m overlapping/upgraded premises and planned £150m downstream retail disposal. These are historical proposal mechanics, not implemented funding or sales.",
+      "reporting_period": "18 Feb 2026 proposal, regulator final 14 Dec 2026",
+      "scope": "Prohibited nexfibre/Substantial transaction package",
+      "metrics": [
+        {
+          "metric": "InfraVia proposed incremental contribution",
+          "value": 850,
+          "unit": "GBP m",
+          "basis": "announced conditional"
+        },
+        {
+          "metric": "Liberty + Telefónica proposed joint contribution",
+          "value": 150,
+          "unit": "GBP m",
+          "basis": "announced conditional"
+        },
+        {
+          "metric": "VMO2 proposed cash consideration",
+          "value": 1100,
+          "unit": "GBP m",
+          "basis": "announced conditional"
+        },
+        {
+          "metric": "VMO2 proposed indirect stake",
+          "value": 15,
+          "unit": "%",
+          "basis": "announced conditional"
+        },
+        {
+          "metric": "proposed retail disposal",
+          "value": 150,
+          "unit": "GBP m",
+          "basis": "conditional"
+        }
+      ],
+      "limitations": "Prior prohibition and gross EV/8m footprint not recounted. No active 2026 funding from these proposals; no overlap addition. Actual VMO2 held-for-sale asset state separately held; no assumption block reverses every linked strategy or transaction.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "No live forecast chart; historical blocked package diagram only",
+        "explanatory_wording": "The 18 Feb shareholder proposal decomposes £1bn new net funding into £850m InfraVia and £150m jointly Liberty/Telefónica. Proposed consideration included VMO2 £1.1bn cash and indirect 15% stake in nexfibre in return for wholesale traffic commitments; CMA describes availability fee on 4.6m overlapping/upgraded premises and planned £150m downstream retail disposal. These are historical proposal mechanics, not implemented funding or sales.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [
+        "TEL6-O054",
+        "TEL6-O055",
+        "R11-REG-022",
+        "R18-VMO-21"
+      ],
+      "canonical_measure_key": "D19-NEX-26",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-libproposal",
+          "identity": "DOT19-S-464755e0862ad252069a",
+          "exact_locator": "18 Feb 2026 announced deal: funding and transaction details",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-final",
+          "identity": "DOT19-S-6c1d1c495b7a834e1f64",
+          "exact_locator": "§2.6–2.8 pp22–23, CMA case context",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Prior prohibition and gross EV/8m footprint not recounted. No active 2026 funding from these proposals; no overlap addition. Actual VMO2 held-for-sale asset state separately held; no assumption block reverses every linked strategy or transaction.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "No live forecast chart; historical blocked package diagram only",
+        "explanatory_wording": "The 18 Feb shareholder proposal decomposes £1bn new net funding into £850m InfraVia and £150m jointly Liberty/Telefónica. Proposed consideration included VMO2 £1.1bn cash and indirect 15% stake in nexfibre in return for wholesale traffic commitments; CMA describes availability fee on 4.6m overlapping/upgraded premises and planned £150m downstream retail disposal. These are historical proposal mechanics, not implemented funding or sales.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D19-NEX-27",
+      "enterprise": "nexfibre",
+      "existing_route": "/mundara/uk/telecommunications/nexfibre",
+      "field": "strategy/forces/mechanisms/outcomes",
+      "classification": "dated observation and held interpretation",
+      "novelty": "new_candidate_vs_prior_wave06_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-NEX-S-lib22",
+          "location": "p2 initial plan 5m by 2026 and optional 2m"
+        },
+        {
+          "source_id": "D19-NEX-S-coverage",
+          "location": "p2 foreword, dated coverage and proposal"
+        },
+        {
+          "source_id": "D19-NEX-S-network",
+          "location": "Dec25 footprint date"
+        },
+        {
+          "source_id": "D19-NEX-S-final",
+          "location": "§2.2 p21 and §4.11 p32"
+        }
+      ],
+      "observation": "Initial July 2022 aim of five million new homes by 2026 was a forward target; 2.6m RFS was actual Dec25. October 2024 target and 2026 blocked combination plans are different dates and perimeters. Treat the target-versus-actual assessment as incomplete because no comparable FY26 actual RFS at matching cutoff has been captured.",
+      "reporting_period": "2022 target, Dec25 actual, Dec26 regulatory context",
+      "scope": "Initial nexfibre own build plan vs actual; excludes combined footprint",
+      "metrics": [
+        {
+          "metric": "initial target",
+          "value": 5000000,
+          "unit": "homes",
+          "basis": "announced target by 2026"
+        }
+      ],
+      "limitations": "No implied FY26 miss, attainment % or future revised target, no forecast as measured result. Following prohibition actual standalone roadmap remains a gap.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Dated target vs observation narrative, no progress gauge",
+        "explanatory_wording": "Initial July 2022 aim of five million new homes by 2026 was a forward target; 2.6m RFS was actual Dec25. October 2024 target and 2026 blocked combination plans are different dates and perimeters. Treat the target-versus-actual assessment as incomplete because no comparable FY26 actual RFS at matching cutoff has been captured.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "retained_context_ids": [
+        "TEL6-O052",
+        "TEL6-O054",
+        "TEL6-O055"
+      ],
+      "canonical_measure_key": "D19-NEX-27",
+      "source_identity_refs": [
+        {
+          "alias": "D19-NEX-S-lib22",
+          "identity": "DOT19-S-0530c8c77076f33767a8",
+          "exact_locator": "p2 initial plan 5m by 2026 and optional 2m",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-coverage",
+          "identity": "DOT19-S-8d203c278c5e92f6089d",
+          "exact_locator": "p2 foreword, dated coverage and proposal",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-network",
+          "identity": "DOT19-S-5e53fab33feb43d351d8",
+          "exact_locator": "Dec25 footprint date",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-NEX-S-final",
+          "identity": "DOT19-S-6c1d1c495b7a834e1f64",
+          "exact_locator": "§2.2 p21 and §4.11 p32",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No implied FY26 miss, attainment % or future revised target, no forecast as measured result. Following prohibition actual standalone roadmap remains a gap.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Dated target vs observation narrative, no progress gauge",
+        "explanatory_wording": "Initial July 2022 aim of five million new homes by 2026 was a forward target; 2.6m RFS was actual Dec25. October 2024 target and 2026 blocked combination plans are different dates and perimeters. Treat the target-versus-actual assessment as incomplete because no comparable FY26 actual RFS at matching cutoff has been captured.",
+        "drill_down": "Observation → source URL, exact SHA, cited original location → period, legal/measurement perimeter, limitation and owner review; no publication authorised",
+        "render_status": "No rendered coverage verified from this research; concept only"
+      },
+      "entities": [
+        "nexfibre"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    }
+  ],
+  "qa": {
+    "arithmetic_checks": [
+      "£3.1bn capex facility nested in £3.3bn debt financing; £1.4bn + £3.3bn = £4.7bn commitment maxima not £4.5bn spend.",
+      "Nominal share capital £6,262,885−£5,402,885 = £860,000; same-date parent SH01 duplicate/alternative values held.",
+      "FY25 investor share loss −76.3m−(−53m) = −23.3m implied fourth-quarter share (USD, same comparative report basis); quarterly and YTD overlap not added.",
+      "Dec25 2.6m rounded−1,557,000 = ~1.043m RFS change; no annual growth extrapolation.",
+      "Proposed funding 850+150=1000m, conditional only; no assertion of funding receipt or closed transaction."
+    ],
+    "semantic_dedup_notes": [
+      "Prior £4.5bn planned investment/2.6m RFS/XGS-PON/CEO and CCO/prohibition not recounted as standalone new observations; fresh source extracts improve granularity only.",
+      "Run11 regulator counterfactual and combined footprint not repeated; new reported own £53.5m turnover and legal/supply scope. Run18 VMO2 construction and held asset records not repeated; seller-side historical transfer and contract flow separate.",
+      "CMA PDF exact SHA, Wave06 Dec25 coverage PDF and network page exact SHA; all clean primary linked; existing live case same-locator changed revision not inherited. giffgaff cross-strand service observations to count once.",
+      "No derived group revenue or profit from investor shares, no UK GVA inference. No Source or live eligibility claims. No original bytes or identifying personal data in artifact."
+    ],
+    "held": [
+      "Four statutory financial documents returned 302 signed query-bearing transport; target not fetched, no credentials/query retained. Own audited group and standalone P&L, cash flow, debt actual and operations subsidiary status open.",
+      "Current Source owner eligibility and withdrawal status unverified beyond bundle context; all new extractions candidate not admitted.",
+      "Regulator describes self-supply vs issuer second wholesale customer giffgaff—contract-party/third-party classification held.",
+      "Opal parent same-date capital statements alternative sequence unclear; no actual paid proceeds.",
+      "Targeted Upp migration not verified complete by 2025. Actual post-CMA Substantial-related transaction, VMO2 held assets and standalone roadmap not verified."
+    ]
+  },
+  "next_actions": [
+    "Reconcile candidate delta against all retained observations and later concurrent run strands, exact Source owner eligibility and withdrawal; no source admissions or runtime changes.",
+    "Acquire permitted immutable original statutory FY24/FY25 accounts and SH01 instruments for own turnover/margins/cash/capex/assets/debt and equity history. Four PDF attempts redirected to signed query transport; hold remains; no indexed document excerpts used as verified standalone data.",
+    "Resolve giffgaff direct legal counterparty/billing and VMO2 affiliate scope, exact supplier/MSA contract parties, costs and service-level outcomes, secure funding balances and post-prohibition standalone strategy/asset state.",
+    "P6.1/P6.2 research handoff only; verify current completeness benchmark and actual rendered coverage, do not promote to full Twin, no implementation or release."
+  ],
+  "economic_handoff": "P6.1 candidate partitions: Opal JVCo and Networks have 70100 registry head office SIC, Networks Services 61900 plus 99999 unresolved, BidCo 64209. Operating wholesale local access and asset ownership, related VMO2 construction/MSA, retail ISP and downstream end users are functional roles not equivalent to official SIC/economic accounts. Do not allocate shareholder USD balances/share results to UK GVA; £53.5m regulator-reported turnover not GVA and separate from related-party VMO2 revenue. Nominal capital not funding flows. Retain distinct RFS footprint and overlap/counterfactual assumptions; historical migrated Upp premises may already be within RFS; no additive coverage. ONS query-bearing workbook HOLD unchanged.",
+  "retained_inventory": {
+    "retained_wave06_observation_ids": [
+      "TEL6-O052",
+      "TEL6-O053",
+      "TEL6-O054",
+      "TEL6-O055",
+      "TEL6-O074"
+    ],
+    "retained_exact_revision_matches": [
+      "final",
+      "coverage",
+      "network2"
+    ],
+    "retained_profile": "nexfibre existing route deep partial; no full Twin candidate or acceptance.",
+    "previous_candidate_context": [
+      "EV-NEXFIBRE-SUBSTANTIAL26",
+      "EV-CMA-NEXFIBRE-P2-26",
+      "EV-CMA-NEXFIBRE-IU-W4",
+      "EV-W5-CMA-NEXFIBRE-SUBSTANTIAL",
+      "R11-REG-017",
+      "R11-REG-018",
+      "R11-REG-019",
+      "R11-REG-022",
+      "R18-VMO-11",
+      "R18-VMO-21",
+      "R18-VMO-26",
+      "R18-VMO-34",
+      "R18-VMO-35",
+      "R18-VMO-37"
+    ],
+    "reuse_limit": "Three exact source revisions reverified; no prior new claim counts or newly confirmed eligible observations. No owner lifecycle/withdrawal confirmed. Same URL changed digest for live CMA case page, not assumed equivalent."
+  },
+  "prior_authority": {
+    "Wave06": "nexfibre existing deep partial TEL6-O052/053/054/055/074 and gap/retained inventory; all six pilot sector waves complete at owner checkpoint. Read retained Wave06 files and prior 11/18 registers.",
+    "Run11": "R11-REG-017/018/019/022: footprint, hypothetical overlap/counterfactual, prohibition; distinct new extracts from same CMA final, no repeat",
+    "Run18": "R18-VMO-11/21/26/34/35/37 construction/wholesale, parent-side fiscal metrics and Sep26 held-for-sale assets held distinct; no duplicate measurement",
+    "P7.2/P7.3": "Historical audit context; nexfibre route Focused/Operations on P7.2 historical matrix only, not current rendered proof. P7.3 context and current main standard verified through integrated parent. No unmerged policies."
+  }
+}

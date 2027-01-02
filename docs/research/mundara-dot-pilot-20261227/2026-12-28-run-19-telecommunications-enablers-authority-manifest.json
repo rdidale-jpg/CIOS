@@ -1,0 +1,1300 @@
+{
+  "date": "2026-12-28",
+  "run_index": 19,
+  "verified_main": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+  "expected_parent": "945053d8e8af152e990a0024d0d6294241b8446b",
+  "previous_run_completed": "2026-12-28T20:19:01.960195Z",
+  "pr_809": {
+    "head": "codex/mundara-dot-pilot-20261227",
+    "head_sha": "945053d8e8af152e990a0024d0d6294241b8446b",
+    "base": "main",
+    "draft": true,
+    "state": "open",
+    "merged": false
+  },
+  "repo_refs": [
+    {
+      "n": "wave-register.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/wave-register.json",
+      "sha": "27b38fbcfd605c2913e6f2663f9b6f26a58d23da",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p70profiles",
+      "path": "docs/flora-runtime/mundara-p70/dot-profile-reconciliation.json",
+      "sha": "18456a38fcf1d200a64fb97d887346cccf8f428a",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "18456a38fcf1d200a64fb97d887346cccf8f428a",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "sourcepolicy",
+      "path": "docs/flora-runtime/f3-646/Source-Use-Policy.md",
+      "sha": "f4a44944055fab3ac4c8824cdbff1040b116e636",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "f4a44944055fab3ac4c8824cdbff1040b116e636",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "README.md",
+      "path": "docs/research/mundara-dot-pilot-20261227/README.md",
+      "sha": "ffb1004c0028c4869f46444ec388dcda7e3d615a",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-06-telecommunications-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-06-telecommunications-observations.json",
+      "sha": "d97e5b1cbb46bf91eb2fdd33d75b2a28fc4b97fc",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "prior_sha": "d97e5b1cbb46bf91eb2fdd33d75b2a28fc4b97fc",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p59doc",
+      "path": "docs/flora-runtime/mundara-p59/README.md",
+      "sha": "be6af1288962d3602714cf2faf68f0f071cd76e8",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "be6af1288962d3602714cf2faf68f0f071cd76e8",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-11-telecommunications-depth-staging-candidate-index.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-11-telecommunications-depth-staging-candidate-index.json",
+      "sha": "faa6f48f3e361d7c8f24c787965318641d7d643b",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p74routes",
+      "path": "docs/flora-runtime/groe-p74-p75/Route-declarations.csv",
+      "sha": "e84a2ff8435bb4eb1ec87bb4b8ec09ade13a6a3d",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "e84a2ff8435bb4eb1ec87bb4b8ec09ade13a6a3d",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "AI",
+      "path": "CIOS-AI.md",
+      "sha": "ce768853335c2e8edb15f1d6077e767353487486",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "ce768853335c2e8edb15f1d6077e767353487486",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "presentation",
+      "path": "docs/architecture/enterprise-twin-production/presentation-and-quality.md",
+      "sha": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "tech",
+      "path": "docs/architecture/enterprise-twin-production/technology-commercial-intelligence.md",
+      "sha": "d4e4ae25eec70adecf9c529172f5922a081bf0bf",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "d4e4ae25eec70adecf9c529172f5922a081bf0bf",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "root",
+      "path": "README.md",
+      "sha": "dc41335353a9f91a6e254e4c26eb0a39bccdce2b",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "dc41335353a9f91a6e254e4c26eb0a39bccdce2b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p6experience",
+      "path": "cios/applications/flora/mundara_p6_experience.py",
+      "sha": "0034ca55dfd04c34fe143c0f1a9a627ec0e92d0b",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "0034ca55dfd04c34fe143c0f1a9a627ec0e92d0b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "experience",
+      "path": "docs/product/flora-experience/FLORA-Experience-Contract-v1.0.md",
+      "sha": "0d99bf4ff6d25b066c2b7d7eccc6e63f745c5419",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "0d99bf4ff6d25b066c2b7d7eccc6e63f745c5419",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "lloyds",
+      "path": "docs/architecture/enterprise-twin-production/lloyds-reference.md",
+      "sha": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "contract",
+      "path": "docs/architecture/enterprise-twin-production/README.md",
+      "sha": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p74readme",
+      "path": "docs/flora-runtime/groe-p74-p75/README.md",
+      "sha": "efb269f7ee405318dd0d9eeb361eb0a037c84edd",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "efb269f7ee405318dd0d9eeb361eb0a037c84edd",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p6evidence",
+      "path": "cios/applications/flora/mundara_p6_enterprise_evidence.py",
+      "sha": "3c62e4fb0eebefd4e9819d8c6711cf983a3cdc13",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "3c62e4fb0eebefd4e9819d8c6711cf983a3cdc13",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "statement_sources",
+      "path": "cios/applications/flora/research_intelligence/statement_sources.py",
+      "sha": "aa08e7640d6fcb9f46653f95852c5b56ef2b6fea",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "aa08e7640d6fcb9f46653f95852c5b56ef2b6fea",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "models",
+      "path": "docs/architecture/enterprise-twin-production/analytical-models.md",
+      "sha": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "authority",
+      "path": "docs/architecture/enterprise-twin-production/authority-and-factual-use.md",
+      "sha": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "standard",
+      "path": "docs/architecture/enterprise-twin-production/enterprise-intelligence-standard-v2.md",
+      "sha": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "schedules",
+      "path": "docs/architecture/enterprise-twin-production/industry-schedules.md",
+      "sha": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-11-telecommunications-depth-deduplicated-delta.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-11-telecommunications-depth-deduplicated-delta.json",
+      "sha": "c7cf431ad1804ee654abe404b469b8e1e14c2868",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p62audit",
+      "path": "docs/flora-runtime/mundara-p62/government-energy-audit.md",
+      "sha": "dbf68c9c2158354b1838b5b272926b96a5d22bff",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "dbf68c9c2158354b1838b5b272926b96a5d22bff",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p74commission",
+      "path": "docs/flora-runtime/groe-p74-p75/Codex-commission.md",
+      "sha": "ee199634821b41c44f884ff090636dcbc5c66c64",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "ee199634821b41c44f884ff090636dcbc5c66c64",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p62plan",
+      "path": "cios/applications/flora/mundara_p62_enterprise_plans.py",
+      "sha": "8bdb95bcd3fdcdb3d8e99586a8e417e3ecf9eb3c",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "8bdb95bcd3fdcdb3d8e99586a8e417e3ecf9eb3c",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "suppliercheck",
+      "path": "knowledge-packs/researcher/operating-guidance/Supplier-Contract-Procurement-Checklist.md",
+      "sha": "c915938e45b7e2d9f51f576d03d0b6ca3d79dbdb",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "c915938e45b7e2d9f51f576d03d0b6ca3d79dbdb",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "sectorplaybook",
+      "path": "docs/CBOK/Playbooks/SECTOR_PLAYBOOK_ENERGY.md",
+      "sha": "4bfc71a88579257b749d20ba9e5d83411081b484",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "4bfc71a88579257b749d20ba9e5d83411081b484",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "factual",
+      "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+      "sha": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p510",
+      "path": "cios/applications/flora/mundara_p510_evidence.py",
+      "sha": "b4747db072ccec19fc51e9f0dfb1f6171ffc15e8",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "b4747db072ccec19fc51e9f0dfb1f6171ffc15e8",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p74implementation",
+      "path": "docs/flora-runtime/groe-p74-p75/Implementation-01.md",
+      "sha": "b8aee714e032316097dc118ea8a793a670b5f0bd",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "b8aee714e032316097dc118ea8a793a670b5f0bd",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p61evidence",
+      "path": "cios/applications/flora/mundara_p61_economic_evidence.py",
+      "sha": "834244ad67a2031b5a18ca455f1f853e94395edd",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "834244ad67a2031b5a18ca455f1f853e94395edd",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "telgap",
+      "path": "docs/industry-twins/TEL-001_UK-Telecoms-Twin_Wave5-Corrected-Research-Gap-and-Enrichment-Brief.md",
+      "sha": "9fe0c8d972a8f6098581f892cd6f1430e4f6b340",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "9fe0c8d972a8f6098581f892cd6f1430e4f6b340",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "delivery",
+      "path": "docs/product/flora-delivery-acceleration/README.md",
+      "sha": "6190395335c1f5c2bdce44c6396785131a7b8dc0",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "6190395335c1f5c2bdce44c6396785131a7b8dc0",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "doctrine",
+      "path": "architecture/reference-architecture/CIOS-Design-Doctrine.md",
+      "sha": "c762456b5fd921d06f390bbcb6caa08fc3955484",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "c762456b5fd921d06f390bbcb6caa08fc3955484",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p71coverage",
+      "path": "cios/applications/flora/mundara_p71_coverage.py",
+      "sha": "514448bdd2d1b374bcadffdf6fa9d1fdd9d3d9bc",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "514448bdd2d1b374bcadffdf6fa9d1fdd9d3d9bc",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p58doc",
+      "path": "docs/flora-runtime/mundara-p58/README.md",
+      "sha": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "lifecycle",
+      "path": "cios/applications/flora/research_intelligence/source_lifecycle.py",
+      "sha": "bd8917a09cb0d55f72ba6d4ef94b80ea96fc092c",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "bd8917a09cb0d55f72ba6d4ef94b80ea96fc092c",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "breadth",
+      "path": "cios/applications/flora/mundara_r2_breadth.py",
+      "sha": "62bcdf0a88dc8fcff67b64df6b333f3d0043a289",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "62bcdf0a88dc8fcff67b64df6b333f3d0043a289",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "public",
+      "path": "cios/applications/flora/mundara_public_evidence.py",
+      "sha": "b75d47871f2862ba0412cc08930402e7fbafb95b",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "b75d47871f2862ba0412cc08930402e7fbafb95b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p59",
+      "path": "cios/applications/flora/mundara_p59_evidence.py",
+      "sha": "efef18af3f9c3a1398a7513407d56ef81dfbd2c6",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "efef18af3f9c3a1398a7513407d56ef81dfbd2c6",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p61doc",
+      "path": "docs/flora-runtime/mundara-p61/README.md",
+      "sha": "f157e8c4e17a4f592a91668086f40b7b9fc04021",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "f157e8c4e17a4f592a91668086f40b7b9fc04021",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p72csv",
+      "path": "docs/flora-runtime/mundara-p72/profile-audit.csv",
+      "sha": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p72snapshot",
+      "path": "docs/flora-runtime/mundara-p72/audit-snapshot.json",
+      "sha": "fee608d1c78d6c57a630cef63813f082d5b991e6",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "fee608d1c78d6c57a630cef63813f082d5b991e6",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "telcoverage",
+      "path": "docs/operations/flora/TEL-001-Enterprise-Intelligence-Coverage-and-Decision-Value-Assessment.md",
+      "sha": "a47f22f7184ee8427203bd8bbce32de78e586c2b",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "a47f22f7184ee8427203bd8bbce32de78e586c2b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "r2economics",
+      "path": "cios/applications/flora/mundara_r2_economics.py",
+      "sha": "dc6cfb3e9e04a05602bae9ff3a401fe53bd7fce0",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "dc6cfb3e9e04a05602bae9ff3a401fe53bd7fce0",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+      "sha": "20e89a720620e17349ea5d510f40db51d363d5b2",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "prior_sha": "20e89a720620e17349ea5d510f40db51d363d5b2",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-17-government-enablers-industry-context-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-17-government-enablers-industry-context-observations.json",
+      "sha": "539450bfd2b23c5153cd733a8b6fab74818721db",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-17-government-enablers-authority-manifest.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-17-government-enablers-authority-manifest.json",
+      "sha": "44b938bac6aad5718426ae646785901eba7f164f",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "views_current",
+      "path": "cios/applications/flora/mundara_views.py",
+      "sha": "3444c326b8b3ee16e1615739052bc64ffba1dce1",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "3444c326b8b3ee16e1615739052bc64ffba1dce1",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "twin_inventory",
+      "path": "cios/applications/flora/memory/twin_inventory.py",
+      "sha": "3ae3e78a43fc000c06cddf4c1c802f23f4098ffe",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "3ae3e78a43fc000c06cddf4c1c802f23f4098ffe",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p5_current",
+      "path": "cios/applications/flora/mundara_p5.py",
+      "sha": "2adb936cb326b7acf1dc7fbe18f7db275376ed31",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "ea600ca3f44824523ad4f0f0eb6c0f71e36ad07d",
+      "method": "fresh exact blob",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-11-telecommunications-depth-handover.md",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-11-telecommunications-depth-handover.md",
+      "sha": "41acf9d9ec50914217fd07c4f9e6c779d5c598ef",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p58",
+      "path": "cios/applications/flora/mundara_p58.py",
+      "sha": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "revisions",
+      "path": "cios/applications/flora/research_intelligence/mundara_public_revisions.json",
+      "sha": "9461f04a000c4e00094a9b2179533cc58a01d74c",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "9461f04a000c4e00094a9b2179533cc58a01d74c",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "teltrace",
+      "path": "docs/industry-twins/TEL-001-runtime-candidate-inventory.json",
+      "sha": "c6c03f89f49b101075e57d934b5dd0a87a055db2",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "c6c03f89f49b101075e57d934b5dd0a87a055db2",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "r2services",
+      "path": "cios/applications/flora/mundara_r2_services.py",
+      "sha": "9306b1ca81bae306d9a64779e4e04745a4179125",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "9306b1ca81bae306d9a64779e4e04745a4179125",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "researchguide",
+      "path": "architecture/research/Commercial-Digital-Twin-Research-Agent-Guide.md",
+      "sha": "2fe098b72fba77dd3a5c92506b7ba8165d70f633",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "2fe098b72fba77dd3a5c92506b7ba8165d70f633",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-06-telecommunications-retained-inventory.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-06-telecommunications-retained-inventory.json",
+      "sha": "5126c2befc866d2dce7d1b90841b1af60b8c82ba",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "prior_sha": "5126c2befc866d2dce7d1b90841b1af60b8c82ba",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-11-telecommunications-depth-source-manifest.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-11-telecommunications-depth-source-manifest.json",
+      "sha": "52df8f0e087d92b96254a80170834385437b66ab",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "r2",
+      "path": "cios/applications/flora/mundara_r2.py",
+      "sha": "3933b6993f68d74a4989ab97a85dbdbda224821f",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "3933b6993f68d74a4989ab97a85dbdbda224821f",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p6doc",
+      "path": "docs/flora-runtime/mundara-p6/README.md",
+      "sha": "71905fbeb2af5a8894dee258da11b9be24cf494d",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "71905fbeb2af5a8894dee258da11b9be24cf494d",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p72visual",
+      "path": "docs/flora-runtime/mundara-p72/live-visual-sample.json",
+      "sha": "b6ebb49fa7bf608136b35c6ad83d5a37067b7de2",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "b6ebb49fa7bf608136b35c6ad83d5a37067b7de2",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p73depth",
+      "path": "cios/applications/flora/mundara_p73_depth.py",
+      "sha": "3f4120288f9f4c7d169905210511e3aa5f14546c",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "3f4120288f9f4c7d169905210511e3aa5f14546c",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-11-telecommunications-depth-cityfibre-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-11-telecommunications-depth-cityfibre-observations.json",
+      "sha": "4177b5c24e3d124b58725cf86e7780b4addc4a58",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-06-telecommunications-economic-reconciliation.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-06-telecommunications-economic-reconciliation.json",
+      "sha": "213c8f9275aa3dd74ddca0538fc9c6f86b3ef9d2",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "prior_sha": "213c8f9275aa3dd74ddca0538fc9c6f86b3ef9d2",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "telowner",
+      "path": "docs/industry-twins/TEL-001_OWNER_ASSESSMENT_BOUNDARY.md",
+      "sha": "009fe9bc7abc7bcc995bfe2d8e3c20ef80ce1232",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "009fe9bc7abc7bcc995bfe2d8e3c20ef80ce1232",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "factual_twin",
+      "path": "cios/applications/flora/memory/factual_twin.py",
+      "sha": "1b7d00efec4541ecda2f93641acd888df152b261",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "1b7d00efec4541ecda2f93641acd888df152b261",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "telsix",
+      "path": "docs/operations/flora/TEL-001-Six-Enterprise-Executive-Intelligence-Quality-Pass.md",
+      "sha": "d098bb76d7b7c104afe4478ad2159642986ff355",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "d098bb76d7b7c104afe4478ad2159642986ff355",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-11-telecommunications-depth-field-gap-matrix.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-11-telecommunications-depth-field-gap-matrix.json",
+      "sha": "b45c5788bf06379486cf05e4677c4bd57bf1dd1a",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-11-telecommunications-depth-retained-inventory.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-11-telecommunications-depth-retained-inventory.json",
+      "sha": "7a461366fb9a6d81985d9a9ea3525829f8c6aa55",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-17-government-enablers-field-gap-matrix.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-17-government-enablers-field-gap-matrix.json",
+      "sha": "dce735eb0073453d850cbf53e1c7a66ca12bf182",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "arch",
+      "path": "ARCHITECTURE.md",
+      "sha": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p70",
+      "path": "docs/flora-runtime/mundara-p70/dot-candidate-source-reconciliation.json",
+      "sha": "37fb0ec83165781befd550bc336b3a2494356065",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "37fb0ec83165781befd550bc336b3a2494356065",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p74dot",
+      "path": "docs/flora-runtime/groe-p74-p75/DOT-enrichment.md",
+      "sha": "e133c981f6825668ded3487f89ed81284a9ba3f8",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "e133c981f6825668ded3487f89ed81284a9ba3f8",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-11-telecommunications-depth-economics-handoff.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-11-telecommunications-depth-economics-handoff.json",
+      "sha": "8334097c03a69ba91b28c803036045ce0be23eb9",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-06-telecommunications-source-manifest.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-06-telecommunications-source-manifest.json",
+      "sha": "30aa04c22d8f6f81ba7f8d780220ff76b3965d19",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "prior_sha": "30aa04c22d8f6f81ba7f8d780220ff76b3965d19",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "tpc002receipt",
+      "path": "docs/flora-runtime/tpc002/fixture-receipt.json",
+      "sha": "88619373ee7113d33841110f84f3a24bc1bafc4f",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "88619373ee7113d33841110f84f3a24bc1bafc4f",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p510doc",
+      "path": "docs/flora-runtime/mundara-p510/README.md",
+      "sha": "c85cfd820718df14aba4c4021e1b41fa5ec6f205",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "c85cfd820718df14aba4c4021e1b41fa5ec6f205",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p71",
+      "path": "docs/flora-runtime/mundara-p71/README.md",
+      "sha": "186a673d968f5c082d0d097b65b8053c34d2cb3c",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "186a673d968f5c082d0d097b65b8053c34d2cb3c",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-11-telecommunications-depth-authority-manifest.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-11-telecommunications-depth-authority-manifest.json",
+      "sha": "6d5e93f356a8583c4db7fb2785d8ff26bee500f6",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-17-government-enablers-source-manifest.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-17-government-enablers-source-manifest.json",
+      "sha": "da44836a1b37855c6dad7f55f13ef50a00101874",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-11-telecommunications-depth-programme-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-11-telecommunications-depth-programme-observations.json",
+      "sha": "660cb192de9f613ee322b22f50bebc1c89b2dcfb",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "tpc002",
+      "path": "docs/flora-runtime/tpc002/README.md",
+      "sha": "123ac764330b4c22c6e3f9186070f1938d189c18",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "123ac764330b4c22c6e3f9186070f1938d189c18",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-11-telecommunications-depth-regulatory-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-11-telecommunications-depth-regulatory-observations.json",
+      "sha": "e4cc60a6dac075a112c7e8679caef97d1ceeb1f9",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "r2customers",
+      "path": "cios/applications/flora/mundara_r2_customers.py",
+      "sha": "a6dd2323cbe620fe52a2b95192654cc1bd205f5b",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "a6dd2323cbe620fe52a2b95192654cc1bd205f5b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "hfcontract",
+      "path": "architecture/specifications/industry-twins/High-Fidelity-Twin-Completeness-Contract.md",
+      "sha": "db79897a2aa7026e29246ddd0eff7c97cdabebf8",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "db79897a2aa7026e29246ddd0eff7c97cdabebf8",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-17-government-enablers-gca-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-17-government-enablers-gca-observations.json",
+      "sha": "31ff3b5b62fb98efdc23b81d3b68e63bffe2e4de",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-06-telecommunications-handover.md",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-06-telecommunications-handover.md",
+      "sha": "9d88e8399fca8b24a96715945c671b00dd5046db",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "prior_sha": "9d88e8399fca8b24a96715945c671b00dd5046db",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-17-government-enablers-cabinet-office-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-17-government-enablers-cabinet-office-observations.json",
+      "sha": "55aaecc9eca098ac105c60ad02f0789fc4a23ea0",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-17-government-enablers-defra-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-17-government-enablers-defra-observations.json",
+      "sha": "2cf7f13a6cc0e739bcd6ed5a0d7be7ebd1a49e8c",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p62techaudit",
+      "path": "docs/flora-runtime/mundara-p62/technology-telecom-audit.md",
+      "sha": "afd9c611ec3fa6655b3f3fa69e9b5ed6d9a5ea82",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "afd9c611ec3fa6655b3f3fa69e9b5ed6d9a5ea82",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-06-telecommunications-economic-handoff.md",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-06-telecommunications-economic-handoff.md",
+      "sha": "d1e4f8576cc44feb7f24e8e855d1c14f21bfc5cc",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "prior_sha": "d1e4f8576cc44feb7f24e8e855d1c14f21bfc5cc",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "r2platforms",
+      "path": "cios/applications/flora/mundara_r2_platforms.py",
+      "sha": "ee64a41bbd0c173762249d461f93b8e09e27f1b3",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "ee64a41bbd0c173762249d461f93b8e09e27f1b3",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-11-telecommunications-depth-legacy-candidate-index.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-11-telecommunications-depth-legacy-candidate-index.json",
+      "sha": "1ccb571446a05452d6bb87d74c4aad53eeb4c0e8",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-17-government-enablers-capture-attempt-ledger.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-17-government-enablers-capture-attempt-ledger.json",
+      "sha": "aa999d582ba1df31ca0e354ea2231c48b5a6a2df",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "btref",
+      "path": "docs/Architecture/BT_Factual_Digital_Twin_v0.md",
+      "sha": "e587e473e6175b317edc8eb67ac33d8fd7c994de",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "e587e473e6175b317edc8eb67ac33d8fd7c994de",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p71trace",
+      "path": "docs/flora-runtime/mundara-p71/calibration-trace.json",
+      "sha": "d846eabf49d6bce9ce85ee8f736f2eaeb0f97896",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "d846eabf49d6bce9ce85ee8f736f2eaeb0f97896",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p72",
+      "path": "docs/flora-runtime/mundara-p72/README.md",
+      "sha": "629614390b3e58f70b21e25726e77f727e366567",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "629614390b3e58f70b21e25726e77f727e366567",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-17-government-enablers-retained-inventory.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-17-government-enablers-retained-inventory.json",
+      "sha": "8fd1774f3e8f0fcadb7c40b98c528fe870310bec",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-17-government-enablers-economic-handoff.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-17-government-enablers-economic-handoff.json",
+      "sha": "c9633dcbd117fb1b3fe9a15ef3a8d54099cb57f9",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "r22",
+      "path": "cios/applications/flora/mundara_r22.py",
+      "sha": "f0a2e336df64bba67815fdd43d489eb7853a15d4",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "f0a2e336df64bba67815fdd43d489eb7853a15d4",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-17-government-enablers-typed-review-index.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-17-government-enablers-typed-review-index.json",
+      "sha": "3640c985f73bee2a126bca60fb9189ccc97a87c9",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-17-government-enablers-handover.md",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-17-government-enablers-handover.md",
+      "sha": "cbfb6c47d7fa4ce15294b77f0c2f6b03f2dd20aa",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p6tax",
+      "path": "cios/applications/flora/mundara_p6_taxonomy.py",
+      "sha": "5dd04642d50cf1954b55c77d6f826253cee1890e",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "5dd04642d50cf1954b55c77d6f826253cee1890e",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-11-telecommunications-depth-attempt-ledger.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-11-telecommunications-depth-attempt-ledger.json",
+      "sha": "325d13299d31358f0df6395f0658a4768c26a268",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p61e",
+      "path": "cios/applications/flora/mundara_p61_economics.py",
+      "sha": "8aa0d1a89ec664e38844983a69626d79b100cf47",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "8aa0d1a89ec664e38844983a69626d79b100cf47",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p6enterprise",
+      "path": "cios/applications/flora/mundara_p6_enterprises.py",
+      "sha": "9580c6308662cb4c0d949586ff55a8c44a4c2edf",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "9580c6308662cb4c0d949586ff55a8c44a4c2edf",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-17-government-enablers-deduplicated-delta.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-17-government-enablers-deduplicated-delta.json",
+      "sha": "eab7ca2ee5342593fa47778663929b41d0f9234e",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-11-telecommunications-depth-vodafonethree-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-11-telecommunications-depth-vodafonethree-observations.json",
+      "sha": "5bd9255ac1392d8aa04f59a0d0f1d7e6fbb71473",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p62doc",
+      "path": "docs/flora-runtime/mundara-p62/README.md",
+      "sha": "ee0cd28d3ad20bb5870e16cad4912180395b32c7",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "ee0cd28d3ad20bb5870e16cad4912180395b32c7",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p8",
+      "path": "cios/applications/flora/mundara_p8.py",
+      "sha": "e32974644eb223c06d174869aecd36eff87affe2",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "cdf6d45f95f52073288898828e0da44e9bcf80de",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p73draft",
+      "path": "docs/flora-runtime/mundara-p73/README.md",
+      "sha": "b7f3ef963d33aed62ee8438dc2cbaffb51bb55bc",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "50e6c26dbfeb9289b248120ae9cb1165f7c5059a",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "atlas",
+      "path": "cios/applications/flora/mundara_atlas.py",
+      "sha": "e8da2f1b97f852ab85c94a8d5efd8764dcf0d105",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "7624288143ef76df6a8dbea1eb8725bf996f7676",
+      "method": "fresh exact blob",
+      "match": true
+    },
+    {
+      "n": "warm_current",
+      "path": "cios/applications/flora/mundara_warm.py",
+      "sha": "6b602c43c7f4c3aac53f980328ffe38bcd6698a7",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "92a4c2df99efa47fb4f3021f101b3105bc3196d8",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p54",
+      "path": "cios/applications/flora/mundara_p54.py",
+      "sha": "1cec56a9a796fd7e9c40c5cc62558c6388a7aee6",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "14791f5302c9993ae9292d9fb0062c9f5ba70f19",
+      "method": "fresh exact blob",
+      "match": true
+    },
+    {
+      "n": "experience_current",
+      "path": "cios/applications/flora/mundara_experience.py",
+      "sha": "f8bee30fea96669efedc171b159c30c17fe6269a",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "prior_sha": "15bea08915ec344229f0378a322e3f2fa6ee7613",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "p73-exact-draft",
+      "path": "docs/flora-runtime/mundara-p73/README.md",
+      "ref": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7",
+      "sha": "50e6c26dbfeb9289b248120ae9cb1165f7c5059a",
+      "match": true,
+      "method": "current exact tree/blob local verified"
+    },
+    {
+      "n": "certification-standard",
+      "path": "docs/flora-runtime/groe-p8-tc/Certification-Standard-v0.1.md",
+      "sha": "f73012364b3defb5e0601e9e7e5f6cde841408e8",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "method": "fresh exact blob",
+      "match": true
+    },
+    {
+      "n": "certification-readme",
+      "path": "docs/flora-runtime/groe-p8-tc/README.md",
+      "sha": "bcffe3747e80409d001a9e07256ff2afb460e3db",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "method": "fresh exact blob",
+      "match": true
+    },
+    {
+      "n": "certification-ux",
+      "path": "docs/flora-runtime/groe-p8-tc-ux/README.md",
+      "sha": "57708a87d073d6c126b4bbd8e1a25821915ef830",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "method": "fresh exact blob",
+      "match": true
+    },
+    {
+      "n": "certification-runtime",
+      "path": "cios/applications/flora/mundara_twin_certification.py",
+      "sha": "316a8083a27ea6cc9d26eb9849530cf206f988b0",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "method": "fresh exact blob",
+      "match": true
+    },
+    {
+      "n": "p5-current",
+      "path": "cios/applications/flora/mundara_p5.py",
+      "sha": "2adb936cb326b7acf1dc7fbe18f7db275376ed31",
+      "ref": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+      "method": "fresh exact blob",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-18-telecommunications-depth-authority-manifest.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-18-telecommunications-depth-authority-manifest.json",
+      "sha": "6c7bbcc74162977cd9503a86cf96ab7410d8a866",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-18-telecommunications-depth-bt-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-18-telecommunications-depth-bt-observations.json",
+      "sha": "72ec6bf5caaf647de74e217588459a6af94d526d",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-18-telecommunications-depth-capture-attempt-ledger.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-18-telecommunications-depth-capture-attempt-ledger.json",
+      "sha": "ec90ea22f4b382be7f7e5d94fda2a7f76eda8eb3",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-18-telecommunications-depth-deduplicated-delta.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-18-telecommunications-depth-deduplicated-delta.json",
+      "sha": "006c792322adb22ab310f1f627ac980a4d1d8296",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-18-telecommunications-depth-economic-handoff.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-18-telecommunications-depth-economic-handoff.json",
+      "sha": "f2286c2756dea281d4d0b2d65201c8375a2fe81e",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-18-telecommunications-depth-family-review.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-18-telecommunications-depth-family-review.json",
+      "sha": "c99e1184216eecab9ff2c1f010a25ce6f49cb53f",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-18-telecommunications-depth-field-gap-matrix.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-18-telecommunications-depth-field-gap-matrix.json",
+      "sha": "5d586d74f55de338acf84bff7d18276c19e5835e",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-18-telecommunications-depth-handover.md",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-18-telecommunications-depth-handover.md",
+      "sha": "8548bb0acd5a2649ddb50172dcfabeffbbf2bf1f",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-18-telecommunications-depth-industry-context-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-18-telecommunications-depth-industry-context-observations.json",
+      "sha": "c0e342cf0c309a177d3d728c6c7f9aa5ef2f9549",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-18-telecommunications-depth-openreach-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-18-telecommunications-depth-openreach-observations.json",
+      "sha": "2fcafc368e2af91f2c3d43ccf7ddbdd30fc0a64b",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-18-telecommunications-depth-retained-inventory.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-18-telecommunications-depth-retained-inventory.json",
+      "sha": "5e691bb4576727223c71e6612099801c24849103",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-18-telecommunications-depth-source-manifest.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-18-telecommunications-depth-source-manifest.json",
+      "sha": "a92aac49c586809b322beabd677c0b7c1c280038",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-18-telecommunications-depth-typed-review-index.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-18-telecommunications-depth-typed-review-index.json",
+      "sha": "74d6c11b19ecee63972489fc0d03721d033d25d1",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    },
+    {
+      "n": "2026-12-28-run-18-telecommunications-depth-vmo2-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-18-telecommunications-depth-vmo2-observations.json",
+      "sha": "30ac56b4d0792badf2b392a283c0bef256c7fe88",
+      "ref": "945053d8e8af152e990a0024d0d6294241b8446b",
+      "method": "current exact tree/blob local verified",
+      "match": true
+    }
+  ],
+  "context_pulls": [
+    {
+      "number": 808,
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "sha": "f143f8ac7682df6d6e63a209866a5045f3cf477c"
+    },
+    {
+      "number": 816,
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "sha": "68994445737d9bab4ba73ff5d7ef60bc71f696f7"
+    },
+    {
+      "number": 817,
+      "state": "open",
+      "merged": false,
+      "draft": true,
+      "sha": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7"
+    }
+  ],
+  "prior_paths": 171,
+  "scope_checked": true,
+  "instructions": "Current main no AGENTS.md; new P8-TC certification proposed standard and implemented fail-closed boundaries reviewed; Production Contract v1 owner accepted, proposed v2 no authority; TPC002/003 exact owner receipt and Source lifecycle remain; read prior source and audit files. P7.3 draft context only; no source admission or runtime changes.",
+  "verified_main_at_start": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+  "main_advance_before_publication": {
+    "from": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+    "to": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+    "ahead_by": 3,
+    "behind_by": 0,
+    "substantive_changes": "P8-HU new proposed HU-001 / review template, researcher 2.9 proposed, app/renderer and tests. Exact new docs fetched and assessed. No Source lifecycle or completeness acceptance changed; independent current human acceptance not performed. In-flight mission unchanged; meaning-first review included voluntarily as owner-directed proposed context. Current rendering untested.",
+    "exact_reviewed_refs": [
+      {
+        "path": "docs/product/flora-delivery-acceleration/Human-Understanding-Standard-v1.0.md",
+        "sha": "92a8c6084e0f1aad4b1ca39e91aecac52dd9c522",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "method": "exact ref fetch; proposed HU-001 / researcher 2.9 guidance read; no new authority"
+      },
+      {
+        "path": "docs/product/flora-delivery-acceleration/Human-Understanding-Review-Template.md",
+        "sha": "2881a3302b8c76941efa7c064a19ff1e04967532",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "method": "exact ref fetch; proposed HU-001 / researcher 2.9 guidance read; no new authority"
+      },
+      {
+        "path": "docs/flora-runtime/groe-p8-hu/README.md",
+        "sha": "5911fd26a32bb89c739d9ef994aecf7efa00f334",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "method": "exact ref fetch; proposed HU-001 / researcher 2.9 guidance read; no new authority"
+      },
+      {
+        "path": "knowledge-packs/researcher/configuration/Researcher-GPT-Instructions.md",
+        "sha": "5d57d984453f9059c426522f304cad39db1bb1f4",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "method": "exact ref fetch; proposed HU-001 / researcher 2.9 guidance read; no new authority"
+      },
+      {
+        "path": "knowledge-packs/researcher/operating-guidance/RG-001-Commercial-Digital-Twin-Research-Agent-Guide.md",
+        "sha": "38293601b3e940b7f61172956ba2c5b524076316",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "method": "exact ref fetch; proposed HU-001 / researcher 2.9 guidance read; no new authority"
+      },
+      {
+        "path": "knowledge-packs/researcher/templates/Executive-Intelligence-Handover-Template.md",
+        "sha": "c893c61ec9f36f9b6471285ce3a01968235ba531",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "method": "exact ref fetch; proposed HU-001 / researcher 2.9 guidance read; no new authority"
+      },
+      {
+        "path": "knowledge-packs/researcher/MIGRATION.md",
+        "sha": "6cc013b4adb5937063a47c21558a39d5bb647eb4",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "method": "exact ref fetch; proposed HU-001 / researcher 2.9 guidance read; no new authority"
+      },
+      {
+        "path": "knowledge-packs/researcher/manifest.yaml",
+        "sha": "4c0960459912aa002342f4107e75b1fc445cd27b",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "method": "exact ref fetch; proposed HU-001 / researcher 2.9 guidance read; no new authority"
+      },
+      {
+        "path": "knowledge-packs/researcher/source-map.yaml",
+        "sha": "5706e42d585a39556cd4e43a6760c1a63dc48a3a",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "method": "exact ref fetch; proposed HU-001 / researcher 2.9 guidance read; no new authority"
+      }
+    ]
+  }
+}

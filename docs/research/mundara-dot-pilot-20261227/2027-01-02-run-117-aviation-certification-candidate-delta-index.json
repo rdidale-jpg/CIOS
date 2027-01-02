@@ -1,0 +1,2480 @@
+{
+  "run_index": 117,
+  "wave": 7,
+  "slot_local": "2027-01-02T01:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "research_start_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "publication_main_verified": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "89b29109375c55ee9f87379f1efb83dac7da9a95",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "group_records": [
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-G-UK-DOMESTIC-SHARE-2024",
+      "enterprise": "easyJet plc",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Section 1 Domestic aviation sector > footnote 8 li[id=\"fn:8\"] p; 2024; easyJet UK Ltd operated 33%; displayed unit %, integer 33; denominator total domestic scheduled flights operated by UK-registered airlines; CAA Domestic Scheduled Services 2024 Table 1.7.4 credited."
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "metrics": 1
+    }
+  ],
+  "metric_pointers": [
+    {
+      "strand": "EZJ",
+      "enterprise": "easyJet plc",
+      "group_id": "R117-EZY-G-UK-DOMESTIC-SHARE-2024",
+      "metric_pointer": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-observations.json",
+        "json_pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "market_share",
+      "scope": "easyJet UK Ltd operating legal entity only: UK domestic scheduled flight operations by UK-registered airlines",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Reported 2024 flight-operations share in UK ETS Authority consultation footnote 8, displayed whole percent; denominator: total domestic scheduled flights operated by UK-registered airlines",
+      "unit": "percent",
+      "value": "33"
+    }
+  ],
+  "context_records": [
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-01",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UK ETS Authority historical analysis names easyJet UK Ltd, not easyJet plc or EACL, as an operator of UK domestic scheduled flights. Its 2024 reported whole-percent share is the group candidate. The comparator universe is UK-registered airlines’ domestic scheduled flight operations, not every domestic passenger journey or non-scheduled flight. The underlying CAA annual table is credited, not licensed by this handoff. No counts or derived greater precision; independent parent/operating entity and exact fact rights binding remains mandatory.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Section 1 Domestic aviation sector > footnote 8 li[id=\"fn:8\"] p; 2024; easyJet UK Ltd operated 33%; displayed unit %, integer 33; denominator total domestic scheduled flights operated by UK-registered airlines; CAA Domestic Scheduled Services 2024 Table 1.7.4 credited."
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F25",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": [
+        "R117-EZY-G-UK-DOMESTIC-SHARE-2024"
+      ]
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-02",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Authority’s consultation identifies a concentrated domestic flight operating role for easyJet, Loganair and British Airways and notes smaller regional airports can be particularly dependent on a limited set of airlines and interconnected aircraft rotations. This is policy evidence about airport/route reliance, not an individual easyJet airport contract, route closure, timetable, seat count or UK GVA. The original 2024 comparator context is a market-structure lead; no additional named enterprise rows authored in this easyJet mission.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Section 1 Domestic aviation sector, paragraph preceding footnote 8 and footnote 8"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F29",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P05",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": [
+        "R117-EZY-G-UK-DOMESTIC-SHARE-2024"
+      ]
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-03",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The 28 October 2025 to 19 December 2025 UK ETS Authority consultation sought remedies to potential regional connectivity loss from ending aviation free allowance allocation in 2026. GOV.UK 30 November 2026 update marks it concluded and points to summary of responses. The consultation itself does not establish easyJet route losses, actual cost, award or policy adoption. Keep the independently retained outcome separate.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSLAND",
+          "location": "Original consultation Summary, dates; Detail of outcome; Updates to this page"
+        },
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Executive Summary; Section 1 Aviation free allocation/End of aviation free allocation"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F30",
+        "R75-EZJ-P04",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-04",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "On 23 July 2026 DfT identifies easyJet alongside Rolls-Royce and Exeter Airport among organisations the CAA Hydrogen Challenge brought together to examine technical and operational issues around hydrogen propulsion. Role is named challenge participant in a government programme, not proven legal subcontractor/supplier, customer or contract. Consortium work does not establish an operational hydrogen aircraft fleet or easyJet operator certification.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-DFC",
+          "location": "Body paragraphs CAA Hydrogen Challenge and Backed by £1.9 million"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F17",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M13",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-05",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The DfT article reports government programme funding of GBP 1.9 million for the CAA Hydrogen Challenge. Its announced further GBP 2.5 million before March 2027 is forward-looking, not observed funding or payment; neither amount is attributable to easyJet. DfT’s separate headline GBP 7.3 million for eight projects is a different programme announcement. Preserve programme funding and participant roles without creating a corporate award, cost, revenue, procurement or funded-project count.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-DFC",
+          "location": "23 July 2026 article headline/intro and CAA Hydrogen Challenge / government funding paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F31",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M13",
+        "R75-EZJ-M15",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-06",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Official Jet Zero Taskforce roster as published in the 10 December 2026 revision identifies Kenton Jarvis, Chief Executive Officer, easyJet, on its Plenary group and Lahiru Ranasinghe, Sustainability Director, easyJet, in the Expert Group. This is public external governance/remit, not an internal board or procurement authority or proof of current legal-employment role.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-JZGROUP",
+          "location": "Membership lists: Plenary group and Expert Group; 10 December 2026 revision"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F09",
+        "R75-EZJ-F13",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-07",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The DfT Expert Group minutes for 21 July 2026 show Lahiru Ranasinghe, easyJet Sustainability Director, among in-person attendees. The November meeting lists him among apologies. The role appears consistently across dates but actual July attendance differs from November absence. Unattributed meeting discussions on hydrogen, SAF, infrastructure or greenhouse-gas removals cannot be attributed to easyJet or treated as a commitment or outcome.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-JUL",
+          "location": "Physical PDF p1 Members – in person"
+        },
+        {
+          "source_id": "R117-EZY-S-NOV",
+          "location": "Physical PDF p2 Apologies"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F09",
+        "R75-EZJ-F13",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F24",
+        "R75-EZJ-F30",
+        "R75-EZJ-P06",
+        "R75-EZJ-M03",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-08",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The RFCA register records a covenant signed by easyJet Plc on 21 August 2025, published 16 February 2026. Public pledge categories include recognition of Armed Forces community, veteran and service-family employment support, flexible leave for spouses/reservists and support for cadets and Armed Forces-related events/charities. These are stated commitments, not verified HR policy delivery, recruitment numbers, expenditure, outcomes or current workforce totals. Exact role owner, implementation and feedback evidence remain open.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-COV",
+          "location": "Registry fields Date signed, Published and Pledged; §2 Demonstrating our commitment (pledge status)"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F09",
+        "R75-EZJ-F11",
+        "R75-EZJ-F13",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-09",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "RFCA’s broad size band 500+ is not an employee count; its ownership category Private and Aerospace & Defense industry label are not authoritative legal ownership/SIC or evidence of enterprise perimeter. No numeric workforce, ownership or legal status row. Signed employer-branded pledge is not an independently verified enacted employment programme.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-COV",
+          "location": "Registry Company size, Industry, Ownership, Date signed"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F13",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06",
+        "R75-EZJ-M03",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-10",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Technology pathway lead held: archived exact 2025 Hydrogen Task and Finish report (published 17 March 2026) is described by the DfT page as an industry-chaired independent report, not government policy. PDF physical pp37–38 / printed pp36–37 contains a Project Acorn case; cross-date/report and source-rights questions prevent treating case chronology, coalition, safety case or training details as reusable asserted facts. Obtain exact original public-authority verification of the live demonstration date and lawful source operation before relationship or outcome binding. Do not confuse general ground-support equipment trials and aircraft hydrogen propulsion.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-JZLAND",
+          "location": "Details: independent report not government policy, industry representative chaired and drafted by group"
+        },
+        {
+          "source_id": "R117-EZY-S-DFC",
+          "location": "CAA Hydrogen Challenge paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F11",
+        "R75-EZJ-F17",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M13",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-11",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Hydrogen propulsion manufacturing report lead held: official taskforce page describes advisory report release 26 November 2026 and delivery partner Hydrogen Innovation Initiative. The exact linked report is industry-delivered; neither separate PDF rights nor actual easyJet legal party, technical readiness equivalence and event timing were established for the report case study. Retain case-study locator (PDF physical p15) in blocked attempts; no derived TRL, fleet readiness, commercial service or warranty claims.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-PROPLAND",
+          "location": "Report and findings, advisory report and partner link"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F17",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M04",
+        "R75-EZJ-M13",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-12",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "CORDIS HEAVEN and HILAS project routes returned HTTP 200 twice but differing immutable hashes, with alternative XML route 404; no extracted or promoted facts. UKRI Gateway to Research API returned 410. No grant amounts, participant role or legal affiliation inferred; seek a stable official open record via clean original URI, verify licence and independently reconcile before any assertion. Prior gender-pay statutory employer records and April 2026 UK ETS allocations already retained, not recaptured to inflate counts.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F13",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-13",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Source and ownership hold: the 33% comes from the Authority’s reported historical CAA-derived calculation under page-specific Crown copyright/OGL, not original CAA source bytes. Independent reviewer must confirm the fact’s licence coverage and exact legal/operator-to-plc binding without treating this as group market share; the raw underlying CAA publication was not used. Share is a displayed integer percent, not 33.00% precision or all operators’ UK market.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Section 1 Domestic aviation sector > footnote 8 li[id=\"fn:8\"] p; 2024; easyJet UK Ltd operated 33%; displayed unit %, integer 33; denominator total domestic scheduled flights operated by UK-registered airlines; CAA Domestic Scheduled Services 2024 Table 1.7.4 credited."
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F25",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": [
+        "R117-EZY-G-UK-DOMESTIC-SHARE-2024"
+      ]
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-14",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "A bounded market-structure linkage is now possible: the operator’s historical flight-operation share suggests exposure to domestic connectivity policy; cost or margin effect requires separately evidenced UK ETS scheme scope, route-level operating costs, actual emission obligations, observed fleet scheduling and post-2026 outcomes. Do not use dominance, profit, fare increase, route withdrawal or loss of competition as inferred facts. Keep 2024 share unrelated to later financial period unless reconciled.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Executive Summary; Section 1 Domestic aviation sector; footnote 8"
+        },
+        {
+          "source_id": "R117-EZY-S-ETSLAND",
+          "location": "Outcome and consultation period"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F03",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-F29",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P07",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": [
+        "R117-EZY-G-UK-DOMESTIC-SHARE-2024"
+      ]
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-15",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "Hydrogen challenge participation plus dated taskforce role suggests a transformation evidence trail: separate experimental safety/infrastructure capability, fleet propulsion development, airport ground-handling interfaces, regulator/industry collaboration and future adoption decision. Require independent programme design, maturity validation, applicable supplier contracts, legal entities and measured outcomes before modelling schedule or economic effects. Neither named participation nor roster proves a buying decision.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-DFC",
+          "location": "CAA Hydrogen Challenge paragraphs"
+        },
+        {
+          "source_id": "R117-EZY-S-JZGROUP",
+          "location": "Membership and group aims"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F17",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-16",
+      "classification": "industry_aggregation",
+      "kind": "industry_aggregation",
+      "text": "Industry Twin handoff: historical domestic flight-operation share for the separately scoped UK-registered operator segment; do not aggregate with plc, EACL, international operator scopes, airport movements, seats, passengers or SIC allocation. Regulators, airport participants, engine developers and airline participation are distinct ecosystem value-chain roles without assumed commercial contracts or UK GVA. Cross-sector hydrogen infrastructure and safety-workforce links are contextual only. Independent census and economic partition remain open.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Section 1 Domestic aviation sector > footnote 8 li[id=\"fn:8\"] p; 2024; easyJet UK Ltd operated 33%; displayed unit %, integer 33; denominator total domestic scheduled flights operated by UK-registered airlines; CAA Domestic Scheduled Services 2024 Table 1.7.4 credited."
+        },
+        {
+          "source_id": "R117-EZY-S-DFC",
+          "location": "CAA Hydrogen Challenge paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F12",
+        "R75-EZJ-F13",
+        "R75-EZJ-F18",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P05",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": [
+        "R117-EZY-G-UK-DOMESTIC-SHARE-2024"
+      ]
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-17",
+      "classification": "presentation proposal",
+      "kind": "presentation",
+      "text": "Proposed native Landscape card: “2024 domestic scheduled flights by UK-registered airlines – easyJet UK Ltd share: 33%, as reported”; show denominator and separate legal operator label, original footnote drill-down, no pie remainder or implied counts; unserved until independent review. Inside relationship graph: challenge participant, regulator programme, engine developer and airport as non-contract role edges; leadership timeline distinct July presence and November apology. Forces timeline: consultation open/close/outcome and R&D programme state, no emissions forecast, cost/market score, or assumed hydrogen adoption milestone. Missing-data card for actual comparable UK economics and supplier evidence.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Section 1 Domestic aviation sector > footnote 8 li[id=\"fn:8\"] p; 2024; easyJet UK Ltd operated 33%; displayed unit %, integer 33; denominator total domestic scheduled flights operated by UK-registered airlines; CAA Domestic Scheduled Services 2024 Table 1.7.4 credited."
+        },
+        {
+          "source_id": "R117-EZY-S-ETSLAND",
+          "location": "Dates and outcome"
+        },
+        {
+          "source_id": "R117-EZY-S-DFC",
+          "location": "CAA Hydrogen Challenge paragraphs"
+        },
+        {
+          "source_id": "R117-EZY-S-JUL",
+          "location": "p1 attendee list"
+        },
+        {
+          "source_id": "R117-EZY-S-NOV",
+          "location": "p2 apologies"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F13",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": [
+        "R117-EZY-G-UK-DOMESTIC-SHARE-2024"
+      ]
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-18",
+      "classification": "recommendation",
+      "kind": "recommendation",
+      "text": "Independent next checks: exact operator legal identity and parent scope, licence/operation of Authority’s reported fact, independent novelty and 2024 market denominator. Seek comparable 2023/2025/2026 actual flight-operation market totals where available, rather than extrapolate, and latest interim plus three like-for-like actual annual economics with operating-entity/group splits. Verify programme funding recipient, measured outcomes, role/contract terms and actual employment implementation before modelling or serving. No current independent certification assessment/readback supplied.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Section 1 Domestic aviation sector > footnote 8 li[id=\"fn:8\"] p; 2024; easyJet UK Ltd operated 33%; displayed unit %, integer 33; denominator total domestic scheduled flights operated by UK-registered airlines; CAA Domestic Scheduled Services 2024 Table 1.7.4 credited."
+        },
+        {
+          "source_id": "R117-EZY-S-DFC",
+          "location": "CAA Hydrogen Challenge paragraphs"
+        },
+        {
+          "source_id": "R117-EZY-S-COV",
+          "location": "Public register pledge metadata"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F13",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-F31",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": [
+        "R117-EZY-G-UK-DOMESTIC-SHARE-2024"
+      ]
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C01",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The March 2026 review identifies LanzaJet and Sembcorp Utilities (UK) Limited as plant-development partners at Wilton International, Teesside. The ethanol-to-SAF development includes British Airways collaboration and intended destination for all SAF output. The July 2025 competition result names LanzaJet UK Ltd as the project recipient/developer. Supply-side partner/development relationship and prospective BA offtake destination are evidenced; not an operating plant, contracted minimum BA quantity, direct BA legal contracting party, named feedstock supplier or actual delivered product. Preserve partner legal identities separately.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF p.7 case study Project Speedbird, Crown-authored paragraphs 1–2"
+        },
+        {
+          "source_id": "R117-BA-S07",
+          "location": "HTML Window 3: h3 LanzaJet UK Ltd (Project Speedbird); project description"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F03",
+        "R75-BA-F08",
+        "R75-BA-F09",
+        "R75-BA-F10",
+        "R75-BA-F11",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F20",
+        "R75-BA-F24",
+        "R75-BA-F29",
+        "R75-BA-F30",
+        "R75-BA-M02",
+        "R75-BA-M04",
+        "R75-BA-M19",
+        "R75-BA-M20",
+        "R75-BA-P03",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C02",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "DfT reports Project Speedbird received £10m Advanced Fuels Fund grant funding; the original 22 July 2025 competition result specifies £10 million provisional funding for LanzaJet UK Ltd. Distinguish award announcement from disbursement. The March 2026 report gives prospective annual combined SAF and renewable diesel output over 90,000 tonnes (source also displays 30 million gallons), around 30 expected LanzaJet roles, and prospective carbon reduction 230,000 tonnes/year. No BA grant receipt, actual input, realised emissions reduction, BA jobs or annual financial expense identified. The volume combines two outputs, so cannot allocate all 90,000 tonnes to BA supply.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF p.7 Project Speedbird, grant funding £10m; expected over 90,000 tonnes (30 million gallons) SAF and renewable diesel annually; around 30 roles; expected 230,000 tonnes carbon reduction/year"
+        },
+        {
+          "source_id": "R117-BA-S07",
+          "location": "HTML Window 3 introductory provisional funding statement and LanzaJet UK Ltd award: £10 million, announcement 2025-07-22"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F09",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F20",
+        "R75-BA-F21",
+        "R75-BA-F29",
+        "R75-BA-F31",
+        "R75-BA-M05",
+        "R75-BA-M13",
+        "R75-BA-M19",
+        "R75-BA-P02",
+        "R75-BA-P03",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C03",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "DfT’s March 2026 review reports that British Airways entered a six-year agreement to acquire over GBP 9 million of carbon removal credits in the UK and internationally, involving CUR8 (credit sourcing) and direct-air-capture companies 1PointFive and Climeworks. Named roles and signed-agreement state are report-level evidence. The total is a lower-bound multi-year agreement amount, not exact balance or paid cash, annual procurement, credit quantity or party-level allocation. The precise signing/effective/expiry dates and exact BA legal counterparties are not supplied.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF p.14 case study CUR8 and British Airways Partnership, first paragraph, displayed 6-year and more than £9 million"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F03",
+        "R75-BA-F08",
+        "R75-BA-F09",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F20",
+        "R75-BA-F24",
+        "R75-BA-F26",
+        "R75-BA-F29",
+        "R75-BA-F31",
+        "R75-BA-M02",
+        "R75-BA-M04",
+        "R75-BA-M13",
+        "R75-BA-M19",
+        "R75-BA-M20",
+        "R75-BA-P06",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C04",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The report describes BA’s removal portfolio as including a Scottish whisky-distillery CO2 capture/building-material use scheme, enhanced rock weathering, and credits from long-durability reforestation projects in Scotland and Wales. These are different removal methods and project categories; named individual producers, delivery/retirement, credit vintages, volumes, additionality and verified permanence are absent. Do not assign each project to a named supplier or claim emissions reductions already realised.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF p.14 case study CUR8 and British Airways Partnership, portfolio examples paragraph"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F03",
+        "R75-BA-F08",
+        "R75-BA-F09",
+        "R75-BA-F11",
+        "R75-BA-F18",
+        "R75-BA-F20",
+        "R75-BA-F24",
+        "R75-BA-F29",
+        "R75-BA-M04",
+        "R75-BA-M16",
+        "R75-BA-M20",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C05",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The 2025 announced QRITOS project links British Airways, Rolls-Royce, BP International, Heathrow Airport and Imperial College London to test fuel optimisation for non-CO2 effects. DfT reports planned BA SAF purchase and flight use from 2026, under a proposed soot/contrail mitigation hypothesis. Project collaboration is evidenced, not a named supplier sale to BA, completed flight trial, proven effect, mandatory process, AI capability, or current programme completion. Seek measured outcomes separately.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF pp.16–17 §1.16 QRITOS: announcement in 2025; BA to purchase SAF and operate on BA flights from 2026"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F08",
+        "R75-BA-F09",
+        "R75-BA-F11",
+        "R75-BA-F16",
+        "R75-BA-F18",
+        "R75-BA-F20",
+        "R75-BA-F21",
+        "R75-BA-F24",
+        "R75-BA-F29",
+        "R75-BA-F30",
+        "R75-BA-M04",
+        "R75-BA-M13",
+        "R75-BA-M16",
+        "R75-BA-M19",
+        "R75-BA-M20",
+        "R75-BA-P03",
+        "R75-BA-P05",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C06",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "On 20 January 2026 Sean Doyle is identified as BA chief executive but listed as an apology, not an attendee. On 24 February Carrie Harris is identified as the 2025 GGR Task and Finish Group chair representing British Airways, and on 21 July as BA Director of Sustainability and 2026 GGR group chair. July also lists IAG’s separate Group Head of Sustainability. These dated official role observations distinguish airline and parent-group roles without asserting an internal reporting line, legal directorship, decision or latest current appointment.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S02",
+          "location": "PDF p.2 Apologies: Sean Doyle, Chief Executive Officer, British Airways"
+        },
+        {
+          "source_id": "R117-BA-S03",
+          "location": "PDF p.1 Task and Finish Group Chairs 2025, Carrie Harris, British Airways, GGR chair"
+        },
+        {
+          "source_id": "R117-BA-S05",
+          "location": "PDF p.1 Task and Finish Group Chairs 2026; Carrie Harris, Director of Sustainability, British Airways; members list Jonathon Counsell, Group Head of Sustainability, IAG"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F13",
+        "R75-BA-F22",
+        "R75-BA-F24",
+        "R75-BA-F29",
+        "R75-BA-F30",
+        "R75-BA-M03",
+        "R75-BA-M13",
+        "R75-BA-M19",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C07",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The BA representative’s 24 February 2026 update described the GGR group’s prior demand-signal work and exploration of government policy mechanisms. On 14 April, Carrie Harris set out continued work on the demand signal, assessment of policy options, external engagement and roadmap updates; a priority was examining barriers to airline customer-facing removal choices. She described engagement with ICAO towards its June Aviation Climate Week. These are group objectives and attributed chair-reported engagements, not BA customer product launch, policy adoption, new international legal duty or buyer intention.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S03",
+          "location": "PDF p.2 summary item 2: GGR T&FG 2025 work"
+        },
+        {
+          "source_id": "R117-BA-S04",
+          "location": "PDF p.3 §3 GGR T&FG, chair scope/objectives and customer removals blockers"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F09",
+        "R75-BA-F20",
+        "R75-BA-F22",
+        "R75-BA-F23",
+        "R75-BA-F24",
+        "R75-BA-F29",
+        "R75-BA-F30",
+        "R75-BA-M06",
+        "R75-BA-M13",
+        "R75-BA-M19",
+        "R75-BA-M20",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C08",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "On 21 July 2026 Carrie Harris reported group progress: seeking feedback from participants in the aviation removals demand signal, developing candidate policy options and working with government/stakeholders on public understanding. A participant survey had taken place, intended to inform policy work; the government response to the independent GGR review dated 17 July would be considered. This is a dated chair-reported work milestone, not BA survey feedback, internal decision, government policy outcome, or proof of credit purchase.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S05",
+          "location": "PDF p.4 §2 Greenhouse Gas Removals progress since April, survey and policy work"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F09",
+        "R75-BA-F20",
+        "R75-BA-F22",
+        "R75-BA-F23",
+        "R75-BA-F24",
+        "R75-BA-F29",
+        "R75-BA-F30",
+        "R75-BA-M06",
+        "R75-BA-M13",
+        "R75-BA-M19",
+        "R75-BA-M20",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C09",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "Mechanism interpretation: prospective fuel supply, external carbon-credit procurement and non-CO2 flight research are separate transformation routes. SAF depends on prospective plant scale/commissioning/qualification and airline uptake; credits depend on contracted delivery, verification and retirement; non-CO2 interventions depend on research and operational flight constraints. These mechanisms do not substitute across accounting scopes. Current BA costs, contractual exposure, emissions impacts and progress cannot be inferred from announced projects or group work.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF pp.7,14,16–17 project, removals and QRITOS routes"
+        },
+        {
+          "source_id": "R117-BA-S05",
+          "location": "PDF p.4 GGR group work"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F05",
+        "R75-BA-F08",
+        "R75-BA-F09",
+        "R75-BA-F11",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F20",
+        "R75-BA-F21",
+        "R75-BA-F24",
+        "R75-BA-F26",
+        "R75-BA-F29",
+        "R75-BA-M02",
+        "R75-BA-M04",
+        "R75-BA-M05",
+        "R75-BA-M13",
+        "R75-BA-M14",
+        "R75-BA-M19",
+        "R75-BA-M20",
+        "R75-BA-P03",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C10",
+      "classification": "hypothesis",
+      "kind": "hypothesis",
+      "text": "Proposed research test only: if alternative fuel compositions reduce soot formation under comparable flight/meteorological/engine conditions, contrail-related impacts could differ. Require trial-design scope, controlled conditions, fuel blend and measured particle/contrail outcomes before firm-specific causal or economic modelling. Do not equate reported scientific hypothesis with delivered BA performance.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF pp.16–17 §1.16 QRITOS"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F11",
+        "R75-BA-F16",
+        "R75-BA-F20",
+        "R75-BA-F21",
+        "R75-BA-F24",
+        "R75-BA-M13",
+        "R75-BA-M16",
+        "R75-BA-M20",
+        "R75-BA-P05",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C11",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "HOLD all putative monetary/volume atomic groups. GBP 10 million is project/recipient funding (not BA), reported provisionally at result announcement; more than GBP 9 million is an inexact six-year agreement lower bound, not actual period spend; combined output, job and carbon reductions are forecast; no exact BA legal perimeter, full period, actual delivery/cash or canonical measurement. Retain original displayed amounts and terms as context, not synthetic annual estimates.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF pp.7 and 14 project grant, forward output estimates and lower-bound credit agreement"
+        },
+        {
+          "source_id": "R117-BA-S07",
+          "location": "HTML third-window provisional award LanzaJet UK Ltd"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F20",
+        "R75-BA-F21",
+        "R75-BA-F31",
+        "R75-BA-M05",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-P02",
+        "R75-BA-P03",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C12",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "HOLD potentially incompatible unit and basis: February minutes display a monetary-range demand potential £1–3 million before 2035, whereas annual report projections use MtCO2 (1 million tonnes by 2030 and 3 million by 2035), sourced sector projections. Do not silently repair units or reinterpret wording from numerical resemblance. Verify intended measure with publisher; neither is measured BA demand nor a current annual accounting figure.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S03",
+          "location": "PDF p.2 item 2, chair update displayed £1–3 million demand potential before 2035"
+        },
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF p.26 Table 3, projections for flights departing UK: 1 MtCO2 by 2030 and 3 MtCO2 by 2035"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F09",
+        "R75-BA-F21",
+        "R75-BA-F23",
+        "R75-BA-F24",
+        "R75-BA-M05",
+        "R75-BA-M06",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-P02",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C13",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "HOLD current BA legal operator/perimeter, leadership authority and exact partner contract IDs/effective dates, credit/project lifecycle, actual paid spend and measured fuel/credit/non-CO2 outcomes; no assessment readback. No comparable latest interim and three annual financial periods, application estate, current hosting, cyber controls or actual supplier service coverage obtained. Preserve R111 regulator context and R105 subsidiaries, operators, parent/captive service routes as separate research layers.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF pp.7,14,16–17 named partners, projects and proposed terms"
+        },
+        {
+          "source_id": "R117-BA-S05",
+          "location": "PDF p.1 dated role listings"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F01",
+        "R75-BA-F02",
+        "R75-BA-F06",
+        "R75-BA-F08",
+        "R75-BA-F14",
+        "R75-BA-F15",
+        "R75-BA-F17",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F20",
+        "R75-BA-F22",
+        "R75-BA-M04",
+        "R75-BA-M05",
+        "R75-BA-M09",
+        "R75-BA-P01",
+        "R75-BA-P02",
+        "R75-BA-P06",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C14",
+      "classification": "industry_aggregation",
+      "kind": "industry_aggregation",
+      "text": "BA-specific contribution mapping: distinguish airline demand/offtake, prospective SAF manufacturing, project finance support, removal-credit sourcing, direct air capture and airline/engine/airport/science research. No allocation to industry-wide production, UK GVA, total carbon-removal commitments or supplier/customer census without independently complete coverage and double-count reconciliation. BA brand, LanzaJet UK Ltd, parent and other partners remain distinct nodes.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF pp.7,14,16–17 BA case studies"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F07",
+        "R75-BA-F23",
+        "R75-BA-F24",
+        "R75-BA-F25",
+        "R75-BA-F26",
+        "R75-BA-F29",
+        "R75-BA-M06",
+        "R75-BA-M08",
+        "R75-BA-M09",
+        "R75-BA-M20",
+        "R75-BA-P03",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C15",
+      "classification": "presentation proposal",
+      "kind": "presentation",
+      "text": "Native Forces proposal: three non-additive lanes for prospective SAF flow, signed removals agreement and QRITOS planned experiment, with BA-related role nodes and deliberate status vocabulary (announced/project planned, signed/amount lower bound, reported chair milestone, measured result missing). Dated Inside governance strip: January CEO apology, February GGR chair, April priorities, July role and survey milestone; exact chair attribution and distinct IAG identity. Drill down to pages/paragraphs and source SHA. No proportional sankey, revenue/money trend, carbon-reduction chart or procurement opportunity until actual amounts/volumes and validated model.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF pp.7,14,16–17 relevant case studies"
+        },
+        {
+          "source_id": "R117-BA-S03",
+          "location": "PDF p.1–2 chair and 2025 activity"
+        },
+        {
+          "source_id": "R117-BA-S04",
+          "location": "PDF p.3 chair scope"
+        },
+        {
+          "source_id": "R117-BA-S05",
+          "location": "PDF pp.1,4 role and July progress"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F08",
+        "R75-BA-F09",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F20",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-F24",
+        "R75-BA-F29",
+        "R75-BA-F30",
+        "R75-BA-M04",
+        "R75-BA-M13",
+        "R75-BA-M19",
+        "R75-BA-M20",
+        "R75-BA-P06",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C16",
+      "classification": "recommendation",
+      "kind": "recommendation",
+      "text": "Independent next actions: bind BA legal operator, signed contracts and relevant reporting perimeter; verify exact grant recipient/disbursement, project commissioning and volumes; obtain credit quantities, retirement and accounting treatment; find QRITOS measured report; verify current leader/accountability, current technical estate, customer/service journeys and supplier contracts. Reconcile unresolved demand-unit discrepancy with publisher. Continue current assessment retrieval and statutory interim/three annual comparator gap work; no current independent certification, admission, publication, canonical write or schedule change asserted.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R75-BA-F01",
+        "R75-BA-F02",
+        "R75-BA-F06",
+        "R75-BA-F08",
+        "R75-BA-F09",
+        "R75-BA-F11",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F20",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-F24",
+        "R75-BA-F31",
+        "R75-BA-M04",
+        "R75-BA-M05",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-M19",
+        "R75-BA-M20",
+        "R75-BA-P01",
+        "R75-BA-P02",
+        "R75-BA-P03",
+        "R75-BA-P05",
+        "R75-BA-P06",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C17",
+      "classification": "recommendation",
+      "kind": "recommendation",
+      "text": "Review exact original bytes, Crown-authored text and third-party exclusions with Source owner; credit publisher and link source; verify current lifecycle and audience/operation. No source admission or canonical novelty inferred from clean URLs, matching SHA or OGL. No raw publication or third-party quotations.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S06",
+          "location": "HTML taskforce meeting document links and OGL footer"
+        },
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF p.2 copyright and licence notice"
+        },
+        {
+          "source_id": "R117-BA-S07",
+          "location": "HTML footer OGL and project award locator"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F01",
+        "R75-BA-F08",
+        "R75-BA-F09",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F20",
+        "R75-BA-F24",
+        "R75-BA-M04",
+        "R75-BA-M13",
+        "R75-BA-M19",
+        "R75-BA-P03",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-ROUTE-SCOPE",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The 2023 and 2024 UK ETS aviation perimeter includes UK domestic services, flights between UK and Gibraltar, UK departures to EEA states, and Great Britain departures to Switzerland, irrespective of operator nationality; exemptions include humanitarian flights and thresholds. The 2025 report describes UK domestic, UK–Gibraltar, UK departures to EEA states and Switzerland in its less precise wording. Do not infer expanded geographic scope from wording alone; validate legal route perimeter separately. Operators with scope activities and threshold obligations are distinct from UK-domiciled carriers, UK airport traffic, external MRO and domestic industry employment.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2023",
+          "location": "PDF p. 6, §3 aviation overview"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2024",
+          "location": "PDF pp. 5–6, §2.2 and fn 3"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF pp. 5–6, §2.2 and fn 2"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-REGISTRY-POP-2023",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "2023 scheme year (2023-01-01/2023-12-31), 387 obligated aircraft operator holding accounts (AOHAs): open accounts with nonzero reported emissions, in-scope operators. By 2024-04-30 367 had surrendered at least the obligation; report identifies 20 obligated accounts not meeting that deadline. Reported 95% Aircraft Operator compliance as of 2024-05-01 is based on cumulative emissions/account population, excludes 20 operators lacking an AOHA, and is not the same thing as cumulative coverage by amount. Not a count of UK legal entities; no account-level attribution.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2023",
+          "location": "PDF p. 7, Registry account holders—Aviation; p. 14, Surrender obligations—Aviation and paragraph after bullet"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-04",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-REGISTRY-POP-2024",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "2024 scheme year, 574 aircraft operators held an open AOHA; 370 operated covered flights and 370 had a 2024 surrender obligation as reported. Across first four scheme years (2021–24), 535 operators with open accounts had had surrender obligations; 493 surrendered at least cumulative recorded emissions by 2025-04-30, 352 of those active in 2024. 42 accounts had failed to surrender by deadline on the cumulative obligation measure; the next clause mentions 17 accounts but does not complete the time reference. The separate reported 92% operator compliance as of 2025-05-01 concerns cumulative recorded emissions; operators without an AOHA excluded. Do not infer national legal-entity counts, annual compliance percentage or compliance for any operator.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2024",
+          "location": "PDF p. 7, §3.1 Aviation; p. 16, §7.4 Aircraft operators; p. 17, Overall compliance and preceding paragraph"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-04",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-REGISTRY-POP-2025",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "2025 scheme year, 625 aircraft operators with open AOHAs; 585 of those had had obligations across 2021–25; 376 had a 2025 surrender obligation. 363 of the 376 had surrendered at least recorded emissions by 2026-04-30. Source separately reports 3 obligated operators with AOHAs failed reporting deadline, 10 AOHAs failed surrender deadline. 88.5% reported cumulative aircraft-operator compliance as of 2026-05-01 relates to 2021–25 period and excludes those without an AOHA; do not equate it to annual deadline rate or severity/causal trends. No operator-level inference.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF p. 7, §3.1 Aviation; p. 19, §7.4 Aircraft operators and Overall compliance"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-04",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-EMISSIONS-2023",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Reported annual scheme-covered aviation emissions 2023: 8,800,828 tCO2, comparator 2022: 7,766,687 tCO2 (as printed). Cumulative first three years (2021–23): 20,003,928 UKAs surrendered against 20,053,453 tCO2 aviation emissions; published amount-based compliance ratio 99.75%, not a proportion of operators or a UK industry emission inventory. Retain this revision separately from later reports.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2023",
+          "location": "PDF p. 14, Emissions, Aviation sentence and Surrender obligations—Aviation"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-EMISSIONS-2024",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Printed annual covered aviation emissions 2024: 8,989,648 tCO2; 2023 comparator 8,802,350 tCO2. Cumulative scheme launch through 2024 aircraft operators: 29,045,912 cumulative reportable emissions (the source does not restate unit alongside first number), against surrendered UKAs equivalent to 28,989,966 tCO2e; reported amount-based compliance ratio 99.81%. Neither represents UK-domiciled airlines alone or all UK aviation emissions; do not switch tCO2 to tCO2e or resolve later revised comparators by calculation.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2024",
+          "location": "PDF p. 15, §7.3 Total sector emissions (aviation sentence); p. 17, §7.4 Aircraft operators"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-EMISSIONS-2025",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Printed 2025 report §7.3 actual 8,591,412 tCO2e, 2024 comparator 8,976,959 tCO2e; §7.4 prints 2025 total aviation emissions 8,591,642 tCO2e. Preserve both exact integers, not an adopted value. Cumulative aircraft operator emissions across 2021–25: 37,627,614 tCO2e, equivalent of 37,579,408 tCO2e surrendered in UKAs; reported amount-based compliance ratio 99.9%. Different unit labels from 2023–24 report and revised basis require source-owner clarification before any harmonized chart.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF p. 17, §7.3 aviation bullet; p. 19, §7.4 Aircraft operators emissions paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-REGULATORS-ROLES",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UK ETS Authority maintains Registry; Environment Agency operates as Registry Administrator for regulators. Separate oversight: Environment Agency (England and aircraft operators registered/resident outside UK), SEPA (Scotland), Natural Resources Wales, NIEA (Northern Ireland); OPRED covers offshore sector and is not asserted as an airline regulator. Regulators enforce and manage emissions monitoring plans; separate trading accounts are used for allowance trading. Operators must surrender one UKA for each tCO2e of covered reported emissions by 30 April the following year; excess surrender shortfall attracts the statutory £100 base penalty indexed for inflation, not observed payment or current nominal charge. Liability persists if allowance shortfall carries over. Coverage and named agency roles not enterprise leadership or individual contracts.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF pp. 6–7, §3 Registry/§3.1; p. 16, §7.1 regulators table; p. 17, §7.1–7.2"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-20",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-ALLOCATION-CHANGE",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "2021–25 aircraft operator allocation differed from installation ALC mechanisms: eligibility within UK ETS and in-year allocations adjusted to expected/actual emissions and retrospectively for reporting error; excess allocation must be returned. Aircraft operator free allocation fully ended from 2026 per 2025 report footnote 6. Distinct allowance acquisition obligation and possible cost exposure; no asserted measured carrier cost, contract, actual 2026 obligations or individual procurement activity.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2023",
+          "location": "PDF p. 8, Free allocation, aircraft operators paragraph"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2024",
+          "location": "PDF p. 9, Aircraft operators"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF p. 9, Aircraft operators and footnote 6; §4.3"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-05",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-ALLOWANCE-FLOW",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UK ETS Authority identifies ICE Futures Europe as contracted auction platform provider. Primary market bidders register with ICE; successful allowance awards transferred through Registry. Secondary market participants may trade through futures products, other traders/intermediaries or directly with operators. These are named platform role and reported market mechanisms, not evidence of a particular airline’s counterparty, auction participation, volume paid, contract award or actual hedging outcome.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF p. 9, §4.3 Participating in UKA auctions and secondary markets"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-05",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-RECONCILIATION-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "HOLD a definitive harmonized emissions series: 2023 report 8,800,828 tCO2 vs 2024 report comparative 8,802,350 tCO2; 2024 report 8,989,648 tCO2 vs 2025 report comparative 8,976,959 tCO2e; 2025 report §7.3 8,591,412 tCO2e vs §7.4 8,591,642 tCO2e. These are revision and internal same-year contradiction holds, with exact source references; no summation, imputation, silently revised or latest value adopted. Seek Authority/registry versions and independently validate reporting definition and corrections. Closed predicates for emissions, UKA surrender, regulatory population and compliance amount do not exist in pinned grammar; retain contextual facts rather than coerce into generic metrics.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2023",
+          "location": "PDF p. 14, annual aviation emissions"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2024",
+          "location": "PDF pp. 15,17, aviation emissions"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF pp. 17,19, aviation emissions and p. 17 §7.2"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-COMPLIANCE-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "2024 report p. 17 omits the year after mentioning 17 AOHAs that missed an obligation. Do not repair text by subtracting annual reported counts or assign a year. Separate three denominators: scheme-year obligated aircraft operator accounts, multi-year cumulative account status, and emission amount surrendered; counts of all open accounts, missing registry accounts and nationality/exemption scope differ. Do not plot as a single compliance-rate series or infer sanction, counterparty or firm-level non-compliance.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2024",
+          "location": "PDF p. 17, surrender paragraph (incomplete ending after \"in\")"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2023",
+          "location": "PDF p. 14, Surrender obligations"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF p. 19, Aircraft operators and Overall compliance"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-ECOSYSTEM-ECONOMICS",
+      "classification": "industry_aggregation",
+      "kind": "industry_aggregation",
+      "text": "Air carrier regulated operator, regulator/registry administration, auction platform, secondary intermediary and verification/reporting roles belong to distinct service/economic populations. Non-UK-domiciled operators can fall in scheme, and UK companies may also participate in non-UK regimes. Surrender units are not production, revenue, expenditure, intermediate inputs or UK GDP/GVA. Scope and account denominator may guide a separate regulatory-role census, but not total UK SIC enterprise population. Seek disaggregated actual carrier exposure and UK economic contribution; keep role overlap and geography explicit.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF pp. 5–9, §2.2, §3, §4.3; pp. 16–19, §7"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-VISUAL",
+      "classification": "presentation proposal",
+      "kind": "presentation",
+      "text": "Conditional Forces: dated change marker (2026 aviation free allocation ending) alongside regulated scope and explicit allowance flow diagram. Inside: separated emissions reporting/verification, primary or secondary allowance sourcing, Registry surrender, regulator review and carry-over. Landscape: distinct annual vs cumulative AOHA populations and dates, show full denominators and exclusions; do not represent accounts as airlines or UK firms. Withhold harmonized emissions trend and Sankey until contradictory revisions and unit/route scope are adjudicated. Use evidence links and precise page locations.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF pp. 6–9, registry and market; pp. 16–19, compliance"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2023",
+          "location": "PDF p. 14, Aviation"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2024",
+          "location": "PDF pp. 16–17, Aircraft operators"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-ASSESSMENT-OPEN",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Current accepted independent assessment/readback unavailable; no independent certification/gap closure/served coverage assertion. Carry all R111 workforce and dependency obligations plus earlier industry matrices forward. UK-resident employment and output/GVA, airport/service provider legal and role census, customer/supplier/contract relationships, named accountability, measured tech and resilience outcomes, economics under actual reporting cycle, material competitive measures and accepted models remain open. Preserve all prior source holds including query-bearing ONS workbook, R51 ETS public landing/registry holds; original PDFs newly captured as distinct revisions do not replace them or certify Source.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "group_ids": []
+    }
+  ],
+  "hold_exception_pointers": [
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-09",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "RFCA’s broad size band 500+ is not an employee count; its ownership category Private and Aerospace & Defense industry label are not authoritative legal ownership/SIC or evidence of enterprise perimeter. No numeric workforce, ownership or legal status row. Signed employer-branded pledge is not an independently verified enacted employment programme.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-COV",
+          "location": "Registry Company size, Industry, Ownership, Date signed"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F13",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06",
+        "R75-EZJ-M03",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-10",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Technology pathway lead held: archived exact 2025 Hydrogen Task and Finish report (published 17 March 2026) is described by the DfT page as an industry-chaired independent report, not government policy. PDF physical pp37–38 / printed pp36–37 contains a Project Acorn case; cross-date/report and source-rights questions prevent treating case chronology, coalition, safety case or training details as reusable asserted facts. Obtain exact original public-authority verification of the live demonstration date and lawful source operation before relationship or outcome binding. Do not confuse general ground-support equipment trials and aircraft hydrogen propulsion.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-JZLAND",
+          "location": "Details: independent report not government policy, industry representative chaired and drafted by group"
+        },
+        {
+          "source_id": "R117-EZY-S-DFC",
+          "location": "CAA Hydrogen Challenge paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F11",
+        "R75-EZJ-F17",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M13",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-11",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Hydrogen propulsion manufacturing report lead held: official taskforce page describes advisory report release 26 November 2026 and delivery partner Hydrogen Innovation Initiative. The exact linked report is industry-delivered; neither separate PDF rights nor actual easyJet legal party, technical readiness equivalence and event timing were established for the report case study. Retain case-study locator (PDF physical p15) in blocked attempts; no derived TRL, fleet readiness, commercial service or warranty claims.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-PROPLAND",
+          "location": "Report and findings, advisory report and partner link"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F17",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M04",
+        "R75-EZJ-M13",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-12",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "CORDIS HEAVEN and HILAS project routes returned HTTP 200 twice but differing immutable hashes, with alternative XML route 404; no extracted or promoted facts. UKRI Gateway to Research API returned 410. No grant amounts, participant role or legal affiliation inferred; seek a stable official open record via clean original URI, verify licence and independently reconcile before any assertion. Prior gender-pay statutory employer records and April 2026 UK ETS allocations already retained, not recaptured to inflate counts.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F13",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R117-EZY-C-13",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Source and ownership hold: the 33% comes from the Authority’s reported historical CAA-derived calculation under page-specific Crown copyright/OGL, not original CAA source bytes. Independent reviewer must confirm the fact’s licence coverage and exact legal/operator-to-plc binding without treating this as group market share; the raw underlying CAA publication was not used. Share is a displayed integer percent, not 33.00% precision or all operators’ UK market.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Section 1 Domestic aviation sector > footnote 8 li[id=\"fn:8\"] p; 2024; easyJet UK Ltd operated 33%; displayed unit %, integer 33; denominator total domestic scheduled flights operated by UK-registered airlines; CAA Domestic Scheduled Services 2024 Table 1.7.4 credited."
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F25",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": [
+        "R117-EZY-G-UK-DOMESTIC-SHARE-2024"
+      ]
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C11",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "HOLD all putative monetary/volume atomic groups. GBP 10 million is project/recipient funding (not BA), reported provisionally at result announcement; more than GBP 9 million is an inexact six-year agreement lower bound, not actual period spend; combined output, job and carbon reductions are forecast; no exact BA legal perimeter, full period, actual delivery/cash or canonical measurement. Retain original displayed amounts and terms as context, not synthetic annual estimates.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF pp.7 and 14 project grant, forward output estimates and lower-bound credit agreement"
+        },
+        {
+          "source_id": "R117-BA-S07",
+          "location": "HTML third-window provisional award LanzaJet UK Ltd"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F20",
+        "R75-BA-F21",
+        "R75-BA-F31",
+        "R75-BA-M05",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-P02",
+        "R75-BA-P03",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C12",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "HOLD potentially incompatible unit and basis: February minutes display a monetary-range demand potential £1–3 million before 2035, whereas annual report projections use MtCO2 (1 million tonnes by 2030 and 3 million by 2035), sourced sector projections. Do not silently repair units or reinterpret wording from numerical resemblance. Verify intended measure with publisher; neither is measured BA demand nor a current annual accounting figure.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S03",
+          "location": "PDF p.2 item 2, chair update displayed £1–3 million demand potential before 2035"
+        },
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF p.26 Table 3, projections for flights departing UK: 1 MtCO2 by 2030 and 3 MtCO2 by 2035"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F09",
+        "R75-BA-F21",
+        "R75-BA-F23",
+        "R75-BA-F24",
+        "R75-BA-M05",
+        "R75-BA-M06",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-P02",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R117-BA-C13",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "HOLD current BA legal operator/perimeter, leadership authority and exact partner contract IDs/effective dates, credit/project lifecycle, actual paid spend and measured fuel/credit/non-CO2 outcomes; no assessment readback. No comparable latest interim and three annual financial periods, application estate, current hosting, cyber controls or actual supplier service coverage obtained. Preserve R111 regulator context and R105 subsidiaries, operators, parent/captive service routes as separate research layers.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-BA-S01",
+          "location": "PDF pp.7,14,16–17 named partners, projects and proposed terms"
+        },
+        {
+          "source_id": "R117-BA-S05",
+          "location": "PDF p.1 dated role listings"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F01",
+        "R75-BA-F02",
+        "R75-BA-F06",
+        "R75-BA-F08",
+        "R75-BA-F14",
+        "R75-BA-F15",
+        "R75-BA-F17",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F20",
+        "R75-BA-F22",
+        "R75-BA-M04",
+        "R75-BA-M05",
+        "R75-BA-M09",
+        "R75-BA-P01",
+        "R75-BA-P02",
+        "R75-BA-P06",
+        "R75-BA-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-RECONCILIATION-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "HOLD a definitive harmonized emissions series: 2023 report 8,800,828 tCO2 vs 2024 report comparative 8,802,350 tCO2; 2024 report 8,989,648 tCO2 vs 2025 report comparative 8,976,959 tCO2e; 2025 report §7.3 8,591,412 tCO2e vs §7.4 8,591,642 tCO2e. These are revision and internal same-year contradiction holds, with exact source references; no summation, imputation, silently revised or latest value adopted. Seek Authority/registry versions and independently validate reporting definition and corrections. Closed predicates for emissions, UKA surrender, regulatory population and compliance amount do not exist in pinned grammar; retain contextual facts rather than coerce into generic metrics.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2023",
+          "location": "PDF p. 14, annual aviation emissions"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2024",
+          "location": "PDF pp. 15,17, aviation emissions"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF pp. 17,19, aviation emissions and p. 17 §7.2"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-COMPLIANCE-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "2024 report p. 17 omits the year after mentioning 17 AOHAs that missed an obligation. Do not repair text by subtracting annual reported counts or assign a year. Separate three denominators: scheme-year obligated aircraft operator accounts, multi-year cumulative account status, and emission amount surrendered; counts of all open accounts, missing registry accounts and nationality/exemption scope differ. Do not plot as a single compliance-rate series or infer sanction, counterparty or firm-level non-compliance.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R117-UKA-S-ets2024",
+          "location": "PDF p. 17, surrender paragraph (incomplete ending after \"in\")"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2023",
+          "location": "PDF p. 14, Surrender obligations"
+        },
+        {
+          "source_id": "R117-UKA-S-ets2025",
+          "location": "PDF p. 19, Aircraft operators and Overall compliance"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-04",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R117-UKA-C-ASSESSMENT-OPEN",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Current accepted independent assessment/readback unavailable; no independent certification/gap closure/served coverage assertion. Carry all R111 workforce and dependency obligations plus earlier industry matrices forward. UK-resident employment and output/GVA, airport/service provider legal and role census, customer/supplier/contract relationships, named accountability, measured tech and resilience outcomes, economics under actual reporting cycle, material competitive measures and accepted models remain open. Preserve all prior source holds including query-bearing ONS workbook, R51 ETS public landing/registry holds; original PDFs newly captured as distinct revisions do not replace them or certify Source.",
+      "record": {
+        "artifact": "2027-01-02-run-117-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "group_ids": []
+    }
+  ],
+  "historical_exact_metric_axis_matches": [],
+  "deduplication": "Unique group and context IDs, metric axes, source aliases across run; original pair dedup with aliases preserved; exact historical axes require revalidation. Semantic novelty independent.",
+  "independent_stages": {
+    "source_admission": "open; verify independent Source owner identity, exact revision, permitted operation, purpose/audience, rights, lifecycle and withdrawal",
+    "canonical_binding": "open; independent verification against existing Twin/material scope/reporting object, not guessed IDs",
+    "independent_original_review": "open; exact original locator, values, units, period, reporting basis, conflicts, novelty and material caveats",
+    "model_acceptance": "open; independent factual and analytical reconciliation",
+    "served_coverage": "unchanged/unverified; independent native experience readback and QA",
+    "certification_review": "trusted accepted current assessment not exposed; independent certification authority, complete material requirements and proof required"
+  }
+}

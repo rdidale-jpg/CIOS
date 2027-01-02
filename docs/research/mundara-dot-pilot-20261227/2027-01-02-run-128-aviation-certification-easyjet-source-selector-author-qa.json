@@ -1,0 +1,104 @@
+{
+  "mission_id": "R128-EZY",
+  "candidate_shape_independent_review_required": true,
+  "checked_source_revisions": [
+    {
+      "source_id": "R128-EZY-S-UKEFFULL21",
+      "sha256": "cdd10c6031b7d47d399fd7855d799f5230a590aa1ed9ed653eb02a6b1c32ed89",
+      "bytes": 15980113,
+      "double_capture": true
+    },
+    {
+      "source_id": "R128-EZY-S-UKEFFULL24",
+      "sha256": "eb98b02639c0fbd5798e1b7e46318f8b5ad81bf758077691cecf1666dd3ae902",
+      "bytes": 5772363,
+      "double_capture": true
+    },
+    {
+      "source_id": "R128-EZY-S-UKEFFULL22",
+      "sha256": "667188565389ae79c1826e626ef5419b003f008c62ac3cea1a2cfea7269b3320",
+      "bytes": 19440536,
+      "double_capture": true
+    },
+    {
+      "source_id": "R128-EZY-S-ESFINE",
+      "sha256": "74771a5b9b426eb84c0b6dd00d8094b9f77c5233254c3a5c46f5a03012eba76b",
+      "bytes": 453936,
+      "double_capture": true
+    },
+    {
+      "source_id": "R128-EZY-S-ESBOEPDF",
+      "sha256": "2c888bd81ce38b698d395b50a852578b7c35b53812d098f9821195eb57623709",
+      "bytes": 191226,
+      "double_capture": true
+    },
+    {
+      "source_id": "R128-EZY-S-ESARTPDF",
+      "sha256": "42458597f9ea311636f3a757e6636b24c68876433af599fd77a08f0894b675c0",
+      "bytes": 670420,
+      "double_capture": true
+    }
+  ],
+  "candidate_selectors": [
+    {
+      "group_id": "R128-EZY-G-UKEF-2021",
+      "metric_pointer": "$.records[0].metrics[0]",
+      "source_id": "R128-EZY-S-UKEFFULL21",
+      "locator": "Physical/printed p280, UKEF Export credits business supported, United Kingdom / easyJet Plc / easyJet Plc / non-contract specific support / Export Development Guarantee / Maximum Liability (£) 1,228,019,858; p292 glossary.",
+      "physical_page": 280,
+      "printed_page": 280,
+      "table": "Export credits business supported",
+      "row": "United Kingdom | easyJet Plc | easyJet Plc | Non-contract specific support | Export Development Guarantee",
+      "column": "Maximum Liability (£)",
+      "original_displayed_unit": "£",
+      "original_displayed_value": "1,228,019,858",
+      "original_displayed_integer": "1228019858",
+      "canonical_unit": "GBP million",
+      "canonical_value": "1228.019858",
+      "conversion": "Displayed pounds / 1,000,000 exactly; no rounding.",
+      "source_sha256": "cdd10c6031b7d47d399fd7855d799f5230a590aa1ed9ed653eb02a6b1c32ed89",
+      "basis_glossary_page": 292,
+      "limitation": "Actual historical support maximum; no outstanding exposure or receipt asserted. Not additive with other vintage."
+    },
+    {
+      "group_id": "R128-EZY-G-UKEF-2024",
+      "metric_pointer": "$.records[1].metrics[0]",
+      "source_id": "R128-EZY-S-UKEFFULL24",
+      "locator": "Physical/printed p222, UKEF Export credits business supported, United Kingdom / EASYJET PLC / EDG - None / non-contract specific support / Export Development Guarantee / Maximum Liability (£) 1,378,375,687; p235 glossary.",
+      "physical_page": 222,
+      "printed_page": 222,
+      "table": "Export credits business supported",
+      "row": "United Kingdom | EASYJET PLC | EDG - None | Non-contract specific support | Export Development Guarantee",
+      "column": "Maximum Liability (£)",
+      "original_displayed_unit": "£",
+      "original_displayed_value": "1,378,375,687",
+      "original_displayed_integer": "1378375687",
+      "canonical_unit": "GBP million",
+      "canonical_value": "1378.375687",
+      "conversion": "Displayed pounds / 1,000,000 exactly; no rounding.",
+      "source_sha256": "eb98b02639c0fbd5798e1b7e46318f8b5ad81bf758077691cecf1666dd3ae902",
+      "basis_glossary_page": 235,
+      "limitation": "Actual historical support maximum; no outstanding exposure or receipt asserted. Not additive with other vintage."
+    }
+  ],
+  "contextual_event_revalidation_hold": {
+    "source_id": "R128-EZY-S-ESFINE",
+    "physical_pages": [
+      1,
+      2,
+      10
+    ],
+    "actual_event_date": "2024-05-10",
+    "administrative_appeal_date": "2024-11-21",
+    "original_displayed_unit": "euros",
+    "original_displayed_value": "29.094.441,00",
+    "exact_conversion_EUR_million": "29.094441",
+    "legal_entity": "EASYJET AIRLINE COMPANY LIMITED",
+    "prior_observation_id": "D21-EZJ-17",
+    "prior_metric_pointer": "$.records[16].metrics[0]",
+    "prior_blob": "bfc4dc64e2665c84ee2ac7d14b4d585908c41fae",
+    "disposition": "No structured metric due to point-in-time actual event and exact strict monetary duration rule; no artificial period. Independently review separate legal scope, exact amount vs rounded and actual current case outcome."
+  },
+  "historic_axis_duplicate_count": 0,
+  "source_rights": "Exact UKEF OGL v3.0 and Spanish public-act statutory candidate legal basis. No Source grant or semantic plan."
+}

@@ -1,0 +1,187 @@
+{
+  "run_index": 129,
+  "kind": "context-only_partial_handoff",
+  "factual_groups": [],
+  "context_missions": {
+    "EZJ": {
+      "enterprise": "easyJet plc",
+      "factual_groups": 0,
+      "new_candidate_groups": 0,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 0,
+      "context_items": 9,
+      "exception_items": 6,
+      "reported_fact_context_items": 0,
+      "held_reported_or_discovery_context_items": 6,
+      "exact_sources": 0,
+      "held_discovery_originals": 8,
+      "requirements": 56,
+      "files": [
+        "2027-01-02-run-129-aviation-certification-easyjet-mission.json",
+        "2027-01-02-run-129-aviation-certification-easyjet-observations.json",
+        "2027-01-02-run-129-aviation-certification-easyjet-atomic-index-source-manifest.json",
+        "2027-01-02-run-129-aviation-certification-easyjet-context.json",
+        "2027-01-02-run-129-aviation-certification-easyjet-source-manifest.json",
+        "2027-01-02-run-129-aviation-certification-easyjet-lint.json",
+        "2027-01-02-run-129-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+        "2027-01-02-run-129-aviation-certification-easyjet-handover.md"
+      ]
+    },
+    "UKA": {
+      "enterprise": "UK Commercial Aviation",
+      "factual_groups": 0,
+      "new_candidate_groups": 0,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 0,
+      "context_items": 15,
+      "exception_items": 12,
+      "reported_fact_context_items": 0,
+      "held_reported_or_discovery_context_items": 12,
+      "exact_sources": 0,
+      "held_discovery_originals": 13,
+      "requirements": 24,
+      "files": [
+        "2027-01-02-run-129-aviation-certification-industry-mission.json",
+        "2027-01-02-run-129-aviation-certification-industry-observations.json",
+        "2027-01-02-run-129-aviation-certification-industry-atomic-index-source-manifest.json",
+        "2027-01-02-run-129-aviation-certification-industry-context.json",
+        "2027-01-02-run-129-aviation-certification-industry-source-manifest.json",
+        "2027-01-02-run-129-aviation-certification-industry-lint.json",
+        "2027-01-02-run-129-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "2027-01-02-run-129-aviation-certification-industry-handover.md"
+      ]
+    }
+  },
+  "exact_retained_navigation_file": "2027-01-02-run-129-aviation-certification-source-semantic-route-review.json",
+  "critical_path_worklist": "2027-01-02-run-129-aviation-certification-critical-path-worklist.json",
+  "no_new_source_pairs": true,
+  "source_holds": [
+    {
+      "id": "R129-EZJ-D01",
+      "url": "https://www.gov.uk/government/publications/aviation-accessibility-task-and-finish-group-report/aviation-accessibility-task-and-finish-group-report",
+      "sha256": null,
+      "locator": "Annex B membership; role and November 2024–July 2025; copyright heading; recommendations 1 and themes 2/5"
+    },
+    {
+      "id": "R129-EZJ-D02",
+      "url": "https://www.gov.uk/government/groups/aviation-accessibility-implementation-group",
+      "sha256": null,
+      "locator": "Membership; Purpose, Scope and Membership terms of reference"
+    },
+    {
+      "id": "R129-EZJ-D03",
+      "url": "https://www.gov.uk/government/groups/aviation-accessibility-task-and-finish-group",
+      "sha256": null,
+      "locator": "Group status banner"
+    },
+    {
+      "id": "R129-EZJ-D04",
+      "url": "https://assets.publishing.service.gov.uk/media/6ad7657813c9ff4fd08ed5fb/2026-aviation-accessibility-implementation-group-annual-report.pdf",
+      "sha256": null,
+      "locator": "PDF p1 group status, p7 information workstream, p10 tailored support, p21 membership row"
+    },
+    {
+      "id": "R129-EZJ-D05",
+      "url": "https://assets.publishing.service.gov.uk/media/6a42456b7ac6fd9c6a94aadf/AAIB_Bulletin_6-2026.pdf",
+      "sha256": null,
+      "locator": "PDF physical p2 rights and prevention-only; physical p41 printed p37 synopsis; physical p46 printed p42 safety action (AAIB-30953)"
+    },
+    {
+      "id": "R129-EZJ-D06",
+      "url": "https://assets.publishing.service.gov.uk/media/695e2ec58ab0677c14afdfac/AAIB_Bulletin_1-2026.pdf",
+      "sha256": null,
+      "locator": "PDF physical p2 rights; physical p37 printed p33 report; physical p47 printed p43 safety action (AAIB-30812)"
+    },
+    {
+      "id": "R129-EZJ-D07",
+      "url": "https://www.caa.co.uk/aircraft-register/g-info/search-g-info/",
+      "sha256": null,
+      "locator": "Interactive search; event-date operator row not available"
+    },
+    {
+      "id": "R129-EZJ-D08",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03034606/filing-history/MzI4OTQyODM4MmFkaXF6a2N4/document",
+      "sha256": null,
+      "locator": "Schedule 1 p16 (discovery only; clean URL access failed)"
+    },
+    {
+      "id": "R129-UKA-D01",
+      "url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-come-to-the-uk-each-year",
+      "sha256": null,
+      "locator": "§2, §6.1, Figure 3; accredited official statistics"
+    },
+    {
+      "id": "R129-UKA-D02",
+      "url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-december-2025/how-many-people-come-to-the-uk-each-year",
+      "sha256": null,
+      "locator": "§2 and §5.1"
+    },
+    {
+      "id": "R129-UKA-D03",
+      "url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-december-2024/how-many-people-come-to-the-uk-each-year",
+      "sha256": null,
+      "locator": "§2 and §5.1"
+    },
+    {
+      "id": "R129-UKA-D04",
+      "url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-december-2023/how-many-people-come-to-the-uk-each-year-including-visitors",
+      "sha256": null,
+      "locator": "§1 and §4.1"
+    },
+    {
+      "id": "R129-UKA-D05",
+      "url": "https://www.gov.uk/government/publications/user-guide-to-home-office-immigration-statistics--9/user-guide-to-immigration-statistics",
+      "sha256": null,
+      "locator": "§§6.1, 6.2, 6.5"
+    },
+    {
+      "id": "R129-UKA-D06",
+      "url": "https://www.gov.uk/government/organisations/border-force/about",
+      "sha256": null,
+      "locator": "Who we are; Responsibilities"
+    },
+    {
+      "id": "R129-UKA-D07",
+      "url": "https://www.gov.uk/government/publications/document-checks-and-charges-for-carriers/charging-procedures-a-guide-for-carriers-accessible-version",
+      "sha256": null,
+      "locator": "§1.5, updated date"
+    },
+    {
+      "id": "R129-UKA-D08",
+      "url": "https://www.gov.uk/government/news/airports-to-go-contactless-in-major-boost-for-uk-passengers",
+      "sha256": null,
+      "locator": "Publication body, public announcement and final named airport list"
+    },
+    {
+      "id": "R129-UKA-D09",
+      "url": "https://www.gov.uk/government/publications/getting-through-the-uk-border-faster",
+      "sha256": null,
+      "locator": "Updates to this page: 20 Oct, 4/11/18 Dec 2026; first published 2016-12-06"
+    },
+    {
+      "id": "R129-UKA-D10",
+      "url": "https://www.gov.uk/government/news/8-and-9-year-olds-now-eligible-to-use-egates",
+      "sha256": null,
+      "locator": "Publication body and projected additional eligible children"
+    },
+    {
+      "id": "R129-UKA-D11",
+      "url": "https://assets.publishing.service.gov.uk/media/6a58e9953ae256c99b702f50/36.54_HO_ARA_25-26_WEB.pdf",
+      "sha256": null,
+      "locator": "Printed p37 (physical PDF p42), performance report priority outcome 1, border wait-time measure; prose vs chart"
+    },
+    {
+      "id": "R129-UKA-D12",
+      "url": "https://assets.publishing.service.gov.uk/media/6afd7ee62ee8ec8187b57012/passenger-arrivals-summary-sep-2026-tables.ods",
+      "sha256": null,
+      "locator": "Arr_01, Arr_02 named by publication; no cell selector verified"
+    },
+    {
+      "id": "R129-UKA-D13",
+      "url": "https://assets.publishing.service.gov.uk/media/6b05814abe632679d9c05048/border-force-transparency-data-jul-to-sep-2026.ods",
+      "sha256": null,
+      "locator": "Border Force section of migration transparency data index; no tab/cell inspected"
+    }
+  ],
+  "dedup": "Bounded historical screen; no closed record duplicates because no new factual rows authored. No canonical novelty claimed. R126 independent reacquisition drift holds preserved."
+}

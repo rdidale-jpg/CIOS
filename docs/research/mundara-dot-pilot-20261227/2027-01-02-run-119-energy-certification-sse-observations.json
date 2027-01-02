@@ -1,0 +1,100 @@
+{
+  "records": [
+    {
+      "id": "R119-SSE-G-PAID",
+      "enterprise": "SSE",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "storm_arwen_customer_compensation_paid",
+          "scope": "Scottish and Southern Electricity Networks (SSEN) as regulator-named distribution group; Storm Arwen direct compensation already paid to consumers",
+          "period": "2021-11-26/2022-06-09",
+          "basis": "Ofgem reported cumulative already-paid customer compensation at final report date 9 Jun 2022, original £13.10m. Excludes separately agreed redress and other repairs/welfare; not annual statutory expense or a licence-level split",
+          "unit": "GBP million",
+          "value": "13.10"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-FINAL22",
+          "location": "PDF p9 SSEN bullet, amount already paid out to consumers £13.10m; report publication p2 09 Jun 2022; see p8 distinction"
+        }
+      ]
+    },
+    {
+      "id": "R119-SSE-G-CALLS",
+      "enterprise": "SSE",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "incoming_calls",
+          "scope": "Ofgem SSEN distribution group row; customer call centre workload during Storm Arwen",
+          "period": "2021-11-26/2021-12-03",
+          "basis": "Reported total calls received inclusive 26 Nov to 3 Dec; original integer 125,572 calls divided by 1,000,000; not answered calls or unique customers",
+          "unit": "million calls",
+          "value": "0.125572"
+        },
+        {
+          "metric": "average_call_answer_wait",
+          "scope": "Ofgem SSEN distribution group row; customer call centre workload during Storm Arwen",
+          "period": "2021-11-26/2021-12-03",
+          "basis": "Reported average call wait time 00:11:46 HH:MM:SS, exact conversion 706 seconds; maximum wait and unsuccessful calls separate",
+          "unit": "seconds",
+          "value": "706"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-FINAL22",
+          "location": "PDF p36 Table 1 SSEN row, Total calls received=125,572 calls; Average call wait time=00:11:46 HH:MM:SS, footnote 26"
+        }
+      ]
+    },
+    {
+      "id": "R119-SSE-G-DUE",
+      "enterprise": "SSE",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "customer_count",
+          "scope": "SSEN distribution group; customers due Storm Arwen compensation as recorded by DNOs to Ofgem",
+          "period": "2022-03-10",
+          "basis": "Compensation Payments Table as-of 10 Mar 2022; exact reported number of customers due compensation; not total DNO customers or retail account count",
+          "unit": "customers",
+          "value": "36168"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-E3C22",
+          "location": "PDF p30 Compensation Payments Table, Scottish and Southern Electricity Networks row, Customers due compensation=36,168; table footnote as of 10 Mar 2022"
+        }
+      ]
+    },
+    {
+      "id": "R119-SSE-G-RECORDS",
+      "enterprise": "SSE",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "customer_count",
+          "scope": "SSEN distribution group; Storm Arwen compensation-due customers without DNO-held records subset",
+          "period": "2022-03-10",
+          "basis": "Compensation Payments Table as-of 10 Mar 2022; reported number due compensation without DNO-held customer records; subset of compensation-due population, non-additive; not unpaid current claims",
+          "unit": "customers",
+          "value": "2899"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R119-SSE-S-E3C22",
+          "location": "PDF p30 Compensation Payments Table, SSEN row, No. of customers without DNO held records=2,899; footnote as of 10 Mar 2022"
+        }
+      ]
+    }
+  ]
+}

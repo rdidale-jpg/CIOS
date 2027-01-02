@@ -1,0 +1,581 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R96-UKT-industry-gap",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R96-UKT-C-SW-SCOPE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-SW",
+          "location": "Sections 2.1/2.2; Table 1; Figure 2; Appendix Glass.AI discovery/validation"
+        }
+      ],
+      "text": "The study published 18 November 2026 explicitly targets software-security policy rather than the official economic population. It distinguishes product vendors (including SaaS, excluding embedded hardware), development-tool producers, distributors/resellers (including integrators), infrastructure developers and cloud hyperscalers. It warns that software reseller activities can be coded 62020 or 62090, also used by other activities. Its web-derived company data combine multiple origins including Companies House/SIC. Companies can perform more than one role; role taxonomy complements, does not replace official SIC or nominate a canonical legal participant."
+    },
+    {
+      "id": "R96-UKT-C-SW-POPULATION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-13",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-SW",
+          "location": "Section 2.3, headline findings and Figure 4 taxonomy table; Figures 5 and 7; Figure 9"
+        }
+      ],
+      "text": "At 4 Dec 2025 the study identifies 62,339 UK-operating companies, not a certified whole-sector census. Figure 4 classification base is 62,338: 26,256 reseller/distribution, 21,494 product companies, 13,263 development tools/software and 1,325 infrastructure developers. Figure 5 size data base 56,927: 39,545 micro, 11,510 small, 3,914 medium, 1,958 large. Figure 7 stated region base 48,512: London 15,643 and South East 8,054; listed count sum is inconsistent with the stated base (see exception). Figure 9 broad sector grouping lists 50,208 (81%) Technology, and non-technology groups including professional services 4,536, industry/agriculture 1,629, financial services 689, transport/supply chain 486 and government 61. These are study categorisations and counts, not independently matched official SIC bins; incomplete coverage of fields prevents one denominator or vendor-share chart. Count metric not supported in the closed structured predicate vocabulary, so preserve through contextual route."
+    },
+    {
+      "id": "R96-UKT-C-SW-RECONCILIATION",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-10",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-SW",
+          "location": "Executive summary Market overview; section 2.3 headline findings; Figures 4, 5, 7, 9 and footnote 3"
+        }
+      ],
+      "text": "Publication's 62,339 overall population vs 62,338 classified count (difference 1) requires publisher reconciliation; the size and geography denominators are lower (56,927 and 48,512) because relevant fields are missing; do not impute missing roles/locations. Figure 7's twelve listed regional counts sum to 49,212 (arithmetic), 700 above its stated 48,512 base. Do not calculate regional shares, choose a corrected denominator or render a region chart without publisher reconciliation. Executive overview describes 70% micro, section 2.3/Figure 5 69% (39,545/56,927, rounded); preserve denominator and wording rather than repair. Forecast proxy for software development market reports roughly GBP 30bn in 2024, 2030 GBP 46bn in section 2.3 versus GBP 47bn in summary, with projected growth 7%; these are third-party estimates/forecast, not reported actual UK economic output or GVA. Hold market trend/rendering until model, period and publisher differences reviewed."
+    },
+    {
+      "id": "R96-UKT-C-SW-FLOW",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-05",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-SW",
+          "location": "Sections 3, 4, 5, 6 Inter-relationships; 7 Software security; section 2.4 methodology; 9 Appendix"
+        }
+      ],
+      "text": "For a value-chain model, developers may sell to end clients directly or through value-added resellers; distributors may pool access and support; integration partners can provide specialised configuration; hyperscalers provide computation, storage and marketplaces. The report's 55 interviews and 74 valid responses (84 total survey responses) capture stakeholder accounts: cloud delivery and on-premises/air-gap work coexist, especially for sensitive users. These are study-level role/mechanism observations, not named contract edges, installed estate, customer switching, verified security controls or causal industry pressures."
+    },
+    {
+      "id": "R96-UKT-C-SW-SECURITY",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-12",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-SW",
+          "location": "Section 2.4 survey and interview method; section 7 Software security, Code of Practice response chart and conclusions"
+        }
+      ],
+      "text": "Study reports 19% of responding survey organisations claimed they had implemented the voluntary Software Security Code of Practice; 44% of interviewed stakeholders cited customer requirements for standards, as the executive summary reports. Treat these as self-reported perceptions in a recruited sample, not a sector-wide adoption rate, mandatory procurement terms, automatic supplier opportunities or measured risk reduction. Potential forcing condition for later independent ADR-026 investigation: customer standards can alter reseller requirements only once buyer-specific terms, supplier obligations, dates and outcomes are established. No actual enterprise force, PESTLE score or commercial timing inferred."
+    },
+    {
+      "id": "R96-UKT-C-GEO-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-GEO",
+          "location": "Background; Size of the market, Parent companies; Annex A Methodology and Data"
+        }
+      ],
+      "text": "The 2024 Geospatial Commission study uses a use-defined market, where geospatial information is essential to a service, not a dedicated SIC. It identifies 2,606 registered active companies; 2,495 UK-parented and 111 with an overseas parent. It uses Beauhurst company descriptions, tiered keywords, exclusions and some earlier sector experts' list. Includes capture, analysis, data provision/software and applications across sectors. The study excludes/divides some diversified activity and explicitly says 2019-source results are noncomparable; do not count the study population as exclusive UK Technology routes, assign a single legal/reporting identity or equate UK registration with UK production."
+    },
+    {
+      "id": "R96-UKT-C-GEO-ECONOMIC-METHOD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-07",
+        "UKT-10",
+        "UKT-19",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-GEO",
+          "location": "Turnover and Employment; Figures 2 and 3; End notes; Annex A Table A.1"
+        }
+      ],
+      "text": "The thematic study's GBP ~6bn annual turnover is a method-dependent lower estimate from just 215 of 2,606 companies with reporting: 92 FY2022 reporters contribute GBP 3.4bn and 123 separate FY2023 reporters GBP 2.7bn; months and periods differ, diversified multinational attribution omitted. 2,063 companies report employment (551 in 2022, 1,512 in 2023), yielding a similarly mixed-period estimate of ~37,500 people. Turnover is not GVA, employee counts not UK hours or productivity, and the two-period cohort sum not an annual observed industry total. Exact ISO dates are not reported; no closed row. The 2024 data cannot be a latest-current or three-year comparable industry series."
+    },
+    {
+      "id": "R96-UKT-C-GEO-INTERPRETATION",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-07",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-GEO",
+          "location": "Executive summary and End notes; Annex A method"
+        },
+        {
+          "source_id": "R96-UKT-S-SW",
+          "location": "Section 2.1–2.2; Table 1"
+        }
+      ],
+      "text": "Keep three analytically separate maps: official activity/SIC host (P6.1 existing J58–63 weights as scoped), software value-chain role, and thematic geospatial data service. Data collection, addressing, licensing, location analysis and downstream software/use can cross J62/J63, technical service, manufacturing and government boundaries. Same firms can appear in both thematic studies and multiple CIOS industries; no sum, share, universal denominator, inferred code assignment or market-size tile. Exact legal ID and activity breakdown before enterprise linkage. Do not touch held query-bearing ONS workbook."
+    },
+    {
+      "id": "R96-UKT-C-OS-IDENTITY-GOVERNANCE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-05",
+        "UKT-07",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-20",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS26",
+          "location": "Printed pp.34–36 Strategic Report, Company status and shareholding, and governance; p.21 group entities"
+        }
+      ],
+      "text": "Role-anchor only: Ordnance Survey Limited's FY2025/26 annual report describes a government-owned trading company classified as a public non-financial corporation, with DSIT Secretary of State its shareholder at reporting date and UK Government Investments as shareholder representative. Board approves strategy and operating plan; CEO Nick Bolton (signed 9 July 2026) accountable for daily operation and stewardship. This source identifies an evidence-bearing data-supply role across public and private markets, not a new Technology enterprise route, independent current identity or department spending line. Post-July 2026 machinery-of-government change stated in software report is a currentness investigation, do not relabel sponsor without new authoritative evidence."
+    },
+    {
+      "id": "R96-UKT-C-OS-SEGMENT-FLOW",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-17",
+        "UKT-19",
+        "UKT-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS24",
+          "location": "Printed p.112 Note 2 trading revenue by channel and segment; FY24"
+        },
+        {
+          "source_id": "R96-UKT-S-OS25",
+          "location": "Printed pp.109–110 Note 2 channel and segment; FY25"
+        },
+        {
+          "source_id": "R96-UKT-S-OS26",
+          "location": "Printed pp.120–121 Note 2 FY26 channel, segment and geography; pp.115–116 Note 1.14 recognition"
+        }
+      ],
+      "text": "Actual role partition from annual statements (GBP million, Group trading revenue): FY24 total 183.740, direct licence 128.466, partner licence 34.683, OS Maps 9.546, paper maps 7.905, services 3.140; FY25 191.077 / 131.972 / 37.966 / 11.679 / 7.446 / 2.014; FY26 194.784 / 132.599 / 40.999 / 12.524 / 6.470 / 2.192. Independent alternate segmentation of same trading total: business-to-government / business-to-business / business-to-consumer FY24 106.111/59.026/18.603; FY25 110.851/59.688/20.538; FY26 116.850/58.516/19.418. UK recipient rows are separately grouped; continental/rest-of-world rows respectively 1.071/8.933, 1.121/5.783, 1.082/6.143. These channel/segment/geography are separate partitions of the same trading pool, not additive across axes, not GVA/UK production and not new canonical segments. Revenue under ongoing data licences is recognised over licence term (usually 12 months) with updates; partner licences allow resale of value-added product; paper map transfer passes control; bespoke services depending on performance. Mechanism not an inferred end-customer contract. Related exact reported role-evidence context IDs (not closed Observation groups): R96-UKT-C-ROLE-OS24-PNL, R96-UKT-C-ROLE-OS25-PNL, R96-UKT-C-ROLE-OS26-PNL, R96-UKT-C-ROLE-OS24-UK-TRADING, R96-UKT-C-ROLE-OS25-UK-TRADING, R96-UKT-C-ROLE-OS26-UK-TRADING."
+    },
+    {
+      "id": "R96-UKT-C-OS-NAMED-EDGE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-05",
+        "UKT-07",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-17",
+        "UKT-19",
+        "UKT-20",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS24",
+          "location": "Printed p.112 Note 2"
+        },
+        {
+          "source_id": "R96-UKT-S-OS25",
+          "location": "Printed p.110 Note 2 geographical revenue and major customer"
+        },
+        {
+          "source_id": "R96-UKT-S-OS26",
+          "location": "Printed pp.19–22 group and acquisition, 115–116 licence recognition, p.121 Note 2 major customer"
+        }
+      ],
+      "text": "Issuer identifies DSIT as a major recipient/payer in each audited annual statement (FY24 GBP104.0m, FY25 GBP104.8m, FY26 GBP113.4m revenue under long-term agreements, direct licence/B2G/UK recipient). FY24 source describes novation from Cabinet Office under machinery-of-government change. FY26 statutory revenue note reports separate accounting of Public Sector Geospatial Agreement (PSGA) licences and services. This establishes reported historical sales/contract role, not total department spend, future tender, renewal, committed opportunity, exact individual contract value, current counterparty after sponsor change or ultimate service use. GeoPlace LLP joint venture with Local Government; Dennis Maps supplier acquired remaining 75% on 1 Aug 2025; pre/post dependency differs. Named roles historical issuer-reported; independent original agreement/terms/ID/current operation not yet bound. Related exact reported role-evidence context IDs (not closed Observation groups): R96-UKT-C-ROLE-OS24-PNL, R96-UKT-C-ROLE-OS25-PNL, R96-UKT-C-ROLE-OS26-PNL, R96-UKT-C-ROLE-OS24-UK-TRADING, R96-UKT-C-ROLE-OS25-UK-TRADING, R96-UKT-C-ROLE-OS26-UK-TRADING."
+    },
+    {
+      "id": "R96-UKT-C-OS-ECON-COMPARABILITY",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-10",
+        "UKT-11",
+        "UKT-13",
+        "UKT-18",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS24",
+          "location": "Printed p.91 and Note 2 p.112"
+        },
+        {
+          "source_id": "R96-UKT-S-OS25",
+          "location": "Printed pp.89 and 109–110"
+        },
+        {
+          "source_id": "R96-UKT-S-OS26",
+          "location": "Printed pp.20–22, 96 and 120–121"
+        }
+      ],
+      "text": "Three period role anchor history is useful, not a whole-industry time series. Group consolidated FY26 includes Dennis Maps from acquisition date; note group share of joint-venture results and gain on bargain purchase GBP1.234m in FY26 P&L. Gross and operating profit group measures cannot explain UK production or causally attribute growth to map sales. UK geography counts recipient legal entity; no ultimate end-user data. FY24–FY25 original group P&L and FY25 note discrepancy held separately. No comparable latest interim located through targeted public search; obtain issuer update/interim if applicable, not assume non-applicability. Related exact reported role-evidence context IDs (not closed Observation groups): R96-UKT-C-ROLE-OS24-PNL, R96-UKT-C-ROLE-OS25-PNL, R96-UKT-C-ROLE-OS26-PNL, R96-UKT-C-ROLE-OS24-UK-TRADING, R96-UKT-C-ROLE-OS25-UK-TRADING, R96-UKT-C-ROLE-OS26-UK-TRADING, R96-UKT-C-ROLE-OS24-REVENUE-REVALIDATE."
+    },
+    {
+      "id": "R96-UKT-C-OS-REVENUE-CONTRADICTION",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-19",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS24",
+          "location": "Printed p.91 P&L FY24 revenue; p.112 Note 2 FY24 total"
+        },
+        {
+          "source_id": "R96-UKT-S-OS25",
+          "location": "Printed p.89 P&L comparative FY24 revenue; p.109 Note 2 FY24 comparative total"
+        }
+      ],
+      "text": "FY24 original P&L and Note 2 give GBP186.842m total consolidated revenue; FY25 P&L comparative also GBP186.842m; FY25 note 2 comparative total prints GBP186.841m while its constituents 183.740 + 2.650 + 0.452 = 186.842m (arithmetic, not another reported assertion). GBP0.001m / GBP1,000 conflict preserved as revalidation, no auto replacement and no unqualified revenue trend. Request issuer/Financial owner reconcile source table or approved non-materiality; independent reviewer determines canonical novelty and disposition. Related exact reported role-evidence context IDs (not closed Observation groups): R96-UKT-C-ROLE-OS24-REVENUE-REVALIDATE."
+    },
+    {
+      "id": "R96-UKT-C-OS-PRESENTATION",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS26",
+          "location": "Printed pp.115–116 note 1.14; pp.120–121 note 2"
+        },
+        {
+          "source_id": "R96-UKT-S-SW",
+          "location": "Sections 2.1–2.3, Table 1 & Figures 2, 4, 5, 7"
+        },
+        {
+          "source_id": "R96-UKT-S-GEO",
+          "location": "Background, End notes and Annex A"
+        }
+      ],
+      "text": "Landscape: show two small labelled role-evidence views only after eligibility (software classification count bars with N=62,338 and one unclassified relative to 62,339 as unresolved; separate size chart with own base, hold geography chart because category totals conflict with stated base). Show no market-size pie or GVA graphic. Inside: conceptual flow 'OS data → direct public/private licensed user, or value-adding partner → downstream users'; label reported licencing mechanism and distinguish named recipient DSIT from unobserved users and government ownership. Drill down to period-specific revenue note, reported vs conceptual data, exact source and uncertainty/access controls. OS channel or geography grouped bar with FY24 total contradiction callout and FY26 acquisition marker only after independent comparison QA. Forces: research question about customer security criteria, supplier/ownership and data dependency, not qualified pressure. Readers must explain why role totals and official weights cannot be summed; test understanding independently. Related exact reported role-evidence context IDs (not closed Observation groups): R96-UKT-C-ROLE-OS24-PNL, R96-UKT-C-ROLE-OS25-PNL, R96-UKT-C-ROLE-OS26-PNL, R96-UKT-C-ROLE-OS24-UK-TRADING, R96-UKT-C-ROLE-OS25-UK-TRADING, R96-UKT-C-ROLE-OS26-UK-TRADING, R96-UKT-C-ROLE-OS24-REVENUE-REVALIDATE."
+    },
+    {
+      "id": "R96-UKT-C-OPEN-GATES",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "source_refs": [],
+      "text": "Independent Source owner to verify exact clean original revision, authorisation/purpose/audience, rights/operation and lifecycle; identity/Financial owner to bind all reported scoped positions, resolve FY24 conflict and FY26 perimeter; industry owner to match material participant and activity denominator, obtain official comparable time series, and test 2026 role/currentness. P6.1 economic owner preserve official weights distinct from contextual market buckets and UK counterparty revenue; P6.2 existing native views only on eligible model, served/access/withdrawal and reader checks. No contracts, canonical objects, score, model, publication, maturity or certificate created."
+    },
+    {
+      "id": "R96-UKT-C-ROLE-OS24-PNL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-09",
+        "UKT-13",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS24",
+          "location": "Printed p.91; consolidated statement of profit/loss or comprehensive income; FY24 current-year column"
+        }
+      ],
+      "text": "Reported factual positions captured for a role-bearing enterprise, candidate for an alternative governed route. No verified OS canonical industry/enterprise identity: not industry aggregate, not an admitted financial position or append; no closed factual row. Exact source-reported measures: gross_profit | subject/scope: Technology role evidence: Ordnance Survey Limited consolidated group (not industry aggregate) | reporting period: 2023-04-01/2024-03-31 | basis: Statutory consolidated statement; reported GBP thousand converted exactly to GBP million | value: 151.283 GBP million; operating_profit | subject/scope: Technology role evidence: Ordnance Survey Limited consolidated group (not industry aggregate) | reporting period: 2023-04-01/2024-03-31 | basis: Statutory consolidated statement; reported GBP thousand converted exactly to GBP million | value: 22.231 GBP million; profit_before_tax | subject/scope: Technology role evidence: Ordnance Survey Limited consolidated group (not industry aggregate) | reporting period: 2023-04-01/2024-03-31 | basis: Statutory consolidated statement; reported GBP thousand converted exactly to GBP million | value: 22.035 GBP million; profit_attributable_to_owners | subject/scope: Technology role evidence: Ordnance Survey Limited consolidated group (not industry aggregate) | reporting period: 2023-04-01/2024-03-31 | basis: Statutory consolidated statement; reported GBP thousand converted exactly to GBP million | value: 16.468 GBP million"
+    },
+    {
+      "id": "R96-UKT-C-ROLE-OS24-UK-TRADING",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-10",
+        "UKT-13",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS24",
+          "location": "Printed pp.112; Note 2 Revenue and Segmental Reporting, Geography, United Kingdom, FY24 current-year column"
+        }
+      ],
+      "text": "Reported factual positions captured for a role-bearing enterprise, candidate for an alternative governed route. No verified OS canonical industry/enterprise identity: not industry aggregate, not an admitted financial position or append; no closed factual row. Exact source-reported measures: trading_revenue | subject/scope: Technology role evidence: Ordnance Survey Limited group trading revenue, UK recipient entity geography (not UK production) | reporting period: 2023-04-01/2024-03-31 | basis: Group trading revenue attributed to UK recipient entity in Note 2; reported GBP thousand converted exactly to GBP million; end-user geography unknown | value: 173.736 GBP million"
+    },
+    {
+      "id": "R96-UKT-C-ROLE-OS25-PNL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-09",
+        "UKT-13",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS25",
+          "location": "Printed p.89; consolidated statement of profit/loss or comprehensive income; FY25 current-year column"
+        }
+      ],
+      "text": "Reported factual positions captured for a role-bearing enterprise, candidate for an alternative governed route. No verified OS canonical industry/enterprise identity: not industry aggregate, not an admitted financial position or append; no closed factual row. Exact source-reported measures: revenue | subject/scope: Technology role evidence: Ordnance Survey Limited consolidated group (not industry aggregate) | reporting period: 2024-04-01/2025-03-31 | basis: Statutory consolidated statement; reported GBP thousand converted exactly to GBP million | value: 194.597 GBP million; gross_profit | subject/scope: Technology role evidence: Ordnance Survey Limited consolidated group (not industry aggregate) | reporting period: 2024-04-01/2025-03-31 | basis: Statutory consolidated statement; reported GBP thousand converted exactly to GBP million | value: 159.701 GBP million; operating_profit | subject/scope: Technology role evidence: Ordnance Survey Limited consolidated group (not industry aggregate) | reporting period: 2024-04-01/2025-03-31 | basis: Statutory consolidated statement; reported GBP thousand converted exactly to GBP million | value: 17.424 GBP million; profit_before_tax | subject/scope: Technology role evidence: Ordnance Survey Limited consolidated group (not industry aggregate) | reporting period: 2024-04-01/2025-03-31 | basis: Statutory consolidated statement; reported GBP thousand converted exactly to GBP million | value: 17.644 GBP million; profit_attributable_to_owners | subject/scope: Technology role evidence: Ordnance Survey Limited consolidated group (not industry aggregate) | reporting period: 2024-04-01/2025-03-31 | basis: Statutory consolidated statement; reported GBP thousand converted exactly to GBP million | value: 13.081 GBP million"
+    },
+    {
+      "id": "R96-UKT-C-ROLE-OS25-UK-TRADING",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-10",
+        "UKT-13",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS25",
+          "location": "Printed pp.109–110; Note 2 Revenue and Segmental Reporting, Geography, United Kingdom, FY25 current-year column"
+        }
+      ],
+      "text": "Reported factual positions captured for a role-bearing enterprise, candidate for an alternative governed route. No verified OS canonical industry/enterprise identity: not industry aggregate, not an admitted financial position or append; no closed factual row. Exact source-reported measures: trading_revenue | subject/scope: Technology role evidence: Ordnance Survey Limited group trading revenue, UK recipient entity geography (not UK production) | reporting period: 2024-04-01/2025-03-31 | basis: Group trading revenue attributed to UK recipient entity in Note 2; reported GBP thousand converted exactly to GBP million; end-user geography unknown | value: 184.173 GBP million"
+    },
+    {
+      "id": "R96-UKT-C-ROLE-OS26-PNL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-09",
+        "UKT-13",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS26",
+          "location": "Printed p.96; consolidated statement of profit/loss or comprehensive income; FY26 current-year column"
+        }
+      ],
+      "text": "Reported factual positions captured for a role-bearing enterprise, candidate for an alternative governed route. No verified OS canonical industry/enterprise identity: not industry aggregate, not an admitted financial position or append; no closed factual row. Exact source-reported measures: revenue | subject/scope: Technology role evidence: Ordnance Survey Limited consolidated group (not industry aggregate) | reporting period: 2025-04-01/2026-03-31 | basis: Statutory consolidated statement; reported GBP thousand converted exactly to GBP million | value: 198.673 GBP million; gross_profit | subject/scope: Technology role evidence: Ordnance Survey Limited consolidated group (not industry aggregate) | reporting period: 2025-04-01/2026-03-31 | basis: Statutory consolidated statement; reported GBP thousand converted exactly to GBP million | value: 163.744 GBP million; operating_profit | subject/scope: Technology role evidence: Ordnance Survey Limited consolidated group (not industry aggregate) | reporting period: 2025-04-01/2026-03-31 | basis: Statutory consolidated statement; reported GBP thousand converted exactly to GBP million | value: 23.597 GBP million; profit_before_tax | subject/scope: Technology role evidence: Ordnance Survey Limited consolidated group (not industry aggregate) | reporting period: 2025-04-01/2026-03-31 | basis: Statutory consolidated statement; reported GBP thousand converted exactly to GBP million | value: 23.471 GBP million; profit_attributable_to_owners | subject/scope: Technology role evidence: Ordnance Survey Limited consolidated group (not industry aggregate) | reporting period: 2025-04-01/2026-03-31 | basis: Statutory consolidated statement; reported GBP thousand converted exactly to GBP million | value: 16.980 GBP million"
+    },
+    {
+      "id": "R96-UKT-C-ROLE-OS26-UK-TRADING",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-10",
+        "UKT-13",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS26",
+          "location": "Printed pp.120–121; Note 2 Revenue and Segmental Reporting, Geography, United Kingdom, FY26 current-year column"
+        }
+      ],
+      "text": "Reported factual positions captured for a role-bearing enterprise, candidate for an alternative governed route. No verified OS canonical industry/enterprise identity: not industry aggregate, not an admitted financial position or append; no closed factual row. Exact source-reported measures: trading_revenue | subject/scope: Technology role evidence: Ordnance Survey Limited group trading revenue, UK recipient entity geography (not UK production) | reporting period: 2025-04-01/2026-03-31 | basis: Group trading revenue attributed to UK recipient entity in Note 2; reported GBP thousand converted exactly to GBP million; end-user geography unknown | value: 187.559 GBP million"
+    },
+    {
+      "id": "R96-UKT-C-ROLE-OS24-REVENUE-REVALIDATE",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS24",
+          "location": "Printed p.91 consolidated statement of profit/loss, FY24 revenue; p.112 Note 2 corroborates original"
+        }
+      ],
+      "text": "Same-period factual revalidation/hold; the conflicting reported amounts remain unresolved, see R96-UKT-C-OS-REVENUE-CONTRADICTION. No verified OS canonical industry/enterprise identity: not industry aggregate, not an admitted financial position or append; no closed factual row. Exact source-reported measures: revenue | subject/scope: Technology role evidence: Ordnance Survey Limited consolidated group (not industry aggregate) | reporting period: 2023-04-01/2024-03-31 | basis: Statutory consolidated statement; reported GBP thousand converted exactly to GBP million | value: 186.842 GBP million"
+    }
+  ]
+}

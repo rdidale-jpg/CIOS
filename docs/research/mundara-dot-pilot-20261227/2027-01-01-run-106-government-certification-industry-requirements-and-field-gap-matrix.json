@@ -1,0 +1,2401 @@
+{
+  "run_index": 106,
+  "wave": 7,
+  "slot_local": "2027-01-01T14:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+  "exact_expected_parent": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only; #829 proposed calibration only, no independent approval, no Source/canonical/model/served/production/certification or integration action. Ongoing owner direction.",
+  "scope": "UK Central Government existing industry, TNA enabling role bounded; no scope amendment",
+  "requirements_crosswalk": {
+    "UKG": {
+      "industry_scope": "Existing UK Central Government industry; TNA bounded official archival/publishing enabling role",
+      "native_industry_schedule": [
+        {
+          "requirement_id": "UKG-I-01",
+          "name": "Geographic/economic perimeter and exclusions",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[0]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [
+                "R100-UKG-F2023-A",
+                "R100-UKG-F2023-B",
+                "R100-UKG-F2023-C",
+                "R100-UKG-F2023-D",
+                "R100-UKG-F2023-E",
+                "R100-UKG-F2023-F",
+                "R100-UKG-F2024-A",
+                "R100-UKG-F2024-B",
+                "R100-UKG-F2024-D",
+                "R100-UKG-F2024-E",
+                "R100-UKG-F2024-F",
+                "R100-UKG-F2025-A",
+                "R100-UKG-F2025-B",
+                "R100-UKG-F2025-C",
+                "R100-UKG-F2025-D",
+                "R100-UKG-F2025-E",
+                "R100-UKG-F2025-F"
+              ],
+              "revalidation_candidate_group_refs": [
+                "R100-UKG-F2024-C"
+              ],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C01",
+                "R100-UKG-C02",
+                "R100-UKG-C03"
+              ],
+              "held_exception_refs": [
+                "R100-UKG-C13"
+              ],
+              "analysis_or_hypothesis_refs": [
+                "R100-UKG-C11"
+              ],
+              "other_context_refs": []
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Resolve exact geographic/statutory remit incl devolved and accredited bodies.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R106-UKG-F2024-A",
+              "R106-UKG-F2024-B",
+              "R106-UKG-F2024-C",
+              "R106-UKG-F2025-A",
+              "R106-UKG-F2025-B",
+              "R106-UKG-F2025-C",
+              "R106-UKG-F2026-A",
+              "R106-UKG-F2026-B",
+              "R106-UKG-F2026-C"
+            ],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C01"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C17"
+            ],
+            "analysis_or_hypothesis_refs": [],
+            "other_context_refs": [
+              "R106-UKG-C15",
+              "R106-UKG-C16"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Verify exact TNA and linked devolved/statutory printer remit, role overlaps and industry perimeter; retain all legacy requirements.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-02",
+          "name": "Official classifications and overlap",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[1]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [
+                "R100-UKG-F2023-C",
+                "R100-UKG-F2023-D",
+                "R100-UKG-F2023-E",
+                "R100-UKG-F2023-F",
+                "R100-UKG-F2024-D",
+                "R100-UKG-F2024-E",
+                "R100-UKG-F2024-F",
+                "R100-UKG-F2025-C",
+                "R100-UKG-F2025-D",
+                "R100-UKG-F2025-E",
+                "R100-UKG-F2025-F"
+              ],
+              "revalidation_candidate_group_refs": [
+                "R100-UKG-F2024-C"
+              ],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C01",
+                "R100-UKG-C02",
+                "R100-UKG-C03"
+              ],
+              "held_exception_refs": [
+                "R100-UKG-C13"
+              ],
+              "analysis_or_hypothesis_refs": [
+                "R100-UKG-C11"
+              ],
+              "other_context_refs": []
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Obtain official institutional and SIC class; reconcile shared services/parent funding and role overlaps.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C01"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C17"
+            ],
+            "analysis_or_hypothesis_refs": [
+              "R106-UKG-C03"
+            ],
+            "other_context_refs": [
+              "R106-UKG-C15",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Verify official current institutional classification independently, SIC/national accounts link; no equivalence of archive roles and official partition.",
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-03",
+          "name": "Economic size and contribution",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[2]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [
+                "R100-UKG-F2023-A",
+                "R100-UKG-F2023-B",
+                "R100-UKG-F2023-C",
+                "R100-UKG-F2023-D",
+                "R100-UKG-F2023-E",
+                "R100-UKG-F2023-F",
+                "R100-UKG-F2023-G",
+                "R100-UKG-F2024-A",
+                "R100-UKG-F2024-B",
+                "R100-UKG-F2024-D",
+                "R100-UKG-F2024-E",
+                "R100-UKG-F2024-F",
+                "R100-UKG-F2024-G",
+                "R100-UKG-F2025-A",
+                "R100-UKG-F2025-B",
+                "R100-UKG-F2025-C",
+                "R100-UKG-F2025-D",
+                "R100-UKG-F2025-E",
+                "R100-UKG-F2025-F",
+                "R100-UKG-F2025-G"
+              ],
+              "revalidation_candidate_group_refs": [
+                "R100-UKG-F2024-C"
+              ],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C02",
+                "R100-UKG-C03"
+              ],
+              "held_exception_refs": [
+                "R100-UKG-C13"
+              ],
+              "analysis_or_hypothesis_refs": [
+                "R100-UKG-C11"
+              ],
+              "other_context_refs": [
+                "R100-UKG-C12"
+              ]
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "P6.1 independent national accounts and transfer eliminations; no grant as GVA.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R106-UKG-F2024-A",
+              "R106-UKG-F2024-B",
+              "R106-UKG-F2024-C",
+              "R106-UKG-F2024-D",
+              "R106-UKG-F2024-E",
+              "R106-UKG-F2024-F",
+              "R106-UKG-F2025-A",
+              "R106-UKG-F2025-B",
+              "R106-UKG-F2025-C",
+              "R106-UKG-F2025-D",
+              "R106-UKG-F2025-E",
+              "R106-UKG-F2025-F",
+              "R106-UKG-F2026-A",
+              "R106-UKG-F2026-B",
+              "R106-UKG-F2026-C",
+              "R106-UKG-F2026-D",
+              "R106-UKG-F2026-E",
+              "R106-UKG-F2026-F"
+            ],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [],
+            "held_exception_refs": [
+              "R106-UKG-C13"
+            ],
+            "analysis_or_hypothesis_refs": [
+              "R106-UKG-C03"
+            ],
+            "other_context_refs": [
+              "R106-UKG-C15",
+              "R106-UKG-C16",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Independent P6.1 national accounts attribution; eliminate intra-government flows; distinguish financing and fee income, no GVA construction.",
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-04",
+          "name": "Demand and activity time series",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[3]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [
+                "R100-UKG-F2023-A",
+                "R100-UKG-F2023-D",
+                "R100-UKG-F2023-E",
+                "R100-UKG-F2023-F",
+                "R100-UKG-F2024-A",
+                "R100-UKG-F2024-D",
+                "R100-UKG-F2024-E",
+                "R100-UKG-F2024-F",
+                "R100-UKG-F2025-A",
+                "R100-UKG-F2025-D",
+                "R100-UKG-F2025-E",
+                "R100-UKG-F2025-F"
+              ],
+              "revalidation_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C04",
+                "R100-UKG-C07"
+              ],
+              "held_exception_refs": [
+                "R100-UKG-C05"
+              ],
+              "analysis_or_hypothesis_refs": [],
+              "other_context_refs": []
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Clarify FY25 appointment count mismatch, seek FY26 demand/activity.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R106-UKG-F2024-A",
+              "R106-UKG-F2024-E",
+              "R106-UKG-F2024-G",
+              "R106-UKG-F2024-H",
+              "R106-UKG-F2024-J",
+              "R106-UKG-F2025-A",
+              "R106-UKG-F2025-E",
+              "R106-UKG-F2025-G",
+              "R106-UKG-F2025-H",
+              "R106-UKG-F2025-J",
+              "R106-UKG-F2026-A",
+              "R106-UKG-F2026-E",
+              "R106-UKG-F2026-G",
+              "R106-UKG-F2026-H",
+              "R106-UKG-F2026-J",
+              "R106-UKG-FCY2023-K",
+              "R106-UKG-FCY2024-K",
+              "R106-UKG-FCY2025-K"
+            ],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C04",
+              "R106-UKG-C05",
+              "R106-UKG-C07"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C06"
+            ],
+            "analysis_or_hypothesis_refs": [
+              "R106-UKG-C03"
+            ],
+            "other_context_refs": [
+              "R106-UKG-C16"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Seek current quarter FY27 and denominator-compatible service data; reconcile accession break and FOI calendar labels.",
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-05",
+          "name": "Economic mechanisms by major role",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[4]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [
+                "R100-UKG-F2023-A",
+                "R100-UKG-F2023-B",
+                "R100-UKG-F2023-C",
+                "R100-UKG-F2023-D",
+                "R100-UKG-F2023-E",
+                "R100-UKG-F2023-F",
+                "R100-UKG-F2023-G",
+                "R100-UKG-F2024-A",
+                "R100-UKG-F2024-B",
+                "R100-UKG-F2024-D",
+                "R100-UKG-F2024-E",
+                "R100-UKG-F2024-F",
+                "R100-UKG-F2024-G",
+                "R100-UKG-F2025-A",
+                "R100-UKG-F2025-B",
+                "R100-UKG-F2025-C",
+                "R100-UKG-F2025-D",
+                "R100-UKG-F2025-E",
+                "R100-UKG-F2025-F",
+                "R100-UKG-F2025-G"
+              ],
+              "revalidation_candidate_group_refs": [
+                "R100-UKG-F2024-C"
+              ],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C02",
+                "R100-UKG-C03"
+              ],
+              "held_exception_refs": [],
+              "analysis_or_hypothesis_refs": [
+                "R100-UKG-C11"
+              ],
+              "other_context_refs": [
+                "R100-UKG-C12"
+              ]
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Reconcile shared-secretariat grant/recharge and expenditure against output.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R106-UKG-F2024-A",
+              "R106-UKG-F2024-B",
+              "R106-UKG-F2024-C",
+              "R106-UKG-F2024-D",
+              "R106-UKG-F2024-E",
+              "R106-UKG-F2024-F",
+              "R106-UKG-F2025-A",
+              "R106-UKG-F2025-B",
+              "R106-UKG-F2025-C",
+              "R106-UKG-F2025-D",
+              "R106-UKG-F2025-E",
+              "R106-UKG-F2025-F",
+              "R106-UKG-F2026-A",
+              "R106-UKG-F2026-B",
+              "R106-UKG-F2026-C",
+              "R106-UKG-F2026-D",
+              "R106-UKG-F2026-E",
+              "R106-UKG-F2026-F"
+            ],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C04",
+              "R106-UKG-C07",
+              "R106-UKG-C11"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C12",
+              "R106-UKG-C13"
+            ],
+            "analysis_or_hypothesis_refs": [
+              "R106-UKG-C03"
+            ],
+            "other_context_refs": [
+              "R106-UKG-C15",
+              "R106-UKG-C16"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Reconcile current resource/capital budgets, financing and grant/recharge income, commercial revenue one-off; contracts not expenditure.",
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-06",
+          "name": "Historical comparable periods",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[5]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [
+                "R100-UKG-F2023-A",
+                "R100-UKG-F2023-B",
+                "R100-UKG-F2023-C",
+                "R100-UKG-F2023-D",
+                "R100-UKG-F2023-E",
+                "R100-UKG-F2023-F",
+                "R100-UKG-F2023-G",
+                "R100-UKG-F2024-A",
+                "R100-UKG-F2024-B",
+                "R100-UKG-F2024-D",
+                "R100-UKG-F2024-E",
+                "R100-UKG-F2024-F",
+                "R100-UKG-F2024-G",
+                "R100-UKG-F2025-A",
+                "R100-UKG-F2025-B",
+                "R100-UKG-F2025-C",
+                "R100-UKG-F2025-D",
+                "R100-UKG-F2025-E",
+                "R100-UKG-F2025-F",
+                "R100-UKG-F2025-G"
+              ],
+              "revalidation_candidate_group_refs": [
+                "R100-UKG-F2024-C"
+              ],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C02",
+                "R100-UKG-C03"
+              ],
+              "held_exception_refs": [
+                "R100-UKG-C05",
+                "R100-UKG-C09",
+                "R100-UKG-C13"
+              ],
+              "analysis_or_hypothesis_refs": [
+                "R100-UKG-C11"
+              ],
+              "other_context_refs": [
+                "R100-UKG-C12"
+              ]
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Retrieve FY26/interim, bridge GFiE and cash presentation change.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R106-UKG-F2024-A",
+              "R106-UKG-F2024-B",
+              "R106-UKG-F2024-C",
+              "R106-UKG-F2024-D",
+              "R106-UKG-F2024-E",
+              "R106-UKG-F2024-F",
+              "R106-UKG-F2024-G",
+              "R106-UKG-F2024-H",
+              "R106-UKG-F2024-J",
+              "R106-UKG-F2025-A",
+              "R106-UKG-F2025-B",
+              "R106-UKG-F2025-C",
+              "R106-UKG-F2025-D",
+              "R106-UKG-F2025-E",
+              "R106-UKG-F2025-F",
+              "R106-UKG-F2025-G",
+              "R106-UKG-F2025-H",
+              "R106-UKG-F2025-J",
+              "R106-UKG-F2026-A",
+              "R106-UKG-F2026-B",
+              "R106-UKG-F2026-C",
+              "R106-UKG-F2026-D",
+              "R106-UKG-F2026-E",
+              "R106-UKG-F2026-F",
+              "R106-UKG-F2026-G",
+              "R106-UKG-F2026-H",
+              "R106-UKG-F2026-J",
+              "R106-UKG-FCY2023-K",
+              "R106-UKG-FCY2024-K",
+              "R106-UKG-FCY2025-K"
+            ],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C04",
+              "R106-UKG-C05"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C06",
+              "R106-UKG-C12",
+              "R106-UKG-C13",
+              "R106-UKG-C17"
+            ],
+            "analysis_or_hypothesis_refs": [
+              "R106-UKG-C03"
+            ],
+            "other_context_refs": [
+              "R106-UKG-C16",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Retrieve FY27 interim actual if available; preserve FY24–26 accounting scope and FY25 budget/capital ambiguity.",
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-07",
+          "name": "Material participant population and tier approvals",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[6]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [
+                "R100-UKG-F2023-D",
+                "R100-UKG-F2023-E",
+                "R100-UKG-F2023-F",
+                "R100-UKG-F2024-D",
+                "R100-UKG-F2024-E",
+                "R100-UKG-F2024-F",
+                "R100-UKG-F2025-D",
+                "R100-UKG-F2025-E",
+                "R100-UKG-F2025-F"
+              ],
+              "revalidation_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C01",
+                "R100-UKG-C02",
+                "R100-UKG-C04",
+                "R100-UKG-C06",
+                "R100-UKG-C07",
+                "R100-UKG-C08"
+              ],
+              "held_exception_refs": [
+                "R100-UKG-C13"
+              ],
+              "analysis_or_hypothesis_refs": [],
+              "other_context_refs": [
+                "R100-UKG-C12",
+                "R100-UKG-C14"
+              ]
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Obtain complete statutory core/arm’s length/accredited/enabling population and identities.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C01",
+              "R106-UKG-C02",
+              "R106-UKG-C07",
+              "R106-UKG-C08",
+              "R106-UKG-C09",
+              "R106-UKG-C10",
+              "R106-UKG-C11"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C17"
+            ],
+            "analysis_or_hypothesis_refs": [],
+            "other_context_refs": [
+              "R106-UKG-C15",
+              "R106-UKG-C16",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Current complete central-government participant and role population; TNA candidate binding not census closure.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-08",
+          "name": "Core role profiles",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[7]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [],
+              "revalidation_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C01",
+                "R100-UKG-C04"
+              ],
+              "held_exception_refs": [],
+              "analysis_or_hypothesis_refs": [],
+              "other_context_refs": []
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Distinguish CSC regulator vs service delivery bodies; full role census.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C01",
+              "R106-UKG-C02",
+              "R106-UKG-C07",
+              "R106-UKG-C08",
+              "R106-UKG-C09"
+            ],
+            "held_exception_refs": [],
+            "analysis_or_hypothesis_refs": [],
+            "other_context_refs": [
+              "R106-UKG-C15"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Record-owning body roles separately from official publisher, regulators; verify populations and links.",
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-09",
+          "name": "Enabling and oversight role profiles",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[8]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [
+                "R100-UKG-F2023-D",
+                "R100-UKG-F2023-E",
+                "R100-UKG-F2023-F",
+                "R100-UKG-F2024-D",
+                "R100-UKG-F2024-E",
+                "R100-UKG-F2024-F",
+                "R100-UKG-F2025-D",
+                "R100-UKG-F2025-E",
+                "R100-UKG-F2025-F"
+              ],
+              "revalidation_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C01",
+                "R100-UKG-C02",
+                "R100-UKG-C04",
+                "R100-UKG-C06",
+                "R100-UKG-C07",
+                "R100-UKG-C08",
+                "R100-UKG-C10"
+              ],
+              "held_exception_refs": [],
+              "analysis_or_hypothesis_refs": [
+                "R100-UKG-C11"
+              ],
+              "other_context_refs": [
+                "R100-UKG-C12"
+              ]
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Validate CSC recruitment propriety role, distinct from audit, procurement and GAD.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R106-UKG-F2024-G",
+              "R106-UKG-F2024-H",
+              "R106-UKG-F2024-J",
+              "R106-UKG-F2025-G",
+              "R106-UKG-F2025-H",
+              "R106-UKG-F2025-J",
+              "R106-UKG-F2026-G",
+              "R106-UKG-F2026-H",
+              "R106-UKG-F2026-J",
+              "R106-UKG-FCY2023-K",
+              "R106-UKG-FCY2024-K",
+              "R106-UKG-FCY2025-K"
+            ],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C01",
+              "R106-UKG-C02",
+              "R106-UKG-C04",
+              "R106-UKG-C05",
+              "R106-UKG-C07",
+              "R106-UKG-C08",
+              "R106-UKG-C09",
+              "R106-UKG-C10",
+              "R106-UKG-C11"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C06",
+              "R106-UKG-C12",
+              "R106-UKG-C17"
+            ],
+            "analysis_or_hypothesis_refs": [],
+            "other_context_refs": [
+              "R106-UKG-C15",
+              "R106-UKG-C16",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Verify current TNA statutory role and independent linkage; named counterparties not new enterprise shells.",
+          "target_native_view": "Landscape/Inside",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-10",
+          "name": "Competition and structure",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[9]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [],
+              "revalidation_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [],
+              "held_exception_refs": [
+                "R100-UKG-C13"
+              ],
+              "analysis_or_hypothesis_refs": [],
+              "other_context_refs": [
+                "R100-UKG-C14"
+              ]
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Define statutory demand alternatives, no competitive market inference.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [],
+            "held_exception_refs": [
+              "R106-UKG-C17"
+            ],
+            "analysis_or_hypothesis_refs": [],
+            "other_context_refs": [
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Assess public duty/market boundaries separately; no market-share or competitive scores.",
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-11",
+          "name": "Role value chains",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[10]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [
+                "R100-UKG-F2023-D",
+                "R100-UKG-F2023-E",
+                "R100-UKG-F2023-F",
+                "R100-UKG-F2024-D",
+                "R100-UKG-F2024-E",
+                "R100-UKG-F2024-F",
+                "R100-UKG-F2025-D",
+                "R100-UKG-F2025-E",
+                "R100-UKG-F2025-F"
+              ],
+              "revalidation_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C01",
+                "R100-UKG-C02",
+                "R100-UKG-C03",
+                "R100-UKG-C04",
+                "R100-UKG-C06",
+                "R100-UKG-C07",
+                "R100-UKG-C08",
+                "R100-UKG-C10"
+              ],
+              "held_exception_refs": [],
+              "analysis_or_hypothesis_refs": [],
+              "other_context_refs": [
+                "R100-UKG-C12",
+                "R100-UKG-C14"
+              ]
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Verify statutory recruitment, complaints, audit and feedback pathways.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R106-UKG-F2024-E",
+              "R106-UKG-F2024-G",
+              "R106-UKG-F2024-H",
+              "R106-UKG-F2024-J",
+              "R106-UKG-F2025-E",
+              "R106-UKG-F2025-G",
+              "R106-UKG-F2025-H",
+              "R106-UKG-F2025-J",
+              "R106-UKG-F2026-E",
+              "R106-UKG-F2026-G",
+              "R106-UKG-F2026-H",
+              "R106-UKG-F2026-J",
+              "R106-UKG-FCY2023-K",
+              "R106-UKG-FCY2024-K",
+              "R106-UKG-FCY2025-K"
+            ],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C01",
+              "R106-UKG-C04",
+              "R106-UKG-C05",
+              "R106-UKG-C07",
+              "R106-UKG-C08",
+              "R106-UKG-C09",
+              "R106-UKG-C10",
+              "R106-UKG-C11"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C06"
+            ],
+            "analysis_or_hypothesis_refs": [],
+            "other_context_refs": [
+              "R106-UKG-C15",
+              "R106-UKG-C16",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Map transfer/access/legal publication value chain, statutory controls and measured throughput with review.",
+          "target_native_view": "Inside/Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-12",
+          "name": "Dependencies and control points",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[11]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [
+                "R100-UKG-F2023-B",
+                "R100-UKG-F2023-C",
+                "R100-UKG-F2023-G",
+                "R100-UKG-F2024-B",
+                "R100-UKG-F2024-G",
+                "R100-UKG-F2025-B",
+                "R100-UKG-F2025-C",
+                "R100-UKG-F2025-G"
+              ],
+              "revalidation_candidate_group_refs": [
+                "R100-UKG-F2024-C"
+              ],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C01",
+                "R100-UKG-C02",
+                "R100-UKG-C03",
+                "R100-UKG-C04",
+                "R100-UKG-C06",
+                "R100-UKG-C07",
+                "R100-UKG-C08",
+                "R100-UKG-C10"
+              ],
+              "held_exception_refs": [],
+              "analysis_or_hypothesis_refs": [],
+              "other_context_refs": [
+                "R100-UKG-C12",
+                "R100-UKG-C14"
+              ]
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Verify current sponsor corporate dependencies, audit and legal functions.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R106-UKG-F2024-B",
+              "R106-UKG-F2024-C",
+              "R106-UKG-F2024-D",
+              "R106-UKG-F2024-F",
+              "R106-UKG-F2024-G",
+              "R106-UKG-F2024-H",
+              "R106-UKG-F2024-J",
+              "R106-UKG-F2025-B",
+              "R106-UKG-F2025-C",
+              "R106-UKG-F2025-D",
+              "R106-UKG-F2025-F",
+              "R106-UKG-F2025-G",
+              "R106-UKG-F2025-H",
+              "R106-UKG-F2025-J",
+              "R106-UKG-F2026-B",
+              "R106-UKG-F2026-C",
+              "R106-UKG-F2026-D",
+              "R106-UKG-F2026-F",
+              "R106-UKG-F2026-G",
+              "R106-UKG-F2026-H",
+              "R106-UKG-F2026-J",
+              "R106-UKG-FCY2023-K",
+              "R106-UKG-FCY2024-K",
+              "R106-UKG-FCY2025-K"
+            ],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C01",
+              "R106-UKG-C02",
+              "R106-UKG-C04",
+              "R106-UKG-C05",
+              "R106-UKG-C07",
+              "R106-UKG-C08",
+              "R106-UKG-C09",
+              "R106-UKG-C10",
+              "R106-UKG-C11"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C06",
+              "R106-UKG-C12",
+              "R106-UKG-C17"
+            ],
+            "analysis_or_hypothesis_refs": [],
+            "other_context_refs": [
+              "R106-UKG-C15",
+              "R106-UKG-C16",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Obtain current owner roles and control/accountability, actual systems, external dependencies and resilience.",
+          "target_native_view": "Inside/Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-13",
+          "name": "Customers and demand alternatives",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[12]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [],
+              "revalidation_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C04",
+                "R100-UKG-C07"
+              ],
+              "held_exception_refs": [
+                "R100-UKG-C05",
+                "R100-UKG-C13"
+              ],
+              "analysis_or_hypothesis_refs": [
+                "R100-UKG-C11"
+              ],
+              "other_context_refs": []
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Establish regulated population/demand scope, no buyer intent.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R106-UKG-F2024-E",
+              "R106-UKG-F2024-J",
+              "R106-UKG-F2025-E",
+              "R106-UKG-F2025-J",
+              "R106-UKG-F2026-E",
+              "R106-UKG-F2026-J"
+            ],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C05",
+              "R106-UKG-C07",
+              "R106-UKG-C08",
+              "R106-UKG-C09",
+              "R106-UKG-C11"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C17"
+            ],
+            "analysis_or_hypothesis_refs": [],
+            "other_context_refs": [
+              "R106-UKG-C15",
+              "R106-UKG-C16",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Verify exact statutory customer/request scope, demand and access alternatives; no speculative customer behavior.",
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-14",
+          "name": "Suppliers and inter-industry dependencies",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[13]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [
+                "R100-UKG-F2023-G",
+                "R100-UKG-F2024-G",
+                "R100-UKG-F2025-G"
+              ],
+              "revalidation_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C03",
+                "R100-UKG-C08"
+              ],
+              "held_exception_refs": [
+                "R100-UKG-C09"
+              ],
+              "analysis_or_hypothesis_refs": [
+                "R100-UKG-C11"
+              ],
+              "other_context_refs": []
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Evidence actual contracts, recharge basis and role dates; no procurement lead.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R106-UKG-F2024-D",
+              "R106-UKG-F2024-E",
+              "R106-UKG-F2024-F",
+              "R106-UKG-F2025-D",
+              "R106-UKG-F2025-E",
+              "R106-UKG-F2025-F",
+              "R106-UKG-F2026-D",
+              "R106-UKG-F2026-E",
+              "R106-UKG-F2026-F"
+            ],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C08",
+              "R106-UKG-C10",
+              "R106-UKG-C11"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C12",
+              "R106-UKG-C17"
+            ],
+            "analysis_or_hypothesis_refs": [],
+            "other_context_refs": [
+              "R106-UKG-C15",
+              "R106-UKG-C16",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Obtain named supplier legal identities and exact contract terms; distinguish license roles and intergovernment transactions.",
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-15",
+          "name": "Regulatory landscape and dated obligations",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[14]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [],
+              "revalidation_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C01",
+                "R100-UKG-C04",
+                "R100-UKG-C06",
+                "R100-UKG-C07",
+                "R100-UKG-C10"
+              ],
+              "held_exception_refs": [
+                "R100-UKG-C13"
+              ],
+              "analysis_or_hypothesis_refs": [],
+              "other_context_refs": [
+                "R100-UKG-C14"
+              ]
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Verify current statutory obligations, actors and accountability.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R106-UKG-FCY2023-K",
+              "R106-UKG-FCY2024-K",
+              "R106-UKG-FCY2025-K"
+            ],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C01",
+              "R106-UKG-C02",
+              "R106-UKG-C05",
+              "R106-UKG-C07",
+              "R106-UKG-C09"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C17"
+            ],
+            "analysis_or_hypothesis_refs": [],
+            "other_context_refs": [
+              "R106-UKG-C14",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Independent original legislation checks and framework governance interpretation; contextual rather than automatic code force.",
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-16",
+          "name": "Economic, societal and environmental forces",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[15]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [],
+              "revalidation_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C06"
+              ],
+              "held_exception_refs": [
+                "R100-UKG-C13"
+              ],
+              "analysis_or_hypothesis_refs": [
+                "R100-UKG-C11"
+              ],
+              "other_context_refs": []
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Use only compatible workforce/regulatory denominators; no force promotion.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C04",
+              "R106-UKG-C10"
+            ],
+            "held_exception_refs": [],
+            "analysis_or_hypothesis_refs": [],
+            "other_context_refs": [
+              "R106-UKG-C14",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Evaluate source-backed forces and actual impacts; no automatic news-to-force or target scores.",
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-17",
+          "name": "Technology and competitive disruption",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[16]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [],
+              "revalidation_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C10"
+              ],
+              "held_exception_refs": [
+                "R100-UKG-C13"
+              ],
+              "analysis_or_hypothesis_refs": [],
+              "other_context_refs": [
+                "R100-UKG-C14"
+              ]
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Retrieve current survey platform/dependencies/outcomes, vendor unknown.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C07",
+              "R106-UKG-C08",
+              "R106-UKG-C09",
+              "R106-UKG-C10"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C17"
+            ],
+            "analysis_or_hypothesis_refs": [],
+            "other_context_refs": [
+              "R106-UKG-C14",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Verify deployed status, vendor, architecture and outcome for TDR/AYR/cloud/Find Case Law/AI initiatives.",
+          "target_native_view": "Inside/Forces",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-18",
+          "name": "PESTLE, Five Forces, SWOT synthesis",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[17]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [],
+              "revalidation_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [],
+              "held_exception_refs": [
+                "R100-UKG-C13"
+              ],
+              "analysis_or_hypothesis_refs": [
+                "R100-UKG-C11"
+              ],
+              "other_context_refs": [
+                "R100-UKG-C14"
+              ]
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Independent analytical schedule and counterevidence, no scores.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [],
+            "held_exception_refs": [
+              "R106-UKG-C17"
+            ],
+            "analysis_or_hypothesis_refs": [],
+            "other_context_refs": [
+              "R106-UKG-C14",
+              "R106-UKG-C15",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Independent analytical models, comparators and counterevidence for all obligations; no unsupported scores.",
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-19",
+          "name": "Structural change and programmes",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[18]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [],
+              "revalidation_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C02",
+                "R100-UKG-C04",
+                "R100-UKG-C06",
+                "R100-UKG-C07",
+                "R100-UKG-C10"
+              ],
+              "held_exception_refs": [
+                "R100-UKG-C13"
+              ],
+              "analysis_or_hypothesis_refs": [
+                "R100-UKG-C11"
+              ],
+              "other_context_refs": []
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Verify GFiE transfer and audit/survey execution; no causality from counts.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R106-UKG-F2024-D",
+              "R106-UKG-F2024-E",
+              "R106-UKG-F2024-F",
+              "R106-UKG-F2024-J",
+              "R106-UKG-F2025-D",
+              "R106-UKG-F2025-E",
+              "R106-UKG-F2025-F",
+              "R106-UKG-F2025-J",
+              "R106-UKG-F2026-D",
+              "R106-UKG-F2026-E",
+              "R106-UKG-F2026-F",
+              "R106-UKG-F2026-J",
+              "R106-UKG-FCY2023-K",
+              "R106-UKG-FCY2024-K",
+              "R106-UKG-FCY2025-K"
+            ],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C02",
+              "R106-UKG-C04",
+              "R106-UKG-C05",
+              "R106-UKG-C07",
+              "R106-UKG-C08",
+              "R106-UKG-C09",
+              "R106-UKG-C10",
+              "R106-UKG-C11"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C06",
+              "R106-UKG-C12",
+              "R106-UKG-C17"
+            ],
+            "analysis_or_hypothesis_refs": [],
+            "other_context_refs": [
+              "R106-UKG-C14",
+              "R106-UKG-C16",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Confirm Parliament access and MOD records completion, FY27 programmes and measured effects.",
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-20",
+          "name": "Disclosed contracts, partnerships and commercial questions",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[19]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [],
+              "revalidation_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C08"
+              ],
+              "held_exception_refs": [
+                "R100-UKG-C09",
+                "R100-UKG-C13"
+              ],
+              "analysis_or_hypothesis_refs": [],
+              "other_context_refs": [
+                "R100-UKG-C14"
+              ]
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Obtain contracts, terms, lifecycle counterparties; cost not contract value.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R106-UKG-F2024-D",
+              "R106-UKG-F2024-E",
+              "R106-UKG-F2024-F",
+              "R106-UKG-F2025-D",
+              "R106-UKG-F2025-E",
+              "R106-UKG-F2025-F",
+              "R106-UKG-F2026-D",
+              "R106-UKG-F2026-E",
+              "R106-UKG-F2026-F"
+            ],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C02",
+              "R106-UKG-C07",
+              "R106-UKG-C08",
+              "R106-UKG-C09",
+              "R106-UKG-C10",
+              "R106-UKG-C11"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C12",
+              "R106-UKG-C17"
+            ],
+            "analysis_or_hypothesis_refs": [],
+            "other_context_refs": [
+              "R106-UKG-C14",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Exact award records and contract basis, dates, legal entity; clarify Microsoft reported amounts and committed vs actual.",
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-21",
+          "name": "Scenarios and decision triggers",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[20]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [],
+              "revalidation_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C06",
+                "R100-UKG-C10"
+              ],
+              "held_exception_refs": [
+                "R100-UKG-C13"
+              ],
+              "analysis_or_hypothesis_refs": [
+                "R100-UKG-C11"
+              ],
+              "other_context_refs": [
+                "R100-UKG-C14"
+              ]
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Independent decision triggers after conflict resolution.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C10"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C17"
+            ],
+            "analysis_or_hypothesis_refs": [],
+            "other_context_refs": [
+              "R106-UKG-C14",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Independent scenarios and triggers only after sufficient evidence; no buyer intent.",
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-22",
+          "name": "Temporal revision and conflicts",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[21]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [
+                "R100-UKG-F2023-A",
+                "R100-UKG-F2023-B",
+                "R100-UKG-F2023-C",
+                "R100-UKG-F2023-D",
+                "R100-UKG-F2023-E",
+                "R100-UKG-F2023-F",
+                "R100-UKG-F2023-G",
+                "R100-UKG-F2024-A",
+                "R100-UKG-F2024-B",
+                "R100-UKG-F2024-D",
+                "R100-UKG-F2024-E",
+                "R100-UKG-F2024-F",
+                "R100-UKG-F2024-G",
+                "R100-UKG-F2025-A",
+                "R100-UKG-F2025-B",
+                "R100-UKG-F2025-C",
+                "R100-UKG-F2025-D",
+                "R100-UKG-F2025-E",
+                "R100-UKG-F2025-F",
+                "R100-UKG-F2025-G"
+              ],
+              "revalidation_candidate_group_refs": [
+                "R100-UKG-F2024-C"
+              ],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C02",
+                "R100-UKG-C03",
+                "R100-UKG-C04",
+                "R100-UKG-C06",
+                "R100-UKG-C07",
+                "R100-UKG-C08"
+              ],
+              "held_exception_refs": [
+                "R100-UKG-C05",
+                "R100-UKG-C09",
+                "R100-UKG-C13"
+              ],
+              "analysis_or_hypothesis_refs": [
+                "R100-UKG-C11"
+              ],
+              "other_context_refs": [
+                "R100-UKG-C12"
+              ]
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Carry FY24 correction, FY23 supplier mismatch, FY25 totals/cash conflicts and lifecycle.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R106-UKG-F2024-A",
+              "R106-UKG-F2024-B",
+              "R106-UKG-F2024-C",
+              "R106-UKG-F2024-D",
+              "R106-UKG-F2024-E",
+              "R106-UKG-F2024-F",
+              "R106-UKG-F2024-G",
+              "R106-UKG-F2024-H",
+              "R106-UKG-F2024-J",
+              "R106-UKG-F2025-A",
+              "R106-UKG-F2025-B",
+              "R106-UKG-F2025-C",
+              "R106-UKG-F2025-D",
+              "R106-UKG-F2025-E",
+              "R106-UKG-F2025-F",
+              "R106-UKG-F2025-G",
+              "R106-UKG-F2025-H",
+              "R106-UKG-F2025-J",
+              "R106-UKG-F2026-A",
+              "R106-UKG-F2026-B",
+              "R106-UKG-F2026-C",
+              "R106-UKG-F2026-D",
+              "R106-UKG-F2026-E",
+              "R106-UKG-F2026-F",
+              "R106-UKG-F2026-G",
+              "R106-UKG-F2026-H",
+              "R106-UKG-F2026-J",
+              "R106-UKG-FCY2023-K",
+              "R106-UKG-FCY2024-K",
+              "R106-UKG-FCY2025-K"
+            ],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C04",
+              "R106-UKG-C05",
+              "R106-UKG-C07",
+              "R106-UKG-C08",
+              "R106-UKG-C11"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C06",
+              "R106-UKG-C12",
+              "R106-UKG-C13",
+              "R106-UKG-C17"
+            ],
+            "analysis_or_hypothesis_refs": [
+              "R106-UKG-C03"
+            ],
+            "other_context_refs": [
+              "R106-UKG-C14",
+              "R106-UKG-C15",
+              "R106-UKG-C16",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Resolve held denominator, period, unit/basis, contract and prior disclosure revision conflicts; track lifecycle/withdrawal.",
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-23",
+          "name": "Industry user journey and provenance",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[22]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [
+                "R100-UKG-F2023-A",
+                "R100-UKG-F2023-B",
+                "R100-UKG-F2023-C",
+                "R100-UKG-F2023-D",
+                "R100-UKG-F2023-E",
+                "R100-UKG-F2023-F",
+                "R100-UKG-F2023-G",
+                "R100-UKG-F2024-A",
+                "R100-UKG-F2024-B",
+                "R100-UKG-F2024-D",
+                "R100-UKG-F2024-E",
+                "R100-UKG-F2024-F",
+                "R100-UKG-F2024-G",
+                "R100-UKG-F2025-A",
+                "R100-UKG-F2025-B",
+                "R100-UKG-F2025-C",
+                "R100-UKG-F2025-D",
+                "R100-UKG-F2025-E",
+                "R100-UKG-F2025-F",
+                "R100-UKG-F2025-G"
+              ],
+              "revalidation_candidate_group_refs": [
+                "R100-UKG-F2024-C"
+              ],
+              "reported_fact_other_route_refs": [
+                "R100-UKG-C01",
+                "R100-UKG-C02",
+                "R100-UKG-C03",
+                "R100-UKG-C04",
+                "R100-UKG-C06",
+                "R100-UKG-C07",
+                "R100-UKG-C08",
+                "R100-UKG-C10"
+              ],
+              "held_exception_refs": [
+                "R100-UKG-C05",
+                "R100-UKG-C09",
+                "R100-UKG-C13"
+              ],
+              "analysis_or_hypothesis_refs": [
+                "R100-UKG-C11"
+              ],
+              "other_context_refs": [
+                "R100-UKG-C12",
+                "R100-UKG-C14"
+              ]
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Independent native graphic and evidence journey, hold contradictory charts.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [
+              "R106-UKG-F2024-A",
+              "R106-UKG-F2024-B",
+              "R106-UKG-F2024-C",
+              "R106-UKG-F2024-D",
+              "R106-UKG-F2024-E",
+              "R106-UKG-F2024-F",
+              "R106-UKG-F2024-G",
+              "R106-UKG-F2024-H",
+              "R106-UKG-F2024-J",
+              "R106-UKG-F2025-A",
+              "R106-UKG-F2025-B",
+              "R106-UKG-F2025-C",
+              "R106-UKG-F2025-D",
+              "R106-UKG-F2025-E",
+              "R106-UKG-F2025-F",
+              "R106-UKG-F2025-G",
+              "R106-UKG-F2025-H",
+              "R106-UKG-F2025-J",
+              "R106-UKG-F2026-A",
+              "R106-UKG-F2026-B",
+              "R106-UKG-F2026-C",
+              "R106-UKG-F2026-D",
+              "R106-UKG-F2026-E",
+              "R106-UKG-F2026-F",
+              "R106-UKG-F2026-G",
+              "R106-UKG-F2026-H",
+              "R106-UKG-F2026-J",
+              "R106-UKG-FCY2023-K",
+              "R106-UKG-FCY2024-K",
+              "R106-UKG-FCY2025-K"
+            ],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C04",
+              "R106-UKG-C05",
+              "R106-UKG-C07",
+              "R106-UKG-C08",
+              "R106-UKG-C09",
+              "R106-UKG-C10",
+              "R106-UKG-C11"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C06",
+              "R106-UKG-C12",
+              "R106-UKG-C13",
+              "R106-UKG-C17"
+            ],
+            "analysis_or_hypothesis_refs": [
+              "R106-UKG-C03"
+            ],
+            "other_context_refs": [
+              "R106-UKG-C14",
+              "R106-UKG-C15",
+              "R106-UKG-C16",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "Independent native view/evidence QA, suppress unverified or incomparable graphics.",
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-24",
+          "name": "Scope and independent release review",
+          "schedule_tier": "industry",
+          "prior_exact_R100_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+            "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[23]"
+          },
+          "applicability": "proposed applicable; no approved exclusion or current independent assessment",
+          "before": {
+            "prior_R100_after": {
+              "new_candidate_group_refs": [],
+              "revalidation_candidate_group_refs": [],
+              "reported_fact_other_route_refs": [],
+              "held_exception_refs": [
+                "R100-UKG-C05",
+                "R100-UKG-C09",
+                "R100-UKG-C13"
+              ],
+              "analysis_or_hypothesis_refs": [],
+              "other_context_refs": [
+                "R100-UKG-C14"
+              ]
+            },
+            "prior_remaining_action": {
+              "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+              "current": "Independent source/canonical/model/served QA/researcher/architect certification gates.",
+              "independent": "All independent admission, binding, model, served and review gates open."
+            },
+            "qualification": "All previous exact unresolved requirements retained; no independent closure assumed."
+          },
+          "after": {
+            "new_candidate_group_refs": [],
+            "revalidation_candidate_group_refs": [],
+            "reported_fact_other_route_refs": [
+              "R106-UKG-C01",
+              "R106-UKG-C02"
+            ],
+            "held_exception_refs": [
+              "R106-UKG-C17"
+            ],
+            "analysis_or_hypothesis_refs": [],
+            "other_context_refs": [
+              "R106-UKG-C16",
+              "R106-UKG-C18"
+            ]
+          },
+          "disposition": "Research candidate links only; no eligibility or gate pass",
+          "remaining_action": "All original/source, canonical, model, served and independent review stages open, no certification proof.",
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+            "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+            "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+            "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+            "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+            "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+          }
+        }
+      ],
+      "current_candidate_scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "independent_stages": {
+        "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+        "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+        "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+        "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+        "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+        "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+      }
+    }
+  },
+  "industry_before_after_fields": [
+    {
+      "field": "Identity and legal/reporting perimeter",
+      "domain": "Identity and legal/reporting perimeter",
+      "before": "Exact R100 industry matrix has prior role obligations; no TNA-specific exact URL/digest hit in current comparator. No independent assessment readback.",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+        "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+        "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+        "json_pointer": "$.industry_before_after_fields[0]"
+      },
+      "after_candidate": "TNA statutory non-ministerial department; central-government institutional classification, regional legal-printer and archive functions distinguished.",
+      "linked_evidence": [
+        "R106-UKG-C01",
+        "R106-UKG-C02",
+        "R106-UKG-C15"
+      ],
+      "applicability": "Proposed applicable; no approved exclusion",
+      "target_native_view": "Landscape/Evidence",
+      "potential_accurate_graphic_or_reason": "Legal and institutional role diagram with distinct Scottish and Welsh scopes; no SIC equivalence.",
+      "explanatory_wording_and_drill_down": "Legal and institutional role diagram with distinct Scottish and Welsh scopes; no SIC equivalence. Candidate status, exact primary revision/locator, period, basis and limitations accessible; no live graphic authored.",
+      "remaining_action": "Verify exact TNA and linked devolved/statutory printer remit, role overlaps and industry perimeter; retain all legacy requirements.",
+      "stages": {
+        "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+        "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+        "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+        "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+        "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+        "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+      }
+    },
+    {
+      "field": "Multi-period economics and reconciliation",
+      "domain": "Multi-period economics and reconciliation",
+      "before": "Exact R100 industry matrix has prior role obligations; no TNA-specific exact URL/digest hit in current comparator. No independent assessment readback.",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+        "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+        "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+        "json_pointer": "$.industry_before_after_fields[1]"
+      },
+      "after_candidate": "3 annual account periods, statutory operating income/costs and assets, financing, financial commitments, role expenses, FTE and income components with breaks.",
+      "linked_evidence": [
+        "R106-UKG-F2024-A",
+        "R106-UKG-F2024-B",
+        "R106-UKG-F2024-C",
+        "R106-UKG-F2024-D",
+        "R106-UKG-F2024-E",
+        "R106-UKG-F2024-F",
+        "R106-UKG-F2025-A",
+        "R106-UKG-F2025-B",
+        "R106-UKG-F2025-C",
+        "R106-UKG-F2025-D",
+        "R106-UKG-F2025-E",
+        "R106-UKG-F2025-F",
+        "R106-UKG-F2026-A",
+        "R106-UKG-F2026-B",
+        "R106-UKG-F2026-C",
+        "R106-UKG-F2026-D",
+        "R106-UKG-F2026-E",
+        "R106-UKG-F2026-F",
+        "R106-UKG-C03",
+        "R106-UKG-C13"
+      ],
+      "applicability": "Proposed applicable; no approved exclusion",
+      "target_native_view": "Inside/Evidence",
+      "potential_accurate_graphic_or_reason": "Three-year net expenditure bridge and separate income mix with one-off; no national GVA or unreviewed budget trend.",
+      "explanatory_wording_and_drill_down": "Three-year net expenditure bridge and separate income mix with one-off; no national GVA or unreviewed budget trend. Candidate status, exact primary revision/locator, period, basis and limitations accessible; no live graphic authored.",
+      "remaining_action": "Retrieve FY27 interim actual if available; preserve FY24–26 accounting scope and FY25 budget/capital ambiguity.",
+      "stages": {
+        "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+        "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+        "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+        "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+        "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+        "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+      }
+    },
+    {
+      "field": "Functions/customer and service flows",
+      "domain": "Functions/customer and service flows",
+      "before": "Exact R100 industry matrix has prior role obligations; no TNA-specific exact URL/digest hit in current comparator. No independent assessment readback.",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+        "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+        "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+        "json_pointer": "$.industry_before_after_fields[2]"
+      },
+      "after_candidate": "Physical custody, digital transfer, statutory publication, on-site and online access, FOI and licensing; scoped throughput and service outcomes.",
+      "linked_evidence": [
+        "R106-UKG-F2024-G",
+        "R106-UKG-F2024-H",
+        "R106-UKG-F2024-J",
+        "R106-UKG-F2025-G",
+        "R106-UKG-F2025-H",
+        "R106-UKG-F2025-J",
+        "R106-UKG-F2026-G",
+        "R106-UKG-F2026-H",
+        "R106-UKG-F2026-J",
+        "R106-UKG-FCY2023-K",
+        "R106-UKG-FCY2024-K",
+        "R106-UKG-FCY2025-K",
+        "R106-UKG-C04",
+        "R106-UKG-C05",
+        "R106-UKG-C06",
+        "R106-UKG-C07",
+        "R106-UKG-C08",
+        "R106-UKG-C09"
+      ],
+      "applicability": "Proposed applicable; no approved exclusion",
+      "target_native_view": "Landscape/Inside/Evidence",
+      "potential_accurate_graphic_or_reason": "Record-flow diagram and separate on-site/FOI service timelines; suppress incomparable accession count series.",
+      "explanatory_wording_and_drill_down": "Record-flow diagram and separate on-site/FOI service timelines; suppress incomparable accession count series. Candidate status, exact primary revision/locator, period, basis and limitations accessible; no live graphic authored.",
+      "remaining_action": "Map transfer/access/legal publication value chain, statutory controls and measured throughput with review.",
+      "stages": {
+        "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+        "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+        "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+        "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+        "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+        "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+      }
+    },
+    {
+      "field": "Leadership and accountability",
+      "domain": "Leadership and accountability",
+      "before": "Exact R100 industry matrix has prior role obligations; no TNA-specific exact URL/digest hit in current comparator. No independent assessment readback.",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+        "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+        "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+        "json_pointer": "$.industry_before_after_fields[3]"
+      },
+      "after_candidate": "Documented FY26 CEO/Keeper, Board/director roles and sponsor/accountability framework updated Oct 2026; no current personnel inference.",
+      "linked_evidence": [
+        "R106-UKG-C02",
+        "R106-UKG-C14"
+      ],
+      "applicability": "Proposed applicable; no approved exclusion",
+      "target_native_view": "Inside/Evidence",
+      "potential_accurate_graphic_or_reason": "Dated accountability roles, not unverified current officers.",
+      "explanatory_wording_and_drill_down": "Dated accountability roles, not unverified current officers. Candidate status, exact primary revision/locator, period, basis and limitations accessible; no live graphic authored.",
+      "remaining_action": "Current complete central-government participant and role population; TNA candidate binding not census closure.",
+      "stages": {
+        "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+        "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+        "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+        "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+        "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+        "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+      }
+    },
+    {
+      "field": "Technology and dependencies",
+      "domain": "Technology and dependencies",
+      "before": "Exact R100 industry matrix has prior role obligations; no TNA-specific exact URL/digest hit in current comparator. No independent assessment readback.",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+        "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+        "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+        "json_pointer": "$.industry_before_after_fields[4]"
+      },
+      "after_candidate": "TDR, Lawmaker, SharePoint, IMA, catalogue, LoRaWAN, preservation migration and risk controls; beta/planned vs actual.",
+      "linked_evidence": [
+        "R106-UKG-C09",
+        "R106-UKG-C10",
+        "R106-UKG-C14"
+      ],
+      "applicability": "Proposed applicable; no approved exclusion",
+      "target_native_view": "Inside/Forces/Evidence",
+      "potential_accurate_graphic_or_reason": "System architecture role flow with beta/plans dashed, known functions vs unknown suppliers.",
+      "explanatory_wording_and_drill_down": "System architecture role flow with beta/plans dashed, known functions vs unknown suppliers. Candidate status, exact primary revision/locator, period, basis and limitations accessible; no live graphic authored.",
+      "remaining_action": "Verify deployed status, vendor, architecture and outcome for TDR/AYR/cloud/Find Case Law/AI initiatives.",
+      "stages": {
+        "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+        "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+        "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+        "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+        "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+        "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+      }
+    },
+    {
+      "field": "Suppliers, customers, contracts and state",
+      "domain": "Suppliers, customers, contracts and state",
+      "before": "Exact R100 industry matrix has prior role obligations; no TNA-specific exact URL/digest hit in current comparator. No independent assessment readback.",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+        "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+        "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+        "json_pointer": "$.industry_before_after_fields[5]"
+      },
+      "after_candidate": "Ancestry, Findmypast, public bodies, named customer and dated contract categories; specific contract/legal identities or current performance held.",
+      "linked_evidence": [
+        "R106-UKG-F2024-E",
+        "R106-UKG-F2024-F",
+        "R106-UKG-F2025-E",
+        "R106-UKG-F2025-F",
+        "R106-UKG-F2026-E",
+        "R106-UKG-F2026-F",
+        "R106-UKG-C07",
+        "R106-UKG-C11",
+        "R106-UKG-C12"
+      ],
+      "applicability": "Proposed applicable; no approved exclusion",
+      "target_native_view": "Inside/Evidence",
+      "potential_accurate_graphic_or_reason": "Counterparty edges labelled stated service/date and separately closing stock. Do not turn contract amount into spend.",
+      "explanatory_wording_and_drill_down": "Counterparty edges labelled stated service/date and separately closing stock. Do not turn contract amount into spend. Candidate status, exact primary revision/locator, period, basis and limitations accessible; no live graphic authored.",
+      "remaining_action": "Exact award records and contract basis, dates, legal entity; clarify Microsoft reported amounts and committed vs actual.",
+      "stages": {
+        "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+        "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+        "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+        "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+        "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+        "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+      }
+    },
+    {
+      "field": "Dated strategy, forces, mechanisms/outcomes and uncertainty",
+      "domain": "Dated strategy, forces, mechanisms/outcomes and uncertainty",
+      "before": "Exact R100 industry matrix has prior role obligations; no TNA-specific exact URL/digest hit in current comparator. No independent assessment readback.",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+        "blob": "901d6c8f4383a1ccb08e74e6f67cfffee9b152b4",
+        "ref": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+        "json_pointer": "$.industry_before_after_fields[6]"
+      },
+      "after_candidate": "Dated archive relocation, MOD transfer and military record access service, published strategy, cyber and technology mechanisms; scope and comparative conflicts retained.",
+      "linked_evidence": [
+        "R106-UKG-C07",
+        "R106-UKG-C08",
+        "R106-UKG-C09",
+        "R106-UKG-C10",
+        "R106-UKG-C13",
+        "R106-UKG-C14",
+        "R106-UKG-C17"
+      ],
+      "applicability": "Proposed applicable; no approved exclusion",
+      "target_native_view": "Forces/Evidence",
+      "potential_accurate_graphic_or_reason": "Dated mechanism timeline with current outcomes and uncertainty, not causal scores.",
+      "explanatory_wording_and_drill_down": "Dated mechanism timeline with current outcomes and uncertainty, not causal scores. Candidate status, exact primary revision/locator, period, basis and limitations accessible; no live graphic authored.",
+      "remaining_action": "Resolve held denominator, period, unit/basis, contract and prior disclosure revision conflicts; track lifecycle/withdrawal.",
+      "stages": {
+        "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+        "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+        "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+        "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+        "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+        "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+      }
+    }
+  ],
+  "industry_role_census": {
+    "candidate_role": "The National Archives, UK non-ministerial official public-record custody, publication and archive-sector leadership enabling role; existing industry only",
+    "canonical_binding": "TNA legal/account scope and all relationships independent; no new shell or formal SIC mapping",
+    "material_populations": [
+      "UK record-owning public bodies, courts, inquiries and parliamentary archives; transfer per statutory requirements",
+      "Official publishing functions UK Parliament/Wales/Northern Ireland and supported Scottish office excluded from framework remit",
+      "DCMS, Treasury, Advisory Council and statutory assurance/oversight",
+      "Government departments as public/governance users and fee/recharge counterparties",
+      "Public reading room, digital, legal information and FOI users; commercial licensing/distributor partners",
+      "TNA permanent/other workforce and external digital, estates, preservation and facilities service categories",
+      "Wider archive-sector bodies, academic and voluntary partners; unknown/held exact material population"
+    ],
+    "qualification": "Role-only evidence enrichment; not complete population, not independent Source admission or official industry contribution"
+  },
+  "stages": {
+    "original_verification": "Open independent review of primary values, basis, dates, novelty and currentness; raw SHA researcher checked only",
+    "source_admission": "Open independent owner exact purpose, audience, operation, rights and lifecycle",
+    "canonical_binding": "Open existing industry role, TNA/accounting geography, counterparties and evidence IDs",
+    "model_acceptance": "Open independent reconciliation, counterevidence, inputs and reasoning",
+    "served_coverage": "Unchanged/unverified; independent native UX/HUS/evidence and withdrawal QA",
+    "certification_review": "Open independent scope, applicable obligations and current proof; no seal issued"
+  },
+  "counts": {
+    "groups": 30,
+    "new_candidate_groups": 30,
+    "revalidation_candidate_groups": 0,
+    "measure_positions": 191,
+    "context_items": 18,
+    "reported_fact_context_items": 9,
+    "exception_context_items": 4,
+    "exact_source_revisions": 4,
+    "requirements": 24,
+    "fields": 7,
+    "eligible_exact_reuse": 0,
+    "role_level_industry_enrichment_candidates": 1,
+    "new_enterprise_profiles": 0
+  },
+  "handoff": "P6.1/P6.2 research only, independent source/perimeter/model/native review. Current trusted assessment unavailable."
+}

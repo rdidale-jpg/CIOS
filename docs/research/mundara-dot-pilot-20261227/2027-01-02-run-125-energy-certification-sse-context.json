@@ -1,0 +1,980 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R125-SSE",
+  "group_links": [
+    {
+      "group_id": "R125-SSE-G-2023-TOTAL",
+      "requirement_ids": [
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F07",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F24",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P03"
+      ]
+    },
+    {
+      "group_id": "R125-SSE-G-2023-DOM",
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F07",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P03"
+      ]
+    },
+    {
+      "group_id": "R125-SSE-G-2023-CONS",
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F07",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F25",
+        "R77-SSE-M05",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-M13",
+        "R77-SSE-P01",
+        "R77-SSE-P06"
+      ]
+    },
+    {
+      "group_id": "R125-SSE-G-2024-TOTAL",
+      "requirement_ids": [
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F07",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F24",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P03"
+      ]
+    },
+    {
+      "group_id": "R125-SSE-G-2024-DOM",
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F07",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P03"
+      ]
+    },
+    {
+      "group_id": "R125-SSE-G-2024-CONS",
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F07",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F25",
+        "R77-SSE-M05",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-M13",
+        "R77-SSE-P01",
+        "R77-SSE-P06"
+      ]
+    },
+    {
+      "group_id": "R125-SSE-G-2025-TOTAL",
+      "requirement_ids": [
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F07",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F24",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P03"
+      ]
+    },
+    {
+      "group_id": "R125-SSE-G-2025-DOM",
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F07",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P03"
+      ]
+    },
+    {
+      "group_id": "R125-SSE-G-2025-CONS",
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F07",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F25",
+        "R77-SSE-M05",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-M13",
+        "R77-SSE-P01",
+        "R77-SSE-P06"
+      ]
+    },
+    {
+      "group_id": "R125-SSE-G-2026Q3-TOTAL",
+      "requirement_ids": [
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F07",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F24",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P03"
+      ]
+    },
+    {
+      "group_id": "R125-SSE-G-2026Q3-DOM",
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F07",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P03"
+      ]
+    },
+    {
+      "group_id": "R125-SSE-G-2026Q3-CONS",
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F07",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F25",
+        "R77-SSE-M05",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-M13",
+        "R77-SSE-P01",
+        "R77-SSE-P06"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R125-SSE-C-IDENTITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R125-SSE-G-2023-TOTAL",
+        "R125-SSE-G-2023-DOM",
+        "R125-SSE-G-2023-CONS",
+        "R125-SSE-G-2024-TOTAL",
+        "R125-SSE-G-2024-DOM",
+        "R125-SSE-G-2024-CONS",
+        "R125-SSE-G-2025-TOTAL",
+        "R125-SSE-G-2025-DOM",
+        "R125-SSE-G-2025-CONS",
+        "R125-SSE-G-2026Q3-TOTAL",
+        "R125-SSE-G-2026Q3-DOM",
+        "R125-SSE-G-2026Q3-CONS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-P01",
+        "R77-SSE-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-SSE-S-ARTICLE14",
+          "location": "PDF p2, licensee list row 18; p3 date and signature; paragraphs 1–4"
+        },
+        {
+          "source_id": "R125-SSE-S-LIC2025",
+          "location": "PDF p1 title and footnote, last updated 18 November 2025"
+        },
+        {
+          "source_id": "R125-SSE-S-QREMM26Q3",
+          "location": "PDF7/printed p6 §2.1–2.2 network/supplier matrix"
+        }
+      ],
+      "text": "The regulator’s QREMM reports classify SSE Airtricity within NI electricity suppliers, distinct from the physical NIE Networks operator and from gas distribution/supply areas. Article14 decision dated 26 September 2025 names SSE Airtricity Energy Supply (NI) Limited, company NI041956 at row 18; separate licence PDF title from 18 November 2025 says SSE Airtricity Energy Supply Ltd, previous name Airtricity Energy Supply Limited, name change effective 31 January 2014. This is evidence of scoped supplier-role and legal candidate, not independent current exact company binding or licence in force. No group consolidated, ROI, Great Britain supply or NI regulated gas company identity assumed."
+    },
+    {
+      "id": "R125-SSE-C-ARTICLE14",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R125-SSE-G-2023-TOTAL",
+        "R125-SSE-G-2023-DOM",
+        "R125-SSE-G-2023-CONS",
+        "R125-SSE-G-2024-TOTAL",
+        "R125-SSE-G-2024-DOM",
+        "R125-SSE-G-2024-CONS",
+        "R125-SSE-G-2025-TOTAL",
+        "R125-SSE-G-2025-DOM",
+        "R125-SSE-G-2025-CONS",
+        "R125-SSE-G-2026Q3-TOTAL",
+        "R125-SSE-G-2026Q3-DOM",
+        "R125-SSE-G-2026Q3-CONS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F20",
+        "R77-SSE-F22",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F26",
+        "R77-SSE-F29",
+        "R77-SSE-F30",
+        "R77-SSE-M02",
+        "R77-SSE-M06",
+        "R77-SSE-M07",
+        "R77-SSE-M13",
+        "R77-SSE-M20",
+        "R77-SSE-P01",
+        "R77-SSE-P03",
+        "R77-SSE-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-SSE-S-ARTICLE14",
+          "location": "PDF p2 numbered paragraphs 1–4 and p3 date; Schedule 1 A–C"
+        }
+      ],
+      "text": "Article14 final legal decision adds Condition 38B and modifies Conditions 27A and 28, stated effective from 4 February 2026. Mechanisms: website disclosure of electricity pricing details for small business customers, security-deposit alternatives and repayment information, and removing specific notice hurdles from deemed-contract non-domestic switching. These are regulatory requirements, not observations of SSE’s actual compliant process, tariff levels, software, signed contracts or realised performance."
+    },
+    {
+      "id": "R125-SSE-C-MIX-2023",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R125-SSE-G-2023-TOTAL",
+        "R125-SSE-G-2023-DOM",
+        "R125-SSE-G-2023-CONS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F07",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F24",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-SSE-S-AREMM23",
+          "location": "PDF p15 / printed p12, Table 3 SSE Airtricity Number/% credit and prepayment rows; Figure 6 SSE colour labels by segment"
+        }
+      ],
+      "text": "At 2023-12-31, domestic credit connections 95,913 and prepayment connections 45,592 within SSE Airtricity domestic total 141,505; Table 3 gives 68% and 32% shares of the supplier’s own domestic connections. Figure 6 instead gives SSE market share of each NI class, 20.9% credit and 11.9% prepayment, denominators all NI domestic credit 459,607 and all NI domestic prepayment 383,775 connections respectively. Distinct denominators, no addition of percentages or inference about consumer identities, unique people, tariffs, contract count or credit risk. Retained qualitative/context route to avoid over-splitting coherent group and competing attribute scopes."
+    },
+    {
+      "id": "R125-SSE-C-CONSUMPTION-2023",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R125-SSE-G-2023-TOTAL",
+        "R125-SSE-G-2023-DOM",
+        "R125-SSE-G-2023-CONS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F07",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F25",
+        "R77-SSE-M05",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-SSE-S-AREMM23",
+          "location": "PDF p13 / printed p10 Table 2 Total row, SSE Airtricity and Total Consumption, GWh columns; Figure 3 market share"
+        }
+      ],
+      "text": "Actual published total retail electricity consumption attributed to SSE Airtricity for 2023-01-01/2023-12-31 is 1,447 GWh; all NI suppliers 7,297 GWh. Share shown independently as 19.8%. Absolute flow is retained here as context because pinned structured vocabulary has energy_availability (not actual retail supplied/consumed electricity); do not substitute. Figures use exact displayed precision, totals/rounded shares may not recompute exactly. No price, margin, emissions or group revenue inference, no Q3 annualisation."
+    },
+    {
+      "id": "R125-SSE-C-MIX-2024",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R125-SSE-G-2024-TOTAL",
+        "R125-SSE-G-2024-DOM",
+        "R125-SSE-G-2024-CONS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F07",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F24",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-SSE-S-AREMM24",
+          "location": "PDF p15 / printed p14, Table 3 SSE Airtricity Number/% credit and prepayment rows; Figure 6 SSE colour labels by segment"
+        }
+      ],
+      "text": "At 2024-12-31, domestic credit connections 104,167 and prepayment connections 43,726 within SSE Airtricity domestic total 147,893; Table 3 gives 70% and 30% shares of the supplier’s own domestic connections. Figure 6 instead gives SSE market share of each NI class, 22.6% credit and 11.3% prepayment, denominators all NI domestic credit 461,018 and all NI domestic prepayment 387,965 connections respectively. Distinct denominators, no addition of percentages or inference about consumer identities, unique people, tariffs, contract count or credit risk. Retained qualitative/context route to avoid over-splitting coherent group and competing attribute scopes."
+    },
+    {
+      "id": "R125-SSE-C-CONSUMPTION-2024",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R125-SSE-G-2024-TOTAL",
+        "R125-SSE-G-2024-DOM",
+        "R125-SSE-G-2024-CONS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F07",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F25",
+        "R77-SSE-M05",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-SSE-S-AREMM24",
+          "location": "PDF p13 / printed p12 Table 2 Total row, SSE Airtricity and Total Consumption, GWh columns; Figure 3 market share"
+        }
+      ],
+      "text": "Actual published total retail electricity consumption attributed to SSE Airtricity for 2024-01-01/2024-12-31 is 1,224 GWh; all NI suppliers 7,272 GWh. Share shown independently as 16.8%. Absolute flow is retained here as context because pinned structured vocabulary has energy_availability (not actual retail supplied/consumed electricity); do not substitute. Figures use exact displayed precision, totals/rounded shares may not recompute exactly. No price, margin, emissions or group revenue inference, no Q3 annualisation."
+    },
+    {
+      "id": "R125-SSE-C-MIX-2025",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R125-SSE-G-2025-TOTAL",
+        "R125-SSE-G-2025-DOM",
+        "R125-SSE-G-2025-CONS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F07",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F24",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-SSE-S-AREMM25",
+          "location": "PDF p16 / printed p15, Table 3 SSE Airtricity Number/% credit and prepayment rows; Figure 6 SSE colour labels by segment"
+        }
+      ],
+      "text": "At 2025-12-31, domestic credit connections 89,647 and prepayment connections 44,097 within SSE Airtricity domestic total 133,744; Table 3 gives 67% and 33% shares of the supplier’s own domestic connections. Figure 6 instead gives SSE market share of each NI class, 19.4% credit and 11.3% prepayment, denominators all NI domestic credit 463,077 and all NI domestic prepayment 390,752 connections respectively. Distinct denominators, no addition of percentages or inference about consumer identities, unique people, tariffs, contract count or credit risk. Retained qualitative/context route to avoid over-splitting coherent group and competing attribute scopes."
+    },
+    {
+      "id": "R125-SSE-C-CONSUMPTION-2025",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R125-SSE-G-2025-TOTAL",
+        "R125-SSE-G-2025-DOM",
+        "R125-SSE-G-2025-CONS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F07",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F25",
+        "R77-SSE-M05",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-SSE-S-AREMM25",
+          "location": "PDF p14 / printed p13 Table 2 Total row, SSE Airtricity and Total Consumption, GWh columns; Figure 3 market share"
+        }
+      ],
+      "text": "Actual published total retail electricity consumption attributed to SSE Airtricity for 2025-01-01/2025-12-31 is 1,180 GWh; all NI suppliers 7,272 GWh. Share shown independently as 16.2%. Absolute flow is retained here as context because pinned structured vocabulary has energy_availability (not actual retail supplied/consumed electricity); do not substitute. Figures use exact displayed precision, totals/rounded shares may not recompute exactly. No price, margin, emissions or group revenue inference, no Q3 annualisation."
+    },
+    {
+      "id": "R125-SSE-C-MIX-2026Q3",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R125-SSE-G-2026Q3-TOTAL",
+        "R125-SSE-G-2026Q3-DOM",
+        "R125-SSE-G-2026Q3-CONS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F07",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F24",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-SSE-S-QREMM26Q3",
+          "location": "PDF p14 / printed p13, Table 3 SSE Airtricity Number/% credit and prepayment rows; Figure 6 SSE colour labels by segment"
+        }
+      ],
+      "text": "At 2026-09-30, domestic credit connections 79,826 and prepayment connections 42,406 within SSE Airtricity domestic total 122,232; Table 3 gives 65% and 35% shares of the supplier’s own domestic connections. Figure 6 instead gives SSE market share of each NI class, 17.2% credit and 10.8% prepayment, denominators all NI domestic credit 464,799 and all NI domestic prepayment 393,909 connections respectively. Distinct denominators, no addition of percentages or inference about consumer identities, unique people, tariffs, contract count or credit risk. Retained qualitative/context route to avoid over-splitting coherent group and competing attribute scopes."
+    },
+    {
+      "id": "R125-SSE-C-CONSUMPTION-2026Q3",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R125-SSE-G-2026Q3-TOTAL",
+        "R125-SSE-G-2026Q3-DOM",
+        "R125-SSE-G-2026Q3-CONS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F07",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F25",
+        "R77-SSE-M05",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-SSE-S-QREMM26Q3",
+          "location": "PDF p12 / printed p11 Table 2 Total row, SSE Airtricity and Total Consumption, GWh columns; Figure 3 market share"
+        }
+      ],
+      "text": "Actual published total retail electricity consumption attributed to SSE Airtricity for 2026-07-01/2026-09-30 is 254.8 GWh; all NI suppliers 1,663.0 GWh. Share shown independently as 15.3%. Absolute flow is retained here as context because pinned structured vocabulary has energy_availability (not actual retail supplied/consumed electricity); do not substitute. Figures use exact displayed precision, totals/rounded shares may not recompute exactly. No price, margin, emissions or group revenue inference, no Q3 annualisation."
+    },
+    {
+      "id": "R125-SSE-C-MARKET-EVOLUTION",
+      "kind": "analysis",
+      "group_ids": [
+        "R125-SSE-G-2023-TOTAL",
+        "R125-SSE-G-2023-DOM",
+        "R125-SSE-G-2023-CONS",
+        "R125-SSE-G-2024-TOTAL",
+        "R125-SSE-G-2024-DOM",
+        "R125-SSE-G-2024-CONS",
+        "R125-SSE-G-2025-TOTAL",
+        "R125-SSE-G-2025-DOM",
+        "R125-SSE-G-2025-CONS",
+        "R125-SSE-G-2026Q3-TOTAL",
+        "R125-SSE-G-2026Q3-DOM",
+        "R125-SSE-G-2026Q3-CONS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F07",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-F27",
+        "R77-SSE-F29",
+        "R77-SSE-M05",
+        "R77-SSE-M06",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-M10",
+        "R77-SSE-M12",
+        "R77-SSE-M13",
+        "R77-SSE-M18",
+        "R77-SSE-P01",
+        "R77-SSE-P03",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-SSE-S-AREMM23",
+          "location": "PDF p11 / printed p8 Table 1, Figure 1; PDF p15 / printed p12 Table 3, Figure 5"
+        },
+        {
+          "source_id": "R125-SSE-S-AREMM24",
+          "location": "PDF p11 / printed p10 Table 1, Figure 1; PDF p15 / printed p14 Table 3, Figure 5"
+        },
+        {
+          "source_id": "R125-SSE-S-AREMM25",
+          "location": "PDF p12 / printed p11 Table 1, Figure 1; PDF p16 / printed p15 Table 3, Figure 5"
+        },
+        {
+          "source_id": "R125-SSE-S-QREMM26Q3",
+          "location": "PDF p10 / printed p9 Table 1, Figure 1; PDF p14 / printed p13 Table 3, Figure 5"
+        }
+      ],
+      "text": "Within the fixed reported NI electricity supplier label, all connections rose between calendar-year-end 2023 and 2024 and then fell by year-end 2025 and latest September 2026; the domestic subset follows a similar broad sequence. The annual all-retail consumption-share series falls from 19.8% in CY2023 to 16.8% in CY2024 and 16.2% in CY2025. Q3 2026 consumption-share 15.3% is a seasonal quarterly flow, not another full year. These observations do not establish commercial causation; customer switching origins/destinations, renewals, profitability, customer retention investment and pricing strategy remain unverified."
+    },
+    {
+      "id": "R125-SSE-C-RIVALS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R125-SSE-G-2023-TOTAL",
+        "R125-SSE-G-2024-TOTAL",
+        "R125-SSE-G-2025-TOTAL",
+        "R125-SSE-G-2026Q3-TOTAL"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F07",
+        "R77-SSE-F23",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-F27",
+        "R77-SSE-F29",
+        "R77-SSE-F30",
+        "R77-SSE-M06",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M13",
+        "R77-SSE-M18",
+        "R77-SSE-P01",
+        "R77-SSE-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-SSE-S-AREMM24",
+          "location": "PDF p11 / printed p10 §3.3 and Table 1 competitor columns"
+        },
+        {
+          "source_id": "R125-SSE-S-QREMM26Q3",
+          "location": "PDF p10 / printed p9 §3.3 and Table 1 competitor columns"
+        }
+      ],
+      "text": "UR reports Share Energy entered September 2024 and Electric Ireland announced a domestic exit in May 2024; Q3 2026 report states the latter completed domestic exit May 2026 while remaining active in I&C. Competitor identities and aggregate market context only; no assumption of direct SSE customer transfer, deal, strategy, marketing success or buyer intentions. The incumbent Power NI is different from SSE Airtricity and NIE Networks is the network operator."
+    },
+    {
+      "id": "R125-SSE-C-NATIVE",
+      "kind": "presentation",
+      "group_ids": [
+        "R125-SSE-G-2023-TOTAL",
+        "R125-SSE-G-2023-DOM",
+        "R125-SSE-G-2023-CONS",
+        "R125-SSE-G-2024-TOTAL",
+        "R125-SSE-G-2024-DOM",
+        "R125-SSE-G-2024-CONS",
+        "R125-SSE-G-2025-TOTAL",
+        "R125-SSE-G-2025-DOM",
+        "R125-SSE-G-2025-CONS",
+        "R125-SSE-G-2026Q3-TOTAL",
+        "R125-SSE-G-2026Q3-DOM",
+        "R125-SSE-G-2026Q3-CONS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F07",
+        "R77-SSE-F21",
+        "R77-SSE-F25",
+        "R77-SSE-M01",
+        "R77-SSE-M05",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P03",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-SSE-S-AREMM23",
+          "location": "PDF p11 / printed p8 Table 1/Figure 1; PDF p15 / printed p12 Table 3/Figure 5; PDF p13 / printed p10 Table 2/Figure 3"
+        },
+        {
+          "source_id": "R125-SSE-S-AREMM24",
+          "location": "PDF p11 / printed p10 Table 1/Figure 1; PDF p15 / printed p14 Table 3/Figure 5; PDF p13 / printed p12 Table 2/Figure 3"
+        },
+        {
+          "source_id": "R125-SSE-S-AREMM25",
+          "location": "PDF p12 / printed p11 Table 1/Figure 1; PDF p16 / printed p15 Table 3/Figure 5; PDF p14 / printed p13 Table 2/Figure 3"
+        },
+        {
+          "source_id": "R125-SSE-S-QREMM26Q3",
+          "location": "PDF p10 / printed p9 Table 1/Figure 1; PDF p14 / printed p13 Table 3/Figure 5; PDF p12 / printed p11 Table 2/Figure 3"
+        }
+      ],
+      "text": "Candidate native Landscape: two-line point-stock chart for all and domestic SSE NI electricity connections with separate NI market-share small multiples; explicitly label domestic as subset and mark quarter-end observation. Consumption annual share chart for 2023/24/25 with a detached Q3 2026 point and noncomparable warning, no connecting annual and quarter values. Inside: regulator-defined customer segments/roles table (domestic credit/prepayment, industrial/commercial, NIE Networks data role), with date, denominator, exact PDF table/figure, independent Source review and limitations drill-down. Forces: dated competitive events and small-business licence obligations in separate lanes, no scores or causal graphics. No graphic published by Research Dot."
+    },
+    {
+      "id": "R125-SSE-C-INDUSTRY",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R125-SSE-G-2023-TOTAL",
+        "R125-SSE-G-2023-DOM",
+        "R125-SSE-G-2023-CONS",
+        "R125-SSE-G-2024-TOTAL",
+        "R125-SSE-G-2024-DOM",
+        "R125-SSE-G-2024-CONS",
+        "R125-SSE-G-2025-TOTAL",
+        "R125-SSE-G-2025-DOM",
+        "R125-SSE-G-2025-CONS",
+        "R125-SSE-G-2026Q3-TOTAL",
+        "R125-SSE-G-2026Q3-DOM",
+        "R125-SSE-G-2026Q3-CONS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F07",
+        "R77-SSE-F08",
+        "R77-SSE-F23",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-F29",
+        "R77-SSE-M05",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-P01",
+        "R77-SSE-P03",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-SSE-S-AREMM23",
+          "location": "PDF p11 / printed p8 Table 1/Figure 1, all suppliers and totals; PDF p13 / printed p10 Table 2/Figure 3; network supplier perimeter"
+        },
+        {
+          "source_id": "R125-SSE-S-AREMM24",
+          "location": "PDF p11 / printed p10 Table 1/Figure 1, all suppliers and totals; PDF p13 / printed p12 Table 2/Figure 3; network supplier perimeter"
+        },
+        {
+          "source_id": "R125-SSE-S-AREMM25",
+          "location": "PDF p12 / printed p11 Table 1/Figure 1, all suppliers and totals; PDF p14 / printed p13 Table 2/Figure 3; network supplier perimeter"
+        },
+        {
+          "source_id": "R125-SSE-S-QREMM26Q3",
+          "location": "PDF p10 / printed p9 Table 1/Figure 1, all suppliers and totals; PDF p12 / printed p11 Table 2/Figure 3; network supplier perimeter"
+        }
+      ],
+      "text": "Industry handoff: NI retail electricity supply is a UK electricity market subperimeter, not Great Britain. Connection counts and usage shares distinguish customer stock and GWh flow; domestic is a subset of total. NIE Networks operates the physical distribution role/returns data; retail suppliers form a separate role census. No sum of stock and flow, no sum of all/domestic, no inferred UK total or GVA contribution, no treatment of supply shares as enterprise revenue. Keep NI gas, ROI, GB and group accounts separate."
+    },
+    {
+      "id": "R125-SSE-C-RIGHTS",
+      "kind": "context",
+      "group_ids": [
+        "R125-SSE-G-2023-TOTAL",
+        "R125-SSE-G-2023-DOM",
+        "R125-SSE-G-2023-CONS",
+        "R125-SSE-G-2024-TOTAL",
+        "R125-SSE-G-2024-DOM",
+        "R125-SSE-G-2024-CONS",
+        "R125-SSE-G-2025-TOTAL",
+        "R125-SSE-G-2025-DOM",
+        "R125-SSE-G-2025-CONS",
+        "R125-SSE-G-2026Q3-TOTAL",
+        "R125-SSE-G-2026Q3-DOM",
+        "R125-SSE-G-2026Q3-CONS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F24",
+        "R77-SSE-P01",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-SSE-S-URRIGHTS",
+          "location": "Main content: Crown copyright permissions, attribution, Open Government Licence v3.0 and exemptions"
+        }
+      ],
+      "text": "Public regulator-published originals are candidate material under site Crown copyright/Open Government Licence terms. Attribution to Utility Regulator and exact report title/date and OGL required; NIEN data-source credit retained. No source admission or proof of permitted downstream use; no report copies, logos, personal data, original chart images, source redistribution or third-party protected documents in research artifacts. Independent Source owner must check intended operation, audience, rights exceptions and lifecycle."
+    },
+    {
+      "id": "R125-SSE-C-HOLD-PERIMETER",
+      "kind": "exception",
+      "group_ids": [
+        "R125-SSE-G-2023-TOTAL",
+        "R125-SSE-G-2023-DOM",
+        "R125-SSE-G-2023-CONS",
+        "R125-SSE-G-2024-TOTAL",
+        "R125-SSE-G-2024-DOM",
+        "R125-SSE-G-2024-CONS",
+        "R125-SSE-G-2025-TOTAL",
+        "R125-SSE-G-2025-DOM",
+        "R125-SSE-G-2025-CONS",
+        "R125-SSE-G-2026Q3-TOTAL",
+        "R125-SSE-G-2026Q3-DOM",
+        "R125-SSE-G-2026Q3-CONS"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-P01",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R125-SSE-S-ARTICLE14",
+          "location": "PDF p2 row 18 legal licensee and paragraphs 1–4"
+        },
+        {
+          "source_id": "R125-SSE-S-LIC2025",
+          "location": "PDF p1 licence title and footnote, date 18 November 2025"
+        }
+      ],
+      "text": "HOLD current legal identity/licence: September Article14 notice names SSE Airtricity Energy Supply (NI) Limited NI041956; November 2025 consolidation shorter wording and earlier than stated 4 February 2026 effective change. Do not stitch documents into invented current legal instrument, assert legal name current, confirm legal registry status or use 2023–26 statistic as proof of company-group perimeter. Require exact current registry/licensee mapping and effective instrument/serving checks."
+    },
+    {
+      "id": "R125-SSE-C-HOLD-FINANCE",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F09",
+        "R77-SSE-F13",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-M05",
+        "R77-SSE-M09",
+        "R77-SSE-M13",
+        "R77-SSE-P02",
+        "R77-SSE-P04",
+        "R77-SSE-P06",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [],
+      "text": "HOLD financial/operating completeness: actual NI electricity supply statutory reporting scope and group reconciliation, revenue by tariff/customer type, margin/hedging, operating cost and working-capital metrics, actual customer turnover/churn and latest group interim/three annual statutory periods still unresolved or independently unreviewed. These connection/consumption statistical periods do not substitute for SSE reporting periods or UK GDP/GVA."
+    },
+    {
+      "id": "R125-SSE-C-HOLD-CONTROLS",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F13",
+        "R77-SSE-F14",
+        "R77-SSE-F15",
+        "R77-SSE-F16",
+        "R77-SSE-F17",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-F28",
+        "R77-SSE-F31",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M12",
+        "R77-SSE-M16",
+        "R77-SSE-M17",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-P03",
+        "R77-SSE-P05",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [],
+      "text": "HOLD operational depth: current named leadership/control owners, actual tariff publication process and security-deposit/switching compliance; current CRM/billing/meter/data architecture and vendor/contract state, service quality, risks, workforce and cyber assurance. Regulator reports roles and stated requirements, not current delivery evidence. No implied quoted contract or tenant/customer identity."
+    },
+    {
+      "id": "R125-SSE-C-HOLD-PRIOR",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F04",
+        "R77-SSE-F24",
+        "R77-SSE-P01",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [],
+      "text": "Earlier exact retained Q2 2026 QREMM candidate pair (R53/R101; EN-RP historical coordinate retained, eligibility unproven) and R83 Shetland directions/determination prior exact source captures were not repeated or added. UK ETS public landing index remains prior hold/unsupported XLSX route; no underlying file retrieved. Preserve every earlier hold, including ONS query-bearing workbook and R119 corrected-licence/implementation hold. The current AREMM originals and Q3 are distinct exact revisions; no canonical novelty assertion or reopened held source."
+    },
+    {
+      "id": "R125-SSE-C-HOLD-REVIEW",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F24",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [],
+      "text": "Actual trusted accepted atomic assessment/live model, canonical, served coverage and certification readback for SSE unavailable to this mission. Independent original verification and novelty, Source owner operation/rights/lifecycle, canonical subject/scope acceptance, semantic model and served proof each remain distinct. Do not calculate readiness or hours-to-certification. Candidate counts are not production receipts."
+    }
+  ]
+}

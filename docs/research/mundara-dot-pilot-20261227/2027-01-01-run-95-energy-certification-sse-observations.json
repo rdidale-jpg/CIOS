@@ -1,0 +1,168 @@
+{
+  "records": [
+    {
+      "id": "R95-SSE-G-GG-LEGAL",
+      "enterprise": "SSE",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "registered_company_number",
+          "scope": "Greater Gabbard Offshore Winds Limited (04985731)",
+          "period": "2027-01-01",
+          "basis": "Companies House registered legal identity",
+          "unit": "company_number",
+          "value": "04985731"
+        },
+        {
+          "metric": "legal_entity_status",
+          "scope": "Greater Gabbard Offshore Winds Limited (04985731)",
+          "period": "2027-01-01",
+          "basis": "Companies House current registry record",
+          "unit": "status",
+          "value": "active"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-GG-REG",
+          "location": "Company overview: company number, status"
+        }
+      ]
+    },
+    {
+      "id": "R95-SSE-G-NF-LEGAL",
+      "enterprise": "SSE",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "registered_company_number",
+          "scope": "North Falls Offshore Wind Farm Limited (12435947)",
+          "period": "2027-01-01",
+          "basis": "Companies House registered legal identity",
+          "unit": "company_number",
+          "value": "12435947"
+        },
+        {
+          "metric": "legal_entity_status",
+          "scope": "North Falls Offshore Wind Farm Limited (12435947)",
+          "period": "2027-01-01",
+          "basis": "Companies House current registry record",
+          "unit": "status",
+          "value": "active"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-NF-REG",
+          "location": "Company overview: company number, status"
+        }
+      ]
+    },
+    {
+      "id": "R95-SSE-G-NF-H-LEGAL",
+      "enterprise": "SSE",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "registered_company_number",
+          "scope": "North Falls Offshore Wind Farm Holdco Limited (12430982)",
+          "period": "2027-01-01",
+          "basis": "Companies House registered legal identity",
+          "unit": "company_number",
+          "value": "12430982"
+        },
+        {
+          "metric": "legal_entity_status",
+          "scope": "North Falls Offshore Wind Farm Holdco Limited (12430982)",
+          "period": "2027-01-01",
+          "basis": "Companies House current registry record",
+          "unit": "status",
+          "value": "active"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-NF-H-REG",
+          "location": "Company overview: company number, status"
+        }
+      ]
+    },
+    {
+      "id": "R95-SSE-G-GG-OPERATING",
+      "enterprise": "SSE",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "electricity_generation_capacity",
+          "scope": "Greater Gabbard operational wind farm (gross project)",
+          "period": "2026-05-15",
+          "basis": "Issuer reported gross operational wind farm capacity",
+          "unit": "MW",
+          "value": "504"
+        },
+        {
+          "metric": "ownership_stake",
+          "scope": "Greater Gabbard operational wind farm (gross project)",
+          "period": "2026-05-15",
+          "basis": "Issuer stated SSE share in joint venture; denominator: total project joint venture ownership",
+          "unit": "percent",
+          "value": "50"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-NF-SSE",
+          "location": "Second paragraph: existing operational Greater Gabbard wind farm capacity and ownership"
+        }
+      ]
+    },
+    {
+      "id": "R95-SSE-G-NF-SSE-STAKE",
+      "enterprise": "SSE",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "ownership_stake",
+          "scope": "North Falls development joint venture; SSE ownership interest",
+          "period": "2026-05-15",
+          "basis": "Issuer stated SSE share in development joint venture; denominator: total project joint venture ownership",
+          "unit": "percent",
+          "value": "50"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-NF-SSE",
+          "location": "Second paragraph: North Falls development joint venture ownership"
+        }
+      ]
+    },
+    {
+      "id": "R95-SSE-G-GG-EIB-CAB",
+      "enterprise": "SSE",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "climate_awareness_bond_allocation",
+          "scope": "Greater Gabbard gross generation project; external EIB lender allocation",
+          "period": "2015-01-01/2015-06-30",
+          "basis": "EIB H1 allocation from its climate awareness bond portfolio to project 20100228, not SSE cash",
+          "unit": "EUR million",
+          "value": "466"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R95-SSE-S-EIB-CAB",
+          "location": "PDF p2 project vignette; p3 allocations H1 2015 table row 7 reference 20100228"
+        }
+      ]
+    }
+  ]
+}

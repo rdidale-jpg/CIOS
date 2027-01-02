@@ -1,0 +1,2747 @@
+{
+  "run_index": 128,
+  "wave": 7,
+  "scheduled_slot_local": "2027-01-02T12:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+  "exact_expected_parent": "a51a866d9e6b204fdb08377ccea5dcca2159f1cc",
+  "proposed_calibration_only": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research candidates only. No independent current Source decision, semantic acceptance, canonical/model readback, served coverage, certification, production or schedule mutation.",
+  "qualification": "Six coherent independently assessable class-year monetary candidate groups / 14 metric positions from exact Parliamentary class-accounting PDF rows, signed £000 integer to GBP million Decimal, all current Source/semantic review gates open; broader HMRC SIC scope contextual/hold only.",
+  "sources": [
+    {
+      "source_id": "R128-UKB-S-FSCS26",
+      "url": "https://assets.publishing.service.gov.uk/media/6a44d127fa72f76532a4e490/Class_Statements_25-26.pdf",
+      "sha256": "ff58e7a84579243525d204ac8ce92ac0d5bed82e8a949e62c2b5ad8774c04e80",
+      "publisher": "Financial Services Compensation Scheme; official parliamentary publication via HM Treasury",
+      "title": "Financial Services Compensation Scheme Class Statements 2025/26 (HC 324 part ii)",
+      "original_title": "Financial Services Compensation Scheme Class Statements 2025/26 (HC 324 part ii)",
+      "publication_date": "2026-07-02",
+      "retrieval_date": "2027-01-02",
+      "retrieved_at_utc": [
+        "2027-01-02T12:07:13.341375+00:00",
+        "2027-01-02T12:07:13.399138+00:00"
+      ],
+      "http_status": [
+        200,
+        200
+      ],
+      "final_url": "https://assets.publishing.service.gov.uk/media/6a44d127fa72f76532a4e490/Class_Statements_25-26.pdf",
+      "media_type": "application/pdf",
+      "raw_bytes": 977878,
+      "double_capture_stable": true,
+      "double_capture_sha256": [
+        "ff58e7a84579243525d204ac8ce92ac0d5bed82e8a949e62c2b5ad8774c04e80",
+        "ff58e7a84579243525d204ac8ce92ac0d5bed82e8a949e62c2b5ad8774c04e80"
+      ],
+      "original_locator": "Physical PDF p4 OGL v3.0; §06 table physical pages [26] / printed [26, 27]; §07 notes and commentary; direct attachment confirmed by official HM Treasury page",
+      "scope": "FSCS statutory class fund movements; Deposits SA01 (PRA) and Home Finance Intermediation CLHFI1 (FCA), not the whole financial industry",
+      "source_status": "new original candidate not admitted; independent Source, lifecycle, semantic and canonical review open",
+      "rights_licence": "Crown copyright 2026, Open Government Licence v3.0 except third-party material; physical PDF p4; publisher numerical facts only.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lawful_acquisition": "Direct anonymous original government attachment / public official page; no access workaround, direct exact URLs; public rights notice verified, exclusions preserved. Research only, no independent CIOS permission or activation.",
+      "operation_purpose_audience": "Owner private minimal-fact research and independent handoff candidate; no raw reproduction, publication, entitlement, grant or production operation. Independent exact purpose/audience/operation authorisation still required.",
+      "lifecycle": "Current capture exact revision rehashed; independent source currentness, permitted use, withdrawal/supersession screening and eligibility decision open; no invented expiry.",
+      "limitations": "Signed reported class movements, statutory accounting rules not IFRS or payer-specific bank results. Separate recognition bases; no pure cash recoveries, levy invoice or bank GVA. Dash not zero. Official publisher OGL only; exact present CIOS Source decision and semantic plan HOLD, currently outside finite category prefix.",
+      "retained_exact_source_comparison": [],
+      "selectors": [
+        {
+          "group_id": "R128-UKB-F-FSCS-SA01-FY2026",
+          "source_id": "R128-UKB-S-FSCS26",
+          "sha256": "ff58e7a84579243525d204ac8ce92ac0d5bed82e8a949e62c2b5ad8774c04e80",
+          "metric": "fscs_class_compensation_and_interest_fund_movement",
+          "page": 26,
+          "physical_pdf_page": 26,
+          "printed_page": 26,
+          "row_identity_physical_page": 26,
+          "caption": "06 Class Statements; Fund movements for the year ended 31 March 2026",
+          "row_subject": "Deposits",
+          "class_code": "SA01",
+          "row_position": 1,
+          "column_or_narrative_label": "Compensation & interest",
+          "period_column": "2025/26",
+          "period": "2025-04-01/2026-03-31",
+          "displayed_original_value": "(1,223)",
+          "displayed_original_unit": "£’000",
+          "signed_displayed_integer": "-1223",
+          "value": "-1.223",
+          "unit": "GBP million",
+          "scope": "United Kingdom; Financial Services Compensation Scheme statutory PRA Deposits funding class SA01 (covered deposit takers including credit unions); class fund movements, not bank issuer or deposit stock",
+          "basis": "FSCS Class Statements; compensation and interest fund movement as printed in £ thousands; compensation recognised when eligibility and amount known, deposit default at firm declaration; negative is outflow; not pure cash compensation or bank expense",
+          "locator": "Physical PDF p26 (printed p26); §06 Fund movements for year ended 31 March 2026; Deposits SA01; Compensation & interest, 2025/26 column, £’000, displayed (1,223); §07 Note 2 accounting policies",
+          "recognition_note_physical_pages": [
+            27,
+            28,
+            29,
+            30
+          ],
+          "normalization": "Parentheses preserve negative signed class fund movement; exact displayed £ thousands integer divided by 1000 using Decimal; no added precision or inferred zero.",
+          "qa": "pdftotext -layout row/column extraction and visual side-by-side PDF page verification; latest comparator matches where provided; independent source/semantic review open"
+        },
+        {
+          "group_id": "R128-UKB-F-FSCS-SA01-FY2026",
+          "source_id": "R128-UKB-S-FSCS26",
+          "sha256": "ff58e7a84579243525d204ac8ce92ac0d5bed82e8a949e62c2b5ad8774c04e80",
+          "metric": "fscs_class_levies_received_fund_movement",
+          "page": 26,
+          "physical_pdf_page": 26,
+          "printed_page": 27,
+          "row_identity_physical_page": 26,
+          "caption": "06 Class Statements; Fund movements for the year ended 31 March 2026",
+          "row_subject": "Deposits",
+          "class_code": "SA01",
+          "row_position": 1,
+          "column_or_narrative_label": "Levies received",
+          "period_column": "2025/26",
+          "period": "2025-04-01/2026-03-31",
+          "displayed_original_value": "27,945",
+          "displayed_original_unit": "£’000",
+          "signed_displayed_integer": "27945",
+          "value": "27.945",
+          "unit": "GBP million",
+          "scope": "United Kingdom; Financial Services Compensation Scheme statutory PRA Deposits funding class SA01 (covered deposit takers including credit unions); class fund movements, not bank issuer or deposit stock",
+          "basis": "FSCS Class Statements historical-cost class accounting; levies credited on cash receipt, refunds and remissions on payment; signed amount as printed in £ thousands; not gross annual levy assessment, IFRS revenue or bank tax",
+          "locator": "Physical PDF p26 (printed p27); §06 Fund movements for year ended 31 March 2026; Deposits SA01; Levies received, 2025/26 column, £’000, displayed 27,945; §07 Note 2 accounting policies",
+          "recognition_note_physical_pages": [
+            27,
+            28,
+            29,
+            30
+          ],
+          "normalization": "Parentheses preserve negative signed class fund movement; exact displayed £ thousands integer divided by 1000 using Decimal; no added precision or inferred zero.",
+          "qa": "pdftotext -layout row/column extraction and visual side-by-side PDF page verification; latest comparator matches where provided; independent source/semantic review open"
+        },
+        {
+          "group_id": "R128-UKB-F-FSCS-SA01-FY2026",
+          "source_id": "R128-UKB-S-FSCS26",
+          "sha256": "ff58e7a84579243525d204ac8ce92ac0d5bed82e8a949e62c2b5ad8774c04e80",
+          "metric": "fscs_class_recoveries_received_fund_movement",
+          "page": 26,
+          "physical_pdf_page": 26,
+          "printed_page": 26,
+          "row_identity_physical_page": 26,
+          "caption": "06 Class Statements; Fund movements for the year ended 31 March 2026",
+          "row_subject": "Deposits",
+          "class_code": "SA01",
+          "row_position": 1,
+          "column_or_narrative_label": "Recoveries received",
+          "period_column": "2025/26",
+          "period": "2025-04-01/2026-03-31",
+          "displayed_original_value": "5,721",
+          "displayed_original_unit": "£’000",
+          "signed_displayed_integer": "5721",
+          "value": "5.721",
+          "unit": "GBP million",
+          "scope": "United Kingdom; Financial Services Compensation Scheme statutory PRA Deposits funding class SA01 (covered deposit takers including credit unions); class fund movements, not bank issuer or deposit stock",
+          "basis": "FSCS Class Statements; recovery fund movement credited on dividend notification or agreed recovery notification, receipt if not notified; signed amount as printed in £ thousands; not necessarily cash or IFRS recovery revenue",
+          "locator": "Physical PDF p26 (printed p26); §06 Fund movements for year ended 31 March 2026; Deposits SA01; Recoveries received, 2025/26 column, £’000, displayed 5,721; §07 Note 2 accounting policies",
+          "recognition_note_physical_pages": [
+            27,
+            28,
+            29,
+            30
+          ],
+          "normalization": "Parentheses preserve negative signed class fund movement; exact displayed £ thousands integer divided by 1000 using Decimal; no added precision or inferred zero.",
+          "qa": "pdftotext -layout row/column extraction and visual side-by-side PDF page verification; latest comparator matches where provided; independent source/semantic review open"
+        },
+        {
+          "group_id": "R128-UKB-F-FSCS-CLHFI1-FY2026",
+          "source_id": "R128-UKB-S-FSCS26",
+          "sha256": "ff58e7a84579243525d204ac8ce92ac0d5bed82e8a949e62c2b5ad8774c04e80",
+          "metric": "fscs_class_compensation_and_interest_fund_movement",
+          "page": 26,
+          "physical_pdf_page": 26,
+          "printed_page": 26,
+          "row_identity_physical_page": 26,
+          "caption": "06 Class Statements; Fund movements for the year ended 31 March 2026",
+          "row_subject": "Home Finance Intermediation",
+          "class_code": "CLHFI1",
+          "row_position": 7,
+          "column_or_narrative_label": "Compensation & interest",
+          "period_column": "2025/26",
+          "period": "2025-04-01/2026-03-31",
+          "displayed_original_value": "(1,597)",
+          "displayed_original_unit": "£’000",
+          "signed_displayed_integer": "-1597",
+          "value": "-1.597",
+          "unit": "GBP million",
+          "scope": "United Kingdom; Financial Services Compensation Scheme FCA Home Finance Intermediation funding class CLHFI1; home-finance intermediation consumer-protection class, not bank-only or mortgage lender balance sheet",
+          "basis": "FSCS Class Statements; compensation and interest fund movement as printed in £ thousands; compensation recognised when eligibility and amount known or reinstatement cases fully valued; negative is outflow; not pure cash compensation or bank expense",
+          "locator": "Physical PDF p26 (printed p26); §06 Fund movements for year ended 31 March 2026; Home Finance Intermediation CLHFI1; Compensation & interest, 2025/26 column, £’000, displayed (1,597); §07 Note 2 accounting policies",
+          "recognition_note_physical_pages": [
+            27,
+            28,
+            29,
+            30
+          ],
+          "normalization": "Parentheses preserve negative signed class fund movement; exact displayed £ thousands integer divided by 1000 using Decimal; no added precision or inferred zero.",
+          "qa": "pdftotext -layout row/column extraction and visual side-by-side PDF page verification; latest comparator matches where provided; independent source/semantic review open"
+        }
+      ],
+      "context_selectors": [
+        {
+          "period": "2025-04-01/2026-03-31",
+          "fiscal_label": "2025/26",
+          "source_id": "R128-UKB-S-FSCS26",
+          "physical_pages": [
+            26
+          ],
+          "printed_pages": [
+            26,
+            27
+          ],
+          "funding_class": "Deposits",
+          "code": "SA01",
+          "unit": "£’000",
+          "reported_cells": {
+            "Funds brought forward": "(1,589)",
+            "Compensation and interest": "(1,223)",
+            "Exchange gain/(loss)": "3",
+            "Recoveries received": "5,721",
+            "Specific costs": "(12,072)",
+            "Interest received": "804",
+            "Tax": "(201)",
+            "Levies received": "27,945",
+            "Cross-subsidy transfer": "–",
+            "Funds carried forward": "19,388"
+          },
+          "notes": "Printed signed integers and dashes preserved; not bank-wide financials. Other fields remain contextual."
+        },
+        {
+          "period": "2025-04-01/2026-03-31",
+          "fiscal_label": "2025/26",
+          "source_id": "R128-UKB-S-FSCS26",
+          "physical_pages": [
+            26
+          ],
+          "printed_pages": [
+            26,
+            27
+          ],
+          "funding_class": "Home Finance Intermediation",
+          "code": "CLHFI1",
+          "unit": "£’000",
+          "reported_cells": {
+            "Funds brought forward": "707",
+            "Compensation and interest": "(1,597)",
+            "Exchange gain/(loss)": "1",
+            "Recoveries received": "–",
+            "Specific costs": "(1,603)",
+            "Interest received": "(4)",
+            "Tax": "1",
+            "Levies received": "–",
+            "Cross-subsidy transfer": "–",
+            "Funds carried forward": "(2,495)"
+          },
+          "notes": "Printed signed integers and dashes preserved; not bank-wide financials. Other fields remain contextual."
+        }
+      ]
+    },
+    {
+      "source_id": "R128-UKB-S-FSCS25",
+      "url": "https://assets.publishing.service.gov.uk/media/686514f218fa24320d289408/FSCS_Class_Statements_2024-25.pdf",
+      "sha256": "64f047466f7c06fb708a2971277528c567c9bed565dd3a1f1153fc4318ea3779",
+      "publisher": "Financial Services Compensation Scheme; official parliamentary publication via HM Treasury",
+      "title": "Financial Services Compensation Scheme Class Statements 2024/25 (HC 1037 part ii)",
+      "original_title": "Financial Services Compensation Scheme Class Statements 2024/25 (HC 1037 part ii)",
+      "publication_date": "2025-07-03",
+      "retrieval_date": "2027-01-02",
+      "retrieved_at_utc": [
+        "2027-01-02T12:07:13.388449+00:00",
+        "2027-01-02T12:07:13.400814+00:00"
+      ],
+      "http_status": [
+        200,
+        200
+      ],
+      "final_url": "https://assets.publishing.service.gov.uk/media/686514f218fa24320d289408/FSCS_Class_Statements_2024-25.pdf",
+      "media_type": "application/pdf",
+      "raw_bytes": 758685,
+      "double_capture_stable": true,
+      "double_capture_sha256": [
+        "64f047466f7c06fb708a2971277528c567c9bed565dd3a1f1153fc4318ea3779",
+        "64f047466f7c06fb708a2971277528c567c9bed565dd3a1f1153fc4318ea3779"
+      ],
+      "original_locator": "Physical PDF p3 OGL v3.0; §06 table physical pages [27] / printed [28, 29]; §07 notes and commentary; direct attachment confirmed by official HM Treasury page",
+      "scope": "FSCS statutory class fund movements; Deposits SA01 (PRA) and Home Finance Intermediation CLHFI1 (FCA), not the whole financial industry",
+      "source_status": "new original candidate not admitted; independent Source, lifecycle, semantic and canonical review open",
+      "rights_licence": "Crown copyright 2025, Open Government Licence v3.0 except third-party material; physical PDF p3; publisher numerical facts only.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lawful_acquisition": "Direct anonymous original government attachment / public official page; no access workaround, direct exact URLs; public rights notice verified, exclusions preserved. Research only, no independent CIOS permission or activation.",
+      "operation_purpose_audience": "Owner private minimal-fact research and independent handoff candidate; no raw reproduction, publication, entitlement, grant or production operation. Independent exact purpose/audience/operation authorisation still required.",
+      "lifecycle": "Current capture exact revision rehashed; independent source currentness, permitted use, withdrawal/supersession screening and eligibility decision open; no invented expiry.",
+      "limitations": "Signed reported class movements, statutory accounting rules not IFRS or payer-specific bank results. Separate recognition bases; no pure cash recoveries, levy invoice or bank GVA. Dash not zero. Official publisher OGL only; exact present CIOS Source decision and semantic plan HOLD, currently outside finite category prefix.",
+      "retained_exact_source_comparison": [],
+      "selectors": [
+        {
+          "group_id": "R128-UKB-F-FSCS-SA01-FY2025",
+          "source_id": "R128-UKB-S-FSCS25",
+          "sha256": "64f047466f7c06fb708a2971277528c567c9bed565dd3a1f1153fc4318ea3779",
+          "metric": "fscs_class_compensation_and_interest_fund_movement",
+          "page": 27,
+          "physical_pdf_page": 27,
+          "printed_page": 28,
+          "row_identity_physical_page": 27,
+          "caption": "06 Class Statements; Fund movements for the year ended 31 March 2025",
+          "row_subject": "Deposits",
+          "class_code": "SA01",
+          "row_position": 1,
+          "column_or_narrative_label": "Compensation and interest",
+          "period_column": "2024/25",
+          "period": "2024-04-01/2025-03-31",
+          "displayed_original_value": "(16,699)",
+          "displayed_original_unit": "£’000",
+          "signed_displayed_integer": "-16699",
+          "value": "-16.699",
+          "unit": "GBP million",
+          "scope": "United Kingdom; Financial Services Compensation Scheme statutory PRA Deposits funding class SA01 (covered deposit takers including credit unions); class fund movements, not bank issuer or deposit stock",
+          "basis": "FSCS Class Statements; compensation and interest fund movement as printed in £ thousands; compensation recognised when eligibility and amount known, deposit default at firm declaration; negative is outflow; not pure cash compensation or bank expense",
+          "locator": "Physical PDF p27 (printed p28); §06 Fund movements for year ended 31 March 2025; Deposits SA01; Compensation and interest, 2024/25 column, £’000, displayed (16,699); §07 Note 2 accounting policies",
+          "recognition_note_physical_pages": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "normalization": "Parentheses preserve negative signed class fund movement; exact displayed £ thousands integer divided by 1000 using Decimal; no added precision or inferred zero.",
+          "qa": "pdftotext -layout row/column extraction and visual side-by-side PDF page verification; latest comparator matches where provided; independent source/semantic review open"
+        },
+        {
+          "group_id": "R128-UKB-F-FSCS-SA01-FY2025",
+          "source_id": "R128-UKB-S-FSCS25",
+          "sha256": "64f047466f7c06fb708a2971277528c567c9bed565dd3a1f1153fc4318ea3779",
+          "metric": "fscs_class_levies_received_fund_movement",
+          "page": 27,
+          "physical_pdf_page": 27,
+          "printed_page": 29,
+          "row_identity_physical_page": 27,
+          "caption": "06 Class Statements; Fund movements for the year ended 31 March 2025",
+          "row_subject": "Deposits",
+          "class_code": "SA01",
+          "row_position": 1,
+          "column_or_narrative_label": "Levies received",
+          "period_column": "2024/25",
+          "period": "2024-04-01/2025-03-31",
+          "displayed_original_value": "13,233",
+          "displayed_original_unit": "£’000",
+          "signed_displayed_integer": "13233",
+          "value": "13.233",
+          "unit": "GBP million",
+          "scope": "United Kingdom; Financial Services Compensation Scheme statutory PRA Deposits funding class SA01 (covered deposit takers including credit unions); class fund movements, not bank issuer or deposit stock",
+          "basis": "FSCS Class Statements historical-cost class accounting; levies credited on cash receipt, refunds and remissions on payment; signed amount as printed in £ thousands; not gross annual levy assessment, IFRS revenue or bank tax",
+          "locator": "Physical PDF p27 (printed p29); §06 Fund movements for year ended 31 March 2025; Deposits SA01; Levies received, 2024/25 column, £’000, displayed 13,233; §07 Note 2 accounting policies",
+          "recognition_note_physical_pages": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "normalization": "Parentheses preserve negative signed class fund movement; exact displayed £ thousands integer divided by 1000 using Decimal; no added precision or inferred zero.",
+          "qa": "pdftotext -layout row/column extraction and visual side-by-side PDF page verification; latest comparator matches where provided; independent source/semantic review open"
+        },
+        {
+          "group_id": "R128-UKB-F-FSCS-SA01-FY2025",
+          "source_id": "R128-UKB-S-FSCS25",
+          "sha256": "64f047466f7c06fb708a2971277528c567c9bed565dd3a1f1153fc4318ea3779",
+          "metric": "fscs_class_recoveries_received_fund_movement",
+          "page": 27,
+          "physical_pdf_page": 27,
+          "printed_page": 28,
+          "row_identity_physical_page": 27,
+          "caption": "06 Class Statements; Fund movements for the year ended 31 March 2025",
+          "row_subject": "Deposits",
+          "class_code": "SA01",
+          "row_position": 1,
+          "column_or_narrative_label": "Recoveries received",
+          "period_column": "2024/25",
+          "period": "2024-04-01/2025-03-31",
+          "displayed_original_value": "390",
+          "displayed_original_unit": "£’000",
+          "signed_displayed_integer": "390",
+          "value": "0.39",
+          "unit": "GBP million",
+          "scope": "United Kingdom; Financial Services Compensation Scheme statutory PRA Deposits funding class SA01 (covered deposit takers including credit unions); class fund movements, not bank issuer or deposit stock",
+          "basis": "FSCS Class Statements; recovery fund movement credited on dividend notification or agreed recovery notification, receipt if not notified; signed amount as printed in £ thousands; not necessarily cash or IFRS recovery revenue",
+          "locator": "Physical PDF p27 (printed p28); §06 Fund movements for year ended 31 March 2025; Deposits SA01; Recoveries received, 2024/25 column, £’000, displayed 390; §07 Note 2 accounting policies",
+          "recognition_note_physical_pages": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "normalization": "Parentheses preserve negative signed class fund movement; exact displayed £ thousands integer divided by 1000 using Decimal; no added precision or inferred zero.",
+          "qa": "pdftotext -layout row/column extraction and visual side-by-side PDF page verification; latest comparator matches where provided; independent source/semantic review open"
+        },
+        {
+          "group_id": "R128-UKB-F-FSCS-CLHFI1-FY2025",
+          "source_id": "R128-UKB-S-FSCS25",
+          "sha256": "64f047466f7c06fb708a2971277528c567c9bed565dd3a1f1153fc4318ea3779",
+          "metric": "fscs_class_compensation_and_interest_fund_movement",
+          "page": 27,
+          "physical_pdf_page": 27,
+          "printed_page": 28,
+          "row_identity_physical_page": 27,
+          "caption": "06 Class Statements; Fund movements for the year ended 31 March 2025",
+          "row_subject": "Home Finance Intermediation",
+          "class_code": "CLHFI1",
+          "row_position": 7,
+          "column_or_narrative_label": "Compensation and interest",
+          "period_column": "2024/25",
+          "period": "2024-04-01/2025-03-31",
+          "displayed_original_value": "(543)",
+          "displayed_original_unit": "£’000",
+          "signed_displayed_integer": "-543",
+          "value": "-0.543",
+          "unit": "GBP million",
+          "scope": "United Kingdom; Financial Services Compensation Scheme FCA Home Finance Intermediation funding class CLHFI1; home-finance intermediation consumer-protection class, not bank-only or mortgage lender balance sheet",
+          "basis": "FSCS Class Statements; compensation and interest fund movement as printed in £ thousands; compensation recognised when eligibility and amount known or reinstatement cases fully valued; negative is outflow; not pure cash compensation or bank expense",
+          "locator": "Physical PDF p27 (printed p28); §06 Fund movements for year ended 31 March 2025; Home Finance Intermediation CLHFI1; Compensation and interest, 2024/25 column, £’000, displayed (543); §07 Note 2 accounting policies",
+          "recognition_note_physical_pages": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "normalization": "Parentheses preserve negative signed class fund movement; exact displayed £ thousands integer divided by 1000 using Decimal; no added precision or inferred zero.",
+          "qa": "pdftotext -layout row/column extraction and visual side-by-side PDF page verification; latest comparator matches where provided; independent source/semantic review open"
+        },
+        {
+          "group_id": "R128-UKB-F-FSCS-CLHFI1-FY2025",
+          "source_id": "R128-UKB-S-FSCS25",
+          "sha256": "64f047466f7c06fb708a2971277528c567c9bed565dd3a1f1153fc4318ea3779",
+          "metric": "fscs_class_levies_received_fund_movement",
+          "page": 27,
+          "physical_pdf_page": 27,
+          "printed_page": 29,
+          "row_identity_physical_page": 27,
+          "caption": "06 Class Statements; Fund movements for the year ended 31 March 2025",
+          "row_subject": "Home Finance Intermediation",
+          "class_code": "CLHFI1",
+          "row_position": 7,
+          "column_or_narrative_label": "Levies received",
+          "period_column": "2024/25",
+          "period": "2024-04-01/2025-03-31",
+          "displayed_original_value": "(25)",
+          "displayed_original_unit": "£’000",
+          "signed_displayed_integer": "-25",
+          "value": "-0.025",
+          "unit": "GBP million",
+          "scope": "United Kingdom; Financial Services Compensation Scheme FCA Home Finance Intermediation funding class CLHFI1; home-finance intermediation consumer-protection class, not bank-only or mortgage lender balance sheet",
+          "basis": "FSCS Class Statements historical-cost class accounting; levies credited on cash receipt, refunds and remissions on payment; signed amount as printed in £ thousands; not gross annual levy assessment, IFRS revenue or bank tax",
+          "locator": "Physical PDF p27 (printed p29); §06 Fund movements for year ended 31 March 2025; Home Finance Intermediation CLHFI1; Levies received, 2024/25 column, £’000, displayed (25); §07 Note 2 accounting policies",
+          "recognition_note_physical_pages": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "normalization": "Parentheses preserve negative signed class fund movement; exact displayed £ thousands integer divided by 1000 using Decimal; no added precision or inferred zero.",
+          "qa": "pdftotext -layout row/column extraction and visual side-by-side PDF page verification; latest comparator matches where provided; independent source/semantic review open"
+        }
+      ],
+      "context_selectors": [
+        {
+          "period": "2024-04-01/2025-03-31",
+          "fiscal_label": "2024/25",
+          "source_id": "R128-UKB-S-FSCS25",
+          "physical_pages": [
+            27
+          ],
+          "printed_pages": [
+            28,
+            29
+          ],
+          "funding_class": "Deposits",
+          "code": "SA01",
+          "unit": "£’000",
+          "reported_cells": {
+            "Funds brought forward": "13,110",
+            "Compensation and interest": "(16,699)",
+            "Exchange gain/(loss)": "(11)",
+            "Recoveries received": "390",
+            "Specific costs": "(12,387)",
+            "Interest received": "1,029",
+            "Tax": "(254)",
+            "Levies received": "13,233",
+            "Cross-subsidy transfer": "–",
+            "Funds carried forward": "(1,589)"
+          },
+          "notes": "Printed signed integers and dashes preserved; not bank-wide financials. Other fields remain contextual."
+        },
+        {
+          "period": "2024-04-01/2025-03-31",
+          "fiscal_label": "2024/25",
+          "source_id": "R128-UKB-S-FSCS25",
+          "physical_pages": [
+            27
+          ],
+          "printed_pages": [
+            28,
+            29
+          ],
+          "funding_class": "Home Finance Intermediation",
+          "code": "CLHFI1",
+          "unit": "£’000",
+          "reported_cells": {
+            "Funds brought forward": "1,527",
+            "Compensation and interest": "(543)",
+            "Exchange gain/(loss)": "(1)",
+            "Recoveries received": "–",
+            "Specific costs": "(366)",
+            "Interest received": "132",
+            "Tax": "(33)",
+            "Levies received": "(25)",
+            "Cross-subsidy transfer": "16",
+            "Funds carried forward": "707"
+          },
+          "notes": "Printed signed integers and dashes preserved; not bank-wide financials. Other fields remain contextual."
+        }
+      ]
+    },
+    {
+      "source_id": "R128-UKB-S-FSCS24",
+      "url": "https://assets.publishing.service.gov.uk/media/66a8a2a8ce1fd0da7b592f28/FSCS_Class_Statements_2023-24.pdf",
+      "sha256": "768ae981b3ef8cfdc451add732c81a6ee08b1ea204fd8ca98ab8ef36d82e2760",
+      "publisher": "Financial Services Compensation Scheme; official parliamentary publication via HM Treasury",
+      "title": "Financial Services Compensation Scheme Class Statements 2023/24 (HC 153 part ii)",
+      "original_title": "Financial Services Compensation Scheme Class Statements 2023/24 (HC 153 part ii)",
+      "publication_date": "2024-07-30",
+      "retrieval_date": "2027-01-02",
+      "retrieved_at_utc": [
+        "2027-01-02T12:07:13.302446+00:00",
+        "2027-01-02T12:07:13.364390+00:00"
+      ],
+      "http_status": [
+        200,
+        200
+      ],
+      "final_url": "https://assets.publishing.service.gov.uk/media/66a8a2a8ce1fd0da7b592f28/FSCS_Class_Statements_2023-24.pdf",
+      "media_type": "application/pdf",
+      "raw_bytes": 981302,
+      "double_capture_stable": true,
+      "double_capture_sha256": [
+        "768ae981b3ef8cfdc451add732c81a6ee08b1ea204fd8ca98ab8ef36d82e2760",
+        "768ae981b3ef8cfdc451add732c81a6ee08b1ea204fd8ca98ab8ef36d82e2760"
+      ],
+      "original_locator": "Physical PDF p4 OGL v3.0; §06 table physical pages [26, 27] / printed [26, 27]; §07 notes and commentary; direct attachment confirmed by official HM Treasury page",
+      "scope": "FSCS statutory class fund movements; Deposits SA01 (PRA) and Home Finance Intermediation CLHFI1 (FCA), not the whole financial industry",
+      "source_status": "new original candidate not admitted; independent Source, lifecycle, semantic and canonical review open",
+      "rights_licence": "Crown copyright 2024, Open Government Licence v3.0 except third-party material; physical PDF p4; publisher numerical facts only.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lawful_acquisition": "Direct anonymous original government attachment / public official page; no access workaround, direct exact URLs; public rights notice verified, exclusions preserved. Research only, no independent CIOS permission or activation.",
+      "operation_purpose_audience": "Owner private minimal-fact research and independent handoff candidate; no raw reproduction, publication, entitlement, grant or production operation. Independent exact purpose/audience/operation authorisation still required.",
+      "lifecycle": "Current capture exact revision rehashed; independent source currentness, permitted use, withdrawal/supersession screening and eligibility decision open; no invented expiry.",
+      "limitations": "Signed reported class movements, statutory accounting rules not IFRS or payer-specific bank results. Separate recognition bases; no pure cash recoveries, levy invoice or bank GVA. Dash not zero. Official publisher OGL only; exact present CIOS Source decision and semantic plan HOLD, currently outside finite category prefix.",
+      "retained_exact_source_comparison": [],
+      "selectors": [
+        {
+          "group_id": "R128-UKB-F-FSCS-SA01-FY2024",
+          "source_id": "R128-UKB-S-FSCS24",
+          "sha256": "768ae981b3ef8cfdc451add732c81a6ee08b1ea204fd8ca98ab8ef36d82e2760",
+          "metric": "fscs_class_compensation_and_interest_fund_movement",
+          "page": 26,
+          "physical_pdf_page": 26,
+          "printed_page": 26,
+          "row_identity_physical_page": 26,
+          "caption": "06 Class Statements; Fund movements for the year ended 31 March 2024",
+          "row_subject": "Deposits",
+          "class_code": "SA01",
+          "row_position": 1,
+          "column_or_narrative_label": "Compensation and interest",
+          "period_column": "2023/24",
+          "period": "2023-04-01/2024-03-31",
+          "displayed_original_value": "(1,403)",
+          "displayed_original_unit": "£’000",
+          "signed_displayed_integer": "-1403",
+          "value": "-1.403",
+          "unit": "GBP million",
+          "scope": "United Kingdom; Financial Services Compensation Scheme statutory PRA Deposits funding class SA01 (covered deposit takers including credit unions); class fund movements, not bank issuer or deposit stock",
+          "basis": "FSCS Class Statements; compensation and interest fund movement as printed in £ thousands; compensation recognised when eligibility and amount known, deposit default at firm declaration; negative is outflow; not pure cash compensation or bank expense",
+          "locator": "Physical PDF p26 (printed p26); §06 Fund movements for year ended 31 March 2024; Deposits SA01; Compensation and interest, 2023/24 column, £’000, displayed (1,403); §07 Note 2 accounting policies",
+          "recognition_note_physical_pages": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "normalization": "Parentheses preserve negative signed class fund movement; exact displayed £ thousands integer divided by 1000 using Decimal; no added precision or inferred zero.",
+          "qa": "pdftotext -layout row/column extraction and visual side-by-side PDF page verification; latest comparator matches where provided; independent source/semantic review open"
+        },
+        {
+          "group_id": "R128-UKB-F-FSCS-SA01-FY2024",
+          "source_id": "R128-UKB-S-FSCS24",
+          "sha256": "768ae981b3ef8cfdc451add732c81a6ee08b1ea204fd8ca98ab8ef36d82e2760",
+          "metric": "fscs_class_levies_received_fund_movement",
+          "page": 27,
+          "physical_pdf_page": 27,
+          "printed_page": 27,
+          "row_identity_physical_page": 26,
+          "caption": "06 Class Statements; Fund movements for the year ended 31 March 2024",
+          "row_subject": "Deposits",
+          "class_code": "SA01",
+          "row_position": 1,
+          "column_or_narrative_label": "Levies received",
+          "period_column": "2023/24",
+          "period": "2023-04-01/2024-03-31",
+          "displayed_original_value": "4,020",
+          "displayed_original_unit": "£’000",
+          "signed_displayed_integer": "4020",
+          "value": "4.02",
+          "unit": "GBP million",
+          "scope": "United Kingdom; Financial Services Compensation Scheme statutory PRA Deposits funding class SA01 (covered deposit takers including credit unions); class fund movements, not bank issuer or deposit stock",
+          "basis": "FSCS Class Statements historical-cost class accounting; levies credited on cash receipt, refunds and remissions on payment; signed amount as printed in £ thousands; not gross annual levy assessment, IFRS revenue or bank tax",
+          "locator": "Physical PDF p27 (printed p27); §06 Fund movements for year ended 31 March 2024; Deposits SA01; p26 row identity; facing-page same row; Levies received, 2023/24 column, £’000, displayed 4,020; §07 Note 2 accounting policies",
+          "recognition_note_physical_pages": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "normalization": "Parentheses preserve negative signed class fund movement; exact displayed £ thousands integer divided by 1000 using Decimal; no added precision or inferred zero.",
+          "qa": "pdftotext -layout row/column extraction and visual side-by-side PDF page verification; latest comparator matches where provided; independent source/semantic review open"
+        },
+        {
+          "group_id": "R128-UKB-F-FSCS-SA01-FY2024",
+          "source_id": "R128-UKB-S-FSCS24",
+          "sha256": "768ae981b3ef8cfdc451add732c81a6ee08b1ea204fd8ca98ab8ef36d82e2760",
+          "metric": "fscs_class_recoveries_received_fund_movement",
+          "page": 26,
+          "physical_pdf_page": 26,
+          "printed_page": 26,
+          "row_identity_physical_page": 26,
+          "caption": "06 Class Statements; Fund movements for the year ended 31 March 2024",
+          "row_subject": "Deposits",
+          "class_code": "SA01",
+          "row_position": 1,
+          "column_or_narrative_label": "Recoveries received",
+          "period_column": "2023/24",
+          "period": "2023-04-01/2024-03-31",
+          "displayed_original_value": "806",
+          "displayed_original_unit": "£’000",
+          "signed_displayed_integer": "806",
+          "value": "0.806",
+          "unit": "GBP million",
+          "scope": "United Kingdom; Financial Services Compensation Scheme statutory PRA Deposits funding class SA01 (covered deposit takers including credit unions); class fund movements, not bank issuer or deposit stock",
+          "basis": "FSCS Class Statements; recovery fund movement credited on dividend notification or agreed recovery notification, receipt if not notified; signed amount as printed in £ thousands; not necessarily cash or IFRS recovery revenue",
+          "locator": "Physical PDF p26 (printed p26); §06 Fund movements for year ended 31 March 2024; Deposits SA01; Recoveries received, 2023/24 column, £’000, displayed 806; §07 Note 2 accounting policies",
+          "recognition_note_physical_pages": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "normalization": "Parentheses preserve negative signed class fund movement; exact displayed £ thousands integer divided by 1000 using Decimal; no added precision or inferred zero.",
+          "qa": "pdftotext -layout row/column extraction and visual side-by-side PDF page verification; latest comparator matches where provided; independent source/semantic review open"
+        },
+        {
+          "group_id": "R128-UKB-F-FSCS-CLHFI1-FY2024",
+          "source_id": "R128-UKB-S-FSCS24",
+          "sha256": "768ae981b3ef8cfdc451add732c81a6ee08b1ea204fd8ca98ab8ef36d82e2760",
+          "metric": "fscs_class_compensation_and_interest_fund_movement",
+          "page": 26,
+          "physical_pdf_page": 26,
+          "printed_page": 26,
+          "row_identity_physical_page": 26,
+          "caption": "06 Class Statements; Fund movements for the year ended 31 March 2024",
+          "row_subject": "Home Finance Intermediation",
+          "class_code": "CLHFI1",
+          "row_position": 7,
+          "column_or_narrative_label": "Compensation and interest",
+          "period_column": "2023/24",
+          "period": "2023-04-01/2024-03-31",
+          "displayed_original_value": "(197)",
+          "displayed_original_unit": "£’000",
+          "signed_displayed_integer": "-197",
+          "value": "-0.197",
+          "unit": "GBP million",
+          "scope": "United Kingdom; Financial Services Compensation Scheme FCA Home Finance Intermediation funding class CLHFI1; home-finance intermediation consumer-protection class, not bank-only or mortgage lender balance sheet",
+          "basis": "FSCS Class Statements; compensation and interest fund movement as printed in £ thousands; compensation recognised when eligibility and amount known or reinstatement cases fully valued; negative is outflow; not pure cash compensation or bank expense",
+          "locator": "Physical PDF p26 (printed p26); §06 Fund movements for year ended 31 March 2024; Home Finance Intermediation CLHFI1; Compensation and interest, 2023/24 column, £’000, displayed (197); §07 Note 2 accounting policies",
+          "recognition_note_physical_pages": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "normalization": "Parentheses preserve negative signed class fund movement; exact displayed £ thousands integer divided by 1000 using Decimal; no added precision or inferred zero.",
+          "qa": "pdftotext -layout row/column extraction and visual side-by-side PDF page verification; latest comparator matches where provided; independent source/semantic review open"
+        },
+        {
+          "group_id": "R128-UKB-F-FSCS-CLHFI1-FY2024",
+          "source_id": "R128-UKB-S-FSCS24",
+          "sha256": "768ae981b3ef8cfdc451add732c81a6ee08b1ea204fd8ca98ab8ef36d82e2760",
+          "metric": "fscs_class_levies_received_fund_movement",
+          "page": 27,
+          "physical_pdf_page": 27,
+          "printed_page": 27,
+          "row_identity_physical_page": 26,
+          "caption": "06 Class Statements; Fund movements for the year ended 31 March 2024",
+          "row_subject": "Home Finance Intermediation",
+          "class_code": "CLHFI1",
+          "row_position": 7,
+          "column_or_narrative_label": "Levies received",
+          "period_column": "2023/24",
+          "period": "2023-04-01/2024-03-31",
+          "displayed_original_value": "(4,945)",
+          "displayed_original_unit": "£’000",
+          "signed_displayed_integer": "-4945",
+          "value": "-4.945",
+          "unit": "GBP million",
+          "scope": "United Kingdom; Financial Services Compensation Scheme FCA Home Finance Intermediation funding class CLHFI1; home-finance intermediation consumer-protection class, not bank-only or mortgage lender balance sheet",
+          "basis": "FSCS Class Statements historical-cost class accounting; levies credited on cash receipt, refunds and remissions on payment; signed amount as printed in £ thousands; not gross annual levy assessment, IFRS revenue or bank tax",
+          "locator": "Physical PDF p27 (printed p27); §06 Fund movements for year ended 31 March 2024; Home Finance Intermediation CLHFI1; p26 row identity; facing-page same row; Levies received, 2023/24 column, £’000, displayed (4,945); §07 Note 2 accounting policies",
+          "recognition_note_physical_pages": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "normalization": "Parentheses preserve negative signed class fund movement; exact displayed £ thousands integer divided by 1000 using Decimal; no added precision or inferred zero.",
+          "qa": "pdftotext -layout row/column extraction and visual side-by-side PDF page verification; latest comparator matches where provided; independent source/semantic review open"
+        }
+      ],
+      "context_selectors": [
+        {
+          "period": "2023-04-01/2024-03-31",
+          "fiscal_label": "2023/24",
+          "source_id": "R128-UKB-S-FSCS24",
+          "physical_pages": [
+            26,
+            27
+          ],
+          "printed_pages": [
+            26,
+            27
+          ],
+          "funding_class": "Deposits",
+          "code": "SA01",
+          "unit": "£’000",
+          "reported_cells": {
+            "Funds brought forward": "22,419",
+            "Compensation and interest": "(1,403)",
+            "Exchange gain/(loss)": "(14)",
+            "Recoveries received": "806",
+            "Specific costs": "(13,719)",
+            "Interest received": "1,335",
+            "Tax": "(334)",
+            "Levies received": "4,020",
+            "Cross-subsidy transfer": "–",
+            "Funds carried forward": "13,110"
+          },
+          "notes": "Printed signed integers and dashes preserved; not bank-wide financials. Other fields remain contextual."
+        },
+        {
+          "period": "2023-04-01/2024-03-31",
+          "fiscal_label": "2023/24",
+          "source_id": "R128-UKB-S-FSCS24",
+          "physical_pages": [
+            26,
+            27
+          ],
+          "printed_pages": [
+            26,
+            27
+          ],
+          "funding_class": "Home Finance Intermediation",
+          "code": "CLHFI1",
+          "unit": "£’000",
+          "reported_cells": {
+            "Funds brought forward": "7,409",
+            "Compensation and interest": "(197)",
+            "Exchange gain/(loss)": "(2)",
+            "Recoveries received": "–",
+            "Specific costs": "(964)",
+            "Interest received": "303",
+            "Tax": "(76)",
+            "Levies received": "(4,945)",
+            "Cross-subsidy transfer": "(1)",
+            "Funds carried forward": "1,527"
+          },
+          "notes": "Printed signed integers and dashes preserved; not bank-wide financials. Other fields remain contextual."
+        }
+      ]
+    },
+    {
+      "source_id": "R128-UKB-S-FSCS23",
+      "url": "https://assets.publishing.service.gov.uk/media/64b66ee271749c001389ed57/FSCS_Class_Statements_2022-23.pdf",
+      "sha256": "eba6c518d698d09529acf9fb2478e3f0cce56c96ccffef4869859449f08b78dc",
+      "publisher": "Financial Services Compensation Scheme; official parliamentary publication via HM Treasury",
+      "title": "Financial Services Compensation Scheme Class Statements 2022/23 (HC 1635)",
+      "original_title": "Financial Services Compensation Scheme Class Statements 2022/23 (HC 1635)",
+      "publication_date": "2023-07-18",
+      "retrieval_date": "2027-01-02",
+      "retrieved_at_utc": [
+        "2027-01-02T12:07:13.509849+00:00",
+        "2027-01-02T12:07:13.477564+00:00"
+      ],
+      "http_status": [
+        200,
+        200
+      ],
+      "final_url": "https://assets.publishing.service.gov.uk/media/64b66ee271749c001389ed57/FSCS_Class_Statements_2022-23.pdf",
+      "media_type": "application/pdf",
+      "raw_bytes": 1632634,
+      "double_capture_stable": true,
+      "double_capture_sha256": [
+        "eba6c518d698d09529acf9fb2478e3f0cce56c96ccffef4869859449f08b78dc",
+        "eba6c518d698d09529acf9fb2478e3f0cce56c96ccffef4869859449f08b78dc"
+      ],
+      "original_locator": "Physical PDF p4 OGL v3.0; §06 table physical pages [24, 25] / printed [24, 25]; §07 notes and commentary; direct attachment confirmed by official HM Treasury page",
+      "scope": "FSCS statutory class fund movements; Deposits SA01 (PRA) and Home Finance Intermediation CLHFI1 (FCA), not the whole financial industry",
+      "source_status": "new original candidate not admitted; independent Source, lifecycle, semantic and canonical review open",
+      "rights_licence": "Crown copyright 2023, Open Government Licence v3.0 except third-party material; physical PDF p4; publisher numerical facts only.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lawful_acquisition": "Direct anonymous original government attachment / public official page; no access workaround, direct exact URLs; public rights notice verified, exclusions preserved. Research only, no independent CIOS permission or activation.",
+      "operation_purpose_audience": "Owner private minimal-fact research and independent handoff candidate; no raw reproduction, publication, entitlement, grant or production operation. Independent exact purpose/audience/operation authorisation still required.",
+      "lifecycle": "Current capture exact revision rehashed; independent source currentness, permitted use, withdrawal/supersession screening and eligibility decision open; no invented expiry.",
+      "limitations": "Signed reported class movements, statutory accounting rules not IFRS or payer-specific bank results. Separate recognition bases; no pure cash recoveries, levy invoice or bank GVA. Dash not zero. Official publisher OGL only; exact present CIOS Source decision and semantic plan HOLD, currently outside finite category prefix.",
+      "retained_exact_source_comparison": [],
+      "selectors": [],
+      "context_selectors": []
+    },
+    {
+      "source_id": "R128-UKB-S-FSCSLAND26",
+      "url": "https://www.gov.uk/government/publications/fscs-annual-report-and-accounts-and-class-statements-202526",
+      "sha256": "ec8001d8b0904c3d70cc6c0509e6b7cd8bd50893aab4524d0f0546e5a71f988d",
+      "publisher": "HM Treasury",
+      "title": "HM Treasury: FSCS Annual Report and Class Statements 2025/26 official publication landing",
+      "original_title": "HM Treasury: FSCS Annual Report and Class Statements 2025/26 official publication landing",
+      "publication_date": "2026-07-02",
+      "retrieval_date": "2027-01-02",
+      "retrieved_at_utc": [
+        "2027-01-02T12:07:15.944947+00:00",
+        "2027-01-02T12:07:15.952701+00:00"
+      ],
+      "http_status": [
+        200,
+        200
+      ],
+      "final_url": "https://www.gov.uk/government/publications/fscs-annual-report-and-accounts-and-class-statements-202526",
+      "media_type": "text/html; charset=utf-8",
+      "raw_bytes": 70461,
+      "double_capture_stable": true,
+      "double_capture_sha256": [
+        "ec8001d8b0904c3d70cc6c0509e6b7cd8bd50893aab4524d0f0546e5a71f988d",
+        "ec8001d8b0904c3d70cc6c0509e6b7cd8bd50893aab4524d0f0546e5a71f988d"
+      ],
+      "original_locator": "Documents direct PDF attachment; publisher/date; OGL v3.0 footer",
+      "scope": "Official publication provenance, date, direct PDF attachment and licence only",
+      "source_status": "context-only candidate not admitted",
+      "rights_licence": "GOV.UK OGL v3.0 except where otherwise stated; official attachment separately includes Crown/OGL notice.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lawful_acquisition": "Direct anonymous original government attachment / public official page; no access workaround, direct exact URLs; public rights notice verified, exclusions preserved. Research only, no independent CIOS permission or activation.",
+      "operation_purpose_audience": "Owner private minimal-fact research and independent handoff candidate; no raw reproduction, publication, entitlement, grant or production operation. Independent exact purpose/audience/operation authorisation still required.",
+      "lifecycle": "Current capture exact revision rehashed; independent source currentness, permitted use, withdrawal/supersession screening and eligibility decision open; no invented expiry.",
+      "limitations": "Discovery/provenance only, no typed metric or source grant; new URL outside finite category prefix",
+      "retained_exact_source_comparison": [],
+      "selectors": [],
+      "context_selectors": []
+    },
+    {
+      "source_id": "R128-UKB-S-FSCSLAND25",
+      "url": "https://www.gov.uk/government/publications/fscs-annual-report-and-class-statements-202425",
+      "sha256": "0dff6a05392aaeffa6a7cc6e51dce014c134d63e42794d0099f4e972428462f1",
+      "publisher": "HM Treasury",
+      "title": "HM Treasury: FSCS Annual Report and Class Statements 2024/25 official publication landing",
+      "original_title": "HM Treasury: FSCS Annual Report and Class Statements 2024/25 official publication landing",
+      "publication_date": "2025-07-03",
+      "retrieval_date": "2027-01-02",
+      "retrieved_at_utc": [
+        "2027-01-02T12:07:16.217124+00:00",
+        "2027-01-02T12:07:16.217326+00:00"
+      ],
+      "http_status": [
+        200,
+        200
+      ],
+      "final_url": "https://www.gov.uk/government/publications/fscs-annual-report-and-class-statements-202425",
+      "media_type": "text/html; charset=utf-8",
+      "raw_bytes": 71973,
+      "double_capture_stable": true,
+      "double_capture_sha256": [
+        "0dff6a05392aaeffa6a7cc6e51dce014c134d63e42794d0099f4e972428462f1",
+        "0dff6a05392aaeffa6a7cc6e51dce014c134d63e42794d0099f4e972428462f1"
+      ],
+      "original_locator": "Documents direct PDF attachment; publisher/date; OGL v3.0 footer",
+      "scope": "Official publication provenance, date, direct PDF attachment and licence only",
+      "source_status": "context-only candidate not admitted",
+      "rights_licence": "GOV.UK OGL v3.0 except where otherwise stated; official attachment separately includes Crown/OGL notice.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lawful_acquisition": "Direct anonymous original government attachment / public official page; no access workaround, direct exact URLs; public rights notice verified, exclusions preserved. Research only, no independent CIOS permission or activation.",
+      "operation_purpose_audience": "Owner private minimal-fact research and independent handoff candidate; no raw reproduction, publication, entitlement, grant or production operation. Independent exact purpose/audience/operation authorisation still required.",
+      "lifecycle": "Current capture exact revision rehashed; independent source currentness, permitted use, withdrawal/supersession screening and eligibility decision open; no invented expiry.",
+      "limitations": "Discovery/provenance only, no typed metric or source grant; new URL outside finite category prefix",
+      "retained_exact_source_comparison": [],
+      "selectors": [],
+      "context_selectors": []
+    },
+    {
+      "source_id": "R128-UKB-S-FSCSLAND24",
+      "url": "https://www.gov.uk/government/publications/fscs-annual-report-and-accounts-and-class-statements-202324",
+      "sha256": "ead5155b19739b512cf92773d10fef0ed1aa28f52abb5b73a789eba35d59e058",
+      "publisher": "HM Treasury",
+      "title": "HM Treasury: FSCS Annual Report and Class Statements 2023/24 official publication landing",
+      "original_title": "HM Treasury: FSCS Annual Report and Class Statements 2023/24 official publication landing",
+      "publication_date": "2024-07-30",
+      "retrieval_date": "2027-01-02",
+      "retrieved_at_utc": [
+        "2027-01-02T12:07:16.068084+00:00",
+        "2027-01-02T12:07:16.110107+00:00"
+      ],
+      "http_status": [
+        200,
+        200
+      ],
+      "final_url": "https://www.gov.uk/government/publications/fscs-annual-report-and-accounts-and-class-statements-202324",
+      "media_type": "text/html; charset=utf-8",
+      "raw_bytes": 73754,
+      "double_capture_stable": true,
+      "double_capture_sha256": [
+        "ead5155b19739b512cf92773d10fef0ed1aa28f52abb5b73a789eba35d59e058",
+        "ead5155b19739b512cf92773d10fef0ed1aa28f52abb5b73a789eba35d59e058"
+      ],
+      "original_locator": "Documents direct PDF attachment; publisher/date; OGL v3.0 footer",
+      "scope": "Official publication provenance, date, direct PDF attachment and licence only",
+      "source_status": "context-only candidate not admitted",
+      "rights_licence": "GOV.UK OGL v3.0 except where otherwise stated; official attachment separately includes Crown/OGL notice.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lawful_acquisition": "Direct anonymous original government attachment / public official page; no access workaround, direct exact URLs; public rights notice verified, exclusions preserved. Research only, no independent CIOS permission or activation.",
+      "operation_purpose_audience": "Owner private minimal-fact research and independent handoff candidate; no raw reproduction, publication, entitlement, grant or production operation. Independent exact purpose/audience/operation authorisation still required.",
+      "lifecycle": "Current capture exact revision rehashed; independent source currentness, permitted use, withdrawal/supersession screening and eligibility decision open; no invented expiry.",
+      "limitations": "Discovery/provenance only, no typed metric or source grant; new URL outside finite category prefix",
+      "retained_exact_source_comparison": [],
+      "selectors": [],
+      "context_selectors": []
+    },
+    {
+      "source_id": "R128-UKB-S-FSCSLAND23",
+      "url": "https://www.gov.uk/government/publications/fscs-annual-report-and-accounts-and-class-statements-202223",
+      "sha256": "e705bd1d15a3630bc7439a6bab50b2343188162582d91de9f538884032198bab",
+      "publisher": "HM Treasury",
+      "title": "HM Treasury: FSCS Annual Report and Class Statements 2022/23 official publication landing",
+      "original_title": "HM Treasury: FSCS Annual Report and Class Statements 2022/23 official publication landing",
+      "publication_date": "2023-07-18",
+      "retrieval_date": "2027-01-02",
+      "retrieved_at_utc": [
+        "2027-01-02T12:07:16.013008+00:00",
+        "2027-01-02T12:07:16.060870+00:00"
+      ],
+      "http_status": [
+        200,
+        200
+      ],
+      "final_url": "https://www.gov.uk/government/publications/fscs-annual-report-and-accounts-and-class-statements-202223",
+      "media_type": "text/html; charset=utf-8",
+      "raw_bytes": 70277,
+      "double_capture_stable": true,
+      "double_capture_sha256": [
+        "e705bd1d15a3630bc7439a6bab50b2343188162582d91de9f538884032198bab",
+        "e705bd1d15a3630bc7439a6bab50b2343188162582d91de9f538884032198bab"
+      ],
+      "original_locator": "Documents direct PDF attachment; publisher/date; OGL v3.0 footer",
+      "scope": "Official publication provenance, date, direct PDF attachment and licence only",
+      "source_status": "context-only candidate not admitted",
+      "rights_licence": "GOV.UK OGL v3.0 except where otherwise stated; official attachment separately includes Crown/OGL notice.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lawful_acquisition": "Direct anonymous original government attachment / public official page; no access workaround, direct exact URLs; public rights notice verified, exclusions preserved. Research only, no independent CIOS permission or activation.",
+      "operation_purpose_audience": "Owner private minimal-fact research and independent handoff candidate; no raw reproduction, publication, entitlement, grant or production operation. Independent exact purpose/audience/operation authorisation still required.",
+      "lifecycle": "Current capture exact revision rehashed; independent source currentness, permitted use, withdrawal/supersession screening and eligibility decision open; no invented expiry.",
+      "limitations": "Discovery/provenance only, no typed metric or source grant; new URL outside finite category prefix",
+      "retained_exact_source_comparison": [],
+      "selectors": [],
+      "context_selectors": []
+    },
+    {
+      "source_id": "R128-UKB-S-CTODS",
+      "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+      "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+      "publisher": "HM Revenue & Customs",
+      "title": "Annual UK Corporation Tax Statistics 2026",
+      "original_title": "Annual UK Corporation Tax Statistics 2026",
+      "publication_date": "2026-09-24",
+      "retrieval_date": "2027-01-02",
+      "retrieved_at_utc": [
+        "2027-01-02T12:06:29.165031+00:00",
+        "2027-01-02T12:06:29.168849+00:00"
+      ],
+      "http_status": [
+        200,
+        200
+      ],
+      "final_url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+      "media_type": "application/vnd.oasis.opendocument.spreadsheet",
+      "raw_bytes": 71415,
+      "double_capture_stable": true,
+      "double_capture_sha256": [
+        "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+        "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21"
+      ],
+      "original_locator": "Cover and Table_7 A1/A3/A6, A60:I62; exact original immutable retained R110/R113/R116 hash; Table_1A and Tables_2A,B prior evidence only",
+      "scope": "UK SIC divisions 64, 65 and 66 tax liabilities; financial service activities beyond exact native banking perimeter; contextual hold only",
+      "source_status": "retained exact original candidate/context only; no independent eligible claim reuse",
+      "rights_licence": "Prior R110/R116 original and official GOV.UK source provenance recorded; OGL v3.0 terms with exclusions. Current original ODS matches retained exact hash; current landing/guide HTML changed hash, held separately.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lawful_acquisition": "Direct anonymous original government attachment / public official page; no access workaround, direct exact URLs; public rights notice verified, exclusions preserved. Research only, no independent CIOS permission or activation.",
+      "operation_purpose_audience": "Owner private minimal-fact research and independent handoff candidate; no raw reproduction, publication, entitlement, grant or production operation. Independent exact purpose/audience/operation authorisation still required.",
+      "lifecycle": "Current capture exact revision rehashed; independent source currentness, permitted use, withdrawal/supersession screening and eligibility decision open; no invented expiry.",
+      "limitations": "SIC 64–66 do not equal core retail/investment banking. FY24/25 liability first estimate held. Current category prefix route matches but no new observations or new semantic approval; preserve exact existing source original without reauthoring prior facts.",
+      "retained_exact_source_comparison": [
+        {
+          "screen": "pairs",
+          "ref": "2027-01-01-run-110-banking-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[8]",
+          "file": "2027-01-01-run-110-banking-certification-source-manifest.json",
+          "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+          "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+          "status": "candidate_not_admitted"
+        },
+        {
+          "screen": "banking",
+          "ref": "2027-01-01-run-110-banking-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[8]",
+          "file": "2027-01-01-run-110-banking-certification-source-manifest.json",
+          "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+          "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+          "status": "candidate_not_admitted"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-110-banking-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[8]",
+          "file": "2027-01-01-run-110-banking-certification-source-manifest.json",
+          "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+          "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+          "status": "candidate_not_admitted"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-110-banking-certification-source-manifest.json#$.sources[8]",
+          "file": "2027-01-01-run-110-banking-certification-source-manifest.json",
+          "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+          "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+          "status": "candidate_not_admitted"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-113-banking-native-identity-calibration-source-manifest.json#$.sources[0]",
+          "file": "2027-01-01-run-113-banking-native-identity-calibration-source-manifest.json",
+          "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+          "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+          "status": "candidate_not_admitted"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-113-banking-native-identity-calibration-source-manifest.json#$.sources[0]",
+          "file": "2027-01-01-run-113-banking-native-identity-calibration-source-manifest.json",
+          "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+          "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+          "status": "independent calibration preparation; not live admission"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-02-run-116-banking-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[15]",
+          "file": "2027-01-02-run-116-banking-certification-source-manifest.json",
+          "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+          "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+          "status": "candidate_not_admitted"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-02-run-116-banking-certification-source-manifest.json#$.sources[15]",
+          "file": "2027-01-02-run-116-banking-certification-source-manifest.json",
+          "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+          "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+          "status": "candidate_not_admitted"
+        }
+      ],
+      "selectors": [],
+      "context_selectors": [
+        {
+          "sheet": "Table_7",
+          "unit_cell": "A3",
+          "unit": "£ millions",
+          "SIC_section_cell": "A60",
+          "SIC_section": "K. Financial and Insurance",
+          "SIC_code_cell": "B60",
+          "SIC_code": "64",
+          "division_label_cell": "C60",
+          "division_label": "Financial service activities, except insurance and pension funding",
+          "period_column_cell": "D6",
+          "period_label": "2019-20",
+          "value_cell": "D60",
+          "displayed_integer": "6,555",
+          "underlying_ods_value": "6555",
+          "disposition": "context/hold only; scope not native UK Banking. Latest 2024-25 is first-estimate vintage per R116 exact historical methodology; no candidate."
+        },
+        {
+          "sheet": "Table_7",
+          "unit_cell": "A3",
+          "unit": "£ millions",
+          "SIC_section_cell": "A60",
+          "SIC_section": "K. Financial and Insurance",
+          "SIC_code_cell": "B60",
+          "SIC_code": "64",
+          "division_label_cell": "C60",
+          "division_label": "Financial service activities, except insurance and pension funding",
+          "period_column_cell": "E6",
+          "period_label": "2020-21",
+          "value_cell": "E60",
+          "displayed_integer": "6,634",
+          "underlying_ods_value": "6634",
+          "disposition": "context/hold only; scope not native UK Banking. Latest 2024-25 is first-estimate vintage per R116 exact historical methodology; no candidate."
+        },
+        {
+          "sheet": "Table_7",
+          "unit_cell": "A3",
+          "unit": "£ millions",
+          "SIC_section_cell": "A60",
+          "SIC_section": "K. Financial and Insurance",
+          "SIC_code_cell": "B60",
+          "SIC_code": "64",
+          "division_label_cell": "C60",
+          "division_label": "Financial service activities, except insurance and pension funding",
+          "period_column_cell": "F6",
+          "period_label": "2021-22",
+          "value_cell": "F60",
+          "displayed_integer": "8,731",
+          "underlying_ods_value": "8731",
+          "disposition": "context/hold only; scope not native UK Banking. Latest 2024-25 is first-estimate vintage per R116 exact historical methodology; no candidate."
+        },
+        {
+          "sheet": "Table_7",
+          "unit_cell": "A3",
+          "unit": "£ millions",
+          "SIC_section_cell": "A60",
+          "SIC_section": "K. Financial and Insurance",
+          "SIC_code_cell": "B60",
+          "SIC_code": "64",
+          "division_label_cell": "C60",
+          "division_label": "Financial service activities, except insurance and pension funding",
+          "period_column_cell": "G6",
+          "period_label": "2022-23",
+          "value_cell": "G60",
+          "displayed_integer": "11,134",
+          "underlying_ods_value": "11134",
+          "disposition": "context/hold only; scope not native UK Banking. Latest 2024-25 is first-estimate vintage per R116 exact historical methodology; no candidate."
+        },
+        {
+          "sheet": "Table_7",
+          "unit_cell": "A3",
+          "unit": "£ millions",
+          "SIC_section_cell": "A60",
+          "SIC_section": "K. Financial and Insurance",
+          "SIC_code_cell": "B60",
+          "SIC_code": "64",
+          "division_label_cell": "C60",
+          "division_label": "Financial service activities, except insurance and pension funding",
+          "period_column_cell": "H6",
+          "period_label": "2023-24",
+          "value_cell": "H60",
+          "displayed_integer": "14,690",
+          "underlying_ods_value": "14690",
+          "disposition": "context/hold only; scope not native UK Banking. Latest 2024-25 is first-estimate vintage per R116 exact historical methodology; no candidate."
+        },
+        {
+          "sheet": "Table_7",
+          "unit_cell": "A3",
+          "unit": "£ millions",
+          "SIC_section_cell": "A60",
+          "SIC_section": "K. Financial and Insurance",
+          "SIC_code_cell": "B60",
+          "SIC_code": "64",
+          "division_label_cell": "C60",
+          "division_label": "Financial service activities, except insurance and pension funding",
+          "period_column_cell": "I6",
+          "period_label": "2024-25",
+          "value_cell": "I60",
+          "displayed_integer": "15,768",
+          "underlying_ods_value": "15768",
+          "disposition": "context/hold only; scope not native UK Banking. Latest 2024-25 is first-estimate vintage per R116 exact historical methodology; no candidate."
+        },
+        {
+          "sheet": "Table_7",
+          "unit_cell": "A3",
+          "unit": "£ millions",
+          "SIC_section_cell": "A61",
+          "SIC_section": "K. Financial and Insurance",
+          "SIC_code_cell": "B61",
+          "SIC_code": "65",
+          "division_label_cell": "C61",
+          "division_label": "Insurance, reinsurance and pension funding, except compulsory social security",
+          "period_column_cell": "D6",
+          "period_label": "2019-20",
+          "value_cell": "D61",
+          "displayed_integer": "3,007",
+          "underlying_ods_value": "3007",
+          "disposition": "context/hold only; scope not native UK Banking. Latest 2024-25 is first-estimate vintage per R116 exact historical methodology; no candidate."
+        },
+        {
+          "sheet": "Table_7",
+          "unit_cell": "A3",
+          "unit": "£ millions",
+          "SIC_section_cell": "A61",
+          "SIC_section": "K. Financial and Insurance",
+          "SIC_code_cell": "B61",
+          "SIC_code": "65",
+          "division_label_cell": "C61",
+          "division_label": "Insurance, reinsurance and pension funding, except compulsory social security",
+          "period_column_cell": "E6",
+          "period_label": "2020-21",
+          "value_cell": "E61",
+          "displayed_integer": "2,325",
+          "underlying_ods_value": "2325",
+          "disposition": "context/hold only; scope not native UK Banking. Latest 2024-25 is first-estimate vintage per R116 exact historical methodology; no candidate."
+        },
+        {
+          "sheet": "Table_7",
+          "unit_cell": "A3",
+          "unit": "£ millions",
+          "SIC_section_cell": "A61",
+          "SIC_section": "K. Financial and Insurance",
+          "SIC_code_cell": "B61",
+          "SIC_code": "65",
+          "division_label_cell": "C61",
+          "division_label": "Insurance, reinsurance and pension funding, except compulsory social security",
+          "period_column_cell": "F6",
+          "period_label": "2021-22",
+          "value_cell": "F61",
+          "displayed_integer": "1,975",
+          "underlying_ods_value": "1975",
+          "disposition": "context/hold only; scope not native UK Banking. Latest 2024-25 is first-estimate vintage per R116 exact historical methodology; no candidate."
+        },
+        {
+          "sheet": "Table_7",
+          "unit_cell": "A3",
+          "unit": "£ millions",
+          "SIC_section_cell": "A61",
+          "SIC_section": "K. Financial and Insurance",
+          "SIC_code_cell": "B61",
+          "SIC_code": "65",
+          "division_label_cell": "C61",
+          "division_label": "Insurance, reinsurance and pension funding, except compulsory social security",
+          "period_column_cell": "G6",
+          "period_label": "2022-23",
+          "value_cell": "G61",
+          "displayed_integer": "1,006",
+          "underlying_ods_value": "1006",
+          "disposition": "context/hold only; scope not native UK Banking. Latest 2024-25 is first-estimate vintage per R116 exact historical methodology; no candidate."
+        },
+        {
+          "sheet": "Table_7",
+          "unit_cell": "A3",
+          "unit": "£ millions",
+          "SIC_section_cell": "A61",
+          "SIC_section": "K. Financial and Insurance",
+          "SIC_code_cell": "B61",
+          "SIC_code": "65",
+          "division_label_cell": "C61",
+          "division_label": "Insurance, reinsurance and pension funding, except compulsory social security",
+          "period_column_cell": "H6",
+          "period_label": "2023-24",
+          "value_cell": "H61",
+          "displayed_integer": "1,873",
+          "underlying_ods_value": "1873",
+          "disposition": "context/hold only; scope not native UK Banking. Latest 2024-25 is first-estimate vintage per R116 exact historical methodology; no candidate."
+        },
+        {
+          "sheet": "Table_7",
+          "unit_cell": "A3",
+          "unit": "£ millions",
+          "SIC_section_cell": "A61",
+          "SIC_section": "K. Financial and Insurance",
+          "SIC_code_cell": "B61",
+          "SIC_code": "65",
+          "division_label_cell": "C61",
+          "division_label": "Insurance, reinsurance and pension funding, except compulsory social security",
+          "period_column_cell": "I6",
+          "period_label": "2024-25",
+          "value_cell": "I61",
+          "displayed_integer": "2,324",
+          "underlying_ods_value": "2324",
+          "disposition": "context/hold only; scope not native UK Banking. Latest 2024-25 is first-estimate vintage per R116 exact historical methodology; no candidate."
+        },
+        {
+          "sheet": "Table_7",
+          "unit_cell": "A3",
+          "unit": "£ millions",
+          "SIC_section_cell": "A62",
+          "SIC_section": "K. Financial and Insurance",
+          "SIC_code_cell": "B62",
+          "SIC_code": "66",
+          "division_label_cell": "C62",
+          "division_label": "Activities auxiliary to financial services and insurance activities",
+          "period_column_cell": "D6",
+          "period_label": "2019-20",
+          "value_cell": "D62",
+          "displayed_integer": "2,030",
+          "underlying_ods_value": "2030",
+          "disposition": "context/hold only; scope not native UK Banking. Latest 2024-25 is first-estimate vintage per R116 exact historical methodology; no candidate."
+        },
+        {
+          "sheet": "Table_7",
+          "unit_cell": "A3",
+          "unit": "£ millions",
+          "SIC_section_cell": "A62",
+          "SIC_section": "K. Financial and Insurance",
+          "SIC_code_cell": "B62",
+          "SIC_code": "66",
+          "division_label_cell": "C62",
+          "division_label": "Activities auxiliary to financial services and insurance activities",
+          "period_column_cell": "E6",
+          "period_label": "2020-21",
+          "value_cell": "E62",
+          "displayed_integer": "2,315",
+          "underlying_ods_value": "2315",
+          "disposition": "context/hold only; scope not native UK Banking. Latest 2024-25 is first-estimate vintage per R116 exact historical methodology; no candidate."
+        },
+        {
+          "sheet": "Table_7",
+          "unit_cell": "A3",
+          "unit": "£ millions",
+          "SIC_section_cell": "A62",
+          "SIC_section": "K. Financial and Insurance",
+          "SIC_code_cell": "B62",
+          "SIC_code": "66",
+          "division_label_cell": "C62",
+          "division_label": "Activities auxiliary to financial services and insurance activities",
+          "period_column_cell": "F6",
+          "period_label": "2021-22",
+          "value_cell": "F62",
+          "displayed_integer": "2,955",
+          "underlying_ods_value": "2955",
+          "disposition": "context/hold only; scope not native UK Banking. Latest 2024-25 is first-estimate vintage per R116 exact historical methodology; no candidate."
+        },
+        {
+          "sheet": "Table_7",
+          "unit_cell": "A3",
+          "unit": "£ millions",
+          "SIC_section_cell": "A62",
+          "SIC_section": "K. Financial and Insurance",
+          "SIC_code_cell": "B62",
+          "SIC_code": "66",
+          "division_label_cell": "C62",
+          "division_label": "Activities auxiliary to financial services and insurance activities",
+          "period_column_cell": "G6",
+          "period_label": "2022-23",
+          "value_cell": "G62",
+          "displayed_integer": "2,778",
+          "underlying_ods_value": "2778",
+          "disposition": "context/hold only; scope not native UK Banking. Latest 2024-25 is first-estimate vintage per R116 exact historical methodology; no candidate."
+        },
+        {
+          "sheet": "Table_7",
+          "unit_cell": "A3",
+          "unit": "£ millions",
+          "SIC_section_cell": "A62",
+          "SIC_section": "K. Financial and Insurance",
+          "SIC_code_cell": "B62",
+          "SIC_code": "66",
+          "division_label_cell": "C62",
+          "division_label": "Activities auxiliary to financial services and insurance activities",
+          "period_column_cell": "H6",
+          "period_label": "2023-24",
+          "value_cell": "H62",
+          "displayed_integer": "2,866",
+          "underlying_ods_value": "2866",
+          "disposition": "context/hold only; scope not native UK Banking. Latest 2024-25 is first-estimate vintage per R116 exact historical methodology; no candidate."
+        },
+        {
+          "sheet": "Table_7",
+          "unit_cell": "A3",
+          "unit": "£ millions",
+          "SIC_section_cell": "A62",
+          "SIC_section": "K. Financial and Insurance",
+          "SIC_code_cell": "B62",
+          "SIC_code": "66",
+          "division_label_cell": "C62",
+          "division_label": "Activities auxiliary to financial services and insurance activities",
+          "period_column_cell": "I6",
+          "period_label": "2024-25",
+          "value_cell": "I62",
+          "displayed_integer": "3,646",
+          "underlying_ods_value": "3646",
+          "disposition": "context/hold only; scope not native UK Banking. Latest 2024-25 is first-estimate vintage per R116 exact historical methodology; no candidate."
+        }
+      ]
+    },
+    {
+      "source_id": "R128-UKB-S-SME26",
+      "url": "https://www.gov.uk/government/statistics/small-business-survey-2025-businesses-with-employees/longitudinal-small-business-survey-2025-sme-employers-businesses-with-1-to-249-employees",
+      "sha256": "a99c4a48788eb7e2034f0927083e1bd539b79f721d35396544cd91575a00aec1",
+      "publisher": "Department for Business, Innovation, Science and Trade",
+      "title": "Longitudinal Small Business Survey 2025: SME employers (businesses with 1 to 249 employees)",
+      "original_title": "Longitudinal Small Business Survey 2025: SME employers (businesses with 1 to 249 employees)",
+      "publication_date": "2026-10-15",
+      "retrieval_date": "2027-01-02",
+      "retrieved_at_utc": [
+        "2027-01-02T12:06:31.769939+00:00",
+        "2027-01-02T12:06:31.762471+00:00"
+      ],
+      "http_status": [
+        200,
+        200
+      ],
+      "final_url": "https://www.gov.uk/government/statistics/small-business-survey-2025-businesses-with-employees/longitudinal-small-business-survey-2025-sme-employers-businesses-with-1-to-249-employees",
+      "media_type": "text/html; charset=utf-8",
+      "raw_bytes": 528094,
+      "double_capture_stable": true,
+      "double_capture_sha256": [
+        "a99c4a48788eb7e2034f0927083e1bd539b79f721d35396544cd91575a00aec1",
+        "a99c4a48788eb7e2034f0927083e1bd539b79f721d35396544cd91575a00aec1"
+      ],
+      "original_locator": "§6.1 current finance types, §3 survey knowledge, technical information, initial Crown copyright/OGL licence",
+      "scope": "UK private-sector small business survey, distinct employer vs non-employer cohorts as named",
+      "source_status": "reported fact other-route context only; independent exact Source/use review open",
+      "rights_licence": "Crown copyright 2026; OGL v3.0 except where otherwise stated, official HTML text and data only",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lawful_acquisition": "Direct anonymous original government attachment / public official page; no access workaround, direct exact URLs; public rights notice verified, exclusions preserved. Research only, no independent CIOS permission or activation.",
+      "operation_purpose_audience": "Owner private minimal-fact research and independent handoff candidate; no raw reproduction, publication, entitlement, grant or production operation. Independent exact purpose/audience/operation authorisation still required.",
+      "lifecycle": "Current capture exact revision rehashed; independent source currentness, permitted use, withdrawal/supersession screening and eligibility decision open; no invented expiry.",
+      "limitations": "Survey response proportions, not direct lender market shares; unsupported percentage scope/predicate and aggregate survey denominator independent review; no XLSX or inferred monetary facts",
+      "retained_exact_source_comparison": [],
+      "selectors": [],
+      "context_selectors": []
+    },
+    {
+      "source_id": "R128-UKB-S-SMENO",
+      "url": "https://www.gov.uk/government/statistics/small-business-survey-2025-businesses-with-no-employees/longitudinal-small-business-survey-2025-businesses-with-no-employees",
+      "sha256": "2cebe9e56a76eef6c8976bd455a53d19b6bdbc264f0d14f4a673e31dd1d1b291",
+      "publisher": "Department for Business, Innovation, Science and Trade",
+      "title": "Longitudinal Small Business Survey 2025: businesses with no employees",
+      "original_title": "Longitudinal Small Business Survey 2025: businesses with no employees",
+      "publication_date": "2026-10-15",
+      "retrieval_date": "2027-01-02",
+      "retrieved_at_utc": [
+        "2027-01-02T12:06:31.654187+00:00",
+        "2027-01-02T12:06:31.646165+00:00"
+      ],
+      "http_status": [
+        200,
+        200
+      ],
+      "final_url": "https://www.gov.uk/government/statistics/small-business-survey-2025-businesses-with-no-employees/longitudinal-small-business-survey-2025-businesses-with-no-employees",
+      "media_type": "text/html; charset=utf-8",
+      "raw_bytes": 394393,
+      "double_capture_stable": true,
+      "double_capture_sha256": [
+        "2cebe9e56a76eef6c8976bd455a53d19b6bdbc264f0d14f4a673e31dd1d1b291",
+        "2cebe9e56a76eef6c8976bd455a53d19b6bdbc264f0d14f4a673e31dd1d1b291"
+      ],
+      "original_locator": "§6.1 current finance types, §3 survey knowledge, technical information, initial Crown copyright/OGL licence",
+      "scope": "UK private-sector small business survey, distinct employer vs non-employer cohorts as named",
+      "source_status": "reported fact other-route context only; independent exact Source/use review open",
+      "rights_licence": "Crown copyright 2026; OGL v3.0 except where otherwise stated, official HTML text and data only",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lawful_acquisition": "Direct anonymous original government attachment / public official page; no access workaround, direct exact URLs; public rights notice verified, exclusions preserved. Research only, no independent CIOS permission or activation.",
+      "operation_purpose_audience": "Owner private minimal-fact research and independent handoff candidate; no raw reproduction, publication, entitlement, grant or production operation. Independent exact purpose/audience/operation authorisation still required.",
+      "lifecycle": "Current capture exact revision rehashed; independent source currentness, permitted use, withdrawal/supersession screening and eligibility decision open; no invented expiry.",
+      "limitations": "Survey response proportions, not direct lender market shares; unsupported percentage scope/predicate and aggregate survey denominator independent review; no XLSX or inferred monetary facts",
+      "retained_exact_source_comparison": [],
+      "selectors": [],
+      "context_selectors": []
+    }
+  ],
+  "capture_attempts": [
+    {
+      "alias": "world26q3",
+      "url": "https://www.bankofengland.co.uk/statistics/consolidated-worldwide-claims/2026/2026-q3",
+      "captured_sha256_pair": [
+        "f666fd7608ed6a934928820b660cddaf0dedd7636c0f975e01cb5db80b3965ae",
+        "055ae004b663488477d46536f2568b984b1203b2d60821bed45df7233567fe65"
+      ],
+      "capture_status": [
+        200,
+        200
+      ],
+      "prior_same_url_refs": [],
+      "disposition": "HOLD discovery only; no candidate groups",
+      "reason": "URL original HTML bytes differ between contemporaneous independent captures; no stable exact revision, no typed claim. Do not normalize/hash prose or use alternate XLSX."
+    },
+    {
+      "alias": "world26q2",
+      "url": "https://www.bankofengland.co.uk/statistics/consolidated-worldwide-claims/2026/2026-q2",
+      "captured_sha256_pair": [
+        "6d61582180680aed7b28dc8d445945a5be18cf0c7271e113f937fa9ee460bcc6",
+        "5867cf19bdcf0816c3d67bfdb5e822b6a79a3cc164e11eb5a6a2a076452b2147"
+      ],
+      "capture_status": [
+        200,
+        200
+      ],
+      "prior_same_url_refs": [],
+      "disposition": "HOLD discovery only; no candidate groups",
+      "reason": "URL original HTML bytes differ between contemporaneous independent captures; no stable exact revision, no typed claim. Do not normalize/hash prose or use alternate XLSX."
+    },
+    {
+      "alias": "world25q4",
+      "url": "https://www.bankofengland.co.uk/statistics/consolidated-worldwide-claims/2025/2025-q4",
+      "captured_sha256_pair": [
+        "0c81e4b1586ff4d1d2826780160aae2c51017e759c3541c5e5248b57b1900338",
+        "3af8c77856acab6b864347a24080a47806b2eaadaa0fdc704ff023db85f71682"
+      ],
+      "capture_status": [
+        200,
+        200
+      ],
+      "prior_same_url_refs": [],
+      "disposition": "HOLD discovery only; no candidate groups",
+      "reason": "URL original HTML bytes differ between contemporaneous independent captures; no stable exact revision, no typed claim. Do not normalize/hash prose or use alternate XLSX."
+    },
+    {
+      "alias": "world24q4",
+      "url": "https://www.bankofengland.co.uk/statistics/consolidated-worldwide-claims/2024/2024-q4",
+      "captured_sha256_pair": [
+        "06293822f110b9c7b8d42ae95e88fd4b30cd6d43157e4f0b6a4900c87408afe3",
+        "f09d0cba3c70638d768f7e477bcf0a7ebbf2602d71c77bc5587b85183c6174bf"
+      ],
+      "capture_status": [
+        200,
+        200
+      ],
+      "prior_same_url_refs": [],
+      "disposition": "HOLD discovery only; no candidate groups",
+      "reason": "URL original HTML bytes differ between contemporaneous independent captures; no stable exact revision, no typed claim. Do not normalize/hash prose or use alternate XLSX."
+    },
+    {
+      "alias": "world23q4",
+      "url": "https://www.bankofengland.co.uk/statistics/consolidated-worldwide-claims/2023/2023-q4",
+      "captured_sha256_pair": [
+        "c9ec6041e4ecf57c670e6409ee78e2f1614e2650977c7bcc5eb3426be13a00ba",
+        "d361a8fcc22e1cb2e9f0607e5e969edf422f5c923074d5c2f62fa434d62d7c3a"
+      ],
+      "capture_status": [
+        200,
+        200
+      ],
+      "prior_same_url_refs": [],
+      "disposition": "HOLD discovery only; no candidate groups",
+      "reason": "URL original HTML bytes differ between contemporaneous independent captures; no stable exact revision, no typed claim. Do not normalize/hash prose or use alternate XLSX."
+    },
+    {
+      "alias": "worldguide",
+      "url": "https://www.bankofengland.co.uk/statistics/details/further-details-about-consolidated-worldwide-claims-data",
+      "captured_sha256_pair": [
+        "2670efff081c7e6e8a32296aa9c2b6199d88d34a69ae2913aae1cfae9e0b89fa",
+        "32392f0b03e6ecf1fbaaa86076f562781a2cf2ed3309f720424cdac0d0b53ba8"
+      ],
+      "capture_status": [
+        200,
+        200
+      ],
+      "prior_same_url_refs": [],
+      "disposition": "HOLD discovery only; no candidate groups",
+      "reason": "URL original HTML bytes differ between contemporaneous independent captures; no stable exact revision, no typed claim. Do not normalize/hash prose or use alternate XLSX."
+    },
+    {
+      "alias": "banklegal",
+      "url": "https://www.bankofengland.co.uk/legal",
+      "captured_sha256_pair": [
+        "cbd0b04d8d19dde02b130bd075a12fd8a56da394e5fb029d444909f5fa63eeea",
+        "7676975f4f37f6b32ac1eb4211e00abcc2bbfc0d2214696546c9a7aa12489ccd"
+      ],
+      "capture_status": [
+        200,
+        200
+      ],
+      "prior_same_url_refs": [
+        {
+          "screen": "pairs",
+          "ref": "2027-01-01-run-92-banking-certification-retained-revision-pairs-01.json#$.records[181]",
+          "sha256": "38f2bccd229eb36f5e9af1e1f7d7a5b2260ae7f8a34c6b082d8f122c37996ae2"
+        },
+        {
+          "screen": "banking",
+          "ref": "2027-01-01-run-92-banking-certification-retained-revision-pairs-01.json#$.records[181]",
+          "sha256": "38f2bccd229eb36f5e9af1e1f7d7a5b2260ae7f8a34c6b082d8f122c37996ae2"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-92-banking-certification-retained-revision-pairs-01.json#$.records[181]",
+          "sha256": "38f2bccd229eb36f5e9af1e1f7d7a5b2260ae7f8a34c6b082d8f122c37996ae2"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-98-banking-certification-retained-inventory.json#$.clean_banking_pairs[181]",
+          "sha256": "38f2bccd229eb36f5e9af1e1f7d7a5b2260ae7f8a34c6b082d8f122c37996ae2"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-104-banking-certification-retained-inventory.json#$.clean_banking_pairs[181]",
+          "sha256": "38f2bccd229eb36f5e9af1e1f7d7a5b2260ae7f8a34c6b082d8f122c37996ae2"
+        }
+      ],
+      "disposition": "HOLD discovery only; no candidate groups",
+      "reason": "URL original HTML bytes differ between contemporaneous independent captures; no stable exact revision, no typed claim. Do not normalize/hash prose or use alternate XLSX."
+    },
+    {
+      "alias": "ctland",
+      "url": "https://www.gov.uk/government/statistics/corporation-tax-statistics-2026",
+      "captured_sha256_pair": [
+        "9459ef8ffd3164a918f9e35bd2fa53bd416b74ce9e908a5970bae7272e7df6fe",
+        "9459ef8ffd3164a918f9e35bd2fa53bd416b74ce9e908a5970bae7272e7df6fe"
+      ],
+      "capture_status": [
+        200,
+        200
+      ],
+      "prior_same_url_refs": [
+        {
+          "screen": "pairs",
+          "ref": "2027-01-01-run-110-banking-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[10]",
+          "sha256": "ecdc16b83948182d4fc68a4a86e32ff41c25c6c21d6e17816c0b931e661c1bae"
+        },
+        {
+          "screen": "banking",
+          "ref": "2027-01-01-run-110-banking-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[10]",
+          "sha256": "ecdc16b83948182d4fc68a4a86e32ff41c25c6c21d6e17816c0b931e661c1bae"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-110-banking-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[10]",
+          "sha256": "ecdc16b83948182d4fc68a4a86e32ff41c25c6c21d6e17816c0b931e661c1bae"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-110-banking-certification-source-manifest.json#$.sources[10]",
+          "sha256": "ecdc16b83948182d4fc68a4a86e32ff41c25c6c21d6e17816c0b931e661c1bae"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-113-banking-native-identity-calibration-source-manifest.json#$.sources[2]",
+          "sha256": "ecdc16b83948182d4fc68a4a86e32ff41c25c6c21d6e17816c0b931e661c1bae"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-113-banking-native-identity-calibration-source-manifest.json#$.sources[2]",
+          "sha256": "ecdc16b83948182d4fc68a4a86e32ff41c25c6c21d6e17816c0b931e661c1bae"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-02-run-116-banking-certification-source-manifest.json#$.sources[15].rights.retained_notice_context[1]",
+          "sha256": null
+        },
+        {
+          "screen": "holds",
+          "ref": "2027-01-02-run-116-banking-certification-source-manifest.json#$.capture_attempts[17].capture",
+          "sha256": null
+        }
+      ],
+      "disposition": "HOLD discovery only; no candidate groups",
+      "reason": "Same historical page URL with different retained original SHA; discovery only. Current ODS exact prior hash still matches. Do not substitute new HTML revision."
+    },
+    {
+      "alias": "ctguide",
+      "url": "https://www.gov.uk/government/statistics/corporation-tax-statistics-2026/background-and-guidance-to-interpreting-corporation-tax-statistics-2026",
+      "captured_sha256_pair": [
+        "9955a0407a64d3ebc294fca448bff5e53466cfec39264d639c9953a4a1572acf",
+        "9955a0407a64d3ebc294fca448bff5e53466cfec39264d639c9953a4a1572acf"
+      ],
+      "capture_status": [
+        200,
+        200
+      ],
+      "prior_same_url_refs": [
+        {
+          "screen": "pairs",
+          "ref": "2027-01-01-run-110-banking-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[9]",
+          "sha256": "1b5f97798a00d21b101f92b223b463efb52e2a2a59840118d47127de2a0009b9"
+        },
+        {
+          "screen": "banking",
+          "ref": "2027-01-01-run-110-banking-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[9]",
+          "sha256": "1b5f97798a00d21b101f92b223b463efb52e2a2a59840118d47127de2a0009b9"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-110-banking-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[9]",
+          "sha256": "1b5f97798a00d21b101f92b223b463efb52e2a2a59840118d47127de2a0009b9"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-110-banking-certification-source-manifest.json#$.sources[9]",
+          "sha256": "1b5f97798a00d21b101f92b223b463efb52e2a2a59840118d47127de2a0009b9"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-113-banking-native-identity-calibration-source-manifest.json#$.sources[1]",
+          "sha256": "1b5f97798a00d21b101f92b223b463efb52e2a2a59840118d47127de2a0009b9"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-113-banking-native-identity-calibration-source-manifest.json#$.sources[1]",
+          "sha256": "1b5f97798a00d21b101f92b223b463efb52e2a2a59840118d47127de2a0009b9"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-02-run-116-banking-certification-source-manifest.json#$.sources[15].rights.retained_notice_context[0]",
+          "sha256": null
+        },
+        {
+          "screen": "holds",
+          "ref": "2027-01-02-run-116-banking-certification-source-manifest.json#$.capture_attempts[16].capture",
+          "sha256": null
+        }
+      ],
+      "disposition": "HOLD discovery only; no candidate groups",
+      "reason": "Same historical page URL with different retained original SHA; discovery only. Current ODS exact prior hash still matches. Do not substitute new HTML revision."
+    }
+  ],
+  "held_printed_cells": [
+    {
+      "source_id": "R128-UKB-S-FSCS26",
+      "period": "2025-04-01/2026-03-31",
+      "funding_class": "Home Finance Intermediation",
+      "class_code": "CLHFI1",
+      "physical_pdf_page": 26,
+      "printed_page": 27,
+      "field": "Levies received",
+      "original_displayed_value": "–",
+      "original_unit": "£’000",
+      "reason": "Literal dash; report explains no levy needed in FY2025/26; no displayed integer and no authored zero."
+    }
+  ],
+  "source_screen": {
+    "counts": {
+      "pairs": 5392,
+      "banking": 989,
+      "cross": 34196,
+      "holds": 37614
+    },
+    "exact_matches": {
+      "fscs26": [],
+      "fscs25": [],
+      "fscs24": [],
+      "fscs23": [],
+      "fscsland26": [],
+      "fscsland25": [],
+      "fscsland24": [],
+      "fscsland23": [],
+      "ctods": [
+        {
+          "screen": "pairs",
+          "ref": "2027-01-01-run-110-banking-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[8]",
+          "file": "2027-01-01-run-110-banking-certification-source-manifest.json",
+          "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+          "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+          "status": "candidate_not_admitted"
+        },
+        {
+          "screen": "banking",
+          "ref": "2027-01-01-run-110-banking-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[8]",
+          "file": "2027-01-01-run-110-banking-certification-source-manifest.json",
+          "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+          "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+          "status": "candidate_not_admitted"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-110-banking-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[8]",
+          "file": "2027-01-01-run-110-banking-certification-source-manifest.json",
+          "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+          "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+          "status": "candidate_not_admitted"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-110-banking-certification-source-manifest.json#$.sources[8]",
+          "file": "2027-01-01-run-110-banking-certification-source-manifest.json",
+          "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+          "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+          "status": "candidate_not_admitted"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-113-banking-native-identity-calibration-source-manifest.json#$.sources[0]",
+          "file": "2027-01-01-run-113-banking-native-identity-calibration-source-manifest.json",
+          "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+          "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+          "status": "candidate_not_admitted"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-01-run-113-banking-native-identity-calibration-source-manifest.json#$.sources[0]",
+          "file": "2027-01-01-run-113-banking-native-identity-calibration-source-manifest.json",
+          "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+          "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+          "status": "independent calibration preparation; not live admission"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-02-run-116-banking-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[15]",
+          "file": "2027-01-02-run-116-banking-certification-source-manifest.json",
+          "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+          "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+          "status": "candidate_not_admitted"
+        },
+        {
+          "screen": "cross",
+          "ref": "2027-01-02-run-116-banking-certification-source-manifest.json#$.sources[15]",
+          "file": "2027-01-02-run-116-banking-certification-source-manifest.json",
+          "url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+          "sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+          "status": "candidate_not_admitted"
+        }
+      ],
+      "sme26": [],
+      "smeno": []
+    },
+    "historical_typed_metric_axes": 7961,
+    "historic_context_positions": 706,
+    "prior_FSCS_semantic_matches_distinct": [
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[12]",
+        "group_id": "R38-UKB-13",
+        "enterprise": null,
+        "metric": "compensation paid",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer",
+        "period": "FY2025/26",
+        "basis": "actual reported across FSCS services",
+        "unit": "GBP million",
+        "value": 267,
+        "metric_pointer": "$.records[12].metrics[0]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[12]",
+        "group_id": "R38-UKB-13",
+        "enterprise": null,
+        "metric": "customers compensated lower bound",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer",
+        "period": "FY2025/26",
+        "basis": "over; lower bound not exact",
+        "unit": "customers",
+        "value": 14000,
+        "metric_pointer": "$.records[12].metrics[1]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[12]",
+        "group_id": "R38-UKB-13",
+        "enterprise": null,
+        "metric": "recoveries lower bound",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer",
+        "period": "FY2025/26",
+        "basis": "over; failed estates and relevant third parties",
+        "unit": "GBP million",
+        "value": 34,
+        "metric_pointer": "$.records[12].metrics[2]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[12]",
+        "group_id": "R38-UKB-13",
+        "enterprise": null,
+        "metric": "three-year recoveries",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer",
+        "period": "FY2025/26",
+        "basis": "three-year cumulative as reported; not additive to annual",
+        "unit": "GBP million",
+        "value": 145,
+        "metric_pointer": "$.records[12].metrics[3]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[12]",
+        "group_id": "R38-UKB-13",
+        "enterprise": null,
+        "metric": "advice and investment claims resolved",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer",
+        "period": "FY2025/26",
+        "basis": "close to, approximate; not people",
+        "unit": "claims",
+        "value": 12000,
+        "metric_pointer": "$.records[12].metrics[4]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[12]",
+        "group_id": "R38-UKB-13",
+        "enterprise": null,
+        "metric": "Premier policyholders supported",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer",
+        "period": "FY2025/26",
+        "basis": "around; cover continuity or refunds, not all cash compensation",
+        "unit": "policyholders",
+        "value": 18000,
+        "metric_pointer": "$.records[12].metrics[5]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[13]",
+        "group_id": "R38-UKB-14",
+        "enterprise": null,
+        "metric": "levy forecast",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer",
+        "period": "FY2026/27 Nov forecast",
+        "basis": "unchanged since May",
+        "unit": "GBP million",
+        "value": 247,
+        "metric_pointer": "$.records[13].metrics[0]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[13]",
+        "group_id": "R38-UKB-14",
+        "enterprise": null,
+        "metric": "compensation forecast",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer",
+        "period": "FY2026/27 May forecast",
+        "basis": "forecast, not FY25/26 actual coincidental equal value",
+        "unit": "GBP million",
+        "value": 267,
+        "metric_pointer": "$.records[13].metrics[1]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[13]",
+        "group_id": "R38-UKB-14",
+        "enterprise": null,
+        "metric": "compensation forecast",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer",
+        "period": "FY2026/27 Nov forecast",
+        "basis": "forecast",
+        "unit": "GBP million",
+        "value": 292,
+        "metric_pointer": "$.records[13].metrics[2]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[13]",
+        "group_id": "R38-UKB-14",
+        "enterprise": null,
+        "metric": "recoveries forecast",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer",
+        "period": "FY2026/27 Nov forecast",
+        "basis": "forecast",
+        "unit": "GBP million",
+        "value": 43,
+        "metric_pointer": "$.records[13].metrics[3]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[13]",
+        "group_id": "R38-UKB-14",
+        "enterprise": null,
+        "metric": "levy forecast",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer",
+        "period": "FY2027/28 initial forecast",
+        "basis": "prospective, not actual",
+        "unit": "GBP million",
+        "value": 360,
+        "metric_pointer": "$.records[13].metrics[4]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[13]",
+        "group_id": "R38-UKB-14",
+        "enterprise": null,
+        "metric": "compensation forecast",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer",
+        "period": "FY2027/28 initial forecast",
+        "basis": "prospective",
+        "unit": "GBP million",
+        "value": 266,
+        "metric_pointer": "$.records[13].metrics[5]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "compensation forecast magnitude",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; General Insurance Provision",
+        "period": "FY2026/27 May forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 108.6,
+        "metric_pointer": "$.records[14].metrics[0]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "compensation forecast magnitude",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; General Insurance Provision",
+        "period": "FY2026/27 November forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 106.6,
+        "metric_pointer": "$.records[14].metrics[1]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "recoveries forecast",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; General Insurance Provision",
+        "period": "FY2026/27 May forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 21.8,
+        "metric_pointer": "$.records[14].metrics[2]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "recoveries forecast",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; General Insurance Provision",
+        "period": "FY2026/27 November forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 31.8,
+        "metric_pointer": "$.records[14].metrics[3]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "total levy including provider contributions",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; General Insurance Provision",
+        "period": "FY2026/27 May forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 88,
+        "metric_pointer": "$.records[14].metrics[4]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "total levy including provider contributions",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; General Insurance Provision",
+        "period": "FY2026/27 November forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 88,
+        "metric_pointer": "$.records[14].metrics[5]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "compensation forecast magnitude",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; General Insurance Distribution",
+        "period": "FY2026/27 May forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 0.6,
+        "metric_pointer": "$.records[14].metrics[6]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "compensation forecast magnitude",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; General Insurance Distribution",
+        "period": "FY2026/27 November forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 4.5,
+        "metric_pointer": "$.records[14].metrics[7]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "recoveries forecast",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; General Insurance Distribution",
+        "period": "FY2026/27 May forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 0,
+        "metric_pointer": "$.records[14].metrics[8]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "recoveries forecast",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; General Insurance Distribution",
+        "period": "FY2026/27 November forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 0,
+        "metric_pointer": "$.records[14].metrics[9]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "total levy including provider contributions",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; General Insurance Distribution",
+        "period": "FY2026/27 May forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 0,
+        "metric_pointer": "$.records[14].metrics[10]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "total levy including provider contributions",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; General Insurance Distribution",
+        "period": "FY2026/27 November forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 0,
+        "metric_pointer": "$.records[14].metrics[11]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "compensation forecast magnitude",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; Investment Provision",
+        "period": "FY2026/27 May forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 39.3,
+        "metric_pointer": "$.records[14].metrics[12]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "compensation forecast magnitude",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; Investment Provision",
+        "period": "FY2026/27 November forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 51.7,
+        "metric_pointer": "$.records[14].metrics[13]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "recoveries forecast",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; Investment Provision",
+        "period": "FY2026/27 May forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 1.5,
+        "metric_pointer": "$.records[14].metrics[14]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "recoveries forecast",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; Investment Provision",
+        "period": "FY2026/27 November forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 1.5,
+        "metric_pointer": "$.records[14].metrics[15]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "total levy including provider contributions",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; Investment Provision",
+        "period": "FY2026/27 May forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 28.6,
+        "metric_pointer": "$.records[14].metrics[16]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "total levy including provider contributions",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; Investment Provision",
+        "period": "FY2026/27 November forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 28.6,
+        "metric_pointer": "$.records[14].metrics[17]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "compensation forecast magnitude",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; Life Distribution and Investment Intermediation",
+        "period": "FY2026/27 May forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 108.4,
+        "metric_pointer": "$.records[14].metrics[18]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "compensation forecast magnitude",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; Life Distribution and Investment Intermediation",
+        "period": "FY2026/27 November forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 123.8,
+        "metric_pointer": "$.records[14].metrics[19]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "recoveries forecast",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; Life Distribution and Investment Intermediation",
+        "period": "FY2026/27 May forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 3.5,
+        "metric_pointer": "$.records[14].metrics[20]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "recoveries forecast",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; Life Distribution and Investment Intermediation",
+        "period": "FY2026/27 November forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 3.5,
+        "metric_pointer": "$.records[14].metrics[21]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "total levy including provider contributions",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; Life Distribution and Investment Intermediation",
+        "period": "FY2026/27 May forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 74.9,
+        "metric_pointer": "$.records[14].metrics[22]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-38-banking-certification-industry-observations.json",
+        "blob": "d5ef273dcef7c0dd15a8d81f2253aaee028d40a0",
+        "pointer": "$.records[14]",
+        "group_id": "R38-UKB-15",
+        "enterprise": null,
+        "metric": "total levy including provider contributions",
+        "scope": "FSCS UK statutory compensation scheme, industry-funded; not bank, insurer or ordinary debt servicer; Life Distribution and Investment Intermediation",
+        "period": "FY2026/27 November forecast",
+        "basis": "Published class forecast; compensation expenses shown as positive magnitude of negative table entries; no additivity between classes without provider contribution reconciliation.",
+        "unit": "GBP million",
+        "value": 74.9,
+        "metric_pointer": "$.records[14].metrics[23]"
+      }
+    ],
+    "prior_FSCS_context_hits": [],
+    "prior_SME_survey_axes": []
+  },
+  "review_scope": {
+    "observed_operational_input_ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+    "public_native_identity": {
+      "evidence_sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21",
+      "evidence_url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+      "name": "UK Banking",
+      "public_subject_id": "groe-industry-gb-banking",
+      "scope": "Deposit-taking/credit/payment intermediation; excludes whole SIC K insurance/pensions/asset management and distinguishes UK-regulated entity from global Group.",
+      "type": "industry"
+    },
+    "finite_policy": {
+      "sector": "banking",
+      "subject": "UK Banking",
+      "lane": "monetary",
+      "version": "li8-factual-append-only-v2",
+      "allowed_axes": [
+        [
+          "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+          "bank_levy_receipts",
+          "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+          "actual",
+          "GBP"
+        ],
+        [
+          "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+          "bank_surcharge_receipts",
+          "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+          "actual",
+          "GBP"
+        ]
+      ],
+      "max_atoms": 2,
+      "confidence": 100,
+      "valid_until": "2027-01-08T23:59:59Z",
+      "max_groups_per_cycle": 10,
+      "proposal_group": "174b8f98d730111161cc9548fe824fab486c3d8cf8e36d3bc155f096b1a290d7"
+    },
+    "banking_source_category": {
+      "category_id": "groe-banking-official-20270101",
+      "cumulative_review_reference": "R841-8284644052-banking-minimal-facts",
+      "document_category": "official_statistics",
+      "exceptions": [],
+      "lanes": [
+        "monetary"
+      ],
+      "lawful_acquisition_reference": "R841-8284644052-banking-acquisition",
+      "max_atoms_per_revision": 6,
+      "max_revisions": 1,
+      "prefixes": [
+        "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/"
+      ],
+      "publisher": "HM Revenue & Customs",
+      "purpose_approval": "minimal_public_facts_owner_private_staging_and_retention",
+      "terms_review_reference": "R841-8284644052-banking-terms"
+    },
+    "candidate_prefix_fit_groups": 0,
+    "candidate_literal_allowed_axis_fit_groups": 0,
+    "disposition": "Independent exact Source decision, semantic review and current identity/perimeter readback HOLD. #862 merged but not observed deployed; #861 exact startup inventory HOLD."
+  },
+  "contextual_class_rows": [
+    {
+      "period": "2023-04-01/2024-03-31",
+      "fiscal_label": "2023/24",
+      "source_id": "R128-UKB-S-FSCS24",
+      "physical_pages": [
+        26,
+        27
+      ],
+      "printed_pages": [
+        26,
+        27
+      ],
+      "funding_class": "Deposits",
+      "code": "SA01",
+      "unit": "£’000",
+      "reported_cells": {
+        "Funds brought forward": "22,419",
+        "Compensation and interest": "(1,403)",
+        "Exchange gain/(loss)": "(14)",
+        "Recoveries received": "806",
+        "Specific costs": "(13,719)",
+        "Interest received": "1,335",
+        "Tax": "(334)",
+        "Levies received": "4,020",
+        "Cross-subsidy transfer": "–",
+        "Funds carried forward": "13,110"
+      },
+      "notes": "Printed signed integers and dashes preserved; not bank-wide financials. Other fields remain contextual."
+    },
+    {
+      "period": "2023-04-01/2024-03-31",
+      "fiscal_label": "2023/24",
+      "source_id": "R128-UKB-S-FSCS24",
+      "physical_pages": [
+        26,
+        27
+      ],
+      "printed_pages": [
+        26,
+        27
+      ],
+      "funding_class": "Home Finance Intermediation",
+      "code": "CLHFI1",
+      "unit": "£’000",
+      "reported_cells": {
+        "Funds brought forward": "7,409",
+        "Compensation and interest": "(197)",
+        "Exchange gain/(loss)": "(2)",
+        "Recoveries received": "–",
+        "Specific costs": "(964)",
+        "Interest received": "303",
+        "Tax": "(76)",
+        "Levies received": "(4,945)",
+        "Cross-subsidy transfer": "(1)",
+        "Funds carried forward": "1,527"
+      },
+      "notes": "Printed signed integers and dashes preserved; not bank-wide financials. Other fields remain contextual."
+    },
+    {
+      "period": "2024-04-01/2025-03-31",
+      "fiscal_label": "2024/25",
+      "source_id": "R128-UKB-S-FSCS25",
+      "physical_pages": [
+        27
+      ],
+      "printed_pages": [
+        28,
+        29
+      ],
+      "funding_class": "Deposits",
+      "code": "SA01",
+      "unit": "£’000",
+      "reported_cells": {
+        "Funds brought forward": "13,110",
+        "Compensation and interest": "(16,699)",
+        "Exchange gain/(loss)": "(11)",
+        "Recoveries received": "390",
+        "Specific costs": "(12,387)",
+        "Interest received": "1,029",
+        "Tax": "(254)",
+        "Levies received": "13,233",
+        "Cross-subsidy transfer": "–",
+        "Funds carried forward": "(1,589)"
+      },
+      "notes": "Printed signed integers and dashes preserved; not bank-wide financials. Other fields remain contextual."
+    },
+    {
+      "period": "2024-04-01/2025-03-31",
+      "fiscal_label": "2024/25",
+      "source_id": "R128-UKB-S-FSCS25",
+      "physical_pages": [
+        27
+      ],
+      "printed_pages": [
+        28,
+        29
+      ],
+      "funding_class": "Home Finance Intermediation",
+      "code": "CLHFI1",
+      "unit": "£’000",
+      "reported_cells": {
+        "Funds brought forward": "1,527",
+        "Compensation and interest": "(543)",
+        "Exchange gain/(loss)": "(1)",
+        "Recoveries received": "–",
+        "Specific costs": "(366)",
+        "Interest received": "132",
+        "Tax": "(33)",
+        "Levies received": "(25)",
+        "Cross-subsidy transfer": "16",
+        "Funds carried forward": "707"
+      },
+      "notes": "Printed signed integers and dashes preserved; not bank-wide financials. Other fields remain contextual."
+    },
+    {
+      "period": "2025-04-01/2026-03-31",
+      "fiscal_label": "2025/26",
+      "source_id": "R128-UKB-S-FSCS26",
+      "physical_pages": [
+        26
+      ],
+      "printed_pages": [
+        26,
+        27
+      ],
+      "funding_class": "Deposits",
+      "code": "SA01",
+      "unit": "£’000",
+      "reported_cells": {
+        "Funds brought forward": "(1,589)",
+        "Compensation and interest": "(1,223)",
+        "Exchange gain/(loss)": "3",
+        "Recoveries received": "5,721",
+        "Specific costs": "(12,072)",
+        "Interest received": "804",
+        "Tax": "(201)",
+        "Levies received": "27,945",
+        "Cross-subsidy transfer": "–",
+        "Funds carried forward": "19,388"
+      },
+      "notes": "Printed signed integers and dashes preserved; not bank-wide financials. Other fields remain contextual."
+    },
+    {
+      "period": "2025-04-01/2026-03-31",
+      "fiscal_label": "2025/26",
+      "source_id": "R128-UKB-S-FSCS26",
+      "physical_pages": [
+        26
+      ],
+      "printed_pages": [
+        26,
+        27
+      ],
+      "funding_class": "Home Finance Intermediation",
+      "code": "CLHFI1",
+      "unit": "£’000",
+      "reported_cells": {
+        "Funds brought forward": "707",
+        "Compensation and interest": "(1,597)",
+        "Exchange gain/(loss)": "1",
+        "Recoveries received": "–",
+        "Specific costs": "(1,603)",
+        "Interest received": "(4)",
+        "Tax": "1",
+        "Levies received": "–",
+        "Cross-subsidy transfer": "–",
+        "Funds carried forward": "(2,495)"
+      },
+      "notes": "Printed signed integers and dashes preserved; not bank-wide financials. Other fields remain contextual."
+    }
+  ],
+  "historical_comparator_rows": {
+    "26": {
+      "SA01": {
+        "current": {
+          "Funds brought forward": "(1,589)",
+          "Compensation and interest": "(1,223)",
+          "Exchange gain/(loss)": "3",
+          "Recoveries received": "5,721",
+          "Specific costs": "(12,072)",
+          "Interest received": "804",
+          "Tax": "(201)",
+          "Levies received": "27,945",
+          "Cross-subsidy transfer": "–",
+          "Funds carried forward": "19,388"
+        },
+        "prior": {
+          "Funds brought forward": "13,110",
+          "Compensation and interest": "(16,699)",
+          "Exchange gain/(loss)": "(11)",
+          "Recoveries received": "390",
+          "Specific costs": "(12,387)",
+          "Interest received": "1,029",
+          "Tax": "(254)",
+          "Levies received": "13,233",
+          "Cross-subsidy transfer": "–",
+          "Funds carried forward": "(1,589)"
+        }
+      },
+      "CLHFI1": {
+        "current": {
+          "Funds brought forward": "707",
+          "Compensation and interest": "(1,597)",
+          "Exchange gain/(loss)": "1",
+          "Recoveries received": "–",
+          "Specific costs": "(1,603)",
+          "Interest received": "(4)",
+          "Tax": "1",
+          "Levies received": "–",
+          "Cross-subsidy transfer": "–",
+          "Funds carried forward": "(2,495)"
+        },
+        "prior": {
+          "Funds brought forward": "1,527",
+          "Compensation and interest": "(543)",
+          "Exchange gain/(loss)": "(1)",
+          "Recoveries received": "–",
+          "Specific costs": "(366)",
+          "Interest received": "132",
+          "Tax": "(33)",
+          "Levies received": "(25)",
+          "Cross-subsidy transfer": "16",
+          "Funds carried forward": "707"
+        }
+      }
+    },
+    "25": {
+      "SA01": {
+        "current": {
+          "Funds brought forward": "13,110",
+          "Compensation and interest": "(16,699)",
+          "Exchange gain/(loss)": "(11)",
+          "Recoveries received": "390",
+          "Specific costs": "(12,387)",
+          "Interest received": "1,029",
+          "Tax": "(254)",
+          "Levies received": "13,233",
+          "Cross-subsidy transfer": "–",
+          "Funds carried forward": "(1,589)"
+        },
+        "prior": {
+          "Funds brought forward": "22,419",
+          "Compensation and interest": "(1,403)",
+          "Exchange gain/(loss)": "(14)",
+          "Recoveries received": "806",
+          "Specific costs": "(13,719)",
+          "Interest received": "1,335",
+          "Tax": "(334)",
+          "Levies received": "4,020",
+          "Cross-subsidy transfer": "–",
+          "Funds carried forward": "13,110"
+        }
+      },
+      "CLHFI1": {
+        "current": {
+          "Funds brought forward": "1,527",
+          "Compensation and interest": "(543)",
+          "Exchange gain/(loss)": "(1)",
+          "Recoveries received": "–",
+          "Specific costs": "(366)",
+          "Interest received": "132",
+          "Tax": "(33)",
+          "Levies received": "(25)",
+          "Cross-subsidy transfer": "16",
+          "Funds carried forward": "707"
+        },
+        "prior": {
+          "Funds brought forward": "7,409",
+          "Compensation and interest": "(197)",
+          "Exchange gain/(loss)": "(2)",
+          "Recoveries received": "–",
+          "Specific costs": "(964)",
+          "Interest received": "303",
+          "Tax": "(76)",
+          "Levies received": "(4,945)",
+          "Cross-subsidy transfer": "(1)",
+          "Funds carried forward": "1,527"
+        }
+      }
+    },
+    "24": {
+      "SA01": {
+        "current": {
+          "Funds brought forward": "22,419",
+          "Compensation and interest": "(1,403)",
+          "Exchange gain/(loss)": "(14)",
+          "Recoveries received": "806",
+          "Specific costs": "(13,719)",
+          "Interest received": "1,335",
+          "Tax": "(334)",
+          "Levies received": "4,020",
+          "Cross-subsidy transfer": "–",
+          "Funds carried forward": "13,110"
+        },
+        "prior": {
+          "Funds brought forward": "16,387",
+          "Compensation and interest": "(4,496)",
+          "Exchange gain/(loss)": "9",
+          "Recoveries received": "2,424",
+          "Specific costs": "(13,156)",
+          "Interest received": "525",
+          "Tax": "(103)",
+          "Levies received": "20,829",
+          "Cross-subsidy transfer": "–",
+          "Funds carried forward": "22,419"
+        }
+      },
+      "CLHFI1": {
+        "current": {
+          "Funds brought forward": "7,409",
+          "Compensation and interest": "(197)",
+          "Exchange gain/(loss)": "(2)",
+          "Recoveries received": "–",
+          "Specific costs": "(964)",
+          "Interest received": "303",
+          "Tax": "(76)",
+          "Levies received": "(4,945)",
+          "Cross-subsidy transfer": "(1)",
+          "Funds carried forward": "1,527"
+        },
+        "prior": {
+          "Funds brought forward": "8,656",
+          "Compensation and interest": "(676)",
+          "Exchange gain/(loss)": "4",
+          "Recoveries received": "(8)",
+          "Specific costs": "(863)",
+          "Interest received": "216",
+          "Tax": "(43)",
+          "Levies received": "136",
+          "Cross-subsidy transfer": "(13)",
+          "Funds carried forward": "7,409"
+        }
+      }
+    },
+    "23": {
+      "SA01": {
+        "current": {
+          "Funds brought forward": "16,387",
+          "Compensation and interest": "(4,496)",
+          "Exchange gain/(loss)": "9",
+          "Recoveries received": "2,424",
+          "Specific costs": "(13,156)",
+          "Interest received": "525",
+          "Tax": "(103)",
+          "Levies received": "20,829",
+          "Cross-subsidy transfer": "–",
+          "Funds carried forward": "22,419"
+        },
+        "prior": {
+          "Funds brought forward": "6,438",
+          "Compensation and interest": "(4,646)",
+          "Exchange gain/(loss)": "2",
+          "Recoveries received": "2,931",
+          "Specific costs": "(12,462)",
+          "Interest received": "8",
+          "Tax": "–",
+          "Levies received": "24,116",
+          "Cross-subsidy transfer": "–",
+          "Funds carried forward": "16,387"
+        }
+      },
+      "CLHFI1": {
+        "current": {
+          "Funds brought forward": "8,656",
+          "Compensation and interest": "(676)",
+          "Exchange gain/(loss)": "4",
+          "Recoveries received": "(8)",
+          "Specific costs": "(863)",
+          "Interest received": "216",
+          "Tax": "(43)",
+          "Levies received": "136",
+          "Cross-subsidy transfer": "(13)",
+          "Funds carried forward": "7,409"
+        },
+        "prior": {
+          "Funds brought forward": "5,375",
+          "Compensation and interest": "(979)",
+          "Exchange gain/(loss)": "1",
+          "Recoveries received": "(15)",
+          "Specific costs": "(728)",
+          "Interest received": "4",
+          "Tax": "–",
+          "Levies received": "5,421",
+          "Cross-subsidy transfer": "(423)",
+          "Funds carried forward": "8,656"
+        }
+      }
+    }
+  },
+  "comparative_check": "All annual preceding period whole rows (two distinct classes) match subsequent release comparative columns; no duplicate prior-publication facts."
+}

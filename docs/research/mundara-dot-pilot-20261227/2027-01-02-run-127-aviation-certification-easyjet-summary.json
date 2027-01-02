@@ -1,0 +1,66 @@
+{
+  "mission_id": "R127-EZY",
+  "counts": {
+    "groups": 7,
+    "measure_positions": 7,
+    "new_candidate_groups": 7,
+    "revalidation_candidate_groups": 0,
+    "context_items": 15,
+    "fact_context": 8,
+    "held_exceptions": 3,
+    "source_pairs": 8,
+    "requirement_rows": 58,
+    "field_rows": 7,
+    "eligible_reuse": 0,
+    "new_profiles": 0,
+    "partial_profile_deepened": 1
+  },
+  "reported_fact_scope": "Seven Italy ENAC carrier-specific actual market_share positions: CY2024 all-carrier 7.5%, domestic 7.7%, international 7.5%, low-cost 12.0%; CY2025 domestic 6.8%, international 7.8%, low-cost 12.1%. CY2025 all-carrier attribution conflict HOLD. Distinct scope and source-reported denominators; no current parent total/UK output. Exact prior PDF rights hold has new statutory official evidence for independent adjudication, no researcher override. Official Journal M.12643 material proposed whole-group control, licensor and approximate holding as context only.",
+  "exact_sources": [
+    {
+      "source_id": "R127-EZY-S-ENAC24",
+      "url": "https://www.enac.gov.it/app/uploads/2025/07/Dati-di-traffico-2024-v.0.7_cover_c.pdf",
+      "sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6"
+    },
+    {
+      "source_id": "R127-EZY-S-ENAC25",
+      "url": "https://www.enac.gov.it/app/uploads/2026/05/Dati-di-traffico-2025-v.0.7.pdf",
+      "sha256": "f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729"
+    },
+    {
+      "source_id": "R127-EZY-S-EUCELLARPDF",
+      "url": "https://publications.europa.eu/resource/cellar/004e2eb7-fda9-11f1-b38b-01aa75ed71a1.0006.01/DOC_1",
+      "sha256": "c4c3752524c21217a1a52c0fe4d2114cf0f702675f690c36e563bb60a0a0c55c"
+    },
+    {
+      "source_id": "R127-EZY-S-EUDEC",
+      "url": "https://publications.europa.eu/resource/cellar/cb76d4a0-c886-40bd-99d7-8db018a723d0.0010.03/DOC_1",
+      "sha256": "2d5bc877b9a5aad948af21c680aca1d3409f41df5dd0dcc57ef9b1b225f60982"
+    },
+    {
+      "source_id": "R127-EZY-S-CAD1",
+      "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_I-sezione_I-articolo_1.html",
+      "sha256": "ad7f3b3d7fbf23308602b9211e3234741ae650a9735c79b5864fa3eecfac3988"
+    },
+    {
+      "source_id": "R127-EZY-S-CAD2",
+      "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_I-sezione_I-articolo_2.html",
+      "sha256": "39eaa917f2c1857f88c035bb9bf8d638b1c362f4bacfe818eeecd53fe79c6645"
+    },
+    {
+      "source_id": "R127-EZY-S-CAD52",
+      "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_V-sezione_I-articolo_52.html",
+      "sha256": "e5abbc83f6171dea877de9d5a04a80e60a342957b28f8c6f614668d0b6fa261a"
+    },
+    {
+      "source_id": "R127-EZY-S-AGIDLIC",
+      "url": "https://www.agid.gov.it/sites/agid/files/2024-05/lg-open-data_v.1.0_1.pdf",
+      "sha256": "5d3ce8627747fc7aeb027c45a86e1295016b3f09cd8c0ed56009a534174e426c"
+    }
+  ],
+  "current_certification_readback": "Trusted current assessment, accepted denominator, independent Source, semantic plan, model and served readback unavailable to strand; no accepted claims or certificates asserted.",
+  "accepted_gap_closure": "No independently accepted gap closure observed; source discovery/rights-evidence gap improved by exact OJ and authoritative CAD plus AgID basis.",
+  "held_source_attempts": 17,
+  "retained_context_pair_reuse": 0,
+  "retained_exact_held_revision_matches": 2
+}

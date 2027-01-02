@@ -1,0 +1,79 @@
+{
+  "run_index": 104,
+  "wave": 7,
+  "slot_local": "2027-01-01T12:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+  "exact_expected_parent": "45d7f4eb199222f0e1a0891e50f3d2583b10c345",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only; no Source admission, eligible claim extension, canonical/model/served change, certification, integration, release or deployment.",
+  "proposed_floor_only": "Latest applicable interim plus three comparable annual periods; #829 calibration only",
+  "strands": {
+    "LBG": {
+      "scope": "Existing BK-ENT-001 Lloyds Banking Group reference route. Group, bank legal entities and separately incorporated insurance subsidiaries, brands, distribution and reinsurance roles; subsidiary accounts must not be attributed to consolidated group, bank or UK GVA.",
+      "current_candidate_groups": [
+        "R104-LBG-2022-flow",
+        "R104-LBG-2022-balance",
+        "R104-LBG-2022-cash",
+        "R104-LBG-2022-claims",
+        "R104-LBG-2022-capital",
+        "R104-LBG-2023-flow",
+        "R104-LBG-2023-balance",
+        "R104-LBG-2023-cash",
+        "R104-LBG-2023-claims",
+        "R104-LBG-2023-capital",
+        "R104-LBG-2024-flow",
+        "R104-LBG-2024-balance",
+        "R104-LBG-2024-cash",
+        "R104-LBG-2024-claims",
+        "R104-LBG-2024-capital",
+        "R104-LBG-2025-flow",
+        "R104-LBG-2025-balance",
+        "R104-LBG-2025-cash",
+        "R104-LBG-2025-claims",
+        "R104-LBG-2025-capital"
+      ],
+      "remaining": "Reconcile Lloyds Bank General Insurance Ltd separate company reporting, IFRS17 restatement, underwriting/insurance service vs investment/finance results, business transfers and intercompany elimination, direct claims/beneficiaries and actual reinsurance partner dependency/contract states. Seek latest applicable interim, exact compatible periods and independent identity/Source review.",
+      "prior_exact_history": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-98-banking-certification-comparative-history-worklist.json",
+        "blob": "2bb072e0f812cf8504a837e9c182f374a64a0876",
+        "ref": "45d7f4eb199222f0e1a0891e50f3d2583b10c345",
+        "json_pointer": "$"
+      },
+      "current_strand_artifact": "2027-01-01-run-104-banking-certification-lloyds-requirements-and-field-gap-matrix.json"
+    },
+    "NWG": {
+      "scope": "Existing BK-ENT-002 NatWest Group route. Group, regulated entities, legal subsidiaries and distinct financial service, technology, investment and contractual counterparty roles. Preserve legal and reporting layers.",
+      "current_candidate_groups": [],
+      "remaining": "Resolve the legal entity undertaking Government Banking/NS&I transaction processing, exact contract, actual service outcomes/fees and daily sweep currentness, export-finance legal roles, case-specific facility use vs realised income, and council register/actual payment reconciliation. Comparative enterprise history, named technology dependencies and current leadership remain separate.",
+      "prior_exact_history": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-98-banking-certification-comparative-history-worklist.json",
+        "blob": "2bb072e0f812cf8504a837e9c182f374a64a0876",
+        "ref": "45d7f4eb199222f0e1a0891e50f3d2583b10c345",
+        "json_pointer": "$"
+      },
+      "current_strand_artifact": "2027-01-01-run-104-banking-certification-natwest-requirements-and-field-gap-matrix.json"
+    },
+    "UKB": {
+      "scope": "Existing UK Banking and wider Financial Services industry route. Official SIC Section K economic host distinct from operating roles, geographic and statistical scope; bank, insurer, investment, finance, credit, intermediary and enabling populations with overlaps and exclusions.",
+      "current_candidate_groups": [],
+      "remaining": "Reconcile official regulatory and prudential populations, reporting bases, Financial Market Infrastructure and tokenised collateral policy status, systemic risk and economic contribution measures; currentness, role census, cross-sector overlap and UK value-added partitions remain open.",
+      "prior_exact_history": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-98-banking-certification-comparative-history-worklist.json",
+        "blob": "2bb072e0f812cf8504a837e9c182f374a64a0876",
+        "ref": "45d7f4eb199222f0e1a0891e50f3d2583b10c345",
+        "json_pointer": "$"
+      },
+      "current_strand_artifact": "2027-01-01-run-104-banking-certification-industry-requirements-and-field-gap-matrix.json"
+    }
+  },
+  "stages": {
+    "source_admission": "open; separate Source-owner original/revision, permitted operations, purpose, audience, rights and lifecycle",
+    "canonical_binding": "open; exact existing object IDs and approved material scope",
+    "independent_original_review": "open; independently verify source, claims and novelty including conflicts and metric basis",
+    "model_acceptance": "open; independent factual and analytical reconciliation",
+    "served_coverage": "unchanged/unverified; independent native view and experience QA",
+    "certification_review": "open; independent authority, complete material obligations and current proof; no seal"
+  }
+}

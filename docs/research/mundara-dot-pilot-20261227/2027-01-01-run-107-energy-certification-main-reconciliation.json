@@ -1,0 +1,34 @@
+{
+  "research_start_main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+  "publication_main": "587da04a984f09dc8cb8da56143728599a1c36d6",
+  "main_tree": "f83bfef4e206fac05c70ca8f9c26b162dab2b80c",
+  "tree_untruncated": true,
+  "authority_exact_blobs_matched": 125,
+  "authority_changed": [],
+  "changed_paths": [
+    ".github/workflows/mundara-g1-commercial.yml",
+    "cios/applications/flora/integration_attestation.py",
+    "cios/applications/flora/integration_control.py",
+    "cios/applications/flora/integration_operator_commission.py",
+    "cios/applications/flora/integration_subject_commission.py",
+    "cios/applications/flora/web/app.py",
+    "docs/flora-runtime/groe-autonomous-factory/release-operator-commission.md",
+    "tests/test_groe_li9_industry_owner_evolution.py",
+    "tests/test_groe_li9_managed_activation_owner_evolution.py",
+    "tests/test_groe_li9_operator_commission.py",
+    "tests/test_groe_li9_operator_commission_owner_evolution.py",
+    "tests/test_groe_li9_owner_evolution.py",
+    "tests/test_groe_li9_renewable_portfolio_owner_evolution.py",
+    "tests/test_groe_li9_reviewer_isolation_owner_evolution.py",
+    "tests/test_groe_live_workload_handshake.py",
+    "tools/research/groe_managed_activation_owner_evolution.py",
+    "tools/research/groe_operator_commission_owner_evolution.py",
+    "tools/research/groe_portfolio_owner_evolution.py"
+  ],
+  "qualification": "Independent integration release work advanced main, not this research branch. Verified all prior main authority paths are byte-identical at publication main; new release-operator guidance separately read, no authority extension to this Dot.",
+  "new_document": {
+    "path": "docs/flora-runtime/groe-autonomous-factory/release-operator-commission.md",
+    "ref": "587da04a984f09dc8cb8da56143728599a1c36d6",
+    "sha": "5940c9ae33df6aa8a4fcf5ebf7043c0a1050689d"
+  }
+}

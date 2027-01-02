@@ -1,0 +1,188 @@
+{
+  "run_index": 104,
+  "wave": 7,
+  "slot_local": "2027-01-01T12:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+  "exact_expected_parent": "45d7f4eb199222f0e1a0891e50f3d2583b10c345",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only; no Source admission, eligible claim extension, canonical/model/served change, certification, integration, release or deployment.",
+  "P6_1": {
+    "accepted_context": "Current main P6 Banking host SIC K (financial and insurance activities); economic and ecosystem classification distinct. No group/global revenue, accounting profit, assets, insurance premiums, fees or fiscal transfers treated as UK GVA. Existing ONS query-bearing workbook HOLD.",
+    "role_partitions": [
+      {
+        "role": "LBG insurer/underwriter, distribution and reinsurance legal/operating relationships",
+        "scope": "Existing BK-ENT-001 Lloyds Banking Group reference route. Group, bank legal entities and separately incorporated insurance subsidiaries, brands, distribution and reinsurance roles; subsidiary accounts must not be attributed to consolidated group, bank or UK GVA.",
+        "guidance": "Keep group consolidation, internal transfers, insurance accounting and customer/claims roles separate from official production estimates."
+      },
+      {
+        "role": "NatWest financial-service and enabling roles",
+        "scope": "Existing BK-ENT-002 NatWest Group route. Group, regulated entities, legal subsidiaries and distinct financial service, technology, investment and contractual counterparty roles. Preserve legal and reporting layers.",
+        "guidance": "Preserve distinct legal entity and contract roles; no additive group totals."
+      },
+      {
+        "role": "UK financial ecosystem",
+        "scope": "Existing UK Banking and wider Financial Services industry route. Official SIC Section K economic host distinct from operating roles, geographic and statistical scope; bank, insurer, investment, finance, credit, intermediary and enabling populations with overlaps and exclusions.",
+        "guidance": "Regulatory population and statutory measures distinct from SIC and national accounts; no unsupported additive partition."
+      }
+    ],
+    "additive_candidate_GVA": "none; exact eligible national accounts partitions unresolved."
+  },
+  "P6_2": {
+    "HUS": "Candidate visuals only after independent review; exact source, period, scope, reported vs expected and drilldown. Preserve existing artwork.",
+    "existing_routes": {
+      "LBG": "/mundara/uk/banking/lloyds",
+      "NWG": "/mundara/uk/banking/natwest",
+      "UKB": "/mundara/uk/banking"
+    },
+    "mission_linked_presentations": [
+      {
+        "strand": "LBG",
+        "id": "R104-LBG-C11",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-104-banking-certification-lloyds-context.json",
+          "json_pointer": "$.context_items[10]"
+        },
+        "source_refs": [],
+        "requirement_ids": [
+          "R74-LBG-F01",
+          "R74-LBG-F02",
+          "R74-LBG-F04",
+          "R74-LBG-F05",
+          "R74-LBG-F06",
+          "R74-LBG-F08",
+          "R74-LBG-F10",
+          "R74-LBG-F11",
+          "R74-LBG-F21",
+          "R74-LBG-M02",
+          "R74-LBG-M05",
+          "R74-LBG-M13",
+          "R74-LBG-M20",
+          "R74-LBG-P01",
+          "R74-LBG-P02",
+          "R74-LBG-P03",
+          "R74-LBG-P04",
+          "R74-LBG-P05"
+        ],
+        "group_ids": [
+          "R104-LBG-2022-flow",
+          "R104-LBG-2023-flow",
+          "R104-LBG-2024-flow",
+          "R104-LBG-2025-flow",
+          "R104-LBG-2022-balance",
+          "R104-LBG-2023-balance",
+          "R104-LBG-2024-balance",
+          "R104-LBG-2025-balance",
+          "R104-LBG-2022-claims",
+          "R104-LBG-2023-claims",
+          "R104-LBG-2024-claims",
+          "R104-LBG-2025-claims",
+          "R104-LBG-2022-cash",
+          "R104-LBG-2023-cash",
+          "R104-LBG-2024-cash",
+          "R104-LBG-2025-cash",
+          "R104-LBG-2022-capital",
+          "R104-LBG-2023-capital",
+          "R104-LBG-2024-capital",
+          "R104-LBG-2025-capital"
+        ]
+      },
+      {
+        "strand": "NWG",
+        "id": "R104-NWG-C09",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-104-banking-certification-natwest-context.json",
+          "json_pointer": "$.context_items[8]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R104-NWG-S-NSI24",
+            "location": "Product Accounts Note 11 Market, liquidity and credit risk: NatWest Group / Government Banking / Bank of England / HM Treasury paragraphs"
+          },
+          {
+            "source_id": "R104-NWG-S-NSI25",
+            "location": "Product Accounts Note 11 Market, liquidity and credit risk: NatWest Group / Government Banking / Bank of England / HM Treasury paragraphs"
+          },
+          {
+            "source_id": "R104-NWG-S-DYNISMA",
+            "location": "The challenge; The solution; The impact"
+          },
+          {
+            "source_id": "R104-NWG-S-SDC25",
+            "location": "p.1 generation date; printed/PDF p.11 row 19 Banking Contract"
+          }
+        ],
+        "requirement_ids": [
+          "R74-NWG-F03",
+          "R74-NWG-F04",
+          "R74-NWG-F08",
+          "R74-NWG-F10",
+          "R74-NWG-F11",
+          "R74-NWG-F12",
+          "R74-NWG-F19",
+          "R74-NWG-F21",
+          "R74-NWG-F29",
+          "R74-NWG-F30",
+          "R74-NWG-P04",
+          "R74-NWG-P05",
+          "R74-NWG-M02",
+          "R74-NWG-M03",
+          "R74-NWG-M13",
+          "R74-NWG-M20"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "UKB",
+        "id": "R104-UKB-C-NATIVE",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-104-banking-certification-industry-context.json",
+          "json_pointer": "$.context_items[23]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R104-UKB-S-SST2025-HTML",
+            "location": "Table A, §5 Charts 1–2, §7 Charts 9–10"
+          },
+          {
+            "source_id": "R104-UKB-S-SST2024-HTML",
+            "location": "§6 Chart 3"
+          },
+          {
+            "source_id": "R104-UKB-S-NEAR-FINAL-HTML",
+            "location": "§§1.13–1.27, chapters 3–5"
+          }
+        ],
+        "requirement_ids": [
+          "UKB-01",
+          "UKB-04",
+          "UKB-05",
+          "UKB-06",
+          "UKB-07",
+          "UKB-08",
+          "UKB-09",
+          "UKB-11",
+          "UKB-12",
+          "UKB-13",
+          "UKB-14",
+          "UKB-16",
+          "UKB-17",
+          "UKB-19",
+          "UKB-21",
+          "UKB-22",
+          "UKB-23"
+        ],
+        "group_ids": []
+      }
+    ],
+    "held_graphics": "No unsupported comparisons, scores, commercial intent or speculative relationship."
+  },
+  "separate_workstreams": "Research handoff only, no P6.1/P6.2 implementation."
+}

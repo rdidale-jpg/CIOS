@@ -1,0 +1,2736 @@
+{
+  "run_index": 125,
+  "scheduled_slot": "2027-01-02T09:00:00+00:00",
+  "status": "REVIEW NAVIGATION ONLY — candidate backlog, no independent proof or new observations",
+  "current_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "prior_exact_head": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+  "independent_promotion_aggregate_readback": {
+    "workflow": "https://github.com/rdidale-jpg/CIOS/actions/runs/53268824930/job/164964431836",
+    "exact_deployed_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+    "log_timestamp": "2027-01-02T08:00:26.6661577Z",
+    "energy": {
+      "deferred_cycle_capacity": 1,
+      "held_or_revalidation": 484,
+      "no_independent_semantic_plan": 691,
+      "promoted": 4,
+      "replayed": 1
+    },
+    "portfolio": {
+      "attempted": 6,
+      "deferred_cycle_capacity": 20,
+      "held_or_revalidation": 2506,
+      "no_independent_semantic_plan": 3229,
+      "promoted": 4,
+      "replayed": 2
+    },
+    "qualification": "Aggregate outcomes only, not per-group plan status or assessment; cannot conclude these particular retained groups lack/possess accepted plans."
+  },
+  "purpose": "Reduce source retrieval and selector friction for independent semantic review backlog without changing historical group content/digest or supplying authority. Distinct Coal Authority/Mining Remediation Authority statutory remediation and legacy governance economics; not whole sector accounts or UK GVA. Prior subject UK Energy & Utilities, no new enterprise or scope. Confirm exact current identity/scope and independent Source rights and assess whole groups; current accepted per-group plans and assessment not exposed.",
+  "retained_groups_navigated": 9,
+  "retained_typed_positions_navigated": 123,
+  "reacquired_prior_exact_originals": 3,
+  "sources": [
+    {
+      "retained_source_id": "R119-UKE-S-fin24",
+      "exact_original_url": "https://assets.publishing.service.gov.uk/media/66a10f19ab418ab055592c94/Coal_Authority_annual_report_and_accounts_2023_to_2024.pdf",
+      "original_sha256": "ccdab5f68a45de309759dd34aa328cc4170148d10bf140b73bf906a02c5c54ca",
+      "stable_exact_double_retrieval": [
+        {
+          "started": "2027-01-02T09:07:56.119355+00:00",
+          "http": "200",
+          "url_effective": "https://assets.publishing.service.gov.uk/media/66a10f19ab418ab055592c94/Coal_Authority_annual_report_and_accounts_2023_to_2024.pdf",
+          "content_type": "application/pdf",
+          "bytes": 86224507,
+          "sha256": "ccdab5f68a45de309759dd34aa328cc4170148d10bf140b73bf906a02c5c54ca",
+          "error": null
+        },
+        {
+          "started": "2027-01-02T09:08:05.961091+00:00",
+          "http": "200",
+          "url_effective": "https://assets.publishing.service.gov.uk/media/66a10f19ab418ab055592c94/Coal_Authority_annual_report_and_accounts_2023_to_2024.pdf",
+          "content_type": "application/pdf",
+          "bytes": 86224507,
+          "sha256": "ccdab5f68a45de309759dd34aa328cc4170148d10bf140b73bf906a02c5c54ca",
+          "error": null
+        }
+      ],
+      "prior_atomic_index": {
+        "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-atomic-index-source-manifest.json",
+        "blob": "196382180f5c725649faa92f3e8f205c5ce57e03",
+        "json_pointer": "$.sources[3]"
+      },
+      "prior_detailed_source": {
+        "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+        "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+        "json_pointer": "$.sources[3]"
+      },
+      "rights_locator": "Physical PDF p4 Crown copyright 2024, OGL v3.0 unless otherwise stated; third-party rights reserved.",
+      "rights_status": "Exact prior report-specific rights locator; PDF rights notice freshly reread, ODS companion report OGL evidence remains in prior manifest. No effective Source operation or approval readback.",
+      "rights_detail": "Open Government Licence v3.0, Crown copyright; third-party exceptions; independent Source decision pending.",
+      "limitations": "Official financial role; not sector totals or UK GVA. Signed statutory figures as published; accounting carrying balances not future realised cash.",
+      "status": "retained candidate revision navigation; no new R125 alias or admitted/intelligence count"
+    },
+    {
+      "retained_source_id": "R119-UKE-S-fin25",
+      "exact_original_url": "https://assets.publishing.service.gov.uk/media/6877a78f2bad77c3dae4dc99/Mining_Remediation_Authority_annual_report_and_accounts_2024_to_2025_financial_statements.ods",
+      "original_sha256": "2ff9a7305cd86b2617881a6a9c9cd1e2e30a200e9e8aaff1c89aed2d40e3f7e6",
+      "stable_exact_double_retrieval": [
+        {
+          "started": "2027-01-02T09:07:56.119930+00:00",
+          "http": "200",
+          "url_effective": "https://assets.publishing.service.gov.uk/media/6877a78f2bad77c3dae4dc99/Mining_Remediation_Authority_annual_report_and_accounts_2024_to_2025_financial_statements.ods",
+          "content_type": "application/vnd.oasis.opendocument.spreadsheet",
+          "bytes": 63974,
+          "sha256": "2ff9a7305cd86b2617881a6a9c9cd1e2e30a200e9e8aaff1c89aed2d40e3f7e6",
+          "error": null
+        },
+        {
+          "started": "2027-01-02T09:08:01.035757+00:00",
+          "http": "200",
+          "url_effective": "https://assets.publishing.service.gov.uk/media/6877a78f2bad77c3dae4dc99/Mining_Remediation_Authority_annual_report_and_accounts_2024_to_2025_financial_statements.ods",
+          "content_type": "application/vnd.oasis.opendocument.spreadsheet",
+          "bytes": 63974,
+          "sha256": "2ff9a7305cd86b2617881a6a9c9cd1e2e30a200e9e8aaff1c89aed2d40e3f7e6",
+          "error": null
+        }
+      ],
+      "prior_atomic_index": {
+        "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-atomic-index-source-manifest.json",
+        "blob": "196382180f5c725649faa92f3e8f205c5ce57e03",
+        "json_pointer": "$.sources[8]"
+      },
+      "prior_detailed_source": {
+        "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+        "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+        "json_pointer": "$.sources[8]"
+      },
+      "rights_locator": "Exact linked GOV.UK annual-report landing and accompanying report-specific performance/accountability rights notices OGL v3.0 (third-party exclusions); see land25, perf25, acc25.",
+      "rights_status": "Exact prior report-specific rights locator; PDF rights notice freshly reread, ODS companion report OGL evidence remains in prior manifest. No effective Source operation or approval readback.",
+      "rights_detail": "Open Government Licence v3.0, Crown copyright; third-party exceptions; independent Source decision pending.",
+      "limitations": "Official financial role; not sector totals or UK GVA. Signed statutory figures as published; accounting carrying balances not future realised cash. Only named visible published sheets inspected and used; no external/hidden workbook content or referenced files accessed. FY comparator retained as corroboration/revision context only; no active spreadsheet evaluation.",
+      "status": "retained candidate revision navigation; no new R125 alias or admitted/intelligence count"
+    },
+    {
+      "retained_source_id": "R119-UKE-S-fin26",
+      "exact_original_url": "https://assets.publishing.service.gov.uk/media/6a61cd62243ee000f7127e45/Mining_Remediation_Authority_annual_report_and_accounts_2025_to_2026_financial_statements.ods",
+      "original_sha256": "ef53ff81e90fa813b436359244f3cdfba2e688a9be0c011fb848ed4700f7d22c",
+      "stable_exact_double_retrieval": [
+        {
+          "started": "2027-01-02T09:07:56.120654+00:00",
+          "http": "200",
+          "url_effective": "https://assets.publishing.service.gov.uk/media/6a61cd62243ee000f7127e45/Mining_Remediation_Authority_annual_report_and_accounts_2025_to_2026_financial_statements.ods",
+          "content_type": "application/vnd.oasis.opendocument.spreadsheet",
+          "bytes": 57952,
+          "sha256": "ef53ff81e90fa813b436359244f3cdfba2e688a9be0c011fb848ed4700f7d22c",
+          "error": null
+        },
+        {
+          "started": "2027-01-02T09:08:01.088930+00:00",
+          "http": "200",
+          "url_effective": "https://assets.publishing.service.gov.uk/media/6a61cd62243ee000f7127e45/Mining_Remediation_Authority_annual_report_and_accounts_2025_to_2026_financial_statements.ods",
+          "content_type": "application/vnd.oasis.opendocument.spreadsheet",
+          "bytes": 57952,
+          "sha256": "ef53ff81e90fa813b436359244f3cdfba2e688a9be0c011fb848ed4700f7d22c",
+          "error": null
+        }
+      ],
+      "prior_atomic_index": {
+        "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-atomic-index-source-manifest.json",
+        "blob": "196382180f5c725649faa92f3e8f205c5ce57e03",
+        "json_pointer": "$.sources[11]"
+      },
+      "prior_detailed_source": {
+        "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+        "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+        "json_pointer": "$.sources[11]"
+      },
+      "rights_locator": "Exact linked GOV.UK annual-report landing and accompanying report-specific performance/accountability rights notices OGL v3.0 (third-party exclusions); see land26, perf26, acc26.",
+      "rights_status": "Exact prior report-specific rights locator; PDF rights notice freshly reread, ODS companion report OGL evidence remains in prior manifest. No effective Source operation or approval readback.",
+      "rights_detail": "Open Government Licence v3.0, Crown copyright; third-party exceptions; independent Source decision pending.",
+      "limitations": "Official financial role; not sector totals or UK GVA. Signed statutory figures as published; accounting carrying balances not future realised cash. Only named visible published sheets inspected and used; no external/hidden workbook content or referenced files accessed. FY comparator retained as corroboration/revision context only; no active spreadsheet evaluation.",
+      "status": "retained candidate revision navigation; no new R125 alias or admitted/intelligence count"
+    }
+  ],
+  "groups": [
+    {
+      "group_id": "R119-UKE-G-FY2024-ACCRUAL",
+      "existing_research_subject": "UK Energy & Utilities",
+      "prior_record": {
+        "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+        "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+        "json_pointer": "$.records[0]"
+      },
+      "source_revision_ref": {
+        "retained_source_id": "R119-UKE-S-fin24",
+        "sha256": "ccdab5f68a45de309759dd34aa328cc4170148d10bf140b73bf906a02c5c54ca"
+      },
+      "metric_navigation": [
+        {
+          "metric_index": 0,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[0].metrics[0]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[0]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 95,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 1,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[0].metrics[1]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[1]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 95,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 2,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[0].metrics[2]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[2]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 95,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 3,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[0].metrics[3]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[3]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 95,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 4,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[0].metrics[4]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[4]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 95,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 5,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[0].metrics[5]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[5]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 95,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 6,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[0].metrics[6]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[6]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 95,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 7,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[0].metrics[7]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[7]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 95,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 8,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[0].metrics[8]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[8]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 95,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 9,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[0].metrics[9]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[9]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 95,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 10,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[0].metrics[10]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[10]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 95,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 11,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[0].metrics[11]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[11]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 95,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        }
+      ],
+      "status": "prior immutable research candidate; not re-authored, revalidated as new, or independently accepted"
+    },
+    {
+      "group_id": "R119-UKE-G-FY2024-CASH",
+      "existing_research_subject": "UK Energy & Utilities",
+      "prior_record": {
+        "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+        "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+        "json_pointer": "$.records[1]"
+      },
+      "source_revision_ref": {
+        "retained_source_id": "R119-UKE-S-fin24",
+        "sha256": "ccdab5f68a45de309759dd34aa328cc4170148d10bf140b73bf906a02c5c54ca"
+      },
+      "metric_navigation": [
+        {
+          "metric_index": 0,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[1].metrics[0]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[12]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 97,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 1,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[1].metrics[1]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[13]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 97,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 2,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[1].metrics[2]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[14]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 97,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 3,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[1].metrics[3]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[15]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 97,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 4,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[1].metrics[4]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[16]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 97,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 5,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[1].metrics[5]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[17]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 97,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 6,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[1].metrics[6]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[18]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 97,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 7,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[1].metrics[7]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[19]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 97,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 8,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[1].metrics[8]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[20]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 97,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 9,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[1].metrics[9]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[21]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 97,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        }
+      ],
+      "status": "prior immutable research candidate; not re-authored, revalidated as new, or independently accepted"
+    },
+    {
+      "group_id": "R119-UKE-G-FY2024-STOCK",
+      "existing_research_subject": "UK Energy & Utilities",
+      "prior_record": {
+        "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+        "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+        "json_pointer": "$.records[2]"
+      },
+      "source_revision_ref": {
+        "retained_source_id": "R119-UKE-S-fin24",
+        "sha256": "ccdab5f68a45de309759dd34aa328cc4170148d10bf140b73bf906a02c5c54ca"
+      },
+      "metric_navigation": [
+        {
+          "metric_index": 0,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[0]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[22]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 96,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 1,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[1]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[23]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 96,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 2,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[2]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[24]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 96,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 3,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[3]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[25]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 96,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 4,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[4]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[26]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 96,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 5,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[5]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[27]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 96,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 6,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[6]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[28]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 96,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 7,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[7]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[29]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 96,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 8,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[8]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[30]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 96,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 9,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[9]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[31]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 96,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 10,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[10]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[32]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 96,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 11,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[11]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[33]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 96,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 12,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[12]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[34]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 96,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 13,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[13]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[35]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 96,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 14,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[14]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[36]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 123,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 15,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[15]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[37]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 123,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 16,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[16]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[38]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 123,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 17,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[17]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[39]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 123,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        },
+        {
+          "metric_index": 18,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[2].metrics[18]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[3].exact_selectors[40]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "pdf_page": 123,
+          "displayed_literal_present_on_page": true,
+          "qualification": "Researcher page string presence only; exact row/column semantics require independent review."
+        }
+      ],
+      "status": "prior immutable research candidate; not re-authored, revalidated as new, or independently accepted"
+    },
+    {
+      "group_id": "R119-UKE-G-FY2025-ACCRUAL",
+      "existing_research_subject": "UK Energy & Utilities",
+      "prior_record": {
+        "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+        "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+        "json_pointer": "$.records[3]"
+      },
+      "source_revision_ref": {
+        "retained_source_id": "R119-UKE-S-fin25",
+        "sha256": "2ff9a7305cd86b2617881a6a9c9cd1e2e30a200e9e8aaff1c89aed2d40e3f7e6"
+      },
+      "metric_navigation": [
+        {
+          "metric_index": 0,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[3].metrics[0]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[0]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D5",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 1,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[3].metrics[1]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[1]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D6",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 2,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[3].metrics[2]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[2]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D7",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 3,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[3].metrics[3]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[3]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D9",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 4,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[3].metrics[4]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[4]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D10",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 5,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[3].metrics[5]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[5]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D11",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 6,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[3].metrics[6]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[6]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D12",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 7,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[3].metrics[7]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[7]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D14",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 8,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[3].metrics[8]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[8]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D15",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 9,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[3].metrics[9]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[9]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D17",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 10,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[3].metrics[10]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[10]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D19",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 11,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[3].metrics[11]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[11]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D20",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        }
+      ],
+      "status": "prior immutable research candidate; not re-authored, revalidated as new, or independently accepted"
+    },
+    {
+      "group_id": "R119-UKE-G-FY2025-CASH",
+      "existing_research_subject": "UK Energy & Utilities",
+      "prior_record": {
+        "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+        "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+        "json_pointer": "$.records[4]"
+      },
+      "source_revision_ref": {
+        "retained_source_id": "R119-UKE-S-fin25",
+        "sha256": "2ff9a7305cd86b2617881a6a9c9cd1e2e30a200e9e8aaff1c89aed2d40e3f7e6"
+      },
+      "metric_navigation": [
+        {
+          "metric_index": 0,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[4].metrics[0]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[12]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D14",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 1,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[4].metrics[1]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[13]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D18",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 2,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[4].metrics[2]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[14]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D19",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 3,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[4].metrics[3]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[15]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D21",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 4,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[4].metrics[4]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[16]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D22",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 5,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[4].metrics[5]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[17]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D23",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 6,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[4].metrics[6]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[18]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D26",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 7,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[4].metrics[7]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[19]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D27",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 8,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[4].metrics[8]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[20]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D29",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 9,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[4].metrics[9]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[21]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D31",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        }
+      ],
+      "status": "prior immutable research candidate; not re-authored, revalidated as new, or independently accepted"
+    },
+    {
+      "group_id": "R119-UKE-G-FY2025-STOCK",
+      "existing_research_subject": "UK Energy & Utilities",
+      "prior_record": {
+        "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+        "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+        "json_pointer": "$.records[5]"
+      },
+      "source_revision_ref": {
+        "retained_source_id": "R119-UKE-S-fin25",
+        "sha256": "2ff9a7305cd86b2617881a6a9c9cd1e2e30a200e9e8aaff1c89aed2d40e3f7e6"
+      },
+      "metric_navigation": [
+        {
+          "metric_index": 0,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[0]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[22]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "D6",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 1,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[1]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[23]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "D8",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 2,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[2]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[24]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "E9",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 3,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[3]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[25]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "D13",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 4,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[4]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[26]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "D14",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 5,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[5]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[27]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "E15",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 6,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[6]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[28]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "E16",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 7,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[7]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[29]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "D19",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 8,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[8]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[30]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "D20",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 9,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[9]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[31]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "E21",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 10,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[10]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[32]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "D25",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 11,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[11]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[33]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "D26",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 12,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[12]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[34]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "E27",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 13,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[13]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[35]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "E28",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 14,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[14]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[36]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "Note_13",
+          "cell": "C13",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 15,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[15]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[37]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "Note_13",
+          "cell": "D13",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 16,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[16]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[38]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "Note_13",
+          "cell": "E13",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 17,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[17]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[39]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "Note_13",
+          "cell": "F13",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 18,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[5].metrics[18]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[8].exact_selectors[40]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "Note_13",
+          "cell": "G13",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        }
+      ],
+      "status": "prior immutable research candidate; not re-authored, revalidated as new, or independently accepted"
+    },
+    {
+      "group_id": "R119-UKE-G-FY2026-ACCRUAL",
+      "existing_research_subject": "UK Energy & Utilities",
+      "prior_record": {
+        "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+        "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+        "json_pointer": "$.records[6]"
+      },
+      "source_revision_ref": {
+        "retained_source_id": "R119-UKE-S-fin26",
+        "sha256": "ef53ff81e90fa813b436359244f3cdfba2e688a9be0c011fb848ed4700f7d22c"
+      },
+      "metric_navigation": [
+        {
+          "metric_index": 0,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[6].metrics[0]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[0]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D5",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 1,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[6].metrics[1]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[1]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D6",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 2,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[6].metrics[2]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[2]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D7",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 3,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[6].metrics[3]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[3]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D9",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 4,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[6].metrics[4]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[4]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D10",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 5,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[6].metrics[5]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[5]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D11",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 6,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[6].metrics[6]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[6]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D12",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 7,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[6].metrics[7]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[7]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D14",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 8,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[6].metrics[8]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[8]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D15",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 9,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[6].metrics[9]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[9]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D17",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 10,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[6].metrics[10]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[10]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D19",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 11,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[6].metrics[11]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[11]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCNE",
+          "cell": "D20",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        }
+      ],
+      "status": "prior immutable research candidate; not re-authored, revalidated as new, or independently accepted"
+    },
+    {
+      "group_id": "R119-UKE-G-FY2026-CASH",
+      "existing_research_subject": "UK Energy & Utilities",
+      "prior_record": {
+        "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+        "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+        "json_pointer": "$.records[7]"
+      },
+      "source_revision_ref": {
+        "retained_source_id": "R119-UKE-S-fin26",
+        "sha256": "ef53ff81e90fa813b436359244f3cdfba2e688a9be0c011fb848ed4700f7d22c"
+      },
+      "metric_navigation": [
+        {
+          "metric_index": 0,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[7].metrics[0]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[12]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D14",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 1,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[7].metrics[1]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[13]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D18",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 2,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[7].metrics[2]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[14]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D19",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 3,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[7].metrics[3]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[15]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D21",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 4,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[7].metrics[4]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[16]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D22",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 5,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[7].metrics[5]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[17]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D23",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 6,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[7].metrics[6]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[18]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D26",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 7,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[7].metrics[7]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[19]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D27",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 8,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[7].metrics[8]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[20]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D29",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 9,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[7].metrics[9]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[21]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoCF",
+          "cell": "D31",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        }
+      ],
+      "status": "prior immutable research candidate; not re-authored, revalidated as new, or independently accepted"
+    },
+    {
+      "group_id": "R119-UKE-G-FY2026-STOCK",
+      "existing_research_subject": "UK Energy & Utilities",
+      "prior_record": {
+        "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+        "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+        "json_pointer": "$.records[8]"
+      },
+      "source_revision_ref": {
+        "retained_source_id": "R119-UKE-S-fin26",
+        "sha256": "ef53ff81e90fa813b436359244f3cdfba2e688a9be0c011fb848ed4700f7d22c"
+      },
+      "metric_navigation": [
+        {
+          "metric_index": 0,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[0]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[22]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "D6",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 1,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[1]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[23]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "D8",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 2,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[2]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[24]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "E9",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 3,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[3]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[25]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "D13",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 4,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[4]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[26]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "D14",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 5,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[5]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[27]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "E15",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 6,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[6]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[28]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "E16",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 7,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[7]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[29]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "D19",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 8,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[8]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[30]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "D20",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 9,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[9]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[31]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "E21",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 10,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[10]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[32]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "D25",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 11,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[11]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[33]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "D26",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 12,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[12]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[34]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "E27",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 13,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[13]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[35]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "SoFP",
+          "cell": "E28",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 14,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[14]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[36]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "Note_12",
+          "cell": "C13",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 15,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[15]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[37]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "Note_12",
+          "cell": "D13",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 16,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[16]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[38]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "Note_12",
+          "cell": "E13",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 17,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[17]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[39]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "Note_12",
+          "cell": "F13",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        },
+        {
+          "metric_index": 18,
+          "prior_metric_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-observations.json",
+            "blob": "feb002e9622ed4866ef75ed6b48cba1bb5e7d355",
+            "json_pointer": "$.records[8].metrics[18]"
+          },
+          "prior_locator_ref": {
+            "ref": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-119-energy-certification-industry-source-manifest.json",
+            "blob": "2218e5ae38774581d9fa59381db9a528bd41bd17",
+            "json_pointer": "$.sources[11].exact_selectors[40]"
+          },
+          "source_unit_scale_arithmetic_rechecked": true,
+          "sheet": "Note_12",
+          "cell": "G13",
+          "exact_display_and_underlying_integer_rechecked": true,
+          "qualification": "Researcher parsed named visible source cell and original reported value; no workbook execution and no independent semantic proof."
+        }
+      ],
+      "status": "prior immutable research candidate; not re-authored, revalidated as new, or independently accepted"
+    }
+  ],
+  "held_originals": [],
+  "not_authority": "No legacy plan, reviewer catalogue, signed proof, permission, canonical novelty, identity grant, original byte publication, admission or certification assertion. Read-only retained research navigation, exclude from new candidate activity counts."
+}

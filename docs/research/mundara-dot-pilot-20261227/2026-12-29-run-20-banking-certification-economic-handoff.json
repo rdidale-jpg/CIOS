@@ -1,0 +1,34 @@
+{
+  "scope": "Research-only / Wave 7 / scheduled 29 December 2026 00:00 Europe/London. No new source admission, canonical data, model/served changes, or certification.",
+  "P61_unchanged_basis": {
+    "series": {
+      "KZZ8": "K64 38.8",
+      "KZZ9": "K65 17.2",
+      "L4MJ": "K66 25.3",
+      "L4OZ": "K parent 81.2"
+    },
+    "period": "2024 annual GDP output-approach weight, 15 Oct 2026 vintage; parts per thousand output weight, not currency GVA",
+    "authority": "exact main P6.1 retained candidate evidence module (authority manifest); unchanged; Wave1 originals reused by reference, not freshly accessed in this slot",
+    "reconciliation": "38.8+17.2+25.3=81.3 vs published 81.2 consistent with rounding; parent not extra tile; no new admitted source or geometry change"
+  },
+  "role_partitions": [
+    "Banking and wider financial services ecosystem contains distinct domestic monetary intermediation, other financial activities, insurance/pensions and auxiliaries; collection/credit bureaus can map to N82.91 and external tech/oversight separately. Do not equate CHAPS, regulated operator, bank, correspondent, provider and settlement roles with individual SIC assignments.",
+    "LBG statutory consolidated versus underlying APM, bank NIM subset, prudential stocks; annual FY23/24/25 and Q326 nine months/closing dates separate, no UK GVA attribution.",
+    "NatWest annual IFRS8 partitions with central items and office-location geography series: useful group/UK office evidence, not residence-based GVA or official SIC. NatWest Group vs NWH ring-fenced subgroup nonadditive.",
+    "Industry RTGS gross values, retail net settlements, annual CHAPS daily averages and quarterly CHAPS/CREST RTGS volumes are activity/flow measures, not turnover, P&L, industry size or GVA."
+  ],
+  "candidate_role_observation_refs": [
+    "D20-UKB-01",
+    "D20-UKB-02",
+    "D20-UKB-03",
+    "D20-UKB-04",
+    "D20-UKB-05",
+    "D20-UKB-06",
+    "D20-UKB-07",
+    "D20-UKB-08",
+    "D20-UKB-09",
+    "D20-UKB-10",
+    "D20-UKB-11"
+  ],
+  "held": "ONS query-bearing workbook excluded; Pay.UK participant/guarantor/accounts/tariff hold remains; GSI legal entity scope distinct from UK operations; no changes to P6.1/P6.2."
+}

@@ -1,0 +1,3197 @@
+{
+  "run_index": 101,
+  "wave": 7,
+  "slot_local": "2027-01-01T09:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "4addf4a3b894dc3acf4937b3cde2a641826c1044",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only; no Source admission, eligible claim extension, canonical/model/served change, certification, integration, release or deployment.",
+  "disposition": "independent researcher/architect/source review candidate ONLY",
+  "group_records": [
+    {
+      "strand": "NG",
+      "id": "R101-NG-G-AC23",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-observations.json",
+        "json_pointer": "$.records[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-CWIP23",
+          "location": "PDF p1 line 1 columns A,D; notes A,B,E"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F09",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "metrics": 2
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-G-PROPEL23",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-observations.json",
+        "json_pointer": "$.records[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-CWIP23",
+          "location": "PDF p1 line 2 columns A,B,D; notes B,C,E,F"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F09",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03",
+        "R77-NG-M13",
+        "R77-NG-M20"
+      ],
+      "metrics": 3
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-G-LIABILITY23",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-observations.json",
+        "json_pointer": "$.records[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-CWIP23",
+          "location": "PDF p1 note D, column C; no regulatory liability recorded by the company"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-G-GI-2015",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-observations.json",
+        "json_pointer": "$.records[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-GI-2015",
+          "location": "Opening second paragraph: rated plant, first commercial grid export 17 April."
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-P03",
+        "R77-SSE-P04"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-G-ISLAND-2015",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-observations.json",
+        "json_pointer": "$.records[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-GI-2015",
+          "location": "Portfolio paragraph: total owned and operated capacity on the island."
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-P04",
+        "R77-SSE-F02",
+        "R77-SSE-P06"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-G-ISLAND-THERMAL-2015",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-observations.json",
+        "json_pointer": "$.records[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-GI-2015",
+          "location": "Portfolio paragraph: thermal generation capacity component."
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-P04",
+        "R77-SSE-F02",
+        "R77-SSE-P06"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-G-ISLAND-WIND-2015",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-observations.json",
+        "json_pointer": "$.records[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-GI-2015",
+          "location": "Portfolio paragraph: onshore wind component."
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-P04",
+        "R77-SSE-F02",
+        "R77-SSE-P06"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-G-TEG-2025",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-observations.json",
+        "json_pointer": "$.records[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-TEG-MARKET",
+          "location": "PDF p2 TEG procured table, Tarbert row; p1 programme procured and installed."
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-P03",
+        "R77-SSE-P04",
+        "R77-SSE-F12"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-CCL-FY2022",
+      "novelty": "revalidation_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "CCL_and_CPF_statistics_tables!A31,H31, financial-year row; Cover_sheet!A3,A5"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-CCL-FY2023",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "CCL_and_CPF_statistics_tables!A32,H32, financial-year row; Cover_sheet!A3,A5"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-CCL-FY2024",
+      "novelty": "revalidation_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "CCL_and_CPF_statistics_tables!A33,H33, financial-year row; Cover_sheet!A3,A5"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-CCL-FY2025",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "CCL_and_CPF_statistics_tables!A34,H34, financial-year row; Cover_sheet!A3,A5"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-CCL-M202502",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "CCL_and_CPF_statistics_tables!A346,H346, monthly row; Cover_sheet!A3,A5"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-CCL-M202602",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "CCL_and_CPF_statistics_tables!A358,H358, monthly row; Cover_sheet!A3,A5"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-LFT-FY2022",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "LFT_statistics_tables!A34,H34, financial-year row; Cover_sheet!A3,A5"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-LFT-FY2023",
+      "novelty": "revalidation_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "LFT_statistics_tables!A35,H35, financial-year row; Cover_sheet!A3,A5"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-LFT-FY2024",
+      "novelty": "revalidation_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "LFT_statistics_tables!A36,H36, financial-year row; Cover_sheet!A3,A5"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-LFT-FY2025",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "LFT_statistics_tables!A37,H37, financial-year row; Cover_sheet!A3,A5"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-LFT-M202502",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "LFT_statistics_tables!A406,H406, monthly row; Cover_sheet!A3,A5"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-LFT-M202602",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "LFT_statistics_tables!A418,H418, monthly row; Cover_sheet!A3,A5"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-AGL-FY2022",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "AGL_statistics_tables!A28,G28, financial-year row; Cover_sheet!A3,A5"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-AGL-FY2023",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "AGL_statistics_tables!A29,G29, financial-year row; Cover_sheet!A3,A5"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-AGL-FY2024",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "AGL_statistics_tables!A30,G30, financial-year row; Cover_sheet!A3,A5"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-AGL-FY2025",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "AGL_statistics_tables!A31,G31, financial-year row; Cover_sheet!A3,A5"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-AGL-M202502",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "AGL_statistics_tables!A332,G332, monthly row; Cover_sheet!A3,A5"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-AGL-M202602",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "AGL_statistics_tables!A344,G344, monthly row; Cover_sheet!A3,A5"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "metrics": 1
+    }
+  ],
+  "metric_pointers": [
+    {
+      "strand": "NG",
+      "group_id": "R101-NG-G-AC23",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-observations.json",
+        "json_pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "construction_work_in_progress",
+      "scope": "New York Transco LLC AC Transmission Projects (Segment B facilities and additions, US)",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "NY Transco regulatory CWIP at 2023-12-31, 100% closing balance for stated project portfolio; reported USD converted to million",
+      "unit": "USD million",
+      "value": "45.241671"
+    },
+    {
+      "strand": "NG",
+      "group_id": "R101-NG-G-AC23",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-observations.json",
+        "json_pointer": "$.records[0].metrics[1]"
+      },
+      "metric": "pretax_cwip_revenue_requirement",
+      "scope": "New York Transco LLC AC Transmission Projects (Segment B facilities and additions, US)",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "NY Transco pre-tax revenue requirement on 13-month average CWIP included in 2023 rate year; reported USD converted to million",
+      "unit": "USD million",
+      "value": "18.574158"
+    },
+    {
+      "strand": "NG",
+      "group_id": "R101-NG-G-PROPEL23",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-observations.json",
+        "json_pointer": "$.records[1].metrics[0]"
+      },
+      "metric": "construction_work_in_progress",
+      "scope": "New York Transco LLC Propel New York Energy Solution Project regulatory schedule (US)",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "NY Transco regulatory CWIP at 2023-12-31, 100% closing balance for stated project portfolio; reported USD converted to million",
+      "unit": "USD million",
+      "value": "10.168303"
+    },
+    {
+      "strand": "NG",
+      "group_id": "R101-NG-G-PROPEL23",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-observations.json",
+        "json_pointer": "$.records[1].metrics[1]"
+      },
+      "metric": "allowance_for_funds_used_during_construction",
+      "scope": "New York Transco LLC Propel New York Energy Solution Project regulatory schedule (US)",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "NY Transco reported AFUDC on Propel from June award through 2023-12-26; no full-year accrual asserted; reported USD converted to million",
+      "unit": "USD million",
+      "value": "0.113305"
+    },
+    {
+      "strand": "NG",
+      "group_id": "R101-NG-G-PROPEL23",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-observations.json",
+        "json_pointer": "$.records[1].metrics[2]"
+      },
+      "metric": "pretax_cwip_revenue_requirement",
+      "scope": "New York Transco LLC Propel New York Energy Solution Project regulatory schedule (US)",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "NY Transco pre-tax revenue requirement on 13-month average CWIP included in 2023 rate year; reported USD converted to million",
+      "unit": "USD million",
+      "value": "0.087229"
+    },
+    {
+      "strand": "NG",
+      "group_id": "R101-NG-G-LIABILITY23",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-observations.json",
+        "json_pointer": "$.records[2].metrics[0]"
+      },
+      "metric": "afudc_regulatory_liability",
+      "scope": "New York Transco LLC company 2023 regulatory CWIP schedule (US)",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "No AFUDC regulatory liability recorded for the company in the 2023 rate year per note D; USD converted to million",
+      "unit": "USD million",
+      "value": "0"
+    },
+    {
+      "strand": "SSE",
+      "group_id": "R101-SSE-G-GI-2015",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-observations.json",
+        "json_pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "electricity_generation_capacity",
+      "scope": "Great Island gross CCGT generating station, County Wexford, Republic of Ireland",
+      "period": "2015-04-17",
+      "basis": "Issuer-rated capacity on first commercial export to Irish national grid",
+      "unit": "MW",
+      "value": "464"
+    },
+    {
+      "strand": "SSE",
+      "group_id": "R101-SSE-G-ISLAND-2015",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-observations.json",
+        "json_pointer": "$.records[1].metrics[0]"
+      },
+      "metric": "electricity_generation_capacity",
+      "scope": "SSE all-island Ireland electricity generation fleet, thermal and renewable",
+      "period": "2015-04-21",
+      "basis": "Issuer total owned and operated electricity generation capacity at announcement",
+      "unit": "MW",
+      "value": "1809"
+    },
+    {
+      "strand": "SSE",
+      "group_id": "R101-SSE-G-ISLAND-THERMAL-2015",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-observations.json",
+        "json_pointer": "$.records[2].metrics[0]"
+      },
+      "metric": "electricity_generation_capacity",
+      "scope": "SSE all-island Ireland thermal generation fleet",
+      "period": "2015-04-21",
+      "basis": "Issuer thermal capacity component of owned and operated all-island fleet at announcement",
+      "unit": "MW",
+      "value": "1266"
+    },
+    {
+      "strand": "SSE",
+      "group_id": "R101-SSE-G-ISLAND-WIND-2015",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-observations.json",
+        "json_pointer": "$.records[3].metrics[0]"
+      },
+      "metric": "electricity_generation_capacity",
+      "scope": "SSE all-island Ireland onshore wind generation fleet",
+      "period": "2015-04-21",
+      "basis": "Issuer onshore wind capacity component of owned and operated all-island fleet at announcement",
+      "unit": "MW",
+      "value": "543"
+    },
+    {
+      "strand": "SSE",
+      "group_id": "R101-SSE-G-TEG-2025",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-observations.json",
+        "json_pointer": "$.records[4].metrics[0]"
+      },
+      "metric": "electricity_generation_capacity",
+      "scope": "Tarbert temporary emergency generation facility, TEG2, County Kerry, Republic of Ireland",
+      "period": "2025-03-26",
+      "basis": "EirGrid procured and installed TEG programme table; Tarbert capacity component, not grid MEC",
+      "unit": "MW",
+      "value": "150"
+    },
+    {
+      "strand": "UKE",
+      "group_id": "R101-UKE-CCL-FY2022",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "climate_change_levy_and_carbon_price_floor_cash_receipts",
+      "scope": "UK HMRC Climate Change Levy and Carbon Price Floor combined",
+      "period": "2021-04-01/2022-03-31",
+      "basis": "Cleared cash receipts during financial year, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; March 2026 release; publisher marks year revised",
+      "unit": "GBP million",
+      "value": "1930"
+    },
+    {
+      "strand": "UKE",
+      "group_id": "R101-UKE-CCL-FY2023",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[1].metrics[0]"
+      },
+      "metric": "climate_change_levy_and_carbon_price_floor_cash_receipts",
+      "scope": "UK HMRC Climate Change Levy and Carbon Price Floor combined",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "Cleared cash receipts during financial year, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; March 2026 release",
+      "unit": "GBP million",
+      "value": "2094"
+    },
+    {
+      "strand": "UKE",
+      "group_id": "R101-UKE-CCL-FY2024",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[2].metrics[0]"
+      },
+      "metric": "climate_change_levy_and_carbon_price_floor_cash_receipts",
+      "scope": "UK HMRC Climate Change Levy and Carbon Price Floor combined",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Cleared cash receipts during financial year, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; March 2026 release; publisher marks year revised",
+      "unit": "GBP million",
+      "value": "1827"
+    },
+    {
+      "strand": "UKE",
+      "group_id": "R101-UKE-CCL-FY2025",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[3].metrics[0]"
+      },
+      "metric": "climate_change_levy_and_carbon_price_floor_cash_receipts",
+      "scope": "UK HMRC Climate Change Levy and Carbon Price Floor combined",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Cleared cash receipts during financial year, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; March 2026 release",
+      "unit": "GBP million",
+      "value": "1792"
+    },
+    {
+      "strand": "UKE",
+      "group_id": "R101-UKE-CCL-M202502",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[4].metrics[0]"
+      },
+      "metric": "climate_change_levy_and_carbon_price_floor_cash_receipts",
+      "scope": "UK HMRC Climate Change Levy and Carbon Price Floor combined",
+      "period": "2025-02-01/2025-02-28",
+      "basis": "Cleared cash receipts in February, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; prior-month comparator at March 2026 release",
+      "unit": "GBP million",
+      "value": "169"
+    },
+    {
+      "strand": "UKE",
+      "group_id": "R101-UKE-CCL-M202602",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[5].metrics[0]"
+      },
+      "metric": "climate_change_levy_and_carbon_price_floor_cash_receipts",
+      "scope": "UK HMRC Climate Change Levy and Carbon Price Floor combined",
+      "period": "2026-02-01/2026-02-28",
+      "basis": "Cleared cash receipts in February, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; provisional at March 2026 release",
+      "unit": "GBP million",
+      "value": "195"
+    },
+    {
+      "strand": "UKE",
+      "group_id": "R101-UKE-LFT-FY2022",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[6].metrics[0]"
+      },
+      "metric": "landfill_tax_cash_receipts",
+      "scope": "England and Northern Ireland HMRC Landfill Tax; excludes devolved Scottish and Welsh taxes",
+      "period": "2021-04-01/2022-03-31",
+      "basis": "Cleared cash receipts during financial year, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; March 2026 release",
+      "unit": "GBP million",
+      "value": "667"
+    },
+    {
+      "strand": "UKE",
+      "group_id": "R101-UKE-LFT-FY2023",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[7].metrics[0]"
+      },
+      "metric": "landfill_tax_cash_receipts",
+      "scope": "England and Northern Ireland HMRC Landfill Tax; excludes devolved Scottish and Welsh taxes",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "Cleared cash receipts during financial year, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; March 2026 release; publisher marks year revised",
+      "unit": "GBP million",
+      "value": "626"
+    },
+    {
+      "strand": "UKE",
+      "group_id": "R101-UKE-LFT-FY2024",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[8].metrics[0]"
+      },
+      "metric": "landfill_tax_cash_receipts",
+      "scope": "England and Northern Ireland HMRC Landfill Tax; excludes devolved Scottish and Welsh taxes",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Cleared cash receipts during financial year, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; March 2026 release; publisher marks year revised",
+      "unit": "GBP million",
+      "value": "489"
+    },
+    {
+      "strand": "UKE",
+      "group_id": "R101-UKE-LFT-FY2025",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[9].metrics[0]"
+      },
+      "metric": "landfill_tax_cash_receipts",
+      "scope": "England and Northern Ireland HMRC Landfill Tax; excludes devolved Scottish and Welsh taxes",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Cleared cash receipts during financial year, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; March 2026 release",
+      "unit": "GBP million",
+      "value": "486"
+    },
+    {
+      "strand": "UKE",
+      "group_id": "R101-UKE-LFT-M202502",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[10].metrics[0]"
+      },
+      "metric": "landfill_tax_cash_receipts",
+      "scope": "England and Northern Ireland HMRC Landfill Tax; excludes devolved Scottish and Welsh taxes",
+      "period": "2025-02-01/2025-02-28",
+      "basis": "Cleared cash receipts in February, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; prior-month comparator at March 2026 release",
+      "unit": "GBP million",
+      "value": "35"
+    },
+    {
+      "strand": "UKE",
+      "group_id": "R101-UKE-LFT-M202602",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[11].metrics[0]"
+      },
+      "metric": "landfill_tax_cash_receipts",
+      "scope": "England and Northern Ireland HMRC Landfill Tax; excludes devolved Scottish and Welsh taxes",
+      "period": "2026-02-01/2026-02-28",
+      "basis": "Cleared cash receipts in February, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; provisional at March 2026 release",
+      "unit": "GBP million",
+      "value": "23"
+    },
+    {
+      "strand": "UKE",
+      "group_id": "R101-UKE-AGL-FY2022",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[12].metrics[0]"
+      },
+      "metric": "aggregates_levy_cash_receipts",
+      "scope": "UK HMRC Aggregates Levy as covered by March 2026 bulletin; pre-April-2026 observation period",
+      "period": "2021-04-01/2022-03-31",
+      "basis": "Cleared cash receipts during financial year, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; March 2026 release",
+      "unit": "GBP million",
+      "value": "410"
+    },
+    {
+      "strand": "UKE",
+      "group_id": "R101-UKE-AGL-FY2023",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[13].metrics[0]"
+      },
+      "metric": "aggregates_levy_cash_receipts",
+      "scope": "UK HMRC Aggregates Levy as covered by March 2026 bulletin; pre-April-2026 observation period",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "Cleared cash receipts during financial year, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; March 2026 release",
+      "unit": "GBP million",
+      "value": "378"
+    },
+    {
+      "strand": "UKE",
+      "group_id": "R101-UKE-AGL-FY2024",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[14].metrics[0]"
+      },
+      "metric": "aggregates_levy_cash_receipts",
+      "scope": "UK HMRC Aggregates Levy as covered by March 2026 bulletin; pre-April-2026 observation period",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Cleared cash receipts during financial year, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; March 2026 release",
+      "unit": "GBP million",
+      "value": "350"
+    },
+    {
+      "strand": "UKE",
+      "group_id": "R101-UKE-AGL-FY2025",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[15].metrics[0]"
+      },
+      "metric": "aggregates_levy_cash_receipts",
+      "scope": "UK HMRC Aggregates Levy as covered by March 2026 bulletin; pre-April-2026 observation period",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Cleared cash receipts during financial year, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; March 2026 release",
+      "unit": "GBP million",
+      "value": "359"
+    },
+    {
+      "strand": "UKE",
+      "group_id": "R101-UKE-AGL-M202502",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[16].metrics[0]"
+      },
+      "metric": "aggregates_levy_cash_receipts",
+      "scope": "UK HMRC Aggregates Levy as covered by March 2026 bulletin; pre-April-2026 observation period",
+      "period": "2025-02-01/2025-02-28",
+      "basis": "Cleared cash receipts in February, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; prior-month comparator at March 2026 release",
+      "unit": "GBP million",
+      "value": "25"
+    },
+    {
+      "strand": "UKE",
+      "group_id": "R101-UKE-AGL-M202602",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-observations.json",
+        "json_pointer": "$.records[17].metrics[0]"
+      },
+      "metric": "aggregates_levy_cash_receipts",
+      "scope": "UK HMRC Aggregates Levy as covered by March 2026 bulletin; pre-April-2026 observation period",
+      "period": "2026-02-01/2026-02-28",
+      "basis": "Cleared cash receipts in February, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; provisional at March 2026 release",
+      "unit": "GBP million",
+      "value": "35"
+    }
+  ],
+  "context_records": [
+    {
+      "strand": "NG",
+      "id": "R101-NG-C-IDENTITY",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-OVERVIEW",
+          "location": "Opening; What Sets Us Apart"
+        },
+        {
+          "source_id": "R101-NG-S-DEP26",
+          "location": "PDF pp1–2 para2 and footnote4"
+        },
+        {
+          "source_id": "R101-NG-S-SETTLE25",
+          "location": "PDF p2 fn3"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F03",
+        "R77-NG-F08",
+        "R77-NG-M01",
+        "R77-NG-M08",
+        "R77-NG-P01"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-C-TARIFF",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-SERVICES",
+          "location": "Transmission Services; Revenue Requirement Determination"
+        },
+        {
+          "source_id": "R101-NG-S-DEP26",
+          "location": "PDF pp1–2 para2"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F04",
+        "R77-NG-F05",
+        "R77-NG-F10",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F24",
+        "R77-NG-M01",
+        "R77-NG-M02",
+        "R77-NG-M03",
+        "R77-NG-M05",
+        "R77-NG-M20",
+        "R77-NG-P02",
+        "R77-NG-P03",
+        "R77-NG-P04"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-C-REGULATORY-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-FERC",
+          "location": "Affiliate Market Function Employees; Transfer of Transmission/Marketing Employees; Transmission Function Employee Information; Shared Facilities"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F08",
+        "R77-NG-F10",
+        "R77-NG-F11",
+        "R77-NG-F13",
+        "R77-NG-F17",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F24",
+        "R77-NG-M02",
+        "R77-NG-M03",
+        "R77-NG-M04",
+        "R77-NG-M20",
+        "R77-NG-P05",
+        "R77-NG-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-C-LEADERS",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-TEAM",
+          "location": "Our Officers; Directors & Department Leads"
+        },
+        {
+          "source_id": "R101-NG-S-NYPA26",
+          "location": "President NY Transco and CEO NYPA statements"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F13",
+        "R77-NG-F22",
+        "R77-NG-F10",
+        "R77-NG-F17",
+        "R77-NG-M03",
+        "R77-NG-M13",
+        "R77-NG-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-C-PROJECT-OUTCOMES",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-ENERGIZED",
+          "location": "Dover Station; New York Energy Solution; Rock Tavern to Sugarloaf; Fraser to Coopers Corners; Ramapo to Rock Tavern; Staten Island Unbottling"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F03",
+        "R77-NG-F04",
+        "R77-NG-F08",
+        "R77-NG-F09",
+        "R77-NG-F11",
+        "R77-NG-F15",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-F30",
+        "R77-NG-M02",
+        "R77-NG-M03",
+        "R77-NG-M18",
+        "R77-NG-M19",
+        "R77-NG-M20",
+        "R77-NG-P04",
+        "R77-NG-P05",
+        "R77-NG-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-C-PROPEL-APPROVAL",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-NYPA26",
+          "location": "Opening; approval paragraph; construction scheduling; EM&CP Phase 1/2"
+        },
+        {
+          "source_id": "R101-NG-S-DEP26",
+          "location": "PDF p3 para5"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F09",
+        "R77-NG-F20",
+        "R77-NG-F24",
+        "R77-NG-F29",
+        "R77-NG-F30",
+        "R77-NG-M06",
+        "R77-NG-M13",
+        "R77-NG-M18",
+        "R77-NG-M19",
+        "R77-NG-M20",
+        "R77-NG-P01",
+        "R77-NG-P04",
+        "R77-NG-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-C-SUPPLIERS-P1",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-NYPA26",
+          "location": "EM&CP Phase 1"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F08",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F20",
+        "R77-NG-F31",
+        "R77-NG-M02",
+        "R77-NG-M04",
+        "R77-NG-M20",
+        "R77-NG-P05",
+        "R77-NG-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-C-SUPPLIERS-P2",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-NYPA26",
+          "location": "EM&CP Phase 2 and Transmission Cable"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F08",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F20",
+        "R77-NG-F31",
+        "R77-NG-M02",
+        "R77-NG-M04",
+        "R77-NG-M20",
+        "R77-NG-P05",
+        "R77-NG-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-C-RATE-2023",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-CWIP23",
+          "location": "PDF p1 lines1–2 notes A–F"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F09",
+        "R77-NG-F21",
+        "R77-NG-F24",
+        "R77-NG-M05",
+        "R77-NG-M13",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "group_ids": [
+        "R101-NG-G-AC23",
+        "R101-NG-G-PROPEL23",
+        "R101-NG-G-LIABILITY23"
+      ]
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-C-RATE-PROPEL",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-PROPEL24",
+          "location": "PDF pp1–3; Section I, II; notes1,3,5"
+        },
+        {
+          "source_id": "R101-NG-S-SETTLE25",
+          "location": "PDF p4 fn12"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F09",
+        "R77-NG-F21",
+        "R77-NG-F24",
+        "R77-NG-M05",
+        "R77-NG-M06",
+        "R77-NG-M13",
+        "R77-NG-M20",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-C-RATE-COMPANY",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-SETTLE25",
+          "location": "PDF pp4–5 Arts3.2,3.3,3.5; pp2–3 earlier procedure"
+        },
+        {
+          "source_id": "R101-NG-S-ROE25",
+          "location": "Opening, approval and compliance filing order"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F09",
+        "R77-NG-F21",
+        "R77-NG-F24",
+        "R77-NG-F30",
+        "R77-NG-M05",
+        "R77-NG-M06",
+        "R77-NG-M13",
+        "R77-NG-M20",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-C-DEPR",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-DEP26",
+          "location": "PDF pp1–3 paras1–7; ordering paragraphs pp7–8"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F09",
+        "R77-NG-F21",
+        "R77-NG-F24",
+        "R77-NG-F30",
+        "R77-NG-M05",
+        "R77-NG-M06",
+        "R77-NG-M13",
+        "R77-NG-M20",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-C-COST-AND-STALE",
+      "kind": "context",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-FAQ",
+          "location": "Benefits: cost and cost allocation; process scheduling"
+        },
+        {
+          "source_id": "R101-NG-S-NYPA26",
+          "location": "Estimated employment/economic effect; construction paragraph"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F09",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-F23",
+        "R77-NG-F24",
+        "R77-NG-F30",
+        "R77-NG-M05",
+        "R77-NG-M06",
+        "R77-NG-M13",
+        "R77-NG-M14",
+        "R77-NG-M19",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-C-FORCES",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-FAQ",
+          "location": "Why needed; how advance; who pays"
+        },
+        {
+          "source_id": "R101-NG-S-DEP26",
+          "location": "PDF paras1–7"
+        },
+        {
+          "source_id": "R101-NG-S-NYPA26",
+          "location": "Approval and material procurement paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F07",
+        "R77-NG-F09",
+        "R77-NG-F23",
+        "R77-NG-F24",
+        "R77-NG-F25",
+        "R77-NG-F26",
+        "R77-NG-F29",
+        "R77-NG-M06",
+        "R77-NG-M07",
+        "R77-NG-M08",
+        "R77-NG-M10",
+        "R77-NG-M11",
+        "R77-NG-M12",
+        "R77-NG-M13",
+        "R77-NG-M14",
+        "R77-NG-M15",
+        "R77-NG-M18",
+        "R77-NG-M20",
+        "R77-NG-P03",
+        "R77-NG-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-C-P6-BOUNDARY",
+      "kind": "industry_aggregation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-OVERVIEW",
+          "location": "Opening; ownership"
+        },
+        {
+          "source_id": "R101-NG-S-SERVICES",
+          "location": "Transmission Services; Revenue Requirement Determination"
+        },
+        {
+          "source_id": "R101-NG-S-CWIP23",
+          "location": "PDF p1 lines1–2 and notes"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F03",
+        "R77-NG-F05",
+        "R77-NG-F08",
+        "R77-NG-F29",
+        "R77-NG-M05",
+        "R77-NG-M08",
+        "R77-NG-M09",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "group_ids": [
+        "R101-NG-G-AC23",
+        "R101-NG-G-PROPEL23",
+        "R101-NG-G-LIABILITY23"
+      ]
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-C-VIEW",
+      "kind": "presentation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-DEP26",
+          "location": "PDF p1–2 para2/fn4"
+        },
+        {
+          "source_id": "R101-NG-S-NYPA26",
+          "location": "Phase1/2; Transmission Cable"
+        },
+        {
+          "source_id": "R101-NG-S-CWIP23",
+          "location": "PDF p1 table"
+        },
+        {
+          "source_id": "R101-NG-S-ROE25",
+          "location": "Approval and compliance paragraph"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F08",
+        "R77-NG-F10",
+        "R77-NG-F18",
+        "R77-NG-F20",
+        "R77-NG-F24",
+        "R77-NG-F30",
+        "R77-NG-M01",
+        "R77-NG-M02",
+        "R77-NG-M03",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-M19",
+        "R77-NG-M20",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03",
+        "R77-NG-P04",
+        "R77-NG-P06",
+        "R77-NG-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-C-HOLDS",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F14",
+        "R77-NG-F15",
+        "R77-NG-F16",
+        "R77-NG-F17",
+        "R77-NG-F19",
+        "R77-NG-F21",
+        "R77-NG-F22",
+        "R77-NG-F27",
+        "R77-NG-F28",
+        "R77-NG-M05",
+        "R77-NG-M09",
+        "R77-NG-M13",
+        "R77-NG-M16",
+        "R77-NG-M17",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03",
+        "R77-NG-P05",
+        "R77-NG-P06",
+        "R77-NG-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NG",
+      "id": "R101-NG-C-NEXT",
+      "kind": "recommendation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F04",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F12",
+        "R77-NG-F14",
+        "R77-NG-F15",
+        "R77-NG-F16",
+        "R77-NG-F17",
+        "R77-NG-F19",
+        "R77-NG-F21",
+        "R77-NG-F22",
+        "R77-NG-F25",
+        "R77-NG-F26",
+        "R77-NG-F27",
+        "R77-NG-F28",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-M07",
+        "R77-NG-M09",
+        "R77-NG-M12",
+        "R77-NG-M13",
+        "R77-NG-M16",
+        "R77-NG-M17",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03",
+        "R77-NG-P04",
+        "R77-NG-P05",
+        "R77-NG-P06",
+        "R77-NG-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-C-GI-ROLES",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-GI-2015",
+          "location": "Opening commissioning and subsequent contractor/acquisition/retirement paragraphs"
+        },
+        {
+          "source_id": "R101-SSE-S-GI-SITE",
+          "location": "Facility description"
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F12",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F22",
+        "R77-SSE-F29",
+        "R77-SSE-P01",
+        "R77-SSE-P03",
+        "R77-SSE-P04"
+      ],
+      "group_ids": [
+        "R101-SSE-G-GI-2015",
+        "R101-SSE-G-ISLAND-2015",
+        "R101-SSE-G-ISLAND-THERMAL-2015",
+        "R101-SSE-G-ISLAND-WIND-2015"
+      ]
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-C-TEG-ROLE",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-TEG-2023",
+          "location": "Proposal technology, approval and emergency-use paragraphs"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-FID",
+          "location": "TEG commissioning paragraph"
+        },
+        {
+          "source_id": "R101-SSE-S-TEG-MARKET",
+          "location": "PDF pp1–3 programme, service, exchange and market operation"
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F20",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-P03",
+        "R77-SSE-P04"
+      ],
+      "group_ids": [
+        "R101-SSE-G-TEG-2025"
+      ]
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-C-TEG-MEC",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-TEG-CONN",
+          "location": "PDF p6 TG558 row, 220kV node, MEC 160.0MW, Oct 2023 signed"
+        },
+        {
+          "source_id": "R101-SSE-S-TEG-MARKET",
+          "location": "PDF p2 Tarbert 150MW procured capacity"
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F12",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F21",
+        "R77-SSE-P02",
+        "R77-SSE-P03",
+        "R77-SSE-P04"
+      ],
+      "group_ids": [
+        "R101-SSE-G-TEG-2025"
+      ]
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-C-TEG-FLOW",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-TEG-MARKET",
+          "location": "PDF pp2–4 requirements; market/operational treatment"
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M05",
+        "R77-SSE-M06",
+        "R77-SSE-M13",
+        "R77-SSE-M20",
+        "R77-SSE-P02",
+        "R77-SSE-P03",
+        "R77-SSE-P04"
+      ],
+      "group_ids": [
+        "R101-SSE-G-TEG-2025"
+      ]
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-C-TNG-FID",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-TNG-FID",
+          "location": "Opening FID, technology, capex, consent and selected suppliers"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-SITE",
+          "location": "Project description and dates"
+        },
+        {
+          "source_id": "R101-SSE-S-OEM-ORDER",
+          "location": "PDF p1 supplier award and engineering scope"
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F09",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F22",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-F30",
+        "R77-SSE-F31",
+        "R77-SSE-P01",
+        "R77-SSE-P04",
+        "R77-SSE-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-C-TNG-PROGRESS",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-TNG-WINTER",
+          "location": "PDF pp1–2 construction, timeline, named manager and partners"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-TURB",
+          "location": "Dated 2026-08-20 construction, turbine logistics and leadership paragraphs"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-AUTUMN",
+          "location": "PDF p1 installed equipment, civil and mechanical/electrical activities; p2 partners"
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F09",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F13",
+        "R77-SSE-F15",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-F30",
+        "R77-SSE-F31",
+        "R77-SSE-P04",
+        "R77-SSE-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-C-TNG-TIMELINE",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-AUCTION-26",
+          "location": "Initial provisional award and proposed September 2026 operation"
+        },
+        {
+          "source_id": "R101-SSE-S-SEM-EXT",
+          "location": "PDF p3 item 7 SFC/CQEDT extension approval"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-FID",
+          "location": "FID and expected late 2027 completion"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-WINTER",
+          "location": "PDF p2 planned first power summer 2027, testing autumn, final handover early 2028"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-TURB",
+          "location": "Aug 2026 delivery and late-2027 completion"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-AUTUMN",
+          "location": "PDF p1 look-ahead milestones"
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F09",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F30",
+        "R77-SSE-F31",
+        "R77-SSE-P04"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-C-GI-CAPACITY-AUCTIONS",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-AUCTION-26",
+          "location": "2026/27 Great Island 383MW and price terms"
+        },
+        {
+          "source_id": "R101-SSE-S-AUCTION-28",
+          "location": "2027/28 Great Island 347MW and general clearing price"
+        },
+        {
+          "source_id": "R101-SSE-S-AUCTION-30",
+          "location": "2029/30 Great Island five-year agreement 342MW at €142,620/MW"
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F07",
+        "R77-SSE-F09",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-F29",
+        "R77-SSE-F31",
+        "R77-SSE-P02",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "group_ids": [
+        "R101-SSE-G-GI-2015"
+      ]
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-C-TNG-CAPACITY-AUCTION",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-AUCTION-26",
+          "location": "Tarbert unit 260MW de-rated at €129,000/MW, 10 years, provisional 2026/27"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-FID",
+          "location": "Issuer describes 10-year capacity agreement"
+        },
+        {
+          "source_id": "R101-SSE-S-SEM-EXT",
+          "location": "PDF p3 section 7 extension request approval"
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F08",
+        "R77-SSE-F09",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F23",
+        "R77-SSE-F30",
+        "R77-SSE-F31",
+        "R77-SSE-P02",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-C-TNG-TECH-MODEL",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-OEM-ORDER",
+          "location": "PDF p1 HVO turbine and generator roles"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-AUTUMN",
+          "location": "PDF p1 physical installation and central control room progress"
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F14",
+        "R77-SSE-F15",
+        "R77-SSE-F16",
+        "R77-SSE-F17",
+        "R77-SSE-F18",
+        "R77-SSE-F21",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M13",
+        "R77-SSE-M16",
+        "R77-SSE-M20",
+        "R77-SSE-P03",
+        "R77-SSE-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-C-PERIMETER-HOLD",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-P01",
+        "R77-SSE-P04",
+        "R77-SSE-P05",
+        "R77-SSE-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-C-HISTORY-HOLD",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F13",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-M05",
+        "R77-SSE-M09",
+        "R77-SSE-M13",
+        "R77-SSE-P02",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-C-INDUSTRY",
+      "kind": "industry_aggregation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-GI-2015",
+          "location": "Historic all-island ownership/thermal/wind generation and Great Island operation"
+        },
+        {
+          "source_id": "R101-SSE-S-TEG-MARKET",
+          "location": "PDF pp2–3 non-market security role"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-FID",
+          "location": "Republic of Ireland development"
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F08",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-P01",
+        "R77-SSE-P02",
+        "R77-SSE-P03",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "group_ids": [
+        "R101-SSE-G-GI-2015",
+        "R101-SSE-G-ISLAND-2015",
+        "R101-SSE-G-ISLAND-THERMAL-2015",
+        "R101-SSE-G-ISLAND-WIND-2015",
+        "R101-SSE-G-TEG-2025"
+      ]
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-C-NATIVE",
+      "kind": "presentation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-TEG-MARKET",
+          "location": "PDF p2–3 emergency market/service treatment"
+        },
+        {
+          "source_id": "R101-SSE-S-AUCTION-26",
+          "location": "De-rated awards"
+        },
+        {
+          "source_id": "R101-SSE-S-AUCTION-28",
+          "location": "De-rated awards and clearing price"
+        },
+        {
+          "source_id": "R101-SSE-S-AUCTION-30",
+          "location": "2029/30 award"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-AUTUMN",
+          "location": "PDF p1 construction and next milestones"
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F12",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M04",
+        "R77-SSE-M13",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-P02",
+        "R77-SSE-P03",
+        "R77-SSE-P04",
+        "R77-SSE-P05",
+        "R77-SSE-P06",
+        "R77-SSE-P07"
+      ],
+      "group_ids": [
+        "R101-SSE-G-GI-2015",
+        "R101-SSE-G-TEG-2025"
+      ]
+    },
+    {
+      "strand": "SSE",
+      "id": "R101-SSE-C-STAGES",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R77-SSE-P07",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M05",
+        "R77-SSE-M06",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-M10",
+        "R77-SSE-M11",
+        "R77-SSE-M12",
+        "R77-SSE-M13",
+        "R77-SSE-M14",
+        "R77-SSE-M15",
+        "R77-SSE-M16",
+        "R77-SSE-M17",
+        "R77-SSE-M18",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-F07",
+        "R77-SSE-F16",
+        "R77-SSE-F17",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-F27",
+        "R77-SSE-F28"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-C01",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "Cover_sheet!A1:A12"
+        },
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Sections 2.1–2.4 and 3.3 coverage; LFT devolution and absent regional/sector breakdown"
+        },
+        {
+          "source_id": "R101-UKE-S-rates",
+          "location": "Section 2 Table 3 notes, CPS Northern Ireland exclusion"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-05",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-15"
+      ],
+      "group_ids": [
+        "R101-UKE-CCL-FY2022",
+        "R101-UKE-CCL-FY2023",
+        "R101-UKE-CCL-FY2024",
+        "R101-UKE-CCL-FY2025",
+        "R101-UKE-LFT-FY2022",
+        "R101-UKE-LFT-FY2023",
+        "R101-UKE-LFT-FY2024",
+        "R101-UKE-LFT-FY2025",
+        "R101-UKE-AGL-FY2022",
+        "R101-UKE-AGL-FY2023",
+        "R101-UKE-AGL-FY2024",
+        "R101-UKE-AGL-FY2025"
+      ]
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-C02",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Sections 2.1–2.2, 3.3 quality; coverage and payment mechanisms"
+        },
+        {
+          "source_id": "R101-UKE-S-commentary",
+          "location": "Section 4 CCL and CPF, scope and split caution"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-05",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-15",
+        "UKE-16"
+      ],
+      "group_ids": [
+        "R101-UKE-CCL-FY2022",
+        "R101-UKE-CCL-FY2023",
+        "R101-UKE-CCL-FY2024",
+        "R101-UKE-CCL-FY2025"
+      ]
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-C03",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "CCL_and_CPF_statistics_tables!B32:H34, notes A3:A9"
+        },
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Sections 3.1, 3.3 quality and limitations"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-16",
+        "UKE-22"
+      ],
+      "group_ids": [
+        "R101-UKE-CCL-FY2022",
+        "R101-UKE-CCL-FY2023",
+        "R101-UKE-CCL-FY2024",
+        "R101-UKE-CCL-FY2025"
+      ]
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-C04",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Section 2.3 Landfill Tax; payer, gate fee, scope, exemptions"
+        },
+        {
+          "source_id": "R101-UKE-S-commentary",
+          "location": "Section 5 Landfill Tax receipts and declarations"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-04",
+        "UKE-05",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-15",
+        "UKE-16"
+      ],
+      "group_ids": [
+        "R101-UKE-LFT-FY2022",
+        "R101-UKE-LFT-FY2023",
+        "R101-UKE-LFT-FY2024",
+        "R101-UKE-LFT-FY2025"
+      ]
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-C05",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "LFT_statistics_tables!A35:H37, notes A3:A7"
+        },
+        {
+          "source_id": "R101-UKE-S-commentary",
+          "location": "Section 5 Fig 5 analytical commentary"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-08",
+        "UKE-13",
+        "UKE-16",
+        "UKE-22"
+      ],
+      "group_ids": [
+        "R101-UKE-LFT-FY2022",
+        "R101-UKE-LFT-FY2023",
+        "R101-UKE-LFT-FY2024",
+        "R101-UKE-LFT-FY2025"
+      ]
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-C06",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Section 2.4 Aggregates Levy"
+        },
+        {
+          "source_id": "R101-UKE-S-commentary",
+          "location": "Section 6 liability triggers and tonnage definitions"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-05",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-13",
+        "UKE-14",
+        "UKE-15",
+        "UKE-16"
+      ],
+      "group_ids": [
+        "R101-UKE-AGL-FY2022",
+        "R101-UKE-AGL-FY2023",
+        "R101-UKE-AGL-FY2024",
+        "R101-UKE-AGL-FY2025"
+      ]
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-C07",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "AGL_statistics_tables!A29:G31, notes A3:A7"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-08",
+        "UKE-13",
+        "UKE-14",
+        "UKE-16",
+        "UKE-22"
+      ],
+      "group_ids": [
+        "R101-UKE-AGL-FY2022",
+        "R101-UKE-AGL-FY2023",
+        "R101-UKE-AGL-FY2024",
+        "R101-UKE-AGL-FY2025"
+      ]
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-C08",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "CCL_and_CPF_statistics_tables!H336:H346,H348:H358; LFT_statistics_tables!H396:H406,H408:H418; AGL_statistics_tables!G322:G332,G334:G344; Cover_sheet!A9:A12"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-16",
+        "UKE-18",
+        "UKE-19",
+        "UKE-21",
+        "UKE-22"
+      ],
+      "group_ids": [
+        "R101-UKE-CCL-M202502",
+        "R101-UKE-CCL-M202602",
+        "R101-UKE-LFT-M202502",
+        "R101-UKE-LFT-M202602",
+        "R101-UKE-AGL-M202502",
+        "R101-UKE-AGL-M202602"
+      ]
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-C09",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-rates",
+          "location": "Sections 1–4, Tables 1,2,4,5 and notes; rows effective 1 Apr 2023–2025"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-12",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22"
+      ],
+      "group_ids": [
+        "R101-UKE-CCL-FY2022",
+        "R101-UKE-CCL-FY2023",
+        "R101-UKE-CCL-FY2024",
+        "R101-UKE-CCL-FY2025",
+        "R101-UKE-LFT-FY2022",
+        "R101-UKE-LFT-FY2023",
+        "R101-UKE-LFT-FY2024",
+        "R101-UKE-LFT-FY2025",
+        "R101-UKE-AGL-FY2022",
+        "R101-UKE-AGL-FY2023",
+        "R101-UKE-AGL-FY2024",
+        "R101-UKE-AGL-FY2025"
+      ]
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-C10",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-commentary",
+          "location": "Section 1 Headlines; Section 3 Table 1 rows 2022–23,2023–24,2024–25"
+        },
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "CCL_and_CPF_statistics_tables!H32:H34, LFT_statistics_tables!H35:H37, AGL_statistics_tables!G29:G31"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22"
+      ],
+      "group_ids": [
+        "R101-UKE-CCL-FY2022",
+        "R101-UKE-CCL-FY2023",
+        "R101-UKE-CCL-FY2024",
+        "R101-UKE-CCL-FY2025",
+        "R101-UKE-LFT-FY2022",
+        "R101-UKE-LFT-FY2023",
+        "R101-UKE-LFT-FY2024",
+        "R101-UKE-LFT-FY2025",
+        "R101-UKE-AGL-FY2022",
+        "R101-UKE-AGL-FY2023",
+        "R101-UKE-AGL-FY2024",
+        "R101-UKE-AGL-FY2025"
+      ]
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-C11",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-wales",
+          "location": "Introduction; Main points; Analysis Fig 2 and Table 2"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-05",
+        "UKE-06",
+        "UKE-07",
+        "UKE-09",
+        "UKE-10",
+        "UKE-11",
+        "UKE-12",
+        "UKE-15",
+        "UKE-16",
+        "UKE-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-C12",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-wales",
+          "location": "Analysis Tables 2–3, rows 2022 to 2023 to FY26/27 to date, notes [p]/[r] and note 4; Methods, quarter estimation process"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-13",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-C13",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-wales",
+          "location": "Analysis, Unauthorised disposals; Table 1; Table 4 and notes; Fig 3"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-06",
+        "UKE-09",
+        "UKE-10",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-15",
+        "UKE-16",
+        "UKE-20",
+        "UKE-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-C14",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "Cover_sheet!A1:A10; latest period labels"
+        },
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Sections 3.1–3.3 comparability"
+        },
+        {
+          "source_id": "R101-UKE-S-wales",
+          "location": "Methods used in this release; Table 3"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-07",
+        "UKE-15",
+        "UKE-19",
+        "UKE-22",
+        "UKE-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-C15",
+      "kind": "industry_aggregation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Sections 2.1–2.4; 3.3 coverage/limitations"
+        },
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "Cover_sheet!A3; per-table notes A3:A7"
+        },
+        {
+          "source_id": "R101-UKE-S-wales",
+          "location": "Intro and Methods"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-03",
+        "UKE-05",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-13",
+        "UKE-14",
+        "UKE-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-C16",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "LFT_statistics_tables!A35:H37; CCL_and_CPF_statistics_tables!A32:H34"
+        },
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Sections 3.1–3.3 timing and limitations"
+        },
+        {
+          "source_id": "R101-UKE-S-wales",
+          "location": "Analysis Figure 2 and Methods"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-05",
+        "UKE-10",
+        "UKE-12",
+        "UKE-15",
+        "UKE-16",
+        "UKE-18",
+        "UKE-19",
+        "UKE-21",
+        "UKE-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-C17",
+      "kind": "presentation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "Cover_sheet and three annual/monthly tables"
+        },
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Sections 2–3"
+        },
+        {
+          "source_id": "R101-UKE-S-wales",
+          "location": "Analysis Tables 1–3; Methods"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-10",
+        "UKE-11",
+        "UKE-12",
+        "UKE-15",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "group_ids": [
+        "R101-UKE-CCL-FY2022",
+        "R101-UKE-CCL-FY2023",
+        "R101-UKE-CCL-FY2024",
+        "R101-UKE-CCL-FY2025",
+        "R101-UKE-LFT-FY2022",
+        "R101-UKE-LFT-FY2023",
+        "R101-UKE-LFT-FY2024",
+        "R101-UKE-LFT-FY2025",
+        "R101-UKE-AGL-FY2022",
+        "R101-UKE-AGL-FY2023",
+        "R101-UKE-AGL-FY2024",
+        "R101-UKE-AGL-FY2025",
+        "R101-UKE-CCL-M202502",
+        "R101-UKE-CCL-M202602",
+        "R101-UKE-LFT-M202502",
+        "R101-UKE-LFT-M202602",
+        "R101-UKE-AGL-M202502",
+        "R101-UKE-AGL-M202602"
+      ]
+    },
+    {
+      "strand": "UKE",
+      "id": "R101-UKE-C18",
+      "kind": "recommendation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Section 3.3 limitations; sector and regional disclosure"
+        },
+        {
+          "source_id": "R101-UKE-S-wales",
+          "location": "Methods; operator concentration"
+        },
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "Cover_sheet!A3:A10"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-02",
+        "UKE-03",
+        "UKE-06",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-10",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-15",
+        "UKE-17",
+        "UKE-18",
+        "UKE-19",
+        "UKE-20",
+        "UKE-21",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "group_ids": []
+    }
+  ],
+  "hold_exception_pointers": [
+    {
+      "id": "R101-NG-C-HOLDS",
+      "strand": "NG",
+      "issue": "HOLD: current FY2024/25 and latest 2026 interim original entity financial accounts, annual formula-rate true-ups, NG ownership %/equity method, provider legal IDs and signed terms unverified. FY25 Niagara Mohawk issuer exact URL 403; distinct regulated entity not bound. Investor ConEd original reports blocked and SEC exact retrieval incomplete. NY regulator document locators contain query parameters not acquired. No retained eligible reuse, no Source admission, no proof of complete material population. Unknown remains applicable, not exempt. No raw copyrighted documents published.",
+      "source_refs": [],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[16]"
+      }
+    },
+    {
+      "id": "R101-SSE-C-PERIMETER-HOLD",
+      "strand": "SSE",
+      "issue": "HOLD: clean exact originals from Irish EPA direct endpoint refused 403/503; no bytes or SHA-256 captured and no source facts from snippets promoted. Specific locators: P0607-03 Tarbert final licence (25 March 2026 reported in discovery) https://leap.epa.ie/docs/ced77cff-56c1-4583-9793-c169d6cf1ff3.pdf; review/objection/meeting in detailed held manifest; Great Island P0606-04 licensing and commissioned groundwater work similarly held. Irish CRO number, formal licensee, permit conditions, legal perimeter, amendment and current lawful operation remain unverified. Required clean source-owner-acceptable route to exact official revision; no attempt to bypass access restriction or construct digest. No admitted relationship from this lead.",
+      "source_refs": [],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[10]"
+      }
+    },
+    {
+      "id": "R101-SSE-C-HISTORY-HOLD",
+      "strand": "SSE",
+      "issue": "HOLD comparable history. Original Great Island AER 2022/23/24 public LEAP URLs identified but exact byte retrieval denied; latest 2025 AER and 2026 interim operating evidence not located in clean exact form. No annual actual environmental cells, workforce, output/availability, revenue, capex, margins, financing, costs, taxes or scoped comparable series claimed. Obtain signed SSE Generation Ireland original legal statements for latest three available comparable annual periods and latest applicable interim (not merely group global values), actual generation, fuel/emissions, site capacity-payment cashflows and bridge to group reporting, distinguishing annual AER operational evidence from IFRS financials.",
+      "source_refs": [],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[11]"
+      }
+    },
+    {
+      "id": "R101-SSE-C-STAGES",
+      "strand": "SSE",
+      "issue": "All independent gates remain open: source-owner purpose/audience/operation/lifecycle, canonical project/legal bindings, factual-model assurance including original/cell/novelty and material population, authorised served coverage, architect/owner certification. No analytical model accepted: do not turn published supplier/vendor rationale into PESTLE/SWOT causal evidence or a score; no buyer intent, market power or opportunity asserted. Further independent materiality, outcomes, industry comparators and counter-evidence required.",
+      "source_refs": [],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[14]"
+      }
+    },
+    {
+      "id": "R101-UKE-C10",
+      "strand": "UKE",
+      "issue": "Heading 1 of HMRC March 2026 commentary states FY25 changes £35m / £3m / +£9m relative to financial year ending 2023, but Table 1 and ODS annual rows show those are FY24 comparisons: £1,827→£1,792m, £489→£486m and £350→£359m. Do not encode the contradictory narrative comparison. CCL/CPF commentary section 4 also infers pandemic-demand effects; no causal model admitted. Publisher correction and independent original review needed. Annual table data are preserved with conservative revalidation status where original row says revised; no asserted previous canonical value or withdrawal.",
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-commentary",
+          "location": "Section 1 Headlines; Section 3 Table 1 rows 2022–23,2023–24,2024–25"
+        },
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "CCL_and_CPF_statistics_tables!H32:H34, LFT_statistics_tables!H35:H37, AGL_statistics_tables!G29:G31"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[9]"
+      }
+    },
+    {
+      "id": "R101-UKE-C14",
+      "strand": "UKE",
+      "issue": "Latest full HMRC FY26 and FY27 current interim split-series cannot be established from March 2026 bulletin (receipts only to Feb 2026, declarations Jan 2026). December general HMRC monthly bulletin has prior held and exact revision entries in cumulative screens, not reopened. Scotland Q2 2026/27 publication and methodology exact clean locators returned 429 at original endpoint; no figures adopted from search snippets. Wales report is not equivalent to E+NI cash series; missing matching Scotland/Wales/England-NI boundary-basis time series remains material. Ofwat PR24 Delivery/WCOPR and PackUK/waste-statistics candidates were held or overlapping before fetch, not revisited. Preserve ONS query-bearing workbook hold.",
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "Cover_sheet!A1:A10; latest period labels"
+        },
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Sections 3.1–3.3 comparability"
+        },
+        {
+          "source_id": "R101-UKE-S-wales",
+          "location": "Methods used in this release; Table 3"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[13]"
+      }
+    }
+  ],
+  "independent_stages": {
+    "source_admission": "open; separate Source-owner original/revision, permitted operations, purpose, audience, rights and lifecycle",
+    "canonical_binding": "open; exact existing object IDs and approved material scope",
+    "independent_original_review": "open; independently verify source, claims and novelty including conflicts and metric basis",
+    "model_acceptance": "open; independent factual and analytical reconciliation",
+    "served_coverage": "unchanged/unverified; independent native view and experience QA",
+    "certification_review": "open; independent authority, complete material obligations and current proof; no seal"
+  },
+  "deduplication": "Distinct subject/scope/period/basis/unit; one exact original revision per group; URL and SHA indexes checked; independent novelty and conflicts remain open. No historic record/digest transformed."
+}

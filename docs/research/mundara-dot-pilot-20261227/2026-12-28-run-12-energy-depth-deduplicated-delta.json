@@ -1,0 +1,1794 @@
+{
+  "date": "2026-12-28",
+  "run_index": 12,
+  "counts_by_group_disposition": {
+    "new_candidate_not_admitted": 92,
+    "held_only": 3,
+    "new_partial_with_explicit_held_subset": 4,
+    "context_or_retained_revalidation": 1
+  },
+  "groups": [
+    {
+      "id": "D12-NG-01",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "identity/legal perimeter",
+      "source_identities": [
+        "DOT12-S-dfb4c90171027cdbdf9c",
+        "DOT12-S-4d4e275731289f1035fd"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "National Grid plc is the reporting group. UK ET covers England/Wales high-voltage electricity transmission; UK ED the four regional distribution networks. NGV includes UK interconnectors and US generation/LNG, not UK ET/ED. ESO was sold 1 Oct 2024; NG Renewables 29 May 2025 and Grain LNG 28 Nov 2025; Group disposed of its 27.27% Community Offshore Wind interest 4 Aug 2026 for £75m ($100m).",
+      "perimeter": "Group portfolio/reporting segment and disposal dates",
+      "period": "2024-10-01 through 2026-09-30",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-02",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "identity/legal perimeter",
+      "source_identities": [
+        "DOT12-S-43467bf14a4777cbf23a",
+        "DOT12-S-fdbfb42a46f3b5a5312e",
+        "DOT12-S-fe19a47c6a816bed9935",
+        "DOT12-S-870de9e3a103cbdd5f5c",
+        "DOT12-S-185065e2af26e5943834",
+        "DOT12-S-a3a8a5cbde357be98302",
+        "DOT12-S-1ee24df85899537d089f",
+        "DOT12-S-dfb4c90171027cdbdf9c"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Registered National Grid plc 04031152 is SIC 70100 (head office), NGET 02366977 SIC 35120 (transmission), NGED 09223384 and South West 02366894, East Midlands 02366923, West Midlands 03600574, South Wales 02366985 each SIC 35130 (distribution). Preserve existing canonical group route and nested legal identities rather than seven extra profiles.",
+      "perimeter": "UK legal entity/company registration and operating segment context",
+      "period": "Register snapshot 2026-12-28 and FY26 note 2",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-03",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "identity/legal perimeter",
+      "source_identities": [
+        "DOT12-S-20f8ac92c8b0857c0620",
+        "DOT12-S-ece63a651f2eac07fcc8",
+        "DOT12-S-89723e4fa5704c4aa24f",
+        "DOT12-S-ecefad13d567479f7687"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Companies House identifies National Grid Holdings Limited (03096772) as NGET’s direct registrable controller, and National Grid Electricity Distribution Holdings Limited (10991462) as NGED plc’s direct registrable controller. Each is recorded with at least 75% shares/votes and director appointment/removal rights. FY26 legal group accounts for both were registered 9 Aug 2026.",
+      "perimeter": "UK NGET and NGED consolidated legal group control and filings",
+      "period": "Register snapshot 2026-12-28",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-04",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "multi-period economics",
+      "source_identities": [
+        "DOT12-S-dfb4c90171027cdbdf9c"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Group-operating segment ET revenue reconciles as gross less internal sales across FY26/25/24: 2,898−87=2,811; 2,619−135=2,484; 2,735−40=2,695. ED: 1,937−0=1,937; 2,424−3=2,421; 1,795−5=1,790.",
+      "perimeter": "Defined UK ET and ED Group segments, GBP million reported",
+      "period": "FY ended 31 March (2026, 2025, 2024 in that order)",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-05",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "multi-period economics",
+      "source_identities": [
+        "DOT12-S-dfb4c90171027cdbdf9c"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "UK-destination third-party revenue fell from £9,063m FY24 to £6,707m FY25 to £5,472m FY26. FY26 reconciles ET 2,811 + ED 1,937 + NGV UK 652 (713−61) + Other UK 72. FY25: 2,484+2,421+ESO 1,012+NGV UK 778 (889−111)+Other UK 12. FY24: 2,695+1,790+ESO 3,753+NGV UK 802 (878−76)+Other UK 23.",
+      "perimeter": "Group third-party revenue allocated by customer destination, UK",
+      "period": "FY ended 31 March (2026, 2025, 2024 in that order)",
+      "state": "reported_fact_and_reproducible_arithmetic",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-06",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "multi-period economics and functions",
+      "source_identities": [
+        "DOT12-S-dfb4c90171027cdbdf9c"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "External UK ET FY26 revenue consists of £2,597m transmission IFRS15, £29m other IFRS15 and £185m other standards; FY25 £2,265m, £29m, £190m. ED FY26 £1,859m distribution, £73m other IFRS15 and £5m other standards; FY25 £2,327m, £90m and £4m. ED other IFRS15 mainly engineering recharges.",
+      "perimeter": "UK ET and UK ED Group segments, external third party",
+      "period": "FY2025/26 vs FY2024/25",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-07",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "functions/customer and service flows",
+      "source_identities": [
+        "DOT12-S-dfb4c90171027cdbdf9c",
+        "DOT12-S-4d4e275731289f1035fd"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "NESO is the invoiced counterparty for principal UK ET transmission service revenues, with equal monthly invoice and settlement instalments. Transmission users fund the charging system; prior ESO acted as agent for transmission operators and recognised net transmission collections, while balancing service revenue was on a principal basis. This is a distinct current post-ESO-sale service/payment edge, not a retail supplier contract.",
+      "perimeter": "NESO ↔ UK ET Group transmission service; historic ESO agent distinction",
+      "period": "FY2025/26, H1 2026/27; historic ESO before 1 Oct 2024",
+      "state": "reported_fact",
+      "deduplication_note": "Canonical review pointer for current NGET → NESO invoicing edge. D12-NESO-06 net agency evidence corroborates opposite side, D12-NESO-18 only FY25 predecessor-era transfer flow; entity edge counted once.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-08",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "multi-period economics",
+      "source_identities": [
+        "DOT12-S-dfb4c90171027cdbdf9c"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "ET FY26/FY25 gross revenues £2,898m/£2,619m less operating costs £1,293m/£1,342m give statutory profit £1,605m/£1,277m. Timing additions £77m/£151m give underlying £1,682m/£1,428m. ED gross £1,937m/£2,424m less costs £815m/£826m give statutory £1,122m/£1,598m; exceptional addback £0m/£12m and timing £116m/−£407m give underlying £1,238m/£1,203m.",
+      "perimeter": "UK ET and ED segment gross IFRS revenue/statutory and alternative performance measure (APM) reconciliations",
+      "period": "FY2025/26 vs FY2024/25",
+      "state": "reported_fact_and_reproducible_arithmetic",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-09",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "multi-period economics",
+      "source_identities": [
+        "DOT12-S-dfb4c90171027cdbdf9c"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "FY26/FY25 ET regulated controllable costs including pensions £290m/£293m, other operating costs £62m/£54m, depreciation/amortisation £550m/£540m; net revenue £2,507m/£2,164m. ED corresponding £311m/£302m, £49m/£78m, £271m/£249m, net revenue £1,753m/£2,239m.",
+      "perimeter": "UK ET/ED Group financial review, net revenue composition",
+      "period": "FY2025/26 vs FY2024/25",
+      "state": "reported_fact_and_reproducible_arithmetic",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-10",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "multi-period economics",
+      "source_identities": [
+        "DOT12-S-4d4e275731289f1035fd"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "H1 2026/27 vs 2025/26 ET gross 1,823/1,443 minus intersegment 57/37 gives external 1,766/1,406. ED gross 922/901 minus 3/5 gives external 919/896. Group UK destination external revenue £3,167m/£2,702m and Group total £8,138m/£7,065m.",
+      "perimeter": "UK ET/ED Group segments and UK-destination Group revenue",
+      "period": "Six months ended 30 September (2026, 2025 in that order)",
+      "state": "reported_fact_and_reproducible_arithmetic",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-11",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "multi-period economics",
+      "source_identities": [
+        "DOT12-S-4d4e275731289f1035fd"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Retained H1 statutory profit anchors are supplemented by underlying ET £1,227m/£846m and ED £550m/£551m. ET underlying net revenue increased £441m, controllable costs increased £23m; ED underlying net revenue increased £13m with offsetting costs and depreciation. Note 4 reclassifies £15m prior Group transformation costs from exceptional to ordinary operating costs, after revised programme falls below exceptional threshold.",
+      "perimeter": "UK ET/ED group segment operating review; transformation reclassification Group-wide",
+      "period": "Six months ended 30 September (2026, 2025 in that order)",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-12",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "multi-period economics",
+      "source_identities": [
+        "DOT12-S-dfb4c90171027cdbdf9c"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "UK ET RAV £23,847m/£20,525m and ED RAV £13,139m/£12,254m at FY26/FY25 (FY25 re-presented). Combined £36,986m/£32,779m increase £4,207m or 12.8%. ET regulated RoE 8.2%/8.3%, ED 8.1%/7.9% (incl 2% long-run inflation assumption), not ordinary IFRS return on equity.",
+      "perimeter": "Regulatory asset base and return metrics of UK regulated businesses; unaudited issuer APM",
+      "period": "31 March 2026 vs 31 March 2025 re-presented",
+      "state": "reported_fact_and_reproducible_arithmetic",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-13",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "functions/customer and service flows",
+      "source_identities": [
+        "DOT12-S-dfb4c90171027cdbdf9c"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Transmission and distribution charges relate to access/use over time under Ofgem-set allowed revenues. ED bills monthly with typical 14-day terms. Upfront customer connection contributions are treated as contract liabilities and released over asset life; diversion work without future service is recognized as construction is completed.",
+      "perimeter": "UK ET/ED service and billing model in IFRS notes",
+      "period": "FY2025/26 accounting policy",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-14",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "leadership/accountability",
+      "source_identities": [
+        "DOT12-S-dfb4c90171027cdbdf9c",
+        "DOT12-S-e0d9ab44551b175a441e"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Group Board leadership: Paula Rosput Reynolds chair since 31 May 2021; Zoë Yujnovich joined Board 1 Sep 2025 and became CEO 17 Nov 2025; Andy Agg CFO since 1 Jan 2019. Effective 1 Sep 2026 roles: Cordi O’Hara UK President (ET, ED; regional NGV), Sally Librera interim US President; Carl Trowell Global Capital; Alice Delahunty Technology & Innovation; Emma Hardaker-Jones People; Justine Campbell Legal; CFO also accountable for Strategy, M&A and growth. Geographic management changes did not alter five operating-segment reporting structure.",
+      "perimeter": "Group board and executive accountability, UK region and global functions",
+      "period": "Board at FY26 and new GEC effective 2026-09-01",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-15",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "dated strategy/forces/mechanisms",
+      "source_identities": [
+        "DOT12-S-dfb4c90171027cdbdf9c"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "National Grid ET launched its Electricity Transmission Partnership in July 2025 with around £1.7bn allocated to framework partners at FY26; around £8bn anticipated substation construction work over RIIO-T3 across around 130 projects. Primary supply chain was in place for all 17 ASTI projects by FY26, six having begun construction in FY25.",
+      "perimeter": "National Grid UK ET issuer-reported delivery mechanisms and plans",
+      "period": "FY2025/26 delivery status; RIIO-T3 Apr 2026–Mar 2031 prospect",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-16",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "technology dependencies/measured outcomes",
+      "source_identities": [
+        "DOT12-S-dfb4c90171027cdbdf9c",
+        "DOT12-S-4d4e275731289f1035fd"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "UK ET’s next generation SCADA control system was planned to go live June 2027 at FY26 reporting. EAM introduction aimed to consolidate asset-level risk and cost data. FY26 trial with Hyperion Robotics and University of Sheffield tested lower-carbon printed concrete substation foundations; H1 2026/27 issuer reported first supplier order after trial, not named for that order.",
+      "perimeter": "UK ET capability deployment and research collaboration; group H1 construction technology update",
+      "period": "FY2025/26 status and H1 2026/27 update; SCADA forecast June 2027",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-17",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "technology dependencies/measured outcomes",
+      "source_identities": [
+        "DOT12-S-dfb4c90171027cdbdf9c"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "UK ET energised over 300 km of dynamic line rating during FY26, installed a further 300 km, and estimated consumer savings above £23.4m in FY26 and £230m across RIIO-T2. Another 260 km was planned in FY27.",
+      "perimeter": "UK ET dynamic line rating deployment and issuer-reported savings",
+      "period": "FY2025/26; RIIO-T2 cumulative; FY2026/27 plan",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-18",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "functions/customer and service flows",
+      "source_identities": [
+        "DOT12-S-dfb4c90171027cdbdf9c",
+        "DOT12-S-4d4e275731289f1035fd"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "UK ET FY26 network reliability 99.99999%, one Energy Not Supplied event; LTIFR 0.11 against own 0.10 target. Permanent headcount 4,718, experienced hires 712, graduates/trainees 261 in FY26. H1 FY27 zero energy-not-supplied events, a separate half-year measure.",
+      "perimeter": "UK ET own network and staff reporting; injury rate and reliability issuer methodology",
+      "period": "FY2025/26 and six months ended 2026-09-30",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-19",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "functions/customer and service flows",
+      "source_identities": [
+        "DOT12-S-dfb4c90171027cdbdf9c"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "UK ED served over eight million homes/businesses, had over 14 GW generation connected, enabled 120,000 low-carbon technology connections in FY26, and increased secondary network capacity 250 MVA (+39% on prior year). Consumer vulnerability programme supported over 21,000 customers with £22m bill savings in calendar 2025. Broad Measure Customer Satisfaction 9/10.",
+      "perimeter": "NGED regional distribution business network and issuer service metrics",
+      "period": "FY2025/26; vulnerability programme calendar 2025",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-20",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "functions/customer and service flows",
+      "source_identities": [
+        "DOT12-S-dfb4c90171027cdbdf9c",
+        "DOT12-S-4d4e275731289f1035fd"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "During Storm Goretti FY26, UK ED reported over 1,300 incidents affecting approximately 246,000 customers, with 73% restored within 24 hours; FY reliability 99.98795%. H1 FY27 extreme heat caused additional local outages; over 1.4m affected customers received proactive communications.",
+      "perimeter": "UK ED service resilience and customer communication",
+      "period": "FY2025/26 Storm Goretti episode; H1 FY2026/27",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-21",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "supplier/customer contract role and state",
+      "source_identities": [
+        "DOT12-S-dfb4c90171027cdbdf9c",
+        "DOT12-S-4d4e275731289f1035fd"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "At FY26 UK ED DSO reported 309,514 registered flexibility assets and 3,064 MW of available dispatch capacity. EQUINOX heat-pump flexibility trial moved over 8,000 heat pumps into routine flexibility markets alongside Octopus Energy and Scottish Power. By H1 FY27 DSO reported 295 GWh curtailment avoided to date and 25% more outage studies than prior H1.",
+      "perimeter": "UK ED DSO; named collaborating energy retailers/aggregators",
+      "period": "FY2025/26 and H1 2026/27",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-22",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "technology dependencies/measured outcomes",
+      "source_identities": [
+        "DOT12-S-dfb4c90171027cdbdf9c",
+        "DOT12-S-4d4e275731289f1035fd"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "UK ED rolled out Amazon Connect and digitized agent knowledge; H1 FY27 issuer reported around 10% lower call abandonment and 90% first contact resolution, serving around eight million UK ED customers. Low-voltage monitors, predictive customer-service analytics, automated curtailment reporting and AI-enabled public data chatbot are reported in FY26.",
+      "perimeter": "UK ED customer service and operational digital systems",
+      "period": "FY2025/26 rollout and H1 FY2026/27 results",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-23",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "technology dependencies/measured outcomes",
+      "source_identities": [
+        "DOT12-S-4d4e275731289f1035fd"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Capital Control Tower supports direct sourcing, alternative haulage and substation standardization. Generative scheduling identified 100 days potential acceleration on EGL1 timeline. National Grid reported using Sensat digital site models on North London Reinforcement to reduce site visits and speed decisions; Exodigo used in Walpole and Propel NY (US).",
+      "perimeter": "Group capital delivery technology; EGL1 joint venture and UK North London project separate from US use",
+      "period": "H1 FY2026/27",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-24",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "technology dependencies/measured outcomes",
+      "source_identities": [
+        "DOT12-S-4d4e275731289f1035fd"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Group disclosed UK ET work with GridCare to identify flexible large-load connection capacity after a US deployment; Emerald AI had a successful UK pilot and was being considered for more UK ED use. Group Finance consolidated data onto one platform, moved processes to Enterprise Business Services, and launched NextGen ERP phase one in the US in Aug 2026; Harvey and Brief AI were named for legal-function tools.",
+      "perimeter": "UK ET/ED pilots, group shared functions, US ERP deployment distinguished",
+      "period": "H1 FY2026/27",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-25",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "supplier/customer contract role and state",
+      "source_identities": [
+        "DOT12-S-2591bfba790dd049044e"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Piclo states it integrates short/long-term NGDSO flexibility trading and day-ahead competitions with NGDSO’s Market Gateway, letting providers participate through Piclo with permission to transfer asset data. Product examples include scheduled availability, scheduled utilisation and operational utilisation.",
+      "perimeter": "NGED DSO platform counterparty and provider workflow",
+      "period": "Notice 2026-01-27; profile snapshot 2026-12-28",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-26",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "dated strategy/forces/mechanisms",
+      "source_identities": [
+        "DOT12-S-2591bfba790dd049044e"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "July 2026 Responder trial offered forward-shifting flexible demand ahead of storms, separate from existing rounds. September 2026 notice described 826 zones, 2.82 TWh requirement and up to £4.6m opportunity; awards planned January 2027, service Apr 2027–Mar 2028. Page at retrieval explicitly says not currently procuring on Piclo.",
+      "perimeter": "NGED DSO procurement notices and timeline, Piclo counterparty",
+      "period": "Notices 2026-07-31 and 2026-09-23; future delivery Apr 2027–Mar 2028; live status 2026-12-28",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-27",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "supplier/customer contract role and state",
+      "source_identities": [
+        "DOT12-S-251087421409667a9a01"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "GE Vernova confirmed membership as one of four suppliers in National Grid’s HVDC converter framework. Converter framework approximately £24.6bn aggregate; entire two-part HVDC framework £59bn aggregate. Five-year term, possible three-year extension.",
+      "perimeter": "National Grid HVDC framework; GE Vernova supplier-side disclosure",
+      "period": "Framework award announcement 2025-03-13",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-28",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "supplier/customer contract role and state",
+      "source_identities": [
+        "DOT12-S-55bfee025bfe977adcf8"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "GE Vernova-led consortium with MYTILINEOS awarded £1bn converter design/supply/construction package by Eastern Green Link 1, joint venture between National Grid Electricity Transmission and SP Transmission. Package concerns converter stations for 2 GW HVDC subsea transmission project.",
+      "perimeter": "EGL1 JV project package, supplier-side disclosure",
+      "period": "Award 2023-12-12",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-29",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "supplier/customer contract role and state",
+      "source_identities": [
+        "DOT12-S-3d239fb6c016161cbf05"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "GE Vernova was selected by Laing O’Rourke for GIS delivery at a National Grid electricity transmission upgrade. Supplier is to provide equipment, protection/control and design-through-commissioning services; SF6-free technology is planned.",
+      "perimeter": "National Grid transmission project; Laing O’Rourke→GE Vernova selection relationship",
+      "period": "Selection announced 2026-08-27",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-30",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "dated strategy/forces/mechanisms",
+      "source_identities": [
+        "DOT12-S-4d4e275731289f1035fd"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Against retained H1 UK ET and ED capex aggregates, issuer reported incremental ET ASTI offshore £433m and onshore £306m and capitalized interest £51m; ED connections spend +£33m and network reinforcement +£21m. UK ED connection investment +36%; works completed for over 380 MW generation to primary network and over 9,700 new/upgraded secondary/low-voltage connections totaling 250 MW.",
+      "perimeter": "UK ET & ED group segment capex change decomposition and physical delivery",
+      "period": "H1 FY2026/27 vs H1 FY2025/26",
+      "state": "reported_fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-31",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "multi-period economics / legal reconciliation HOLD",
+      "source_identities": [
+        "DOT12-S-69f6f07108f023087896",
+        "DOT12-S-dfb4c90171027cdbdf9c"
+      ],
+      "disposition": "held_only",
+      "observation": "Held legal consolidated NGET reported FY26/FY25 revenue £2,896m/£2,619m, statutory operating profit £1,573m/£1,241m, PBT £1,389m/£1,015m, cash generated from operations £2,162m/£2,049m, capital investment £4,383m/£2,999m and RAV £23,847m/£20,570m. Differences vs Group ET gross revenue −£2m/£0m and statutory operating profit −£32m/−£36m; RAV FY25 local £45m above re-presented Group ET RAV. FY25 legal exceptional £12m included £11m settlement of net pension assets relating to ESO sale and £1m Group transformation.",
+      "perimeter": "National Grid Electricity Transmission plc consolidated accounts vs UK ET Group reporting segment",
+      "period": "FY2025/26 vs FY2024/25",
+      "state": "reported_fact_and_reproducible_arithmetic",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NG-32",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "multi-period economics / customer flow HOLD",
+      "source_identities": [
+        "DOT12-S-07e6d5b85f77e107c9a5",
+        "DOT12-S-dfb4c90171027cdbdf9c"
+      ],
+      "disposition": "held_only",
+      "observation": "Held NGED legal consolidated FY26/FY25 revenue £1,986.6m/£2,477.2m, PBT £766.7m/£1,250.4m, cash generated from operations £1,516.9m/£1,768.5m, RAV £13,198.5m/£12,306.6m. IFRS15 customer revenue £1,982.1m/£2,473.0m splits licensed energy suppliers £1,859.5m/£2,330.0m, other DNO customers £116.1m/£136.9m, other business £6.5m/£6.1m. FY26 £3,507.6m contract liabilities recognised over weighted average remaining asset lives 69 years. Operating costs £927.6m/£927.3m. Revenue legal less Group ED gross +£49.6m/+£53.2m, cost legal less Group ED +£112.6m/+£101.3m.",
+      "perimeter": "National Grid Electricity Distribution plc consolidated accounts customer classes and legal vs Group ED reporting segment",
+      "period": "FY2025/26 vs FY2024/25; contract liability balance 31 March 2026",
+      "state": "reported_fact_and_reproducible_arithmetic",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-01",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "identity/perimeter",
+      "source_identities": [
+        "DOT12-S-b5256d004998ddf652f2",
+        "DOT12-S-c641b4a6491ae2e0a5c2",
+        "DOT12-S-dbd287c8a1911d7e6775",
+        "DOT12-S-21e283c977a2d201e62a"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Companies’ audited FY24, FY25 and FY26 statements identify the same legal registration 11014226 (formerly National Grid Electricity System Operator Limited). DESNZ acquired the shares on 1 October 2024; FY25 spans both regimes. FY26 is the first complete year under public ownership. The Secretary of State is sole shareholder and WGA, not DESNZ departmental group, consolidates the company. The issuer describes operational independence while government holds ultimate ownership.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY24–FY26; transition 1 Oct 2024",
+      "state": "issuer-reported fact",
+      "deduplication_note": "Identity/legal continuity independently verified; DESNZ ownership anchor shared with GOV-NES01, count only legal continuity and regime date elements.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-02",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "economics/reconciliation",
+      "source_identities": [
+        "DOT12-S-b5256d004998ddf652f2",
+        "DOT12-S-c641b4a6491ae2e0a5c2",
+        "DOT12-S-dbd287c8a1911d7e6775"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "An audited four-year statutory series extends the FY26/FY25 topline already retained in Wave04 with pre-transfer comparatives and profit-after-tax. FY25 exceptional gain 13m (income tax effect -3m) is classified separately; FY26 no exceptional gain. The revenue and financial-return regimes change in FY25; losses are not ordinary commercial profitability or enduring financing losses.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY23–FY26 YE March",
+      "state": "issuer-reported factual measures with explicit derived arithmetic where marked",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-03",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "economics/reconciliation",
+      "source_identities": [
+        "DOT12-S-2b5924bb592e820d4d86",
+        "DOT12-S-c641b4a6491ae2e0a5c2"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "The FY25 regulatory pack reconciles £3,308.2m allowed BSUoS to £2,820.2m collected resulting in £488.0m undercollection, attributed to returning FY24 overcollection through FY25 tariffs. The statutory net loss of £291m is largely timing-related; named bridge includes legacy RAV return and pre-Day1/pension permanent items separately from timing. The reported signed bridge items sum to -0.1m residual after adding starting net loss, rounding not another claim.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY25 spanning transfer",
+      "state": "issuer-reported factual measures with explicit derived arithmetic where marked",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-04",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "economics/reconciliation",
+      "source_identities": [
+        "DOT12-S-2b5924bb592e820d4d86"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "FY25 RFRP maps statutory expenditure including capital additions (£3,519m) to licence expenditure of £469.7m by excluding external balancing, depreciation, TNUoS and specified separately recovered costs, adjusting regulatory vs accounting definitions and pension credit. The listed adjustments exactly bridge on reported precision.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY25",
+      "state": "issuer-reported factual measures with explicit derived arithmetic where marked",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-05",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "economics/reconciliation",
+      "source_identities": [
+        "DOT12-S-dbd287c8a1911d7e6775",
+        "DOT12-S-12325293c92884d0fbb5"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Audited FY26 Note 3 disaggregates FY26/FY25 before-exception operating costs. FY26 balancing cost is £3,131m vs £2,713m; cost stack also includes depreciation/impairment, net payroll, licence and other costs; R&D subset £24m each year. Components reconcile to 3,945m and 3,327m respectively. This statutory balancing cost is not the same subset as C9 service-spend.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY25–FY26",
+      "state": "issuer-reported factual measures with explicit derived arithmetic where marked",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-06",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "economics/reconciliation",
+      "source_identities": [
+        "DOT12-S-dbd287c8a1911d7e6775",
+        "DOT12-S-2b5924bb592e820d4d86"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "FY26 statutory TNUoS revenue is net of consideration paid to owners and SHEPD because NESO is an agent (not network principal). Gas planning revenue appears from 1 October 2025, invoiced monthly to National Gas with forecast true-up. In FY26 disclosed GB revenue £3,824m includes gas £28m and net TNUoS £72m; FY25 comparator £2,904m includes no gas and £82m net TNUoS.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY25–FY26; gas 2025-10-01 onward",
+      "state": "issuer-reported fact",
+      "deduplication_note": "Distinct new net-agent revenue and gas planner billing elements; D12-NG-07 is the single locus for the shared current NGET–NESO billing edge (nonadditive).",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-07",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "economics/reconciliation",
+      "source_identities": [
+        "DOT12-S-b5256d004998ddf652f2",
+        "DOT12-S-c641b4a6491ae2e0a5c2",
+        "DOT12-S-dbd287c8a1911d7e6775"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Audited liquidity/equity series distinguishes cash from invested assets and new regulatory model. Cash and investments fell across FY25–26 (£686m to £471m), whilst net assets declined £738m to £663m. FY24 invested asset includes intercompany arrangements rather than current equivalent cash equivalents. Closing assets less liabilities reconciles each year.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY24–FY26 year end",
+      "state": "issuer-reported factual measures with explicit derived arithmetic where marked",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-08",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "economics/reconciliation",
+      "source_identities": [
+        "DOT12-S-dbd287c8a1911d7e6775",
+        "DOT12-S-c641b4a6491ae2e0a5c2"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "FY26 cash-flow statement shows cash used in operating activities 80m vs 313m FY25. Investing generated 93m vs 479m; financing used 9m vs 141m. FY25 comparator is presented on revised cash-flow basis; FY25 loan receipts from prior parent 1,190m and repayment 132m are transfer-era flows. FY26 net increase 4m and FY25 25m reconciled.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY25–FY26",
+      "state": "issuer-reported factual measures with explicit derived arithmetic where marked",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-09",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "functions/service flows",
+      "source_identities": [
+        "DOT12-S-dbd287c8a1911d7e6775",
+        "DOT12-S-21e283c977a2d201e62a"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "NESO identifies three primary objectives (security of electricity/gas supply, climate target contribution, efficiency/economy) and secondary considerations for competition, consumers, whole-system impacts and innovation. The issuer organises functions around energy markets, connections, operations, resilience, strategic planning, energy insight, security and digital/data/AI. They are functional service domains, not profit segments, supported by two regulated licences (electricity system operator and gas system planner).",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY26 current; post-October 2024 remit",
+      "state": "issuer-reported fact",
+      "deduplication_note": "Issuer functional-domain and licence detail increment; statutory objectives overlap GOV-NES02 and are not counted separately as new.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-10",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "functions/service flows",
+      "source_identities": [
+        "DOT12-S-dbd287c8a1911d7e6775"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "FY26 accounts disclose Elexon providing initial BSUoS billing volumes 15 working days after settlement, final volumes 14 months later; £20m of final volume income in-year relates to prior periods. The electricity supplier pays BSUoS under regulated code CUSC; changes to regulatory under/overcollections flow into later tariffs. Elexon is named data/settlement participant, not identified as customer, technology supplier or contract award.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY26",
+      "state": "issuer-reported fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-11",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "supplier/customer/contract",
+      "source_identities": [
+        "DOT12-S-dbd287c8a1911d7e6775"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "The FY26 Note2 newly publishes Customer D FY25 comparator and BSUoS revenue for A–D. Four anonymised customers accounted for £1,958m/£3,720m (52.6%) in FY26 vs £1,499m/£2,820m (53.2%) FY25. Threshold applies to customer contribution to total NESO revenue, not BSUoS alone; figures are derived concentration on a BSUoS denominator.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY25–FY26",
+      "state": "issuer-reported factual measures with explicit derived arithmetic where marked",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-12",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "leadership/accountability",
+      "source_identities": [
+        "DOT12-S-2e7316c5e3b55df5042f",
+        "DOT12-S-dc6c7071d8bda428ea10",
+        "DOT12-S-dbd287c8a1911d7e6775"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "The current issuer Executive Committee identifies interim CEO Kayte O’Neill, interim COO Julian Leslie, CIO Shubhi Rajnish, CFO Charlie Pate, plus corporate affairs Laura Lotinga, legal/regulation Zoe Morrissey, strategy/policy Claire Dykta and people Andreia de Melo Cabral. The operations committee is COO-led; named remit holders are Craig Dyke (system operations), Colm Murphy (connections), Matt Magill (engineering/customer solutions), Steve Wallace (interim transformation/major projects), Anu Gibson (customer), Rebecca Beresford (markets), Deborah Petterson (resilience/emergency management).",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "roles captured 2026-12-28; interim CEO December 2026",
+      "state": "issuer-reported fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-13",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "leadership/accountability",
+      "source_identities": [
+        "DOT12-S-9a34daec4d772e8b26d1",
+        "DOT12-S-04453c08db030ca398c4",
+        "DOT12-S-333b6c7b1dab7350ac93",
+        "DOT12-S-dbd287c8a1911d7e6775"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Board sets strategy, direction, performance and risk; chair leads board and is accountable to shareholder; day-to-day operations are delegated to CEO supported by executive committee. Dr Paul Golby is Board chair and chairs People & Governance committee. FY26 Board describes active oversight of connections reform, corporate plan, risk framework and ongoing separation, with FY27 formal work on DESNZ/Ofgem roles and transitional/operational service agreements.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "board terms from 2024-10-01; FY26/27 and retrieved 2026-12-28",
+      "state": "issuer-reported fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-14",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "leadership/accountability",
+      "source_identities": [
+        "DOT12-S-dbd287c8a1911d7e6775"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Issuer audited workforce shows YE 2,358 staff vs 2,076, monthly average 2,219 vs 1,850; gross payroll £201m vs £161m, capitalised £29m vs £35m and net £172m vs £126m. Gross less capitalised reconciles to net costs. Headcount basis and payroll accounting kept separate.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY25–FY26",
+      "state": "issuer-reported factual measures with explicit derived arithmetic where marked",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-15",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "technology/dependencies",
+      "source_identities": [
+        "DOT12-S-dbd287c8a1911d7e6775"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "FY26 audited intangible asset note shows usable software net book value £326m vs £270m; assets in course £125m vs £199m; total £451m vs £469m. Software amortisation £115m vs £84m. Financial statement class is not evidence that specific systems are deployed or bought. Total contracted future capital commitments £64m vs £28m, including £56m/£27m under one year.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY25–FY26 YE March",
+      "state": "issuer-reported fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-16",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "technology/dependencies",
+      "source_identities": [
+        "DOT12-S-1d00628640f73f7b9819",
+        "DOT12-S-2a4721f66fbfbd72eb15"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "NESO1 published planned shift to a unified Open Balancing Platform (OBP) by March 2027, planned operationalisation of Network Control Management System and OBP by March 2028, plus operational model embedding target Sept 2026. Forecasting capability transformation and enhanced data/tool integration by March 2028 are plan commitments, not independently confirmed actual milestones.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "NESO1 plan November 2025; April 2026–March 2028",
+      "state": "issuer-disclosed dated plan/forecast; not actual",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-17",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "supplier/customer/contract",
+      "source_identities": [
+        "DOT12-S-169bfc3a7d1ec25da447"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "NESO’s 8 September 2026 statement confirms interim extension of the inherited Palantir contract (original NGESO March 2023; transferred Oct 2024); supports continuity of connections and skip-rate work while longer-term solution is developed through a competitive route. No award of longer-term supplier, no contract value or expiry disclosed.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "March 2023 original; Oct 2024 transfer; Sept 2026 interim extension",
+      "state": "issuer-reported fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-18",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "supplier/customer/contract",
+      "source_identities": [
+        "DOT12-S-dbd287c8a1911d7e6775"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "FY26 related-party note reports a connections agreement with Network Rail (public entity outside DESNZ departmental group). Ofgem is regulator, not related party; regulator licence fees £53m and £44m FY26/FY25. Pre-Oct 2024 disclosed prior group flows include £17m NGED charge and £45m NG interconnector-joint venture cap/floor, £11m balancing service from joint venture interconnectors, and £1,106m TNUoS collection for NGET. The latter are historical only.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY25 pre-Oct 2024 vs FY26; Network Rail agreement disclosed FY26",
+      "state": "issuer-reported fact",
+      "deduplication_note": "Named Network Rail agreement and Ofgem fee, historical flows distinct; D12-NG-07 shared current edge not recounted.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-19",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "supplier/customer/contract",
+      "source_identities": [
+        "DOT12-S-dbd287c8a1911d7e6775"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "NESO is a minority owner of Coreso SA, Belgian electricity regional coordination centre; holds 16% inherited through ESO business purchase from NGET May 2019. This is an associate investment, not a procurement contract, and not part of GB revenue claim.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "from 2019-05-03; FY26 statutory disclosure",
+      "state": "issuer-reported fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-20",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "economics/reconciliation",
+      "source_identities": [
+        "DOT12-S-dbd287c8a1911d7e6775"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Under CUSC credit rules NESO held £1,685m of counterparty security March 2026 vs £1,500m March 2025, cash subset 420m vs 456m. Customer cash collateral remains customer property and is excluded from NESO balance sheet; guarantees, bonds and letters of credit make up remainder. This is not NESO liquidity and cannot be added to balance-sheet cash.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY25–FY26 year end",
+      "state": "issuer-reported fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-21",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "strategy/forces/outcomes",
+      "source_identities": [
+        "DOT12-S-8850354d5d94bd222790"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "FY26 End-Scheme Report (May 2026) shows PSA stage 5 combined monthly skip rate 42% April 2025 to 30% March 2026; Jan–Mar 2026 mean 30% vs 40% comparator. Jan–Jun 2026 target 30% average; report does not cover Apr–Jun target period. Battery skip rate 49% to 38% Jan-Mar comparative, with dispatched battery volume roughly 400→900 GWh. Source describes skip metric constrained by dispatch realities; not a generic efficiency score.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "Apr 2025–Mar 2026; Jan–Mar comparison",
+      "state": "issuer-reported metric/observation; independent performance review not passed",
+      "deduplication_note": "Issuer PSA stage 5 / Jan–Mar results, not GOV-NES11 H1 joint report or regulatory performance judgement.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-22",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "strategy/forces/outcomes",
+      "source_identities": [
+        "DOT12-S-8850354d5d94bd222790"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "End-Scheme Report day-ahead or nearer procurement covered 87%, 92%, 94%, 97% across FY26 quarters; full-year 92.5% reported. Metric based on contracted MW, selected services (mandatory and tendered); derogation 30% threshold stated; historical 80% reference not Ofgem performance grade.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY26",
+      "state": "issuer-reported metric/observation; independent performance review not passed",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-23",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "strategy/forces/outcomes",
+      "source_identities": [
+        "DOT12-S-8850354d5d94bd222790"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "FY26 End-Scheme Report wind-forecast error (BMU wind forecast APE) 4.58% over BP3 vs previous five-year average 4.71%; March 2026 4.20% vs 5.18% benchmark. BP3 reports comparator is not Ofgem performance threshold. These forecast values are for the defined BMU wind population, not nationwide all-wind actuals.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY26 and previous five years",
+      "state": "issuer-reported metric/observation; independent performance review not passed",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-24",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "strategy/forces/outcomes",
+      "source_identities": [
+        "DOT12-S-6b3b7b37a69975c13c81",
+        "DOT12-S-dbd287c8a1911d7e6775"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Issuer balancing outturn explains FY26 annual thermal 2.0bn (+15%), voltage 366m (+23%), reserve 375m (-7%), response 267m (+36%), restoration 66m (+75%), inertia 41m (+1%), other 33m; volume/requirements and competition explain cost movement per issuer, not independently causal. The statutory note and C9 narrower report have distinct measures.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY26 vs FY25",
+      "state": "issuer-reported cost outturn; attributed drivers are issuer analysis, not independently validated causal force",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-25",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "strategy/forces/outcomes",
+      "source_identities": [
+        "DOT12-S-6b3b7b37a69975c13c81"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "FY26 outturn report quantified £891m consumer balancing cost savings from initiatives: £356m TO capability work, £164m inertia-requirement change, £128m Network Services, £37m reserve/flex markets, £207m trading. Listed amounts total £892m (reported rounded), report £430m thermal-constraint subset. Treat as issuer-estimated counterfactual benefit, not actual booked savings, GVA or revenue.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY26",
+      "state": "issuer quantified modeled benefit/estimate; not booked or independently corroborated",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-26",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "supplier/customer/contract",
+      "source_identities": [
+        "DOT12-S-12325293c92884d0fbb5"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "C9 v2 report distinguishes stability procurement phases: Jan 2020 Phase1 all contracts commenced, two expired at FY26 end; Phase2 awarded Feb 2022, 10 contracts/4 commercial providers, 7 live as reported; Phase3 concluded Nov 2022, service not yet commenced. The intended Phase2/3 service horizons differ, and physical inertia/short circuit quantities must not be summed across unlike units.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "January 2020, February/November 2022 awards; status report 27 Oct 2026",
+      "state": "issuer-reported fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-27",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "supplier/customer/contract",
+      "source_identities": [
+        "DOT12-S-357b55616431d6c2d0fb",
+        "DOT12-S-dc25e3ea2075e9b53900",
+        "DOT12-S-7247ea54b5ae49e069da"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Y-1 stability market Round 2 awarded five contracts across four providers, declared 7.3 GVA.s inertia, estimated total cost £10.3m and projected consumer savings up to £44.4m, delivery window Oct 2026–Sep 2027. Award table selects named commercial legal entities RWE Generation UK PLC, Statkraft UK Limited, Uniper UK Limited (two selections) and VPI Immingham B Limited. Different start dates in October 2026/April 2027, not guaranteed live status.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "award 2026-02-24; delivery Oct 2026–Sep 2027",
+      "state": "issuer award/results factual disclosure; future estimates, service start and delivery state separate",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-28",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "supplier/customer/contract",
+      "source_identities": [
+        "DOT12-S-7247ea54b5ae49e069da",
+        "DOT12-S-6f6f18882dd53e0947b7"
+      ],
+      "disposition": "new_partial_with_explicit_held_subset",
+      "observation": "Round3 Y-1 award table publication 27 Nov 2026; issuer landing reports 15 contracts across nine providers, estimated total £31.0m, 18.1 GVA.s inertia, five grid-forming battery awards, projected benefits up to £112.6m, delivery from 1 Oct 2027. Table shows 15 selected rows, including Uniper UK Ltd twice (rows19–20), Lakeside Energy Storage Ltd (10), PIVOTED POWER LLP (15), and three distinct Zenobe legal names (22–24). Provider-group count nine cannot be replicated by distinct legal-name count; keep nine issuer group/provider count and legal names as disclosed without invented mapping.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "announced Nov 2026; delivery from 2027-10-01",
+      "state": "issuer award/results factual disclosure; future estimates, service start and delivery state separate",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-29",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "strategy/forces/outcomes",
+      "source_identities": [
+        "DOT12-S-2a4721f66fbfbd72eb15",
+        "DOT12-S-1b43b35c3f7af8260115"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Issuer’s first NESO1 plan is effective April 2026–March 2028; May 2026 republished cost narrative says detailed FY27 forecast aligns to November £762m envelope, with £16m additional forecast spend for previously excluded uncertain programmes. The republished narrative describes Board approval as baseline; this is a revised forecast, not actual statutory cost.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY27 forecast; Nov 2025 and May 2026 revisions",
+      "state": "issuer-disclosed dated plan/forecast; not actual",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-NESO-30",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "strategy/forces/outcomes",
+      "source_identities": [
+        "DOT12-S-dbd287c8a1911d7e6775"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "FY26 annual report reports 59% of stakeholder survey respondents said NESO had met or exceeded their expectations, identified as disappointing, reflecting challenges where delivery depends on wider reform. Board oversight of full transitional/operational agreements exit from National Grid remained FY27 priority. These are reported stakeholder perception and planned management action, not independently measured service success, contract expiry or PESTLE force.",
+      "perimeter": "National Energy System Operator Limited (company 11014226), Great Britain system operation/planning; no overseas group or official SIC/GVA assertion.",
+      "period": "FY26 and FY27 plan",
+      "state": "issuer-reported metric/observation; independent performance review not passed",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-NG01",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "strategy/forces/mechanisms",
+      "source_identities": [
+        "DOT12-S-e41006c117145ba0d6d1",
+        "DOT12-S-291a106c0034ddf74a38"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Ofgem found insufficient confidence in the mapping from asset data to risk scores and prioritisation in the original asset-health programme. After engineering review it accepted the majority of revised interventions through baseline, deliverables or re-openers; unlike peer transmission owners NGET receives a temporary three-type non-load Price Control Deliverables mechanism. Funding follows delivered interventions with constrained substitution; NGET remains responsible for risk-based asset health and reports annually in RRPs.",
+      "perimeter": "NGET licensee only; England and Wales transmission",
+      "period": "2026-04-01–2031-03-31",
+      "state": "dated regulator determination; regulator assessment not universal enterprise failure",
+      "deduplication_note": "Non-load deliverables/asset-risk oversight increment, not EN04-NG01 £5,215m baseline or NG02 connection cost thresholds.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-NG02",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "multi-period economics/finance",
+      "source_identities": [
+        "DOT12-S-e41006c117145ba0d6d1",
+        "DOT12-S-aee4aac84b206b867554"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Ofgem final permitted regulatory financing model parameters distinguish notional gearing and semi-nominal debt/WACC from company actual financing.",
+      "perimeter": "NGET regulated licensee, not National Grid plc/Group actual financing",
+      "period": "2026-04-01–2031-03-31",
+      "state": "final financing allowance parameters",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-NG03",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "economics/force/measurement revision",
+      "source_identities": [
+        "DOT12-S-291a106c0034ddf74a38",
+        "DOT12-S-76062eb03cfd96054474"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "February errata reduces pre-construction funding from £325.1m to £300.14m post ongoing efficiency and corrects closely-associated indirect use-it-or-lose-it allowance from £468m to £492m. These replace the earlier values, not additional allowance amounts.",
+      "perimeter": "NGET specific allowance rows; regulator prices 2023/24",
+      "period": "February 2026 corrected ET3 decisions; 2026–31 control",
+      "state": "correction record; retained revalidation and new correction detail",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-NG04",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "multi-period regulatory economics",
+      "source_identities": [
+        "DOT12-S-3ca875a9fba6aeb85a8d",
+        "DOT12-S-63d882efe446adfdd26d"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Regulatory total expenditure grew across actual reporting years and allowance changed. Cumulative actual totex before enduring-value adjustments was £6,451.91m against £7,593.44m allowance; outperformance including enduring-value adjustments £914.10m. Forecast year remains separate.",
+      "perimeter": "NGET transmission licence only; GBP m 2018/19 price basis",
+      "period": "FY2021/22, FY2022/23, FY2023/24, FY2024/25 actual; FY2025/26 forecast at 2026-02-13 publication",
+      "state": "regulatory RFPR actuals and forecast; derived check",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-NG05",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "operating performance/economics",
+      "source_identities": [
+        "DOT12-S-3ca875a9fba6aeb85a8d"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "NGET operational regulated equity return at notional gearing rose from 5.44% to 6.14% between FY2022 and FY2025; including financing/tax it moved differently. Timely connection outcome incentive remained negative in each actual year; connection satisfaction incentive moved from positive to a negative result, with FY2025 £-7.369m and cumulative £-13.390m.",
+      "perimeter": "NGET licence; regulatory RoRE as % of notional equity; £m in 2018/19 prices for monetary incentive",
+      "period": "FY2021/22–FY2024/25 actuals; forecast FY2025/26 not in series",
+      "state": "regulatory RFPR outcomes measured in return consequences, not physical service volumes",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-NG06",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "multi-period economics / distribution perimeter",
+      "source_identities": [
+        "DOT12-S-3ca875a9fba6aeb85a8d"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "NGED cumulative two-year actual totex £2,096.96m vs allowed £2,246.40m; £149.44m before enduring-value adjustments and £-25.97m after £-175.41m adjustments. Four licensee adjusted outcomes reconcile to the total; east Midlands positive, South Wales positive, South West and West Midlands negative on this basis.",
+      "perimeter": "NGED four licence aggregation: East Midlands, South Wales, South West, West Midlands; not NGET/Group; GBP m 2020/21 prices",
+      "period": "FY2023/24, FY2024/25 actual; ED3 not included",
+      "state": "RFPR comparative and reconciliation, separate four ED licences",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-NG07",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "operating model / service and outcome",
+      "source_identities": [
+        "DOT12-S-3ca875a9fba6aeb85a8d"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Distribution system operator incentive input increased from £5.966m to £14.916m while interruption service scheme input was negative in both years and customer service measure became more negative.",
+      "perimeter": "NGED aggregate four distribution licences; GBP m 2020/21 prices",
+      "period": "FY2023/24 and FY2024/25 actual",
+      "state": "RFPR distribution incentive consequences",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-NG08",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "technology and dependencies/physical assets",
+      "source_identities": [
+        "DOT12-S-291a106c0034ddf74a38"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "The errata adds a previously omitted NGET output to install gas-density monitoring sensors or gateways at 53 substations to support remote acquisition of readings by 2031.",
+      "perimeter": "NGET specific output, 53 substations",
+      "period": "RIIO-ET3 to 2031, Feb 2026 revision",
+      "state": "new correction to regulatory target (not installed actual)",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-NG09",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "strategy/forces, supplier and technology dependencies",
+      "source_identities": [
+        "DOT12-S-82389718ad3f5833ae38",
+        "DOT12-S-ced28cbeecaf33496a83"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Ofgem reduced its proposed increase in bespoke procurement funding from about £850m to about £835m across three TOs after customer-funded assets had been wrongly included; separate overall APM cap about £4bn unchanged. Final allowance covers approximately 20% of expected contract costs for eligible equipment categories; 22 projects are involved, six expected by 2030. TO-reported HVDC lead times 6–8 years and GIS up to 36 months supported decision; allowance is not project approval or price-efficiency acceptance. Public NGET allowance and project-level register redacted.",
+      "perimeter": "All three GB electricity transmission owners aggregate; NGET specific public direction but amount redacted",
+      "period": "2026-10-02 final; equipment for projects due through 2036",
+      "state": "actual decision at sector level with conditional allowances, not contracts",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-NG10",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "technology, procurement dependency and commercial state",
+      "source_identities": [
+        "DOT12-S-ced28cbeecaf33496a83"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "NGET is directed to treat modular 33/132/275kV substation equipment within the additional flexible procurement category and must provide a bespoke justification if procurement without contractual optionality is needed. Its cost/project application register remains confidential.",
+      "perimeter": "NGET licence special condition 3.16; public direction",
+      "period": "effective 2026-10-02",
+      "state": "NGET specific statutory direction",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-NG11",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "governance, measurement and lifecycle",
+      "source_identities": [
+        "DOT12-S-9133838e53942486793b",
+        "DOT12-S-d6d69f4b6f234177dcb2",
+        "DOT12-S-7dbf72d63c0fc92cb32c"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Regulator published v1.0 data-template instructions for ET3 on 20 November and on 30 November decided licence and price-control financial-instrument corrections; these are operational/technical corrections rather than changes to final policy. The ET special-condition notice takes effect on 25 January 2027, after this research date.",
+      "perimeter": "Electricity transmission licences and Ofgem; companion GT/GD changes not NGED electricity distribution",
+      "period": "2026-11-20 RIGs; 2026-11-30 licence drafting decision; RIIO-ET3",
+      "state": "dated regulatory implementation decision",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-NES01",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "strategy execution and measured results",
+      "source_identities": [
+        "DOT12-S-df6a095b2c90a8304eba",
+        "DOT12-S-43638088c531f5ca87d0"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Ofgem judged overall BP3 performance met expectations despite insufficient positive evidence of value for money. It assessed 3 of 8 performance objectives delivered in full, 4 sufficient but incomplete and 1 underperformed. June 2026 heat event review is explicitly outside BP3 scope but may trigger an updated assessment if relevant facts emerge.",
+      "perimeter": "NESO GB system operator/planning; Ofgem assessment only",
+      "period": "2025-04-01–2026-03-31 (BP3); published 2 September 2026",
+      "state": "regulator assessment of FY2025/26; not enterprise model score",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-NES02",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "multi-period economics; actual regulatory business spending, reconciliations",
+      "source_identities": [
+        "DOT12-S-43638088c531f5ca87d0",
+        "DOT12-S-df6a095b2c90a8304eba"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Ofgem records £686m spending against £690m planned; the ~£120m increase from the previous incentive period reflected new roles and extended scope. £4m net underspend is mostly timing; £34m spending deferred and £10m brought forward from previous period (net £24m timing), not cost efficiency. Overspend areas include digital licensing/support, separation dis-synergies and connections complexity; Ofgem found insufficient positive VfM evidence.",
+      "perimeter": "NESO business plan spend scope; GBP m, no additional price-base assertion if absent; not statutory income or total balancing spend",
+      "period": "2025-04-01–2026-03-31 (BP3)",
+      "state": "regulator reported outturn and explanation",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-NES03",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "functions/technology and measured outcomes",
+      "source_identities": [
+        "DOT12-S-43638088c531f5ca87d0",
+        "DOT12-S-df6a095b2c90a8304eba"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Ofgem rated operating the system satisfactory but incomplete: it reports 97.8% zero-carbon operability and >95% for at least one settlement period in 9 of 12 months. NESO reported £514m savings from interventions including inter-trips, pathfinder schemes, frequency-risk policy and outage optimisation; Ofgem found limited supporting evidence and insufficient evidence of proactive balancing cost mitigation. Skip-rate reduction and parity across technologies were incomplete.",
+      "perimeter": "NESO GB electricity system operating capability; not energy generated by source",
+      "period": "2025-04-01–2026-03-31; 2025 zero carbon target",
+      "state": "regulator performance assessment with qualified issuer-reported figures",
+      "deduplication_note": "Independent regulator judgment and zero-carbon operability metric; self-reported cost saving/skip-rate references not counted separately as operating achievement.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-NES04",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "functions/customer and service flow; operating performance",
+      "source_identities": [
+        "DOT12-S-43638088c531f5ca87d0",
+        "DOT12-S-df6a095b2c90a8304eba"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Ofgem judged NESO did not deliver the connection reform objective. It expected 100% of programme projects to receive required offers by March 2026, but found deadlines missed, offer errors and limited customer engagement through the portal. NESO survey results cited by Ofgem showed 69% of respondents below expectations. Regulator notes the reform’s structural progress and schedule slippage; this is not a queue-capacity duplication.",
+      "perimeter": "GB Gate 2 whole queue programme, NESO/customer engagement; survey denominator unspecified here",
+      "period": "2025-04-01–2026-03-31; re-baselined target through March 2027",
+      "state": "independent dated regulator assessment; survey responses issuer-collected",
+      "deduplication_note": "Regulator assessment and deadline shortfall; EN04-NES03 queue volume anchor never repeated as new.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-JOINT01",
+      "entities_or_context": [
+        "National Grid",
+        "NESO"
+      ],
+      "field": "service flows and dependencies; dated strategy and accountability",
+      "source_identities": [
+        "DOT12-S-7e50ac6d1ee062c82eba"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Ofgem approved phased milestones instead of a single 31 March 2027 deadline requested by NESO. Phase 1/2 NESO offer dates 30 Sep 2026/31 Jan 2027; distribution offer completion expected 30 Nov 2026/31 Mar 2027. Residual Gate1 due within six weeks after Gate2 non-acceptance. NESO is required to escalate slippage risks and report volumes/progress.",
+      "perimeter": "GB G2TWQ process NESO E12.14(c), embedded DNO and customer offer flows",
+      "period": "Decision 2026-06-03; milestones 2026–27",
+      "state": "licence timetable determination; not project connection actual",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-JOINT02",
+      "entities_or_context": [
+        "National Grid",
+        "NESO"
+      ],
+      "field": "supplier/customer role, dependencies and accountable mechanisms",
+      "source_identities": [
+        "DOT12-S-c4f2dc9175cf1fbbf338"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Ofgem approved second extension from 30 Sep to 31 Oct for Phase 1 only; request related to approximately 62 offers, initially due to delayed NGET TOCOs. NGET requested two weeks for small/medium embedded DNO GSP TOCOs and four for transmission-connected/large embedded offers because of engineering and redesign complexity. About 25 other offers primarily involved customer-agreed later issue. NGET advised all DNO and 98% of transmission offers provided to NESO within two weeks of original industry milestone. Ofgem required reporting under E12.19(b) and reminded TOs of cooperation under D4A(4); other deadlines unchanged.",
+      "perimeter": "GB Phase1 offers; delayed NGET TO Construction Offers (TOCOs) input to NESO offers, not physical connection dates",
+      "period": "2026-09-25 request; 2026-10-02 decision; Phase 1 to 2026-10-31",
+      "state": "regulator decision and qualified operator reports",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-JOINT03",
+      "entities_or_context": [
+        "National Grid",
+        "NESO"
+      ],
+      "field": "current material force/inquiry and state",
+      "source_identities": [
+        "DOT12-S-a331eb8412f1c3d1b01c"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Ofgem launched a connection-delay inquiry seeking causes of changed offer dates, allocation of responsibilities and possible mitigation. Initial focus includes Protected Transmission and Phase 1 Transmission projects; possible further regulatory action would depend on evidence. Public update anticipated in March 2027.",
+      "perimeter": "GB network projects; initially Protected Transmission and Phase 1 Transmission",
+      "period": "2026-12-17 inquiry; update anticipated March 2027",
+      "state": "regulator inquiry terms; not finding or sanction",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-NG12",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "dated strategy/forces; regulated connection incentives",
+      "source_identities": [
+        "DOT12-S-87631c6bf5aaff656e69"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Consultation proposes first protected connection cohort and dates under existing connection financial incentive, normally using pre-reform protected dates unless customer requested delay; penalty if target missed >30 days, reward for earlier/on-time. Existing regulatory maximum exposure described as average 0.4% RoRE annual reward and 0.2% annual penalty over ET3, with estimated aggregate £500m/£250m across three TOs; placeholders proposed to avoid excessive per-project amounts pending subsequent cohorts.",
+      "perimeter": "Three GB ET TOs, proposed first cohort of 169 protected connections, not NGET-specific allocation",
+      "period": "2026-12-17 consultation; closes 2027-02-03; ET3",
+      "state": "consultation proposal and existing incentive description; not approved project-level targets",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-NES05",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "leadership and accountability; cost reporting control",
+      "source_identities": [
+        "DOT12-S-fd6ce0143d442d79ba39",
+        "DOT12-S-96189a159549db394e91"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "New conditions let Ofgem require remediation plans for material performance issues; senior performance-related pay must align with regulatory framework and be transparent, but Ofgem did not at this stage take approval/veto authority over board pay decisions. New independent challenge panel arrangements, consolidated cost template replace RIIO RRP/RIG reporting and data assurance guidelines for NESO; NESO must self-assure allowed revenue through internal governance with less Ofgem annual calculation review.",
+      "perimeter": "NESO electricity SO and gas planning licences; statutory board vs regulator role",
+      "period": "2026-03-31 determination, effective 2026-04-01; annual assessment within two-year cycles",
+      "state": "effective licence/governance framework decision",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-REG-NES06",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "strategy/measurement status",
+      "source_identities": [
+        "DOT12-S-b7ee7c6dcb7bc241d680"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Ofgem sets outcomes/expectations for NESO1 final determination, including an additional trusted independent customer service objective, but did not finalise all Success Measures or Major Deliverables in this paper. It planned to agree complementary metrics before first quarterly report and kept responsibility for defining major deliverables with NESO. Ofgem also retained all previous BP3 Reported Metrics for continuity, distinguishing Reported Metrics from formal Success Measures.",
+      "perimeter": "NESO GB regulatory framework; prospective objectives",
+      "period": "2026-04-30; NESO1 Apr 2026–Mar 2028",
+      "state": "final performance outcome determination and explicitly unfinished companion measures",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-GOV-ET01",
+      "entities_or_context": [
+        "Energy & Utilities"
+      ],
+      "field": "sector context or governance",
+      "source_identities": [
+        "DOT12-S-dde1a1afe0577c97d8d9",
+        "DOT12-S-e8b19bce1b398bf66ae3"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Same-vintage quarterly series now has Q3 2026 generation 67.8787 TWh, renewable 38.2127 TWh (56.2956%); 2025 annual 293.5622 TWh and 52.1164% renewable align with Wave04 DUKES annual rounded values. New contribution is current comparable quarter sequence, not recount annual totals.",
+      "perimeter": "UK all generating companies; gross electricity generated in TWh; shares of gross generation, percent",
+      "period": "CY2024–2025; 2025 Q3 to 2026 Q3 provisional",
+      "state": "current release provisional and revised history",
+      "deduplication_note": "New comparable quarter sequence using one precise revision; 2025 annual DUKES anchor revalidated, not new.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-GOV-ET02",
+      "entities_or_context": [
+        "Energy & Utilities"
+      ],
+      "field": "sector context or governance",
+      "source_identities": [
+        "DOT12-S-381853afa94c2bc0ff6a",
+        "DOT12-S-b1e107ca2433f2845087",
+        "DOT12-S-e8b19bce1b398bf66ae3"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Q3 2026 supply 74.693299 TWh; statistical difference −0.110278 TWh gives demand 74.803577 TWh. End-use 64.204959 TWh, losses and industry use are distinct. Imports less exports 6.814618 TWh; report rounded generation + imports differs from demand due to statistical difference, not missing sector.",
+      "perimeter": "UK all sector electricity supply balance; GWh original, converted TWh; separately supply/demand/end-use",
+      "period": "CY2024–2025, Q3 2025–Q3 2026p",
+      "state": "current release provisional and revised history",
+      "deduplication_note": "New supply/end-use and statistical-difference bridge; annual headline anchor is retained; not another generation measurement.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-GOV-ET03",
+      "entities_or_context": [
+        "Energy & Utilities"
+      ],
+      "field": "sector context or governance",
+      "source_identities": [
+        "DOT12-S-c1b1ec5d5a98a947ef3c",
+        "DOT12-S-999e952560426aeb42e8",
+        "DOT12-S-0604bf09ed5879ad6902",
+        "DOT12-S-49f8055cb3253c49d7b2",
+        "DOT12-S-dde1a1afe0577c97d8d9",
+        "DOT12-S-381853afa94c2bc0ff6a"
+      ],
+      "disposition": "context_or_retained_revalidation",
+      "observation": "Publication history demonstrates revisions (2025 annual generation March estimate 290.6 vs current December 293.5622 TWh; Q3 2025 original 64.9 vs current 65.7465 TWh). Use latest single revision for trend; retain historical release not silently overwrite it.",
+      "perimeter": "UK electricity data; historical publication rounded values versus December current precise table values",
+      "period": "release vintages Dec2025, Mar/Jun/Sep/Dec2026",
+      "state": "historically reported release values, revision comparison",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-GOV-ET04",
+      "entities_or_context": [
+        "Energy & Utilities"
+      ],
+      "field": "sector context or governance",
+      "source_identities": [
+        "DOT12-S-28122a65276be370fe3c"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "MPP generation rose 3.4% year-on-year; renewable share 53.6%, nuclear 17.0%, gas 28.5%, low carbon 70.6%. More recent than full quarterly figures but narrower population and window.",
+      "perimeter": "UK major power producers ONLY, rolling 3 months",
+      "period": "Aug–Oct 2026 vs Aug–Oct 2025",
+      "state": "reported/delivered fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-GOV-NES01",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "sector context or governance",
+      "source_identities": [
+        "DOT12-S-d33fe81f6ba6f48012c2",
+        "DOT12-S-553c02e326a42f65dcdf",
+        "DOT12-S-a2ec9ec2cf3d67b3e376"
+      ],
+      "disposition": "new_partial_with_explicit_held_subset",
+      "observation": "The Secretary of State wholly owns NESO, a separate limited company under the designated system-operator arrangements. HMT indicative classification is public non-financial corporation pending ONS confirmation; ONS historical article indicates classification still under assessment at its publication.",
+      "perimeter": "NESO England/Wales incorporation; statutory GB role, ownership and public-sector accounting boundary",
+      "period": "July 2026 framework; ONS June 2026 article",
+      "state": "governance framework; ONS classification held",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-GOV-NES02",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "sector context or governance",
+      "source_identities": [
+        "DOT12-S-d33fe81f6ba6f48012c2"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Operational decisions rest with NESO board subject to statute, licence obligations and shareholder rights. DESNZ is policy sponsor, UKGI shareholder representative, Ofgem independent regulator; chief executive designated accounting officer; functions span electricity coordination, procurement/arrangements, electricity and gas strategic planning and minister/regulator advice.",
+      "perimeter": "GB independent system operator; public owner, sponsor, regulator, board, executive responsibilities",
+      "period": "July 2026",
+      "state": "reported/delivered fact",
+      "deduplication_note": "New independent shareholder/board/regulator accountability and formal framework; issuer functional role overlap with NESO-09 only counted once.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-GOV-NES03",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "sector context or governance",
+      "source_identities": [
+        "DOT12-S-d33fe81f6ba6f48012c2"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Network charges fund operations; a separate shareholder working-capital facility supports liquidity. Board and shareholder governance governs borrowing and spending with Treasury written consent for external borrowing, dividend subject to reserves and liquidity; no dividend rate assumed.",
+      "perimeter": "NESO regulatory funding, government finance oversight",
+      "period": "July 2026",
+      "state": "reported/delivered fact",
+      "deduplication_note": "New explicit borrowing/spend approval and dividend policy fields; regulated funding/facility anchor overlaps EN04-NES02/04 and is not counted as new.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-GOV-NES04",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "sector context or governance",
+      "source_identities": [
+        "DOT12-S-37b51b818fc5feeb6b50",
+        "DOT12-S-073d3a0e9c3be3116bf7",
+        "DOT12-S-c641b4a6491ae2e0a5c2",
+        "DOT12-S-dbd287c8a1911d7e6775"
+      ],
+      "disposition": "new_partial_with_explicit_held_subset",
+      "observation": "Owner records £649m equity fair value vs £751m at previous year-end (NAV proxy), and a Jan 2026 capital reduction from 330,000,100 to 100,000,000 ordinary shares at 1p nominal each. NESO sits outside DESNZ consolidated departmental boundary. Separately D12-NESO-07 issuer balance sheet reports net assets £738m at FY25 and £663m at FY26, opposite differences in fair-value proxy (£751m vs £738m; £649m vs £663m). Preserve differences £13m and −£14m as unreconciled cross-publisher measurement; no adjustment.",
+      "perimeter": "DESNZ core department fair-value equity investment in NESO; GBP million carrying asset, not enterprise income",
+      "period": "31 Mar 2026 versus 31 Mar 2025",
+      "state": "reported/delivered fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-GOV-NES05",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "sector context or governance",
+      "source_identities": [
+        "DOT12-S-92ee1b87eca1ef522e57",
+        "DOT12-S-41ae54a607da31dde11d"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "2025 advice documented updated generation costs (including cost of capital) and demand inputs affecting modelling timetable. Minister formally directed first SSEP due 31 Dec 2027 instead of 31 Dec 2026 under licence condition C16.10; subsequent cycle changes only intended consultation in 2027.",
+      "perimeter": "GB first Strategic Spatial Energy Plan submission to Secretary of State",
+      "period": "2 Dec 2025 → 20 Oct 2026 → first deadline 31 Dec 2027",
+      "state": "formal direction / future milestone",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-GOV-NG01",
+      "entities_or_context": [
+        "National Grid"
+      ],
+      "field": "sector context or governance",
+      "source_identities": [
+        "DOT12-S-d3757ae0d1ce62e8cca3",
+        "DOT12-S-2a230bd2ce78b08c0622"
+      ],
+      "disposition": "new_partial_with_explicit_held_subset",
+      "observation": "Planning Inspectorate records development consent granted to NGET on 30 October 2026, with revision notice 11 Nov. Government describes proposed capacity up to 2 GW. Consent establishes development stage, not an asset in service.",
+      "perimeter": "NGET applicant, GB transmission development consent project",
+      "period": "30 Oct 2026 decision; 11 Nov 2026 reissue notice",
+      "state": "consent granted; proposal capacity not operational",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-GOV-NES06",
+      "entities_or_context": [
+        "NESO",
+        "Energy & Utilities"
+      ],
+      "field": "sector context or governance",
+      "source_identities": [
+        "DOT12-S-fbd9b7e6be0eee0cf80a"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "NESO handles prequalification, auction and agreement management for the Capacity Market and auction delivery for CfD, but the CfD counterparty/ongoing contract manager is Low Carbon Contracts Company; Electricity Settlements Company handles CM payment, penalties, credit and volume reallocations. Eligible CM capacity is competitively procured with penalties for failed delivery during a stress event.",
+      "perimeter": "GB Capacity Market and CfD delivery functions and contract/settlement boundaries",
+      "period": "2026 update; statutory scheme roles",
+      "state": "reported/delivered fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-GOV-NES07",
+      "entities_or_context": [
+        "NESO",
+        "Energy & Utilities"
+      ],
+      "field": "sector context or governance",
+      "source_identities": [
+        "DOT12-S-fbd9b7e6be0eee0cf80a",
+        "DOT12-S-cb49f483c1a806dbf1fb"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "March auctions awarded 7.2 GW (195 agreements) for DY2026/27 at £5/kW/year and 40.1 GW (691 agreements) for DY2029/30 at £27.10/kW/year. Security report 57.4 GW procured through relevant historic T-4 and T-1 for 2026/27. These are separately scoped delivery awards, not added supply.",
+      "perimeter": "GB de-rated capacity procured, GW, clearing price GBP/kW/year",
+      "period": "March 2026 auction; 2026/27 and 2029/30 delivery years",
+      "state": "auction award / future availability obligation",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-GOV-NES08",
+      "entities_or_context": [
+        "NESO",
+        "Energy & Utilities"
+      ],
+      "field": "sector context or governance",
+      "source_identities": [
+        "DOT12-S-d310ffefa5c480cfd80d",
+        "DOT12-S-cb49f483c1a806dbf1fb"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Minister set 5.0 GW T-1 2027/28 and 40.9 GW T-4 2030/31 (41.4 GW total target with 0.5 GW reserved future T-1) after NESO ECR recommendation and independent panel advice.",
+      "perimeter": "GB de-rated capacity auction targets",
+      "period": "March 2027 planned auction; DY2027/28 T1 and DY2030/31 T4",
+      "state": "minister target / future auction",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-GOV-NES09",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "sector context or governance",
+      "source_identities": [
+        "DOT12-S-fbd9b7e6be0eee0cf80a"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "CfD CRM logged 502 queries, about 93.2% resolved within five working days; CM CRM 1,932 queries, 94.9% within five working days; 3,380 active CM agreements managed, 99.6% of 2,192 submissions actioned within SLA.",
+      "perimeter": "GB NESO Electricity Market Reform Delivery Body operational customer service",
+      "period": "Since Jan 2026, as reported Dec 2026",
+      "state": "reported operational outcomes",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-GOV-NES10",
+      "entities_or_context": [
+        "NESO",
+        "Energy & Utilities"
+      ],
+      "field": "sector context or governance",
+      "source_identities": [
+        "DOT12-S-fbd9b7e6be0eee0cf80a",
+        "DOT12-S-cb49f483c1a806dbf1fb"
+      ],
+      "disposition": "held_only",
+      "observation": "Two government reports published 9 December give different figures/bases for DY2025/26 capacity payments: scheme update £1.74bn for 55.6 GW and last two months not yet made (footnote); statutory report £1.62bn paid out per ESC records. Scope/settlement timing must be reconciled before displaying either as definitive annual actual.",
+      "perimeter": "ESC payments, GBP billion; capacity delivery years not fiscal periods",
+      "period": "2025/26 Delivery Year; Dec 2026 disclosures",
+      "state": "unresolved definition and settlement timing",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-GOV-NES11",
+      "entities_or_context": [
+        "NESO"
+      ],
+      "field": "sector context or governance",
+      "source_identities": [
+        "DOT12-S-aec31c44d225a00e4697"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "Roadmap reports battery average skip rates 49%→38% and pumped storage 59%→49%; reports weaker change for load response. Metering eligibility relaxation and expansion of Demand Flexibility Service are dated operational mechanisms. First industrial/commercial flexibility target 170 MW reported met, separately.",
+      "perimeter": "GB operation of NESO balancing mechanisms; technology-specific skip rate as roadmap reported",
+      "period": "H1 2025 vs H1 2026; July 2026 update",
+      "state": "reported/delivered fact",
+      "deduplication_note": "H1 2025/26 battery and pumped rates are joint Roadmap time-series, distinct from NESO-21 Jan–March and PSA-stage 5 cohort; same rounded battery changes not counted as duplicated result. Do not infer all-tech rate or compare different populations.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    },
+    {
+      "id": "D12-GOV-NES12",
+      "entities_or_context": [
+        "NESO",
+        "Energy & Utilities"
+      ],
+      "field": "sector context or governance",
+      "source_identities": [
+        "DOT12-S-fbd9b7e6be0eee0cf80a"
+      ],
+      "disposition": "new_candidate_not_admitted",
+      "observation": "AR7 secured 14.7 GW across 211 CfD contracts; government reports 8.2 GW fixed-bottom offshore wind, 4.9 GW solar and 1.3 GW onshore wind (not exhaustive). AR8 opened 20 July and assessment 10 August; report says not concluded at publication.",
+      "perimeter": "GB CfD capacity awarded under scheme; not actual generation",
+      "period": "Allocation round 7 February 2026; AR8 opened July 20 and assessment Aug 10 2026",
+      "state": "reported/delivered fact",
+      "deduplication_note": "Unique supported field increment within this run, repeated baseline anchors not counted; exact eligible claim dedup requires Source owner.",
+      "publication_state": "not admitted; not rendered; not full Twin"
+    }
+  ],
+  "shared_edge_rule": "D12-NG-07 one shared current NGET/NESO invoicing relationship, separate principal/agent/net/tariff, never sum. D12-NESO-06/18 additional scoped fields; D12-NESO-09/GOV-NES02 shared remit, new functional and legal/governance evidence separate. No new canonical IDs inferred."
+}

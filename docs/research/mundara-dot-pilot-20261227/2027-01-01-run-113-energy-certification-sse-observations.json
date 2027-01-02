@@ -1,0 +1,78 @@
+{
+  "records": [
+    {
+      "id": "R113-SSE-G-Foyers-FY24-ENFORCEMENT",
+      "enterprise": "SSE",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "statutory_financial_penalty_imposed",
+          "scope": "SSE Generation Limited (02310571), Foyers TCLC enforcement decision July 2023",
+          "period": "2023-04-01/2024-03-31",
+          "basis": "Ofgem ARA Appendix II formal statutory penalty imposed in July 2023; displayed GBP 1; divide by 1000000",
+          "unit": "GBP million",
+          "value": "0.000001"
+        },
+        {
+          "metric": "redress_payment_agreed",
+          "scope": "SSE Generation Limited (02310571), Foyers TCLC enforcement decision July 2023",
+          "period": "2023-04-01/2024-03-31",
+          "basis": "Ofgem ARA Appendix II redress agreed in July 2023; printed GBP 9780000 less GBP 1, exactly GBP 9779999; divide by 1000000; not receipt",
+          "unit": "GBP million",
+          "value": "9.779999"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-ARA24",
+          "location": "PDF/printed p124, Appendix II Enforcement action, SSE Generation Limited row, July 2023 decision outcome column (£1 and £9,780,000 less £1); PDF p3 reporting dates."
+        }
+      ]
+    },
+    {
+      "id": "R113-SSE-G-FOYERS-2018",
+      "enterprise": "SSE",
+      "classification": "reported fact",
+      "novelty": "revalidation_candidate",
+      "metrics": [
+        {
+          "metric": "electricity_generation_capacity",
+          "scope": "Foyers pumped storage power station, SSE listed station, Scotland",
+          "period": "2018-05-31",
+          "basis": "DUKES Table 5.11 installed generating capacity, station operational at end May 2018; maximum rated installed MW, not de-rated or generation output",
+          "unit": "MW",
+          "value": "300.0"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-DUKES18",
+          "location": "PDF p153 printed p151, Table 5.11, SSE company block, Foyers row, Installed Capacity (MW) = 300.0."
+        }
+      ]
+    },
+    {
+      "id": "R113-SSE-G-SLOY-2018",
+      "enterprise": "SSE",
+      "classification": "reported fact",
+      "novelty": "revalidation_candidate",
+      "metrics": [
+        {
+          "metric": "electricity_generation_capacity",
+          "scope": "Sloy conventional hydro power station, SSE listed station, Scotland",
+          "period": "2018-05-31",
+          "basis": "DUKES Table 5.11 installed generating capacity, station operational at end May 2018; maximum rated installed MW, not de-rated or generation output",
+          "unit": "MW",
+          "value": "152.5"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-DUKES18",
+          "location": "PDF p153 printed p151, Table 5.11, SSE company block, Sloy row, Installed Capacity (MW) = 152.5."
+        }
+      ]
+    }
+  ]
+}

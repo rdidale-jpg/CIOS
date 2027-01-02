@@ -1,0 +1,2872 @@
+{
+  "cut": "2026-12-27",
+  "verified_main": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+  "expected_parent": "35262a1e05148c33e1dbf3c3f46c461a4fad036e",
+  "P72_context_only": "e2c38941dccc40f119c74cff265cfcad080f40a8",
+  "P73_context_only": "c8cf6f7d60d978cff036964bcedebaf0fbbc7",
+  "method": "All rows searched in selected R3/R3.1 priority/investigation/supplier/canonical typed catalogues; actual current-main twin files and pinned P5.8–P7.1 registers read. Crosswalk contains relevant context and dependency refs, not individually verified full-claim admissions. Exact URL+digest distinct; no fuzzy URL match. Selected profile/benchmark route source references with exact revision preserved. Neither live Source owner state nor current tablet render was queried. Legacy twin propositions/scores and commercial content only gap context, not policy/acceptance.",
+  "counts": {
+    "retained_trace_rows": 92,
+    "unique_exact_pairs": 80,
+    "unique_current_pairs": 12,
+    "unique_noncurrent_or_unlisted_pairs": 68,
+    "claim_pointer_count": 76,
+    "all_bundled_lifecycle_rows_checked": 304
+  },
+  "source_traces": [
+    {
+      "ledger": "r3-priority.json",
+      "source_key": "R3TW-LBG25",
+      "exact_url": "https://www.lloydsbankinggroup.com/investors/annual-report.html",
+      "sha256": "aa0eb6a3ad47f12e2533f6c5e601a37adcc7c2fccf6ab13c2c389bcd9cc482c3",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "research_candidate",
+      "related_claim_refs": [],
+      "retained_at": "2026-12-19T08:54:34+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-priority.json",
+      "source_key": "R3TW-NAT25",
+      "exact_url": "https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/results-center/13022026/nwg-annual-report-and-accounts-2025.pdf",
+      "sha256": "e7b26778dadeebfc94f60c32dd65013768554511480608ebaade41d0f8a265f8",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "research_candidate",
+      "related_claim_refs": [
+        "R3TW-F005",
+        "financial_comparison:BK-ENT-002"
+      ],
+      "retained_at": "2026-12-19T08:54:38+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-priority.json",
+      "source_key": "R3TW-NATQ326",
+      "exact_url": "https://www.natwestgroup.com/news-and-insights/latest-stories/2026/q3-2026-natwest-group-results.html",
+      "sha256": "f50507c741e64776b1ced041f53f90783438c582985bec0791e3dd6318e6a53f",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "research_candidate",
+      "related_claim_refs": [
+        "R3TW-F006",
+        "R3TW-F008"
+      ],
+      "retained_at": "2026-12-19T08:54:33+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-priority.json",
+      "source_key": "R3TW-NATEP",
+      "exact_url": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/financial-reporting/2026/jul/natwest-group-announces-the-completion-of-the-acquisition-of-eve.html",
+      "sha256": "d054a06720b1b8b7c13b9dd8e97ad8726ce415d711d8626b28116cb0d6316955",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "research_candidate",
+      "related_claim_refs": [
+        "R3TW-F007"
+      ],
+      "retained_at": "2026-12-19T08:54:33+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-priority.json",
+      "source_key": "R3TW-NBS26",
+      "exact_url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2025-2026/annual-report-and-accounts-2026.pdf?hash=D18F3574366974EC93ACE44A9D462CDB&rev=8c9b20cf4238408e84bb6f76023fc655",
+      "sha256": "8d4e0d7807d4a68164bc8d136702686dbd323cdff78bbc0fa3ec0988770b6587",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "research_candidate",
+      "related_claim_refs": [
+        "R3TW-F011",
+        "R3TW-F013",
+        "financial_comparison:BK-ENT-003"
+      ],
+      "retained_at": "2026-12-19T08:54:39+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-priority.json",
+      "source_key": "R3TW-NBSINT26",
+      "exact_url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2026-2027/interim-results-september-2026.pdf",
+      "sha256": "6b86d334809a935d3881a5283ca99687b6854c9cb82d0ae3369f72611dc38e8f",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "research_candidate",
+      "related_claim_refs": [
+        "R3TW-F009",
+        "R3TW-F010",
+        "R3TW-F012"
+      ],
+      "retained_at": "2026-12-19T08:54:35+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-priority.json",
+      "source_key": "R3TW-STAR26",
+      "exact_url": "https://www.starlingbank.com/docs/annual-reports/Starling-Group-Annual-Report-2026.pdf",
+      "sha256": "3246f4d93ede38b0be645dfb3d80bc2f7f3279bef3e5beadf28e05d3c1a3fb44",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "research_candidate",
+      "related_claim_refs": [
+        "R3TW-F018",
+        "R3TW-F019",
+        "R3TW-F020",
+        "financial_comparison:BK-ENT-005"
+      ],
+      "retained_at": "2026-12-19T08:55:23+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-priority.json",
+      "source_key": "R3TW-STAR26WEB",
+      "exact_url": "https://www.starlingbank.com/investors/2026/annual-report-2026/",
+      "sha256": "60a01f308c116465e2240e406b338669f6b288517d04dd17a8e9b465f472e141",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "research_candidate",
+      "related_claim_refs": [],
+      "retained_at": "2026-12-19T08:55:32+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-priority.json",
+      "source_key": "R3TW-STARFCA",
+      "exact_url": "https://www.fca.org.uk/publication/final-notices/starling-bank-limited-2024.pdf",
+      "sha256": "ba8a6abb9ebfbd41ddc63c6b25f55f5b14e91a1f026136acc618dedfa695098b",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "research_candidate",
+      "related_claim_refs": [
+        "R3TW-F021"
+      ],
+      "retained_at": "2026-12-19T08:54:57+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-priority.json",
+      "source_key": "R3TW-BARQ3SEC",
+      "exact_url": "https://www.sec.gov/Archives/edgar/data/312069/000165495426009079/a9532z.htm",
+      "sha256": "fda41e17665c4ea7095d0d1418b020e5d18282c207c5f531c7aad37339a8a11e",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "research_candidate",
+      "related_claim_refs": [
+        "R3TW-F032",
+        "R3TW-F033"
+      ],
+      "retained_at": "2026-12-19T09:01:25+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-priority.json",
+      "source_key": "R3TW-BUK25CH",
+      "exact_url": "https://find-and-update.company-information.service.gov.uk/company/09740322/filing-history/MzUyNTE2ODY2N2FkaXF6a2N4/document?format=pdf&download=0",
+      "sha256": "89958054aa5d4e6194571126123fa7c0c951ccfd46817bef70b5be77c03ebfbc",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "research_candidate",
+      "related_claim_refs": [
+        "R3TW-F022",
+        "R3TW-F023",
+        "R3TW-F024",
+        "financial_comparison:BK-ENT-006"
+      ],
+      "retained_at": "2026-12-19T08:56:00+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-priority.json",
+      "source_key": "R3TW-IPSOS26TABLE",
+      "exact_url": "https://www.ipsos.com/sites/default/files/PCAGB_3rd_Party_Aug2026_v1.pdf_0.pdf",
+      "sha256": "a0397e969ae099843d9efacd8dab593e7b359b6684e7dace291586f50e3a73ff",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "research_candidate",
+      "related_claim_refs": [
+        "operating_comparison"
+      ],
+      "retained_at": "2026-12-19T09:01:37+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-priority.json",
+      "source_key": "R3TW-IPSOS26METHOD",
+      "exact_url": "https://www.ipsos.com/sites/default/files/PCA%20Detailed%20Methodology%20Aug2026.pdf",
+      "sha256": "b02d3628bd9560088d5f601a633705b9c509f045feb8991bd03d3080f5f37d4d",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "research_candidate",
+      "related_claim_refs": [
+        "operating_comparison"
+      ],
+      "retained_at": "2026-12-19T09:01:36+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-sources.json",
+      "source_key": "barclays-plan",
+      "exact_url": "https://ukstories.microsoft.com/features/barclays-rolls-out-microsoft-365-copilot-to-100000-colleagues/",
+      "sha256": "6a8a62830713b33add1193af4a7a427b25d1ffd62e47331b04e26c9d7a2741ac",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not_assessed",
+      "related_claim_refs": [
+        "r3-wave4-observation-014",
+        "r3-wave4-observation-015"
+      ],
+      "retained_at": "2026-12-19T08:55:12+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-sources.json",
+      "source_key": "lloyds-ai",
+      "exact_url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/responsible-ai-guide.html",
+      "sha256": "bb88e4701ef27dea00ce833ae21c41d90b1f335e55761cd6016a27fca2086dc5",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not_assessed",
+      "related_claim_refs": [
+        "r3-wave4-observation-013"
+      ],
+      "retained_at": "2026-12-19T08:55:12+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-sources.json",
+      "source_key": "lloyds-google",
+      "exact_url": "https://www.lloydsbankinggroup.com/media/press-releases/2025/lloyds-banking-group-2025/lloyds-banking-group-accelerates-ai-innovation-with-google-cloud.html?trk=article-ssr-frontend-pulse_little-text-block",
+      "sha256": "dc5e3076f0059b19b9eb5420ba61b67b5996a3431798d54ae16e36cb2ad70520",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not_assessed",
+      "related_claim_refs": [
+        "r3-wave4-observation-012"
+      ],
+      "retained_at": "2026-12-19T08:55:12+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-sources.json",
+      "source_key": "nationwide-allocation",
+      "exact_url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2025-2026/annual-report-and-accounts-2026.pdf?hash=D18F3574366974EC93ACE44A9D462CDB&rev=8c9b20cf4238408e84bb6f76023fc655",
+      "sha256": "8d4e0d7807d4a68164bc8d136702686dbd323cdff78bbc0fa3ec0988770b6587",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not_assessed",
+      "related_claim_refs": [
+        "r3-wave4-observation-016",
+        "r3-wave4-observation-018"
+      ],
+      "retained_at": "2026-12-19T08:55:14+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-sources.json",
+      "source_key": "nationwide-transfer",
+      "exact_url": "https://www.nationwide.co.uk/nationwide-and-virgin-money-transfer",
+      "sha256": "c1fe6409f029975c023671baf90606e991a9466f919f85a4bdc1346a57b5fc66",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not_assessed",
+      "related_claim_refs": [
+        "r3-wave4-observation-017"
+      ],
+      "retained_at": "2026-12-19T08:55:12+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-sources.json",
+      "source_key": "natwest-cora",
+      "exact_url": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/innovation-and-partnerships/2023/nov/natwest-and-ibm-collaborateon-generative-ai-initiative-to-enhanc.html",
+      "sha256": "217bbc02d1a6b40aed5ad3afa0e0f3aef4cfa947eb175d666ac96cd595761d62",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not_assessed",
+      "related_claim_refs": [
+        "r3-wave4-observation-008"
+      ],
+      "retained_at": "2026-12-19T08:55:12+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-sources.json",
+      "source_key": "natwest-fraud",
+      "exact_url": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/2026/natwest-group-first-to-unveil-next-generation-of-ai-tools-to-hel.html",
+      "sha256": "eede92ba589a9e12dea5bd9dcde8f3094a45dfb2d6ebaf49cb8f50ea136cf50a",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not_assessed",
+      "related_claim_refs": [
+        "r3-wave4-observation-010",
+        "r3-wave4-observation-011"
+      ],
+      "retained_at": "2026-12-19T08:55:12+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-sources.json",
+      "source_key": "natwest-launch",
+      "exact_url": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/data-and-technology/2024/jun/natwest-launches-cora-plus-the-latest-generative-ai-upgrade-to-t.html",
+      "sha256": "6a6bd93f5dbf285b8b21e650471d20cbc63ea186706baeba89e3411ac13f009f",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not_assessed",
+      "related_claim_refs": [
+        "r3-wave4-observation-009"
+      ],
+      "retained_at": "2026-12-19T08:55:13+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r31-bank.json",
+      "source_key": "barclaystrade",
+      "exact_url": "https://www.cgi.com/uk/en-gb/news/banking-and-financial-markets/cgi-partners-barclays-integrate-multi-bank-trade-finance",
+      "sha256": "f6539745b5e4793560efa4f2ee1e1639c0f1fd7863dbaae20d82ae9b5d27cc16",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not separately asserted",
+      "related_claim_refs": [
+        "r31-role-cgi-barclays-trade",
+        "r31-role-komgo-barclays-trade"
+      ],
+      "retained_at": "2026-12-19T10:15:31.114809+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-engine-crime",
+      "exact_url": "https://enginebystarling.com/core-banking/financial-crime/",
+      "sha256": "80ffab2dc03b501b1ce7d9a04e79f4b0815f9e088a7c5a2024e1251aa9a37661",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "offer",
+      "related_claim_refs": [
+        "r3-supplier-offer-engine-financial-crime"
+      ],
+      "retained_at": "2026-12-19T09:04:03.246594+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-engine-lending",
+      "exact_url": "https://enginebystarling.com/core-banking/lending/",
+      "sha256": "54ece037d21c31fb65557d5e097d0d9c1d62511d06ac1d1d180e7ceab8f130bc",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "offer",
+      "related_claim_refs": [
+        "r3-supplier-offer-engine-lending"
+      ],
+      "retained_at": "2026-12-19T09:04:03.001958+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-engine-platform",
+      "exact_url": "https://enginebystarling.com/platform/",
+      "sha256": "e69586098a57919cfee08256882c5e6c8d636b75f43e5a50abf80b05696ec5c2",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "offer",
+      "related_claim_refs": [
+        "r3-supplier-offer-engine-core"
+      ],
+      "retained_at": "2026-12-19T09:04:02.613625+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-engine-salt",
+      "exact_url": "https://enginebystarling.com/newsroom/salt-bank-launches/",
+      "sha256": "e71edc73ca60cdb55aa43b4f0062bb28169201137f27f140fe0cd605ba4114ef",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-engine-salt"
+      ],
+      "retained_at": "2026-12-19T09:04:04.149614+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-featurespace-natwest-pdf",
+      "exact_url": "https://www.featurespace.com/api/image-proxy?_rsc=EQPIttzTaxYY9Psx&path=%2Fcontent%2Fdam%2Ffeaturespace%2Fassets%2Fpdfs%2Fnatwest-case-study.pdf",
+      "sha256": "6eb7cbad161599148f727189c84170bb310af26674fa9f44f527e610dbb742ad",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-natwest-featurespace",
+        "r3-supplier-offer-featurespace-payments"
+      ],
+      "retained_at": "2026-12-19T09:03:57.598103+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-finastra-lloyds",
+      "exact_url": "https://www.finastra.com/press-media/lloyds-bank-invests-payments-platform-technology-finastra",
+      "sha256": "e5493829902ac4c1d8c699b2e0df4033b26989510d44d466378f8fc60311fe8a",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-lloyds-finastra"
+      ],
+      "retained_at": "2026-12-19T09:03:56.773965+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-finastra-lloyds-case",
+      "exact_url": "https://www.finastra.com/customer-stories/lloyds-bank-collaborates-finastra-drive-payments-transformation-and-deliver",
+      "sha256": "7f0ddf189916f1406d829c75074bf198cd05f59084bf0bb340cb9094d5d602da",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-lloyds-finastra"
+      ],
+      "retained_at": "2026-12-19T09:03:58.058524+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-finastra-p2g",
+      "exact_url": "https://www.finastra.com/payments/solutions/payments-to-go",
+      "sha256": "ceceb9aa03962f119e4e6fe9b8d0017d8c31bf28414b3ac1e89eeda730a5abbc",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "offer",
+      "related_claim_refs": [
+        "r3-supplier-offer-finastra-p2g"
+      ],
+      "retained_at": "2026-12-19T09:03:58.807942+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-ibm-cloud-financial",
+      "exact_url": "https://www.ibm.com/cloud/financial-services",
+      "sha256": "3214176ef5d467cb58e3965d8515bb6856beb979c72150fcf95b4bcd0632e963",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "offer",
+      "related_claim_refs": [
+        "r3-supplier-offer-ibm-cloud-fs"
+      ],
+      "retained_at": "2026-12-19T09:03:49.708512+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-ibm-cloud-pak-automation",
+      "exact_url": "https://www.ibm.com/products/cloud-pak-for-business-automation",
+      "sha256": "435c4e403f637e4f1b07238a81c73927c2e64ca886de5fcf43331fbc71ed8645",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "offer",
+      "related_claim_refs": [
+        "r3-supplier-offer-ibm-cp4ba"
+      ],
+      "retained_at": "2026-12-19T09:03:48.381908+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-ibm-cora-case",
+      "exact_url": "https://www.ibm.com/case-studies/natwest",
+      "sha256": "4759d3e48ec7a26f702a90dc8fbeb87a19a130a66814db4e3e92fec4196a1d3c",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-ibm-cora-assistant",
+        "r3-supplier-ibm-cora-cloud",
+        "r3-supplier-ibm-cora-engineering"
+      ],
+      "retained_at": "2026-12-19T09:03:47.710086+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-ibm-cora-issuer",
+      "exact_url": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/innovation-and-partnerships/2023/nov/natwest-and-ibm-collaborateon-generative-ai-initiative-to-enhanc.html",
+      "sha256": "e328bd774e0a5fb1b9afe83624e13ad10bc464d2e7e0f53f05b01490ff0c9b37",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "buyer",
+      "related_claim_refs": [
+        "r3-supplier-ibm-cora-engineering"
+      ],
+      "retained_at": "2026-12-19T09:03:47.524181+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-ibm-cora-launch",
+      "exact_url": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/data-and-technology/2024/jun/natwest-launches-cora-plus-the-latest-generative-ai-upgrade-to-t.html",
+      "sha256": "fa55b5c8e20402c507dc4bc1626f779d7c72ad89f882293cf55cd6b05ba20f50",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "buyer",
+      "related_claim_refs": [
+        "r3-supplier-ibm-cora-assistant",
+        "r3-supplier-natwest-cora-volume"
+      ],
+      "retained_at": "2026-12-19T09:03:46.998026+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-ibm-lloyds-cloud",
+      "exact_url": "https://uk.newsroom.ibm.com/2017-06-08-Lloyds-Banking-Group-Signs-IBM-Cloud-Deal",
+      "sha256": "2be6e868c2b5f1ee8a13f0c333cce1468b1019278ee5a3ac5f6216ddb549ea75",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-ibm-lloyds-cloud"
+      ],
+      "retained_at": "2026-12-19T09:03:47.106343+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-ibm-lloyds-content",
+      "exact_url": "https://www.ibm.com/think/insights/lloyds-banking-group-content-management-for-the-future",
+      "sha256": "3e4f2bc49b415178c2c9963fdcf7c7863dafb96db71e94ac917eead9398d049a",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-ibm-lloyds-content"
+      ],
+      "retained_at": "2026-12-19T09:03:47.055531+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-ibm-lloyds-search",
+      "exact_url": "https://www.ibm.com/downloads/cas/3YZ1N2PB",
+      "sha256": "fd181b9e9ce6a3eedc942e7f07412ded8c9f0f6b3d8e9aa93ac9c37fd52ce3f8",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-ibm-lloyds-search"
+      ],
+      "retained_at": "2026-12-19T09:03:47.913095+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-ibm-marge",
+      "exact_url": "https://www.ibm.com/case-studies/natwest-group-watson",
+      "sha256": "e18dd114b9d05a358270623cc2b846baade85d094574ca71bfd34dc3e5c93bcc",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-ibm-marge"
+      ],
+      "retained_at": "2026-12-19T09:03:46.840476+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-ibm-nationwide-agent",
+      "exact_url": "https://uk.newsroom.ibm.com/2020-06-15-Nationwide-and-IBM-train-virtual-agent-to-help-provide-timely-support-to-members",
+      "sha256": "963956f9e87f2f229fba51b3884f3fc3b14a7cefca8dd2f14cf3abaee7cc71a9",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-ibm-nationwide-agent"
+      ],
+      "retained_at": "2026-12-19T09:03:46.969449+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-ibm-nationwide-coe",
+      "exact_url": "https://www.ibm.com/case-studies/nationwide-building-society",
+      "sha256": "697b64ab690a86a5ffab61ee82985dc27add75066184453bf6d33de6e8e529ef",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-ibm-nationwide-coe",
+        "r3-supplier-microsoft-nationwide-azure"
+      ],
+      "retained_at": "2026-12-19T09:03:47.336206+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-ibm-nationwide-integration",
+      "exact_url": "https://www.ibm.com/case-studies/nationwide",
+      "sha256": "3096c88a677b7ccb91ee335c765a5076f638db6340d5e7b6485db0aeece9f033",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-ibm-nationwide-integration",
+        "r3-supplier-nationwide-oracle-hcm"
+      ],
+      "retained_at": "2026-12-19T09:03:47.232585+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-ibm-watsonx-governance",
+      "exact_url": "https://www.ibm.com/products/watsonx-governance",
+      "sha256": "932f72175dd0d694b482a602d8ab72085da233a99881a7fc5ddd849340a5d02a",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "offer",
+      "related_claim_refs": [
+        "r3-supplier-offer-ibm-governance"
+      ],
+      "retained_at": "2026-12-19T09:03:48.857963+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-lloyds-cardnet",
+      "exact_url": "https://www.lloydsbank.com/business/take-payments-with-cardnet/additional-services/services-for-corporates.html",
+      "sha256": "f4dfab3268f3b99575d6d852a9b18ec6f452eec5268a5466272234b94a57aaec",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "offer",
+      "related_claim_refs": [
+        "r3-supplier-offer-lloyds-cardnet"
+      ],
+      "retained_at": "2026-12-19T09:04:05.538161+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-lloyds-fraud-buyer",
+      "exact_url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-deploys-agentic-ai-to-strengthen-real-time-.html",
+      "sha256": "c598d4cf33241bd4372e4859eb2f745eb0d518c1550f90dc292d8bd48b103271",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "buyer",
+      "related_claim_refs": [
+        "r3-supplier-lloyds-fraud-darkhorse"
+      ],
+      "retained_at": "2026-12-19T09:03:56.998679+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-lloyds-google-buyer",
+      "exact_url": "https://www.lloydsbankinggroup.com/media/press-releases/2025/lloyds-banking-group-2025/lloyds-banking-group-accelerates-ai-innovation-with-google-cloud.html",
+      "sha256": "251be42d0297938eaf91af524c618877610a5e35639089ab239018acc805ccab",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "buyer",
+      "related_claim_refs": [
+        "r3-supplier-lloyds-google-vertex",
+        "r3-supplier-lloyds-vertex-delivery"
+      ],
+      "retained_at": "2026-12-19T09:03:51.458680+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-lloyds-google-case",
+      "exact_url": "https://cloud.google.com/customers/lloydsbankinggroup",
+      "sha256": "1e96472d1946488a4a778192649da251b4dbeaa6c8ce26e2d18511442f256e1f",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-lloyds-google-vertex"
+      ],
+      "retained_at": "2026-12-19T09:03:52.430766+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-lloyds-payments-supplier",
+      "exact_url": "https://www.form3.tech/resources/press-releases/form3-lloyds-strategic-partnership",
+      "sha256": "b70bb22fb8b051d017cd9870aeabc49c1361f0f87ab9bd100a48c0b5f11219a6",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-lloyds-form3"
+      ],
+      "retained_at": "2026-12-19T09:03:51.619413+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-lloyds-supplier-fsqs",
+      "exact_url": "https://www.lloydsbankinggroup.com/who-we-are/working-with-suppliers/fsqs.html",
+      "sha256": "672155c7519c05ed1a508676dd3d1fff1c56471fc63b12ce2d8c04f38e5096b1",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "buyer",
+      "related_claim_refs": [
+        "r3-supplier-lloyds-hellios"
+      ],
+      "retained_at": "2026-12-19T09:04:04.064521+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-nationwide-eks",
+      "exact_url": "https://aws.amazon.com/solutions/case-studies/nationwide/",
+      "sha256": "0f82f04ebde66872d6846e20331626d0b5ee34ca5a13d917ff360318f22be40d",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-nationwide-aws-platform"
+      ],
+      "retained_at": "2026-12-19T09:03:51.273914+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-nationwide-investment",
+      "exact_url": "https://www.form3.tech/resources/press-releases/form3-secures-strategic-investment-from-nationwide",
+      "sha256": "081a550869854b1967b16561048ce66c6d31fc8b578b47af9f2eea53bdc6ea89",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-nationwide-form3",
+        "r3-supplier-nationwide-form3-investment"
+      ],
+      "retained_at": "2026-12-19T09:03:50.946135+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-nationwide-payments-buyer",
+      "exact_url": "https://www.nationwide.co.uk/media/news/nationwide-partners-with-form3-to-underpin-future-payment-strategy",
+      "sha256": "b57d836779dc98ed388578d27251719f2d0c1874c032600519ff941d6b493d11",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "buyer",
+      "related_claim_refs": [
+        "r3-supplier-nationwide-form3"
+      ],
+      "retained_at": "2026-12-19T09:03:50.815640+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-nationwide-payments-live",
+      "exact_url": "https://www.accenture.com/en/case-studies/banking/modernizing-payments-cloud-migration-nationwide",
+      "sha256": "ea5b3b7db14ce9a36231f185a21ce0a5e8403599c9c0fd21c0775b28fd5bf5e7",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-nationwide-accenture-payments",
+        "r3-supplier-nationwide-aws-payments",
+        "r3-supplier-nationwide-form3",
+        "r3-supplier-nationwide-payment-capacity"
+      ],
+      "retained_at": "2026-12-19T09:03:51.540034+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-natwest-ai-25",
+      "exact_url": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/ai-and-data/2025/jul/natwest-group-to-accelerate-bank-wide-data-and-ai-transformation.html",
+      "sha256": "e7c90c387af9e82b2de12aad238140657e44d1b94441e3cb5220c751a7df4f08",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "buyer",
+      "related_claim_refs": [
+        "r3-supplier-natwest-accenture-ai-25",
+        "r3-supplier-natwest-aws-ai-25"
+      ],
+      "retained_at": "2026-12-19T09:03:50.824265+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-natwest-aws-22",
+      "exact_url": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/data-and-technology/2022/mar/natwest-group-and-aws-to-deliver-personalised-banking-experience.html",
+      "sha256": "cbe3226ea370cd1da2b49e7ba02ccdba6065afae1e63101c9b52217657ef2fe8",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "buyer",
+      "related_claim_refs": [
+        "r3-supplier-natwest-aws-data-22"
+      ],
+      "retained_at": "2026-12-19T09:03:50.651181+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-natwest-finastra",
+      "exact_url": "https://www.finastra.com/press-media/natwest-becomes-first-bank-launch-revolutionary-syndicated-lending-platform",
+      "sha256": "84b6ab9a43342a6641c3d7464792d9c867abf33dd85a921010d6800203d0b8b1",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-natwest-finastra-lending"
+      ],
+      "retained_at": "2026-12-19T09:03:55.402453+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-ncino-barclays",
+      "exact_url": "https://www.ncino.com/en-EMEA/news/ncino-bank-operating-system-selected-barclays",
+      "sha256": "b6dbb17675552ff91bc36cd3487f087f849ae8d974679e28392a3b87e2412d79",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-ncino-barclays"
+      ],
+      "retained_at": "2026-12-19T09:04:00.644143+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-starling-android",
+      "exact_url": "https://aws.amazon.com/blogs/awsmarketplace/starling-bank-releases-android-apps-faster-with-genymotion-from-aws-marketplace/",
+      "sha256": "9b69e916050df68cb12141985d6bf3a9990b25d716a6701f3bb36585dbe9328e",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-starling-aws-marketplace",
+        "r3-supplier-starling-genymotion"
+      ],
+      "retained_at": "2026-12-19T09:03:52.722466+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "source_key": "r3-supplier-starling-google",
+      "exact_url": "https://cloud.google.com/customers/starling",
+      "sha256": "ca0958b1dd0e7a3a232c8ccb6637fc993fe12b70d51dca1b892604531367a021",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "supplier",
+      "related_claim_refs": [
+        "r3-supplier-starling-google-content",
+        "r3-supplier-starling-scam-intelligence"
+      ],
+      "retained_at": "2026-12-19T09:03:53.060003+00:00",
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "typed-catalogue.json",
+      "source_key": "EEI2B-NATIONWIDE-AR26",
+      "exact_url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2025-2026/annual-report-and-accounts-2026.pdf",
+      "sha256": "8d4e0d7807d4a68164bc8d136702686dbd323cdff78bbc0fa3ec0988770b6587",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not separately asserted",
+      "related_claim_refs": [],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "typed-catalogue.json",
+      "source_key": "LBG-EDGAR-2026-FY25",
+      "exact_url": "https://www.sec.gov/Archives/edgar/data/1160106/000116010626000010/lyg-20251231.htm",
+      "sha256": "ff7005d81ece5bbab716b21b60b6d3860acca70a2efc8c3d83522f38148529e9",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not separately asserted",
+      "related_claim_refs": [],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "typed-catalogue.json",
+      "source_key": "LBG-EDGAR-2026-H1",
+      "exact_url": "https://www.sec.gov/Archives/edgar/data/1160106/000116010626000022/lyg-20260630.htm",
+      "sha256": "d2f08008a5ee8e1ba4440c118214d5ecbc96e4485479cb4b7835bcb8b5f0a584",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not separately asserted",
+      "related_claim_refs": [],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "typed-catalogue.json",
+      "source_key": "LBG-EDGAR-2026-Q3",
+      "exact_url": "https://www.sec.gov/Archives/edgar/data/1160106/000116010626000026/lbg6-kimsxq32026.htm",
+      "sha256": "881d4095b57f855c0f8702f014ce3f0b2ba27a979614636c5a4a1c6875e663ef",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not separately asserted",
+      "related_claim_refs": [],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "typed-catalogue.json",
+      "source_key": "LBG-EDGAR-2026-Q3-RESULTS",
+      "exact_url": "https://www.sec.gov/Archives/edgar/data/1160106/000165495426009203/a8900a.htm",
+      "sha256": "43ba76fb21b3b279505abd76efec6bb80982e43552089df133e87a6bc3b7d2f2",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not separately asserted",
+      "related_claim_refs": [],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "typed-catalogue.json",
+      "source_key": "LBG-EDGAR-2026-H1-BUSINESS",
+      "exact_url": "https://www.sec.gov/Archives/edgar/data/1160106/000116010626000022/lyg-20260630.htm",
+      "sha256": "80d9af3de7478f9a43b0154d1b563e577fc2436a434027cdd02ea0dcf1efcf97",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not separately asserted",
+      "related_claim_refs": [],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "typed-catalogue.json",
+      "source_key": "LBG-EDGAR-2026-FY25-STRATEGY",
+      "exact_url": "https://www.sec.gov/Archives/edgar/data/1160106/000116010626000010/lyg-20251231.htm",
+      "sha256": "5ce3c6fbab7d8d621ee25f18f74b85bba08cf17789aa4679642c4db0c36861a5",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not separately asserted",
+      "related_claim_refs": [],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "typed-catalogue.json",
+      "source_key": "NWG-EDGAR-2026-H1",
+      "exact_url": "https://www.sec.gov/Archives/edgar/data/844150/000110465926088997/nwg-20260630x6k.htm",
+      "sha256": "b1f3a6edff4b4bd79fe9e1555dccfeee652e80e0e420a7fd08f4fd78e68e5bf0",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not separately asserted",
+      "related_claim_refs": [],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "typed-catalogue.json",
+      "source_key": "LBG-EDGAR-2026-H1-POSITION",
+      "exact_url": "https://www.sec.gov/Archives/edgar/data/1160106/000116010626000022/lyg-20260630.htm",
+      "sha256": "17f6608cf974e2db19e422dd7246cb7149f3f9382f9b6352039a0aa6f5c2d8d3",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not separately asserted",
+      "related_claim_refs": [],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "typed-catalogue.json",
+      "source_key": "NWG-EDGAR-2026-H1-POSITION",
+      "exact_url": "https://www.sec.gov/Archives/edgar/data/844150/000110465926088997/nwg-20260630x6k.htm",
+      "sha256": "5583ebfcc6181d526bbfd1d214a0dd6a8ff02fc5737691509513607e3b717b95",
+      "bundled_status": "not_in_bundled_lifecycle",
+      "source_record_state": "not separately asserted",
+      "related_claim_refs": [],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "r2-service-ntt-british-airways",
+      "exact_url": "https://www.nttdata.com/en-gb/insights/case-studies/british-airways-improves-continuity-planning",
+      "sha256": "5083ba9726a3bfbea790521b09a1759f8c0312e81ef47b196922c3d356fa3697",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/aviation/british-airways"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "easyjet-h126-units",
+      "exact_url": "https://s203.q4cdn.com/522538739/files/doc_financials/2026/q2/1-HY26-Combined-RNS-FINAL.pdf",
+      "sha256": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/aviation/easyjet"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "easyjet-h126-customer",
+      "exact_url": "https://s203.q4cdn.com/522538739/files/doc_financials/2026/q2/1-HY26-Combined-RNS-FINAL.pdf",
+      "sha256": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/aviation/easyjet"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "easyjet-h126-liquidity",
+      "exact_url": "https://s203.q4cdn.com/522538739/files/doc_financials/2026/q2/1-HY26-Combined-RNS-FINAL.pdf",
+      "sha256": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/aviation/easyjet"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "easyjet-h126-fleet",
+      "exact_url": "https://s203.q4cdn.com/522538739/files/doc_financials/2026/q2/1-HY26-Combined-RNS-FINAL.pdf",
+      "sha256": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/aviation/easyjet"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "r2-customer-easyjet-contact",
+      "exact_url": "https://ukstories.microsoft.com/features/easyjets-new-ai-powered-customer-service-platform-takes-flight/",
+      "sha256": "634d26a4d48d8d0049213c4533ff42c838cf0d0bac9acd1554293dada1655b70",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/aviation/easyjet"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "ie1-air-holidays",
+      "exact_url": "https://s203.q4cdn.com/522538739/files/doc_financials/2026/q2/1-HY26-Combined-RNS-FINAL.pdf",
+      "sha256": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/aviation/easyjet"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "ie1-air-channel",
+      "exact_url": "https://s203.q4cdn.com/522538739/files/doc_financials/2026/q2/1-HY26-Combined-RNS-FINAL.pdf",
+      "sha256": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/aviation/easyjet"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "ie1-air-recovery",
+      "exact_url": "https://s203.q4cdn.com/522538739/files/doc_financials/2026/q2/1-HY26-Combined-RNS-FINAL.pdf",
+      "sha256": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/aviation/easyjet"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "ie1-air-network",
+      "exact_url": "https://s203.q4cdn.com/522538739/files/doc_financials/2026/q2/1-HY26-Combined-RNS-FINAL.pdf",
+      "sha256": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/aviation/easyjet"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "r2-platform-salesforce-heathrow-heathrow",
+      "exact_url": "https://www.salesforce.com/news/stories/heathrow-airport-customer/",
+      "sha256": "75952f3c6189a3bb48eb310b4fff2a27d6eb0989bae81bd808cbdc505f98ce6c",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/aviation/heathrow"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "r2-platform-oracle-heathrow-case",
+      "exact_url": "https://www.oracle.com/uk/customers/heathrow/",
+      "sha256": "dbbd10cfdabbe68a35efa9db7df44699a3e3f9c3aa6d310d632a5a785702e3b0",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/aviation/heathrow"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "p59-growth-nats",
+      "exact_url": "https://www.nats.aero/investors/business-plan/",
+      "sha256": "5e84b3aebaa61492f72301015407091b5a08d9a5fb1c9d9360315cc3f2a032a4",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/aviation/nats"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "r2-customer-barclays-claude",
+      "exact_url": "https://www.anthropic.com/news/barclays-scales-claude",
+      "sha256": "ce8027da7dc92d741b7fb8b35a61bdbd1e37134490651ade8ffdfa06e7b69459",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/banking/barclays"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "lloyds-q326-income",
+      "exact_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-ims.pdf",
+      "sha256": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/banking/lloyds"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "lloyds-q326-curve",
+      "exact_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-ims.pdf",
+      "sha256": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/banking/lloyds"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "lloyds-q326-capital",
+      "exact_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-ims.pdf",
+      "sha256": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/banking/lloyds"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "r2-customer-lloyds-platforms",
+      "exact_url": "https://www.lloydsbankinggroup.com/insights/reimagining-the-future-how-ai-is-transforming-lloyds-banking-group.html",
+      "sha256": "f6f477288f219153fc544bca898ee707c3ffc47fdd1e56590a7f41b7efe6d6e2",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/banking/lloyds"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "ie1-bank-cost",
+      "exact_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-ims.pdf",
+      "sha256": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/banking/lloyds"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "ie1-bank-investment",
+      "exact_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-ims.pdf",
+      "sha256": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/banking/lloyds"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "r2-customer-natwest-openai",
+      "exact_url": "https://www.natwestgroup.com/news-and-insights/latest-stories/ai-and-data/2025/mar/accelerating-our-ai-transformation-in-banking-with-openai.html",
+      "sha256": "fa491bbf6d61683393b692f6507c3e9566a1ad150193a2684e1c08d1e67dfb66",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/banking/natwest"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "r2-platform-snow-natwest-case",
+      "exact_url": "https://www.servicenow.com/customers/natwest.html",
+      "sha256": "4b785a105f12426d04f4f00de81963af8ba03ed6178f7863dce0457523545cf4",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/banking/natwest"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    },
+    {
+      "ledger": "P7.0 route register + bundled lifecycle",
+      "source_key": "r2-service-cognizant-natwest-tyl",
+      "exact_url": "https://www.cognizant.com/us/en/case-studies/tyl-by-natwest-scales-innovative-payment-solutions",
+      "sha256": "a03725048d9e798dc457a0ae439adcea3fcfec50b8d962841a1240009a87765b",
+      "bundled_status": "current",
+      "source_record_state": "current",
+      "related_claim_refs": [
+        "/mundara/uk/banking/natwest"
+      ],
+      "retained_at": null,
+      "limit": "Exact bundled status is not effective live status or an admission of any additional claim. No broadening or reactivation."
+    }
+  ],
+  "claim_pointers": [
+    {
+      "ledger": "r3-priority.json",
+      "id": "R3TW-F005",
+      "subjects": "NatWest Group plc consolidated",
+      "source_keys": [
+        "R3TW-NAT25"
+      ]
+    },
+    {
+      "ledger": "r3-priority.json",
+      "id": "R3TW-F006",
+      "subjects": "NatWest Group plc consolidated",
+      "source_keys": [
+        "R3TW-NATQ326"
+      ]
+    },
+    {
+      "ledger": "r3-priority.json",
+      "id": "R3TW-F008",
+      "subjects": "NatWest Group plc consolidated",
+      "source_keys": [
+        "R3TW-NATQ326"
+      ]
+    },
+    {
+      "ledger": "r3-priority.json",
+      "id": "R3TW-F007",
+      "subjects": "NatWest Group plc consolidated",
+      "source_keys": [
+        "R3TW-NATEP"
+      ]
+    },
+    {
+      "ledger": "r3-priority.json",
+      "id": "R3TW-F011",
+      "subjects": "Nationwide Building Society consolidated",
+      "source_keys": [
+        "R3TW-NBS26"
+      ]
+    },
+    {
+      "ledger": "r3-priority.json",
+      "id": "R3TW-F013",
+      "subjects": "Nationwide Building Society consolidated",
+      "source_keys": [
+        "R3TW-NBS26"
+      ]
+    },
+    {
+      "ledger": "r3-priority.json",
+      "id": "R3TW-F009",
+      "subjects": "Nationwide Building Society consolidated",
+      "source_keys": [
+        "R3TW-NBSINT26"
+      ]
+    },
+    {
+      "ledger": "r3-priority.json",
+      "id": "R3TW-F010",
+      "subjects": "Nationwide Building Society consolidated",
+      "source_keys": [
+        "R3TW-NBSINT26"
+      ]
+    },
+    {
+      "ledger": "r3-priority.json",
+      "id": "R3TW-F012",
+      "subjects": "Nationwide Building Society consolidated",
+      "source_keys": [
+        "R3TW-NBSINT26"
+      ]
+    },
+    {
+      "ledger": "r3-priority.json",
+      "id": "R3TW-F018",
+      "subjects": "Starling Group Holdings Limited consolidated",
+      "source_keys": [
+        "R3TW-STAR26"
+      ]
+    },
+    {
+      "ledger": "r3-priority.json",
+      "id": "R3TW-F019",
+      "subjects": "Starling Group Holdings Limited consolidated",
+      "source_keys": [
+        "R3TW-STAR26"
+      ]
+    },
+    {
+      "ledger": "r3-priority.json",
+      "id": "R3TW-F020",
+      "subjects": "Starling Group Holdings Limited consolidated",
+      "source_keys": [
+        "R3TW-STAR26"
+      ]
+    },
+    {
+      "ledger": "r3-priority.json",
+      "id": "R3TW-F021",
+      "subjects": "Starling Bank Limited",
+      "source_keys": [
+        "R3TW-STARFCA"
+      ]
+    },
+    {
+      "ledger": "r3-priority.json",
+      "id": "R3TW-F032",
+      "subjects": "Barclays UK reporting division",
+      "source_keys": [
+        "R3TW-BARQ3SEC"
+      ]
+    },
+    {
+      "ledger": "r3-priority.json",
+      "id": "R3TW-F033",
+      "subjects": "Barclays UK reporting division",
+      "source_keys": [
+        "R3TW-BARQ3SEC"
+      ]
+    },
+    {
+      "ledger": "r3-priority.json",
+      "id": "R3TW-F022",
+      "subjects": "Barclays Bank UK PLC consolidated",
+      "source_keys": [
+        "R3TW-BUK25CH"
+      ]
+    },
+    {
+      "ledger": "r3-priority.json",
+      "id": "R3TW-F023",
+      "subjects": "Barclays Bank UK PLC consolidated",
+      "source_keys": [
+        "R3TW-BUK25CH"
+      ]
+    },
+    {
+      "ledger": "r3-priority.json",
+      "id": "R3TW-F024",
+      "subjects": "Barclays Bank UK PLC consolidated",
+      "source_keys": [
+        "R3TW-BUK25CH"
+      ]
+    },
+    {
+      "ledger": "r3-invest.json",
+      "id": "r3-wave4-observation-008",
+      "subjects": "NatWest Group Retail",
+      "source_keys": [
+        "natwest-cora"
+      ]
+    },
+    {
+      "ledger": "r3-invest.json",
+      "id": "r3-wave4-observation-009",
+      "subjects": "NatWest Group Retail",
+      "source_keys": [
+        "natwest-launch"
+      ]
+    },
+    {
+      "ledger": "r3-invest.json",
+      "id": "r3-wave4-observation-010",
+      "subjects": "NatWest Group Retail",
+      "source_keys": [
+        "natwest-fraud"
+      ]
+    },
+    {
+      "ledger": "r3-invest.json",
+      "id": "r3-wave4-observation-011",
+      "subjects": "NatWest Group Retail",
+      "source_keys": [
+        "natwest-fraud"
+      ]
+    },
+    {
+      "ledger": "r3-invest.json",
+      "id": "r3-wave4-observation-012",
+      "subjects": "Lloyds Banking Group plc",
+      "source_keys": [
+        "lloyds-google"
+      ]
+    },
+    {
+      "ledger": "r3-invest.json",
+      "id": "r3-wave4-observation-013",
+      "subjects": "Lloyds Banking Group plc",
+      "source_keys": [
+        "lloyds-ai"
+      ]
+    },
+    {
+      "ledger": "r3-invest.json",
+      "id": "r3-wave4-observation-014",
+      "subjects": "Barclays Bank PLC",
+      "source_keys": [
+        "barclays-plan"
+      ]
+    },
+    {
+      "ledger": "r3-invest.json",
+      "id": "r3-wave4-observation-015",
+      "subjects": "Barclays Bank PLC",
+      "source_keys": [
+        "barclays-plan"
+      ]
+    },
+    {
+      "ledger": "r3-invest.json",
+      "id": "r3-wave4-observation-016",
+      "subjects": "Nationwide Building Society",
+      "source_keys": [
+        "nationwide-allocation"
+      ]
+    },
+    {
+      "ledger": "r3-invest.json",
+      "id": "r3-wave4-observation-017",
+      "subjects": "Nationwide Building Society",
+      "source_keys": [
+        "nationwide-transfer"
+      ]
+    },
+    {
+      "ledger": "r3-invest.json",
+      "id": "r3-wave4-observation-018",
+      "subjects": "Nationwide Building Society",
+      "source_keys": [
+        "nationwide-allocation"
+      ]
+    },
+    {
+      "ledger": "r31-bank.json",
+      "id": "r31-role-cgi-barclays-trade",
+      "subjects": "CGI",
+      "source_keys": [
+        "barclaystrade"
+      ]
+    },
+    {
+      "ledger": "r31-bank.json",
+      "id": "r31-role-komgo-barclays-trade",
+      "subjects": "Komgo",
+      "source_keys": [
+        "barclaystrade"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-ibm-cora-engineering",
+      "subjects": "IBM Client Engineering",
+      "source_keys": [
+        "r3-supplier-ibm-cora-issuer",
+        "r3-supplier-ibm-cora-case"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-ibm-cora-assistant",
+      "subjects": "IBM Technology",
+      "source_keys": [
+        "r3-supplier-ibm-cora-case",
+        "r3-supplier-ibm-cora-launch"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-ibm-cora-cloud",
+      "subjects": "IBM Technology",
+      "source_keys": [
+        "r3-supplier-ibm-cora-case"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-natwest-cora-volume",
+      "subjects": "NatWest Group",
+      "source_keys": [
+        "r3-supplier-ibm-cora-launch"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-ibm-marge",
+      "subjects": "IBM Technology",
+      "source_keys": [
+        "r3-supplier-ibm-marge"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-ibm-lloyds-cloud",
+      "subjects": "IBM Technology",
+      "source_keys": [
+        "r3-supplier-ibm-lloyds-cloud"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-ibm-lloyds-content",
+      "subjects": "IBM Client Engineering",
+      "source_keys": [
+        "r3-supplier-ibm-lloyds-content"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-ibm-lloyds-search",
+      "subjects": "IBM Consulting",
+      "source_keys": [
+        "r3-supplier-ibm-lloyds-search"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-ibm-nationwide-coe",
+      "subjects": "IBM Consulting",
+      "source_keys": [
+        "r3-supplier-ibm-nationwide-coe"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-microsoft-nationwide-azure",
+      "subjects": "Microsoft",
+      "source_keys": [
+        "r3-supplier-ibm-nationwide-coe"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-ibm-nationwide-integration",
+      "subjects": "IBM Consulting",
+      "source_keys": [
+        "r3-supplier-ibm-nationwide-integration"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-ibm-nationwide-agent",
+      "subjects": "IBM Technology",
+      "source_keys": [
+        "r3-supplier-ibm-nationwide-agent"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-natwest-aws-data-22",
+      "subjects": "AWS",
+      "source_keys": [
+        "r3-supplier-natwest-aws-22"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-natwest-aws-ai-25",
+      "subjects": "AWS",
+      "source_keys": [
+        "r3-supplier-natwest-ai-25"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-natwest-accenture-ai-25",
+      "subjects": "Accenture",
+      "source_keys": [
+        "r3-supplier-natwest-ai-25"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-nationwide-form3",
+      "subjects": "Form3",
+      "source_keys": [
+        "r3-supplier-nationwide-payments-buyer",
+        "r3-supplier-nationwide-payments-live",
+        "r3-supplier-nationwide-investment"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-nationwide-aws-payments",
+      "subjects": "AWS",
+      "source_keys": [
+        "r3-supplier-nationwide-payments-live"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-nationwide-accenture-payments",
+      "subjects": "Accenture",
+      "source_keys": [
+        "r3-supplier-nationwide-payments-live"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-nationwide-form3-investment",
+      "subjects": "Nationwide Building Society",
+      "source_keys": [
+        "r3-supplier-nationwide-investment"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-lloyds-form3",
+      "subjects": "Form3",
+      "source_keys": [
+        "r3-supplier-lloyds-payments-supplier"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-lloyds-google-vertex",
+      "subjects": "Google Cloud",
+      "source_keys": [
+        "r3-supplier-lloyds-google-buyer",
+        "r3-supplier-lloyds-google-case"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-lloyds-vertex-delivery",
+      "subjects": "Lloyds Banking Group",
+      "source_keys": [
+        "r3-supplier-lloyds-google-buyer"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-starling-google-content",
+      "subjects": "Google Cloud",
+      "source_keys": [
+        "r3-supplier-starling-google"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-starling-aws-marketplace",
+      "subjects": "AWS Marketplace",
+      "source_keys": [
+        "r3-supplier-starling-android"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-starling-genymotion",
+      "subjects": "Genymotion",
+      "source_keys": [
+        "r3-supplier-starling-android"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-natwest-finastra-lending",
+      "subjects": "Finastra",
+      "source_keys": [
+        "r3-supplier-natwest-finastra"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-nationwide-oracle-hcm",
+      "subjects": "Oracle",
+      "source_keys": [
+        "r3-supplier-ibm-nationwide-integration"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-nationwide-aws-platform",
+      "subjects": "AWS",
+      "source_keys": [
+        "r3-supplier-nationwide-eks"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-nationwide-payment-capacity",
+      "subjects": "Nationwide Building Society",
+      "source_keys": [
+        "r3-supplier-nationwide-payments-live"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-starling-scam-intelligence",
+      "subjects": "Starling Bank",
+      "source_keys": [
+        "r3-supplier-starling-google"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-lloyds-finastra",
+      "subjects": "Finastra",
+      "source_keys": [
+        "r3-supplier-finastra-lloyds",
+        "r3-supplier-finastra-lloyds-case"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-lloyds-fraud-darkhorse",
+      "subjects": "Lloyds Banking Group",
+      "source_keys": [
+        "r3-supplier-lloyds-fraud-buyer"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-natwest-featurespace",
+      "subjects": "Featurespace",
+      "source_keys": [
+        "r3-supplier-featurespace-natwest-pdf"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-ncino-barclays",
+      "subjects": "nCino",
+      "source_keys": [
+        "r3-supplier-ncino-barclays"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-lloyds-hellios",
+      "subjects": "Hellios",
+      "source_keys": [
+        "r3-supplier-lloyds-supplier-fsqs"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-engine-salt",
+      "subjects": "Engine by Starling",
+      "source_keys": [
+        "r3-supplier-engine-salt"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-offer-ibm-governance",
+      "subjects": "IBM Technology",
+      "source_keys": [
+        "r3-supplier-ibm-watsonx-governance"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-offer-ibm-cp4ba",
+      "subjects": "IBM Technology",
+      "source_keys": [
+        "r3-supplier-ibm-cloud-pak-automation"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-offer-ibm-cloud-fs",
+      "subjects": "IBM Technology",
+      "source_keys": [
+        "r3-supplier-ibm-cloud-financial"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-offer-finastra-p2g",
+      "subjects": "Finastra",
+      "source_keys": [
+        "r3-supplier-finastra-p2g"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-offer-featurespace-payments",
+      "subjects": "Featurespace",
+      "source_keys": [
+        "r3-supplier-featurespace-natwest-pdf"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-offer-engine-core",
+      "subjects": "Engine by Starling",
+      "source_keys": [
+        "r3-supplier-engine-platform"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-offer-engine-lending",
+      "subjects": "Engine by Starling",
+      "source_keys": [
+        "r3-supplier-engine-lending"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-offer-engine-financial-crime",
+      "subjects": "Engine by Starling",
+      "source_keys": [
+        "r3-supplier-engine-crime"
+      ]
+    },
+    {
+      "ledger": "r3-suppliers.json",
+      "id": "r3-supplier-offer-lloyds-cardnet",
+      "subjects": "Lloyds Bank",
+      "source_keys": [
+        "r3-supplier-lloyds-cardnet"
+      ]
+    }
+  ],
+  "baseline_route_snapshot": [
+    {
+      "route": "/mundara/uk/aviation/british-airways",
+      "display_name": "British Airways",
+      "industry_route": "/mundara/uk/aviation",
+      "projection_adapter": "scoped",
+      "offline_snapshot_available": true,
+      "offline_finding_refs": [
+        {
+          "id": "r2-service-ntt-british-airways",
+          "revision": "5083ba9726a3bfbea790521b09a1759f8c0312e81ef47b196922c3d356fa3697",
+          "topic": "partners"
+        }
+      ],
+      "offline_typed_financial_line_count": 0,
+      "live_availability": "unknown; requires exact running authority and access-context read",
+      "canonical_identity": "not established by presentation route",
+      "plan_measure_dependencies": [],
+      "plan_lens_dependencies": [],
+      "has_p6_plan": false,
+      "retained_assessment_overlay": null,
+      "scoped_owner_refs": {
+        "direct": "",
+        "subject": [],
+        "relationship_ids": [
+          [
+            "ntt-data",
+            "r2-service-ntt-british-airways"
+          ]
+        ],
+        "growth_ids": []
+      }
+    },
+    {
+      "route": "/mundara/uk/aviation/easyjet",
+      "display_name": "easyJet",
+      "industry_route": "/mundara/uk/aviation",
+      "projection_adapter": "native provider/reference",
+      "offline_snapshot_available": true,
+      "offline_finding_refs": [
+        {
+          "id": "easyjet-h126-units",
+          "revision": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+          "topic": "operations"
+        },
+        {
+          "id": "easyjet-h126-customer",
+          "revision": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+          "topic": "market"
+        },
+        {
+          "id": "easyjet-h126-liquidity",
+          "revision": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+          "topic": "finance"
+        },
+        {
+          "id": "easyjet-h126-fleet",
+          "revision": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+          "topic": "strategy"
+        },
+        {
+          "id": "r2-customer-easyjet-contact",
+          "revision": "634d26a4d48d8d0049213c4533ff42c838cf0d0bac9acd1554293dada1655b70",
+          "topic": "partners"
+        },
+        {
+          "id": "ie1-air-holidays",
+          "revision": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+          "topic": "finance"
+        },
+        {
+          "id": "ie1-air-channel",
+          "revision": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+          "topic": "market"
+        },
+        {
+          "id": "ie1-air-recovery",
+          "revision": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+          "topic": "operations"
+        },
+        {
+          "id": "ie1-air-network",
+          "revision": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+          "topic": "technology"
+        }
+      ],
+      "offline_typed_financial_line_count": 0,
+      "live_availability": "unknown; requires exact running authority and access-context read",
+      "canonical_identity": "not established by presentation route",
+      "plan_measure_dependencies": [],
+      "plan_lens_dependencies": [],
+      "has_p6_plan": false,
+      "retained_assessment_overlay": "aviation"
+    },
+    {
+      "route": "/mundara/uk/aviation/heathrow",
+      "display_name": "Heathrow",
+      "industry_route": "/mundara/uk/aviation",
+      "projection_adapter": "scoped",
+      "offline_snapshot_available": true,
+      "offline_finding_refs": [
+        {
+          "id": "r2-platform-salesforce-heathrow-heathrow",
+          "revision": "75952f3c6189a3bb48eb310b4fff2a27d6eb0989bae81bd808cbdc505f98ce6c",
+          "topic": "partners"
+        },
+        {
+          "id": "r2-platform-oracle-heathrow-case",
+          "revision": "dbbd10cfdabbe68a35efa9db7df44699a3e3f9c3aa6d310d632a5a785702e3b0",
+          "topic": "partners"
+        }
+      ],
+      "offline_typed_financial_line_count": 0,
+      "live_availability": "unknown; requires exact running authority and access-context read",
+      "canonical_identity": "not established by presentation route",
+      "plan_measure_dependencies": [],
+      "plan_lens_dependencies": [],
+      "has_p6_plan": false,
+      "retained_assessment_overlay": null,
+      "scoped_owner_refs": {
+        "direct": "",
+        "subject": [],
+        "relationship_ids": [
+          [
+            "salesforce",
+            "r2-platform-salesforce-heathrow-heathrow"
+          ],
+          [
+            "oracle",
+            "r2-platform-oracle-heathrow-case"
+          ]
+        ],
+        "growth_ids": []
+      }
+    },
+    {
+      "route": "/mundara/uk/aviation/nats",
+      "display_name": "NATS",
+      "industry_route": "/mundara/uk/aviation",
+      "projection_adapter": "scoped",
+      "offline_snapshot_available": true,
+      "offline_finding_refs": [
+        {
+          "id": "p59-growth-nats",
+          "revision": "5e84b3aebaa61492f72301015407091b5a08d9a5fb1c9d9360315cc3f2a032a4",
+          "topic": "operations"
+        }
+      ],
+      "offline_typed_financial_line_count": 0,
+      "live_availability": "unknown; requires exact running authority and access-context read",
+      "canonical_identity": "not established by presentation route",
+      "plan_measure_dependencies": [],
+      "plan_lens_dependencies": [
+        "p59-growth-nats"
+      ],
+      "has_p6_plan": true,
+      "retained_assessment_overlay": null,
+      "scoped_owner_refs": {
+        "direct": "",
+        "subject": [],
+        "relationship_ids": [],
+        "growth_ids": [
+          "nats"
+        ]
+      }
+    },
+    {
+      "route": "/mundara/uk/banking/barclays",
+      "display_name": "Barclays",
+      "industry_route": "/mundara/uk/banking",
+      "projection_adapter": "scoped",
+      "offline_snapshot_available": true,
+      "offline_finding_refs": [
+        {
+          "id": "r2-customer-barclays-claude",
+          "revision": "ce8027da7dc92d741b7fb8b35a61bdbd1e37134490651ade8ffdfa06e7b69459",
+          "topic": "partners"
+        }
+      ],
+      "offline_typed_financial_line_count": 0,
+      "live_availability": "unknown; requires exact running authority and access-context read",
+      "canonical_identity": "not established by presentation route",
+      "plan_measure_dependencies": [],
+      "plan_lens_dependencies": [],
+      "has_p6_plan": false,
+      "retained_assessment_overlay": null,
+      "scoped_owner_refs": {
+        "direct": "",
+        "subject": [],
+        "relationship_ids": [
+          [
+            "anthropic",
+            "r2-customer-barclays-claude"
+          ]
+        ],
+        "growth_ids": []
+      }
+    },
+    {
+      "route": "/mundara/uk/banking/lloyds",
+      "display_name": "Lloyds Banking Group",
+      "industry_route": "/mundara/uk/banking",
+      "projection_adapter": "native provider/reference",
+      "offline_snapshot_available": true,
+      "offline_finding_refs": [
+        {
+          "id": "lloyds-q326-income",
+          "revision": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562",
+          "topic": "market"
+        },
+        {
+          "id": "lloyds-q326-curve",
+          "revision": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562",
+          "topic": "timeline"
+        },
+        {
+          "id": "lloyds-q326-capital",
+          "revision": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562",
+          "topic": "strategy"
+        },
+        {
+          "id": "r2-customer-lloyds-platforms",
+          "revision": "f6f477288f219153fc544bca898ee707c3ffc47fdd1e56590a7f41b7efe6d6e2",
+          "topic": "partners"
+        },
+        {
+          "id": "ie1-bank-cost",
+          "revision": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562",
+          "topic": "finance"
+        },
+        {
+          "id": "ie1-bank-investment",
+          "revision": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562",
+          "topic": "strategy"
+        }
+      ],
+      "offline_typed_financial_line_count": 0,
+      "live_availability": "unknown; requires exact running authority and access-context read",
+      "canonical_identity": "not established by presentation route",
+      "plan_measure_dependencies": [],
+      "plan_lens_dependencies": [],
+      "has_p6_plan": false,
+      "retained_assessment_overlay": "banking"
+    },
+    {
+      "route": "/mundara/uk/banking/nationwide",
+      "display_name": "Nationwide Building Society",
+      "industry_route": "/mundara/uk/banking",
+      "projection_adapter": "scoped",
+      "offline_snapshot_available": true,
+      "offline_finding_refs": [],
+      "offline_typed_financial_line_count": 44,
+      "live_availability": "unknown; requires exact running authority and access-context read",
+      "canonical_identity": "not established by presentation route",
+      "plan_measure_dependencies": [],
+      "plan_lens_dependencies": [],
+      "has_p6_plan": false,
+      "retained_assessment_overlay": null,
+      "scoped_owner_refs": {
+        "direct": "",
+        "subject": [
+          "research-subject:nationwide-building-society-group",
+          "Nationwide Building Society Group"
+        ],
+        "relationship_ids": [],
+        "growth_ids": []
+      }
+    },
+    {
+      "route": "/mundara/uk/banking/natwest",
+      "display_name": "NatWest Group",
+      "industry_route": "/mundara/uk/banking",
+      "projection_adapter": "scoped",
+      "offline_snapshot_available": true,
+      "offline_finding_refs": [
+        {
+          "id": "r2-customer-natwest-openai",
+          "revision": "fa491bbf6d61683393b692f6507c3e9566a1ad150193a2684e1c08d1e67dfb66",
+          "topic": "partners"
+        },
+        {
+          "id": "r2-platform-snow-natwest-case",
+          "revision": "4b785a105f12426d04f4f00de81963af8ba03ed6178f7863dce0457523545cf4",
+          "topic": "partners"
+        },
+        {
+          "id": "r2-service-cognizant-natwest-tyl",
+          "revision": "a03725048d9e798dc457a0ae439adcea3fcfec50b8d962841a1240009a87765b",
+          "topic": "partners"
+        }
+      ],
+      "offline_typed_financial_line_count": 11,
+      "live_availability": "unknown; requires exact running authority and access-context read",
+      "canonical_identity": "not established by presentation route",
+      "plan_measure_dependencies": [],
+      "plan_lens_dependencies": [],
+      "has_p6_plan": false,
+      "retained_assessment_overlay": null,
+      "scoped_owner_refs": {
+        "direct": "",
+        "subject": [
+          "research-subject:natwest-group-plc",
+          "NatWest Group plc"
+        ],
+        "relationship_ids": [
+          [
+            "openai",
+            "r2-customer-natwest-openai"
+          ],
+          [
+            "servicenow",
+            "r2-platform-snow-natwest-case"
+          ],
+          [
+            "cognizant",
+            "r2-service-cognizant-natwest-tyl"
+          ]
+        ],
+        "growth_ids": []
+      }
+    },
+    {
+      "route": "/mundara/uk/banking/starling",
+      "display_name": "Starling Group",
+      "industry_route": "/mundara/uk/banking",
+      "projection_adapter": "scoped",
+      "offline_snapshot_available": false,
+      "offline_finding_refs": [],
+      "offline_typed_financial_line_count": 0,
+      "live_availability": "unknown; requires exact running authority and access-context read",
+      "canonical_identity": "not established by presentation route",
+      "plan_measure_dependencies": [
+        "p59-r3tw-f018",
+        "p59-r3tw-f019",
+        "p6-r3-starling-balance"
+      ],
+      "plan_lens_dependencies": [
+        "p59-r3tw-f018",
+        "p59-r3tw-f019",
+        "p59-r3tw-f020",
+        "p6-r3-starling-balance"
+      ],
+      "has_p6_plan": true,
+      "retained_assessment_overlay": null,
+      "scoped_owner_refs": {
+        "direct": "starling",
+        "subject": [],
+        "relationship_ids": [],
+        "growth_ids": []
+      }
+    }
+  ],
+  "P72_audit_rows_context_only": [
+    {
+      "industry": "Banking",
+      "profile": "Lloyds Banking Group",
+      "route": "/mundara/uk/banking/lloyds",
+      "role": "Native reference/provider",
+      "live_depth": "Detailed",
+      "live_evidence_topics": "Economics · Suppliers and relationships · Strategy and forces · Market and customers",
+      "native_calibration": "True",
+      "dedicated_p54_art": "False",
+      "landscape_status": "200",
+      "landscape_images": "/mundara/art/bank-cutaway | /mundara/art/lloyds",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "1",
+      "landscape_text_words": "843",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "3",
+      "inside_status": "200",
+      "inside_images": "/mundara/art/bank-cutaway",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "2",
+      "inside_text_words": "283",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "10",
+      "forces_status": "200",
+      "forces_images": "/mundara/art/banking-topics | /mundara/art/lloyds",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "271",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "6"
+    },
+    {
+      "industry": "Banking",
+      "profile": "NatWest Group",
+      "route": "/mundara/uk/banking/natwest",
+      "role": "Banks",
+      "live_depth": "Focused",
+      "live_evidence_topics": "Economics · Suppliers and relationships",
+      "native_calibration": "False",
+      "dedicated_p54_art": "True",
+      "landscape_status": "200",
+      "landscape_images": "/mundara/art/p54-natwest",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "1",
+      "landscape_text_words": "1652",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "0",
+      "inside_status": "200",
+      "inside_images": "/mundara/art/p54-natwest",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "1",
+      "inside_text_words": "1287",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "0",
+      "forces_status": "200",
+      "forces_images": "",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "1169",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "0"
+    },
+    {
+      "industry": "Banking",
+      "profile": "Barclays",
+      "route": "/mundara/uk/banking/barclays",
+      "role": "Banks",
+      "live_depth": "Focused",
+      "live_evidence_topics": "Suppliers and relationships",
+      "native_calibration": "False",
+      "dedicated_p54_art": "True",
+      "landscape_status": "200",
+      "landscape_images": "/mundara/art/p54-barclays",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "1",
+      "landscape_text_words": "652",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "0",
+      "inside_status": "200",
+      "inside_images": "/mundara/art/p54-barclays",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "1",
+      "inside_text_words": "473",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "0",
+      "forces_status": "200",
+      "forces_images": "",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "353",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "0"
+    },
+    {
+      "industry": "Banking",
+      "profile": "Nationwide Building Society",
+      "route": "/mundara/uk/banking/nationwide",
+      "role": "Mutuals",
+      "live_depth": "Focused",
+      "live_evidence_topics": "Economics",
+      "native_calibration": "False",
+      "dedicated_p54_art": "True",
+      "landscape_status": "200",
+      "landscape_images": "/mundara/art/p54-nationwide",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "1",
+      "landscape_text_words": "4160",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "0",
+      "inside_status": "200",
+      "inside_images": "/mundara/art/p54-nationwide",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "1",
+      "inside_text_words": "3809",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "0",
+      "forces_status": "200",
+      "forces_images": "",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "3608",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "0"
+    },
+    {
+      "industry": "Commercial Aviation",
+      "profile": "British Airways",
+      "route": "/mundara/uk/aviation/british-airways",
+      "role": "Airlines",
+      "live_depth": "Focused",
+      "live_evidence_topics": "Suppliers and relationships",
+      "native_calibration": "False",
+      "dedicated_p54_art": "True",
+      "landscape_status": "200",
+      "landscape_images": "/mundara/art/p54-british-airways",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "1",
+      "landscape_text_words": "740",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "0",
+      "inside_status": "200",
+      "inside_images": "/mundara/art/p54-british-airways",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "1",
+      "inside_text_words": "545",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "0",
+      "forces_status": "200",
+      "forces_images": "",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "367",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "0"
+    },
+    {
+      "industry": "Commercial Aviation",
+      "profile": "Heathrow",
+      "route": "/mundara/uk/aviation/heathrow",
+      "role": "Airports",
+      "live_depth": "Focused",
+      "live_evidence_topics": "Suppliers and relationships",
+      "native_calibration": "False",
+      "dedicated_p54_art": "True",
+      "landscape_status": "200",
+      "landscape_images": "/mundara/art/p54-heathrow",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "1",
+      "landscape_text_words": "889",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "0",
+      "inside_status": "200",
+      "inside_images": "/mundara/art/p54-heathrow",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "1",
+      "inside_text_words": "706",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "0",
+      "forces_status": "200",
+      "forces_images": "",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "468",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "0"
+    },
+    {
+      "industry": "Banking",
+      "profile": "Starling Group",
+      "route": "/mundara/uk/banking/starling",
+      "role": "Digital-first banks",
+      "live_depth": "Detailed",
+      "live_evidence_topics": "Economics · Operations · Suppliers and relationships",
+      "native_calibration": "False",
+      "dedicated_p54_art": "False",
+      "landscape_status": "200",
+      "landscape_images": "",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "0",
+      "landscape_text_words": "86",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "0",
+      "inside_status": "200",
+      "inside_images": "",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "0",
+      "inside_text_words": "76",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "0",
+      "forces_status": "200",
+      "forces_images": "",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "78",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "0"
+    },
+    {
+      "industry": "Commercial Aviation",
+      "profile": "NATS",
+      "route": "/mundara/uk/aviation/nats",
+      "role": "Air navigation services",
+      "live_depth": "Focused",
+      "live_evidence_topics": "Operations",
+      "native_calibration": "False",
+      "dedicated_p54_art": "False",
+      "landscape_status": "200",
+      "landscape_images": "/mundara/art/aviation",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "0",
+      "landscape_text_words": "547",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "0",
+      "inside_status": "200",
+      "inside_images": "/mundara/art/aviation",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "0",
+      "inside_text_words": "377",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "0",
+      "forces_status": "200",
+      "forces_images": "/mundara/art/aviation",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "334",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "0"
+    },
+    {
+      "industry": "Commercial Aviation",
+      "profile": "easyJet",
+      "route": "/mundara/uk/aviation/easyjet",
+      "role": "Native reference/provider",
+      "live_depth": "Detailed",
+      "live_evidence_topics": "Economics · Operations · Suppliers and relationships · Strategy and forces · Market and customers",
+      "native_calibration": "True",
+      "dedicated_p54_art": "False",
+      "landscape_status": "200",
+      "landscape_images": "/mundara/art/airport-cutaway | /mundara/art/easyjet",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "1",
+      "landscape_text_words": "1081",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "1",
+      "inside_status": "200",
+      "inside_images": "/mundara/art/airport-cutaway",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "2",
+      "inside_text_words": "271",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "8",
+      "forces_status": "200",
+      "forces_images": "/mundara/art/aviation-topics | /mundara/art/easyjet",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "262",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "6"
+    }
+  ],
+  "repo_documents": [
+    {
+      "name": "core-banks.md",
+      "path": "docs/research/mundara-dot-pilot-20261227/core-banks.md",
+      "ref": "35262a1e05148c33e1dbf3c3f46c461a4fad036e",
+      "sha": "d6ac487ef3354d1aa9161d4f1635188126b3e229"
+    },
+    {
+      "name": "banking-economics.md",
+      "path": "docs/research/mundara-dot-pilot-20261227/banking-economics.md",
+      "ref": "35262a1e05148c33e1dbf3c3f46c461a4fad036e",
+      "sha": "ae4c0d4fd03332ed1d4284d5dd7b89aa00077357"
+    },
+    {
+      "name": "audit.csv",
+      "path": "docs/flora-runtime/mundara-p72/profile-audit.csv",
+      "ref": "e2c38941dccc40f119c74cff265cfcad080f40a8",
+      "sha": "5fbe8076e0b7580bdc4050331d60982735dbe22c"
+    },
+    {
+      "name": "auditREADME.md",
+      "path": "docs/flora-runtime/mundara-p72/README.md",
+      "ref": "e2c38941dccc40f119c74cff265cfcad080f40a8",
+      "sha": "cadbc2776a4c3d1cb6914e05ee391e4ec389b15e"
+    },
+    {
+      "name": "audit.json",
+      "path": "docs/flora-runtime/mundara-p72/audit-snapshot.json",
+      "ref": "e2c38941dccc40f119c74cff265cfcad080f40a8",
+      "sha": "fee608d1c78d6c57a630cef63813f082d5b991e6"
+    },
+    {
+      "name": "p73.md",
+      "path": "docs/flora-runtime/mundara-p73/README.md",
+      "ref": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7",
+      "sha": "50e6c26dbfeb9289b248120ae9cb1165f7c5059a"
+    },
+    {
+      "name": "lloyds-reference.md",
+      "path": "docs/architecture/enterprise-twin-production/lloyds-reference.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d"
+    },
+    {
+      "name": "presentation-quality.md",
+      "path": "docs/architecture/enterprise-twin-production/presentation-and-quality.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "a5a96b42b8dab5df5e2b256077ba58e5f191054d"
+    },
+    {
+      "name": "technology-commercial.md",
+      "path": "docs/architecture/enterprise-twin-production/technology-commercial-intelligence.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "d4e4ae25eec70adecf9c529172f5922a081bf0bf"
+    },
+    {
+      "name": "ARCHITECTURE.md",
+      "path": "ARCHITECTURE.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "ee743cf46cea5974af46c94d3f827fadbcd51a4c"
+    },
+    {
+      "name": "CONTRIBUTING.md",
+      "path": "CONTRIBUTING.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "aa81c0588ec695905f8a92f99af6e6491a8893e4"
+    },
+    {
+      "name": "mundara_p6_taxonomy.py",
+      "path": "cios/applications/flora/mundara_p6_taxonomy.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "c15ff1ed4198472408304d59c5f6052c0362ae02"
+    },
+    {
+      "name": "lifecycle.py",
+      "path": "cios/applications/flora/research_intelligence/source_lifecycle.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "07bd044c49d41105fc21cc440cb21fd0f93f9e50"
+    },
+    {
+      "name": "p58.md",
+      "path": "docs/flora-runtime/mundara-p58/README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7"
+    },
+    {
+      "name": "standard.md",
+      "path": "docs/architecture/enterprise-twin-production/enterprise-intelligence-standard-v2.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "f91698be029db3b01efed62e0655bc9e0ffd4f4c"
+    },
+    {
+      "name": "p59.md",
+      "path": "docs/flora-runtime/mundara-p59/README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "be6af1288962d3602714cf2faf68f0f071cd76e8"
+    },
+    {
+      "name": "contract.md",
+      "path": "docs/architecture/enterprise-twin-production/README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6"
+    },
+    {
+      "name": "factual.md",
+      "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "5de809e2e5f2e8a2bf1837c2234518f49161f33e"
+    },
+    {
+      "name": "authority.md",
+      "path": "docs/architecture/enterprise-twin-production/authority-and-factual-use.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "2bc64201943af7be54f8fdc9bc542ae7a630946d"
+    },
+    {
+      "name": "p6.md",
+      "path": "docs/flora-runtime/mundara-p6/README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "71905fbeb2af5a8894dee258da11b9be24cf494d"
+    },
+    {
+      "name": "CIOS-AI.md",
+      "path": "CIOS-AI.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "ce768853335c2e8edb15f1d6077e767353487486"
+    },
+    {
+      "name": "mundara_r2_customers.py",
+      "path": "cios/applications/flora/mundara_r2_customers.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "a6dd2323cbe620fe52a2b95192654cc1bd205f5b"
+    },
+    {
+      "name": "p62.md",
+      "path": "docs/flora-runtime/mundara-p62/README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "ee0cd28d3ad20bb5870e16cad4912180395b32c7"
+    },
+    {
+      "name": "p61.md",
+      "path": "docs/flora-runtime/mundara-p61/README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "f157e8c4e17a4f592a91668086f40b7b9fc04021"
+    },
+    {
+      "name": "p70.md",
+      "path": "docs/flora-runtime/mundara-p70/README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "72e535e262ef4e120454014b348fcfadee41fad0"
+    },
+    {
+      "name": "schedules.md",
+      "path": "docs/architecture/enterprise-twin-production/industry-schedules.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "5ff80b18488996436bbbe93539fde4778e6a9e28"
+    },
+    {
+      "name": "p510.md",
+      "path": "docs/flora-runtime/mundara-p510/README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "c85cfd820718df14aba4c4021e1b41fa5ec6f205"
+    },
+    {
+      "name": "mundara_twin_evidence.py",
+      "path": "cios/applications/flora/mundara_twin_evidence.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "d12cd65fd3746b9652d01039d2c326add076fbe6"
+    },
+    {
+      "name": "delivery.md",
+      "path": "docs/product/flora-delivery-acceleration/README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "6190395335c1f5c2bdce44c6396785131a7b8dc0"
+    },
+    {
+      "name": "mundara_p62_enterprise_plans.py",
+      "path": "cios/applications/flora/mundara_p62_enterprise_plans.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "8bdb95bcd3fdcdb3d8e99586a8e417e3ecf9eb3c"
+    },
+    {
+      "name": "mundara_r2_economics.py",
+      "path": "cios/applications/flora/mundara_r2_economics.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "dc6cfb3e9e04a05602bae9ff3a401fe53bd7fce0"
+    },
+    {
+      "name": "mundara_p510_evidence.py",
+      "path": "cios/applications/flora/mundara_p510_evidence.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "b4747db072ccec19fc51e9f0dfb1f6171ffc15e8"
+    },
+    {
+      "name": "mundara_public_evidence.py",
+      "path": "cios/applications/flora/mundara_public_evidence.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "b75d47871f2862ba0412cc08930402e7fbafb95b"
+    },
+    {
+      "name": "mundara_p59_evidence.py",
+      "path": "cios/applications/flora/mundara_p59_evidence.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "efef18af3f9c3a1398a7513407d56ef81dfbd2c6"
+    },
+    {
+      "name": "mundara_experience.py",
+      "path": "cios/applications/flora/mundara_experience.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "37c4d69d452348a7fde67d53717f177d2a440c21"
+    },
+    {
+      "name": "revisions.json",
+      "path": "cios/applications/flora/research_intelligence/mundara_public_revisions.json",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "9461f04a000c4e00094a9b2179533cc58a01d74c"
+    },
+    {
+      "name": "mundara_r2_platforms.py",
+      "path": "cios/applications/flora/mundara_r2_platforms.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "ee64a41bbd0c173762249d461f93b8e09e27f1b3"
+    },
+    {
+      "name": "mundara_r2_services.py",
+      "path": "cios/applications/flora/mundara_r2_services.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "9306b1ca81bae306d9a64779e4e04745a4179125"
+    },
+    {
+      "name": "route.json",
+      "path": "docs/flora-runtime/mundara-p70/route-reconciliation.json",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "e4bcb2bbd637d811b9e2798eb05dff81fc1505ff"
+    },
+    {
+      "name": "r3-priority.json",
+      "path": "docs/research/mundara-r3/priority-ledger.json",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "f433bff5cd71686b7ab449e5d60a9a47b600068d"
+    },
+    {
+      "name": "r3-invest.json",
+      "path": "docs/research/mundara-r3/investigation-observations.json",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "301f0bf76fa44e5dbcfa1e9e53b627c5c42d4429"
+    },
+    {
+      "name": "r3-sources.json",
+      "path": "docs/research/mundara-r3/investigations-sources.json",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "6c7f3b480bfbfb4ec5b4a8eee9bd5976835d9db1"
+    },
+    {
+      "name": "r31-bank.json",
+      "path": "docs/research/mundara-r31/banking-evidence.json",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "c48e1f84e7c76d08cf73d87c36fb7f244feaefbd"
+    },
+    {
+      "name": "r31-identity.md",
+      "path": "docs/research/mundara-r31/identity-and-commercial.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "b667fc574b9de295ba39d146b3db9f8c34e7e5be"
+    },
+    {
+      "name": "r3-suppliers.json",
+      "path": "docs/research/mundara-r3/package-inputs/suppliers.json",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "a9708345dd9fc49d649a811ddc9219d4861eb4a0"
+    },
+    {
+      "name": "bank-manifest.yaml",
+      "path": "enterprise-knowledge/banking/MANIFEST.yaml",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "ddec8ef817ff198c201a79ce951d48153cec31c6"
+    },
+    {
+      "name": "natwest-twin.md",
+      "path": "enterprise-knowledge/banking/enterprises/natwest/NatWest-Enterprise-Twin.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "c634662e940132eb2ec9e34970b437e8d038f2a6"
+    },
+    {
+      "name": "nationwide-twin.md",
+      "path": "enterprise-knowledge/banking/enterprises/nationwide/Nationwide-Virgin-Money-Enterprise-Twin.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "4e74e31946b378c758a02fd8cfac8d3788baffce"
+    },
+    {
+      "name": "barclays-twin.md",
+      "path": "enterprise-knowledge/banking/enterprises/barclays/Barclays-Enterprise-Twin.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "3e917e4819d642d7f551863604fefa8b7fe1ee17"
+    },
+    {
+      "name": "r3-priority-twins.md",
+      "path": "docs/research/mundara-r3/priority-twins.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "5b8ce96a4503732d5c52839b5d797f3d7bd77849"
+    },
+    {
+      "name": "r3-investigations.md",
+      "path": "docs/research/mundara-r3/investigations.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "ed395b8296057cad55024aa3de027debe722ea7f"
+    },
+    {
+      "name": "typed-catalogue.json",
+      "path": "cios/applications/flora/research_intelligence/public_statement_sources/catalogue.json",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "9f604c75875bacb21ea31305755464113be6619c"
+    },
+    {
+      "name": "starling-twin.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "path": "enterprise-knowledge/banking/enterprises/starling/Starling-Enterprise-Twin.md",
+      "sha": "7a14cec379abb48c6a58c3e60fb997b827093ce1"
+    }
+  ],
+  "read_perimeter": "Current main read; previous Wave 1 and initial six register retained; no duplicate Wave 1. P7.2/7.3 draft plans not authority. Lloyds/easyJet comparator records not modified. All lifecycle statuses retain exact locator; do not equate equal hash with authorization at another URL."
+}

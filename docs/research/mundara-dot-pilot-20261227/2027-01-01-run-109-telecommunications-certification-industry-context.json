@@ -1,0 +1,632 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R109-UKTEL-industry-gap",
+  "group_links": [
+    {
+      "group_id": "R109-UKTEL-F-ONE-AWARDED-20230914",
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-09",
+        "UKTEL-19",
+        "UKTEL-22"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R109-UKTEL-C-PROGRAMME-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-05",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-15",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "About the fund; Accelerating maturity; International outreach"
+        },
+        {
+          "source_id": "R109-UKTEL-S-EVALUATION",
+          "location": "Executive summary; introduction"
+        }
+      ],
+      "text": "DSIT describes a time-limited UK network-R&D intervention to diversify radio-access supply, accelerate interface interoperability and help de-risk operator adoption. The updated 1 April 2026 account says the programme ran until March 2026; the 12 September 2024 evaluation then expected March 2025. The 2020 strategy goal is diversification for resilience/security/competition, not a statutory procurement mandate. Programme scope includes component makers, software/compute vendors, integrators, universities, operator and infrastructure/service partners, public R&D funder, neutral testing facilities and certain international R&D. No claim of full global supply chain, actual industrial GVA or current mandatory network architecture."
+    },
+    {
+      "id": "R109-UKTEL-C-AWARD-COHORT",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R109-UKTEL-F-ONE-AWARDED-20230914"
+      ],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-ONE-ANNOUNCEMENT",
+          "location": "Opening award announcement and Notes to editors"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-AWARDS",
+          "location": "19 project H2 headings and Funding amount / Dates blocks"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "Intro and 20 H3 project cases incl MarK"
+        }
+      ],
+      "text": "On 14 September 2023 government announced grants for 19 successful ONE projects. The dated 9 May 2025 awards register still lists 19 named projects, while the 1 April 2026 case-study page lists 20 project headings including MarK, absent from the 2025 list. MarK is described as ONE-funded and reports that some trials did not progress. Do not treat 19 as the closed cohort or the 20 narrative entries as a revised award count without the authoritative cohort reconciliation. Scope of historical fact group is deliberately limited to 14 September announcement."
+    },
+    {
+      "id": "R109-UKTEL-C-ONE-GRANT-RECONCILIATION",
+      "kind": "analysis",
+      "group_ids": [
+        "R109-UKTEL-F-ONE-AWARDED-20230914"
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "Accelerating maturity / ONE up-to offer"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-ANNOUNCEMENT",
+          "location": "£88 million headline and Notes to editors"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-AWARDS",
+          "location": "All 19 H2 headings, each Funding amount block: MoDE to Sunderland; ECO-TAP printed £2.26 million"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "Intro; DSIT funding amount blocks; MarK case"
+        }
+      ],
+      "text": "Separate amount bases: initial guidance describes an offer up to £80m; 14 September 2023 announcement headline is £88m; sum of the 19 displayed funding amounts in revised 9 May 2025 project schedule is £91.8855846m (simple arithmetic on published figures, one rounded £2.26m input, not precision to pence); April 2026 case study describes approximately £80.5m award funding and contains different project cohort. No confirmed revisions, match-funding treatment or disbursement values. Do not overwrite a historical amount or assume the difference is underspend, loss, private contribution or grant clawback; seek original award and final audited accounts/adjustment bridge. Avoid additive GVA or enterprise revenue attribution."
+    },
+    {
+      "id": "R109-UKTEL-C-FRANC-SELECTION-CHANGE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-FRANC-AWARDS",
+          "location": "Updates to this page, 13 October 2022; list of 14 H2 project entries"
+        },
+        {
+          "source_id": "R109-UKTEL-S-EVALUATION",
+          "location": "Table 2.1 FRANC, 15 selected and 60 change requests across 14 projects"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "Opening case-study account: 14 successful applicants and all 14 projects now concluded"
+        }
+      ],
+      "text": "2024 initial evaluator reports 15 projects selected, with 60 project-change requests across 14 projects observed in the 2023 evaluation. October 2022 award-page update explicitly removed Scalable Optical Fronthaul for 5G OpenRAN from programme. Revised award list has 14 headings; 2026 close account says 14 applicants funded and all 14 concluded. Selected vs retained/funded vs concluded populations differ and date bases are not exact day-level for historic award event; no new closed count forced. Conclusion does not independently certify project success. Track removal lifecycle, not a supplier withdrawal or current insolvency; reconcile event dates and membership with programme management."
+    },
+    {
+      "id": "R109-UKTEL-C-FRANC-FUNDING",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-FRANC-AWARDS",
+          "location": "All 14 H2 project sections, Funding blocks; October 2022 revision"
+        },
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "FRANC competition description, award funding"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "Opening account: government and private funding; project case terms"
+        }
+      ],
+      "text": "Sum of 14 listed revised 2022 displayed project funding amounts is £36.383342m, arithmetic only, not published programme total. Government summary describes £36m awarded and case study describes roughly £36m DSIT and roughly £36m private match. Project-level numbers vary by revision, e.g. Proteus award list £3.718751m vs April 2026 case around £3.3m. Exact cash disbursement, permitted cost shares, private funding actuals and timing remain unknown. No double count or difference inferred as grant recovery; no additive amount alongside overlapping overall programme. No new atomic metric."
+    },
+    {
+      "id": "R109-UKTEL-C-PROGRAMME-BOUNDARY-ECONOMICS",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "About the fund, £250 million description; SONIC commitment"
+        },
+        {
+          "source_id": "R109-UKTEL-S-EVALUATION",
+          "location": "Executive summary, £295.5 million and 11 interventions; notes on capital/resource budgets"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-ANNOUNCEMENT",
+          "location": "Notes to editors on £250 million strategy"
+        }
+      ],
+      "text": "The £250m R&D fund description and 2024 evaluation £295.5m capital programme (with additional £27m resource budget in footnote) differ by scope/date and must not be added. The evaluator also lists £50m plus £249.5m capital announcements, which sum £299.5m rather than stated £295.5m; no automatic correction. Actual funding authorisation, cumulative disbursement, partner-funded costs and scope bridge require original Treasury/department accounts and fund records. Neither announcement nor capital budget is annual economic output/GVA."
+    },
+    {
+      "id": "R109-UKTEL-C-TESTING-AND-ASSURANCE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "Evolving innovation ecosystem: UKTIN; Developing facilities: SONIC Labs, UKTL, NeutrORAN"
+        },
+        {
+          "source_id": "R109-UKTEL-S-EVALUATION",
+          "location": "§3.2.2 / Box 3.1 SONIC, executive summary evidence window"
+        }
+      ],
+      "text": "UKTIN formed in 2022 as an industry-academia-government connector. SONIC Labs, established 2021, is reported jointly operated by Digital Catapult/Ofcom as neutral multi-vendor testing and interoperability facility; 2023 evaluation counted three operating indoor/lab environments, 19 vendors across four cohorts for SONIC-2 and outdoor testing planned, not all sites completed. UK Telecoms Lab opened in 2023 in Solihull, operated by National Physical Laboratory, as independent security, resilience and interoperability test capacity. NeutrORAN in partnership with NEC tested rural shared infrastructure at Cefn Du and Menai Science Park in North Wales. None proves supplier purchase volumes, current facilities capacity, national rollout or certification of vendor products."
+    },
+    {
+      "id": "R109-UKTEL-C-EVALUATION-LIMITS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-05",
+        "UKTEL-10",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-21",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-EVALUATION",
+          "location": "Executive summary methodology; Table 2.1; §3.2.2 and Box 3.1; conclusions and future considerations"
+        }
+      ],
+      "text": "The commissioned 2024 evaluation draws on September–December 2023 evidence, 38 project lead/partner interviews, five unsuccessful bidder interviews, 36 officials, 15 industry representatives including three of four major MNOs, plus 10 of 20 surveyed vendor/integrator organisations. Technology readiness and early process evidence, not representative market sample or investment return. Early grants encountered GFA and collaboration/IP sign-off delays, technical test constraints and programme staffing turnover; some organisations worked at risk, and test facility awareness/capacity limited interaction. The report said definitive economic value-for-money and wider adoption conclusions were premature; anticipated interim 2026/27 and final 2029/30 reviews not verified as published. No causal score or prediction."
+    },
+    {
+      "id": "R109-UKTEL-C-RAN-HARDWARE-MECHANISM",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-07",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "ORanGaN; Secure 5G; Best of British RAN Development; Proteus; Open RAN Advanced Radio Tester"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "5G SWaP+C; Project AURA"
+        }
+      ],
+      "text": "Different roles are evidenced in R&D rather than a sole T1 vendor: ORanGaN brought Inex Microtechnology, Custom Interconnect, Viper RF and Compound Semiconductor Applications Catapult into design, wafer fabrication, packaging and testing of radio components; Secure 5G links Lime Microsystems/Slipstream hardware with Arqit security and Catapult testing. BoB consortium Telet/cellXica/AccelerComm reported a UK-designed working small-cell platform at TRL6. AURA partners Parallel Wireless UK, BT plc and Compound Semiconductor Centre reported prototypes of two active-antenna designs, five of each fabricated/tested; around 30% power improvement is a bounded prototype comparison, not actual network-level energy consumption. Proteus developed hardware-portable software DU, demonstrated prototype in live environment. Project involvement is not commercial supply, volume production or nationwide dependency."
+    },
+    {
+      "id": "R109-UKTEL-C-CLOUD-RIC-AND-CORE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-07",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "Towards AI Powered and Secure Carrier-Grade Open RAN Platform; ARI-5G; UK 5G DU-Volution; 5G DRIVE"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "ARIANE; PerceptRAN; ECO-TAP; DONE"
+        }
+      ],
+      "text": "The case studies distinguish cloud/compute infrastructure, DU and hardware acceleration, RAN Intelligent Controller, test and private/public interconnection. In early carrier-grade platform Microsoft UK/Intel/Capgemini/Edinburgh partners demonstrated Linux/Kubernetes far-edge orchestration with cyber and telemetry functions. ARI-5G names TIP as lead, Accelleran RIC platform, Amdocs/VIAVI use-case applications, Attocore 5G core and BT test facility. Later ARIANE tested multi-vendor RIC application interaction and security interfaces; PerceptRAN (Metaswitch, Edinburgh, Capgemini) reported RIC/AI platform, cloud emulation and testbed. Dorset DONE lab-to-live environment tested Arm-based and other compute combinations; partner lists change by award vs case. Role-based cross-industry dependencies, not a commercial contract map or dependency prevalence."
+    },
+    {
+      "id": "R109-UKTEL-C-VERTICAL-DEMAND-INTERFACES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "5G MoDE; 5G ONE4HDD; BEACH; CORE; FoFORAN"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "5G DRIVE"
+        }
+      ],
+      "text": "Demand/use-case interfaces: MoDE consortium VMO2, Mavenir, VMware and Surrey used temporary Twickenham system for live match traffic; this is a test beside existing service, not permanent deployment or unique subscriber volume. ONE4HDD DTG/Ateme/VMO2/Imaginary Pictures/Surrey trialled portable cell, satellite backhaul and multicast at UK events; over 10,000 attendees is venue population, not network customer count. BEACH Dense Air and West Sussex Council tested shared 4G/5G small-cell deployment on public assets; CORE Cambridge deployment connected local-authority street assets, fibre and cloud core. FoFORAN AMRC/BAE Systems/aql/Safenetics/Dassault/Productive Machines tested factory connectivity, robotics, data and machining use cases. 5G DRIVE lab/live work interlinked private/public systems using SEPP/N32 and reported 30 rural radio units. These are scoped project and demonstration relationships, not named paying customers/contracts or market share."
+    },
+    {
+      "id": "R109-UKTEL-C-NEUTRAL-HOST-AND-RESEARCH-ROLES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "ONE WORD; ON-SIDE; REACH; Sunderland; MarK"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FONRC",
+          "location": "REASON / TUDOR / YO-RAN; partners and dates"
+        },
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "FONRC winners; NeutrORAN"
+        }
+      ],
+      "text": "The ONE WORD consortium included Telet, Neutral Host Networks CIC, IQ Mobile, Radisys UK, cellXica, Virtuser, Antevia, regional councils and Lancaster University; controlled multi-vendor end-to-end prototype, not a national wholesale service. Sunderland prototype combined venue/public authority, Boldyn and software infrastructure; MarK reported working prototypes even though some demonstrations did not proceed. Future network research winner list identifies Bristol REASON (including major equipment vendors, BT, BBC and SMEs), Surrey TUDOR (terrestrial and airborne/satellite research including OneWeb and NPL) and York/Sheffield YO-RAN (including AQL, Cellnex, Radio Design and Slipstream). These FONRC winner-stage plans are distinct from actual trial outputs. Distinguish regional neutral-host roles, equipment suppliers, hosted services, academia, venues and asset holders; no presumed existing canonical entities."
+    },
+    {
+      "id": "R109-UKTEL-C-PARTNER-AND-COHORT-CONFLICTS",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-07",
+        "UKTEL-09",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-FRANC-AWARDS",
+          "location": "UK 5G DU-Volution; ECORAN partner names; award revision notes"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "DU-Volution; ECORAN project case and dates"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-AWARDS",
+          "location": "DONE, BEACH and ARIANE funding and partner list; 19 headings"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "DONE, BEACH, ARIANE and added MarK; 20 headings"
+        }
+      ],
+      "text": "Exact partner perimeter changes across lifecycle. DU-Volution case reports ADVA merged with Adtran early 2023, CommAgility left early 2023, Parallel Wireless joined mid-2023; retain historical identities and separate current corporate/legal binding. ECORAN 2022 winners page lists University of Leeds and Ultracell but 2026 case page lists King’s College London and Ultracell; resolve via grant agreement/final report, not assume transfer. DONE award list includes Vodafone and Illuminate not on case list. BEACH award/case partner lists differ; ARIANE 2025 lists non-funded Adtran while case list omits it. ONE 20 narrative entries vs 19 award listing remain explicit unresolved membership. Do not treat non-funded participants as grant recipients or absent participant as withdrawal without original state."
+    },
+    {
+      "id": "R109-UKTEL-C-FUNDING-AND-ROLE-SCHEDULE",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-05",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-18",
+        "UKTEL-20",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "Programme goals and interventions; UKTIN / SONIC / UKTL"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "MoDE, BEACH, CORE, FoFORAN, ONE WORD and AURA"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "ORanGaN, ARI-5G, 5G DRIVE, Proteus"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FONRC",
+          "location": "REASON / TUDOR / YO-RAN partners"
+        }
+      ],
+      "text": "P6.1/P6.2 non-additive role/dependency partition: (1) telecom operators and shared/neutral-host operators; (2) signal hardware and radio components; (3) software DU/RIC/core, compute, cloud and cyber; (4) test/integration/assurance; (5) research/standards coordination; (6) property/assets and venue/manufacturing/private network users; (7) public strategic funding/regulatory oversight. Role evidence occurs at consortium and prototype layers, not mutually exclusive legal enterprises, market-share positions, supply contracts or SIC establishments. Semiconductor manufacture and cloud/IT/software can lie in Technology rather than Telecommunications SIC; council assets and venue operators belong to other industries. UK R&D grant transfer is not additive to supplier/recipient output nor GVA. No automatic official industry renaming, workbook access or production partition."
+    },
+    {
+      "id": "R109-UKTEL-C-OUTCOME-CURRENTNESS",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-10",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-21",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-EVALUATION",
+          "location": "Impact and economic evaluation limitations"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "AURA, SCONDA, REACH, MarK"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "BoB, 5G DRIVE, ORanGaN"
+        },
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "Programme concluded March 2026"
+        }
+      ],
+      "text": "Demonstrator metrics are not whole sector KPIs: threshold, approximate energy/latency/availability and pilot traffic, emergency call lower bounds, TRL readiness measures and uncertain revisions retained as contextual only. No independently reviewed actual mass adoption, geographic/cost/quality comparator, lifetime operating costs, commercial repeatability, distinct supplier market-share or operator actual dependency shares; no full 3 annual plus latest interim uniform national financial series captured in this mission. Need latest official market data and intervention-specific audited outcome/accounting series, original project closure reports and independent current assessment. No non-applicability assumed."
+    },
+    {
+      "id": "R109-UKTEL-C-PRESENTATION",
+      "kind": "presentation",
+      "group_ids": [
+        "R109-UKTEL-F-ONE-AWARDED-20230914"
+      ],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "Intervention roles"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-ANNOUNCEMENT",
+          "location": "19 award cohort"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-AWARDS",
+          "location": "Award list and dates"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "20 case entries, project outcomes"
+        },
+        {
+          "source_id": "R109-UKTEL-S-EVALUATION",
+          "location": "Box 3.1 and methodology limitations"
+        }
+      ],
+      "text": "After independent acceptance, Landscape: explicit award-event marker (19 projects, Sep 2023) and separate project lifecycle paths for grant/partner/test/case/market uptake, no falsely quantitative Sankey or stitched curve. Inside: role-layer map from components through DU/RIC/core, integration/test, operator and venue/private networks. Use icons/lines labelled consortium/testing relationship; no signed contracts/implied suppliers. Forces: dated 2020 strategy, 2023 interim evaluation evidence, 2024 publication and 2026 closure context; show actual and ambition separately, no score or forecasts. Drill down to original revision, project section, actual vs proposed outcome, funding-basis and population conflicts. No native graphic or view served by this research."
+    },
+    {
+      "id": "R109-UKTEL-C-INFERENCE",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-EVALUATION",
+          "location": "Process and impact evaluation; Box 3.1"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "ARI-5G/DU and hardware role evidence"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "ARIANE, DONE and ONE WORD outcomes"
+        }
+      ],
+      "text": "Independent-testable inference: moving from integrated RAN hardware/software to multi-vendor components may expand choice but shifts integration, interoperability, system-security, testing and support/accountability burdens. Available evidence documents technical capability and test-environment frictions, not causal competitive effects. Investigate total cost of ownership, failure/incident responsibility, procurement terms, deployment lead times, performance benchmarks and real operator supplier shares before a model or PESTLE/Five Forces judgement."
+    },
+    {
+      "id": "R109-UKTEL-C-HELD-EVIDENCE-AND-NEXT",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-21",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "HTML main text and original capture bytes; cross-strand SHA reconciliation in detailed source manifest"
+        }
+      ],
+      "text": "Source-owner/currentness/rights, independent theme-level novelty, exact canonical role/enterprise and industry scope binding, actual funding/contract/lifecycle and comparative statistics, official classification partition, analytical evidence and native readback all remain open. The prior query-bearing ONS workbook remains held; an exploratory alternative VAT ODS showed linked external content, not followed/replayed or used, and not the named ONS workbook. No new Source alias or fact from that exploratory ODS. No current accepted independent certification/assessment readback. No research-raised certificate or promotion; obtain original approved Source operation/purpose/audience and accepted reviewer readbacks for each stage. Cross-strand Future RAN case-study clean URL raw bytes differed (two exact capture digests in detailed manifest), though normalized main text matches. Retain related contextual research under revision-stability HOLD; no atomic group uses this original. Independent immutable revision and source rights review required."
+    },
+    {
+      "id": "R109-UKTEL-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [
+        "R109-UKTEL-F-ONE-AWARDED-20230914"
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-21",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "source_refs": [],
+      "text": "Next independent researcher: reconcile 15 selected vs 14 revised FRANC grants and 19 ONE original award vs 20 named 2026 cases using exact grant programme ledger and dates; reconcile 2022/25 award amounts vs 2026 reported grant values and audited payments; obtain unresolved technology test metrics/reporting bases and current supplier/customer/contract lifecycle evidence; locate published interim/final independent evaluation and actual market penetration/competition series with complete denominator and periods; validate three annual plus current interim industry economics separately, approved role population, legal identity and SIC overlap; retain earlier USO and other gaps unchanged. Independent Source, canonical, model, served and certification reviews remain separate."
+    }
+  ]
+}

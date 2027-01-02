@@ -1,0 +1,347 @@
+{
+  "run_index": 105,
+  "wave": 7,
+  "slot_local": "2027-01-01T13:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+  "exact_expected_parent": "4d7c9b02046368194b34f9ab7401e268e7577da8",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only; all candidate and context layers subject to independent review. No Source admission, permission expansion, canonical/model/served mutation, certification, integration, release or deployment.",
+  "P6_1": {
+    "current_taxonomy": "H51 air transport, H52 wider multimodal support; related C/K/N, no official weights for commercial aviation enabling roles. UK scope and corporate group results distinct; no addition of global revenue, turnover, passenger counts, regulator or ADR flows to GVA. Preserve ONS workbook hold.",
+    "role_census": {
+      "historical_audit_ref": {
+        "tree": 0,
+        "path": "docs/flora-runtime/mundara-p72/profile-audit.csv",
+        "ref": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+        "blob": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+        "bytes": 44510,
+        "local": "r105-final/auth/0-docs__flora-runtime__mundara-p72__profile-audit.csv",
+        "src": "r104-final/auth/0-docs__flora-runtime__mundara-p72__profile-audit.csv"
+      },
+      "entries": [
+        {
+          "profile": "British Airways",
+          "route": "/mundara/uk/aviation/british-airways",
+          "role": "Airlines",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "Heathrow",
+          "route": "/mundara/uk/aviation/heathrow",
+          "role": "Airports",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "Rolls-Royce Civil Aerospace",
+          "route": "/mundara/uk/aviation/rolls-royce-civil-aerospace",
+          "role": "Aircraft and engine services",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "NATS",
+          "route": "/mundara/uk/aviation/nats",
+          "role": "Air navigation services",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "London Stansted Airport",
+          "route": "/mundara/uk/aviation/london-stansted",
+          "role": "Airports",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "London Luton Airport",
+          "route": "/mundara/uk/aviation/london-luton",
+          "role": "Airports",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "Ryanair Holdings",
+          "route": "/mundara/uk/aviation/ryanair",
+          "role": "Airlines",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "Virgin Atlantic",
+          "route": "/mundara/uk/aviation/virgin-atlantic",
+          "role": "Airlines",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "London Gatwick",
+          "route": "/mundara/uk/aviation/gatwick",
+          "role": "Airports",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "Manchester Airports Group",
+          "route": "/mundara/uk/aviation/mag",
+          "role": "Airport groups",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "Menzies Aviation",
+          "route": "/mundara/uk/aviation/menzies",
+          "role": "Ground handling, cargo and fuel services",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "Civil Aviation Authority",
+          "route": "/mundara/uk/aviation/caa",
+          "role": "Regulation and oversight",
+          "audit_depth_label": "Focused"
+        },
+        {
+          "profile": "easyJet",
+          "route": "/mundara/uk/aviation/easyjet",
+          "role": "Native reference/provider",
+          "audit_depth_label": "Detailed"
+        }
+      ],
+      "role_counts": {
+        "Airlines": 3,
+        "Airports": 4,
+        "Aircraft and engine services": 1,
+        "Air navigation services": 1,
+        "Airport groups": 1,
+        "Ground handling, cargo and fuel services": 1,
+        "Regulation and oversight": 1,
+        "Native reference/provider": 1
+      },
+      "new_candidate_context_refs": [
+        "R105-UKA-C-PERIMETER",
+        "R105-UKA-C-ROLE-POPULATION",
+        "R105-UKA-C-ECONOMIC-MECHANISM",
+        "R105-UKA-C-DETERMINATION",
+        "R105-UKA-C-DEPENDENCIES",
+        "R105-UKA-C-HEATHROW-RELATION",
+        "R105-UKA-C-ACCOUNTABILITY",
+        "R105-UKA-C-LVP",
+        "R105-UKA-C-MAVIS",
+        "R105-UKA-C-QVA",
+        "R105-UKA-C-QVA-UNIT-HOLD",
+        "R105-UKA-C-TAF",
+        "R105-UKA-C-HEL",
+        "R105-UKA-C-SKILL",
+        "R105-UKA-C-TREND",
+        "R105-UKA-C-GRIB-HOLD",
+        "R105-UKA-C-LATEST-HOLD",
+        "R105-UKA-C-NR28",
+        "R105-UKA-C-AGGREGATION",
+        "R105-UKA-C-FORCES",
+        "R105-UKA-C-PRESENT",
+        "R105-UKA-C-REMAINING"
+      ],
+      "qualification": "Historical static audit roles only, not live depth or approved economic universe. Official SIC distinct from service relationships; no additive GVA, no certification."
+    },
+    "candidate_source_references": [
+      "R105-UKA-C-PERIMETER",
+      "R105-UKA-C-ROLE-POPULATION",
+      "R105-UKA-C-ECONOMIC-MECHANISM",
+      "R105-UKA-C-DETERMINATION",
+      "R105-UKA-C-DEPENDENCIES",
+      "R105-UKA-C-HEATHROW-RELATION",
+      "R105-UKA-C-ACCOUNTABILITY",
+      "R105-UKA-C-LVP",
+      "R105-UKA-C-MAVIS",
+      "R105-UKA-C-QVA",
+      "R105-UKA-C-QVA-UNIT-HOLD",
+      "R105-UKA-C-TAF",
+      "R105-UKA-C-HEL",
+      "R105-UKA-C-SKILL",
+      "R105-UKA-C-TREND",
+      "R105-UKA-C-GRIB-HOLD",
+      "R105-UKA-C-LATEST-HOLD",
+      "R105-UKA-C-NR28",
+      "R105-UKA-C-AGGREGATION",
+      "R105-UKA-C-FORCES",
+      "R105-UKA-C-PRESENT",
+      "R105-UKA-C-REMAINING"
+    ],
+    "next": "Independent taxonomy/geographic scope, value-added and contribution denominator review."
+  },
+  "P6_2": {
+    "native_targets": "Landscape entity/role and geography, Inside legal reporting scope and operating mechanisms, Forces conditional changes with evidence drill-down. No runtime mutation.",
+    "strand_handoffs": {
+      "EZJ": [
+        "2027-01-01-run-105-aviation-certification-easyjet-handover.md",
+        "2027-01-01-run-105-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+        "2027-01-01-run-105-aviation-certification-easyjet-summary.json"
+      ],
+      "BA": [
+        "2027-01-01-run-105-aviation-certification-british-airways-summary.json",
+        "2027-01-01-run-105-aviation-certification-british-airways-handover.md",
+        "2027-01-01-run-105-aviation-certification-british-airways-requirements-and-field-gap-matrix.json"
+      ],
+      "UKA": [
+        "2027-01-01-run-105-aviation-certification-industry-handover.md",
+        "2027-01-01-run-105-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "2027-01-01-run-105-aviation-certification-industry-summary.json"
+      ]
+    },
+    "candidate_visuals": [
+      {
+        "strand": "EZJ",
+        "id": "R105-EZY-C-26",
+        "kind": "presentation",
+        "classification": "recommendation",
+        "record": {
+          "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+          "json_pointer": "$.context_items[25]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R105-EZY-S-IMPACT24",
+            "location": "pp11,13,16–17"
+          },
+          {
+            "source_id": "R105-EZY-S-IMPACT25",
+            "location": "pp8,10–11,17,21,23,28"
+          }
+        ],
+        "requirement_ids": [
+          "R75-EZJ-F04",
+          "R75-EZJ-F08",
+          "R75-EZJ-F10",
+          "R75-EZJ-F11",
+          "R75-EZJ-F12",
+          "R75-EZJ-F16",
+          "R75-EZJ-F18",
+          "R75-EZJ-F19",
+          "R75-EZJ-F21",
+          "R75-EZJ-F23",
+          "R75-EZJ-F24",
+          "R75-EZJ-F29",
+          "R75-EZJ-P03",
+          "R75-EZJ-P05",
+          "R75-EZJ-P06",
+          "R75-EZJ-P07",
+          "R75-EZJ-M02",
+          "R75-EZJ-M03",
+          "R75-EZJ-M04",
+          "R75-EZJ-M06",
+          "R75-EZJ-M19",
+          "R75-EZJ-M20"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "BA",
+        "id": "R105-BA-C15",
+        "kind": "presentation",
+        "classification": "recommendation",
+        "record": {
+          "artifact": "2027-01-01-run-105-aviation-certification-british-airways-context.json",
+          "json_pointer": "$.context_items[14]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R105-BA-S-GGSREG",
+            "location": "Company identity/SIC"
+          },
+          {
+            "source_id": "R105-BA-S-GGSPSC",
+            "location": "BA PSC band"
+          },
+          {
+            "source_id": "R105-BA-S-GGSOFFICERS",
+            "location": "Active directors"
+          },
+          {
+            "source_id": "R105-BA-S-GGSBRANDS",
+            "location": "GGS/CallBA roles"
+          },
+          {
+            "source_id": "R105-BA-S-DNATA",
+            "location": "Newark award"
+          },
+          {
+            "source_id": "R105-BA-S-MENZIES",
+            "location": "Islamabad award"
+          }
+        ],
+        "requirement_ids": [
+          "R75-BA-F01",
+          "R75-BA-F02",
+          "R75-BA-F03",
+          "R75-BA-F04",
+          "R75-BA-F08",
+          "R75-BA-F10",
+          "R75-BA-F11",
+          "R75-BA-F12",
+          "R75-BA-F18",
+          "R75-BA-F19",
+          "R75-BA-F22",
+          "R75-BA-F29",
+          "R75-BA-P01",
+          "R75-BA-P03",
+          "R75-BA-P04",
+          "R75-BA-P06",
+          "R75-BA-M01",
+          "R75-BA-M02",
+          "R75-BA-M03",
+          "R75-BA-M04",
+          "R75-BA-M20"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "UKA",
+        "id": "R105-UKA-C-PRESENT",
+        "kind": "presentation",
+        "classification": "recommendation",
+        "record": {
+          "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+          "json_pointer": "$.context_items[20]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R105-UKA-S-decision",
+            "location": "p.9 service dependencies; p.11 Table 2.2"
+          },
+          {
+            "source_id": "R105-UKA-S-jan26",
+            "location": "p.11 TAF timeliness and p.13 HeliBrief uptime"
+          },
+          {
+            "source_id": "R105-UKA-S-heathrow",
+            "location": "Contract renewal release"
+          }
+        ],
+        "requirement_ids": [
+          "UKA-03",
+          "UKA-04",
+          "UKA-05",
+          "UKA-06",
+          "UKA-09",
+          "UKA-11",
+          "UKA-12",
+          "UKA-13",
+          "UKA-14",
+          "UKA-15",
+          "UKA-16",
+          "UKA-17",
+          "UKA-18",
+          "UKA-19",
+          "UKA-20",
+          "UKA-21",
+          "UKA-22",
+          "UKA-23",
+          "UKA-24"
+        ],
+        "group_ids": [
+          "R105-UKA-G-TAF-2025-10",
+          "R105-UKA-G-TAF-2025-11",
+          "R105-UKA-G-TAF-2025-12",
+          "R105-UKA-G-TAF-2026-01",
+          "R105-UKA-G-HEL-2025-11",
+          "R105-UKA-G-HEL-2025-12",
+          "R105-UKA-G-HEL-2026-01"
+        ]
+      }
+    ],
+    "boundary": "No automatic source, model, screen, maturity, certification or integration; separate independent HUS and native QA."
+  }
+}

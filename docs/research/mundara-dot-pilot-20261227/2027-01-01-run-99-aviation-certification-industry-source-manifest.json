@@ -1,0 +1,646 @@
+{
+  "run_index": 99,
+  "wave": 7,
+  "slot_local": "2027-01-01T07:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only candidate; no Source admission, permission, canonical, model, served, deployment or certification action.",
+  "sources": [
+    {
+      "source_id": "R99-UKA-S-Y2023",
+      "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/passenger-complaints/2023/",
+      "sha256": "c398429b8b06375a46a539cd48f1496f66ce0bacdf7305b992f29bcf4d39d2ba",
+      "publisher": "UK Civil Aviation Authority",
+      "title": "UK passenger complaints 2023",
+      "document_date": "Undated mutable index captured 1 Jan 2027; revision note 14 May 2026",
+      "reporting_period": "FY23 and 2023 quarters; page methodology",
+      "scope": "Official discovery metadata and exact period basis only",
+      "retrieval_date": "2027-01-01",
+      "retrieval_response_date": "Fri, 01 Jan 2027 07:07:32 GMT",
+      "locator": "Complaints statistics for 2023; FY23 PDF link; Data interpretation notes 3–8",
+      "bytes": 36642,
+      "status": "candidate_not_admitted",
+      "operation": "Bounded public factual research and candidate paraphrase/metric capture only; no publication, redistribution, corpus ingestion, Source admission or access expansion.",
+      "rights": "Same literal URL as retained R27 exact revision (different digest); contextual metadata revalidation only. No new substantive claim counted.",
+      "lifecycle": "No independent accepted CIOS lifecycle or owner eligibility established; retain actual prior statuses and exact revision.",
+      "limitations": "Measurement scopes and periods as specified; scheme/provider populations may differ by year; no causality, GVA, or new enterprise inferred. Exact current permission, canonical scope and independent review required.",
+      "revision_relation": "contextual same-URL revalidation only",
+      "prior_screen": [
+        {
+          "file": "r99-screen/pairs.jsonl",
+          "row": 324,
+          "record": {
+            "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/passenger-complaints/2023/",
+            "sha256": "22d49dc0680225274222d6d47dfc7fe9ea64f09e6fc455f8d2f7b4340d2032f3",
+            "source_id": null,
+            "pair_ref": "AV-RP-26044f8c14b7b9348a8405",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+            "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+            "pointer": "$.records[323]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json#$.records[323]"
+          }
+        }
+      ]
+    },
+    {
+      "source_id": "R99-UKA-S-Y2024",
+      "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/passenger-complaints/2024/",
+      "sha256": "8f6962fac537580b071602d7edc4461fbd606aeeb5011b09038de1b1e608bb01",
+      "publisher": "UK Civil Aviation Authority",
+      "title": "UK passenger complaints 2024",
+      "document_date": "Undated mutable index captured 1 Jan 2027; revision note 14 May 2026",
+      "reporting_period": "FY24 and 2024 quarters; page methodology",
+      "scope": "Official discovery metadata and exact period basis only",
+      "retrieval_date": "2027-01-01",
+      "retrieval_response_date": "Fri, 01 Jan 2027 07:07:32 GMT",
+      "locator": "Complaints statistics for 2024; FY24 link; Data interpretation notes",
+      "bytes": 36642,
+      "status": "candidate_not_admitted",
+      "operation": "Bounded public factual research and candidate paraphrase/metric capture only; no publication, redistribution, corpus ingestion, Source admission or access expansion.",
+      "rights": "Same literal URL as retained R27 exact revision (different digest); contextual metadata revalidation only.",
+      "lifecycle": "No independent accepted CIOS lifecycle or owner eligibility established; retain actual prior statuses and exact revision.",
+      "limitations": "Measurement scopes and periods as specified; scheme/provider populations may differ by year; no causality, GVA, or new enterprise inferred. Exact current permission, canonical scope and independent review required.",
+      "revision_relation": "contextual same-URL revalidation only",
+      "prior_screen": [
+        {
+          "file": "r99-screen/pairs.jsonl",
+          "row": 325,
+          "record": {
+            "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/passenger-complaints/2024/",
+            "sha256": "1f7d8301f7237950155256bd6ac30fe566171bbad5d765ec3a44b47bfe30ee55",
+            "source_id": null,
+            "pair_ref": "AV-RP-e395e808b0fa238f437842",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+            "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+            "pointer": "$.records[324]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json#$.records[324]"
+          }
+        }
+      ]
+    },
+    {
+      "source_id": "R99-UKA-S-reviewland",
+      "url": "https://www.caa.co.uk/data-and-publications/publications/documents/content/cap3211/",
+      "sha256": "35787f802d948c5133a3c0a69188a8b42dd19873f828795654ac3c2006a38e36",
+      "publisher": "UK Civil Aviation Authority",
+      "title": "CAP3211: Review of the CAA’s two approved ADR schemes and of the experiences of consumers using ADR",
+      "document_date": "2026-02-10 listed version 1; mutable note refers to 6 April 2026 transition; page retrieved 1 Jan 2027",
+      "reporting_period": "Publication/current policy status as retrieved",
+      "scope": "CAA version metadata and CAA initial commentary on reviewer recommendations",
+      "retrieval_date": "2027-01-01",
+      "retrieval_response_date": "Fri, 01 Jan 2027 07:07:32 GMT",
+      "locator": "Version 1; Version date; CAA initial comments; note on DMCCA date",
+      "bytes": 29702,
+      "status": "candidate_not_admitted",
+      "operation": "Bounded public factual research and candidate paraphrase/metric capture only; no publication, redistribution, corpus ingestion, Source admission or access expansion.",
+      "rights": "Public mutable page. CAA policy review does not establish actual implementation or Source currentness.",
+      "lifecycle": "No independent accepted CIOS lifecycle or owner eligibility established; retain actual prior statuses and exact revision.",
+      "limitations": "Measurement scopes and periods as specified; scheme/provider populations may differ by year; no causality, GVA, or new enterprise inferred. Exact current permission, canonical scope and independent review required.",
+      "revision_relation": "distinct original; independent semantic novelty remains open",
+      "prior_screen": []
+    },
+    {
+      "source_id": "R99-UKA-S-process",
+      "url": "https://www.caa.co.uk/commercial-industry/airlines/alternative-dispute-resolution/",
+      "sha256": "bece4b5759b0bf781088405a0a72ceee7df8bb46a71ebd76f9a4b2575ce4c298",
+      "publisher": "UK Civil Aviation Authority",
+      "title": "Alternative dispute resolution (airline guidance)",
+      "document_date": "Undated; note states 6 April 2026 transition; captured 1 Jan 2027",
+      "reporting_period": "Guidance snapshot",
+      "scope": "CAA airline-facing disclosure and escalation practices, no specific operator compliance or contract",
+      "retrieval_date": "2027-01-01",
+      "retrieval_response_date": "Fri, 01 Jan 2027 07:07:38 GMT",
+      "locator": "Important information for airlines and airports; deadlock guidance; DMCCA note",
+      "bytes": 26506,
+      "status": "candidate_not_admitted",
+      "operation": "Bounded public factual research and candidate paraphrase/metric capture only; no publication, redistribution, corpus ingestion, Source admission or access expansion.",
+      "rights": "Public page, candidate only. No legal advice or claim of current statutory clause without independent review.",
+      "lifecycle": "No independent accepted CIOS lifecycle or owner eligibility established; retain actual prior statuses and exact revision.",
+      "limitations": "Measurement scopes and periods as specified; scheme/provider populations may differ by year; no causality, GVA, or new enterprise inferred. Exact current permission, canonical scope and independent review required.",
+      "revision_relation": "distinct original; independent semantic novelty remains open",
+      "prior_screen": []
+    },
+    {
+      "source_id": "R99-UKA-S-consumer",
+      "url": "https://www.caa.co.uk/about-us/make-a-report-or-complaint/make-a-complaint/complaints-about-airlines-or-airports/",
+      "sha256": "a10018bb5d847c7bd2872d3536b023302ce2e4e556555edec5c45680b4d55074",
+      "publisher": "UK Civil Aviation Authority",
+      "title": "Complaints about airlines or airports",
+      "document_date": "Undated; note states 6 April 2026 transition; captured 1 Jan 2027",
+      "reporting_period": "Guidance snapshot",
+      "scope": "CAA consumer-facing complaints route, third-party claims intermediaries and PACT vs ADR",
+      "retrieval_date": "2027-01-01",
+      "retrieval_response_date": "Fri, 01 Jan 2027 07:07:38 GMT",
+      "locator": "Complaint escalation routes; Claims agencies; DMCCA note",
+      "bytes": 25960,
+      "status": "candidate_not_admitted",
+      "operation": "Bounded public factual research and candidate paraphrase/metric capture only; no publication, redistribution, corpus ingestion, Source admission or access expansion.",
+      "rights": "Public page, candidate only. No agency contract, fees or named customer assumed.",
+      "lifecycle": "No independent accepted CIOS lifecycle or owner eligibility established; retain actual prior statuses and exact revision.",
+      "limitations": "Measurement scopes and periods as specified; scheme/provider populations may differ by year; no causality, GVA, or new enterprise inferred. Exact current permission, canonical scope and independent review required.",
+      "revision_relation": "distinct original; independent semantic novelty remains open",
+      "prior_screen": []
+    },
+    {
+      "source_id": "R99-UKA-S-FY23",
+      "url": "https://www.caa.co.uk/Documents/Download/10326/4e5495c9-10de-4ab7-9978-05ec41ffcce1/257",
+      "sha256": "fa9720290242905a282cb47e7a838c15a913856d61c1a3bd0fcc2249d4e341d0",
+      "publisher": "UK Civil Aviation Authority",
+      "title": "Passenger Complaints Data FY23 (Q2 2022–Q1 2023)",
+      "document_date": "Original precise publication date unstated; CAA annual index reports Q1 2023–Q4 2025 update 14 May 2026; PDF creation 2026-05-12 (metadata only)",
+      "reporting_period": "2022-04-01/2023-03-31",
+      "scope": "UK CAA-published scheme/provider subtotals across respective participants; not all complaints to airlines",
+      "retrieval_date": "2027-01-01",
+      "retrieval_response_date": "Fri, 01 Jan 2027 07:07:46 GMT",
+      "locator": "p.1 Total CDRL and CEDR; p.2 Total PACT; distinct opening and closure columns",
+      "bytes": 540021,
+      "status": "candidate_not_admitted",
+      "operation": "Bounded public factual research and candidate paraphrase/metric capture only; no publication, redistribution, corpus ingestion, Source admission or access expansion.",
+      "rights": "Printed Official-Public unrestricted distribution statement; independent rights, audience, operation, source identity and lifecycle still pending.",
+      "lifecycle": "No independent accepted CIOS lifecycle or owner eligibility established; retain actual prior statuses and exact revision.",
+      "limitations": "Measurement scopes and periods as specified; scheme/provider populations may differ by year; no causality, GVA, or new enterprise inferred. Exact current permission, canonical scope and independent review required.",
+      "revision_relation": "distinct original; independent semantic novelty remains open",
+      "prior_screen": []
+    },
+    {
+      "source_id": "R99-UKA-S-FY24",
+      "url": "https://www.caa.co.uk/Documents/Download/12041/7ebb2602-44d3-4317-878e-a3ab98d8cae8/295",
+      "sha256": "f75bbe5b3f7fde51f34299a003024677319670b126ac80d47741709e95c28566",
+      "publisher": "UK Civil Aviation Authority",
+      "title": "Passenger Complaints Data FY24 (Q2 2023–Q1 2024)",
+      "document_date": "Original precise publication date unstated; CAA annual index reports update 14 May 2026; PDF creation 2026-05-12 (metadata only)",
+      "reporting_period": "2023-04-01/2024-03-31",
+      "scope": "UK CAA-published scheme/provider subtotals; same-period source-level corroboration of R27",
+      "retrieval_date": "2027-01-01",
+      "retrieval_response_date": "Fri, 01 Jan 2027 07:07:45 GMT",
+      "locator": "pp.1–2 Total CDRL/CEDR/PACT rows",
+      "bytes": 421378,
+      "status": "candidate_not_admitted",
+      "operation": "Bounded public factual research and candidate paraphrase/metric capture only; no publication, redistribution, corpus ingestion, Source admission or access expansion.",
+      "rights": "Printed Official-Public unrestricted distribution; still candidate. No duplicated append.",
+      "lifecycle": "No independent accepted CIOS lifecycle or owner eligibility established; retain actual prior statuses and exact revision.",
+      "limitations": "Measurement scopes and periods as specified; scheme/provider populations may differ by year; no causality, GVA, or new enterprise inferred. Exact current permission, canonical scope and independent review required.",
+      "revision_relation": "distinct original; independent semantic novelty remains open",
+      "prior_screen": []
+    },
+    {
+      "source_id": "R99-UKA-S-FY25",
+      "url": "https://www.caa.co.uk/Documents/Download/24023/6a8eb4e0-7f5d-4b15-9401-179b3fcbda81/297",
+      "sha256": "d9da84d37b859ff2593126f6f578ae24b82eb751cc5c694622f5c710bd14c7a6",
+      "publisher": "UK Civil Aviation Authority",
+      "title": "Passenger Complaints Data FY25 (Q2 2024–Q1 2025)",
+      "document_date": "Original precise publication date unstated; CAA annual index reports update 14 May 2026; PDF creation 2026-05-14 (metadata only)",
+      "reporting_period": "2024-04-01/2025-03-31",
+      "scope": "UK CAA-published scheme/provider subtotals; same-period source-level corroboration of R27",
+      "retrieval_date": "2027-01-01",
+      "retrieval_response_date": "Fri, 01 Jan 2027 07:07:46 GMT",
+      "locator": "pp.1–2 Total CDRL/CEDR/PACT rows",
+      "bytes": 424416,
+      "status": "candidate_not_admitted",
+      "operation": "Bounded public factual research and candidate paraphrase/metric capture only; no publication, redistribution, corpus ingestion, Source admission or access expansion.",
+      "rights": "Printed Official-Public unrestricted distribution; still candidate. No duplicate append.",
+      "lifecycle": "No independent accepted CIOS lifecycle or owner eligibility established; retain actual prior statuses and exact revision.",
+      "limitations": "Measurement scopes and periods as specified; scheme/provider populations may differ by year; no causality, GVA, or new enterprise inferred. Exact current permission, canonical scope and independent review required.",
+      "revision_relation": "distinct original; independent semantic novelty remains open",
+      "prior_screen": []
+    },
+    {
+      "source_id": "R99-UKA-S-review",
+      "url": "https://www.caa.co.uk/publication/download/26884",
+      "sha256": "f55d1e44e3635f6704eefa5743385238609b5dc2713f3ea9f4af7a887dc1ffa8",
+      "publisher": "UK Civil Aviation Authority; commissioned author Dr Gavin McBurnie",
+      "title": "CAP3211 Review of the CAA’s two approved ADR schemes and of the experiences of consumers using ADR",
+      "document_date": "2026-02-10 official version 1 index; document title page February 2026",
+      "reporting_period": "FY2024/25 reported scheme data; fieldwork 2025; Feb 2026 review",
+      "scope": "Independent commissioned reviewer Dr Gavin McBurnie, UK aviation dispute-resolution services of the two approved providers; not provider audit or complete airline customer flow",
+      "retrieval_date": "2027-01-01",
+      "retrieval_response_date": "Fri, 01 Jan 2027 07:07:45 GMT",
+      "locator": "Printed pp.8–10 executive summary/recommendations; 15–17 methodology; 19–23 Tables 4–7; 40–41 satisfaction; 42–49 timeliness; 51–58 skills/QA; 60–67 complaints and independent assessment",
+      "bytes": 988199,
+      "status": "candidate_not_admitted",
+      "operation": "Bounded public factual research and candidate paraphrase/metric capture only; no publication, redistribution, corpus ingestion, Source admission or access expansion.",
+      "rights": "Public CAA original. Third-party commissioned report; no raw redistribution, protected text, or permission assumed. Review is limited sample and historic framework.",
+      "lifecycle": "No independent accepted CIOS lifecycle or owner eligibility established; retain actual prior statuses and exact revision.",
+      "limitations": "Measurement scopes and periods as specified; scheme/provider populations may differ by year; no causality, GVA, or new enterprise inferred. Exact current permission, canonical scope and independent review required.",
+      "revision_relation": "distinct original; independent semantic novelty remains open",
+      "prior_screen": []
+    }
+  ],
+  "capture_attempts": [
+    {
+      "key": "Y2023",
+      "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/passenger-complaints/2023/",
+      "sha256": "c398429b8b06375a46a539cd48f1496f66ce0bacdf7305b992f29bcf4d39d2ba",
+      "status": "candidate_not_admitted",
+      "bytes": 36642,
+      "current_screen_matches": [
+        {
+          "file": "r99-screen/pairs.jsonl",
+          "row": 324,
+          "record": {
+            "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/passenger-complaints/2023/",
+            "sha256": "22d49dc0680225274222d6d47dfc7fe9ea64f09e6fc455f8d2f7b4340d2032f3",
+            "source_id": null,
+            "pair_ref": "AV-RP-26044f8c14b7b9348a8405",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+            "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+            "pointer": "$.records[323]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json#$.records[323]"
+          }
+        }
+      ],
+      "disposition": "exact indexed candidate source (not admitted; no original document published)"
+    },
+    {
+      "key": "Y2024",
+      "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/passenger-complaints/2024/",
+      "sha256": "8f6962fac537580b071602d7edc4461fbd606aeeb5011b09038de1b1e608bb01",
+      "status": "candidate_not_admitted",
+      "bytes": 36642,
+      "current_screen_matches": [
+        {
+          "file": "r99-screen/pairs.jsonl",
+          "row": 325,
+          "record": {
+            "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/passenger-complaints/2024/",
+            "sha256": "1f7d8301f7237950155256bd6ac30fe566171bbad5d765ec3a44b47bfe30ee55",
+            "source_id": null,
+            "pair_ref": "AV-RP-e395e808b0fa238f437842",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+            "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+            "pointer": "$.records[324]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json#$.records[324]"
+          }
+        }
+      ],
+      "disposition": "exact indexed candidate source (not admitted; no original document published)"
+    },
+    {
+      "key": "Y2025",
+      "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/passenger-complaints/2025/",
+      "sha256": "6c8150c39af5c8a1eb24640358d69386fe82baeda6672d77360a16700be24aba",
+      "status": "candidate_not_admitted",
+      "bytes": 36748,
+      "current_screen_matches": [
+        {
+          "file": "r99-screen/pairs.jsonl",
+          "row": 326,
+          "record": {
+            "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/passenger-complaints/2025/",
+            "sha256": "6c8150c39af5c8a1eb24640358d69386fe82baeda6672d77360a16700be24aba",
+            "source_id": null,
+            "pair_ref": "AV-RP-f701aed83deac5092b0cf8",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+            "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+            "pointer": "$.records[325]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json#$.records[325]"
+          }
+        }
+      ],
+      "disposition": "not in atomic source index; candidate comparator/held/no-repeat metadata only; no substantive claims from this position"
+    },
+    {
+      "key": "Y2026",
+      "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/passenger-complaints/2026/",
+      "sha256": "2f5ec3c73c25f479607232485ef593dd6320d0938ba499177392abc4913e3d49",
+      "status": "candidate_not_admitted",
+      "bytes": 35953,
+      "current_screen_matches": [
+        {
+          "file": "r99-screen/pairs.jsonl",
+          "row": 327,
+          "record": {
+            "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/passenger-complaints/2026/",
+            "sha256": "2a6661eed56e1420a729c02f472ecdd8ff06ba458a656ab34fb8d3e552d0464c",
+            "source_id": null,
+            "pair_ref": "AV-RP-bda8b90b6dc84b2c25196a",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+            "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+            "pointer": "$.records[326]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json#$.records[326]"
+          }
+        },
+        {
+          "file": "r99-screen/pairs.jsonl",
+          "row": 328,
+          "record": {
+            "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/passenger-complaints/2026/",
+            "sha256": "da1191606a5ee25ffcb2eda609619dc204a8e2a674629dd239b64c6774fa7345",
+            "source_id": null,
+            "pair_ref": "AV-RP-02a03864a7037eb2ae6870",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+            "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+            "pointer": "$.records[327]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json#$.records[327]"
+          }
+        }
+      ],
+      "disposition": "not in atomic source index; candidate comparator/held/no-repeat metadata only; no substantive claims from this position"
+    },
+    {
+      "key": "reviewland",
+      "url": "https://www.caa.co.uk/data-and-publications/publications/documents/content/cap3211/",
+      "sha256": "35787f802d948c5133a3c0a69188a8b42dd19873f828795654ac3c2006a38e36",
+      "status": "candidate_not_admitted",
+      "bytes": 29702,
+      "current_screen_matches": [],
+      "disposition": "exact indexed candidate source (not admitted; no original document published)"
+    },
+    {
+      "key": "trend",
+      "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/passenger-complaints/latest-trends-and-statistics/",
+      "sha256": "1fc6898993ae410397b158d518aef0420d5ce5e27353edaf923620cc6c97dc2e",
+      "status": "HOLD_RETAINED_DIGEST",
+      "current_screen_matches": [
+        {
+          "file": "r99-screen/pairs.jsonl",
+          "row": 329,
+          "record": {
+            "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/passenger-complaints/latest-trends-and-statistics/",
+            "sha256": "1f081d6eb8753d74e3c105e19e16d257cc393284976fd5eb618a6156f9618edd",
+            "source_id": null,
+            "pair_ref": "AV-RP-416a042685dc06e97e1612",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+            "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+            "pointer": "$.records[328]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json#$.records[328]"
+          }
+        },
+        {
+          "file": "r99-screen/pairs.jsonl",
+          "row": 330,
+          "record": {
+            "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/passenger-complaints/latest-trends-and-statistics/",
+            "sha256": "1fc6898993ae410397b158d518aef0420d5ce5e27353edaf923620cc6c97dc2e",
+            "source_id": null,
+            "pair_ref": "AV-RP-4eea2450fd0ac2c8503827",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+            "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+            "pointer": "$.records[329]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json#$.records[329]"
+          }
+        }
+      ],
+      "disposition": "not in atomic source index; candidate comparator/held/no-repeat metadata only; no substantive claims from this position"
+    },
+    {
+      "key": "dates",
+      "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/data-publication-dates/",
+      "sha256": "2318c3bb8f34925c4abe5655600a2b646b3e0280eadfc667599749f3d5ad098f",
+      "status": "HOLD_RETAINED_DIGEST",
+      "current_screen_matches": [
+        {
+          "file": "r99-screen/pairs.jsonl",
+          "row": 314,
+          "record": {
+            "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/data-publication-dates/",
+            "sha256": "ab1e231f3270b7aac9238a3cb0ae42a2317817b6cb758945bf0aaa58f515540a",
+            "source_id": null,
+            "pair_ref": "AV-RP-6bddc6a4ba19c5c839b2df",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+            "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+            "pointer": "$.records[313]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json#$.records[313]"
+          }
+        }
+      ],
+      "disposition": "not in atomic source index; candidate comparator/held/no-repeat metadata only; no substantive claims from this position"
+    },
+    {
+      "key": "process",
+      "url": "https://www.caa.co.uk/commercial-industry/airlines/alternative-dispute-resolution/",
+      "sha256": "bece4b5759b0bf781088405a0a72ceee7df8bb46a71ebd76f9a4b2575ce4c298",
+      "status": "candidate_not_admitted",
+      "bytes": 26506,
+      "current_screen_matches": [],
+      "disposition": "exact indexed candidate source (not admitted; no original document published)"
+    },
+    {
+      "key": "consumer",
+      "url": "https://www.caa.co.uk/about-us/make-a-report-or-complaint/make-a-complaint/complaints-about-airlines-or-airports/",
+      "sha256": "a10018bb5d847c7bd2872d3536b023302ce2e4e556555edec5c45680b4d55074",
+      "status": "candidate_not_admitted",
+      "bytes": 25960,
+      "current_screen_matches": [],
+      "disposition": "exact indexed candidate source (not admitted; no original document published)"
+    },
+    {
+      "key": "FY23",
+      "url": "https://www.caa.co.uk/Documents/Download/10326/4e5495c9-10de-4ab7-9978-05ec41ffcce1/257",
+      "sha256": "fa9720290242905a282cb47e7a838c15a913856d61c1a3bd0fcc2249d4e341d0",
+      "status": "candidate_not_admitted",
+      "bytes": 540021,
+      "current_screen_matches": [],
+      "disposition": "exact indexed candidate source (not admitted; no original document published)"
+    },
+    {
+      "key": "FY24",
+      "url": "https://www.caa.co.uk/Documents/Download/12041/7ebb2602-44d3-4317-878e-a3ab98d8cae8/295",
+      "sha256": "f75bbe5b3f7fde51f34299a003024677319670b126ac80d47741709e95c28566",
+      "status": "candidate_not_admitted",
+      "bytes": 421378,
+      "current_screen_matches": [],
+      "disposition": "exact indexed candidate source (not admitted; no original document published)"
+    },
+    {
+      "key": "FY25",
+      "url": "https://www.caa.co.uk/Documents/Download/24023/6a8eb4e0-7f5d-4b15-9401-179b3fcbda81/297",
+      "sha256": "d9da84d37b859ff2593126f6f578ae24b82eb751cc5c694622f5c710bd14c7a6",
+      "status": "candidate_not_admitted",
+      "bytes": 424416,
+      "current_screen_matches": [],
+      "disposition": "exact indexed candidate source (not admitted; no original document published)"
+    },
+    {
+      "key": "FY26",
+      "url": "https://www.caa.co.uk/Documents/Download/26824/6a3dc71b-f43f-4f3f-9e7a-9465349cc0f2/308",
+      "status": "HOLD_RETAINED_LOCATOR",
+      "current_screen_matches": [
+        {
+          "file": "r99-screen/pairs.jsonl",
+          "row": 211,
+          "record": {
+            "url": "https://www.caa.co.uk/Documents/Download/26824/6a3dc71b-f43f-4f3f-9e7a-9465349cc0f2/308",
+            "sha256": "7863071245a2858c0a493950a82fae8045b453779b73ab86f149c26c15dce320",
+            "source_id": null,
+            "pair_ref": "AV-RP-ceccc2ab9a90d6f5015b0a",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+            "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+            "pointer": "$.records[210]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json#$.records[210]"
+          }
+        }
+      ],
+      "disposition": "not in atomic source index; candidate comparator/held/no-repeat metadata only; no substantive claims from this position"
+    },
+    {
+      "key": "Q226",
+      "url": "https://www.caa.co.uk/Documents/Download/26824/6a3dc71b-f43f-4f3f-9e7a-9465349cc0f2/310",
+      "status": "HOLD_RETAINED_LOCATOR",
+      "current_screen_matches": [
+        {
+          "file": "r99-screen/pairs.jsonl",
+          "row": 213,
+          "record": {
+            "url": "https://www.caa.co.uk/Documents/Download/26824/6a3dc71b-f43f-4f3f-9e7a-9465349cc0f2/310",
+            "sha256": "e4ff11b109bd923dd452e6542c8a537a9281ade9e51bb1827da5f50fea0f9ac3",
+            "source_id": null,
+            "pair_ref": "AV-RP-6e53f7bbeb527831bd6c95",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+            "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+            "pointer": "$.records[212]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json#$.records[212]"
+          }
+        }
+      ],
+      "disposition": "not in atomic source index; candidate comparator/held/no-repeat metadata only; no substantive claims from this position"
+    },
+    {
+      "key": "Q326",
+      "url": "https://www.caa.co.uk/Documents/Download/26824/6a3dc71b-f43f-4f3f-9e7a-9465349cc0f2/312",
+      "status": "HOLD_RETAINED_LOCATOR",
+      "current_screen_matches": [
+        {
+          "file": "r99-screen/pairs.jsonl",
+          "row": 215,
+          "record": {
+            "url": "https://www.caa.co.uk/Documents/Download/26824/6a3dc71b-f43f-4f3f-9e7a-9465349cc0f2/312",
+            "sha256": "0336b50c428a712cecd16ed249294357cba5790a616528351a67676eb2939017",
+            "source_id": null,
+            "pair_ref": "AV-RP-b202ae6a8a9f3bf56da43d",
+            "status": "retained candidate",
+            "lifecycle": "not_listed",
+            "file": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+            "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+            "pointer": "$.records[214]",
+            "ref": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json#$.records[214]"
+          }
+        }
+      ],
+      "disposition": "not in atomic source index; candidate comparator/held/no-repeat metadata only; no substantive claims from this position"
+    },
+    {
+      "key": "review",
+      "url": "https://www.caa.co.uk/publication/download/26884",
+      "sha256": "f55d1e44e3635f6704eefa5743385238609b5dc2713f3ea9f4af7a887dc1ffa8",
+      "status": "candidate_not_admitted",
+      "bytes": 988199,
+      "current_screen_matches": [],
+      "disposition": "exact indexed candidate source (not admitted; no original document published)"
+    }
+  ],
+  "source_manifest_counts": {
+    "exact_indexed_revisions": 9,
+    "same_literal_prior_locator_revalidation": 2,
+    "candidate_not_admitted": 9,
+    "nonindexed_attempt_metadata_positions": 7
+  },
+  "retained_claim_baseline": {
+    "prior_R27_handover": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-27-aviation-certification-handover.md",
+      "blob": "3e39d6a70c6a197146edaa027c7b39593ac7866a",
+      "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+      "claim_ids": [
+        "R27-UKA-01",
+        "R27-UKA-02",
+        "R27-UKA-03",
+        "R27-UKA-04",
+        "R27-UKA-05",
+        "R27-UKA-06",
+        "R27-UKA-07",
+        "R27-UKA-08",
+        "R27-UKA-17"
+      ]
+    },
+    "FY26_Q2_Q3_current_retained_exact_pairs": [
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+        "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "pointer": "$.records[210]",
+        "source_record": {
+          "url": "https://www.caa.co.uk/Documents/Download/26824/6a3dc71b-f43f-4f3f-9e7a-9465349cc0f2/308",
+          "sha256": "7863071245a2858c0a493950a82fae8045b453779b73ab86f149c26c15dce320",
+          "pair_ref": "AV-RP-ceccc2ab9a90d6f5015b0a",
+          "status": "retained candidate",
+          "lifecycle": "not_listed",
+          "refs": [
+            "2026-12-31-run-75-aviation-certification-retained-inventory.json#$.exact_revision_pairs[210]"
+          ]
+        }
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+        "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "pointer": "$.records[212]",
+        "source_record": {
+          "url": "https://www.caa.co.uk/Documents/Download/26824/6a3dc71b-f43f-4f3f-9e7a-9465349cc0f2/310",
+          "sha256": "e4ff11b109bd923dd452e6542c8a537a9281ade9e51bb1827da5f50fea0f9ac3",
+          "pair_ref": "AV-RP-6e53f7bbeb527831bd6c95",
+          "status": "retained candidate",
+          "lifecycle": "not_listed",
+          "refs": [
+            "2026-12-31-run-75-aviation-certification-retained-inventory.json#$.exact_revision_pairs[212]"
+          ]
+        }
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+        "blob": "f60bea3fb802e667f938d5844aeebc6e029f8e0e",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "pointer": "$.records[214]",
+        "source_record": {
+          "url": "https://www.caa.co.uk/Documents/Download/26824/6a3dc71b-f43f-4f3f-9e7a-9465349cc0f2/312",
+          "sha256": "0336b50c428a712cecd16ed249294357cba5790a616528351a67676eb2939017",
+          "pair_ref": "AV-RP-b202ae6a8a9f3bf56da43d",
+          "status": "retained candidate",
+          "lifecycle": "not_listed",
+          "refs": [
+            "2026-12-31-run-75-aviation-certification-retained-inventory.json#$.exact_revision_pairs[214]"
+          ]
+        }
+      }
+    ],
+    "original_FY26_Q2_Q3_trace": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-exact-revision-pairs-02.json",
+      "blob": "c5bb39c8c0e86c83b7b43f00fd00b28364c92d38",
+      "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+      "pointers": [
+        "$.records[23]",
+        "$.records[25]",
+        "$.records[27]"
+      ],
+      "earliest_provenance": "R10 source_records[116,118,120] Virgin Atlantic/Gatwick-specific rows, not a universal industry series"
+    },
+    "qualification": "Retained candidate references, not newly verified exact eligible reuse; existing R27 cohort facts not republished or adopted."
+  },
+  "governance": "R99 exact URL/digest screening across current R93 aviation and incremental cross/holds; earlier interim duplicate sources not requested. Mutable landing Y2023/Y2024 recaptured before expanded screen ready, subsequently matched by literal URL; used only their distinct exact revisions for metadata revalidation, no substantive new claim. Same digest Y2025, trend and calendar and any other candidate metadata-only not indexed; no raw files persisted. Prior held accessibility and CAA-use-only source untouched; no query locator used or attempted."
+}

@@ -1,0 +1,2834 @@
+{
+  "run_index": 105,
+  "wave": 7,
+  "slot_local": "2027-01-01T13:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+  "exact_expected_parent": "4d7c9b02046368194b34f9ab7401e268e7577da8",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only; all candidate and context layers subject to independent review. No Source admission, permission expansion, canonical/model/served mutation, certification, integration, release or deployment.",
+  "missions": {
+    "EZJ": {
+      "mission": "2027-01-01-run-105-aviation-certification-easyjet-mission.json",
+      "observations": "2027-01-01-run-105-aviation-certification-easyjet-observations.json",
+      "context": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+      "atomic-index-source-manifest": "2027-01-01-run-105-aviation-certification-easyjet-atomic-index-source-manifest.json",
+      "source-manifest": "2027-01-01-run-105-aviation-certification-easyjet-source-manifest.json"
+    },
+    "BA": {
+      "mission": "2027-01-01-run-105-aviation-certification-british-airways-mission.json",
+      "observations": "2027-01-01-run-105-aviation-certification-british-airways-observations.json",
+      "context": "2027-01-01-run-105-aviation-certification-british-airways-context.json",
+      "atomic-index-source-manifest": "2027-01-01-run-105-aviation-certification-british-airways-atomic-index-source-manifest.json",
+      "source-manifest": "2027-01-01-run-105-aviation-certification-british-airways-source-manifest.json"
+    },
+    "UKA": {
+      "mission": "2027-01-01-run-105-aviation-certification-industry-mission.json",
+      "observations": "2027-01-01-run-105-aviation-certification-industry-observations.json",
+      "context": "2027-01-01-run-105-aviation-certification-industry-context.json",
+      "atomic-index-source-manifest": "2027-01-01-run-105-aviation-certification-industry-atomic-index-source-manifest.json",
+      "source-manifest": "2027-01-01-run-105-aviation-certification-industry-source-manifest.json"
+    }
+  },
+  "groups": [
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-G-TAF-2025-10",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "PDF p.11 TAF timeliness, % timely row, October 2025 column"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "metric_count": 1
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-G-TAF-2025-11",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "PDF p.11 TAF timeliness, % timely row, November 2025 column"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "metric_count": 1
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-G-TAF-2025-12",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "PDF p.11 TAF timeliness, % timely row, December 2025 column"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "metric_count": 1
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-G-TAF-2026-01",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "PDF p.11 TAF timeliness, % timely row, January 2026 column"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "metric_count": 1
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-G-HEL-2025-11",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "PDF p.13 HeliBrief Uptime, OHWeb uptime row, November 2025 column"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "metric_count": 1
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-G-HEL-2025-12",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "PDF p.13 HeliBrief Uptime, OHWeb uptime row, December 2025 column"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "metric_count": 1
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-G-HEL-2026-01",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "PDF p.13 HeliBrief Uptime, OHWeb uptime row, January 2026 column"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "metric_count": 1
+    }
+  ],
+  "metric_pointers": [
+    {
+      "strand": "UKA",
+      "group_id": "R105-UKA-G-TAF-2025-10",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "service_timeliness_rate",
+      "scope": "Met Office CAA aviation service TAF generation for NATS bulletins",
+      "period": "2025-10-01/2025-10-31",
+      "basis": "Reported share generated by HH-52 minutes in time for inclusion in NATS bulletins; denominator: all TAFs issued by Met Office during reporting month",
+      "unit": "percent",
+      "value": "99.1"
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R105-UKA-G-TAF-2025-11",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[1].metrics[0]"
+      },
+      "metric": "service_timeliness_rate",
+      "scope": "Met Office CAA aviation service TAF generation for NATS bulletins",
+      "period": "2025-11-01/2025-11-30",
+      "basis": "Reported share generated by HH-52 minutes in time for inclusion in NATS bulletins; denominator: all TAFs issued by Met Office during reporting month",
+      "unit": "percent",
+      "value": "97.9"
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R105-UKA-G-TAF-2025-12",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[2].metrics[0]"
+      },
+      "metric": "service_timeliness_rate",
+      "scope": "Met Office CAA aviation service TAF generation for NATS bulletins",
+      "period": "2025-12-01/2025-12-31",
+      "basis": "Reported share generated by HH-52 minutes in time for inclusion in NATS bulletins; denominator: all TAFs issued by Met Office during reporting month",
+      "unit": "percent",
+      "value": "98.1"
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R105-UKA-G-TAF-2026-01",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[3].metrics[0]"
+      },
+      "metric": "service_timeliness_rate",
+      "scope": "Met Office CAA aviation service TAF generation for NATS bulletins",
+      "period": "2026-01-01/2026-01-31",
+      "basis": "Reported share generated by HH-52 minutes in time for inclusion in NATS bulletins; denominator: all TAFs issued by Met Office during reporting month",
+      "unit": "percent",
+      "value": "98.2"
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R105-UKA-G-HEL-2025-11",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[4].metrics[0]"
+      },
+      "metric": "operational_availability_rate",
+      "scope": "Met Office CAA aviation HeliBrief offshore pre-flight service (OHWeb uptime row)",
+      "period": "2025-11-01/2025-11-30",
+      "basis": "Reported monthly uptime excluding planned maintenance; denominator: measured service time excluding planned maintenance in each month",
+      "unit": "percent",
+      "value": "100.0"
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R105-UKA-G-HEL-2025-12",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[5].metrics[0]"
+      },
+      "metric": "operational_availability_rate",
+      "scope": "Met Office CAA aviation HeliBrief offshore pre-flight service (OHWeb uptime row)",
+      "period": "2025-12-01/2025-12-31",
+      "basis": "Reported monthly uptime excluding planned maintenance; denominator: measured service time excluding planned maintenance in each month",
+      "unit": "percent",
+      "value": "100.0"
+    },
+    {
+      "strand": "UKA",
+      "group_id": "R105-UKA-G-HEL-2026-01",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-observations.json",
+        "json_pointer": "$.records[6].metrics[0]"
+      },
+      "metric": "operational_availability_rate",
+      "scope": "Met Office CAA aviation HeliBrief offshore pre-flight service (OHWeb uptime row)",
+      "period": "2026-01-01/2026-01-31",
+      "basis": "Reported monthly uptime excluding planned maintenance; denominator: measured service time excluding planned maintenance in each month",
+      "unit": "percent",
+      "value": "95.2"
+    }
+  ],
+  "context_items": [
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-01",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-LAUNCH24",
+          "location": "Notes to editors"
+        },
+        {
+          "source_id": "R105-EZY-S-LAUNCH25",
+          "location": "Notes to editors"
+        },
+        {
+          "source_id": "R105-EZY-S-IMPACT24",
+          "location": "p13 destination management companies; p17 trade partners"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F12",
+        "R75-EZJ-P01",
+        "R75-EZJ-P03",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-02",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "p5 KPI and highlights table; p10 certification metric change"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F04",
+        "R75-EZJ-F12",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F30",
+        "R75-EZJ-P03",
+        "R75-EZJ-P06",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M19"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-03",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "p5 KPIs and highlights"
+        },
+        {
+          "source_id": "R105-EZY-S-LAUNCH24",
+          "location": "Notes to editors"
+        },
+        {
+          "source_id": "R105-EZY-S-LAUNCH25",
+          "location": "Notes to editors"
+        },
+        {
+          "source_id": "R105-EZY-S-CONSERVATION25",
+          "location": "Article introduction; Notes to editors"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-P03",
+        "R75-EZJ-P04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M09"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-04",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT24",
+          "location": "p10 hotel certification training"
+        },
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "p10 GSTC training and what changed this year"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F11",
+        "R75-EZJ-F18",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M19"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-05",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT24",
+          "location": "p11 Electric transfers section and KPI panels"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F14",
+        "R75-EZJ-F18",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F29",
+        "R75-EZJ-P03",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-06",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "p11 Electric transfers narrative and KPI panels"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F14",
+        "R75-EZJ-F18",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F29",
+        "R75-EZJ-P03",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-07",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT24",
+          "location": "p13 Food waste trial results narrative and metric panels"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F11",
+        "R75-EZJ-F14",
+        "R75-EZJ-F16",
+        "R75-EZJ-F18",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-08",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT24",
+          "location": "p13 Food waste trial results"
+        },
+        {
+          "source_id": "R105-EZY-S-LAUNCH24",
+          "location": "Keep Our Holidays Special; results bullet on food waste"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F16",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M04",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-09",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "p21 Reducing food waste, What changed this year and What is next"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F11",
+        "R75-EZJ-F16",
+        "R75-EZJ-F18",
+        "R75-EZJ-F20",
+        "R75-EZJ-F24",
+        "R75-EZJ-F30",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-10",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "p7 Voluntary carbon disclosures table and data note"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-P04",
+        "R75-EZJ-P06",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-11",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT24",
+          "location": "p8 Voluntary Carbon Disclosures table, graph and footnote"
+        },
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "p7 Voluntary carbon disclosures table"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-P04",
+        "R75-EZJ-P06",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-12",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT24",
+          "location": "p11 Animal welfare policy"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F11",
+        "R75-EZJ-F18",
+        "R75-EZJ-F20",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M06",
+        "R75-EZJ-M19"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-13",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT24",
+          "location": "p13 Our destination management companies"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F13",
+        "R75-EZJ-F18",
+        "R75-EZJ-F21",
+        "R75-EZJ-P03",
+        "R75-EZJ-P05",
+        "R75-EZJ-P07",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-14",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "p14 Community tourism; p23 travel trade engagement"
+        },
+        {
+          "source_id": "R105-EZY-S-LAUNCH25",
+          "location": "Community tourism/Planeterra programme"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F18",
+        "R75-EZJ-F20",
+        "R75-EZJ-F29",
+        "R75-EZJ-P03",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-15",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "pp16–18 environmental conservation and case studies"
+        },
+        {
+          "source_id": "R105-EZY-S-CONSERVATION25",
+          "location": "Article body; Greece, Türkiye, Cyprus projects"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-16",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "p17 Posidonia Alert in Santorini"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F18",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-P03",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-17",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "p18 Plastic-free hotels in Menorca"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F11",
+        "R75-EZJ-F18",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-18",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT24",
+          "location": "p16 Partnership with UN Tourism"
+        },
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "p20 UN Tourism ESG framework and COP30"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F13",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-19",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[18]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "p22 Partnership with ICRT Global"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F13",
+        "R75-EZJ-F18",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F29",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-20",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[19]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT24",
+          "location": "p17 Trade partners; partnership with ABTA"
+        },
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "p23 Trade partners"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F04",
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F18",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-P03",
+        "R75-EZJ-P05",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-21",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[20]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT24",
+          "location": "p16 partnership with UN Tourism"
+        },
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "p4 introduction; p28 looking ahead and COO attribution"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F09",
+        "R75-EZJ-F13",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F30",
+        "R75-EZJ-P06",
+        "R75-EZJ-M03",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-22",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[21]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "p8 Our socio-economic impact; data note and metric panels"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F03",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F29",
+        "R75-EZJ-P04",
+        "R75-EZJ-P07",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M09"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-23",
+      "kind": "industry_aggregation",
+      "classification": "industry synthesis",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[22]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT24",
+          "location": "pp11,13,17 partner role sections"
+        },
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "pp8,11,14,17,23 economics and role sections"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F03",
+        "R75-EZJ-F05",
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-P04",
+        "R75-EZJ-P07",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-24",
+      "kind": "analysis",
+      "classification": "analysis",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[23]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT24",
+          "location": "pp10–13; p17"
+        },
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "pp10–11,21,23"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F14",
+        "R75-EZJ-F16",
+        "R75-EZJ-F18",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F26",
+        "R75-EZJ-F29",
+        "R75-EZJ-P03",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M07",
+        "R75-EZJ-M10",
+        "R75-EZJ-M12",
+        "R75-EZJ-M13",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-25",
+      "kind": "hypothesis",
+      "classification": "hypothesis",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[24]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "p5 KPI panel"
+        },
+        {
+          "source_id": "R105-EZY-S-LAUNCH24",
+          "location": "Notes to editors"
+        },
+        {
+          "source_id": "R105-EZY-S-LAUNCH25",
+          "location": "Notes to editors"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F06",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-P03",
+        "R75-EZJ-P04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M09"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-26",
+      "kind": "presentation",
+      "classification": "recommendation",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[25]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT24",
+          "location": "pp11,13,16–17"
+        },
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "pp8,10–11,17,21,23,28"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F04",
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F16",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-P03",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M06",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-27",
+      "kind": "recommendation",
+      "classification": "recommendation",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[26]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "pp5,7–8,10–11,16–18,20–23,28"
+        },
+        {
+          "source_id": "R105-EZY-S-IMPACT24",
+          "location": "pp8,11,13"
+        },
+        {
+          "source_id": "R105-EZY-S-CONSERVATION25",
+          "location": "Expansion announcement"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F12",
+        "R75-EZJ-F14",
+        "R75-EZJ-F15",
+        "R75-EZJ-F16",
+        "R75-EZJ-F17",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F31",
+        "R75-EZJ-P01",
+        "R75-EZJ-P03",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "EZJ",
+      "id": "R105-EZY-C-28",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-easyjet-context.json",
+        "json_pointer": "$.context_items[27]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-EZY-S-IMPACT24",
+          "location": "pp8,13"
+        },
+        {
+          "source_id": "R105-EZY-S-IMPACT25",
+          "location": "pp5,7–8,21,28"
+        },
+        {
+          "source_id": "R105-EZY-S-LAUNCH24",
+          "location": "Notes to editors; food waste results"
+        },
+        {
+          "source_id": "R105-EZY-S-LAUNCH25",
+          "location": "Notes to editors"
+        }
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F14",
+        "R75-EZJ-F16",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F31",
+        "R75-EZJ-P01",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M05",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R105-BA-C01",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSREG",
+          "location": "Company overview: title, company number, status, type, incorporation, previous names"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F01",
+        "R75-BA-F02",
+        "R75-BA-F03",
+        "R75-BA-F08",
+        "R75-BA-P01",
+        "R75-BA-M01",
+        "R75-BA-M03"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R105-BA-C02",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSPSC",
+          "location": "Active British Airways Plc PSC; notification and nature of control"
+        },
+        {
+          "source_id": "R105-BA-S-GGSBRANDS",
+          "location": "Our subsidiaries, Gatwick Ground Services (GGS)"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F01",
+        "R75-BA-F02",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F22",
+        "R75-BA-P01",
+        "R75-BA-M01",
+        "R75-BA-M03"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R105-BA-C03",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSFILING",
+          "location": "FY23/24/25 AA/PARENT_ACC/GUARANTEE2/AGREEMENT2 rows with filing dates and page counts"
+        },
+        {
+          "source_id": "R105-BA-S-GGSREG",
+          "location": "Accounts and confirmation statement fields"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F02",
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-P02",
+        "R75-BA-M05",
+        "R75-BA-M09"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R105-BA-C04",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSOFFICERS",
+          "location": "Active Director entries with appointment dates"
+        },
+        {
+          "source_id": "R105-BA-S-GGSFILING",
+          "location": "Appointment and termination filing rows 2025–26"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F02",
+        "R75-BA-F13",
+        "R75-BA-F22",
+        "R75-BA-F30",
+        "R75-BA-M03",
+        "R75-BA-M13",
+        "R75-BA-P01"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R105-BA-C05",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSBRANDS",
+          "location": "Our subsidiaries: Gatwick Ground Services (GGS)"
+        },
+        {
+          "source_id": "R105-BA-S-GGSCAREER",
+          "location": "Airport Customer Services; location information for Gatwick Ground Services"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F03",
+        "R75-BA-F04",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F11",
+        "R75-BA-F12",
+        "R75-BA-F18",
+        "R75-BA-F21",
+        "R75-BA-P03",
+        "R75-BA-P04",
+        "R75-BA-P05",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R105-BA-C06",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSBRANDS",
+          "location": "Our subsidiaries: CallBA"
+        },
+        {
+          "source_id": "R105-BA-S-GGSCAREER",
+          "location": "Contact Centres and customer services descriptions"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F03",
+        "R75-BA-F04",
+        "R75-BA-F10",
+        "R75-BA-F11",
+        "R75-BA-F12",
+        "R75-BA-F13",
+        "R75-BA-F14",
+        "R75-BA-F15",
+        "R75-BA-F16",
+        "R75-BA-F21",
+        "R75-BA-P04",
+        "R75-BA-P06",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R105-BA-C07",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-DNATA",
+          "location": "Newsroom lead paragraphs 1–3: Newark award, scope and 4-city relationship"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F03",
+        "R75-BA-F04",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F11",
+        "R75-BA-F12",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F21",
+        "R75-BA-F30",
+        "R75-BA-F31",
+        "R75-BA-P04",
+        "R75-BA-P06",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M13",
+        "R75-BA-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R105-BA-C08",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-DNATA",
+          "location": "Paragraphs 4–5: named NA catering CEO; US all-customer FY2023–24 scope"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F03",
+        "R75-BA-F08",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-F29",
+        "R75-BA-M02",
+        "R75-BA-M04",
+        "R75-BA-M13"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R105-BA-C09",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-MENZIES",
+          "location": "2022-08-12 article: British Airways award at Islamabad and planned commencement"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F03",
+        "R75-BA-F04",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F11",
+        "R75-BA-F12",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F21",
+        "R75-BA-F30",
+        "R75-BA-F31",
+        "R75-BA-P04",
+        "R75-BA-P06",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R105-BA-C10",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-MENZIES",
+          "location": "Article: partnership integration, training and learning management system paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F08",
+        "R75-BA-F09",
+        "R75-BA-F11",
+        "R75-BA-F13",
+        "R75-BA-F14",
+        "R75-BA-F20",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-F30",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M13",
+        "R75-BA-M19",
+        "R75-BA-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R105-BA-C11",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSBRANDS",
+          "location": "Our subsidiaries: British Airways Holidays and GGS"
+        },
+        {
+          "source_id": "R105-BA-S-GGSPSC",
+          "location": "Nature of control"
+        },
+        {
+          "source_id": "R105-BA-S-GGSREG",
+          "location": "Nature of business (SIC)"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F01",
+        "R75-BA-F02",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-P01",
+        "R75-BA-M01",
+        "R75-BA-M03",
+        "R75-BA-M04"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R105-BA-C12",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSFILING",
+          "location": "Filing history AA 2026-10-08 and prior FY23–25 labels"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F02",
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F13",
+        "R75-BA-F14",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-P02",
+        "R75-BA-P06",
+        "R75-BA-M05",
+        "R75-BA-M09",
+        "R75-BA-M13"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R105-BA-C13",
+      "kind": "analysis",
+      "classification": "analysis",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSBRANDS",
+          "location": "GGS described BA turnaround/ground roles at Gatwick"
+        },
+        {
+          "source_id": "R105-BA-S-GGSPSC",
+          "location": "Control bands and director rights"
+        },
+        {
+          "source_id": "R105-BA-S-DNATA",
+          "location": "Newark BA contract award"
+        },
+        {
+          "source_id": "R105-BA-S-MENZIES",
+          "location": "Islamabad BA contract award"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F03",
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F11",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F21",
+        "R75-BA-F25",
+        "R75-BA-F26",
+        "R75-BA-P02",
+        "R75-BA-P03",
+        "R75-BA-P04",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M05",
+        "R75-BA-M07",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R105-BA-C14",
+      "kind": "industry_aggregation",
+      "classification": "industry synthesis",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSREG",
+          "location": "Nature of business (SIC)"
+        },
+        {
+          "source_id": "R105-BA-S-GGSBRANDS",
+          "location": "GGS service roles and CallBA location"
+        },
+        {
+          "source_id": "R105-BA-S-DNATA",
+          "location": "USA catering service geography"
+        },
+        {
+          "source_id": "R105-BA-S-MENZIES",
+          "location": "ISB BA scope"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F02",
+        "R75-BA-F03",
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F18",
+        "R75-BA-F25",
+        "R75-BA-F29",
+        "R75-BA-P02",
+        "R75-BA-P03",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M05",
+        "R75-BA-M08",
+        "R75-BA-M09"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R105-BA-C15",
+      "kind": "presentation",
+      "classification": "recommendation",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSREG",
+          "location": "Company identity/SIC"
+        },
+        {
+          "source_id": "R105-BA-S-GGSPSC",
+          "location": "BA PSC band"
+        },
+        {
+          "source_id": "R105-BA-S-GGSOFFICERS",
+          "location": "Active directors"
+        },
+        {
+          "source_id": "R105-BA-S-GGSBRANDS",
+          "location": "GGS/CallBA roles"
+        },
+        {
+          "source_id": "R105-BA-S-DNATA",
+          "location": "Newark award"
+        },
+        {
+          "source_id": "R105-BA-S-MENZIES",
+          "location": "Islamabad award"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F01",
+        "R75-BA-F02",
+        "R75-BA-F03",
+        "R75-BA-F04",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F11",
+        "R75-BA-F12",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F22",
+        "R75-BA-F29",
+        "R75-BA-P01",
+        "R75-BA-P03",
+        "R75-BA-P04",
+        "R75-BA-P06",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "BA",
+      "id": "R105-BA-C16",
+      "kind": "recommendation",
+      "classification": "recommendation",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-british-airways-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSFILING",
+          "location": "Filed accounts series metadata"
+        },
+        {
+          "source_id": "R105-BA-S-GGSOFFICERS",
+          "location": "Director appointment records"
+        },
+        {
+          "source_id": "R105-BA-S-GGSBRANDS",
+          "location": "Reported captive/technology roles"
+        },
+        {
+          "source_id": "R105-BA-S-DNATA",
+          "location": "Contract award"
+        },
+        {
+          "source_id": "R105-BA-S-MENZIES",
+          "location": "Contract award"
+        }
+      ],
+      "requirement_ids": [
+        "R75-BA-F01",
+        "R75-BA-F02",
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F10",
+        "R75-BA-F13",
+        "R75-BA-F14",
+        "R75-BA-F15",
+        "R75-BA-F16",
+        "R75-BA-F17",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-F23",
+        "R75-BA-F24",
+        "R75-BA-F26",
+        "R75-BA-F30",
+        "R75-BA-F31",
+        "R75-BA-P01",
+        "R75-BA-P02",
+        "R75-BA-P03",
+        "R75-BA-P04",
+        "R75-BA-P05",
+        "R75-BA-P06",
+        "R75-BA-P07",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M05",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-M19",
+        "R75-BA-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-decisionland",
+          "location": "Version 1 date and status"
+        },
+        {
+          "source_id": "R105-UKA-S-decision",
+          "location": "Printed pp.4–5; Chapter 2 p.9"
+        },
+        {
+          "source_id": "R105-UKA-S-designation",
+          "location": "Categories of air navigation services"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-05",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-15",
+        "UKA-20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-ROLE-POPULATION",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-designation",
+          "location": "UK ANSPs currently Certified and / or Designated, correct as of 1 July 2026; application for designation"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-15"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-ECONOMIC-MECHANISM",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-decision",
+          "location": "Printed pp.4–5 Chapter 1 charging/cost scope; p.9 Chapter 2"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-15",
+        "UKA-20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-DETERMINATION",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-decision",
+          "location": "Printed pp.10–11 Chapter 2, Table 2.2 and inflation update"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-DEPENDENCIES",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-decision",
+          "location": "Printed p.9 Chapter 2, national capability and service delivery"
+        },
+        {
+          "source_id": "R105-UKA-S-national",
+          "location": "National services delivery and preflight briefing"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-07",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-17",
+        "UKA-19",
+        "UKA-20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-HEATHROW-RELATION",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-heathrow",
+          "location": "21 October 2026 disclosure; first four paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-19",
+        "UKA-20",
+        "UKA-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-ACCOUNTABILITY",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-heathrow",
+          "location": "Named statement attributions"
+        },
+        {
+          "source_id": "R105-UKA-S-performance",
+          "location": "Aviation performance and stakeholder forum"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-07",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-15",
+        "UKA-20",
+        "UKA-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-LVP",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-performance",
+          "location": "NATS Low Visibility Procedures matrix"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-MAVIS",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-national",
+          "location": "MAVIS and Network Weather Resilience/service migration descriptions"
+        },
+        {
+          "source_id": "R105-UKA-S-heathrow",
+          "location": "MAVIS planned alongside on-site staff"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-17",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-QVA",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-qva",
+          "location": "QVA API technical and access information"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-QVA-UNIT-HOLD",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-qva",
+          "location": "QVA product threshold descriptions and API access terms"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-12",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-TAF",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "PDF p.11 TAF timeliness, TAF compliance and SIGMET compliance"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-15",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": [
+        "R105-UKA-G-TAF-2025-10",
+        "R105-UKA-G-TAF-2025-11",
+        "R105-UKA-G-TAF-2025-12",
+        "R105-UKA-G-TAF-2026-01"
+      ]
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-HEL",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "PDF p.13 HeliBrief Uptime, OHWeb uptime row"
+        },
+        {
+          "source_id": "R105-UKA-S-national",
+          "location": "MAVIS replacement description"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": [
+        "R105-UKA-G-HEL-2025-11",
+        "R105-UKA-G-HEL-2025-12",
+        "R105-UKA-G-HEL-2026-01"
+      ]
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-SKILL",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "PDF pp.1–2 TAF performance, Rolling 36-month calculation"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-TREND",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "PDF p.10 TREND timeliness external access"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-GRIB-HOLD",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "PDF p.12 GRIB2 rows and SADIS measurement descriptions"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-LATEST-HOLD",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-performance",
+          "location": "CAA Verification Reports archive and consultations"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-09",
+        "UKA-12",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-NR28",
+      "kind": "fact_requiring_other_route",
+      "classification": "reported fact",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-performance",
+          "location": "2028–2032 NR28 preparation and consultation"
+        },
+        {
+          "source_id": "R105-UKA-S-decision",
+          "location": "Printed pp.9–11 July 2023 determined-cost decision"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-05",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-AGGREGATION",
+      "kind": "industry_aggregation",
+      "classification": "industry synthesis",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[18]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-decision",
+          "location": "Printed pp.4–5 UK en route regulatory cost scope; p.9 national capability"
+        },
+        {
+          "source_id": "R105-UKA-S-designation",
+          "location": "Categories of air navigation services"
+        },
+        {
+          "source_id": "R105-UKA-S-heathrow",
+          "location": "Commercial and regulated services combination"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-13",
+        "UKA-14",
+        "UKA-20",
+        "UKA-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-FORCES",
+      "kind": "analysis",
+      "classification": "analysis",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[19]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-decision",
+          "location": "Chapter 2 pp.9–11"
+        },
+        {
+          "source_id": "R105-UKA-S-heathrow",
+          "location": "Renewal and announced product use"
+        },
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "pp.11–13 historic service performance"
+        },
+        {
+          "source_id": "R105-UKA-S-performance",
+          "location": "Consultation process and weather risk matrix"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-12",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "group_ids": [
+        "R105-UKA-G-HEL-2025-11",
+        "R105-UKA-G-HEL-2025-12",
+        "R105-UKA-G-HEL-2026-01"
+      ]
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-PRESENT",
+      "kind": "presentation",
+      "classification": "recommendation",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[20]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R105-UKA-S-decision",
+          "location": "p.9 service dependencies; p.11 Table 2.2"
+        },
+        {
+          "source_id": "R105-UKA-S-jan26",
+          "location": "p.11 TAF timeliness and p.13 HeliBrief uptime"
+        },
+        {
+          "source_id": "R105-UKA-S-heathrow",
+          "location": "Contract renewal release"
+        }
+      ],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "group_ids": [
+        "R105-UKA-G-TAF-2025-10",
+        "R105-UKA-G-TAF-2025-11",
+        "R105-UKA-G-TAF-2025-12",
+        "R105-UKA-G-TAF-2026-01",
+        "R105-UKA-G-HEL-2025-11",
+        "R105-UKA-G-HEL-2025-12",
+        "R105-UKA-G-HEL-2026-01"
+      ]
+    },
+    {
+      "strand": "UKA",
+      "id": "R105-UKA-C-REMAINING",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-105-aviation-certification-industry-context.json",
+        "json_pointer": "$.context_items[21]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "group_ids": []
+    }
+  ],
+  "counts": {
+    "factual_groups": 7,
+    "new_candidate_groups": 7,
+    "revalidation_candidate_groups": 0,
+    "typed_metric_positions": 7,
+    "contextual_items": 66,
+    "reported_fact_context_items": 43,
+    "held_exception_items": 11,
+    "context_kinds": {
+      "fact_requiring_other_route": 43,
+      "exception": 11,
+      "industry_aggregation": 3,
+      "analysis": 3,
+      "hypothesis": 1,
+      "presentation": 3,
+      "recommendation": 2
+    },
+    "exact_source_revisions": 21,
+    "prior_url_or_digest_matches": 0,
+    "no_prior_url_or_digest_matches": 21,
+    "retained_aviation_pairs_screened": 883,
+    "comparator_positions_overlapping": {
+      "pairs": 883,
+      "cross": 31771,
+      "holds": 36489
+    },
+    "prior_retained_observation_positions": 718,
+    "R99_exact_groups_reread": 43,
+    "R99_exact_metric_positions_reread": 197,
+    "R99_exact_context_positions_reread": 64,
+    "prior_retained_typed_pointer_positions": 2615,
+    "prior_retained_requirement_trace_positions": 2130,
+    "registry_pair_matches": 21,
+    "static_binding_pointers_rechecked": 13,
+    "P70_rows_screened": 346,
+    "P70_exact_document_matches": 52,
+    "eligible_new_exact_retained_claim_reuse": 0,
+    "held_capture_metadata_positions": 20,
+    "existing_profiles_revisited": 2,
+    "partial_profiles_strengthened": 2,
+    "industry_role_research_enriched": true,
+    "new_unique_profiles": 0,
+    "new_role_level_profiles": 0,
+    "requirement_anchors": 140,
+    "assurance_positions": 15,
+    "field_domains": 21,
+    "context_only_missions": 2,
+    "new_source_admissions": 0,
+    "accepted_new_claims": 0,
+    "new_rendered_coverage": 0,
+    "counts_by_mission": {
+      "EZJ": {
+        "enterprise": "easyJet plc",
+        "factual_groups": 0,
+        "new_candidate_groups": 0,
+        "revalidation_candidate_groups": 0,
+        "metric_positions": 0,
+        "context_items": 28,
+        "reported_fact_context_items": 19,
+        "exception_items": 4,
+        "exact_sources": 5,
+        "files": [
+          "2027-01-01-run-105-aviation-certification-easyjet-handover.md",
+          "2027-01-01-run-105-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+          "2027-01-01-run-105-aviation-certification-easyjet-summary.json"
+        ]
+      },
+      "BA": {
+        "enterprise": "British Airways Plc",
+        "factual_groups": 0,
+        "new_candidate_groups": 0,
+        "revalidation_candidate_groups": 0,
+        "metric_positions": 0,
+        "context_items": 16,
+        "reported_fact_context_items": 10,
+        "exception_items": 2,
+        "exact_sources": 8,
+        "files": [
+          "2027-01-01-run-105-aviation-certification-british-airways-summary.json",
+          "2027-01-01-run-105-aviation-certification-british-airways-handover.md",
+          "2027-01-01-run-105-aviation-certification-british-airways-requirements-and-field-gap-matrix.json"
+        ]
+      },
+      "UKA": {
+        "enterprise": "UK Commercial Aviation",
+        "factual_groups": 7,
+        "new_candidate_groups": 7,
+        "revalidation_candidate_groups": 0,
+        "metric_positions": 7,
+        "context_items": 22,
+        "reported_fact_context_items": 14,
+        "exception_items": 5,
+        "exact_sources": 8,
+        "files": [
+          "2027-01-01-run-105-aviation-certification-industry-handover.md",
+          "2027-01-01-run-105-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+          "2027-01-01-run-105-aviation-certification-industry-summary.json"
+        ]
+      }
+    }
+  },
+  "stages": {
+    "original_verification": "Exact original bytes captured where permitted; independent factual/basis/novelty/currentness review open",
+    "source_admission": "Independent owner exact rights, allowed purpose, operation and audience, lifecycle review open",
+    "canonical_binding": "Independent entity, object, geography, period, basis, conflicts and duplicate reconciliation open",
+    "model_acceptance": "Independent analysis, counterevidence, input and reasoning review open",
+    "served_coverage": "Unchanged/unverified; independent native experience/evidence/HUS and withdrawal QA open",
+    "certification_review": "Separate independent scope, all applicable atomic performance and current proof; no seal issued"
+  },
+  "qualification": "Independent novelty/semantic deduplication, authority, canonical binding, modelling, served QA and certification still open. Not an integration authorization."
+}

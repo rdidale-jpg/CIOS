@@ -1,0 +1,440 @@
+{
+  "scope": "P6.1/P6.2 research candidate handoff only; independent teams may review, no implementation or runtime changes.",
+  "retained_crosswalk": {
+    "current_taxonomy_ledger": "L064",
+    "title": "Information, communication and wider technology",
+    "perimeter": "UK SIC 2007 J is an important host; technology also crosses manufacturing, professional and distribution activities. The published DSIT Digital Sector definition is a different cross-section.",
+    "sections": [
+      [
+        "J",
+        "Information and communication",
+        "Principal host for software and digital services; includes telecoms and media"
+      ],
+      [
+        "C",
+        "Manufacturing",
+        "Related computer and electronic products"
+      ],
+      [
+        "M",
+        "Professional, scientific and technical activities",
+        "Related engineering, research and professional services"
+      ],
+      [
+        "G",
+        "Wholesale and retail trade",
+        "Related technology distribution activity"
+      ]
+    ],
+    "role_map": "Compute, infrastructure, software, platforms, implementation, data and technology services are commercial capability layers and can overlap within a provider.",
+    "overlap_note": "DSIT Digital Sector includes telecommunications and media. Do not add it to SIC J, the telecom landscape, or provider revenues.",
+    "classification": "UK SIC 2007 retained 2024 basis; never assign a corporate group from legal registration code or role alone; no silent SIC2026 migration.",
+    "denominator_L4PP": 1000.0,
+    "J_parent": 65.8,
+    "J58": 5.2,
+    "J59_60": 9.0,
+    "J61": 13.7,
+    "J62": 31.6,
+    "J63": 6.3,
+    "J_children_sum": 65.8,
+    "J_less_J61_diagnostic": 52.1,
+    "basis": "ONS 15 Oct 2026 release, annual 2024 UK GDP output-approach weights (CVM; parts per thousand), not £GVA. Retain release/metadata vintage caveat. Diagnostic J excl J61 is arithmetic residual, not a published Technology boundary.",
+    "DSIT_regional_Digital_Sector_GVA": {
+      "basis": "2024 provisional current price regional Digital Sector GVA GBP millions; separate statistical series",
+      "uk_total_GBP_m": 175101,
+      "regional_sum_GBP_m": 175101,
+      "subsectors_sum_GBP_m": 175101,
+      "source_id": "TI5S-regionalods",
+      "state": "prior candidate/not admitted; original ODS Tables 2a/3a, not held ONS workbook"
+    },
+    "other_scope_studies": {
+      "DSIT company-list D&T": {
+        "GVA_GBP_bn": 158,
+        "frontier_pct": 44.6,
+        "basis": "2024 deduped company list"
+      },
+      "AI": {
+        "GVA_GBP_bn": 18.6,
+        "basis": "2025 identified activity"
+      },
+      "cyber": {
+        "GVA_GBP_bn": 9.131,
+        "basis": "2025 study"
+      },
+      "semiconductors": {
+        "GVA_GBP_bn": 7.5,
+        "basis": "2024/25 wider sample; growth inconsistency held"
+      }
+    },
+    "prior_role_partitions": [
+      {
+        "role": "Semiconductor architecture/IP design, software licensing, royalty and physical chip design now separate where documented",
+        "route": "technology/arm",
+        "candidate_activity": "Design engineering, IP licensing, software tools, distinct AGI physical CPU supply",
+        "crosswalk": "Candidate economic activities for analyst review only: design service R&D/engineering 71/72, licensing rights and software may involve M74/J58/J62 according to official unit activity; manufacturing C26 only evidenced activity, not automatic fabless IP assignment.",
+        "limits": "Corporate segment, end market, design win, royalties, shipments and production value differ. Arm global and UK legal scope distinct; no treating licensees’ semiconductor revenue as Arm or adding UK royalties to licensee output."
+      },
+      {
+        "role": "Cloud infrastructure, managed platform, developer/service operating activities",
+        "route": "technology/aws",
+        "candidate_activity": "IaaS/PaaS customer route, data hosting, software/security/managed services, physical infrastructure and UK purchase power",
+        "crosswalk": "J63 data processing/hosting, J62 IT services, J58 software publishing, distinct data centre/network/property/energy enabling activities; no legal entity code assignment or allocation without official unit data.",
+        "limits": "CMA UK spend by customer location not territorial production; AWS global segment revenue and UK branch/local legal vehicle, invested capex and actual supply never added. Shared IaaS and PaaS demand counted once in combined series."
+      },
+      {
+        "role": "Business software, cloud platform, SaaS, endpoint/identity and AI tools",
+        "route": "technology/microsoft",
+        "candidate_activity": "Five regulatory digital activities and Azure infrastructure share distinct from corporate segments, software revenue, reseller channel and UK-local contracts",
+        "crosswalk": "J58 publishing, J62 programming/consultancy, J63 hosting activity candidates; CMA digital activities not SIC or economic-output partitions.",
+        "limits": "CMA provisional undertaking is multiple legal entities. UK legal turnover, UK-customer location, provisional model of five activities and global segment economics cannot be merged. Global corporate old vs recast reporting not same partition."
+      }
+    ],
+    "prior_new_context_anchors": [
+      {
+        "id": "D15-REG-C01",
+        "measure": "£10.5bn 2024 CMA UK IaaS/PaaS customer spend estimate, average historical revenue growth 29% 2020–24",
+        "use": "Market Landscape only after approval, not UK GVA or SIC weight"
+      },
+      {
+        "id": "D15-REG-C02/C03/C04",
+        "measure": "UK IaaS, PaaS and combined provider revenue share bands",
+        "use": "Separate interval charts; no midpoints, shares overlap and redactions retained; no pie or additive partition"
+      },
+      {
+        "id": "D15-REG-M03/M04",
+        "measure": "CMA CY2025 five business-software activities UK-customer dataset $9–10bn; overlapping customers and concentration ranges",
+        "use": "Inside customer-service flows, not legal entity or market GVA"
+      },
+      {
+        "id": "D15-REG-C07/C15",
+        "measure": "2022/23 G-Cloud hosting >£350m vs Dec26 approx £1bn annual NCIP context",
+        "use": "Separate route and broader programme basis; no growth rate derived; no named provider share, procurement forecasts or deal intention"
+      },
+      {
+        "id": "D15-REG-T01/T02/T03/T04",
+        "measure": "Modelled AI HPC UK user demand and power equivalents; separate 2030 power vs 2031 GPU hours; TRE proxy and sample total conflicts",
+        "use": "Context only with model labels and held fields, no installed supply, actual electricity load, supplier revenue or UK GDP; no chart using contradictory survey counts"
+      },
+      {
+        "id": "D15-REG-T05",
+        "measure": "Draft England data-centre policy indicative 100MW rated IT load, scrutiny 17 Feb 2027",
+        "use": "Forces policy event and pending mechanism; not actual data centre capacity or approved development"
+      }
+    ],
+    "restriction": "J includes telecom/media, so cannot be added to J61 or DSIT Digital Sector. J excl J61 is not the full Technology economy. C manufacturing, M professional/R&D, G distribution and infrastructure within other host sectors may carry roles but enterprise activity allocation requires statistical unit evidence. Do not add DSIT 2024 Digital £175.101bn, 2024 D&T £158bn, 2025 AI £18.6bn, 2025 cyber £9.131bn and 2024/25 semiconductors £7.5bn, because scopes/periods/overlaps differ and semiconductors estimate inconsistency remains held. Never treat global group revenue, UK legal company revenue, proxy market spend, licence royalties, headcount or capex as UK GVA. Compute/IP architecture/software/cloud and service functions overlap; keep Arm licensee output separate, Microsoft worldwide group vs UK Ltd/Ireland contracts and UK customer spend separate. No new certified/eligible or rendered claims."
+  },
+  "exact_statistical_anchors": [
+    {
+      "ledger": "L058",
+      "pointer": "FACTS[L4PP]",
+      "series": "L4PP",
+      "code": "TOTAL",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4pp/wgdp",
+      "sha256": "0b9a26d08f0154fd43bf3ab0b71c285c29f0c366b04ef8d6cfdb5102575f19e0",
+      "weight": "1000.0",
+      "bytes": 58410,
+      "locator": "ONS WGDP series L4PP; Table, Period 2024, Value 1000.0; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:02:48.491086+00:00",
+      "label": "Total UK GDP output weight",
+      "source_label": "Total GDP : Weights:CVM",
+      "scope": "UK total GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024",
+      "disposition": "Exact stored official clean series anchor; no new source admission, query-bearing workbook excluded"
+    },
+    {
+      "ledger": "L058",
+      "pointer": "FACTS[L4OT]",
+      "series": "L4OT",
+      "code": "J",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4ot/wgdp",
+      "sha256": "75fd8ac457c849a939a4f780a9911517449bf4a1a64bf8e44ce33aaa9db1ca32",
+      "weight": "65.8",
+      "bytes": 58695,
+      "locator": "ONS WGDP series L4OT; annual table > Period 2024 > Value 65.8; page metadata release date 15 October 2026",
+      "retrieved_at": "2026-12-27T09:00:48.813566+00:00",
+      "label": "Information and communication",
+      "source_label": "Information and communication",
+      "scope": "UK SIC 2007 J · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024",
+      "disposition": "Exact stored official clean series anchor; no new source admission, query-bearing workbook excluded"
+    },
+    {
+      "ledger": "L058",
+      "pointer": "FACTS[KZY9]",
+      "series": "KZY9",
+      "code": "J58",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzy9/wgdp",
+      "sha256": "5cbb79d87ea37b25b73d8ec5d90f6809f2a8e0447b2efda3cb3a5d2b127268dd",
+      "weight": "5.2",
+      "bytes": 58561,
+      "locator": "ONS WGDP series KZY9; annual table > Period 2024 > Value 5.2; page metadata release date 15 October 2026",
+      "retrieved_at": "2026-12-27T09:00:48.766063+00:00",
+      "label": "Publishing",
+      "source_label": "Publishing activities",
+      "scope": "UK SIC 2007 J58 · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024",
+      "disposition": "Exact stored official clean series anchor; no new source admission, query-bearing workbook excluded"
+    },
+    {
+      "ledger": "L058",
+      "pointer": "FACTS[KZZ3]",
+      "series": "KZZ3",
+      "code": "J59–60",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzz3/wgdp",
+      "sha256": "d1b6f6bbe8f07c3826b8287cf9895071595e467a01df3648db279fc2af8d3e80",
+      "weight": "9.0",
+      "bytes": 58799,
+      "locator": "ONS WGDP series KZZ3; annual table > Period 2024 > Value 9.0; page metadata release date 15 October 2026",
+      "retrieved_at": "2026-12-27T09:00:48.572290+00:00",
+      "label": "Film, TV and broadcasting",
+      "source_label": "Motion picture, video and television production; programming and broadcasting activities",
+      "scope": "UK SIC 2007 J59–60 · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024",
+      "disposition": "Exact stored official clean series anchor; no new source admission, query-bearing workbook excluded"
+    },
+    {
+      "ledger": "L058",
+      "pointer": "FACTS[KZZ5]",
+      "series": "KZZ5",
+      "code": "J61",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzz5/wgdp",
+      "sha256": "0927b54a51c468b422c429f4f7638905ec34002311d496ee07a6328996ce011f",
+      "weight": "13.7",
+      "bytes": 58530,
+      "locator": "ONS WGDP series KZZ5; annual table > Period 2024 > Value 13.7; page metadata release date 15 October 2026",
+      "retrieved_at": "2026-12-27T09:00:48.539476+00:00",
+      "label": "Telecommunications",
+      "source_label": "Telecommunications",
+      "scope": "UK SIC 2007 J61 · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024",
+      "disposition": "Exact stored official clean series anchor; no new source admission, query-bearing workbook excluded"
+    },
+    {
+      "ledger": "L058",
+      "pointer": "FACTS[KZZ6]",
+      "series": "KZZ6",
+      "code": "J62",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzz6/wgdp",
+      "sha256": "825a5ed0c40ae148d8b5652e60a68d552283adc002597f3a945323acca5cee01",
+      "weight": "31.6",
+      "bytes": 59055,
+      "locator": "ONS WGDP series KZZ6; annual table > Period 2024 > Value 31.6; page metadata release date 15 October 2026",
+      "retrieved_at": "2026-12-27T09:00:48.601612+00:00",
+      "label": "Computer programming and consultancy",
+      "source_label": "Computer programming, consultancy and related activities",
+      "scope": "UK SIC 2007 J62 · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024",
+      "disposition": "Exact stored official clean series anchor; no new source admission, query-bearing workbook excluded"
+    },
+    {
+      "ledger": "L058",
+      "pointer": "FACTS[KZZ7]",
+      "series": "KZZ7",
+      "code": "J63",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzz7/wgdp",
+      "sha256": "5c3f552879ac41ee391f9ac3655c41cb3b2f960289c65426d41a8668bf811b3f",
+      "weight": "6.3",
+      "bytes": 58695,
+      "locator": "ONS WGDP series KZZ7; annual table > Period 2024 > Value 6.3; page metadata release date 15 October 2026",
+      "retrieved_at": "2026-12-27T09:00:48.793605+00:00",
+      "label": "Information services",
+      "source_label": "Information service activities",
+      "scope": "UK SIC 2007 J63 · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024",
+      "disposition": "Exact stored official clean series anchor; no new source admission, query-bearing workbook excluded"
+    }
+  ],
+  "Arm": {
+    "P61": "Separate UK legal FRS101 standalone versus worldwide US GAAP/IFRS group, licensing/royalty and technical operating role versus official classification. Audit component percentages customer HQ and employer pay-gap scope cannot represent UK GVA or value added. No allocation; legal original bytes still held and bridge requires independent review.",
+    "P62": "Native Landscape/Inside/Forces evidence proposals only; legal held claims not shown, precise basis breaks, role stage and measured outcome limitations. Product partner role not procurement edge.",
+    "TPC004": "Live inventory/two-cycle integration gate open. No Integration Dot nor contract changes."
+  },
+  "Microsoft": {
+    "P6.1": "UK legal and operating role partitions are candidate boundary metadata only; do not add global USD assets/sales, Irish Dublin energy or Irish SSE power, UK FY23 ESG denominator, LSEG customer future commitment or payment to UK GVA. Roles not SIC equivalence. NGET regulated output allowance is not Microsoft investment or actual grid expenditure; reconcile shared role across Energy/Technology once. Metaswitch historic reporting and current independent controller not double counted. UK own legal/economic measures need clean, reconciled scope and independent accepted crosswalk.",
+    "P6.2": "Candidate Landscape scope/economics waterfall, Inside role/relationship and service flow edges, Forces climate series and dated facts; retain exact screen suppression, source/identity and model gates; no rendering or integration instruction.",
+    "classification": "No UK-wide contribution partition quantified from this run; industry Twin economic, role-census, value-chain and coverage obligations remain separate."
+  },
+  "industry_context": {
+    "prior_controls": "TI5-ONS-L4OT et al: J weights sum 65.8 per thousand including J61 13.7; unchanged. Separate regional Digital GVA £175,101m provisional 2024 vs annual Digital £177.2bn 2024 and D&T company list £158bn 2024; do not splice. Query-bearing ONS GDP workbook held.",
+    "new_candidate_context": "Exact SIC code-set crosswalk across labour and business populations. UK Digital business demography 2023–26 and regional sites, 2023–25 employment with CV and rounding, official broad Section J annual births/deaths, R&D by product versus performing industry. All remain distinct units/time/definitions.",
+    "not_GVA": "enterprise counts; local units; jobs; R&D input and turnover band counts not GDP output weight or UK GVA; no corporate results counted UK GVA."
+  },
+  "classification_partition": {
+    "official_dcms_sic2007_code_count": 36,
+    "exact_match_between_employment_and_business_demography": true,
+    "nine_subsector_code_membership": {
+      "Manufacturing of electronics and computers": [
+        {
+          "sic2007": "2611",
+          "locator": "1b C55"
+        },
+        {
+          "sic2007": "2612",
+          "locator": "1b C56"
+        },
+        {
+          "sic2007": "2620",
+          "locator": "1b C57"
+        },
+        {
+          "sic2007": "2630",
+          "locator": "1b C58"
+        },
+        {
+          "sic2007": "2640",
+          "locator": "1b C59"
+        },
+        {
+          "sic2007": "2680",
+          "locator": "1b C60"
+        }
+      ],
+      "Wholesale of computers and electronics": [
+        {
+          "sic2007": "4651",
+          "locator": "1b C61"
+        },
+        {
+          "sic2007": "4652",
+          "locator": "1b C62"
+        }
+      ],
+      "Publishing (excluding translation and interpretation activities)": [
+        {
+          "sic2007": "5811",
+          "locator": "1b C63"
+        },
+        {
+          "sic2007": "5812",
+          "locator": "1b C64"
+        },
+        {
+          "sic2007": "5813",
+          "locator": "1b C65"
+        },
+        {
+          "sic2007": "5814",
+          "locator": "1b C66"
+        },
+        {
+          "sic2007": "5819",
+          "locator": "1b C67"
+        }
+      ],
+      "Software publishing": [
+        {
+          "sic2007": "5821",
+          "locator": "1b C68"
+        },
+        {
+          "sic2007": "5829",
+          "locator": "1b C69"
+        }
+      ],
+      "Film, TV, video, radio and music": [
+        {
+          "sic2007": "5911",
+          "locator": "1b C70"
+        },
+        {
+          "sic2007": "5912",
+          "locator": "1b C71"
+        },
+        {
+          "sic2007": "5913",
+          "locator": "1b C72"
+        },
+        {
+          "sic2007": "5914",
+          "locator": "1b C73"
+        },
+        {
+          "sic2007": "5920",
+          "locator": "1b C74"
+        },
+        {
+          "sic2007": "6010",
+          "locator": "1b C75"
+        },
+        {
+          "sic2007": "6020",
+          "locator": "1b C76"
+        }
+      ],
+      "Telecommunications": [
+        {
+          "sic2007": "6110",
+          "locator": "1b C77"
+        },
+        {
+          "sic2007": "6120",
+          "locator": "1b C78"
+        },
+        {
+          "sic2007": "6130",
+          "locator": "1b C79"
+        },
+        {
+          "sic2007": "6190",
+          "locator": "1b C80"
+        }
+      ],
+      "Computer programming, consultancy and related activities": [
+        {
+          "sic2007": "6201",
+          "locator": "1b C81"
+        },
+        {
+          "sic2007": "6202",
+          "locator": "1b C82"
+        },
+        {
+          "sic2007": "6203",
+          "locator": "1b C83"
+        },
+        {
+          "sic2007": "6209",
+          "locator": "1b C84"
+        }
+      ],
+      "Information service activities": [
+        {
+          "sic2007": "6311",
+          "locator": "1b C85"
+        },
+        {
+          "sic2007": "6312",
+          "locator": "1b C86"
+        },
+        {
+          "sic2007": "6391",
+          "locator": "1b C87"
+        },
+        {
+          "sic2007": "6399",
+          "locator": "1b C88"
+        }
+      ],
+      "Repair of computers and communication equipment": [
+        {
+          "sic2007": "9511",
+          "locator": "1b C89"
+        },
+        {
+          "sic2007": "9512",
+          "locator": "1b C90"
+        }
+      ]
+    },
+    "notes": "Official scope code sets only; not canonical CIOS enterprise roster. SIC section J uses prior exact 2024 ONS output weights, not GVA. J61 shared with Telecom; adjacent C/G/S and content media distinguished. Company-list D&T and frontier studies separate. No new monetary partition of Tech proposed from jobs, counts or R&D."
+  },
+  "rule": "UK official statistical population differs from CIOS technology roles. J58/J59–60/J61/J62/J63 2024 GDP output weights sum 65.8 per thousand (ONS release 15 Oct 2026); no GVA. J61 includes shared Telecom; J excl J61 diagnostic not Technology boundary. DSIT separate regional £175,101m vs annual £177.2bn GVA, D&T company-list and AI/cyber/semiconductor studies nonadditive. New business/site/job and R&D cohorts do not supply monetary output. Keep worldwide group vs UK legal vs UK customer scope and functional roles independently.",
+  "experience": "Per dossier and before/after field matrix -> Landscape/Inside/Forces and evidence drill-down. Historical P7.2 route & native links not live coverage; no native changes. Independent owner review and TPC-004 gate remain open."
+}

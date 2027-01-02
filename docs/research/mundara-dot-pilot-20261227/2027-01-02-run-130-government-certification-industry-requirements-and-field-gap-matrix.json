@@ -1,0 +1,1424 @@
+{
+  "run_index": 130,
+  "wave": 7,
+  "slot_local": "2027-01-02T14:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+  "exact_expected_parent": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+  "proposed_calibration_only": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only; no Source, canonical/model/served or certification mutation. Existing single PR #809.",
+  "scope": "Existing UK Central Government industry role-only enrichment scoped to OBR fiscal scrutiny; no new enterprise or canonical identity.",
+  "requirements_crosswalk": {
+    "UKG": {
+      "industry_scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "native_industry_schedule": [
+        {
+          "requirement_id": "UKG-I-01",
+          "name": "Geographic/economic perimeter and exclusions",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[0]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R130-UKG-C-REMIT",
+              "R130-UKG-C-PERIMETER",
+              "R130-UKG-C-SOURCE-LIFECYCLE-HOLD",
+              "R130-UKG-C-CURRENTNESS-HOLD",
+              "R130-UKG-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R130-UKG-C-SOURCE-LIFECYCLE-HOLD",
+              "R130-UKG-C-CURRENTNESS-HOLD"
+            ]
+          },
+          "remaining_action": "Bind OBR statutory standalone reporting entity and fiscal oversight role; retain unapproved whole-sector perimeter.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-02",
+          "name": "Official classifications and overlap",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[1]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R130-UKG-C-REMIT",
+              "R130-UKG-C-PERIMETER",
+              "R130-UKG-C-SOURCE-LIFECYCLE-HOLD",
+              "R130-UKG-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R130-UKG-C-SOURCE-LIFECYCLE-HOLD"
+            ]
+          },
+          "remaining_action": "Map OBR vs HMT fiscal policy, ONS statistical production and DMO finance execution; approved official classification crosswalk missing.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-03",
+          "name": "Economic size and contribution",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[2]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R130-UKG-G-FY2021-OBR-ACCRUAL",
+              "R130-UKG-G-FY2022-OBR-ACCRUAL",
+              "R130-UKG-G-FY2023-OBR-ACCRUAL",
+              "R130-UKG-G-FY2024-OBR-ACCRUAL",
+              "R130-UKG-G-FY2025-OBR-ACCRUAL",
+              "R130-UKG-G-FY2026-OBR-ACCRUAL",
+              "R130-UKG-G-FY2024-OBR-CASH",
+              "R130-UKG-G-FY2025-OBR-CASH",
+              "R130-UKG-G-FY2026-OBR-CASH",
+              "R130-UKG-G-FY2024-OBR-STOCK",
+              "R130-UKG-G-FY2026-OBR-STOCK"
+            ],
+            "context_refs": [
+              "R130-UKG-C-PERIMETER",
+              "R130-UKG-C-OUTTURN",
+              "R130-UKG-C-CASH",
+              "R130-UKG-C-EQUITY-CONFLICT",
+              "R130-UKG-C-ANALYSIS",
+              "R130-UKG-C-PRESENTATION"
+            ],
+            "held_exception_refs": [
+              "R130-UKG-C-EQUITY-CONFLICT"
+            ]
+          },
+          "remaining_action": "Review accrual/cash/balance data and exclude public sponsor transfers from aggregate; no OBR/sector GVA claim.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-04",
+          "name": "Demand and activity time series",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[3]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R130-UKG-G-FY2024-OBR-FTE",
+              "R130-UKG-G-FY2025-OBR-FTE",
+              "R130-UKG-G-FY2026-OBR-FTE"
+            ],
+            "context_refs": [
+              "R130-UKG-C-WORKFORCE",
+              "R130-UKG-C-CURRENTNESS-HOLD",
+              "R130-UKG-C-PRESENTATION"
+            ],
+            "held_exception_refs": [
+              "R130-UKG-C-CURRENTNESS-HOLD"
+            ]
+          },
+          "remaining_action": "FTE context evidences size not sector demand. Obtain service activity and authoritative material demand-time series with reporting boundaries.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-05",
+          "name": "Economic mechanisms by major role",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[4]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R130-UKG-G-FY2021-OBR-ACCRUAL",
+              "R130-UKG-G-FY2022-OBR-ACCRUAL",
+              "R130-UKG-G-FY2023-OBR-ACCRUAL",
+              "R130-UKG-G-FY2024-OBR-ACCRUAL",
+              "R130-UKG-G-FY2025-OBR-ACCRUAL",
+              "R130-UKG-G-FY2026-OBR-ACCRUAL",
+              "R130-UKG-G-FY2024-OBR-CASH",
+              "R130-UKG-G-FY2025-OBR-CASH",
+              "R130-UKG-G-FY2026-OBR-CASH",
+              "R130-UKG-G-FY2024-OBR-STOCK",
+              "R130-UKG-G-FY2026-OBR-STOCK",
+              "R130-UKG-G-FY2024-OBR-FTE",
+              "R130-UKG-G-FY2025-OBR-FTE",
+              "R130-UKG-G-FY2026-OBR-FTE"
+            ],
+            "context_refs": [
+              "R130-UKG-C-PERIMETER",
+              "R130-UKG-C-OUTTURN",
+              "R130-UKG-C-CASH",
+              "R130-UKG-C-WORKFORCE",
+              "R130-UKG-C-EQUITY-CONFLICT",
+              "R130-UKG-C-ANALYSIS"
+            ],
+            "held_exception_refs": [
+              "R130-UKG-C-EQUITY-CONFLICT"
+            ]
+          },
+          "remaining_action": "Review recorded financing and expenditure mechanism, reconcile units and avoid internal government double-count.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-06",
+          "name": "Historical comparable periods",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[5]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R130-UKG-G-FY2021-OBR-ACCRUAL",
+              "R130-UKG-G-FY2022-OBR-ACCRUAL",
+              "R130-UKG-G-FY2023-OBR-ACCRUAL",
+              "R130-UKG-G-FY2024-OBR-ACCRUAL",
+              "R130-UKG-G-FY2025-OBR-ACCRUAL",
+              "R130-UKG-G-FY2026-OBR-ACCRUAL",
+              "R130-UKG-G-FY2024-OBR-CASH",
+              "R130-UKG-G-FY2025-OBR-CASH",
+              "R130-UKG-G-FY2026-OBR-CASH",
+              "R130-UKG-G-FY2024-OBR-STOCK",
+              "R130-UKG-G-FY2026-OBR-STOCK",
+              "R130-UKG-G-FY2024-OBR-FTE",
+              "R130-UKG-G-FY2025-OBR-FTE",
+              "R130-UKG-G-FY2026-OBR-FTE"
+            ],
+            "context_refs": [
+              "R130-UKG-C-OUTTURN",
+              "R130-UKG-C-CASH",
+              "R130-UKG-C-WORKFORCE",
+              "R130-UKG-C-EQUITY-CONFLICT",
+              "R130-UKG-C-PRESENTATION"
+            ],
+            "held_exception_refs": [
+              "R130-UKG-C-EQUITY-CONFLICT"
+            ]
+          },
+          "remaining_action": "FY21–26 summary, FY24–26 accrual/cash, FY24 and FY26 stock with FY25 entire stock group held; latest relevant interim or service cycle and prior changes independent review required.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-07",
+          "name": "Material participant population and tier approvals",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[6]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R130-UKG-C-REMIT",
+              "R130-UKG-C-PERIMETER",
+              "R130-UKG-C-ACCOUNTABILITY",
+              "R130-UKG-C-CURRENTNESS-HOLD",
+              "R130-UKG-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R130-UKG-C-CURRENTNESS-HOLD"
+            ]
+          },
+          "remaining_action": "Add no entity or approved role. Obtain current scoped participant census and independently accepted materiality/tier decisions.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-08",
+          "name": "Core role profiles",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[7]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R130-UKG-G-FY2024-OBR-FTE",
+              "R130-UKG-G-FY2025-OBR-FTE",
+              "R130-UKG-G-FY2026-OBR-FTE"
+            ],
+            "context_refs": [
+              "R130-UKG-C-REMIT",
+              "R130-UKG-C-CURRENTNESS-HOLD"
+            ],
+            "held_exception_refs": [
+              "R130-UKG-C-CURRENTNESS-HOLD"
+            ]
+          },
+          "remaining_action": "Core department profiles retained untouched; OBR oversight role not a substitute for core profile completeness.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-09",
+          "name": "Enabling and oversight role profiles",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[8]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R130-UKG-G-FY2021-OBR-ACCRUAL",
+              "R130-UKG-G-FY2022-OBR-ACCRUAL",
+              "R130-UKG-G-FY2023-OBR-ACCRUAL",
+              "R130-UKG-G-FY2024-OBR-ACCRUAL",
+              "R130-UKG-G-FY2025-OBR-ACCRUAL",
+              "R130-UKG-G-FY2026-OBR-ACCRUAL",
+              "R130-UKG-G-FY2024-OBR-CASH",
+              "R130-UKG-G-FY2025-OBR-CASH",
+              "R130-UKG-G-FY2026-OBR-CASH",
+              "R130-UKG-G-FY2024-OBR-STOCK",
+              "R130-UKG-G-FY2026-OBR-STOCK",
+              "R130-UKG-G-FY2024-OBR-FTE",
+              "R130-UKG-G-FY2025-OBR-FTE",
+              "R130-UKG-G-FY2026-OBR-FTE"
+            ],
+            "context_refs": [
+              "R130-UKG-C-REMIT",
+              "R130-UKG-C-PERIMETER",
+              "R130-UKG-C-OUTTURN",
+              "R130-UKG-C-WORKFORCE",
+              "R130-UKG-C-CUSTOMER-DEPENDENCIES",
+              "R130-UKG-C-ACCOUNTABILITY",
+              "R130-UKG-C-EQUITY-CONFLICT",
+              "R130-UKG-C-CURRENTNESS-HOLD",
+              "R130-UKG-C-ANALYSIS",
+              "R130-UKG-C-PRESENTATION",
+              "R130-UKG-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R130-UKG-C-EQUITY-CONFLICT",
+              "R130-UKG-C-CURRENTNESS-HOLD"
+            ]
+          },
+          "remaining_action": "New bounded role evidence for OBR; independent identity/tier and role completeness still to assess.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-10",
+          "name": "Competition and structure",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[9]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R130-UKG-C-REMIT",
+              "R130-UKG-C-ANALYSIS"
+            ],
+            "held_exception_refs": []
+          },
+          "remaining_action": "No market competition claim: scope in public scrutiny and statutory independence; official industry structure/alternative-provider evidence missing.",
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-11",
+          "name": "Role value chains",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[10]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R130-UKG-G-FY2024-OBR-CASH",
+              "R130-UKG-G-FY2025-OBR-CASH",
+              "R130-UKG-G-FY2026-OBR-CASH"
+            ],
+            "context_refs": [
+              "R130-UKG-C-REMIT",
+              "R130-UKG-C-CASH",
+              "R130-UKG-C-CUSTOMER-DEPENDENCIES",
+              "R130-UKG-C-ANALYSIS",
+              "R130-UKG-C-PRESENTATION"
+            ],
+            "held_exception_refs": []
+          },
+          "remaining_action": "Review relationship map parliamentary/public outputs, ONS data and HMT/GPA inputs; authoritative value chain not established.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-12",
+          "name": "Dependencies and control points",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[11]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R130-UKG-G-FY2024-OBR-CASH",
+              "R130-UKG-G-FY2025-OBR-CASH",
+              "R130-UKG-G-FY2026-OBR-CASH",
+              "R130-UKG-G-FY2024-OBR-STOCK",
+              "R130-UKG-G-FY2026-OBR-STOCK",
+              "R130-UKG-G-FY2024-OBR-FTE",
+              "R130-UKG-G-FY2025-OBR-FTE",
+              "R130-UKG-G-FY2026-OBR-FTE"
+            ],
+            "context_refs": [
+              "R130-UKG-C-CASH",
+              "R130-UKG-C-WORKFORCE",
+              "R130-UKG-C-CUSTOMER-DEPENDENCIES",
+              "R130-UKG-C-GPA-COMMITMENTS",
+              "R130-UKG-C-ACCOUNTABILITY",
+              "R130-UKG-C-SYSTEMS",
+              "R130-UKG-C-CURRENTNESS-HOLD",
+              "R130-UKG-C-ANALYSIS",
+              "R130-UKG-C-PRESENTATION",
+              "R130-UKG-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R130-UKG-C-CURRENTNESS-HOLD"
+            ]
+          },
+          "remaining_action": "Verify service dependencies, current operational controls and assurance; no current control remediation claim.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-13",
+          "name": "Customers and demand alternatives",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[12]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R130-UKG-C-REMIT",
+              "R130-UKG-C-CUSTOMER-DEPENDENCIES",
+              "R130-UKG-C-PRESENTATION"
+            ],
+            "held_exception_refs": []
+          },
+          "remaining_action": "Public/parliamentary demand role identified; no commercial customer claim, acquire demand/usage evidence.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-14",
+          "name": "Suppliers and inter-industry dependencies",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[13]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R130-UKG-G-FY2024-OBR-CASH",
+              "R130-UKG-G-FY2025-OBR-CASH",
+              "R130-UKG-G-FY2026-OBR-CASH",
+              "R130-UKG-G-FY2024-OBR-STOCK",
+              "R130-UKG-G-FY2026-OBR-STOCK"
+            ],
+            "context_refs": [
+              "R130-UKG-C-CASH",
+              "R130-UKG-C-CUSTOMER-DEPENDENCIES",
+              "R130-UKG-C-GPA-COMMITMENTS",
+              "R130-UKG-C-ANALYSIS",
+              "R130-UKG-C-PRESENTATION"
+            ],
+            "held_exception_refs": []
+          },
+          "remaining_action": "Verify named HR/IT/finance service and GPA/MoJ internal service arrangements; unknown external procurement roles.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-15",
+          "name": "Regulatory landscape and dated obligations",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[14]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R130-UKG-C-REMIT",
+              "R130-UKG-C-CUSTOMER-DEPENDENCIES",
+              "R130-UKG-C-ACCOUNTABILITY",
+              "R130-UKG-C-SYSTEMS",
+              "R130-UKG-C-CURRENTNESS-HOLD",
+              "R130-UKG-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R130-UKG-C-CURRENTNESS-HOLD"
+            ]
+          },
+          "remaining_action": "Verify statutory remit, charter/current policy, dates and authoritative legal scope independently.",
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-16",
+          "name": "Economic, societal and environmental forces",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[15]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R130-UKG-C-SYSTEMS",
+              "R130-UKG-C-ANALYSIS"
+            ],
+            "held_exception_refs": []
+          },
+          "remaining_action": "No claimed force/score; assess material public-finance, operational and social context via independent analysis.",
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-17",
+          "name": "Technology and competitive disruption",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[16]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R130-UKG-C-SYSTEMS",
+              "R130-UKG-C-CURRENTNESS-HOLD",
+              "R130-UKG-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R130-UKG-C-CURRENTNESS-HOLD"
+            ]
+          },
+          "remaining_action": "Dated publication incident, no current state; review current technology dependencies and controls.",
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-18",
+          "name": "PESTLE, Five Forces, SWOT synthesis",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[17]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R130-UKG-C-ANALYSIS",
+              "R130-UKG-C-NEXT"
+            ],
+            "held_exception_refs": []
+          },
+          "remaining_action": "Non-additive role interpretation only; no independently reviewed PESTLE/Five Forces/SWOT model.",
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-19",
+          "name": "Structural change and programmes",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[18]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R130-UKG-C-ACCOUNTABILITY",
+              "R130-UKG-C-SYSTEMS",
+              "R130-UKG-C-CURRENTNESS-HOLD",
+              "R130-UKG-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R130-UKG-C-CURRENTNESS-HOLD"
+            ]
+          },
+          "remaining_action": "Dated governance changes and oversight inquiry; current remediation/leadership unknown.",
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-20",
+          "name": "Disclosed contracts, partnerships and commercial questions",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[19]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R130-UKG-C-CUSTOMER-DEPENDENCIES",
+              "R130-UKG-C-GPA-COMMITMENTS"
+            ],
+            "held_exception_refs": []
+          },
+          "remaining_action": "Named inter-government service/lease arrangement context; no commercial solicitation or market contract narrative.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-21",
+          "name": "Scenarios and decision triggers",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[20]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R130-UKG-C-ANALYSIS",
+              "R130-UKG-C-NEXT"
+            ],
+            "held_exception_refs": []
+          },
+          "remaining_action": "No forecast/scenario candidate, independent decision trigger and evidence review missing.",
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-22",
+          "name": "Temporal revision and conflicts",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[21]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R130-UKG-G-FY2021-OBR-ACCRUAL",
+              "R130-UKG-G-FY2022-OBR-ACCRUAL",
+              "R130-UKG-G-FY2023-OBR-ACCRUAL",
+              "R130-UKG-G-FY2024-OBR-ACCRUAL",
+              "R130-UKG-G-FY2025-OBR-ACCRUAL",
+              "R130-UKG-G-FY2026-OBR-ACCRUAL",
+              "R130-UKG-G-FY2024-OBR-CASH",
+              "R130-UKG-G-FY2025-OBR-CASH",
+              "R130-UKG-G-FY2026-OBR-CASH",
+              "R130-UKG-G-FY2024-OBR-STOCK",
+              "R130-UKG-G-FY2026-OBR-STOCK"
+            ],
+            "context_refs": [
+              "R130-UKG-C-PERIMETER",
+              "R130-UKG-C-OUTTURN",
+              "R130-UKG-C-CASH",
+              "R130-UKG-C-GPA-COMMITMENTS",
+              "R130-UKG-C-ACCOUNTABILITY",
+              "R130-UKG-C-SYSTEMS",
+              "R130-UKG-C-EQUITY-CONFLICT",
+              "R130-UKG-C-SOURCE-LIFECYCLE-HOLD",
+              "R130-UKG-C-CURRENTNESS-HOLD",
+              "R130-UKG-C-PRESENTATION",
+              "R130-UKG-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R130-UKG-C-EQUITY-CONFLICT",
+              "R130-UKG-C-SOURCE-LIFECYCLE-HOLD",
+              "R130-UKG-C-CURRENTNESS-HOLD"
+            ]
+          },
+          "remaining_action": "Exact immutable source revisions and dispute; FY25 equity held pending authoritative issuer/reviewer reconciliation.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-23",
+          "name": "Industry user journey and provenance",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[22]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [
+              "R130-UKG-G-FY2021-OBR-ACCRUAL",
+              "R130-UKG-G-FY2022-OBR-ACCRUAL",
+              "R130-UKG-G-FY2023-OBR-ACCRUAL",
+              "R130-UKG-G-FY2024-OBR-ACCRUAL",
+              "R130-UKG-G-FY2025-OBR-ACCRUAL",
+              "R130-UKG-G-FY2026-OBR-ACCRUAL",
+              "R130-UKG-G-FY2024-OBR-CASH",
+              "R130-UKG-G-FY2025-OBR-CASH",
+              "R130-UKG-G-FY2026-OBR-CASH",
+              "R130-UKG-G-FY2024-OBR-STOCK",
+              "R130-UKG-G-FY2026-OBR-STOCK",
+              "R130-UKG-G-FY2024-OBR-FTE",
+              "R130-UKG-G-FY2025-OBR-FTE",
+              "R130-UKG-G-FY2026-OBR-FTE"
+            ],
+            "context_refs": [
+              "R130-UKG-C-SOURCE-LIFECYCLE-HOLD",
+              "R130-UKG-C-PRESENTATION",
+              "R130-UKG-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R130-UKG-C-SOURCE-LIFECYCLE-HOLD"
+            ]
+          },
+          "remaining_action": "Proposed role map and comparable metrics with drilldown; actual served native journey unverified.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-24",
+          "name": "Scope and independent release review",
+          "prior_exact_R124": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+            "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[23]"
+          },
+          "applicability": "Proposed #829 native industry research obligation, independently accepted denominator not available; no exemption",
+          "before": "Retained original R124 exact entry, UK DMO/DMA work; OBR role not discovered in screened prior Government manifests/handover/typed rows. Earlier obligations remain unchanged; see prior exact pointer.",
+          "after": {
+            "new_candidate_group_refs": [],
+            "context_refs": [
+              "R130-UKG-C-EQUITY-CONFLICT",
+              "R130-UKG-C-SOURCE-LIFECYCLE-HOLD",
+              "R130-UKG-C-CURRENTNESS-HOLD",
+              "R130-UKG-C-NEXT"
+            ],
+            "held_exception_refs": [
+              "R130-UKG-C-EQUITY-CONFLICT",
+              "R130-UKG-C-SOURCE-LIFECYCLE-HOLD",
+              "R130-UKG-C-CURRENTNESS-HOLD"
+            ]
+          },
+          "remaining_action": "Independent requirements/denominator, Source/semantic, model, served and certification receipt not available; no assessed closure.",
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+            "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+            "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+            "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+            "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+            "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+            "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+          }
+        }
+      ]
+    }
+  },
+  "industry_before_after_fields": [
+    {
+      "field": "Identity and legal/reporting perimeter",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+        "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+        "json_pointer": "$.industry_before_after_fields[0]"
+      },
+      "before": "R124 retained industry worklist; no OBR-specific coverage found within screened prior Government artifacts; actual current canonical/served evidence unknown.",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-22"
+      ],
+      "after_candidate": "Standalone statutory OBR and sponsor/common-parent links researched; no new entity.",
+      "target_native_view": "Landscape/Evidence",
+      "potential_accurate_graphic_or_reason": "Role relationship map with non-additive scope label, once binding accepted.",
+      "linked_evidence": [
+        "R130-UKG-C-REMIT",
+        "R130-UKG-C-PERIMETER",
+        "R130-UKG-C-OUTTURN",
+        "R130-UKG-C-CASH",
+        "R130-UKG-C-WORKFORCE",
+        "R130-UKG-C-CUSTOMER-DEPENDENCIES",
+        "R130-UKG-C-GPA-COMMITMENTS",
+        "R130-UKG-C-ACCOUNTABILITY",
+        "R130-UKG-C-SYSTEMS",
+        "R130-UKG-C-EQUITY-CONFLICT",
+        "R130-UKG-C-SOURCE-LIFECYCLE-HOLD",
+        "R130-UKG-C-CURRENTNESS-HOLD",
+        "R130-UKG-C-ANALYSIS",
+        "R130-UKG-C-PRESENTATION",
+        "R130-UKG-C-NEXT"
+      ],
+      "remaining_action": "Scope and current canonical readback remain independently unverified.",
+      "stages": {
+        "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+        "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+        "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+        "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+        "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+        "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+        "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+      }
+    },
+    {
+      "field": "Multi-period economics and reconciliation",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+        "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+        "json_pointer": "$.industry_before_after_fields[1]"
+      },
+      "before": "R124 retained industry worklist; no OBR-specific coverage found within screened prior Government artifacts; actual current canonical/served evidence unknown.",
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-22"
+      ],
+      "after_candidate": "Six historical accrual years and three detailed cash years and two closing-stock years; entire FY25 closing-stock group held on equity conflict.",
+      "target_native_view": "Landscape/Evidence",
+      "potential_accurate_graphic_or_reason": "Two non-stacked GBP million series with source/period labels; separate stock and cash; omit disputed equity.",
+      "linked_evidence": [
+        "R130-UKG-C-PERIMETER",
+        "R130-UKG-C-OUTTURN",
+        "R130-UKG-C-CASH",
+        "R130-UKG-C-WORKFORCE",
+        "R130-UKG-C-GPA-COMMITMENTS",
+        "R130-UKG-C-ACCOUNTABILITY",
+        "R130-UKG-C-SYSTEMS",
+        "R130-UKG-C-EQUITY-CONFLICT",
+        "R130-UKG-C-SOURCE-LIFECYCLE-HOLD",
+        "R130-UKG-C-CURRENTNESS-HOLD",
+        "R130-UKG-C-ANALYSIS",
+        "R130-UKG-C-PRESENTATION",
+        "R130-UKG-C-NEXT"
+      ],
+      "remaining_action": "Resolve exact FY25 equity and eliminate internal funding overlap; no UK GVA extrapolation.",
+      "stages": {
+        "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+        "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+        "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+        "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+        "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+        "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+        "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+      }
+    },
+    {
+      "field": "Functions/customer and service flows",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+        "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+        "json_pointer": "$.industry_before_after_fields[2]"
+      },
+      "before": "R124 retained industry worklist; no OBR-specific coverage found within screened prior Government artifacts; actual current canonical/served evidence unknown.",
+      "requirement_ids": [
+        "UKG-I-04",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-13"
+      ],
+      "after_candidate": "Fiscal forecast/scrutiny activities, parliamentary/public audience and ONS data dependence evidenced.",
+      "target_native_view": "Landscape/Inside/Evidence",
+      "potential_accurate_graphic_or_reason": "Flow diagram with direction/roles; no buyer or procurement intent.",
+      "linked_evidence": [
+        "R130-UKG-C-REMIT",
+        "R130-UKG-C-PERIMETER",
+        "R130-UKG-C-OUTTURN",
+        "R130-UKG-C-CASH",
+        "R130-UKG-C-WORKFORCE",
+        "R130-UKG-C-CUSTOMER-DEPENDENCIES",
+        "R130-UKG-C-ACCOUNTABILITY",
+        "R130-UKG-C-EQUITY-CONFLICT",
+        "R130-UKG-C-CURRENTNESS-HOLD",
+        "R130-UKG-C-ANALYSIS",
+        "R130-UKG-C-PRESENTATION",
+        "R130-UKG-C-NEXT"
+      ],
+      "remaining_action": "Complete current material role/demand population and service-volume evidence.",
+      "stages": {
+        "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+        "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+        "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+        "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+        "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+        "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+        "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+      }
+    },
+    {
+      "field": "Leadership and accountability",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+        "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+        "json_pointer": "$.industry_before_after_fields[3]"
+      },
+      "before": "R124 retained industry worklist; no OBR-specific coverage found within screened prior Government artifacts; actual current canonical/served evidence unknown.",
+      "requirement_ids": [
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-12",
+        "UKG-I-15",
+        "UKG-I-19",
+        "UKG-I-22"
+      ],
+      "after_candidate": "June 2026 report identifies dated resignation/interim governance and Treasury recruitment responsibility.",
+      "target_native_view": "Inside/Evidence",
+      "potential_accurate_graphic_or_reason": "Dated accountability timeline with explicit currentness warning.",
+      "linked_evidence": [
+        "R130-UKG-C-REMIT",
+        "R130-UKG-C-PERIMETER",
+        "R130-UKG-C-OUTTURN",
+        "R130-UKG-C-CASH",
+        "R130-UKG-C-WORKFORCE",
+        "R130-UKG-C-CUSTOMER-DEPENDENCIES",
+        "R130-UKG-C-GPA-COMMITMENTS",
+        "R130-UKG-C-ACCOUNTABILITY",
+        "R130-UKG-C-SYSTEMS",
+        "R130-UKG-C-EQUITY-CONFLICT",
+        "R130-UKG-C-SOURCE-LIFECYCLE-HOLD",
+        "R130-UKG-C-CURRENTNESS-HOLD",
+        "R130-UKG-C-ANALYSIS",
+        "R130-UKG-C-PRESENTATION",
+        "R130-UKG-C-NEXT"
+      ],
+      "remaining_action": "Obtain current authoritative role holder and independent identity resolution.",
+      "stages": {
+        "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+        "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+        "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+        "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+        "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+        "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+        "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+      }
+    },
+    {
+      "field": "Technology and dependencies",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+        "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+        "json_pointer": "$.industry_before_after_fields[4]"
+      },
+      "before": "R124 retained industry worklist; no OBR-specific coverage found within screened prior Government artifacts; actual current canonical/served evidence unknown.",
+      "requirement_ids": [
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-17",
+        "UKG-I-19"
+      ],
+      "after_candidate": "Treasury IT service and historical publication-assurance event documented; no present control status.",
+      "target_native_view": "Inside/Forces/Evidence",
+      "potential_accurate_graphic_or_reason": "No current technology estate graphic until dependency research available.",
+      "linked_evidence": [
+        "R130-UKG-C-CASH",
+        "R130-UKG-C-WORKFORCE",
+        "R130-UKG-C-CUSTOMER-DEPENDENCIES",
+        "R130-UKG-C-GPA-COMMITMENTS",
+        "R130-UKG-C-ACCOUNTABILITY",
+        "R130-UKG-C-SYSTEMS",
+        "R130-UKG-C-CURRENTNESS-HOLD",
+        "R130-UKG-C-ANALYSIS",
+        "R130-UKG-C-PRESENTATION",
+        "R130-UKG-C-NEXT"
+      ],
+      "remaining_action": "Current estate/control remediation and evidence remain held.",
+      "stages": {
+        "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+        "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+        "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+        "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+        "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+        "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+        "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+      }
+    },
+    {
+      "field": "Suppliers, customers, contracts and state",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+        "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+        "json_pointer": "$.industry_before_after_fields[5]"
+      },
+      "before": "R124 retained industry worklist; no OBR-specific coverage found within screened prior Government artifacts; actual current canonical/served evidence unknown.",
+      "requirement_ids": [
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-20"
+      ],
+      "after_candidate": "Treasury services, GPA office services/MOTO and shared MoJ building contracts evidenced as internal public service links.",
+      "target_native_view": "Inside/Evidence",
+      "potential_accurate_graphic_or_reason": "Scope-limited dependency flow; no contract pipeline or external supplier assumed.",
+      "linked_evidence": [
+        "R130-UKG-C-REMIT",
+        "R130-UKG-C-CASH",
+        "R130-UKG-C-WORKFORCE",
+        "R130-UKG-C-CUSTOMER-DEPENDENCIES",
+        "R130-UKG-C-GPA-COMMITMENTS",
+        "R130-UKG-C-ACCOUNTABILITY",
+        "R130-UKG-C-SYSTEMS",
+        "R130-UKG-C-CURRENTNESS-HOLD",
+        "R130-UKG-C-ANALYSIS",
+        "R130-UKG-C-PRESENTATION",
+        "R130-UKG-C-NEXT"
+      ],
+      "remaining_action": "Verify current contract/lease lifecycle and any external service relationships; no commercial intention.",
+      "stages": {
+        "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+        "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+        "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+        "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+        "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+        "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+        "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+      }
+    },
+    {
+      "field": "Dated strategy, forces, mechanisms/outcomes and uncertainty",
+      "prior_exact_matrix_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-industry-requirements-and-field-gap-matrix.json",
+        "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+        "blob": "81a4888069c86ef79a5be45aee7643ca4484749a",
+        "json_pointer": "$.industry_before_after_fields[6]"
+      },
+      "before": "R124 retained industry worklist; no OBR-specific coverage found within screened prior Government artifacts; actual current canonical/served evidence unknown.",
+      "requirement_ids": [
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-18",
+        "UKG-I-19",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-24"
+      ],
+      "after_candidate": "Budget and fiscal scrutiny, technology assurance and dated accountability context; no scored forces or forecasts.",
+      "target_native_view": "Forces/Evidence",
+      "potential_accurate_graphic_or_reason": "Dated facts only; no unsupported SWOT/PESTLE scores.",
+      "linked_evidence": [
+        "R130-UKG-C-REMIT",
+        "R130-UKG-C-PERIMETER",
+        "R130-UKG-C-OUTTURN",
+        "R130-UKG-C-CASH",
+        "R130-UKG-C-CUSTOMER-DEPENDENCIES",
+        "R130-UKG-C-GPA-COMMITMENTS",
+        "R130-UKG-C-ACCOUNTABILITY",
+        "R130-UKG-C-SYSTEMS",
+        "R130-UKG-C-EQUITY-CONFLICT",
+        "R130-UKG-C-SOURCE-LIFECYCLE-HOLD",
+        "R130-UKG-C-CURRENTNESS-HOLD",
+        "R130-UKG-C-ANALYSIS",
+        "R130-UKG-C-PRESENTATION",
+        "R130-UKG-C-NEXT"
+      ],
+      "remaining_action": "Independent analytical synthesis, assessment, authoritative denominator and live served proof remain open.",
+      "stages": {
+        "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+        "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+        "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+        "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+        "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+        "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+        "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+      }
+    }
+  ],
+  "industry_role_census": {
+    "role": "Independent statutory fiscal scrutiny and forecast assurance",
+    "candidate_existing_subject": "UK Central Government",
+    "new_entity_requested": false,
+    "status": "bounded disclosed role evidence, no current independent tier/population/readback"
+  },
+  "stages": {
+    "research_source_discovery": "Two original PDFs verified against repeated GET bytes and OGL notices; candidate data extracted; equity conflict held",
+    "independent_original_and_semantic_review": "OPEN: exact row, printed scope/unit/sign, subject binding, canonical predicate and whole-group semantics/novelty",
+    "source_admission": "OPEN: independent rights/operation/purpose/audience/lifecycle decision; no grant",
+    "canonical_identity_and_readback": "OPEN: no current exact production identity/readback receipt; research subject is retained exact name only",
+    "model_acceptance": "OPEN: scoped economics, intra-government overlap and role evidence",
+    "served_coverage": "UNCHANGED/UNVERIFIED: native experience and exact drilldown",
+    "independent_assessment": "UNAVAILABLE: actual authorised scope, denominator and current requirement-level certification/readback not observed"
+  },
+  "counts": {
+    "new_candidate_groups": 14,
+    "revalidation_candidate_groups": 0,
+    "typed_atoms": 72,
+    "context_items": 15,
+    "held_exception_items": 3,
+    "held_whole_factual_groups": 1,
+    "held_measure_positions": 9,
+    "exact_duplicate_groups_in_screen": 0,
+    "official_source_revision_pairs": 2,
+    "enterprise_profiles_full": 0,
+    "enterprise_profiles_partial": 0,
+    "enterprise_profiles_role_only": 0,
+    "industry_twin_role_only_enrichments": 1,
+    "independent_gap_closures_verified": 0,
+    "receipts_observed": 0,
+    "retained_eligible_rows_reused": 0,
+    "exact_source_position_locator_qa": 81
+  },
+  "handoff": "Independent exact original/whole-group semantic review, Source and identity lifecycle, model readback, served evidence and separate current independent assessment. No promotion or certification from this research.",
+  "proposed_v0_1_family_crosswalk": {
+    "path": "docs/flora-runtime/groe-p8-tc/Certification-Standard-v0.1.md",
+    "blob": "f73012364b3defb5e0601e9e7e5f6cde841408e8",
+    "main_ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+    "status": "Proposed research planning mapping, not final independently approved denominator, applicability or assessment.",
+    "families": [
+      {
+        "proposed_family_id": "I01",
+        "name": "Definition and perimeter",
+        "native_candidate_requirements": [
+          "UKG-I-01",
+          "UKG-I-02"
+        ],
+        "accepted_requirement_status": "unavailable; not independently assessed"
+      },
+      {
+        "proposed_family_id": "I02",
+        "name": "Economic landscape",
+        "native_candidate_requirements": [
+          "UKG-I-03",
+          "UKG-I-04",
+          "UKG-I-05",
+          "UKG-I-06"
+        ],
+        "accepted_requirement_status": "unavailable; not independently assessed"
+      },
+      {
+        "proposed_family_id": "I03",
+        "name": "Market structure and players",
+        "native_candidate_requirements": [
+          "UKG-I-07",
+          "UKG-I-08",
+          "UKG-I-09",
+          "UKG-I-10"
+        ],
+        "accepted_requirement_status": "unavailable; not independently assessed"
+      },
+      {
+        "proposed_family_id": "I04",
+        "name": "Value chains and operating models",
+        "native_candidate_requirements": [
+          "UKG-I-11",
+          "UKG-I-12"
+        ],
+        "accepted_requirement_status": "unavailable; not independently assessed"
+      },
+      {
+        "proposed_family_id": "I05",
+        "name": "Competition, customers and suppliers",
+        "native_candidate_requirements": [
+          "UKG-I-10",
+          "UKG-I-13",
+          "UKG-I-14"
+        ],
+        "accepted_requirement_status": "unavailable; not independently assessed"
+      },
+      {
+        "proposed_family_id": "I06",
+        "name": "External forces and regulation",
+        "native_candidate_requirements": [
+          "UKG-I-15",
+          "UKG-I-16",
+          "UKG-I-17",
+          "UKG-I-18"
+        ],
+        "accepted_requirement_status": "unavailable; not independently assessed"
+      },
+      {
+        "proposed_family_id": "I07",
+        "name": "Transformation and commercial implications",
+        "native_candidate_requirements": [
+          "UKG-I-19",
+          "UKG-I-20",
+          "UKG-I-21"
+        ],
+        "accepted_requirement_status": "unavailable; not independently assessed"
+      },
+      {
+        "proposed_family_id": "I08",
+        "name": "Temporal, evidence and experience",
+        "native_candidate_requirements": [
+          "UKG-I-22",
+          "UKG-I-23",
+          "UKG-I-24"
+        ],
+        "accepted_requirement_status": "unavailable; not independently assessed"
+      }
+    ]
+  },
+  "review_route": {
+    "status": "HOLD_FOR_INDEPENDENT_SEMANTIC_AND_SOURCE_DECISION",
+    "static_catalogue_ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+    "path": "tools/research/groe_public_review_catalogue.json",
+    "blob": "c28e14b7819be4fe68930761ee51360cd735bf5c",
+    "finding": "No literal OBR, Office for Budget Responsibility, exact current or prior OBR asset basename in current static catalogue reviewed. PDF originals and exact locators compatible at format level, not proof an independent whole-group semantic plan exists or live inventory accepted. No reviewer catalogue authoring by research writer."
+  }
+}

@@ -1,0 +1,989 @@
+{
+  "run_index": 17,
+  "date": "2026-12-28",
+  "prior_weights": [
+    {
+      "category": "O–Q",
+      "series": "L4PD",
+      "weight_parts_per_thousand": 193.7,
+      "label": "parent: public administration, education, health & social work UK SIC 2007",
+      "publisher": "ONS",
+      "release": "2026-10-15",
+      "period": 2024,
+      "geography": "UK",
+      "basis": "GDP output approach chain volume measure weighting, SIC 2007",
+      "original_series_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4pd/wgdp",
+      "source_status": "retained P6.1 reference from inspected exact current main; no independent live status asserted",
+      "reuse": "2026-12-27-wave-03-government-economic-handoff.md"
+    },
+    {
+      "category": "O",
+      "series": "L4PC",
+      "weight_parts_per_thousand": 50.8,
+      "label": "public administration and defence; compulsory social security",
+      "publisher": "ONS",
+      "release": "2026-10-15",
+      "period": 2024,
+      "geography": "UK",
+      "basis": "GDP output approach chain volume measure weighting, SIC 2007",
+      "original_series_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4pc/wgdp",
+      "source_status": "retained P6.1 reference from inspected exact current main; no independent live status asserted",
+      "reuse": "2026-12-27-wave-03-government-economic-handoff.md"
+    },
+    {
+      "category": "P",
+      "series": "L4PF",
+      "weight_parts_per_thousand": 58.5,
+      "label": "education",
+      "publisher": "ONS",
+      "release": "2026-10-15",
+      "period": 2024,
+      "geography": "UK",
+      "basis": "GDP output approach chain volume measure weighting, SIC 2007",
+      "original_series_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4pf/wgdp",
+      "source_status": "retained P6.1 reference from inspected exact current main; no independent live status asserted",
+      "reuse": "2026-12-27-wave-03-government-economic-handoff.md"
+    },
+    {
+      "category": "Q",
+      "series": "L4PH",
+      "weight_parts_per_thousand": 84.4,
+      "label": "human health and social work parent",
+      "publisher": "ONS",
+      "release": "2026-10-15",
+      "period": 2024,
+      "geography": "UK",
+      "basis": "GDP output approach chain volume measure weighting, SIC 2007",
+      "original_series_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4ph/wgdp",
+      "source_status": "retained P6.1 reference from inspected exact current main; no independent live status asserted",
+      "reuse": "2026-12-27-wave-03-government-economic-handoff.md"
+    },
+    {
+      "category": "86",
+      "series": "L4NA",
+      "weight_parts_per_thousand": 58.7,
+      "label": "human health",
+      "publisher": "ONS",
+      "release": "2026-10-15",
+      "period": 2024,
+      "geography": "UK",
+      "basis": "GDP output approach chain volume measure weighting, SIC 2007",
+      "original_series_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4na/wgdp",
+      "source_status": "retained P6.1 reference from inspected exact current main; no independent live status asserted",
+      "reuse": "2026-12-27-wave-03-government-economic-handoff.md"
+    },
+    {
+      "category": "87",
+      "series": "L4NB",
+      "weight_parts_per_thousand": 12.9,
+      "label": "residential care",
+      "publisher": "ONS",
+      "release": "2026-10-15",
+      "period": 2024,
+      "geography": "UK",
+      "basis": "GDP output approach chain volume measure weighting, SIC 2007",
+      "original_series_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4nb/wgdp",
+      "source_status": "retained P6.1 reference from inspected exact current main; no independent live status asserted",
+      "reuse": "2026-12-27-wave-03-government-economic-handoff.md"
+    },
+    {
+      "category": "88",
+      "series": "L4NC",
+      "weight_parts_per_thousand": 12.7,
+      "label": "social work without accommodation",
+      "publisher": "ONS",
+      "release": "2026-10-15",
+      "period": 2024,
+      "geography": "UK",
+      "basis": "GDP output approach chain volume measure weighting, SIC 2007",
+      "original_series_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4nc/wgdp",
+      "source_status": "retained P6.1 reference from inspected exact current main; no independent live status asserted",
+      "reuse": "2026-12-27-wave-03-government-economic-handoff.md"
+    }
+  ],
+  "retained_arithmetic": {
+    "O_P_Q_sum": 193.7,
+    "display_children_sum": 193.6,
+    "Q_children_sum": 84.3,
+    "Q_parent": 84.4,
+    "treatment": "Rounding only; preserve original labels and released weights; geometry normalization not change underlying labels."
+  },
+  "prior_expenditure_reconciliation": {
+    "July_2026_PESA_30_rows": "all retained from Wave03 reconciliation",
+    "Nov_2026_24_rows": "same original period; revision snapshot, not additive",
+    "total_DEL_2025_26_gbp_bn": 639.9,
+    "total_departmental_expenditure_gbp_bn": 1262.7,
+    "limitation": "Departmental expenditure statistical aggregate; not GVA, contract values or activity apportioned to an enterprise."
+  },
+  "exact_prior_run16_economic_handoff": "2026-12-28-run-16-government-depth-economic-handoff.json; same retained references, unchanged exact prior bytes verified",
+  "crosswalk_rules": [
+    {
+      "partition": "Institutional route vs SIC classification",
+      "scope": "Central Government is a mission/service ecosystem. O–Q economic activity includes private and local/devolved production; GCA commercial buying service, Defra sponsorship/regulatory delivery and centre-of-government are different roles.",
+      "p61_recommendation": "Separate institutional and official activity views; never infer enterprise SIC by sponsor or brand. No new weights."
+    },
+    {
+      "partition": "Procurement volume vs production",
+      "scope": "GCF annual £400bn+ public sector, ~£90bn GCF-managed estimates are scope headlines. GCA/CCS marketplace facilitated spend is customer flow; fees/levies and own trading-fund operating income separate.",
+      "p61_recommendation": "No share of UK GDP or proportion assumed; distinct control-plane and service-production flows."
+    },
+    {
+      "partition": "Department group vs controlled and sponsored entities",
+      "scope": "Defra core, ALB and agency including delivery partners, Cabinet Office group, GCA trading fund and other OneGov/shared services distinguish accounting boundary from policy sponsor. Transfers have effective dates.",
+      "p61_recommendation": "Map institution → sponsor → accounting/reporting group → service/contract responsibility with dated edges; eliminate internal funding when aggregating only on comparable basis."
+    },
+    {
+      "partition": "Cash reconciliation vs expense",
+      "scope": "Consolidated Fund FY26 receipts/payments £915.8bn gross; net receipts £771.7bn/payments £903.0bn after stated internal/financing adjustments. CF cash not PESA, accruals, PSF fiscal classifications or GVA.",
+      "p61_recommendation": "Use cash bridge labelled explicitly; preserve Run16 FY26 PESA reconciliations; no stacking CF, appropriations, transfers or group expenses."
+    },
+    {
+      "partition": "Procurement award/contract not output",
+      "scope": "Framework maximum, specific call-off estimate/award, signed contract, change, options, invoicing/payment, observed performance and expiry are independent states; customer/supplier legal IDs matter.",
+      "p61_recommendation": "No duplicate notices or add overlapping ceilings; net/gross VAT and period differences maintained."
+    },
+    {
+      "partition": "Historical SME management data",
+      "scope": "Direct accounts-based SME spend vs indirect self-reported/estimated supply chain and methodology changes; historic combined percentages not directly comparable to later direct-only target.",
+      "p61_recommendation": "Keep both measures with denominator and scope; no brand-to-UK production geography. Budget proposed UK supplier definition not implemented by retrieval."
+    },
+    {
+      "partition": "External supply chain",
+      "scope": "Commercial category/strategic supplier governance is role only, not a contract or volume. Outsourcing, IT/cloud, construction and facilities production may belong to different activities.",
+      "p61_recommendation": "Allocate once on official economic producer/activity/territory basis only with evidence; no named-company contributions inferred."
+    },
+    {
+      "partition": "Source controls",
+      "scope": "ONS query-bearing workbook remains held. No new published macro or commercial claim eligibility; retained 2024 weights only.",
+      "p61_recommendation": "P6.1 handoff only independent review; no implementation task, production/runtime, Source changes; no GSI scope merger."
+    }
+  ],
+  "new_context": [
+    {
+      "id": "D17-CTX-01",
+      "field": "economic and financial performance",
+      "observation": "GCF describes annual public-sector purchases above £400bn; its own managed share is approximately £90bn.",
+      "period": "Strategy published April 2026",
+      "measurement": [
+        {
+          "metric": "annual public procurement lower-bound headline",
+          "value": 400,
+          "unit": "GBPbn",
+          "basis": "greater than, rounded"
+        },
+        {
+          "metric": "GCF directly managed annual spend",
+          "value": 90,
+          "unit": "GBPbn",
+          "basis": "approximate"
+        }
+      ],
+      "perimeter": "UK public-sector procurement; function remit",
+      "limitation": "No denominator-specific year, reconciliation or overlap with GCA marketplace throughput. Not GCA turnover, department spend/GVA or verified UK-only value added.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-gcf",
+          "identity": "DOT17-S-30f51dc65edd0276a5c9",
+          "exact_locator": "1 Introduction, first paragraph",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-02",
+      "field": "leadership and accountability",
+      "observation": "GCF spans about 6,000 commercial roles, mainly central departments and selected ALBs. Departmental leaders own delivery priorities; the GCCO leads the function and reports progress to ministers. Central coordination sits within Cabinet Office.",
+      "period": "Strategy 2026–29",
+      "measurement": [
+        {
+          "metric": "commercial roles",
+          "value": 6000,
+          "unit": "people",
+          "basis": "approximate across GCF"
+        }
+      ],
+      "perimeter": "Federated function, not GCA payroll",
+      "limitation": "Functional reporting does not imply all staff employed by Cabinet Office or new GCA. Named accountability aligned to source date; no CEO change inferred.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-gcf",
+          "identity": "DOT17-S-30f51dc65edd0276a5c9",
+          "exact_locator": "1 Introduction, second paragraph",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-03",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "Strategy prioritises people, collaborative delivery (including digital and data), and economic growth with supporting enablers.",
+      "period": "2026–29",
+      "measurement": [],
+      "perimeter": "Cross-government plan",
+      "limitation": "Declared direction, not delivered transformation or measured benefit. Do not invent a force score.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-gcf",
+          "identity": "DOT17-S-30f51dc65edd0276a5c9",
+          "exact_locator": "3 Creating Value for the nation; 4 How we will Deliver; Pillars One–Three and strategic enablers",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-04",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "Strategy identifies pilot market engagement in shipbuilding, steel, AI and energy infrastructure, with governance and progress reporting to manage delivery.",
+      "period": "2026–29",
+      "measurement": [],
+      "perimeter": "Proposed cross-government pilot activity",
+      "limitation": "No award, procurement commitment, volume or outcome. Each sector is a policy focus rather than an official SIC partition.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-gcf",
+          "identity": "DOT17-S-30f51dc65edd0276a5c9",
+          "exact_locator": "Pillar 3 Growth, Market shaping and making; What we will deliver in year one and beyond; Monitoring and governance",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-05",
+      "field": "functions and service flows",
+      "observation": "Internal commercial planning records potential future activities even where funding is not secured; separate central visibility and external notice views have different coverage.",
+      "period": "V9 May 2026",
+      "measurement": [],
+      "perimeter": "In-scope authorities",
+      "limitation": "Pipeline entry is neither a tender, contract, buyer intent confirmation nor spend. Do not merge different regimes.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-pipeline",
+          "identity": "DOT17-S-d480c92aa5c634d5807a",
+          "exact_locator": "Definition of a Commercial Pipeline; Types of pipeline; Purpose of a Commercial Pipeline",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-06",
+      "field": "functions and service flows",
+      "observation": "For relevant departments/ALBs, central extracts cover transactions of £20m and above excluding VAT, at least 18 months ahead with at least quarterly submission.",
+      "period": "V9 May 2026",
+      "measurement": [
+        {
+          "metric": "contract value threshold",
+          "value": 20,
+          "unit": "GBPm",
+          "basis": "excluding VAT, at least"
+        },
+        {
+          "metric": "minimum forward look",
+          "value": 18,
+          "unit": "months",
+          "basis": "minimum"
+        },
+        {
+          "metric": "minimum submission frequency",
+          "value": 4,
+          "unit": "per year",
+          "basis": "quarterly"
+        }
+      ],
+      "perimeter": "Central visibility pipeline; not public UK1",
+      "limitation": "Central visibility covers all regimes and is analytical; not public notice or approval. Do not infer award or revenue.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-pipeline",
+          "identity": "DOT17-S-d480c92aa5c634d5807a",
+          "exact_locator": "Summary of Pipeline Requirements: Minimum Viable Pipeline; Supplementary definitions, Cabinet Office pipeline",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-07",
+      "field": "supplier/customer/contract role and state",
+      "observation": "Guidance identifies authorities spending more than £100m annually and relevant future public contracts valued above £2m, with an 18-month publication horizon. FY26/27 period is shown as Apr 2026–Oct 2027.",
+      "period": "V9 May 2026; FY26/27 horizon",
+      "measurement": [
+        {
+          "metric": "annual authority spend threshold",
+          "value": 100,
+          "unit": "GBPm",
+          "basis": "greater than; guidance"
+        },
+        {
+          "metric": "estimated contract threshold",
+          "value": 2,
+          "unit": "GBPm",
+          "basis": "greater than; guidance"
+        },
+        {
+          "metric": "reporting period",
+          "value": 18,
+          "unit": "months",
+          "basis": "from start of financial year"
+        }
+      ],
+      "perimeter": "Public UK1 pipeline under PA23",
+      "limitation": "Scope and security exceptions; no procurement legal conclusion or claim absence signals no purchase. VAT basis not asserted here.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-pipeline",
+          "identity": "DOT17-S-d480c92aa5c634d5807a",
+          "exact_locator": "External (Published) Pipeline; External Published Pipeline; Time period",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-08",
+      "field": "supplier/customer/contract role and state",
+      "observation": "Guidance calls for updating the existing notice rather than regenerating it when timings change; a procurement absent from the pipeline is not invalid merely for that reason.",
+      "period": "V9 May 2026",
+      "measurement": [],
+      "perimeter": "Public notice revision lifecycle",
+      "limitation": "Absence is not evidence of no procurement. Notice may be revised; funding and intention not guaranteed.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-pipeline",
+          "identity": "DOT17-S-d480c92aa5c634d5807a",
+          "exact_locator": "Managing Uncertainty; Frequency of Publication; UK1 new Pipeline Notice",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-09",
+      "field": "functions and service flows",
+      "observation": "Functional standard separates accountable delivery, commercial governance, planning, sourcing, contract/supplier management and market development.",
+      "period": "GovS008 v5.1; HTML updated May 2026",
+      "measurement": [],
+      "perimeter": "Commercial functions; standard not actual team organisation",
+      "limitation": "Normative role responsibilities cannot establish actual appointments, individual contracts or team sizes.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-std",
+          "identity": "DOT17-S-64009dbcec4035c47414",
+          "exact_locator": "Sections 4–6 governance, commercial life cycle and managing relationships",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D17-CTX-S-stdpdf",
+          "identity": "DOT17-S-6e04669bd1f1d2fa6138",
+          "exact_locator": "v5.1 March 2026; sections 4–6",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-10",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "CCIAF self-assessment covers 27 practice areas on four maturity levels with weighted criteria.",
+      "period": "v2.3 May 2026",
+      "measurement": [
+        {
+          "metric": "practice areas",
+          "value": 27,
+          "unit": "count",
+          "basis": "defined in guidance"
+        },
+        {
+          "metric": "maturity levels",
+          "value": 4,
+          "unit": "count",
+          "basis": "official framework"
+        }
+      ],
+      "perimeter": "Government commercial self-assessment",
+      "limitation": "This is not enterprise intelligence completeness, CIOS maturity, or actual departmental result. No scores copied.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-cciaf",
+          "identity": "DOT17-S-00a4e4a31be3a150ee82",
+          "exact_locator": "Assessment criteria; Scoring Methodology",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-11",
+      "field": "supplier/customer/contract role and state",
+      "observation": "Published list contains 36 strategic supplier labels, two identified as MOD-led; separate representatives cover local government, SMEs and VCSEs.",
+      "period": "25 Nov 2026 snapshot",
+      "measurement": [
+        {
+          "metric": "supplier list entries",
+          "value": 36,
+          "unit": "count",
+          "basis": "counted listed labels; not legal-entity count"
+        },
+        {
+          "metric": "MOD-led entries",
+          "value": 2,
+          "unit": "count",
+          "basis": "asterisked list entries"
+        },
+        {
+          "metric": "sector representatives",
+          "value": 3,
+          "unit": "count",
+          "basis": "sector labels, not suppliers"
+        }
+      ],
+      "perimeter": "Cross-government strategic supplier relationship governance",
+      "limitation": "Named role relationships only. Not contract, spend, supplier concentration, GCA customer or corporate group entity mapping; no names added to pilot.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-strategic",
+          "identity": "DOT17-S-a55d6ba6c834f704dc75",
+          "exact_locator": "Strategic Suppliers with dedicated Crown Representatives; Sectors with dedicated Crown Representatives",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-12",
+      "field": "economic and financial performance",
+      "observation": "Reported procurement totals were £71,633m (FY20/21) and £79,154m (FY21/22); direct SME spend £10,186m and £9,774m, indirect £9,083m and £11,185m. Combined reported shares 26.9% and 26.5%.",
+      "period": "FY20/21–FY21/22",
+      "measurement": [
+        {
+          "metric": "total FY20/21",
+          "value": 71633,
+          "unit": "GBPm",
+          "basis": "published denominator"
+        },
+        {
+          "metric": "total FY21/22",
+          "value": 79154,
+          "unit": "GBPm",
+          "basis": "published denominator"
+        },
+        {
+          "metric": "direct FY20/21",
+          "value": 10186,
+          "unit": "GBPm",
+          "basis": "department accounts"
+        },
+        {
+          "metric": "direct FY21/22",
+          "value": 9774,
+          "unit": "GBPm",
+          "basis": "department accounts"
+        },
+        {
+          "metric": "indirect FY20/21",
+          "value": 9083,
+          "unit": "GBPm",
+          "basis": "survey/extrapolation"
+        },
+        {
+          "metric": "indirect FY21/22",
+          "value": 11185,
+          "unit": "GBPm",
+          "basis": "survey/extrapolation"
+        },
+        {
+          "metric": "total SME share FY20/21",
+          "value": 26.9,
+          "unit": "%",
+          "basis": "published rounded"
+        },
+        {
+          "metric": "total SME share FY21/22",
+          "value": 26.5,
+          "unit": "%",
+          "basis": "published rounded"
+        }
+      ],
+      "perimeter": "Historic central-government supplier management information",
+      "limitation": "Historic management info; not modern targets, GVA, current UK business location or award value. Do not force separately rounded numbers to sum.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-sme21",
+          "identity": "DOT17-S-9fbced186e01419ce541",
+          "exact_locator": "Breakdown of departmental SME spend data, FY2020/21 and FY2021/22 Total",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D17-CTX-S-sme20",
+          "identity": "DOT17-S-01668050bd7851565633",
+          "exact_locator": "Financial Year 2020 to 2021, Total",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-13",
+      "field": "economic and financial performance",
+      "observation": "Direct SME classification used Dun & Bradstreet and the EC size definition, with department accounting data for core and agencies/NDPBs. Indirect supply-chain spend derives from supplier surveys, with extrapolation for departments capturing over 70% of spend.",
+      "period": "FY21/22 methodology",
+      "measurement": [
+        {
+          "metric": "extrapolation trigger",
+          "value": 70,
+          "unit": "%",
+          "basis": "greater than captured spend"
+        }
+      ],
+      "perimeter": "Management information coverage",
+      "limitation": "Different estimation methods and departmental exceptions; figures cannot measure legal-entity UK GVA or modern direct SME targets.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-sme21",
+          "identity": "DOT17-S-9fbced186e01419ce541",
+          "exact_locator": "Methodology: Direct Spend; Methodology: Indirect Spend; departmental notes",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-14",
+      "field": "economic and financial performance",
+      "observation": "Cabinet Office historic procurement totals £1,093m/£680m (FY20/21→FY21/22), SME combined 21.6%/36.6%; Defra £1,714m/£1,705m, combined 21.1%/23.2%.",
+      "period": "FY20/21–FY21/22",
+      "measurement": [
+        {
+          "metric": "CO FY20/21 total",
+          "value": 1093,
+          "unit": "GBPm",
+          "basis": "department return"
+        },
+        {
+          "metric": "CO FY21/22 total",
+          "value": 680,
+          "unit": "GBPm",
+          "basis": "department return"
+        },
+        {
+          "metric": "CO FY20/21 SME total share",
+          "value": 21.6,
+          "unit": "%",
+          "basis": "direct plus survey indirect"
+        },
+        {
+          "metric": "CO FY21/22 SME total share",
+          "value": 36.6,
+          "unit": "%",
+          "basis": "direct plus survey indirect"
+        },
+        {
+          "metric": "Defra FY20/21 total",
+          "value": 1714,
+          "unit": "GBPm",
+          "basis": "department return"
+        },
+        {
+          "metric": "Defra FY21/22 total",
+          "value": 1705,
+          "unit": "GBPm",
+          "basis": "department return"
+        },
+        {
+          "metric": "Defra FY20/21 SME total share",
+          "value": 21.1,
+          "unit": "%",
+          "basis": "direct plus survey indirect"
+        },
+        {
+          "metric": "Defra FY21/22 SME total share",
+          "value": 23.2,
+          "unit": "%",
+          "basis": "direct plus survey indirect"
+        }
+      ],
+      "perimeter": "Publisher historical department returns",
+      "limitation": "Separate historic comparator; not equivalent to later policy direct-only targets, departmental group operating expenditure or trend after scope change.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-sme21",
+          "identity": "DOT17-S-9fbced186e01419ce541",
+          "exact_locator": "FY20/21 and FY21/22 departmental table, CO and DEFRA rows",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-15",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "Budget 2026 announces planned new UK supplier definition by January 2027 and NPPS to be laid March 2027. Existing April 2026 guidance remains distinct from those future measures.",
+      "period": "April and October 2026; future Jan/Mar 2027",
+      "measurement": [],
+      "perimeter": "Policy proposals and current guidance",
+      "limitation": "No enacted future definition, legal advice, geographic classification or buyer action inferred.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-npps",
+          "identity": "DOT17-S-bfaa5df4e09d56de0fa4",
+          "exact_locator": "What is the NPPS?; legal framework; Key points and policy intent",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D17-CTX-S-budget",
+          "identity": "DOT17-S-8fe62e692cf725a2fb9f",
+          "exact_locator": "Procurement for UK industry and local communities; policy measures annex",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-16",
+      "field": "supplier/customer/contract role and state",
+      "observation": "A contract details notice records entry into the contract after applicable standstill, ordinarily within 30 days (120 light touch); estimated-value public contracts above £5m generally trigger contract copy and KPI publication rules; copy normally within 90 days (180 for light touch).",
+      "period": "Dec 2026 details guidance; July 2026 KPI guidance",
+      "measurement": [
+        {
+          "metric": "ordinary notice",
+          "value": 30,
+          "unit": "days",
+          "basis": "post-entry"
+        },
+        {
+          "metric": "light touch notice",
+          "value": 120,
+          "unit": "days",
+          "basis": "post-entry"
+        },
+        {
+          "metric": "estimated value public contract threshold",
+          "value": 5,
+          "unit": "GBPm",
+          "basis": "greater than"
+        },
+        {
+          "metric": "ordinary copy publication",
+          "value": 90,
+          "unit": "days",
+          "basis": "post-entry"
+        },
+        {
+          "metric": "light touch copy publication",
+          "value": 180,
+          "unit": "days",
+          "basis": "post-entry"
+        }
+      ],
+      "perimeter": "Procurement Act 2023 notice types",
+      "limitation": "Exceptions include private utilities, user-choice and devolved arrangements; old Contracts Finder award states differ. Award/entry is not delivery or actual payment.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-details",
+          "identity": "DOT17-S-9289a50fc28a719eb12a",
+          "exact_locator": "Paragraphs 1–10; 24–29; Annex 1",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D17-CTX-S-kpis",
+          "identity": "DOT17-S-877474d58e34a038a464",
+          "exact_locator": "Paragraphs 5–13",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-17",
+      "field": "supplier/customer/contract role and state",
+      "observation": "For in-scope contracts, publication concerns the three most material KPIs; initial transition measures and later service measures can differ. Frameworks and other exceptions are distinguished from qualifying call-offs.",
+      "period": "July/Dec 2026 guidance",
+      "measurement": [
+        {
+          "metric": "material KPI set count",
+          "value": 3,
+          "unit": "count",
+          "basis": "where applicable"
+        }
+      ],
+      "perimeter": "KPI definitions at contract entry",
+      "limitation": "Do not invent KPI definitions, ratings or observed outcomes. No automatic scoring or assumption of framework participation as contract.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-kpis",
+          "identity": "DOT17-S-877474d58e34a038a464",
+          "exact_locator": "Paragraphs 12–20; exceptions; three most material KPIs",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D17-CTX-S-details",
+          "identity": "DOT17-S-9289a50fc28a719eb12a",
+          "exact_locator": "Paragraphs 11–15",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-18",
+      "field": "supplier/customer/contract role and state",
+      "observation": "Applicable performance notices report assessment at least every 12 months and on termination; termination notices separately record end-state, usually within 30 days. Partial termination from poor performance uses performance notice.",
+      "period": "July 2026 guidance",
+      "measurement": [
+        {
+          "metric": "performance interval",
+          "value": 12,
+          "unit": "months",
+          "basis": "at least once per period"
+        },
+        {
+          "metric": "termination notice",
+          "value": 30,
+          "unit": "days",
+          "basis": "ordinary termination publication"
+        }
+      ],
+      "perimeter": "Contract performance and termination lifecycle",
+      "limitation": "No notice absence inference; no actual supplier performance without exact notice and matching contract. Existing prior payment-state rules distinct.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-performance",
+          "identity": "DOT17-S-14dd26dddb3ee39ba3c5",
+          "exact_locator": "Paragraphs 21–34; linked sequence and assessment period",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D17-CTX-S-termination",
+          "identity": "DOT17-S-7e94ee6277092750a606",
+          "exact_locator": "Paragraphs 26–35, 38",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-19",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "A qualifying performance or breach notice may be relevant to discretionary exclusion if the originating circumstances continue or are likely to recur.",
+      "period": "July 2026 guidance",
+      "measurement": [],
+      "perimeter": "Procurement notice consequences and evidence",
+      "limitation": "This is a conditional mechanism, not automatic exclusion, wrongdoing finding or scoring of a named supplier.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-performance",
+          "identity": "DOT17-S-14dd26dddb3ee39ba3c5",
+          "exact_locator": "Paragraphs 9–11, 34 onwards; discretionary exclusion",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D17-CTX-S-termination",
+          "identity": "DOT17-S-7e94ee6277092750a606",
+          "exact_locator": "Paragraphs 35–38",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-20",
+      "field": "functions and service flows",
+      "observation": "NAO methods separate commercial life-cycle assurance and management of consultancy from assessments of specific outcomes. The methods can guide independent validation of need, delivery, value and exit evidence.",
+      "period": "Feb/Nov 2025",
+      "measurement": [],
+      "perimeter": "Independent assurance method",
+      "limitation": "Method not audit finding about any target. No scores or implied savings.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-nao",
+          "identity": "DOT17-S-13e9d8420209c6ebdb5b",
+          "exact_locator": "PDF pp2–3 Introduction and six-stage framework",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D17-CTX-S-consult",
+          "identity": "DOT17-S-7763a5b5b14a8cce69ad",
+          "exact_locator": "PDF pp3–6 About this guide; process for using consultants",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-21",
+      "field": "economic and financial performance",
+      "observation": "Total Consolidated Fund cash receipts/payments £915.8bn versus £887.0bn. After removing advances £9.8bn/£7.9bn, Contingencies Fund flows £3.0bn/£10.0bn and NLF deficit financing £131.3bn/£151.2bn from receipts, underlying net receipts £771.7bn/£717.9bn and payments £903.0bn/£869.1bn.",
+      "period": "FY25/26 vs FY24/25",
+      "measurement": [
+        {
+          "metric": "gross receipts and payments FY25/26",
+          "value": 915.8,
+          "unit": "GBPbn",
+          "basis": "reported cash accounting"
+        },
+        {
+          "metric": "gross receipts and payments FY24/25",
+          "value": 887.0,
+          "unit": "GBPbn",
+          "basis": "reported cash accounting"
+        },
+        {
+          "metric": "advances HMRC FY25/26",
+          "value": 9.8,
+          "unit": "GBPbn",
+          "basis": "deduction from both"
+        },
+        {
+          "metric": "advances HMRC FY24/25",
+          "value": 7.9,
+          "unit": "GBPbn",
+          "basis": "deduction from both"
+        },
+        {
+          "metric": "Contingencies Fund FY25/26",
+          "value": 3.0,
+          "unit": "GBPbn",
+          "basis": "deduction from both"
+        },
+        {
+          "metric": "Contingencies Fund FY24/25",
+          "value": 10.0,
+          "unit": "GBPbn",
+          "basis": "deduction from both"
+        },
+        {
+          "metric": "NLF deficit financing FY25/26",
+          "value": 131.3,
+          "unit": "GBPbn",
+          "basis": "deduction from receipts only"
+        },
+        {
+          "metric": "NLF deficit financing FY24/25",
+          "value": 151.2,
+          "unit": "GBPbn",
+          "basis": "deduction from receipts only"
+        },
+        {
+          "metric": "net receipts FY25/26",
+          "value": 771.7,
+          "unit": "GBPbn",
+          "basis": "reported rounded"
+        },
+        {
+          "metric": "net receipts FY24/25",
+          "value": 717.9,
+          "unit": "GBPbn",
+          "basis": "reported rounded"
+        },
+        {
+          "metric": "net payments FY25/26",
+          "value": 903.0,
+          "unit": "GBPbn",
+          "basis": "reported rounded"
+        },
+        {
+          "metric": "net payments FY24/25",
+          "value": 869.1,
+          "unit": "GBPbn",
+          "basis": "reported rounded"
+        }
+      ],
+      "perimeter": "UK Exchequer cash fund; not departmental group",
+      "limitation": "Cash flow bridge not WGA accrual/PESA/PSF or UK sector GVA; no double-count of HMRC advances.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-cfund",
+          "identity": "DOT17-S-2f2cbd49b4e398b1f032",
+          "exact_locator": "Performance Report, Performance analysis; receipts/payments table",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-22",
+      "field": "economic and financial performance",
+      "observation": "Supply payments to departments £840.6bn vs £814.2bn; non-supply £72.3bn vs £62.8bn.",
+      "period": "FY25/26 vs FY24/25",
+      "measurement": [
+        {
+          "metric": "supply payments FY25/26",
+          "value": 840.6,
+          "unit": "GBPbn",
+          "basis": "publisher"
+        },
+        {
+          "metric": "supply payments FY24/25",
+          "value": 814.2,
+          "unit": "GBPbn",
+          "basis": "publisher"
+        },
+        {
+          "metric": "non-supply payments FY25/26",
+          "value": 72.3,
+          "unit": "GBPbn",
+          "basis": "publisher"
+        },
+        {
+          "metric": "non-supply payments FY24/25",
+          "value": 62.8,
+          "unit": "GBPbn",
+          "basis": "publisher"
+        }
+      ],
+      "perimeter": "UK Consolidated Fund cash payments",
+      "limitation": "Not disjoint reconciled categories of total underlying net payments: gross supply/non-supply excludes some internal amounts differently; use original notes, no inferred residual or GVA.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-cfund",
+          "identity": "DOT17-S-2f2cbd49b4e398b1f032",
+          "exact_locator": "Performance Report, Payments: Supply and Non-supply; Financial Statements Note 4",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D17-CTX-23",
+      "field": "technology and dependencies",
+      "observation": "Strategy proposes top-ten category plans and pilots and implementation of six AI tools selected from 21 use cases undergoing validation. GCA and the wider function are to develop assisted and self-service buying offers.",
+      "period": "Year one of strategy 2026–29",
+      "measurement": [
+        {
+          "metric": "category plans/pilots",
+          "value": 10,
+          "unit": "count",
+          "basis": "intended"
+        },
+        {
+          "metric": "AI tools",
+          "value": 6,
+          "unit": "count",
+          "basis": "intended"
+        },
+        {
+          "metric": "AI use cases",
+          "value": 21,
+          "unit": "count",
+          "basis": "being validated at strategy publication"
+        }
+      ],
+      "perimeter": "Cross-GCF plan, not GCA-only delivery",
+      "limitation": "No confirmed implementation, supplier, realised adoption or outcome. Do not convert validation pipeline into opportunity or actual delivery.",
+      "source_refs": [
+        {
+          "alias": "D17-CTX-S-gcf",
+          "identity": "DOT17-S-30f51dc65edd0276a5c9",
+          "exact_locator": "Pillar 2 Digital, What we will deliver in year one and beyond",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    }
+  ],
+  "acceptance": "Research candidate only. No weights, source admission, statistical estimate or P6.1 runtime changes. No additive UK economic total from enterprise figures."
+}

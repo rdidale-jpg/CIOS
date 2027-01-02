@@ -1,0 +1,454 @@
+{
+  "schema": "Dot pilot candidate financial observation series v1",
+  "wave": 1,
+  "route": "banking/goldman-sachs",
+  "reporting_entity": "Goldman Sachs International company 02263951",
+  "perimeter_limit": "UK incorporated entity with EMEA branches, not UK-only or all global GS Group",
+  "status": "research only, no Source approval/canonical write",
+  "series_count": 24,
+  "sources": [
+    {
+      "id": "GSI-S1",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/02263951",
+      "publisher": "Companies House",
+      "document_date": null,
+      "scope": "Dynamic register, company 02263951",
+      "original_sha256": "c30d80998e1f38e57a01f180ae9816fbd1e633c579bf56d9a54bf5061aa366d4",
+      "retrieved_at": "2026-12-27T08:46:40.885639+00:00",
+      "byte_count": 36334,
+      "source_status": "new_candidate_not_admitted"
+    },
+    {
+      "id": "GSI-S2",
+      "url": "https://www.goldmansachs.com/investor-relations/financials/subsidiary-financial-info/gsi/2025/12-31-25-financial-statements.pdf",
+      "publisher": "Goldman Sachs International",
+      "document_date": "Board authorised 2026-03-13; publication date not independently established",
+      "scope": "FY ended 2025-12-31, printed pages",
+      "original_sha256": "ca3d5e2af229865f021635a91f9eac52cda57663d50fb025db6379c0132ed516",
+      "retrieved_at": "2026-12-27T08:46:41.938436+00:00",
+      "byte_count": 780576,
+      "source_status": "new_candidate_not_admitted"
+    },
+    {
+      "id": "GSI-S3",
+      "url": "https://www.goldmansachs.com/investor-relations/financials/subsidiary-financial-info/gsi/2026/09-30-26-financial-information.pdf",
+      "publisher": "Goldman Sachs International",
+      "document_date": "Publication day not established",
+      "scope": "Q3 and nine months ended 2026-09-30, unaudited, printed pages",
+      "original_sha256": "e73ce5a74c182f2658f0f0866e5bbe289f70fc15309c5cdd9684e529e15511d0",
+      "retrieved_at": "2026-12-27T08:46:41.782437+00:00",
+      "byte_count": 169228,
+      "source_status": "new_candidate_not_admitted"
+    }
+  ],
+  "series": [
+    {
+      "metric": "Net revenues",
+      "values": [
+        11824,
+        10226
+      ],
+      "periods": [
+        "FY ended 2025-12-31",
+        "FY ended 2024-12-31"
+      ],
+      "unit": "USD millions",
+      "kind": "flow",
+      "basis": "GSI entity, UK-adopted IFRS",
+      "source": "GSI-S2",
+      "locator": "Printed p48 Income Statement, continuing operations",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Net operating expense magnitude",
+      "values": [
+        8168,
+        6553
+      ],
+      "periods": [
+        "FY ended 2025-12-31",
+        "FY ended 2024-12-31"
+      ],
+      "unit": "USD millions",
+      "kind": "flow",
+      "basis": "GSI entity, UK-adopted IFRS",
+      "source": "GSI-S2",
+      "locator": "Printed p48 Income Statement, continuing operations",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Profit before taxation",
+      "values": [
+        3656,
+        3673
+      ],
+      "periods": [
+        "FY ended 2025-12-31",
+        "FY ended 2024-12-31"
+      ],
+      "unit": "USD millions",
+      "kind": "flow",
+      "basis": "GSI entity, UK-adopted IFRS",
+      "source": "GSI-S2",
+      "locator": "Printed p48 Income Statement, continuing operations",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Profit after taxation",
+      "values": [
+        2826,
+        2799
+      ],
+      "periods": [
+        "FY ended 2025-12-31",
+        "FY ended 2024-12-31"
+      ],
+      "unit": "USD millions",
+      "kind": "flow",
+      "basis": "GSI entity, UK-adopted IFRS",
+      "source": "GSI-S2",
+      "locator": "Printed p48 Income Statement, continuing operations",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Investment Banking net revenues",
+      "values": [
+        1527,
+        1314
+      ],
+      "periods": [
+        "FY ended 2025-12-31",
+        "FY ended 2024-12-31"
+      ],
+      "unit": "USD millions",
+      "kind": "flow",
+      "basis": "GSI entity, UK-adopted IFRS",
+      "source": "GSI-S2",
+      "locator": "Printed p3, net revenue by activity",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "FICC net revenues",
+      "values": [
+        3566,
+        3150
+      ],
+      "periods": [
+        "FY ended 2025-12-31",
+        "FY ended 2024-12-31"
+      ],
+      "unit": "USD millions",
+      "kind": "flow",
+      "basis": "GSI entity, UK-adopted IFRS",
+      "source": "GSI-S2",
+      "locator": "Printed p3, net revenue by activity",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Equities net revenues",
+      "values": [
+        6051,
+        5079
+      ],
+      "periods": [
+        "FY ended 2025-12-31",
+        "FY ended 2024-12-31"
+      ],
+      "unit": "USD millions",
+      "kind": "flow",
+      "basis": "GSI entity, UK-adopted IFRS",
+      "source": "GSI-S2",
+      "locator": "Printed p3, net revenue by activity",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Investment Management net revenues",
+      "values": [
+        680,
+        683
+      ],
+      "periods": [
+        "FY ended 2025-12-31",
+        "FY ended 2024-12-31"
+      ],
+      "unit": "USD millions",
+      "kind": "flow",
+      "basis": "GSI entity, UK-adopted IFRS",
+      "source": "GSI-S2",
+      "locator": "Printed p3, net revenue by activity",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Total assets",
+      "values": [
+        1195880,
+        1110874
+      ],
+      "periods": [
+        "2025-12-31",
+        "2024-12-31"
+      ],
+      "unit": "USD millions",
+      "kind": "stock",
+      "basis": "GSI entity, UK-adopted IFRS",
+      "source": "GSI-S2",
+      "locator": "Printed p49 balance sheet",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Total shareholder equity",
+      "values": [
+        41996,
+        40217
+      ],
+      "periods": [
+        "2025-12-31",
+        "2024-12-31"
+      ],
+      "unit": "USD millions",
+      "kind": "stock",
+      "basis": "GSI entity, UK-adopted IFRS",
+      "source": "GSI-S2",
+      "locator": "Printed p49 balance sheet",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "CET1 ratio",
+      "values": [
+        11.4,
+        12.3
+      ],
+      "periods": [
+        "2025-12-31",
+        "2024-12-31"
+      ],
+      "unit": "percent",
+      "kind": "ratio at date",
+      "basis": "GSI UK capital framework",
+      "source": "GSI-S2",
+      "locator": "Printed pp2,9 capital ratio",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Investment Banking net revenues",
+      "values": [
+        1257,
+        1107
+      ],
+      "periods": [
+        "9M ended 2026-09-30",
+        "9M ended 2025-09-30"
+      ],
+      "unit": "USD millions",
+      "kind": "flow",
+      "basis": "GSI interim unaudited",
+      "source": "GSI-S3",
+      "locator": "Printed p1, nine months ended September",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "FICC net revenues",
+      "values": [
+        3180,
+        2830
+      ],
+      "periods": [
+        "9M ended 2026-09-30",
+        "9M ended 2025-09-30"
+      ],
+      "unit": "USD millions",
+      "kind": "flow",
+      "basis": "GSI interim unaudited",
+      "source": "GSI-S3",
+      "locator": "Printed p1, nine months ended September",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Equities net revenues",
+      "values": [
+        7156,
+        4536
+      ],
+      "periods": [
+        "9M ended 2026-09-30",
+        "9M ended 2025-09-30"
+      ],
+      "unit": "USD millions",
+      "kind": "flow",
+      "basis": "GSI interim unaudited",
+      "source": "GSI-S3",
+      "locator": "Printed p1, nine months ended September",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Investment Management net revenues",
+      "values": [
+        645,
+        493
+      ],
+      "periods": [
+        "9M ended 2026-09-30",
+        "9M ended 2025-09-30"
+      ],
+      "unit": "USD millions",
+      "kind": "flow",
+      "basis": "GSI interim unaudited",
+      "source": "GSI-S3",
+      "locator": "Printed p1, nine months ended September",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Net revenues",
+      "values": [
+        12238,
+        8966
+      ],
+      "periods": [
+        "9M ended 2026-09-30",
+        "9M ended 2025-09-30"
+      ],
+      "unit": "USD millions",
+      "kind": "flow",
+      "basis": "GSI interim unaudited",
+      "source": "GSI-S3",
+      "locator": "Printed p5 income statement, nine months",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Profit before taxation",
+      "values": [
+        4567,
+        2984
+      ],
+      "periods": [
+        "9M ended 2026-09-30",
+        "9M ended 2025-09-30"
+      ],
+      "unit": "USD millions",
+      "kind": "flow",
+      "basis": "GSI interim unaudited",
+      "source": "GSI-S3",
+      "locator": "Printed p5 income statement, nine months",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Profit after taxation",
+      "values": [
+        3399,
+        2206
+      ],
+      "periods": [
+        "9M ended 2026-09-30",
+        "9M ended 2025-09-30"
+      ],
+      "unit": "USD millions",
+      "kind": "flow",
+      "basis": "GSI interim unaudited",
+      "source": "GSI-S3",
+      "locator": "Printed p5 income statement, nine months",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Total assets",
+      "values": [
+        1503550,
+        1195880
+      ],
+      "periods": [
+        "2026-09-30",
+        "2025-12-31"
+      ],
+      "unit": "USD millions",
+      "kind": "stock",
+      "basis": "GSI interim unaudited",
+      "source": "GSI-S3",
+      "locator": "Printed p6 balance sheet",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "CET1 ratio",
+      "values": [
+        11.9,
+        11.4
+      ],
+      "periods": [
+        "2026-09-30",
+        "2025-12-31"
+      ],
+      "unit": "percent",
+      "kind": "ratio at date",
+      "basis": "GSI UK capital framework interim unaudited",
+      "source": "GSI-S3",
+      "locator": "Printed p9 UK framework capital ratio",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Average employee headcount",
+      "values": [
+        3637,
+        3474
+      ],
+      "periods": [
+        "FY ended 2025-12-31",
+        "FY ended 2024-12-31"
+      ],
+      "unit": "persons",
+      "kind": "period average",
+      "basis": "GSI company incl executive directors (not UK-only)",
+      "source": "GSI-S2",
+      "locator": "Printed p61 workforce table",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Communications and technology expenses",
+      "values": [
+        147,
+        143
+      ],
+      "periods": [
+        "FY ended 2025-12-31",
+        "FY ended 2024-12-31"
+      ],
+      "unit": "USD millions",
+      "kind": "flow",
+      "basis": "GSI entity, UK-adopted IFRS",
+      "source": "GSI-S2",
+      "locator": "Printed p61 net operating expenses",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Management charges from GS Group affiliates",
+      "values": [
+        1100,
+        1050
+      ],
+      "periods": [
+        "FY ended 2025-12-31",
+        "FY ended 2024-12-31"
+      ],
+      "unit": "USD millions",
+      "kind": "flow",
+      "basis": "GSI entity, UK-adopted IFRS",
+      "source": "GSI-S2",
+      "locator": "Printed p61 net operating expenses",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "metric": "Management charges to GS Group affiliates (signed cost offset)",
+      "values": [
+        -417,
+        -366
+      ],
+      "periods": [
+        "FY ended 2025-12-31",
+        "FY ended 2024-12-31"
+      ],
+      "unit": "USD millions",
+      "kind": "flow",
+      "basis": "GSI entity, UK-adopted IFRS",
+      "source": "GSI-S2",
+      "locator": "Printed p61 net operating expenses",
+      "status": "candidate_not_admitted"
+    }
+  ]
+}

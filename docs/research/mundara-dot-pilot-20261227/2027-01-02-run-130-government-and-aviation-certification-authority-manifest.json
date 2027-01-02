@@ -1,0 +1,1224 @@
+{
+  "refs": {
+    "main": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+    "pr809": {
+      "head": "codex/mundara-dot-pilot-20261227",
+      "head_sha": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+      "base_sha": "e89114b9fd070b0e9c2da1db265705203b56ea67",
+      "open": "open",
+      "draft": true,
+      "merged": false,
+      "changed": 2718
+    },
+    "pr829": {
+      "head": "codex/groe-p8-tc-calibration-inventories",
+      "head_sha": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "state": "open",
+      "draft": true,
+      "merged": false
+    },
+    "scheduler": [
+      {
+        "id": "e9cb2919-f9b4-8332-a679-b35861115433",
+        "recorded_status": "in_progress",
+        "scheduled_for": "2027-01-02T14:00:00Z",
+        "started_at": "2027-01-02T14:03:17.364679Z",
+        "completed_at": null
+      },
+      {
+        "id": "569cfda8-11b8-8332-948e-59567399788b",
+        "recorded_status": "completed",
+        "scheduled_for": "2027-01-02T13:00:00Z",
+        "started_at": "2027-01-02T12:55:25.431743Z",
+        "completed_at": "2027-01-02T13:21:35.213350Z"
+      },
+      {
+        "id": "3968e206-28ac-8332-9b96-b6a5fad2669a",
+        "recorded_status": "completed",
+        "scheduled_for": "2027-01-02T12:00:00Z",
+        "started_at": "2027-01-02T12:00:39.628424Z",
+        "completed_at": "2027-01-02T12:28:05.016950Z"
+      },
+      {
+        "id": "e2cbdfc7-309c-8332-a70f-59997fc57e69",
+        "recorded_status": "completed",
+        "scheduled_for": "2027-01-02T11:00:00Z",
+        "started_at": "2027-01-02T11:02:42.989798Z",
+        "completed_at": "2027-01-02T11:29:16.102161Z"
+      },
+      {
+        "id": "efd5f9fd-0414-8332-a184-ebaa437b7d0c",
+        "recorded_status": "completed",
+        "scheduled_for": "2027-01-02T10:00:00Z",
+        "started_at": "2027-01-02T10:04:19.005791Z",
+        "completed_at": "2027-01-02T10:30:14.916321Z"
+      }
+    ]
+  },
+  "production_events": {
+    "groe_certification": {
+      "hasMore": false,
+      "logs": []
+    },
+    "groe_portfolio": {
+      "hasMore": false,
+      "logs": []
+    },
+    "groe_native": {
+      "hasMore": false,
+      "logs": [
+        {
+          "id": "0bc72466-03dc-419c-b4d5-58c0c116729f",
+          "timestamp": "2027-01-02T13:48:55.049474885Z",
+          "event": "groe_native_twin_commission"
+        }
+      ]
+    },
+    "groe_release_operator": {
+      "hasMore": false,
+      "logs": [
+        {
+          "id": "7c2b8221-12af-4370-b08b-a2441f965405",
+          "timestamp": "2027-01-02T13:47:44.451485434Z",
+          "event": "groe_release_operator_commission",
+          "state": "held",
+          "reason": "exact_current_twin_inventory_unavailable",
+          "canonical_mutations": 0
+        },
+        {
+          "id": "2b990e13-5435-42cb-9b61-e58aec835be7",
+          "timestamp": "2027-01-02T13:48:55.049447264Z",
+          "event": "groe_release_operator_commission",
+          "state": "armed",
+          "canonical_mutations": 0,
+          "bindings": 7
+        }
+      ]
+    },
+    "groe_governed": {
+      "hasMore": false,
+      "logs": []
+    },
+    "groe_standing": {
+      "hasMore": false,
+      "logs": [
+        {
+          "id": "d1e75056-e548-4dc3-a753-59bb7ce524c2",
+          "timestamp": "2027-01-02T13:47:44.32178589Z",
+          "event": "groe_standing_source_transition",
+          "state": "transitioned",
+          "commit": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+          "source_revision_writes": 0,
+          "registration_authority_pointers_carried": 6,
+          "policy_sha256": "00dcf7c883da7387ff3590471002444d17c5da6d1a61415ff1600be8318b6287",
+          "after_sha256": "518460bd976d000fa7c7c3b731219548bc20715d08ebbf3a1ac0378e2c4b1584",
+          "before_sha256": "8dfb193d56d5560dc24c2cf7d4f21ee8bf280cbea617c54a7bff0bb72f72c86f",
+          "previous_policy_sha256": "0810df31d5282f88120e8bc9962e3e5020daab24ad53f84d5ff95b501b52f80d",
+          "approval": "CIOS-841-8303391146"
+        }
+      ]
+    },
+    "groe_public": {
+      "hasMore": false,
+      "logs": []
+    },
+    "groe_independent": {
+      "hasMore": false,
+      "logs": []
+    }
+  },
+  "native": [
+    {
+      "id": "0bc72466-03dc-419c-b4d5-58c0c116729f",
+      "timestamp": "2027-01-02T13:48:55.049474885Z",
+      "fields": [
+        "adopted",
+        "canonical_fact_writes",
+        "created",
+        "event",
+        "manifest_sha256",
+        "routing_ready"
+      ],
+      "aggregate": {
+        "adopted": 6,
+        "canonical_fact_writes": 0,
+        "created": 1,
+        "event": "groe_native_twin_commission",
+        "routing_ready": true
+      }
+    }
+  ],
+  "review_run": {
+    "run_id": 53306106724,
+    "jobs": [
+      {
+        "id": 165082599148,
+        "name": "on-demand-portfolio / review",
+        "status": "completed",
+        "conclusion": "cancelled",
+        "started_at": "2027-01-02T13:48:38Z",
+        "completed_at": "2027-01-02T13:58:52Z",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Resolve immutable reusable workflow revision directly from workload issuer",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Fetch only trusted reviewer and exact candidate data (never execute research branch)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Install reviewed hash-pinned binary wheels only",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verify all issuer facts; optionally deliver only when expressly authorised",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Portfolio independent complete-group review (aggregate results only)",
+            "status": "completed",
+            "conclusion": "cancelled"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 165082600965,
+        "name": "scheduled-portfolio",
+        "status": "completed",
+        "conclusion": "skipped",
+        "started_at": "2027-01-02T13:48:36Z",
+        "completed_at": "2027-01-02T13:48:35Z",
+        "steps": []
+      },
+      {
+        "id": 165082601120,
+        "name": "portfolio",
+        "status": "completed",
+        "conclusion": "skipped",
+        "started_at": "2027-01-02T13:48:36Z",
+        "completed_at": "2027-01-02T13:48:35Z",
+        "steps": []
+      },
+      {
+        "id": 165082601152,
+        "name": "review",
+        "status": "completed",
+        "conclusion": "skipped",
+        "started_at": "2027-01-02T13:48:36Z",
+        "completed_at": "2027-01-02T13:48:35Z",
+        "steps": []
+      },
+      {
+        "id": 165082601179,
+        "name": "identity-proof",
+        "status": "completed",
+        "conclusion": "skipped",
+        "started_at": "2027-01-02T13:48:36Z",
+        "completed_at": "2027-01-02T13:48:35Z",
+        "steps": []
+      },
+      {
+        "id": 165082601224,
+        "name": "on-demand-portfolio / identity-proof",
+        "status": "completed",
+        "conclusion": "skipped",
+        "started_at": "2027-01-02T13:48:36Z",
+        "completed_at": "2027-01-02T13:48:35Z",
+        "steps": []
+      }
+    ]
+  },
+  "deployment": {
+    "id": "dep-dcsfv3qjnfac73bl7bcg",
+    "commit": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+    "status": "live",
+    "timestamp": "2027-01-02T13:47:45.511725Z",
+    "pr": 862
+  },
+  "authority_files_verified_locally": [
+    {
+      "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-129-aviation-certification-critical-path-worklist.json",
+      "sha": "afa888db536bb4ca520c68acb41c2b46d0cc1504",
+      "size": 83110
+    },
+    {
+      "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+      "path": "docs/research/mundara-dot-pilot-20261227/README.md",
+      "sha": "908a557117c75d752e4f1a2d7947f3ab658ac6d3",
+      "size": 283694
+    },
+    {
+      "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-129-aviation-certification-source-semantic-route-review.json",
+      "sha": "99980c6cb9eefc9b882f946bab38cf7c06b1175e",
+      "size": 810445
+    },
+    {
+      "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+      "path": "docs/research/mundara-dot-pilot-20261227/wave-register.json",
+      "sha": "225a88ca6047a7758439bbf2d91abe0ee6d6bd50",
+      "size": 1650740
+    },
+    {
+      "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-129-aviation-certification-run-counts.json",
+      "sha": "ef2cf9f77cb14d04394a264d7cf67a5bb1a38c81",
+      "size": 9383
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "README.md",
+      "sha": "dc41335353a9f91a6e254e4c26eb0a39bccdce2b",
+      "size": 3778
+    },
+    {
+      "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-requirements-and-field-gap-matrix.json",
+      "sha": "a136c37df5ca9be1f5b8babcbbfdf9a67a168576",
+      "size": 752098
+    },
+    {
+      "ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-124-government-certification-retained-inventory.json",
+      "sha": "ab5fb5317ded02433bba536da12c903da631555c",
+      "size": 921521
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "ARCHITECTURE.md",
+      "sha": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "size": 1610
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "docs/architecture/enterprise-twin-production/authority-and-factual-use.md",
+      "sha": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "size": 13678
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "docs/architecture/enterprise-twin-production/enterprise-intelligence-standard-v2.md",
+      "sha": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "size": 15255
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "docs/architecture/enterprise-twin-production/README.md",
+      "sha": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "size": 6019
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+      "sha": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "size": 19182
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "docs/architecture/enterprise-twin-production/industry-schedules.md",
+      "sha": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "size": 7950
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "docs/architecture/enterprise-twin-production/presentation-and-quality.md",
+      "sha": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "size": 7823
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "docs/architecture/enterprise-twin-production/analytical-models.md",
+      "sha": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "size": 18993
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "docs/flora-runtime/groe-p8-tc/Certification-Standard-v0.1.md",
+      "sha": "f73012364b3defb5e0601e9e7e5f6cde841408e8",
+      "size": 13871
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "cios/applications/flora/mundara_twin_certification.py",
+      "sha": "779ba1b5752eddcf86ec971afd9f10b059c1b287",
+      "size": 6288
+    },
+    {
+      "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "path": "docs/flora-runtime/groe-p8-tc2/Calibration-inventories-v0.1.md",
+      "sha": "4fac140545e0b883d15a9239c8286a2179c67cdc",
+      "size": 34456
+    },
+    {
+      "ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "path": "tools/research/groe_public_review_catalogue.json",
+      "sha": "c28e14b7819be4fe68930761ee51360cd735bf5c",
+      "size": 153633
+    },
+    {
+      "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "path": "docs/flora-runtime/groe-p8-tc2/Certification-Factory-execution-20270102.md",
+      "sha": "49a0993738aff0048c72da3a83338fb9ea8e8fd2",
+      "size": 8142
+    },
+    {
+      "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "path": "docs/flora-runtime/groe-p8-tc2/groe-862-operational-inputs.json",
+      "sha": "b02a7088fae903b9c2ffdec845ccd66ae7047ce0",
+      "size": 31251
+    },
+    {
+      "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "path": "docs/flora-runtime/groe-p8-tc2/easyjet-fy26-review-worklist-20261228.json",
+      "sha": "a3f754700a332af0c31c10f77bfe67319dc0f37d",
+      "size": 74698
+    },
+    {
+      "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.json",
+      "sha": "ec831035c311a3db7f8ccd13fea89269d16a34c8",
+      "size": 102114
+    },
+    {
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "path": "tools/research/groe_atomic_research_handoff.py",
+      "sha": "32993b98efaa2b8c5d9d06e428a1fc39f330761a",
+      "size": 12818
+    },
+    {
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "path": "docs/flora-runtime/groe-autonomous-factory/atomic-research-handoff/README.md",
+      "sha": "e72195259ec0c11afa9e084a1986fa1f3951baa2",
+      "size": 11902
+    },
+    {
+      "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "path": "docs/flora-runtime/groe-p8-tc2/Industry-population-calibration-20261228.md",
+      "sha": "4a658c8b7d2ce16babe0f961783b08e40bdf1d6f",
+      "size": 12381
+    },
+    {
+      "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.json",
+      "sha": "29769ac8e3551c6da0d54595cfda8b744e8f9273",
+      "size": 32364
+    },
+    {
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "path": "tools/research/groe_factory_inventory.py",
+      "sha": "92199c39956067d21ee090a6894f64ca5467631b",
+      "size": 11606
+    },
+    {
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "path": "cios/applications/flora/memory/structured_facts.py",
+      "sha": "e04a3b4e65f1db309441a35b096820d543b3a29f",
+      "size": 12802
+    }
+  ],
+  "independently_reviewed_candidate_operations": "none observed; this is research and read-only receipt navigation",
+  "authoritative_scope_and_accepted_denominator": "unavailable. Accepted Enterprise production contract and proposed calibration read; #829 and v0.1 families not atomic certification denominator.",
+  "preflight_changed_path_scope": {
+    "pr_changed_files": 2718,
+    "changed_outside_research_scope": 0,
+    "deleted": 0,
+    "expected_parent": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9"
+  },
+  "retained_display_check_pointers": [
+    {
+      "group_id": "R87-UKA-F01",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+        "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+        "pointer": "$.records[0]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+        "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+      }
+    },
+    {
+      "group_id": "R87-UKA-F02",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+        "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+        "pointer": "$.records[1]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+        "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+      }
+    },
+    {
+      "group_id": "R87-UKA-F03",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+        "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+        "pointer": "$.records[2]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+        "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+      }
+    },
+    {
+      "group_id": "R87-UKA-F04",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+        "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+        "pointer": "$.records[3]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+        "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+      }
+    },
+    {
+      "group_id": "R87-UKA-F05",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+        "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+        "pointer": "$.records[4]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+        "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+      }
+    },
+    {
+      "group_id": "R87-UKA-F06",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+        "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+        "pointer": "$.records[5]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+        "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+      }
+    },
+    {
+      "group_id": "R87-UKA-F07",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+        "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+        "pointer": "$.records[6]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+        "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+      }
+    },
+    {
+      "group_id": "R87-UKA-F08",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+        "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+        "pointer": "$.records[7]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+        "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+      }
+    },
+    {
+      "group_id": "R87-UKA-F09",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+        "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+        "pointer": "$.records[8]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+        "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+      }
+    },
+    {
+      "group_id": "R87-UKA-F10",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+        "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+        "pointer": "$.records[9]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+        "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+      }
+    },
+    {
+      "group_id": "R87-UKA-F11",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+        "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+        "pointer": "$.records[10]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+        "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+      }
+    },
+    {
+      "group_id": "R87-UKA-F12",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+        "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+        "pointer": "$.records[11]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+        "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+      }
+    },
+    {
+      "group_id": "R87-UKA-F13",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+        "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+        "pointer": "$.records[12]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+        "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+      }
+    },
+    {
+      "group_id": "R123-EZY-G-FR-METRO-DIRECT-2022",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-observations.json",
+        "blob": "226f42f43f99c8a82d9074b650fd192aa2141101",
+        "pointer": "$.records[0]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-atomic-index-source-manifest.json",
+        "blob": "78a62371b1e8b53aba69832b4bea07d98613480e"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-source-manifest.json",
+        "blob": "4b3fde03e5e102bc6d91898e457dcdb8b33c88c7"
+      }
+    },
+    {
+      "group_id": "R123-EZY-G-FR-METRO-DIRECT-2023",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-observations.json",
+        "blob": "226f42f43f99c8a82d9074b650fd192aa2141101",
+        "pointer": "$.records[1]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-atomic-index-source-manifest.json",
+        "blob": "78a62371b1e8b53aba69832b4bea07d98613480e"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-source-manifest.json",
+        "blob": "4b3fde03e5e102bc6d91898e457dcdb8b33c88c7"
+      }
+    },
+    {
+      "group_id": "R123-EZY-G-FR-METRO-DIRECT-2024",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-observations.json",
+        "blob": "226f42f43f99c8a82d9074b650fd192aa2141101",
+        "pointer": "$.records[2]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-atomic-index-source-manifest.json",
+        "blob": "78a62371b1e8b53aba69832b4bea07d98613480e"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-source-manifest.json",
+        "blob": "4b3fde03e5e102bc6d91898e457dcdb8b33c88c7"
+      }
+    },
+    {
+      "group_id": "R123-EZY-G-FR-LOWCOST-2024",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-observations.json",
+        "blob": "226f42f43f99c8a82d9074b650fd192aa2141101",
+        "pointer": "$.records[3]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-atomic-index-source-manifest.json",
+        "blob": "78a62371b1e8b53aba69832b4bea07d98613480e"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-source-manifest.json",
+        "blob": "4b3fde03e5e102bc6d91898e457dcdb8b33c88c7"
+      }
+    },
+    {
+      "group_id": "R123-UKA-G-ADS-202425",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-observations.json",
+        "blob": "72d5ca0ef2cc7a21d3e7c7a2f3ce1324688af642",
+        "pointer": "$.records[0]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "cc38876e93759242e7d9f1b07bcbd38f101b9936"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-source-manifest.json",
+        "blob": "e540e8a7025943e2d2fe08292d4521798bf3d8c9"
+      }
+    },
+    {
+      "group_id": "R123-UKA-G-PSO-202425",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-observations.json",
+        "blob": "72d5ca0ef2cc7a21d3e7c7a2f3ce1324688af642",
+        "pointer": "$.records[1]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "cc38876e93759242e7d9f1b07bcbd38f101b9936"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-source-manifest.json",
+        "blob": "e540e8a7025943e2d2fe08292d4521798bf3d8c9"
+      }
+    },
+    {
+      "group_id": "R123-UKA-G-ADS-202526",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-observations.json",
+        "blob": "72d5ca0ef2cc7a21d3e7c7a2f3ce1324688af642",
+        "pointer": "$.records[2]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "cc38876e93759242e7d9f1b07bcbd38f101b9936"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-source-manifest.json",
+        "blob": "e540e8a7025943e2d2fe08292d4521798bf3d8c9"
+      }
+    },
+    {
+      "group_id": "R123-UKA-G-PSO-202526",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-observations.json",
+        "blob": "72d5ca0ef2cc7a21d3e7c7a2f3ce1324688af642",
+        "pointer": "$.records[3]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "cc38876e93759242e7d9f1b07bcbd38f101b9936"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-source-manifest.json",
+        "blob": "e540e8a7025943e2d2fe08292d4521798bf3d8c9"
+      }
+    },
+    {
+      "group_id": "R123-UKA-G-EIR-COST-202324",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-observations.json",
+        "blob": "72d5ca0ef2cc7a21d3e7c7a2f3ce1324688af642",
+        "pointer": "$.records[4]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "cc38876e93759242e7d9f1b07bcbd38f101b9936"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-source-manifest.json",
+        "blob": "e540e8a7025943e2d2fe08292d4521798bf3d8c9"
+      }
+    },
+    {
+      "group_id": "R123-UKA-G-EIR-COST-202425",
+      "prior_ref": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-observations.json",
+        "blob": "72d5ca0ef2cc7a21d3e7c7a2f3ce1324688af642",
+        "pointer": "$.records[5]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "source_index": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-atomic-index-source-manifest.json",
+        "blob": "cc38876e93759242e7d9f1b07bcbd38f101b9936"
+      },
+      "detailed_source_manifest": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-source-manifest.json",
+        "blob": "e540e8a7025943e2d2fe08292d4521798bf3d8c9"
+      }
+    }
+  ],
+  "source_prefix_policy_pins": {
+    "proposed_exact_pin": "00dcf7c883da7387ff3590471002444d17c5da6d1a61415ff1600be8318b6287",
+    "actual_observed_transition_pin": "00dcf7c883da7387ff3590471002444d17c5da6d1a61415ff1600be8318b6287",
+    "qualification": "Exact pin agreement and aggregate actual receipt; new arbitrary sources not auto-authorized and candidate catalogue authority cannot be created by this Dot."
+  },
+  "current_static_public_commission_scopes": {
+    "UK Commercial Aviation": {
+      "public_subject_id": "groe-industry-gb-aviation",
+      "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+      "name": "UK Commercial Aviation",
+      "status": "exact proposed #829 operational manifest with tree equal current main; aggregate adopted/created readback does not provide specific subject identity or accepted certification scope"
+    },
+    "UK Central Government": {
+      "public_subject_id": "groe-industry-gb-central-government",
+      "scope": "UK central government; central departments, agencies and selected national delivery bodies materially shaping demand or delivery; other public bodies only through central programmes, routes or national platforms.",
+      "name": "UK Central Government",
+      "status": "exact proposed #829 operational manifest with tree equal current main; aggregate adopted/created readback does not provide specific subject identity or accepted certification scope"
+    },
+    "easyJet plc": {
+      "public_subject_id": "groe-enterprise-gb-easyjet-plc",
+      "scope": "Consolidated listed easyJet plc group; separately scoped airline and holidays operating roles, UK-facing and international operations; geographic and reporting perimeters remain explicit.",
+      "name": "easyJet plc",
+      "status": "exact proposed #829 operational manifest with tree equal current main; aggregate adopted/created readback does not provide specific subject identity or accepted certification scope"
+    }
+  },
+  "actual_external_receipts": {
+    "read_only_deployment": {
+      "id": "dep-dcsfv3qjnfac73bl7bcg",
+      "commit": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+      "status": "live",
+      "timestamp": "2027-01-02T13:47:45.511725Z",
+      "pr": 862
+    },
+    "filtered_aggregate_application_receipts": {
+      "groe_certification": {
+        "hasMore": false,
+        "logs": []
+      },
+      "groe_portfolio": {
+        "hasMore": false,
+        "logs": []
+      },
+      "groe_native": {
+        "hasMore": false,
+        "logs": [
+          {
+            "id": "0bc72466-03dc-419c-b4d5-58c0c116729f",
+            "timestamp": "2027-01-02T13:48:55.049474885Z",
+            "event": "groe_native_twin_commission"
+          }
+        ]
+      },
+      "groe_release_operator": {
+        "hasMore": false,
+        "logs": [
+          {
+            "id": "7c2b8221-12af-4370-b08b-a2441f965405",
+            "timestamp": "2027-01-02T13:47:44.451485434Z",
+            "event": "groe_release_operator_commission",
+            "state": "held",
+            "reason": "exact_current_twin_inventory_unavailable",
+            "canonical_mutations": 0
+          },
+          {
+            "id": "2b990e13-5435-42cb-9b61-e58aec835be7",
+            "timestamp": "2027-01-02T13:48:55.049447264Z",
+            "event": "groe_release_operator_commission",
+            "state": "armed",
+            "canonical_mutations": 0,
+            "bindings": 7
+          }
+        ]
+      },
+      "groe_governed": {
+        "hasMore": false,
+        "logs": []
+      },
+      "groe_standing": {
+        "hasMore": false,
+        "logs": [
+          {
+            "id": "d1e75056-e548-4dc3-a753-59bb7ce524c2",
+            "timestamp": "2027-01-02T13:47:44.32178589Z",
+            "event": "groe_standing_source_transition",
+            "state": "transitioned",
+            "commit": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+            "source_revision_writes": 0,
+            "registration_authority_pointers_carried": 6,
+            "policy_sha256": "00dcf7c883da7387ff3590471002444d17c5da6d1a61415ff1600be8318b6287",
+            "after_sha256": "518460bd976d000fa7c7c3b731219548bc20715d08ebbf3a1ac0378e2c4b1584",
+            "before_sha256": "8dfb193d56d5560dc24c2cf7d4f21ee8bf280cbea617c54a7bff0bb72f72c86f",
+            "previous_policy_sha256": "0810df31d5282f88120e8bc9962e3e5020daab24ad53f84d5ff95b501b52f80d",
+            "approval": "CIOS-841-8303391146"
+          }
+        ]
+      },
+      "groe_public": {
+        "hasMore": false,
+        "logs": []
+      },
+      "groe_independent": {
+        "hasMore": false,
+        "logs": []
+      }
+    },
+    "native_commission_aggregate": [
+      {
+        "id": "0bc72466-03dc-419c-b4d5-58c0c116729f",
+        "timestamp": "2027-01-02T13:48:55.049474885Z",
+        "fields": [
+          "adopted",
+          "canonical_fact_writes",
+          "created",
+          "event",
+          "manifest_sha256",
+          "routing_ready"
+        ],
+        "aggregate": {
+          "adopted": 6,
+          "canonical_fact_writes": 0,
+          "created": 1,
+          "event": "groe_native_twin_commission",
+          "routing_ready": true
+        }
+      }
+    ],
+    "independent_workflow_run": {
+      "run_id": 53306106724,
+      "jobs": [
+        {
+          "id": 165082599148,
+          "name": "on-demand-portfolio / review",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "started_at": "2027-01-02T13:48:38Z",
+          "completed_at": "2027-01-02T13:58:52Z",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Resolve immutable reusable workflow revision directly from workload issuer",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Fetch only trusted reviewer and exact candidate data (never execute research branch)",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Install reviewed hash-pinned binary wheels only",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify all issuer facts; optionally deliver only when expressly authorised",
+              "status": "completed",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Portfolio independent complete-group review (aggregate results only)",
+              "status": "completed",
+              "conclusion": "cancelled"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 165082600965,
+          "name": "scheduled-portfolio",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T13:48:36Z",
+          "completed_at": "2027-01-02T13:48:35Z",
+          "steps": []
+        },
+        {
+          "id": 165082601120,
+          "name": "portfolio",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T13:48:36Z",
+          "completed_at": "2027-01-02T13:48:35Z",
+          "steps": []
+        },
+        {
+          "id": 165082601152,
+          "name": "review",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T13:48:36Z",
+          "completed_at": "2027-01-02T13:48:35Z",
+          "steps": []
+        },
+        {
+          "id": 165082601179,
+          "name": "identity-proof",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T13:48:36Z",
+          "completed_at": "2027-01-02T13:48:35Z",
+          "steps": []
+        },
+        {
+          "id": 165082601224,
+          "name": "on-demand-portfolio / identity-proof",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T13:48:36Z",
+          "completed_at": "2027-01-02T13:48:35Z",
+          "steps": []
+        }
+      ]
+    },
+    "qualification": "Observed actual readback of external operational controls, not output of this Dot. #862 live, successful Source pointer transition and later operator armed / native routing ready (aggregate); prior startup inventory HOLD subsequently superseded at operator-routing stage. Exact current per-target canonical identity/model, admitted metric or Source eligibility receipt, served evidence and independent certificate/accepted denominator unobserved. No private inventory accessed; no inference of certification.",
+    "final_readback": {
+      "github_and_scheduler": {
+        "at": "2027-01-02 14:23:37 UTC",
+        "pr": {
+          "state": "open",
+          "draft": true,
+          "merged": false,
+          "head": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+          "ref": "codex/mundara-dot-pilot-20261227"
+        },
+        "main": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+        "calibration": {
+          "head": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+          "draft": true,
+          "merged": false
+        },
+        "scheduler": [
+          {
+            "id": "Automation_d0f1942f0dc08191aa672421da8a3d0e",
+            "enabled": true,
+            "status": "active",
+            "next": "2027-01-02T14:00:00+00:00",
+            "runs": [
+              {
+                "id": "e9cb2919-f9b4-8332-a679-b35861115433",
+                "recorded_status": "in_progress",
+                "scheduled_for": "2027-01-02T14:00:00Z",
+                "started_at": "2027-01-02T14:03:17.364679Z",
+                "completed_at": null
+              },
+              {
+                "id": "569cfda8-11b8-8332-948e-59567399788b",
+                "recorded_status": "completed",
+                "scheduled_for": "2027-01-02T13:00:00Z",
+                "started_at": "2027-01-02T12:55:25.431743Z",
+                "completed_at": "2027-01-02T13:21:35.213350Z"
+              },
+              {
+                "id": "3968e206-28ac-8332-9b96-b6a5fad2669a",
+                "recorded_status": "completed",
+                "scheduled_for": "2027-01-02T12:00:00Z",
+                "started_at": "2027-01-02T12:00:39.628424Z",
+                "completed_at": "2027-01-02T12:28:05.016950Z"
+              },
+              {
+                "id": "e2cbdfc7-309c-8332-a70f-59997fc57e69",
+                "recorded_status": "completed",
+                "scheduled_for": "2027-01-02T11:00:00Z",
+                "started_at": "2027-01-02T11:02:42.989798Z",
+                "completed_at": "2027-01-02T11:29:16.102161Z"
+              },
+              {
+                "id": "efd5f9fd-0414-8332-a184-ebaa437b7d0c",
+                "recorded_status": "completed",
+                "scheduled_for": "2027-01-02T10:00:00Z",
+                "started_at": "2027-01-02T10:04:19.005791Z",
+                "completed_at": "2027-01-02T10:30:14.916321Z"
+              }
+            ]
+          }
+        ],
+        "workflow_runs": [
+          {
+            "id": 53306106724,
+            "name": "Groe LI-7 controlled independent review",
+            "status": "completed",
+            "conclusion": "cancelled",
+            "updated_at": "2027-01-02T13:58:53Z"
+          },
+          {
+            "id": 53305858332,
+            "name": "Groe LI-7 controlled independent review",
+            "status": "completed",
+            "conclusion": "skipped",
+            "updated_at": "2027-01-02T13:46:17Z"
+          },
+          {
+            "id": 53289257812,
+            "name": "Groe LI-7 controlled independent review",
+            "status": "completed",
+            "conclusion": "failure",
+            "updated_at": "2027-01-02T11:12:21Z"
+          },
+          {
+            "id": 53289257687,
+            "name": "FLORA validation",
+            "status": "completed",
+            "conclusion": "success",
+            "updated_at": "2027-01-02T11:25:11Z"
+          }
+        ]
+      },
+      "render_readback": {
+        "at": "2027-01-02T14:24:08Z",
+        "deploys": {
+          "qualification": "Exact get-deploy follow-up verified deployment remained live",
+          "id": "dep-dcsfv3qjnfac73bl7bcg",
+          "commit": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+          "status": "live",
+          "finishedAt": "2027-01-02T13:47:45.511725Z"
+        },
+        "logs": {
+          "groe_certification": {
+            "hasMore": false,
+            "observed": []
+          },
+          "groe_portfolio": {
+            "hasMore": false,
+            "observed": []
+          },
+          "groe_native": {
+            "hasMore": false,
+            "observed": []
+          },
+          "groe_release_operator": {
+            "hasMore": false,
+            "observed": []
+          },
+          "groe_standing": {
+            "hasMore": false,
+            "observed": []
+          },
+          "groe_public": {
+            "hasMore": false,
+            "observed": []
+          },
+          "groe_independent": {
+            "hasMore": false,
+            "observed": []
+          },
+          "groe_governed": {
+            "hasMore": false,
+            "observed": []
+          }
+        }
+      },
+      "qualification": "Read-only 14:23–14:24; no new filtered target certification, lifecycle, canonical/model/served or per-group receipt. Empty filtered logs do not prove absence of live records."
+    }
+  },
+  "calibration_publication_readback": {
+    "observed_at": "2027-01-02 14:27:48 UTC",
+    "prior_ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+    "current_ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+    "parent": [
+      "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6"
+    ],
+    "tree": "1e6852b822d43c57a55e3afa579b4eb0914391fc",
+    "changed_files": [
+      {
+        "path": "docs/flora-runtime/groe-p8-tc2/groe-863-operational-inputs.json",
+        "sha": "5996de6abe7f97f3834e93a3d09d28452886294c",
+        "size": 31462,
+        "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+        "git_checked": true
+      },
+      {
+        "path": "docs/flora-runtime/groe-p8-tc2/groe-863-render-plan.py",
+        "sha": "709b7b3a64c68bbb1b242629acbd3f821cb68ea6",
+        "size": 4193,
+        "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+        "git_checked": true
+      }
+    ],
+    "deleted": [],
+    "qualification": "Proposed #829 planning branch advanced while candidate blobs prepared. Exact diff only two added #863 continuation operational planning files; both read and Git-hash verified, script not executed. All requirement, calibration worklist and policy/catalogue artifacts used by R130 unchanged. Compared new #863 JSON to previous #862 operational input: categories, authority reference/validity, seven subject policies, seven native identities and bare catalogue identical; new reviewer pin and successor inputs proposed only, not current production. No target denominator, assessment, exact per-target served or model readback supplied. No branch write until fresh recheck."
+  }
+}

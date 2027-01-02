@@ -1,0 +1,177 @@
+{
+  "run_index": 111,
+  "wave": 7,
+  "slot_local": "2027-01-01T19:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "652b5470c7cd117a928e24c27e1ea4dc527e1292",
+  "research_start_main": "652b5470c7cd117a928e24c27e1ea4dc527e1292",
+  "publication_main_verified": "652b5470c7cd117a928e24c27e1ea4dc527e1292",
+  "exact_expected_parent": "be1f21e6b7af3859667a06217c151f69816590db",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "P6_1": {
+    "host": "UK SIC H51/H52 and adjacent transport/support roles distinct from ecosystem role perimeter. DfT workforce worldwide employees of UK-registered airlines (not UK employment/FTE), cargo tonne-km worldwide carrier output, airport transfer and surface-access surveyed cohorts. No UK GVA, company allocation, double count or sector-level sums. MRO employees of airlines vs outsourced MRO; airport and carrier vs rail/road interface.",
+    "linked_industry_matrix": "2027-01-01-run-111-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+    "enterprise_scope": {
+      "EZJ": "Existing easyJet reference profile, distinct Group, legal airline, Holidays and finance entities, and business roles. No new profile.",
+      "BA": "Existing British Airways profile (not consolidated IAG), separate legal/operating and subsidiary/third-party roles. No new profile.",
+      "UKA": "UK Commercial Aviation ecosystem including airline, aerodrome, air navigation, meteorology, MRO and specialist enabling providers; official SIC H51/H52 and adjacent roles distinct."
+    },
+    "held_ONS": "No change."
+  },
+  "P6_2": {
+    "existing_subjects": {
+      "EZJ": "easyJet plc",
+      "BA": "British Airways Plc",
+      "UKA": "UK Commercial Aviation"
+    },
+    "native_explanation_candidates": [
+      {
+        "strand": "EZJ",
+        "id": "R111-EZY-C-24",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Proposed native Landscape network timeline: 2025 planning, 14 Oct partner event, 29 Mar 2026 base opening (with opening-source attribution), three existing aircraft allocated and route-direction contextual edges. Inside evidence drill-down: statutory annual versus voluntary planning meetings and transitional staffing roles; mark Storm Global relationship proposed only and exact AOC, current terms, decision rights unknown. Forces legal case timeline date with scope/decision and counter-evidence; do not display a safety/consultation compliance score. Economics show a source-linked missing-data call-out for the 2024 UK-operation disclosure, not a chart of unavailable results. All illustrations explicitly unserved.",
+        "record": {
+          "artifact": "2027-01-01-run-111-aviation-certification-easyjet-context.json",
+          "json_pointer": "$.context_items[23]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R111-EZY-S-CAC26",
+            "location": "§7 paras 23–43; §8 paras 64,74–89; §13 para 107"
+          },
+          {
+            "source_id": "R111-EZY-S-CAC24",
+            "location": "§§11–12 paras 31–35"
+          }
+        ],
+        "requirement_ids": [
+          "R75-EZJ-F01",
+          "R75-EZJ-F02",
+          "R75-EZJ-F03",
+          "R75-EZJ-F05",
+          "R75-EZJ-F06",
+          "R75-EZJ-F08",
+          "R75-EZJ-F10",
+          "R75-EZJ-F13",
+          "R75-EZJ-F18",
+          "R75-EZJ-F19",
+          "R75-EZJ-F20",
+          "R75-EZJ-F21",
+          "R75-EZJ-F22",
+          "R75-EZJ-F24",
+          "R75-EZJ-F30",
+          "R75-EZJ-P01",
+          "R75-EZJ-P02",
+          "R75-EZJ-P04",
+          "R75-EZJ-P05",
+          "R75-EZJ-P06",
+          "R75-EZJ-M02",
+          "R75-EZJ-M03",
+          "R75-EZJ-M05",
+          "R75-EZJ-M13",
+          "R75-EZJ-M19",
+          "R75-EZJ-M20"
+        ],
+        "group_ids": [
+          "R111-EZY-G-RAK-OPEN"
+        ]
+      },
+      {
+        "strand": "BA",
+        "id": "R111-BA-C15",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Native Inside proposal: time-separated evidence cards for June, August, October 2026 brand complaints, labelled raw regulator counts, with H1 (nested June) and 2025 transition held separately. Drill from complaint categories to exact Table 4 cells and scope warning. Historical Forces timeline pairs refund-channel finding with 2023 order; distinct ground-handler event and consent order, regulator finding vs airline response visibly separate. No trend, rate, proportion of customers, expense chart or alleged current causal link until comparable denominators and approved model.",
+        "record": {
+          "artifact": "2027-01-01-run-111-aviation-certification-british-airways-context.json",
+          "json_pointer": "$.context_items[14]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R111-BA-S01",
+            "location": "PDF p.47 Table 4 British Airways row"
+          },
+          {
+            "source_id": "R111-BA-S05",
+            "location": "PDF p.1 and pp.8–9"
+          },
+          {
+            "source_id": "R111-BA-S06",
+            "location": "PDF pp.2–4"
+          }
+        ],
+        "requirement_ids": [
+          "R75-BA-F04",
+          "R75-BA-F10",
+          "R75-BA-F12",
+          "R75-BA-F21",
+          "R75-BA-F22",
+          "R75-BA-F24",
+          "R75-BA-M03",
+          "R75-BA-M13",
+          "R75-BA-M20",
+          "R75-BA-P04",
+          "R75-BA-P05"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "UKA",
+        "id": "R111-UKA-C-VISUAL",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Conditional Landscape: labelled worldwide UK-registered carrier year-end headcount 2019–25 as distinct line, category stack separate from total. Label known class and FTE limitation. Inside: explicit airport terminal vs transfer role-flow and selected surface modes using same survey cohort, no combined shares across denominators. Mark 2020 absent and 2021 H2, and revised history; no extrapolated survey or mixed-denominator stacked chart. No UK GVA area from headcount or cargo. Show source locators and all caveats; no current served assertion.",
+        "record": {
+          "artifact": "2027-01-01-run-111-aviation-certification-industry-context.json",
+          "json_pointer": "$.context_items[20]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R111-UKA-S-avi0203",
+            "location": "AVI0203!F7:L14; Notes!B4"
+          },
+          {
+            "source_id": "R111-UKA-S-avi0106",
+            "location": "AVI0106!G8:M28; Notes"
+          },
+          {
+            "source_id": "R111-UKA-S-avi0107",
+            "location": "AVI0107!G9:M54; Notes"
+          }
+        ],
+        "requirement_ids": [
+          "UKA-01",
+          "UKA-02",
+          "UKA-04",
+          "UKA-05",
+          "UKA-06",
+          "UKA-08",
+          "UKA-09",
+          "UKA-11",
+          "UKA-12",
+          "UKA-13",
+          "UKA-14",
+          "UKA-16",
+          "UKA-19",
+          "UKA-22",
+          "UKA-23"
+        ],
+        "group_ids": [
+          "R111-UKA-G-WORKFORCE-2019",
+          "R111-UKA-G-WORKFORCE-2020",
+          "R111-UKA-G-WORKFORCE-2021",
+          "R111-UKA-G-WORKFORCE-2022",
+          "R111-UKA-G-WORKFORCE-2023",
+          "R111-UKA-G-WORKFORCE-2024",
+          "R111-UKA-G-WORKFORCE-2025"
+        ]
+      }
+    ],
+    "field_matrix": "2027-01-01-run-111-aviation-certification-requirements-and-field-gap-matrix.json",
+    "qualification": "Candidate wording/graphics only; HUS, exact drilldown, scope and period; no unsupported scores, rankings, commercial intent or cross-denominator comparisons."
+  },
+  "handoff_only": true
+}

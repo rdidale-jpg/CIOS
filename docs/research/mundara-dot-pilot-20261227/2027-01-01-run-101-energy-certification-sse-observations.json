@@ -1,0 +1,114 @@
+{
+  "records": [
+    {
+      "id": "R101-SSE-G-GI-2015",
+      "enterprise": "SSE",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "electricity_generation_capacity",
+          "scope": "Great Island gross CCGT generating station, County Wexford, Republic of Ireland",
+          "period": "2015-04-17",
+          "basis": "Issuer-rated capacity on first commercial export to Irish national grid",
+          "unit": "MW",
+          "value": "464"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-GI-2015",
+          "location": "Opening second paragraph: rated plant, first commercial grid export 17 April."
+        }
+      ]
+    },
+    {
+      "id": "R101-SSE-G-ISLAND-2015",
+      "enterprise": "SSE",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "electricity_generation_capacity",
+          "scope": "SSE all-island Ireland electricity generation fleet, thermal and renewable",
+          "period": "2015-04-21",
+          "basis": "Issuer total owned and operated electricity generation capacity at announcement",
+          "unit": "MW",
+          "value": "1809"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-GI-2015",
+          "location": "Portfolio paragraph: total owned and operated capacity on the island."
+        }
+      ]
+    },
+    {
+      "id": "R101-SSE-G-ISLAND-THERMAL-2015",
+      "enterprise": "SSE",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "electricity_generation_capacity",
+          "scope": "SSE all-island Ireland thermal generation fleet",
+          "period": "2015-04-21",
+          "basis": "Issuer thermal capacity component of owned and operated all-island fleet at announcement",
+          "unit": "MW",
+          "value": "1266"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-GI-2015",
+          "location": "Portfolio paragraph: thermal generation capacity component."
+        }
+      ]
+    },
+    {
+      "id": "R101-SSE-G-ISLAND-WIND-2015",
+      "enterprise": "SSE",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "electricity_generation_capacity",
+          "scope": "SSE all-island Ireland onshore wind generation fleet",
+          "period": "2015-04-21",
+          "basis": "Issuer onshore wind capacity component of owned and operated all-island fleet at announcement",
+          "unit": "MW",
+          "value": "543"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-GI-2015",
+          "location": "Portfolio paragraph: onshore wind component."
+        }
+      ]
+    },
+    {
+      "id": "R101-SSE-G-TEG-2025",
+      "enterprise": "SSE",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "electricity_generation_capacity",
+          "scope": "Tarbert temporary emergency generation facility, TEG2, County Kerry, Republic of Ireland",
+          "period": "2025-03-26",
+          "basis": "EirGrid procured and installed TEG programme table; Tarbert capacity component, not grid MEC",
+          "unit": "MW",
+          "value": "150"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-TEG-MARKET",
+          "location": "PDF p2 TEG procured table, Tarbert row; p1 programme procured and installed."
+        }
+      ]
+    }
+  ]
+}

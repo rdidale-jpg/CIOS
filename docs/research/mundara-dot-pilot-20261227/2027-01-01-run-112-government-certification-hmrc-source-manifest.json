@@ -1,0 +1,477 @@
+{
+  "mission_id": "R112-HMRC-TSS",
+  "run_index": 112,
+  "slot_local": "2027-01-01 20:00 Europe/London",
+  "source_status": "All six exact revisions are researched candidates, none admitted by this research. No owner-approved eligible reuse demonstrated.",
+  "main": "652b5470c7cd117a928e24c27e1ea4dc527e1292",
+  "exact_expected_parent": "9c162696c87dff29d152fe37353522d9715ba2b3",
+  "sources": [
+    {
+      "source_id": "R112-HMRC-T05",
+      "url": "https://www.gov.uk/service-standard-reports/trader-support-service",
+      "sha256": "451a6d69beb2a205d2ed829a5194dbe6b0350557b45212c86d720778972b2c0f",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027, 20:00 Europe/London scheduled mission; two capture starts in UTC below",
+      "retrieval_starts_utc": [
+        "2027-01-01T20:02:01Z",
+        "2027-01-01T20:02:05Z"
+      ],
+      "exact_repeat_sha256": [
+        "451a6d69beb2a205d2ed829a5194dbe6b0350557b45212c86d720778972b2c0f",
+        "451a6d69beb2a205d2ed829a5194dbe6b0350557b45212c86d720778972b2c0f"
+      ],
+      "original_bytes": 113843,
+      "http_status": 200,
+      "returned_exact_url": "https://www.gov.uk/service-standard-reports/trader-support-service",
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "Government Digital Service",
+      "title": "Trader Support Service — alpha assessment report",
+      "document_date": "2026-05-29",
+      "reporting_period": "Assessment 2026-04-23; published 2026-05-29",
+      "scope": "HM Revenue & Customs (HMRC) Trader Support Service (TSS), customs facilitation for goods movements between Great Britain and Northern Ireland, related public-facing platform, service operating model, programme and procurement CW104397; departmental subfunction, not whole HMRC, not a legal subsidiary or customs population census.",
+      "locator": "Service description; Problem to be solved; Service users; decisions 1–14; Next Steps",
+      "source_status": "candidate_not_admitted",
+      "operation": "Read-only public original exact-byte capture, specific paraphrased research and locators. No CIOS Source permission, mutation, raw export or publication.",
+      "rights": "GOV.UK footer confirms Open Government Licence v3.0 except where stated; Crown copyright. Facts paraphrased, publisher attributed; no third-party rights or CIOS exact purpose/audience/operation inferred.",
+      "lifecycle": "No eligible admission, withdrawal or refresh permission established for this exact revision. Independent owner verifies operation, purpose, audience, currentness, conflicts, exact rights and lifecycle. No invented expiry.",
+      "limitations": "Public alpha assessment; four amber controls/overall Amber; not current production proof, independent CIOS certification, deployment approval or supply contract. No raw security details reproduced.",
+      "prior_screen": {
+        "r106-screen/pairs": [],
+        "r106-screen/cross": [],
+        "r106-screen/holds": [],
+        "r111-screen/pairs": [],
+        "r111-screen/cross": [],
+        "r111-screen/holds": []
+      },
+      "static_exact_hits": [],
+      "comparison_disposition": "No exact URL/digest hit in compared current cumulative, cross-sector, held and static source screens; provisional candidate novelty only. Not proof of semantic/canonical novelty."
+    },
+    {
+      "source_id": "R112-HMRC-T06",
+      "url": "https://www.gov.uk/service-standard-reports/hmrc-trader-support-service-alpha-service-assessment-report",
+      "sha256": "4537521fd8fd692fd93736cdad2422d95f4af76afe80b3d356319dea25a0d097",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027, 20:00 Europe/London scheduled mission; two capture starts in UTC below",
+      "retrieval_starts_utc": [
+        "2027-01-01T20:02:05Z",
+        "2027-01-01T20:02:09Z"
+      ],
+      "exact_repeat_sha256": [
+        "4537521fd8fd692fd93736cdad2422d95f4af76afe80b3d356319dea25a0d097",
+        "4537521fd8fd692fd93736cdad2422d95f4af76afe80b3d356319dea25a0d097"
+      ],
+      "original_bytes": 107166,
+      "http_status": 200,
+      "returned_exact_url": "https://www.gov.uk/service-standard-reports/hmrc-trader-support-service-alpha-service-assessment-report",
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "Government Digital Service",
+      "title": "HMRC Trader Support Service alpha service assessment report",
+      "document_date": "2026-10-12",
+      "reporting_period": "Assessment 2026-08-28; published 2026-10-12",
+      "scope": "HM Revenue & Customs (HMRC) Trader Support Service (TSS), customs facilitation for goods movements between Great Britain and Northern Ireland, related public-facing platform, service operating model, programme and procurement CW104397; departmental subfunction, not whole HMRC, not a legal subsidiary or customs population census.",
+      "locator": "Service Standard assessment report; Service description; Service users; decisions 1–14",
+      "source_status": "candidate_not_admitted",
+      "operation": "Read-only public original exact-byte capture, specific paraphrased research and locators. No CIOS Source permission, mutation, raw export or publication.",
+      "rights": "GOV.UK footer confirms Open Government Licence v3.0 except where stated; Crown copyright. Facts paraphrased, publisher attributed; no third-party rights or CIOS exact purpose/audience/operation inferred.",
+      "lifecycle": "No eligible admission, withdrawal or refresh permission established for this exact revision. Independent owner verifies operation, purpose, audience, currentness, conflicts, exact rights and lifecycle. No invented expiry.",
+      "limitations": "Public alpha assessment, all fourteen Green at that assessment only; recommendations remained. No independent beta/live-service or CIOS certification readback.",
+      "prior_screen": {
+        "r106-screen/pairs": [],
+        "r106-screen/cross": [],
+        "r106-screen/holds": [],
+        "r111-screen/pairs": [],
+        "r111-screen/cross": [],
+        "r111-screen/holds": []
+      },
+      "static_exact_hits": [],
+      "comparison_disposition": "No exact URL/digest hit in compared current cumulative, cross-sector, held and static source screens; provisional candidate novelty only. Not proof of semantic/canonical novelty."
+    },
+    {
+      "source_id": "R112-HMRC-T07",
+      "url": "https://www.gov.uk/guidance/trader-support-service",
+      "sha256": "5bec07ce15f99b0919da76f8493d16de04eef91cf9f897f473522d0048724410",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027, 20:00 Europe/London scheduled mission; two capture starts in UTC below",
+      "retrieval_starts_utc": [
+        "2027-01-01T20:02:05Z",
+        "2027-01-01T20:02:09Z"
+      ],
+      "exact_repeat_sha256": [
+        "5bec07ce15f99b0919da76f8493d16de04eef91cf9f897f473522d0048724410",
+        "5bec07ce15f99b0919da76f8493d16de04eef91cf9f897f473522d0048724410"
+      ],
+      "original_bytes": 88308,
+      "http_status": 200,
+      "returned_exact_url": "https://www.gov.uk/guidance/trader-support-service",
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "HM Revenue & Customs",
+      "title": "Register to declare goods moving to or from Northern Ireland using the Trader Support Service (TSS)",
+      "document_date": "2020-06-11; revision 2026-12-03",
+      "reporting_period": "Guidance revision 2026-12-03; update history 2026-10-22 and 2026-11-30",
+      "scope": "HM Revenue & Customs (HMRC) Trader Support Service (TSS), customs facilitation for goods movements between Great Britain and Northern Ireland, related public-facing platform, service operating model, programme and procurement CW104397; departmental subfunction, not whole HMRC, not a legal subsidiary or customs population census.",
+      "locator": "Who can register; What you’ll need; Next steps; Updates to this page",
+      "source_status": "candidate_not_admitted",
+      "operation": "Read-only public original exact-byte capture, specific paraphrased research and locators. No CIOS Source permission, mutation, raw export or publication.",
+      "rights": "GOV.UK footer confirms Open Government Licence v3.0 except where stated; Crown copyright. Facts paraphrased, publisher attributed; no third-party rights or CIOS exact purpose/audience/operation inferred.",
+      "lifecycle": "No eligible admission, withdrawal or refresh permission established for this exact revision. Independent owner verifies operation, purpose, audience, currentness, conflicts, exact rights and lifecycle. No invented expiry.",
+      "limitations": "Describes public role and current instruction at captured revision, not population census, legal opinion or actual KPI. No individual data, credentials, account use or external portal access.",
+      "prior_screen": {
+        "r106-screen/pairs": [],
+        "r106-screen/cross": [],
+        "r106-screen/holds": [],
+        "r111-screen/pairs": [],
+        "r111-screen/cross": [],
+        "r111-screen/holds": []
+      },
+      "static_exact_hits": [],
+      "comparison_disposition": "No exact URL/digest hit in compared current cumulative, cross-sector, held and static source screens; provisional candidate novelty only. Not proof of semantic/canonical novelty."
+    },
+    {
+      "source_id": "R112-HMRC-T08",
+      "url": "https://www.gov.uk/guidance/declare-goods-that-youre-moving-to-or-from-northern-ireland-using-the-trader-support-service-tss",
+      "sha256": "30e202ffca36b129e90a210a338316108fd52c94124334e54a522c9ea8d82b6a",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027, 20:00 Europe/London scheduled mission; two capture starts in UTC below",
+      "retrieval_starts_utc": [
+        "2027-01-01T20:02:05Z",
+        "2027-01-01T20:02:09Z"
+      ],
+      "exact_repeat_sha256": [
+        "30e202ffca36b129e90a210a338316108fd52c94124334e54a522c9ea8d82b6a",
+        "30e202ffca36b129e90a210a338316108fd52c94124334e54a522c9ea8d82b6a"
+      ],
+      "original_bytes": 77530,
+      "http_status": 200,
+      "returned_exact_url": "https://www.gov.uk/guidance/declare-goods-that-youre-moving-to-or-from-northern-ireland-using-the-trader-support-service-tss",
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "HM Revenue & Customs",
+      "title": "Declare goods that you’re moving to or from Northern Ireland using the Trader Support Service (TSS)",
+      "document_date": "2026-10-14; revision 2026-11-30",
+      "reporting_period": "Guidance revision 2026-11-30; actual closure by published update",
+      "scope": "HM Revenue & Customs (HMRC) Trader Support Service (TSS), customs facilitation for goods movements between Great Britain and Northern Ireland, related public-facing platform, service operating model, programme and procurement CW104397; departmental subfunction, not whole HMRC, not a legal subsidiary or customs population census.",
+      "locator": "Who can use this service; What you can use the Trader Support Service to do; Updates to this page",
+      "source_status": "candidate_not_admitted",
+      "operation": "Read-only public original exact-byte capture, specific paraphrased research and locators. No CIOS Source permission, mutation, raw export or publication.",
+      "rights": "GOV.UK footer confirms Open Government Licence v3.0 except where stated; Crown copyright. Facts paraphrased, publisher attributed; no third-party rights or CIOS exact purpose/audience/operation inferred.",
+      "lifecycle": "No eligible admission, withdrawal or refresh permission established for this exact revision. Independent owner verifies operation, purpose, audience, currentness, conflicts, exact rights and lifecycle. No invented expiry.",
+      "limitations": "Authoritative guidance describes available service and permissions; update states outgoing platform closed, not exact closure timestamp, all users successfully migrated or actual transaction metrics.",
+      "prior_screen": {
+        "r106-screen/pairs": [],
+        "r106-screen/cross": [],
+        "r106-screen/holds": [],
+        "r111-screen/pairs": [],
+        "r111-screen/cross": [],
+        "r111-screen/holds": []
+      },
+      "static_exact_hits": [],
+      "comparison_disposition": "No exact URL/digest hit in compared current cumulative, cross-sector, held and static source screens; provisional candidate novelty only. Not proof of semantic/canonical novelty."
+    },
+    {
+      "source_id": "R112-HMRC-T10",
+      "url": "https://www.gov.uk/government/news/trader-support-service-users-urged-to-prepare-for-new-platform",
+      "sha256": "3dafa83b8e64c7ed206776a211227b3ba8cf5b6f8af34e1f54aea8bc3abfec29",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027, 20:00 Europe/London scheduled mission; two capture starts in UTC below",
+      "retrieval_starts_utc": [
+        "2027-01-01T20:02:39Z",
+        "2027-01-01T20:02:43Z"
+      ],
+      "exact_repeat_sha256": [
+        "3dafa83b8e64c7ed206776a211227b3ba8cf5b6f8af34e1f54aea8bc3abfec29",
+        "3dafa83b8e64c7ed206776a211227b3ba8cf5b6f8af34e1f54aea8bc3abfec29"
+      ],
+      "original_bytes": 71882,
+      "http_status": 200,
+      "returned_exact_url": "https://www.gov.uk/government/news/trader-support-service-users-urged-to-prepare-for-new-platform",
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "HM Revenue & Customs",
+      "title": "Trader Support Service users urged to prepare for new platform",
+      "document_date": "2026-09-22",
+      "reporting_period": "Announcement 2026-09-22; past beta since July 2026, migration intentions October 2026; previous service since 2020",
+      "scope": "HM Revenue & Customs (HMRC) Trader Support Service (TSS), customs facilitation for goods movements between Great Britain and Northern Ireland, related public-facing platform, service operating model, programme and procurement CW104397; departmental subfunction, not whole HMRC, not a legal subsidiary or customs population census.",
+      "locator": "Lead text; Gill Evans, Director of Customs Services and Operations; beta/account migration paragraphs; Further Information",
+      "source_status": "candidate_not_admitted",
+      "operation": "Read-only public original exact-byte capture, specific paraphrased research and locators. No CIOS Source permission, mutation, raw export or publication.",
+      "rights": "GOV.UK footer confirms Open Government Licence v3.0 except where stated; Crown copyright. Facts paraphrased, publisher attributed; no third-party rights or CIOS exact purpose/audience/operation inferred.",
+      "lifecycle": "No eligible admission, withdrawal or refresh permission established for this exact revision. Independent owner verifies operation, purpose, audience, currentness, conflicts, exact rights and lifecycle. No invented expiry.",
+      "limitations": "Departmental self-report and intended October cutover; more than 66,000 businesses contacted is lower bound, not active customers; hundreds of successful submissions imprecise. Contract term/option statement differs from structured tender lot options flag; no option exercise inferred.",
+      "prior_screen": {
+        "r106-screen/pairs": [],
+        "r106-screen/cross": [],
+        "r106-screen/holds": [],
+        "r111-screen/pairs": [],
+        "r111-screen/cross": [],
+        "r111-screen/holds": []
+      },
+      "static_exact_hits": [],
+      "comparison_disposition": "No exact URL/digest hit in compared current cumulative, cross-sector, held and static source screens; provisional candidate novelty only. Not proof of semantic/canonical novelty."
+    },
+    {
+      "source_id": "R112-HMRC-T13",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-049b31",
+      "sha256": "492b574f8ee364f435c79e746a33e62294dfa886662e9729bf6e69b93a016668",
+      "retrieval_date": "2027-01-01",
+      "retrieval_time_context": "1 Jan 2027, 20:00 Europe/London scheduled mission; two capture starts in UTC below",
+      "retrieval_starts_utc": [
+        "2027-01-01T20:02:39Z",
+        "2027-01-01T20:02:42Z"
+      ],
+      "exact_repeat_sha256": [
+        "492b574f8ee364f435c79e746a33e62294dfa886662e9729bf6e69b93a016668",
+        "492b574f8ee364f435c79e746a33e62294dfa886662e9729bf6e69b93a016668"
+      ],
+      "original_bytes": 130518,
+      "http_status": 200,
+      "returned_exact_url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-049b31",
+      "content_type": "application/json",
+      "publisher": "Cabinet Office, Find a Tender official OCDS record package; buyer HM Revenue & Customs",
+      "title": "Trader Support Services — official OCDS record package ocds-h6vhtk-049b31",
+      "document_date": "2025-12-17T11:20:56Z",
+      "reporting_period": "2024-09-16 planning notice; 2025-02-17 tender notice; 2025-12-16 signing; award/contract notice publication 2025-12-17",
+      "scope": "HM Revenue & Customs (HMRC) Trader Support Service (TSS), customs facilitation for goods movements between Great Britain and Northern Ireland, related public-facing platform, service operating model, programme and procurement CW104397; departmental subfunction, not whole HMRC, not a legal subsidiary or customs population census.",
+      "locator": "$.records[0].releases[2] release id 083723-2025, buyer, tender, bids.statistics[0], awards[0], contracts[0]; releases[1] id 005479-2025 for initial tender scope; $.license; $.publisher",
+      "source_status": "candidate_not_admitted",
+      "operation": "Read-only public original exact-byte capture, specific paraphrased research and locators. No CIOS Source permission, mutation, raw export or publication.",
+      "rights": "Official package $.license states Open Government Licence v3.0 (http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/); publisher and buyer attributed; no personal information or raw source exported. Third-party exceptions and CIOS exact purpose/audience/operation independently reviewed.",
+      "lifecycle": "No eligible admission, withdrawal or refresh permission established for this exact revision. Independent owner verifies operation, purpose, audience, currentness, conflicts, exact rights and lifecycle. No invented expiry.",
+      "limitations": "Exact stable record-package revision, not the drifting release package T12. Award and contract active in published notice but lot status cancelled; procurement flags and option state require independent reconciliation. One award record, one lot, not total HMRC annual awards. Contract value not realized spend; no VAT, actual costs, current lifecycle or named subcontractor inferred. Compiled record duplicates release event, not another award or source.",
+      "prior_screen": {
+        "r106-screen/pairs": [],
+        "r106-screen/cross": [],
+        "r106-screen/holds": [],
+        "r111-screen/pairs": [],
+        "r111-screen/cross": [],
+        "r111-screen/holds": []
+      },
+      "static_exact_hits": [],
+      "comparison_disposition": "No exact URL/digest hit in compared current cumulative, cross-sector, held and static source screens; provisional candidate novelty only. Not proof of semantic/canonical novelty."
+    }
+  ],
+  "held_metadata": [
+    {
+      "hold_id": "R112-HMRC-HC01",
+      "url": "https://www.gov.uk/government/statistical-data-sets/data-tables-for-customs-declarants-and-declaration-volumes-for-international-trade-in-2025",
+      "status": "held_no_repeat",
+      "observed_http": [],
+      "observed_sha256": [],
+      "prior_exact_screen_hits": [
+        [
+          "r106-screen/holds",
+          "2026-12-30-run-52-government-certification-retained-inventory.json#$.held_source_locators[159]"
+        ],
+        [
+          "r106-screen/holds",
+          "2026-12-30-run-52-government-certification-retained-inventory.json#$.held_source_locators[159]"
+        ],
+        [
+          "r106-screen/holds",
+          "2026-12-30-run-52-government-certification-retained-inventory.json#$.held_source_locators[159]"
+        ],
+        [
+          "r106-screen/holds",
+          "2026-12-30-run-52-government-certification-retained-inventory.json#$.held_source_locators[159]"
+        ],
+        [
+          "r106-screen/holds",
+          "4fae2a0e1f58860772ed1c42d6362de235e02cc5"
+        ],
+        [
+          "r106-screen/holds",
+          "2026-12-30-run-52-government-certification-retained-inventory.json#$.held_source_locators[159]"
+        ],
+        [
+          "r111-screen/holds",
+          "2026-12-30-run-52-government-certification-retained-inventory.json#$.held_source_locators[159]"
+        ],
+        [
+          "r111-screen/holds",
+          "2026-12-30-run-52-government-certification-retained-inventory.json#$.held_source_locators[159]"
+        ],
+        [
+          "r111-screen/holds",
+          "2026-12-30-run-52-government-certification-retained-inventory.json#$.held_source_locators[159]"
+        ],
+        [
+          "r111-screen/holds",
+          "4fae2a0e1f58860772ed1c42d6362de235e02cc5"
+        ],
+        [
+          "r111-screen/holds",
+          "2026-12-30-run-52-government-certification-retained-inventory.json#$.held_source_locators[159]"
+        ],
+        [
+          "r111-screen/holds",
+          "2026-12-30-run-52-government-certification-retained-inventory.json#$.held_source_locators[159]"
+        ]
+      ],
+      "disposition": "No evidence, source index alias, authority or eligibility conferred. Preserve previous retained/held source status; if inaccessible or drifting, seek independently stable original without replacing past revision."
+    },
+    {
+      "hold_id": "R112-HMRC-HC02",
+      "url": "https://www.gov.uk/government/statistics/customs-declarants-and-declaration-volumes-for-international-trade-in-2025/customs-declarants-and-declaration-volumes-for-international-trade-in-2025-commentary",
+      "status": "held_no_repeat",
+      "observed_http": [],
+      "observed_sha256": [],
+      "prior_exact_screen_hits": [
+        [
+          "r106-screen/pairs",
+          "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-06.json#$.records[59]"
+        ],
+        [
+          "r106-screen/cross",
+          "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-06.json#$.records[59]"
+        ],
+        [
+          "r106-screen/cross",
+          "2027-01-01-run-100-government-certification-retained-inventory.json#$.exact_government_candidate_revision_pairs[736]"
+        ],
+        [
+          "r111-screen/cross",
+          "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-06.json#$.records[59]"
+        ],
+        [
+          "r111-screen/cross",
+          "2027-01-01-run-100-government-certification-retained-inventory.json#$.exact_government_candidate_revision_pairs[736]"
+        ]
+      ],
+      "disposition": "No evidence, source index alias, authority or eligibility conferred. Preserve previous retained/held source status; if inaccessible or drifting, seek independently stable original without replacing past revision."
+    },
+    {
+      "hold_id": "R112-HMRC-HC03",
+      "url": "https://www.gov.uk/government/statistics/customs-declarants-and-declaration-volumes-for-international-trade-in-2025/customs-declarants-and-declaration-volumes-for-international-trade-in-2025-methodology-notes",
+      "status": "held_no_repeat",
+      "observed_http": [],
+      "observed_sha256": [],
+      "prior_exact_screen_hits": [
+        [
+          "r106-screen/pairs",
+          "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-06.json#$.records[60]"
+        ],
+        [
+          "r106-screen/cross",
+          "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-06.json#$.records[60]"
+        ],
+        [
+          "r106-screen/cross",
+          "2027-01-01-run-100-government-certification-retained-inventory.json#$.exact_government_candidate_revision_pairs[737]"
+        ],
+        [
+          "r111-screen/cross",
+          "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-06.json#$.records[60]"
+        ],
+        [
+          "r111-screen/cross",
+          "2027-01-01-run-100-government-certification-retained-inventory.json#$.exact_government_candidate_revision_pairs[737]"
+        ]
+      ],
+      "disposition": "No evidence, source index alias, authority or eligibility conferred. Preserve previous retained/held source status; if inaccessible or drifting, seek independently stable original without replacing past revision."
+    },
+    {
+      "hold_id": "R112-HMRC-HT01",
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/608b587c-98d8-4f94-8345-5550ac58f1fa",
+      "status": "held_fetch_or_drift",
+      "observed_http": [
+        [
+          "403",
+          "https://www.contractsfinder.service.gov.uk/Notice/608b587c-98d8-4f94-8345-5550ac58f1fa"
+        ]
+      ],
+      "observed_sha256": [],
+      "prior_exact_screen_hits": [],
+      "disposition": "No evidence, source index alias, authority or eligibility conferred. Preserve previous retained/held source status; if inaccessible or drifting, seek independently stable original without replacing past revision."
+    },
+    {
+      "hold_id": "R112-HMRC-HT02",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecord/ocds-h6vhtk-049b31",
+      "status": "held_fetch_or_drift",
+      "observed_http": [
+        [
+          "404",
+          "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecord/ocds-h6vhtk-049b31"
+        ]
+      ],
+      "observed_sha256": [],
+      "prior_exact_screen_hits": [],
+      "disposition": "No evidence, source index alias, authority or eligibility conferred. Preserve previous retained/held source status; if inaccessible or drifting, seek independently stable original without replacing past revision."
+    },
+    {
+      "hold_id": "R112-HMRC-HT03",
+      "url": "https://www.find-tender.service.gov.uk/Notice/083723-2025",
+      "status": "held_fetch_or_drift",
+      "observed_http": [
+        [
+          "403",
+          "https://www.find-tender.service.gov.uk/Notice/083723-2025"
+        ]
+      ],
+      "observed_sha256": [],
+      "prior_exact_screen_hits": [],
+      "disposition": "No evidence, source index alias, authority or eligibility conferred. Preserve previous retained/held source status; if inaccessible or drifting, seek independently stable original without replacing past revision."
+    },
+    {
+      "hold_id": "R112-HMRC-HT04",
+      "url": "https://www.find-tender.service.gov.uk/Notice/083723-2025/PDF",
+      "status": "held_fetch_or_drift",
+      "observed_http": [
+        [
+          "403",
+          "https://www.find-tender.service.gov.uk/Notice/083723-2025/PDF"
+        ]
+      ],
+      "observed_sha256": [],
+      "prior_exact_screen_hits": [],
+      "disposition": "No evidence, source index alias, authority or eligibility conferred. Preserve previous retained/held source status; if inaccessible or drifting, seek independently stable original without replacing past revision."
+    },
+    {
+      "hold_id": "R112-HMRC-HT09",
+      "url": "https://www.find-tender.service.gov.uk/Notice/005479-2025/PDF",
+      "status": "held_fetch_or_drift",
+      "observed_http": [
+        [
+          "403",
+          "https://www.find-tender.service.gov.uk/Notice/005479-2025/PDF"
+        ]
+      ],
+      "observed_sha256": [],
+      "prior_exact_screen_hits": [],
+      "disposition": "No evidence, source index alias, authority or eligibility conferred. Preserve previous retained/held source status; if inaccessible or drifting, seek independently stable original without replacing past revision."
+    },
+    {
+      "hold_id": "R112-HMRC-HT11",
+      "url": "https://www.contractsfinder.service.gov.uk/Published/Notice/releases/608b587c-98d8-4f94-8345-5550ac58f1fa.json",
+      "status": "held_fetch_or_drift",
+      "observed_http": [
+        [
+          "302",
+          "https://www.contractsfinder.service.gov.uk/Published/Notice/releases/608b587c-98d8-4f94-8345-5550ac58f1fa.json"
+        ]
+      ],
+      "observed_sha256": [],
+      "prior_exact_screen_hits": [],
+      "disposition": "No evidence, source index alias, authority or eligibility conferred. Preserve previous retained/held source status; if inaccessible or drifting, seek independently stable original without replacing past revision."
+    },
+    {
+      "hold_id": "R112-HMRC-HT12",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/083723-2025",
+      "status": "held_fetch_or_drift",
+      "observed_http": [
+        [
+          "200",
+          "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/083723-2025"
+        ],
+        [
+          "200",
+          "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/083723-2025"
+        ]
+      ],
+      "observed_sha256": [
+        "8a9802383293e1ab8bd0141d1bd94de72a1afb44e76955a7c06075ed96c0c2a4",
+        "968d349a688d8f141b96c70d29b0dd78ea75ccdee4a31ec594cc7b506cd4759d"
+      ],
+      "prior_exact_screen_hits": [],
+      "disposition": "No evidence, source index alias, authority or eligibility conferred. Preserve previous retained/held source status; if inaccessible or drifting, seek independently stable original without replacing past revision."
+    }
+  ],
+  "comparison_scope": "Current cumulative across sectors; r106 and r111 exact-pair/cross/hold screens; current main candidate revisions, P70 reconciliation, F3 Source-Use-Register. Exact URL/digest absence is not semantic/canonical novelty; earlier review obligations retained.",
+  "source_policy": "Owner standing Source direction in issue #841 comment 8284644052 commissioning context, not exact independent permission/readback. Preserve previous holds including ONS workbook and no direct Source mutation."
+}

@@ -1,0 +1,604 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R98-UKB-gap-closure",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R98-UKB-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-06",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202223P",
+          "location": "Published; Documents: original report PDF"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202324P",
+          "location": "Published; Documents: original report PDF"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202425P",
+          "location": "Published; Documents: original report PDF"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202526P",
+          "location": "Published; Documents: original report PDF"
+        }
+      ],
+      "text": "Reported publication metadata: FY2022/23 supervision report published 2024-05-01, FY2023/24 2025-03-13, FY2024/25 2025-12-08 and FY2025/26 2026-12-15. UK tax-year periods end 2023-04-05, 2024-04-05, 2025-04-05, 2026-04-05. Current year-end and older originals retained; no applicable interim located. Separate metadata originals from report content; identity/eligibility independent. Context: not an economic measure."
+    },
+    {
+      "id": "R98-UKB-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-07",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-15",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "pp8–10 paras 1.1–1.15 incl fn1; pp16–17 para2.12; p21 para2.33; p24 para2.42"
+        }
+      ],
+      "text": "Reported fact (existing FY25/26 framework): HM Treasury fulfils annual reporting under MLR Regulation 51 from 25 supervisors: three statutory bodies FCA, HMRC and Gambling Commission, plus 22 accountancy/legal professional body supervisors. OPBAS is housed in FCA and oversees the 22 PBSs plus three delegating professional bodies; not another supervised firm or additional AML supervisor. FCA covers financial firms and virtual asset service providers; HMRC has enumerated accountancy/business/payment/trust/property roles; GC covers casino supervision. Registration/gatekeeping, risk assessment, monitoring, guidance/collaboration and enforcement are supervisory control functions. Names are regulatory roles, not enterprise shells or named customers/suppliers. No canonical bindings proved by this context."
+    },
+    {
+      "id": "R98-UKB-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-07",
+        "UKB-09",
+        "UKB-12",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "pp15–16 Tables 2.A/B and fn3"
+        }
+      ],
+      "text": "Reported fact, HMT returns across all 25 supervisors, tax years FY23/24, FY24/25, FY25/26 respectively: supervised population 94937/94891/96425 businesses (not all UK financial firms); annual applications 13058/12908/15350 and rejected applications 954/933/838 (latest report comparators). High-risk classification 9/9/10%, medium 31/35/34%, low 60/56/57%, rounded. Applications measure regulatory gatekeeping, not firm creation, demand or active banking customers; registration-process changes and withdrawals affect counts. Classification definitions vary by supervisor."
+    },
+    {
+      "id": "R98-UKB-C04",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-12",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202425D",
+          "location": "pp13–14 Table 2.A total applications rejected FY24/25"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "pp15–16 para2.10, Table 2.A FY24/25 comparator"
+        }
+      ],
+      "text": "Revalidation candidate, same period comparator: FY2024/25 originally stated 925 rejected applications for all supervisors, latest report comparator 933; no correction explanation established here. Do not overwrite an earlier value, trend chart, or treat as new-period append. Reconcile source owner/exact received returns and basis; 2025/26 count remains the latest period as reported."
+    },
+    {
+      "id": "R98-UKB-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-07",
+        "UKB-09",
+        "UKB-12",
+        "UKB-17",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "pp16–19 paras2.12–2.22 and Tables 2.C/D including footnotes"
+        }
+      ],
+      "text": "Reported fact, FCA AML/CTF supervisory population and gatekeeping: FY23/24–FY25/26 approximately 17200/16000/15400 supervised firms, 275/275/21 applications, 120/85/2 rejected. FY25/26 12 approvals as reported; applications footnote attached to 21, not 214. Risk high/medium/low shares 17/53/30%, 14/85/1%, 17/83/0%. FCA reports its underlying risk methodology was not fundamentally changed, but its application broadened and continued more granular data-driven risk categorisation; applications are demand-led and withdrawals also matter. Not a like-for-like census of active banks or comparative risk trend. Register/supervision scope includes financial services and virtual assets. Dated prospective crypto regime in report does not establish enactment or implementation."
+    },
+    {
+      "id": "R98-UKB-C06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-07",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-14",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "pp21–22 Table 2.G fn9; p21 paras2.33–2.34"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202223D",
+          "location": "pp25–26 paras2.39–2.40 and Table 2.A"
+        }
+      ],
+      "text": "Reported fact, HMRC registration supervisory populations FY22/23, FY23/24, FY24/25, FY25/26 (counts, respective years): accountancy providers 16504/16422/16251/17036; art 1135/1264/1337/1425; bill payment 273/246/241/262; estate 15234/16450/17382/17709; high value dealers 310/251/251/218; letting 1921/2149/2335/2507; money service businesses 1049/983/895/878; telecom/digital/IT payment providers 82/71/62/52; trust/company services 1540/1553/1671/1866. HMRC distinct total FY23/24–FY25/26 36096/36782/37941 (last period 29712 firms, 8229 sole practitioners). Role counts overlap; footnote 9 explicitly warns aggregate exceeds distinct total. FY22/23 role counts historical and old table structure; no asserted exact comparable unique-total series before FY23/24. Do not sum roles or treat AML supervision/activity category as SIC classification, enterprise revenue, telecom output or GVA."
+    },
+    {
+      "id": "R98-UKB-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-07",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-15"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "pp22–24 paras2.35–2.41 and Table 2.H"
+        }
+      ],
+      "text": "Reported fact, HMRC annual supervisory gatekeeping: FY23/24–FY25/26 registered-applications count 9893/9524/10219, rejected 601/485/545. In FY25/26 6377 applications accepted, 32.3% still undetermined. HMRC checks relevant beneficial owners, officers and managers periodically (every 12 months); 73909 individual approval applications, 54913 approved, 57 rejected, 181 invalidated in FY25/26. These counts have different business and individual populations; pending/other case status not inferred. Reported risk controls include sector risk and firm assessment plus iterative testing; no vendor or bank-specific implementation claim."
+    },
+    {
+      "id": "R98-UKB-C08",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-09",
+        "UKB-12",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202324D",
+          "location": "HMRC risk assessment table 2.I pp21–22 FY23/24 proportions"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202425D",
+          "location": "HMRC risk assessment table 2.I pp21–22 FY24/25 proportions"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "p24 Table 2.I footnote 10"
+        }
+      ],
+      "text": "Revalidation candidate: HMRC high/medium/low risk percentages FY23/24 originally 7/30/73 (sum 110; cannot reconcile), FY24/25 originally 8/17/75. FY25/26 original report explicitly corrects historic FY23/24 and FY24/25 data in footnote 10 to 7/15/77 each (also latest FY25/26 7/15/77, sum 99 due rounding/precision). Preserve predecessor values for review, never silently replace. Latest comparison revised, not additional new annual records. Risk proportions not a CIOS force score."
+    },
+    {
+      "id": "R98-UKB-C09",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-14",
+        "UKB-17",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "pp31–33 paras3.6–3.11, Table 3.A"
+        }
+      ],
+      "text": "Reported fact, all 25 supervisors FY23/24–FY25/26: staff dedicated to AML/CTF 708/693/680 FTE and estimated annual spend GBP million 46/57/57.5, from latest comparator revision. DBR+onsite actions / population 10/8/7% (FY25/26 7105 actions; not unique firms). SAR sharing requests 996/1412/1492 firms; last period 864 quality assessments, 56 inadequate. New effectiveness data FY24/25 onward: noncompliant businesses also noncompliant when last assessed 15%/10.5%; firms requiring higher risk classification 353/279. HMT states expenditure is best estimate given integrated functions, and intervention/reporting practices differ; no sector cost total, unique reach, causal outcome or UK GVA inferred."
+    },
+    {
+      "id": "R98-UKB-C10",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-06",
+        "UKB-09",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202324D",
+          "location": "pp30–32 para3.7 and Table3.A FY23/24 expenditure, original GBP45m"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202425D",
+          "location": "ch3 Table3.A comparator FY23/24"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "p32 Table3.A comparator FY23/24"
+        }
+      ],
+      "text": "Revalidation candidate: FY23/24 all-supervisor expenditure on AML/CTF originally reported as estimated GBP45m, later reports use GBP46m comparator. No exact scope/rounding amendment found. Preserve as distinct reported comparator revisions; withhold clean trend of exact spend until source-owner clarification. Estimated expenditure not a canonical closed actual economic figure."
+    },
+    {
+      "id": "R98-UKB-C11",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-17",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "pp33–35 paras3.12–3.16, Tables3.B/C"
+        }
+      ],
+      "text": "Reported fact, FCA FY23/24–FY25/26: desk-based reviews 816/934/1275 and onsite visits 21/31/1; staff 77/94/101 FTE; estimated AML/CTF GBP million expenditure 6/8/9 excluding wider enforcement teams. These are reported supervisor activities/resourcing, different intervention mixes and no unique-client/coverage claim. Latest report suppresses detailed compliance percentages given fewer than 1% of commenced assessments reached a compliance outcome within the reporting period (para3.14). Do not turn higher/lower activity into effectiveness trend."
+    },
+    {
+      "id": "R98-UKB-C12",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-12",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202425D",
+          "location": "p37 Table 3.D footnote3: change in compliance assessment denominator; FY23/24 and FY24/25 figures"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "p33 para3.14 (small sample) and pp34–35 Table3.C"
+        }
+      ],
+      "text": "Reporting break: FCA prior-year assessed-compliance percentages were based on assessments started, changed in FY24/25 to completed assessments. Original published values are not a like-for-like before/after effect; FY25/26 result visibility is limited by the small overall-outcome cohort. Keep these comparisons suppressed pending denominator alignment, no readiness score or causal conclusion."
+    },
+    {
+      "id": "R98-UKB-C13",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-17",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "pp42–43 Table 3.I HMRC supervision activity including footnotes"
+        }
+      ],
+      "text": "Reported fact, HMRC FY23/24–FY25/26: desk-based reviews 499/451/243; onsite visits 944/792/626; staff 412.6/365/347 FTE; estimated AML/CTF GBP million expenditure 23.5/26.5/25. Report notes changes in risk assessment and inspection/compliance criteria, including denominator of compliance outcomes; intervention count is not unique reach or bank control spend. No causal effectiveness or full-year comparable assessment rate inferred."
+    },
+    {
+      "id": "R98-UKB-C14",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-07",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-14",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "pp45,50–54 para3.36 and Tables3.N/O; Annex A"
+        }
+      ],
+      "text": "Reported fact, professional body supervisory roles: FY25/26 3085 desk reviews and 1852 onsite visits; Table3.O FTE FY24/25 and 25/26 totals 229.65/221 (accountancy 163.5/163.2; legal 66.15/57.86). Selected smaller/contrasting providers as regulatory roles, same periods, reported FTE and estimated GBP million spend: Institute of Chartered Accountants in England and Wales 91/91 and 6/5.9; Association of Accounting Technicians 12/15 and 3.5/4.6; Solicitors Regulation Authority 40/31 and 3.5/2.9; Association of Chartered Certified Accountants 7/7 and 2.5/2.7; Insolvency Practitioners Association 2.5/2.5 and 0.2905/0.298. These are AML supervisory function resources, not entire organisation results, no new Twin or authorised relationship. SRA calculation change (footnote26) precludes interpreting lower number as budget cut."
+    },
+    {
+      "id": "R98-UKB-C15",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-06",
+        "UKB-07",
+        "UKB-09",
+        "UKB-14",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "p45 para3.36; pp52–54 Table3.O, footnotes23–27"
+        }
+      ],
+      "text": "Reported comparator/scope conflict: FY25/26 PBS total spend estimated GBP23m in text versus GBP22m in Table3.O (FY24/25 GBP22m). Table estimate accountancy GBP17/18m, legal GBP5/4m; CIOT and ATT joint amount GBP0.694m duplicated in both entity rows, table totals adjusted; LSNI gave only 65% of relevant supervisory spend, no numerical amount; BSB and BAR NI no exact spend. Do not infer totals or double count joint expenditure. Hold rounded/conflicted figures for correction; expense estimates not closed row actuals."
+    },
+    {
+      "id": "R98-UKB-C16",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-09",
+        "UKB-12",
+        "UKB-15",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "pp57–61 paras4.5–4.10 and Tables4.B/D"
+        }
+      ],
+      "text": "Reported fact, all 25 supervisors FY23/24–FY25/26: fines count 1227/1085/1170, reported value GBP million 41.5/59.5/128; formal actions 524/1528/1386, informal 1930/1939/2098, suspension/cancellation 47/122/71. FCA is a subset with 3/5/4 fines, GBP million 26/49.5/107.6; trust/company service providers subset (different subgroup within all-supervisor aggregate) 103/185/321 fines GBP million 1.5/1/3.2. Fines included within formal actions, subsets overlap: never sum. Values imposed, not cash collected, firm loss or supervisor revenue/GVA; annual aggregate driven by large cases, no performance trend or bank-specific misconduct inferred."
+    },
+    {
+      "id": "R98-UKB-C17",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-06",
+        "UKB-12",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202223D",
+          "location": "pp47–48 Tables3.A/B original FY22/23 enforcement"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202324D",
+          "location": "p51 Table4.D FCA FY22/23 comparator"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202425D",
+          "location": "p63 Table4.D FCA FY22/23 comparator"
+        }
+      ],
+      "text": "Historical revalidation candidate: FY22/23 original all-supervisor enforcement table 1007 fines GBP196.559802m; FCA 7 fines GBP136.8231m within aggregate. Later FY23/24 and FY24/25 comparator FCA FY22/23 GBP139m; no explanation established in these captures. Keep original and revised values, do not substitute silently or treat as additional period, no chart until independent correction review."
+    },
+    {
+      "id": "R98-UKB-C18",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-07",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-15",
+        "UKB-16",
+        "UKB-19",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-REFORM2025",
+          "location": "Government response: preferred reform model, October 2025"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "pp9–10 paras1.8–1.15 and footnote2"
+        },
+        {
+          "source_id": "R98-UKB-S-REFORM2026P",
+          "location": "Last updated: 18 June 2026 — consultation outcome added"
+        }
+      ],
+      "text": "Reported facts about policy status: October 2025 government selected FCA as AML/CTF supervisor for legal, accountancy and trust/company service providers, intended removal of 22 PBS AML roles and relevant HMRC supervision, moving from 25 to 3 public supervisors. Professional bodies retain broader regulatory/representative roles and FCA supervision independent of HMT. May 2026 Financial Services and Markets Bill introduced per December report, secondary legislation still required. Initial preparation start-up funding from Economic Crime AML Levy, workshops and pilot data sharing. Target (conditional, not actual milestone): first transfers before end 2028, all in-scope supervision by end 2030, subject to legislation/preparation. Current supervisors retain responsibility until each transfer, OPBAS continues through transition. No transfer completion, real contracts, fees or future date guaranteed."
+    },
+    {
+      "id": "R98-UKB-C19",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-15",
+        "UKB-16",
+        "UKB-17",
+        "UKB-19",
+        "UKB-20",
+        "UKB-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-REFORM2026",
+          "location": "Consultation original registration, supervisory duties, funding and transition proposals; historical status"
+        },
+        {
+          "source_id": "R98-UKB-S-REFORM2026OUT",
+          "location": "pp6–9 ch2 policy decisions; ch9 para9.5; ch10 paras10.12–10.15; ch11 paras11.1–11.8"
+        }
+      ],
+      "text": "Reported government policy response (June 2026; intentions not enacted/current obligations): FCA intended registration/public register and fit-and-proper arrangements for new professional services population, risk-based supervisory monitoring, targeted powers, guidance role and statutory safeguards; government not pursuing a new direct SAR-sharing mandate at this stage. Continuing statutory information sharing/cooperation with PBSs and HMRC anticipated, including live investigations, with legal privilege/data protection/confidentiality safeguards. Ongoing supervisory fees intended cost-recovery, structure subject to further consultation; no current fee amount or incremental compliance-cost estimate. OPBAS expected to cease after transition and not to receive new powers. Original November proposal separate from response, avoid policy→live obligation mutation."
+    },
+    {
+      "id": "R98-UKB-C20",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-03",
+        "UKB-05",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-10",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-18",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "pp8–10 remit; pp16–24 tables of supervisor applications/population; pp31–33,52–54 resources"
+        }
+      ],
+      "text": "Analytical interpretation, proposed industry model only: supervisory layer (policy authority, statutory supervisors and independent professional bodies) enables banking/wider financial services, but overlaps with legal, accounting, gambling, property and technology/payment service sector economies. Keep official UK SIC host (Section K and applicable subcategories, prior accepted exact mapping still to verify) separate from role labels and overlapping populations. Regulatory registration stock/flow, risk class, staff, estimate of supervisor operating resources, fees and fines are distinct. No additive GVA, banking-sector output, market share, competition score or spend partition weights from these numbers. P6.1 candidate role partition only; trace non-K activities to correct official host independent review. Material smaller accountancy and legal bodies named only as role evidence."
+    },
+    {
+      "id": "R98-UKB-C21",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-14",
+        "UKB-15",
+        "UKB-16",
+        "UKB-17",
+        "UKB-18",
+        "UKB-19",
+        "UKB-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "pp21–24,31–35,45–54 and 9–10 supervisory/transition mechanisms"
+        },
+        {
+          "source_id": "R98-UKB-S-REFORM2026OUT",
+          "location": "ch2, ch6, ch9–11 policy state"
+        }
+      ],
+      "text": "Inference: AML gatekeeping (registration/fit and proper), risk-based monitoring and information flow are enabling control points affecting supervised financial and related service participants. If legislated and implemented, changing lead supervisor could require organisations to coordinate data/registration/reporting and supervisory handover; legal privilege and duplicate process risks constrain redesign. Evidence does not indicate named technology suppliers, contract awards, purchasing plans, firm intent, probability, PESTLE/SWOT strength or rated opportunity. Model as conditional mechanism and evidence-linked scenario, not news→force fact."
+    },
+    {
+      "id": "R98-UKB-C22",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-07",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-15",
+        "UKB-17",
+        "UKB-18",
+        "UKB-19",
+        "UKB-21",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "Table2.G fn9; Table3.A; Table3.O; paras1.8–1.15"
+        },
+        {
+          "source_id": "R98-UKB-S-REFORM2026OUT",
+          "location": "ch2; ch9–11 policy response"
+        }
+      ],
+      "text": "Proposed native display after separate admission/model/served review, not implementation: Landscape: role-separated map HMT → statutory/PBS supervisors → regulated roles, no customer arrow or role counts as economic sector; two time-state panels distinguish FY25/26 observed regime from conditional future transfer. Inside: small-multiple registration populations and monitoring action count by exact scope/period; selected PBS resource table labelled estimate, no additive value; do not render revised/conflicted risk/spend or fine trends before reconciliation. Forces: conditional policy transition milestones with legislation dependency, no score. Drill-down exact report PDF, original locator, revision/digest, date and period, comparison limitations; no chart or model asserted as served."
+    },
+    {
+      "id": "R98-UKB-C23",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-06",
+        "UKB-08",
+        "UKB-10",
+        "UKB-13",
+        "UKB-14",
+        "UKB-17",
+        "UKB-18",
+        "UKB-20",
+        "UKB-22",
+        "UKB-24"
+      ],
+      "source_refs": [],
+      "text": "Open scope/rights/access gaps: no qualifying latest applicable interim original found for this supervisory tax-year reporting; NCA SAR official public landing URL https://www.nationalcrimeagency.gov.uk/what-we-do/crime-threats/money-laundering-and-illicit-finance/suspicious-activity-reports returned HTTP 403, no data carried and no alternate attempt. All new documents are candidates, no eligible retained reuse confirmed. Carry exact earlier R92 UK Finance/BBB restricted data, R52 DBT Machinery-of-Government metadata hold, source rights/withdrawals and query-bearing ONS workbook hold untouched; no retrieval or use. Missing official current economic denominator and role/SIC registry reconciliation, independent canonical subject/property scope, legal consolidation/in-force state, named customers/suppliers/contracts and complete ecosystem census. Do not label missing evidence non-applicable."
+    },
+    {
+      "id": "R98-UKB-C24",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-10",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-15",
+        "UKB-16",
+        "UKB-17",
+        "UKB-18",
+        "UKB-19",
+        "UKB-20",
+        "UKB-21",
+        "UKB-22",
+        "UKB-23",
+        "UKB-24"
+      ],
+      "source_refs": [],
+      "text": "Prioritised next action: independent researcher to confirm period-specific HMT revisions/denominator exceptions, obtain current legislation and FCA register/fees/transition instruments with explicit Source permissions, deduplicate all role bindings and separate AML oversight/regulated-service category from official SIC and output; retain past funding/assignment/GGS and other role obligations. Seek clean permitted original for latest interim or record continued blocker. Source-owner, canonical, analytical, native served and certification reviewers remain distinct gates, no researcher proof; this candidate research is not production, no full-Twin status, no independent gate or seal."
+    }
+  ]
+}

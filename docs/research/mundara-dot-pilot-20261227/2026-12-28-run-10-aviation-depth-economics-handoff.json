@@ -1,0 +1,663 @@
+{
+  "as_of": "2026-12-28",
+  "wave": 7,
+  "run_index": 10,
+  "scope": "Commercial Aviation, research-only handoff to independent P6.1 economic mosaic and P6.2 enterprise experience workstreams",
+  "authority": "No new Source admission, economic mosaic update, GVA derivation, product or release change. Exact retained 2024 WGDP SIC 2007 series used as context, not recaptured in this run.",
+  "verified_main": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+  "expected_parent": "3e70cc3619e3d10985957cc1a169b78d64e556e0",
+  "retained_context": {
+    "basis": "Main P6/P6.1 current architecture UK SIC 2007, 2024 output-approach (CVM) GDP industry weights in parts per 1000; distinct from monetary GVA. No SIC 2026 remapping. Wave02 nine originals verified 15 October 2026 release; earlier vintage conflict retained separately, never blended. P6.1 32 original source named batch owner decision independent; absence/replacement/withdrawal of required original suppresses dependent mosaic. Research-only status unchanged.",
+    "rows": [
+      {
+        "sic": "H",
+        "description": "Transport and storage",
+        "series": "L4ON",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4on/wgdp",
+        "raw_byte_digest": "5a5515ff87074c188e8dad58f4f64dbab055bfdd5eb0fb0573a439e3f074ab49",
+        "current_original_release": "2026-10-15",
+        "current_original_2024_value": 36.1,
+        "retrieved_at": "2026-12-27T12:07:18.849959+00:00",
+        "matches_exact_digest_in_p61_draft": true,
+        "limitation": "Current dated original and annual cell verified directly; older rendered vintage retained only as historical retrieval conflict, not mixed. Generic dataset description vintage discrepancy remains; require economist and Source-owner decision."
+      },
+      {
+        "sic": "H49",
+        "description": "Land transport and transport via pipelines",
+        "series": "KZX8",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzx8/wgdp",
+        "raw_byte_digest": "c2311ca6ccc24db316e1568a017ebc063d1b99fcc7a97ae8826286bbae205bca",
+        "current_original_release": "2026-10-15",
+        "current_original_2024_value": 13.8,
+        "retrieved_at": "2026-12-27T12:07:18.876988+00:00",
+        "matches_exact_digest_in_p61_draft": true,
+        "limitation": "Current dated original and annual cell verified directly; older rendered vintage retained only as historical retrieval conflict, not mixed. Generic dataset description vintage discrepancy remains; require economist and Source-owner decision."
+      },
+      {
+        "sic": "H49.1–2",
+        "description": "Rail transport",
+        "series": "KZX9",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzx9/wgdp",
+        "raw_byte_digest": "cc6a7bee46073cf5b7c8c8f7dd4c3f54a869e12b3c473118c898927dba1d2dd0",
+        "current_original_release": "2026-10-15",
+        "current_original_2024_value": 1.5,
+        "retrieved_at": "2026-12-27T12:07:19.099707+00:00",
+        "matches_exact_digest_in_p61_draft": false,
+        "limitation": "Current dated original and annual cell verified directly; older rendered vintage retained only as historical retrieval conflict, not mixed. Generic dataset description vintage discrepancy remains; require economist and Source-owner decision."
+      },
+      {
+        "sic": "H49.3–5",
+        "description": "Other land transport and pipelines",
+        "series": "KZY2",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzy2/wgdp",
+        "raw_byte_digest": "83cdd9ff9d0513bb45ab7e73c2686ebe867d14306d17145e2c03c4dbd102169f",
+        "current_original_release": "2026-10-15",
+        "current_original_2024_value": 12.2,
+        "retrieved_at": "2026-12-27T12:07:19.108760+00:00",
+        "matches_exact_digest_in_p61_draft": false,
+        "limitation": "Current dated original and annual cell verified directly; older rendered vintage retained only as historical retrieval conflict, not mixed. Generic dataset description vintage discrepancy remains; require economist and Source-owner decision."
+      },
+      {
+        "sic": "H50",
+        "description": "Water transport",
+        "series": "KZY3",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzy3/wgdp",
+        "raw_byte_digest": "c50289d8c2dad5980016e1052c29c01b2f894fa735b2aee51f8198637614ba35",
+        "current_original_release": "2026-10-15",
+        "current_original_2024_value": 2.8,
+        "retrieved_at": "2026-12-27T12:07:19.362225+00:00",
+        "matches_exact_digest_in_p61_draft": true,
+        "limitation": "Current dated original and annual cell verified directly; older rendered vintage retained only as historical retrieval conflict, not mixed. Generic dataset description vintage discrepancy remains; require economist and Source-owner decision."
+      },
+      {
+        "sic": "H51",
+        "description": "Air transport",
+        "series": "KZY4",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzy4/wgdp",
+        "raw_byte_digest": "1a2cf4ed39edbf2600e4730711adbb9d727e0685493f05f3fc71ed52d3cc1f66",
+        "current_original_release": "2026-10-15",
+        "current_original_2024_value": 1.8,
+        "retrieved_at": "2026-12-27T12:07:19.427342+00:00",
+        "matches_exact_digest_in_p61_draft": true,
+        "limitation": "Current dated original and annual cell verified directly; older rendered vintage retained only as historical retrieval conflict, not mixed. Generic dataset description vintage discrepancy remains; require economist and Source-owner decision."
+      },
+      {
+        "sic": "H52",
+        "description": "Warehousing and support activities for transportation",
+        "series": "KZY5",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzy5/wgdp",
+        "raw_byte_digest": "0e0a82574d55b49d22769de24aee5fc96a38b31e10f3cce8a80f4a412fe56291",
+        "current_original_release": "2026-10-15",
+        "current_original_2024_value": 12.4,
+        "retrieved_at": "2026-12-27T12:07:20.544397+00:00",
+        "matches_exact_digest_in_p61_draft": true,
+        "limitation": "Current dated original and annual cell verified directly; older rendered vintage retained only as historical retrieval conflict, not mixed. Generic dataset description vintage discrepancy remains; require economist and Source-owner decision."
+      },
+      {
+        "sic": "H53",
+        "description": "Postal and courier activities",
+        "series": "KZY6",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzy6/wgdp",
+        "raw_byte_digest": "dd33519ebeb10f989063c9c1dd5656c137c93bad9f593abd28c1f26664a4c0dd",
+        "current_original_release": "2026-10-15",
+        "current_original_2024_value": 5.3,
+        "retrieved_at": "2026-12-27T12:07:20.547485+00:00",
+        "matches_exact_digest_in_p61_draft": true,
+        "limitation": "Current dated original and annual cell verified directly; older rendered vintage retained only as historical retrieval conflict, not mixed. Generic dataset description vintage discrepancy remains; require economist and Source-owner decision."
+      },
+      {
+        "sic": "Total",
+        "description": "Total GDP output weight",
+        "series": "L4PP",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4pp/wgdp",
+        "raw_byte_digest": "0b9a26d08f0154fd43bf3ab0b71c285c29f0c366b04ef8d6cfdb5102575f19e0",
+        "current_original_release": "2026-10-15",
+        "current_original_2024_value": 1000,
+        "retrieved_at": "2026-12-27T12:07:24.120816+00:00",
+        "matches_exact_digest_in_p61_draft": true,
+        "limitation": "Current dated original and annual cell verified directly; older rendered vintage retained only as historical retrieval conflict, not mixed. Generic dataset description vintage discrepancy remains; require economist and Source-owner decision."
+      }
+    ],
+    "reconciliation": {
+      "newer_division_sum": 36.1,
+      "newer_six_component_sum": 36,
+      "older_division_sum": 33.9,
+      "air_transport_share_of_H_newer_arithmetic": 0.04986149584487535,
+      "air_transport_share_of_H_older_arithmetic": 0.05014749262536873,
+      "geometry": "If and only if exact joint source set approved, use divisions 49,50,51,52,53 with H denominator. Rail/other nested under H49; rounding discrepancy 0.1. Normalize geometry only against reconciled child sum when appropriate; label actual rounded weights, do not infer exact £.",
+      "companion": "Direct exact raw 15 October 2026 original captures resolve earlier search/direct-open disagreement on current values. Seven match P6.1 candidate source digests exactly; rail and other-land are distinct proposed candidates. Generic dataset description still references the previous Blue Book, requiring economist review. 2024 rounded weights only; never monetary GVA.",
+      "p61_exact_candidate": "PR #810 a3ae1e6c52f35b3f3069a0a41d83477e1bb2ec26; named p61-economic-mosaic-sources-v1 batch digest 214432348a6fc32c1581752204001b642cfb012baf938a844e0bf06375ab18ec. Exact digest match is not independent economic corroboration or approval."
+    },
+    "hold": "P6 ONS workbook query-bearing locator remains held. No data from held workbook promoted. Current main P6 leaves Aviation unweighted; preserve fallback."
+  },
+  "role_partition": [
+    {
+      "role": "Air transport service",
+      "scope": "Virgin Atlantic existing operating group, passenger and cargo activity; H51 statistical host; separate operating airline vs group; holidays external revenue and intersegment eliminations required.",
+      "evidence": "Virgin Atlantic FY25 annual report note5 segment and geography; CAA licensed carrier and market evidence if separately scoped. UK original-sale revenue is not UK-produced value added.",
+      "projection": "Landscape: H51 context only; revenue waterfall group segments; no additivity of gross segment + group revenue. Percent share within matched group if valid, not market share."
+    },
+    {
+      "role": "Airport operator / infrastructure support",
+      "scope": "London Gatwick airport operating role (H52 support, not whole H52); nested GAL/Ivy/GAF entities share revenue from operating business. Financing entities not separate additive airport outputs.",
+      "evidence": "Official GAL, Ivy Holdco, Gatwick Airport Finance statutory FY25 statements, distinct PAT and financing; CAA traffic and accessibility.",
+      "projection": "Landscape: airport revenue components at one compatible reporting perimeter plus service flow. H52 all modes cannot isolate airport-only output. Do not sum revenues, profit, capex or debt from nested financing groups; no rank versus airline."
+    },
+    {
+      "role": "Travel and package distribution",
+      "scope": "Virgin Holidays segment with intra-group airline purchase eliminations; N79 related travel activity. Retail, property and car park at airport have distinct operating roles, not automatic separate SIC allocations.",
+      "evidence": "Annual report segments/related operating flows; issuer-reported revenue mix.",
+      "projection": "Inside: segment and flow map, only documented service edges and named roles; no additive structural weight, separate official SIC verify via activity."
+    },
+    {
+      "role": "Fuel and certification supply ecosystem",
+      "scope": "Fuel supply legal obligation at obligated suppliers; DfT SAF 2025 nationally certified vs reported fuel and prospective proposed policy. Refining, fuel trading, storage and distribution may sit in different statistical hosts (C/G/H); no named supplier allocation from fuel statistics.",
+      "evidence": "DOT10-SAF01–04 official final and policy response.",
+      "projection": "Forces: compliance mechanism and dated conditional target path. Do not infer Virgin/Gatwick statutory supplier duty, enterprise contracted fuel volumes, cost or CO2 outcomes, or GVA."
+    },
+    {
+      "role": "Ground handling, technology, financing and enablers",
+      "scope": "Menzies retained Gatwick Jet2/Wizz handling and ExxonMobil electric hydrant equipment are distinct dated source roles (AV02-MEN03/04/06); other providers from this run require source-specific scope review.",
+      "evidence": "Retained source and new enterprise observation manifests; no new route or profile solely for provider mention.",
+      "projection": "Inside typed relationships and scope; contract scope/term/date only as evidenced. Do not allocate provider group revenue to UK aviation or repeat same airport/airline transaction as economic output."
+    }
+  ],
+  "cross_perimeter_financial_assurance": {
+    "Virgin Atlantic": "GBP m FY25 revenue 3370.2 = 2985.9 airline segment + 538.5 holidays segment −154.2 internal transactions. FY24 3301.3 = 2937.6 + 517.0 −153.3. Original sale geography not aircraft/asset geography or UK GVA; annual p105. Consolidated PAT −205.3 vs −94.9, separate statutory PBT −205.0/−91.4 and adjusted basis.",
+    "Gatwick": "FY25 GBP m revenue 1132.1 repeated in GAL, Ivy and GAF statements; not additive. PAT Ivy consolidated 334.7 vs 342.9, GAL legal entity 379.0 vs 615.7, GAF consolidated 249.6 vs 305.7. GAF directors report narrative 334.7 inconsistent with its statutory p92; use audited statement for legal scope, hold conflicting narrative. GAL and Ivy/GAF EBITDA differ. No implied reconciliation of ownership by name matching. Source IDs and statement locations in observation ledger and parent checks."
+  },
+  "next_action": "Independent economic reviewer verify exact retained WGDP release status, activity classifications and non-additive role annotations only; no current-pilot new official monetary partition. If a narrower official H52 airport contribution exists seek separately permitted exact clean original and basis; do not estimate from enterprise revenue. Independent Financial reviewer reconcile consolidated/legal/perimeter contradictions; Source owner check exact lifecycle and rights. P6.1/P6.2 teams remain untouched.",
+  "enterprise_reconciliation": {
+    "Virgin Atlantic": {
+      "classification": "Existing Aviation ecosystem, long-haul passenger/cargo airline operation candidate role H51 within H; holiday tour operator/retail function distinct. Do not allocate using brand, Group operating segments or assumed official SIC; no official entity classification change.",
+      "candidate_partitions": [
+        {
+          "partition": "Airline / holiday operating segments",
+          "evidence": "VA02 external revenues, segment PBT and eliminations",
+          "limit": "Worldwide group segment output, not UK GVA/SIC production or partition weights; exclude overlapping internal revenue."
+        },
+        {
+          "partition": "Point-of-sale geography",
+          "evidence": "VA03 UK original-sale revenue",
+          "limit": "Sales geography not workplace/output location; group global assets; no UK-GVA contribution or substitution."
+        },
+        {
+          "partition": "Aircraft/airport/enabling finance/distribution supplier roles",
+          "evidence": "VA08,13–14,19–22",
+          "limit": "Roles/operating dependencies only; no official economic partition amount, metric merge or supplier revenue addition."
+        }
+      ],
+      "recommendation": "P6.1 candidate handoff for non-additive scopes and gaps; P6.2 review source-bound chart/wording/drill-down candidates only; no integration task or runtime change."
+    },
+    "Gatwick": {
+      "scope_correction": {
+        "id": "D10-LGW-04",
+        "entity": "Gatwick",
+        "route": "/mundara/uk/aviation/gatwick",
+        "field": "multi-period economics",
+        "source_refs": [
+          "GAL25",
+          "GAL24",
+          "IVY25",
+          "GAF25",
+          "IVYB25"
+        ],
+        "source_locators": "GAL25 pp30,89,136; GAL24 pp94,142; IVY25 pp90,146; GAF25 pp82,92; IVYB25 PDF p11/printed p9",
+        "period": "CY25 and CY24",
+        "scope": "Three overlapping reporting perimeters",
+        "observation": "FY25/24 results clarify prior P59 and Wave02: Ivy Holdco PAT 334.7/342.9 and EBITDA 671.6/679.6; GAL standalone PAT 379.0/615.7 and EBITDA 564.1/571.4; higher GAF PAT 249.6/305.7. All report external revenue 1132.1/1130.3. GAL p30 narrative correctly says standalone EBITDA comparator but adjacent table shows 2024 group EBITDA 679.6 and op profit 522.0, inconsistent with audited p89/p136 and GAL24. Higher GAF directors report p82 repeats consolidated Ivy PAT 334.7/342.9 despite GAF statutory p92 showing 249.6/305.7. GAL p30 also has D&A narrative 150.6 vs audited APM p136 150.3.",
+        "number_unit_basis": "GBP m FY25/24: standalone op profit413.8/413.8; Ivy op profit521.3/522.0; GAF op profit521.3/522.0; GAL receives dividends140.0/406.7; Ivy Bidco intercompany revenue108.4/108.4; difference group vs GAL op profit107.5/108.2.",
+        "limitations": "P59 press source pin 14521af75b4de92adc26889dc8ae56d78283f23efc84aa767b782ebc45025e2e vs Wave02 e2cfa4202e9085bc66f414fbf9005313cbb82187dca57d654ef1305513254a9f not same revision. Audited Ivy accounts establish scope of £334.7m, not approval of prior URL; contradiction p30 comparative and dividend/expense overlaps remain reviewer-held, exact group bridge not claimed. Hold GAF p82 and GAL p30 narrative/table inconsistencies as conflicts; audited statutory/APM tables take precedence for these candidate numbers, but Source owner must formally reconcile and determine any correction.",
+        "classification": "verified scope correction and held conflicting comparator",
+        "source_status": "candidate/not admitted; independent source-owner and architect review; no rendering",
+        "prior_pointer": "P59 p59-gatwick press capture and AV02-LGW01/04; prior £334.7m and £671.6m not counted newly observed; distinct GAL and GAF metrics and comparator correction new",
+        "target_screen": "Landscape / Inside",
+        "graphic": "Three separate clearly labelled columns for PAT/operating metrics; no stacking/summing; table exception marker with audited values",
+        "explanatory_wording": "The £334.7m result is consolidated Ivy Holdco, not standalone GAL; holding/financing layers are non-additive.",
+        "drill_down": "Select perimeter → audited tables and APM; open prior revision status, contradictory p30 comparator and intercompany property notes",
+        "novelty": "new_or_materially_reconciled_verified_candidate",
+        "exact_source_refs": [
+          {
+            "id": "GAL25",
+            "url": "https://www.gatwickairport.com/on/demandware.static/-/Sites-Gatwick-Library/default/dwe54d5e78/images/Corporate-PDFs/Reports%20financial/December%202025/Gatwick%20Airport%20Limited%20Financial%20Statements%2031%20December%202025.pdf",
+            "sha256": "d9f5ed86389b9d5f4eb8880d2ef7c06011526bd1406152ce6d11494e30a57655",
+            "publisher": "Gatwick Airport Limited",
+            "document_date": "2026-03-09 (board approved, PDF p91)",
+            "reporting_period": "CY2025 and CY2024",
+            "scope": "Gatwick Airport Limited (company no 01991018), standalone financial statements; strategic narratives sometimes group-wide",
+            "retrieved_at": "2026-12-28T04:03:06.186034+00:00",
+            "locator": "GAL25 pp30,89,136; GAL24 pp94,142; IVY25 pp90,146; GAF25 pp82,92; IVYB25 PDF p11/printed p9",
+            "source_status": "candidate/not admitted; exact effective Source decision, withdrawal, licence and claim-level eligibility unresolved; no admission or raw source retained in deliverable"
+          },
+          {
+            "id": "GAL24",
+            "url": "https://www.gatwickairport.com/on/demandware.static/-/Sites-Gatwick-Library/default/dwebe5fe0d/images/Corporate-PDFs/Reports%20financial/December%202024/Gatwick%20Airport%20Limited%20Financial%20Statements%2031%20December%202024%202.pdf",
+            "sha256": "794bcb868393dbeb5b581886d46e5f10d58791d7a9117ae051d36881009ebffb",
+            "publisher": "Gatwick Airport Limited",
+            "document_date": "2025-03-19 (board approved, PDF p96)",
+            "reporting_period": "CY2024 and CY2023",
+            "scope": "GAL standalone",
+            "retrieved_at": "2026-12-28T04:03:05.537020+00:00",
+            "locator": "GAL25 pp30,89,136; GAL24 pp94,142; IVY25 pp90,146; GAF25 pp82,92; IVYB25 PDF p11/printed p9",
+            "source_status": "candidate/not admitted; exact effective Source decision, withdrawal, licence and claim-level eligibility unresolved; no admission or raw source retained in deliverable"
+          },
+          {
+            "id": "IVY25",
+            "url": "https://www.gatwickairport.com/on/demandware.static/-/Sites-Gatwick-Library/default/dw51210b01/images/Corporate-PDFs/Reports%20financial/December%202025/Ivy%20Holdco%20Limited%20Consolidated%20Financial%20Statements%2031%20December%202025.pdf",
+            "sha256": "28cccbb417f94b0de84defcdbe308aa45d96a7674173021fae3b50af0ef57c5a",
+            "publisher": "Ivy Holdco Limited",
+            "document_date": "2026-03-09 (board approved, PDF p92)",
+            "reporting_period": "CY2025 and CY2024",
+            "scope": "Ivy Holdco Ltd company 07497036 consolidated airport group",
+            "retrieved_at": "2026-12-28T04:03:06.912538+00:00",
+            "locator": "GAL25 pp30,89,136; GAL24 pp94,142; IVY25 pp90,146; GAF25 pp82,92; IVYB25 PDF p11/printed p9",
+            "source_status": "candidate/not admitted; exact effective Source decision, withdrawal, licence and claim-level eligibility unresolved; no admission or raw source retained in deliverable"
+          },
+          {
+            "id": "GAF25",
+            "url": "https://www.gatwickairport.com/on/demandware.static/-/Sites-Gatwick-Library/default/dwbd04dc59/images/Corporate-PDFs/Reports%20financial/December%202025/Gatwick%20Airport%20Finance%20plc%20Consolidated%20Financial%20Statements%2031%20December%202025.pdf",
+            "sha256": "728bb60a5114acc6644f83ad73611f2d359c44c824b17506158f547062430592",
+            "publisher": "Gatwick Airport Finance plc",
+            "document_date": "2026-03-09 (board approved, PDF p94)",
+            "reporting_period": "CY2025 and CY2024",
+            "scope": "GAF plc company 06894065 consolidated higher financing/holding group",
+            "retrieved_at": "2026-12-28T04:03:06.329638+00:00",
+            "locator": "GAL25 pp30,89,136; GAL24 pp94,142; IVY25 pp90,146; GAF25 pp82,92; IVYB25 PDF p11/printed p9",
+            "source_status": "candidate/not admitted; exact effective Source decision, withdrawal, licence and claim-level eligibility unresolved; no admission or raw source retained in deliverable"
+          },
+          {
+            "id": "IVYB25",
+            "url": "https://www.gatwickairport.com/on/demandware.static/-/Sites-Gatwick-Library/default/dwde0bb23f/images/Corporate-PDFs/Reports%20financial/December%202025/Ivy%20Bidco%20Limited%20Financial%20Statements%2031%20December%202025.pdf",
+            "sha256": "0365687e3be115f88b774940cc9f14dc9beb2d0411bca972166083d26fc40534",
+            "publisher": "Ivy Bidco Limited",
+            "document_date": "2026-03-09 (board approved, PDF p12/printed p10)",
+            "reporting_period": "CY2025 and CY2024",
+            "scope": "Ivy Bidco Limited standalone property company",
+            "retrieved_at": "2026-12-28T04:03:08.568479+00:00",
+            "locator": "GAL25 pp30,89,136; GAL24 pp94,142; IVY25 pp90,146; GAF25 pp82,92; IVYB25 PDF p11/printed p9",
+            "source_status": "candidate/not admitted; exact effective Source decision, withdrawal, licence and claim-level eligibility unresolved; no admission or raw source retained in deliverable"
+          }
+        ],
+        "research_status": "verified attributed primary original research candidate; not eligible/accepted; specific held subclaims remain held",
+        "claim_review_identity": "D10-LGW-04",
+        "review_object_type": "existing Enterprise/Industry/Financial/Source or typed relationship review material; not a new runtime store",
+        "typed_measurements": [
+          {
+            "metric": "revenue",
+            "periods": [
+              "CY2025",
+              "CY2024"
+            ],
+            "values": [
+              1132.1,
+              1130.3
+            ],
+            "unit": "GBP m",
+            "scope": "GAL standalone",
+            "basis": "reported; GBP million, rounded to source precision",
+            "source_ref": "GAL25",
+            "locator": "PDF pp89,136"
+          },
+          {
+            "metric": "operating profit",
+            "periods": [
+              "CY2025",
+              "CY2024"
+            ],
+            "values": [
+              413.8,
+              413.8
+            ],
+            "unit": "GBP m",
+            "scope": "GAL standalone",
+            "basis": "reported; GBP million, rounded to source precision",
+            "source_ref": "GAL25",
+            "locator": "PDF pp89,136"
+          },
+          {
+            "metric": "profit after tax",
+            "periods": [
+              "CY2025",
+              "CY2024"
+            ],
+            "values": [
+              379,
+              615.7
+            ],
+            "unit": "GBP m",
+            "scope": "GAL standalone",
+            "basis": "reported; GBP million, rounded to source precision",
+            "source_ref": "GAL25",
+            "locator": "PDF pp89,136"
+          },
+          {
+            "metric": "EBITDA",
+            "periods": [
+              "CY2025",
+              "CY2024"
+            ],
+            "values": [
+              564.1,
+              571.4
+            ],
+            "unit": "GBP m",
+            "scope": "GAL standalone",
+            "basis": "reported; GBP million, rounded to source precision",
+            "source_ref": "GAL25",
+            "locator": "PDF pp89,136"
+          },
+          {
+            "metric": "revenue",
+            "periods": [
+              "CY2025",
+              "CY2024"
+            ],
+            "values": [
+              1132.1,
+              1130.3
+            ],
+            "unit": "GBP m",
+            "scope": "Ivy Holdco consolidated",
+            "basis": "reported; GBP million, rounded to source precision",
+            "source_ref": "IVY25",
+            "locator": "PDF pp90,146"
+          },
+          {
+            "metric": "operating profit",
+            "periods": [
+              "CY2025",
+              "CY2024"
+            ],
+            "values": [
+              521.3,
+              522.0
+            ],
+            "unit": "GBP m",
+            "scope": "Ivy Holdco consolidated",
+            "basis": "reported; GBP million, rounded to source precision",
+            "source_ref": "IVY25",
+            "locator": "PDF pp90,146"
+          },
+          {
+            "metric": "profit after tax",
+            "periods": [
+              "CY2025",
+              "CY2024"
+            ],
+            "values": [
+              334.7,
+              342.9
+            ],
+            "unit": "GBP m",
+            "scope": "Ivy Holdco consolidated",
+            "basis": "reported; GBP million, rounded to source precision",
+            "source_ref": "IVY25",
+            "locator": "PDF pp90,146"
+          },
+          {
+            "metric": "EBITDA",
+            "periods": [
+              "CY2025",
+              "CY2024"
+            ],
+            "values": [
+              671.6,
+              679.6
+            ],
+            "unit": "GBP m",
+            "scope": "Ivy Holdco consolidated",
+            "basis": "reported; GBP million, rounded to source precision",
+            "source_ref": "IVY25",
+            "locator": "PDF pp90,146"
+          },
+          {
+            "metric": "revenue",
+            "periods": [
+              "CY2025",
+              "CY2024"
+            ],
+            "values": [
+              1132.1,
+              1130.3
+            ],
+            "unit": "GBP m",
+            "scope": "Gatwick Airport Finance consolidated",
+            "basis": "reported; GBP million, rounded to source precision",
+            "source_ref": "GAF25",
+            "locator": "PDF p92 statutory table (NOT directors narrative p82)"
+          },
+          {
+            "metric": "operating profit",
+            "periods": [
+              "CY2025",
+              "CY2024"
+            ],
+            "values": [
+              521.3,
+              522.0
+            ],
+            "unit": "GBP m",
+            "scope": "Gatwick Airport Finance consolidated",
+            "basis": "reported; GBP million, rounded to source precision",
+            "source_ref": "GAF25",
+            "locator": "PDF p92 statutory table (NOT directors narrative p82)"
+          },
+          {
+            "metric": "profit after tax",
+            "periods": [
+              "CY2025",
+              "CY2024"
+            ],
+            "values": [
+              249.6,
+              305.7
+            ],
+            "unit": "GBP m",
+            "scope": "Gatwick Airport Finance consolidated",
+            "basis": "reported; GBP million, rounded to source precision",
+            "source_ref": "GAF25",
+            "locator": "PDF p92 statutory table (NOT directors narrative p82)"
+          }
+        ],
+        "deduplication_note": "Cross-perimeter correction replaces mismatched prior presentation; repeated revenue and op profit here are reconciliation anchors from LGW03 and nested entities, NOT distinct economic contributions or new metric claims."
+      },
+      "held_model": {
+        "id": "D10-LGW-26",
+        "entity": "Gatwick",
+        "route": "/mundara/uk/aviation/gatwick",
+        "field": "economic taxonomy and GVA",
+        "source_refs": [
+          "OXERA24"
+        ],
+        "source_locators": "OXERA24 pp4–5,8–10; table2.2/2.3; footnote10",
+        "period": "CY2019,21,23 in 2022 prices",
+        "scope": "UK airport footprint model, GAL vs non-GAL on-site and wider footprint",
+        "observation": "Model explicitly distinguishes airport operator from other onsite firms and indirect/induced/catalytic impacts. GAL-only estimate is separated from broader direct campus GVA, unlike publicly advertised £5.5bn associated footprint.",
+        "number_unit_basis": "HELD candidate model estimates only: GAL GVA £764m/59m/734m (2019/21/23); other on-site £1071m/539m/941m; direct campus £1835m/598m/1675m. 2023 GAL headcount2465; other onsite20180; direct22645. Wider total approximately £5.5bn 2023 includes indirect/induced/catalytic; no mosaic addition.",
+        "limitations": "Public download document labelled Confidential, explicit rights/Source review required; model GAL EBITDA+staff cost, non-GAL estimates via passholders and sector ratios; 2022 prices, gross supported footprint not net additional, 2021 furloughed exclusions. Not statutory SIC or national account partition; overlaps with airlines, handlers and others not additive. No graphic/render while held.",
+        "classification": "held original model evidence; not eligible/not render",
+        "source_status": "candidate/HELD rights and methodology; no admission; no rendered or economic mosaic coverage",
+        "prior_pointer": null,
+        "target_screen": "Landscape / P6.1 handoff only",
+        "graphic": "None until rights, scope, comparable price base and overlap resolved",
+        "explanatory_wording": "Do not use campus/associated footprint as airport operator GVA or add to separate airline/handler data.",
+        "drill_down": "Table2.2 legal/campus split and methodology; rights review, source selection and taxonomy crosswalk",
+        "novelty": "held_original",
+        "exact_source_refs": [
+          {
+            "id": "OXERA24",
+            "url": "https://www.gatwickairport.com/on/demandware.static/-/Sites-Gatwick-Library/default/dwaa362aef/images/Corporate-PDFs/Economy/Local-Economic-Impact-report.pdf",
+            "sha256": "784915f94d43c4753cd146512ada05cad519b8f52b7a9917f93e8ec6117057d2",
+            "publisher": "Oxera (hosted on London Gatwick corporate website)",
+            "document_date": "2024-04-09",
+            "reporting_period": "CY2019, 2021, 2023 model estimates in 2022 prices",
+            "scope": "GAL operator, non-GAL firms on airport campus, wider UK indirect, induced, catalytic footprint",
+            "retrieved_at": "2026-12-28T04:07:21.219700+00:00",
+            "locator": "OXERA24 pp4–5,8–10; table2.2/2.3; footnote10",
+            "source_status": "candidate/HELD for explicit rights and scope review; publicly linked report bears Confidential footer; not admitted, no rendering, no economic mosaic incorporation"
+          }
+        ],
+        "research_status": "held; do not project",
+        "claim_review_identity": "D10-LGW-26",
+        "review_object_type": "existing Enterprise/Industry/Financial/Source or typed relationship review material; not a new runtime store"
+      },
+      "legal_company_SIC": "Companies House 52290 filed SIC; operator/functional role H52; no assumption of SIC52230 or industry GVA attribution. H52 includes other modes.",
+      "additional_assurance": [
+        {
+          "id": "IVY-PAT25",
+          "expression": "D(\"1132.1\")-D(\"610.8\")-D(\"2.2\")-D(\"1.4\")+D(\"22.7\")+D(\"84.7\")-D(\"202.2\")-D(\"88.2\")",
+          "expected": "334.7",
+          "result": "334.7",
+          "source_id": "IVY25",
+          "locator": "Consolidated income statement p90",
+          "check": "pass",
+          "basis": "GBP m; reported rounded values; independent check, not additional observation"
+        },
+        {
+          "id": "GAF-PAT25",
+          "expression": "D(\"1132.1\")-D(\"610.8\")-D(\"2.2\")-D(\"1.4\")+D(\"22.7\")+D(\"22.1\")-D(\"224.7\")-D(\"88.2\")",
+          "expected": "249.6",
+          "result": "249.6",
+          "source_id": "GAF25",
+          "locator": "Consolidated income statement p92",
+          "check": "pass",
+          "basis": "GBP m; reported rounded values; independent check, not additional observation"
+        },
+        {
+          "id": "GAL-PAT25",
+          "expression": "D(\"1132.1\")-D(\"718.3\")-D(\"0.3\")-D(\"0.8\")+D(\"22.7\")+D(\"140.0\")+D(\"84.5\")-D(\"195.7\")-D(\"85.2\")",
+          "expected": "379.0",
+          "result": "379.0",
+          "source_id": "GAL25",
+          "locator": "Income statement p89",
+          "check": "pass",
+          "basis": "GBP m; reported rounded values; independent check, not additional observation"
+        },
+        {
+          "id": "IVY-GAF-PAT25",
+          "expression": "(D(\"84.7\")-D(\"22.1\"))+(D(\"224.7\")-D(\"202.2\"))",
+          "expected": "85.1",
+          "result": "85.1",
+          "source_id": "IVY25 and GAF25",
+          "locator": "p90 and p92 respectively; cash flow not inferred",
+          "check": "pass",
+          "basis": "GBP m; reported rounded values; independent check, not additional observation"
+        },
+        {
+          "id": "IVY-PAT24",
+          "expression": "D(\"1130.3\")-D(\"608.3\")+D(\"56.3\")-D(\"1.5\")-D(\"1.8\")+D(\"33.7\")-D(\"152.3\")-D(\"113.5\")",
+          "expected": "342.9",
+          "result": "342.9",
+          "source_id": "IVY25",
+          "locator": "Consolidated income statement p90",
+          "check": "pass",
+          "basis": "GBP m; reported rounded values; independent check, not additional observation"
+        },
+        {
+          "id": "GAF-PAT24",
+          "expression": "D(\"1130.3\")-D(\"608.3\")+D(\"56.3\")-D(\"1.5\")-D(\"1.8\")+D(\"13.4\")-D(\"173.7\")-D(\"109.0\")",
+          "expected": "305.7",
+          "result": "305.7",
+          "source_id": "GAF25",
+          "locator": "Consolidated income statement p92",
+          "check": "pass",
+          "basis": "GBP m; reported rounded values; independent check, not additional observation"
+        },
+        {
+          "id": "GAL-PAT24",
+          "expression": "D(\"1130.3\")-D(\"716.5\")-D(\"4.5\")-D(\"1.4\")-D(\"1.8\")+D(\"406.7\")+D(\"33.4\")-D(\"145.4\")-D(\"85.1\")",
+          "expected": "615.7",
+          "result": "615.7",
+          "source_id": "GAL25",
+          "locator": "Income statement p89",
+          "check": "pass",
+          "basis": "GBP m; reported rounded values; independent check, not additional observation"
+        },
+        {
+          "id": "VA-EXTERNAL25",
+          "expression": "D(\"2985.9\")+D(\"538.5\")-D(\"154.2\")",
+          "expected": "3370.2",
+          "result": "3370.2",
+          "source_id": "VA25",
+          "locator": "Note 5 segment information p105",
+          "check": "pass",
+          "basis": "GBP m; reported rounded values; independent check, not additional observation"
+        },
+        {
+          "id": "VA-EXTERNAL24",
+          "expression": "D(\"2937.6\")+D(\"517.0\")-D(\"153.3\")",
+          "expected": "3301.3",
+          "result": "3301.3",
+          "source_id": "VA25",
+          "locator": "Note 5 segment information p105",
+          "check": "pass",
+          "basis": "GBP m; reported rounded values; independent check, not additional observation"
+        },
+        {
+          "id": "VA-PBT25",
+          "expression": "D(\"123.4\")+D(\"12.4\")-D(\"340.8\")",
+          "expected": "-205.0",
+          "result": "-205.0",
+          "source_id": "VA25",
+          "locator": "Consolidated statement of comprehensive income p91",
+          "check": "pass",
+          "basis": "GBP m; reported rounded values; independent check, not additional observation"
+        },
+        {
+          "id": "VA-PBT24",
+          "expression": "D(\"230.5\")+D(\"18.0\")-D(\"339.9\")",
+          "expected": "-91.4",
+          "result": "-91.4",
+          "source_id": "VA25",
+          "locator": "Consolidated statement of comprehensive income p91",
+          "check": "pass",
+          "basis": "GBP m; reported rounded values; independent check, not additional observation"
+        },
+        {
+          "id": "VA-PBT-BRIDGE",
+          "expression": "(D(\"123.4\")-D(\"230.5\"))+(-D(\"328.4\")+D(\"321.9\"))",
+          "expected": "-113.6",
+          "result": "-113.6",
+          "source_id": "VA25",
+          "locator": "Consolidated statement p91",
+          "check": "pass",
+          "basis": "GBP m; reported rounded values; independent check, not additional observation"
+        },
+        {
+          "id": "VA-PAT25",
+          "expression": "-D(\"205.0\")-D(\"0.3\")",
+          "expected": "-205.3",
+          "result": "-205.3",
+          "source_id": "VA25",
+          "locator": "Consolidated statement p91",
+          "check": "pass",
+          "basis": "GBP m; reported rounded values; independent check, not additional observation"
+        },
+        {
+          "id": "VA-PAT24",
+          "expression": "-D(\"91.4\")-D(\"3.5\")",
+          "expected": "-94.9",
+          "result": "-94.9",
+          "source_id": "VA25",
+          "locator": "Consolidated statement p91",
+          "check": "pass",
+          "basis": "GBP m; reported rounded values; independent check, not additional observation"
+        }
+      ]
+    },
+    "CAA": {
+      "existing_p61": "Current main docs/flora-runtime/mundara-p61/README.md and docs/flora-runtime/mundara-p6/economic-composition.md; H SIC 2007 transport/storage weights remain exact official source separate from unweighted ecosystem roles. H51 air transport 1.8, H52 warehousing/support across modes 12.4, H parent 36.1 (2024 GDP output-approach CVM, scale 1000); no inferred narrower airport weights or cash amounts.",
+      "Virgin Atlantic": "Airline operators evidenced by AOC and UK airline reporting rows: role supports passenger/cargo air transport. Not official SIC assignment, UK GVA, nationality revenue or size weighting. International/group scope and issuer finances remain separate.",
+      "Gatwick": "Airport operations role within transport supporting activity; H52 also non-aviation support and excludes other commercial roles. Terminal visits/movements/freight and accessibility outcomes are service throughput; not producer output/turnover, GVA or weighted industry contribution. Domestic endpoints double count journeys; international airline uplifts and airport visits overlap and must never sum.",
+      "held": "Original query-bearing ONS supply-use workbook stays held. No identical clean source exception or data use proposed. Exact existing P6.1 weights—not these operational metrics—retain their independent governance. No P6.1/P6.2 modifications."
+    },
+    "SAF": {
+      "fact": "2025 final and December policy response distinguish compliance from fuel composition and proposed change.",
+      "inference": "Concentration and evolving compliance pathways warrant comparing issuer-reported SAF procurement/use, fuel uplift and costs against supplier obligation; material enterprise sensitivity not identified.",
+      "hypothesis": "Different commercial procurement/certification arrangements may transmit compliance costs differently; test against named exact supplier terms and enterprise fuel measures. Not a qualified pressure or opportunity.",
+      "recommendation": "Read issuer-specific SAF accounting boundary, actual contracted fuel supplier identity, delivery base and pass-through terms. Joins require exact source, applicable geography/route and regulator owner review.",
+      "projection": "Forces: isolated two-panel chart 2025 reported vs certified litres and proposed annual mandate % with explicit denominator/legislation status; no airline cost curve, emissions rank or scenario score."
+    }
+  },
+  "handoff_controls": "No additional ONS capture or Source decision; nine retained official P6.1 series rechecks used as context only. No UK value added or contribution estimated from group revenue, airport passenger or freight shares, fuel certification, GVA model or overlapping transactions. P6.1 and P6.2 owners independent."
+}

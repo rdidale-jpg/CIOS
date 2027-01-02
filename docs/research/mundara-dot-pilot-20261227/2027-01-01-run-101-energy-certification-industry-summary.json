@@ -1,0 +1,78 @@
+{
+  "run_index": 101,
+  "wave": "7 (certification-led six-industry rotation)",
+  "slot_local": "2027-01-01T09:00:00+00:00 Europe/London",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "4addf4a3b894dc3acf4937b3cde2a641826c1044",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "owner_authoring_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only candidate gap closure; no Source, canonical-data, certification, model, runtime, publication or integration authority.",
+  "factual_groups": 18,
+  "new_candidate_groups": 14,
+  "revalidation_candidate_groups": 4,
+  "measure_positions": 18,
+  "context_items": 18,
+  "source_pairs": 5,
+  "held_gaps": 3,
+  "industry_profiles_strengthened_partial_candidate": 1,
+  "enterprise_profiles_strengthened": 0,
+  "eligible_retained_reused": 0,
+  "counts": {
+    "factual_groups": 18,
+    "new_candidate_groups": 14,
+    "revalidation_candidate_groups": 4,
+    "measure_positions": 18,
+    "context_items": 18,
+    "source_pairs": 5,
+    "held_gaps": 3,
+    "industry_profiles_strengthened_partial_candidate": 1,
+    "enterprise_profiles_strengthened": 0,
+    "eligible_retained_reused": 0
+  },
+  "subject": "UK Energy & Utilities",
+  "prior_exact_row_blob": "9eae9755c70a1bf5da5b09dc2bf47be8f8a9e606",
+  "prior_reference": "R95 UKE worklist; retained all prior candidate/context/held pointer references; zero approved retained Source reuse",
+  "results": "18 coherent period/scope cash receipt groups, actual statutory receipt basis; fiscal mechanisms, declared physical tonnage, Welsh latest provisional liability series and limitations separate. No certification or admitted or served claim.",
+  "source_refs": [
+    {
+      "source_id": "R101-UKE-S-tables",
+      "url": "https://assets.publishing.service.gov.uk/media/69ca4948b66990e31f67e8e3/2026_March_env_tabs_test.ods",
+      "sha256": "e996ff3cd4d6c543ef1bd9d436f0f89f1210941600b4759fd4f2ab2cf2356ae7"
+    },
+    {
+      "source_id": "R101-UKE-S-commentary",
+      "url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin/environmental-taxes-bulletin-commentary-june-2022",
+      "sha256": "162645c3b61c1803d11abfee6d0f7770055e0b8fec8858dae4a8030b9b339afe"
+    },
+    {
+      "source_id": "R101-UKE-S-background",
+      "url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin/environmental-taxes-bulletin-background-and-references",
+      "sha256": "0c9c2259a3313d775103867333c53a9a5d8650727c982e21ce7e170f4d86e0c6"
+    },
+    {
+      "source_id": "R101-UKE-S-rates",
+      "url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin/environmental-taxes-bulletin-historical-rates",
+      "sha256": "48d9cd8bba5e16a4407c1716f54d57632cad59eadbf52e215d0fb420faf9db8e"
+    },
+    {
+      "source_id": "R101-UKE-S-wales",
+      "url": "https://www.gov.wales/landfill-disposals-tax-statistics-july-september-2026-html",
+      "sha256": "1a0b8485d88580da7fc99e426291f7a17f9dbb8b304bad8090f69d2233efad99"
+    }
+  ],
+  "held_and_missing": [
+    "R101-UKE-C10",
+    "R101-UKE-C14",
+    "R101-UKE-C18"
+  ],
+  "independent_stages": {
+    "novelty_and_original_review": "OPEN",
+    "source_admission": "OPEN",
+    "canonical_binding": "OPEN",
+    "model_acceptance": "OPEN",
+    "served_coverage": "unchanged/unverified",
+    "certification_review": "OPEN"
+  },
+  "next_actions": "Reconcile HMRC March headline typo, latest full FY26 and FY27 interim when approved; Scotland original 429 and country-specific tax basis. Preserve prior holds, source approval and P6.1 nonadditive role partition only."
+}

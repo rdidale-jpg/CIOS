@@ -1,0 +1,439 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R111-BA",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R111-BA-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F04",
+        "R75-BA-F12",
+        "R75-BA-F21",
+        "R75-BA-F24",
+        "R75-BA-M03",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-BA-S01",
+          "location": "PDF p.47 Table 4 October 2026: British Airways row; TOTAL=72; REFUNDS=30; BAGGAGE=15; RESV/TKTG/BRDG=8, integer cases"
+        }
+      ],
+      "text": "2026-10-01/2026-10-31: OACP received 72 consumer complaint cases against British Airways brand in its foreign-airline table, of which 30 refunds, 15 baggage, 8 reservations/ticketing/boarding, 4 denied boarding, 3 flight problems, 3 fees/fares, 2 customer service, 2 disability, 5 other, zero advertising/discrimination/animals. Counts assigned once to consumer-primary issue. Brand recorded by DOT; no identification of each operating legal carrier or direct BA intake; not verified as violations. USD/GBP not applicable. Exact table cells are reported integers; no count-rate denominator or UK performance inference."
+    },
+    {
+      "id": "R111-BA-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F04",
+        "R75-BA-F12",
+        "R75-BA-F21",
+        "R75-BA-F24",
+        "R75-BA-M03",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-BA-S02",
+          "location": "PDF p.64 Table 4 (YTD) January–June 2026, British Airways row; TOTAL=286; REFUNDS=109; BAGGAGE=53; RESV/TKTG/BRDG=38, integer cases"
+        }
+      ],
+      "text": "2026-01-01/2026-06-30: regulator reports 286 cases against British Airways brand, 109 refund, 53 baggage, 38 reservations/ticketing/boarding, 24 flight problems, 14 disability, 15 other, 11 each fees/fares and customer service, 8 denied boarding, and 1 each advertising/discrimination/animals. Source counts, not complaints received directly by BA Plc, verified breaches, passengers or compensation obligations. No denominator; no inference about own operations or UK GVA."
+    },
+    {
+      "id": "R111-BA-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F04",
+        "R75-BA-F12",
+        "R75-BA-F21",
+        "R75-BA-F24",
+        "R75-BA-M03",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-BA-S02",
+          "location": "PDF p.62 Table 4 June 2026, British Airways row; TOTAL=49; REFUNDS=15; BAGGAGE=9; RESV/TKTG/BRDG=10, integer cases"
+        }
+      ],
+      "text": "2026-06-01/2026-06-30: regulator reports 49 brand cases including 15 refunds, 10 reservations/ticketing/boarding and 9 baggage. June is nested in H1: not additive with C02. Exact brand/regulator scope, reported count, no operator attribution or rate."
+    },
+    {
+      "id": "R111-BA-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F04",
+        "R75-BA-F12",
+        "R75-BA-F21",
+        "R75-BA-F24",
+        "R75-BA-M03",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-BA-S03",
+          "location": "PDF p.49 Table 4 August 2026, British Airways row; TOTAL=54; REFUNDS=18; BAGGAGE=12; RESV/TKTG/BRDG=7, integer cases"
+        }
+      ],
+      "text": "2026-08-01/2026-08-31: regulator reports 54 brand cases, including 18 refunds, 12 baggage and 7 reservations/ticketing/boarding. This independent current revised report supplies an additional comparator month, not a trend, denominator or established legal violations."
+    },
+    {
+      "id": "R111-BA-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F04",
+        "R75-BA-F12",
+        "R75-BA-F21",
+        "R75-BA-F24",
+        "R75-BA-M03",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-BA-S04",
+          "location": "PDF p.6 Table 3 August–December 25, British Airways row; disability=17, discrimination=2, other consumer=237, TOTAL=256 integer cases"
+        }
+      ],
+      "text": "2025-08-01/2025-12-31: 256 complaint cases filed with DOT against the British Airways brand; 17 disability, 2 discrimination, 237 other consumer. Official transition report excludes compliments and comments distinctly; not an annual 2025 count. 2025 category scheme is not comparable to 2026 refund/baggage category split; do not backfill categories or sum overlapping vintages."
+    },
+    {
+      "id": "R111-BA-C06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F03",
+        "R75-BA-F04",
+        "R75-BA-F12",
+        "R75-BA-F21",
+        "R75-BA-F24",
+        "R75-BA-F30",
+        "R75-BA-M03",
+        "R75-BA-M13",
+        "R75-BA-M19",
+        "R75-BA-P01",
+        "R75-BA-P04",
+        "R75-BA-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-BA-S05",
+          "location": "PDF p.1 and pp.8–9 ordering paragraphs 2–7; order issued/served 2023-06-01"
+        }
+      ],
+      "text": "US DOT named British Airways Plc as foreign carrier and found delayed required refunds for US flights cancelled or substantially changed during March–November 2020. The web route did not allow a refund request and directed consumers to phone lines with insufficient service availability; regulator also found online information led consumers to request vouchers unintentionally. DOT stated over 1,200 complaints alleging untimely refunds since March 2020; lower bound and unspecified exact date cut prevent atomic count. Historic regulator finding, not a claim that the web/contact mechanism remains defective today."
+    },
+    {
+      "id": "R111-BA-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F21",
+        "R75-BA-F24",
+        "R75-BA-F30",
+        "R75-BA-M05",
+        "R75-BA-M13",
+        "R75-BA-P02",
+        "R75-BA-P04",
+        "R75-BA-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-BA-S05",
+          "location": "PDF pp.8–9 ordering paragraphs 6–7, amounts displayed USD $1,100,000, $550,000, $550,000"
+        }
+      ],
+      "text": "Order dated 2023-06-01 assessed USD 1.1 million as compromised civil penalties; USD 0.55 million due within 60 days; another USD 0.55 million credited in relation to voluntary refunds of qualifying non-refundable tickets to passengers who chose not to travel and were not entitled under US law. These are assessed/specified terms of a single dated consent order, not annual statutory expense, paid cash, actual cashflow or retained current obligation. No fabricated fiscal period; no qualifying closed monetary fact."
+    },
+    {
+      "id": "R111-BA-C08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F03",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F11",
+        "R75-BA-F12",
+        "R75-BA-F18",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-F24",
+        "R75-BA-F30",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M13",
+        "R75-BA-M20",
+        "R75-BA-P01",
+        "R75-BA-P03",
+        "R75-BA-P04",
+        "R75-BA-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-BA-S06",
+          "location": "PDF pp.2–3 Facts and Conclusions, Response; 2017-12-07 BA190 Austin–Heathrow"
+        }
+      ],
+      "text": "On 2017-12-07 a ground handler supporting BA flight BA190 from Austin to Heathrow had one truck available for deicing a wide-body aircraft; carrier told regulator the truck exhausted its fluid before completion. DOT concluded the delayed flight breached the then-effective deplaning contingency obligation; 185 passengers experienced 4h27m tarmac delay. Regulator held ultimate deicing and compliance responsibility with airline rather than transferring it to handler. BA disputed enforcement interpretation, attributed issues to unusual weather/inexperience, consented without admitting/denying allegations. Unnamed handler is role-only at event date; no contract, current supplier, current operational deficiency or causal certainty beyond regulator finding asserted."
+    },
+    {
+      "id": "R111-BA-C09",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F21",
+        "R75-BA-F24",
+        "R75-BA-F30",
+        "R75-BA-M05",
+        "R75-BA-M13",
+        "R75-BA-P02",
+        "R75-BA-P05",
+        "R75-BA-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-BA-S06",
+          "location": "PDF pp.3–4 Decision and ordering paragraphs 2–6; USD $135,000 assessed; $67,500/$67,500 terms"
+        }
+      ],
+      "text": "Order issued 2023-04-05 assessed USD 0.135 million civil penalties, USD 0.0675 million due within 30 days, remaining USD 0.0675 million payable only on violation of cease/desist or payment provisions within one year. Conditional amount is not paid cash, reported expense, or verified later breach. Rule since amended 2021, as acknowledged in order; no extrapolation to current operating policy."
+    },
+    {
+      "id": "R111-BA-C10",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F10",
+        "R75-BA-F11",
+        "R75-BA-F12",
+        "R75-BA-F14",
+        "R75-BA-F16",
+        "R75-BA-F17",
+        "R75-BA-F18",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-F24",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M13",
+        "R75-BA-M20",
+        "R75-BA-P04",
+        "R75-BA-P05",
+        "R75-BA-P06",
+        "R75-BA-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-BA-S01",
+          "location": "PDF p.43 methodology and p.47 Table 4 British Airways row"
+        },
+        {
+          "source_id": "R111-BA-S05",
+          "location": "PDF p.1 historic refund channel failures"
+        },
+        {
+          "source_id": "R111-BA-S06",
+          "location": "PDF pp.2–3 deicing findings and carrier response"
+        }
+      ],
+      "text": "Candidate mechanism interpretation: booking disruption/contact/refund flows and outsourced ground handling can couple customer service, digital channels, supplier capacity and accountable legal carrier. Regulator case counts document external service signals; old enforcement mechanisms establish historical examples, not proof that 2026 complaints share those causes. Need current handling policy, escalation ownership, named service systems, refund processing distributions, supplier SLA/control tests and operating-brand attribution before causal modelling or performance claims."
+    },
+    {
+      "id": "R111-BA-C11",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F01",
+        "R75-BA-F02",
+        "R75-BA-F04",
+        "R75-BA-F12",
+        "R75-BA-F21",
+        "R75-BA-M09",
+        "R75-BA-P01",
+        "R75-BA-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-BA-S01",
+          "location": "PDF p.43 case methodology and p.47–48 Table 4 brand/foreign airlines"
+        },
+        {
+          "source_id": "R111-BA-S04",
+          "location": "PDF p.1 definitions and p.6 Table 3 foreign airlines"
+        }
+      ],
+      "text": "HOLD closed groups: canonical complaints_received would imply enterprise-received/reported count; exact originals measure regulator-received cases against brand and no legal-operator attribution. Even with subject name British Airways Plc and numeric count, contextual route is mandatory pending independently accepted scope/meaning and source operation. No source drift from current linked files. Keep eventual brand-own-operating company role mapping distinct, no unsupported canonical metrics."
+    },
+    {
+      "id": "R111-BA-C12",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F06",
+        "R75-BA-F12",
+        "R75-BA-F21",
+        "R75-BA-F24",
+        "R75-BA-M05",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-P02",
+        "R75-BA-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-BA-S04",
+          "location": "PDF p.1 ACERS transition 2025-08-01, grouped data before transition"
+        },
+        {
+          "source_id": "R111-BA-S01",
+          "location": "PDF p.43 definitions, p.44–45 2025 cells missing"
+        }
+      ],
+      "text": "HOLD comparative certification atom: latest October 2026 month is not an interim statutory accounting report; H1 2026 and Aug–Dec 2025 are unequal spans with methodological break. No comparable three annual periods established; 2026 calendar year not yet reported; no missing=zero and no later current assessment readback. Retain precise historical source dates and open current perimeter and annual financial evidence gaps."
+    },
+    {
+      "id": "R111-BA-C13",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F21",
+        "R75-BA-F24",
+        "R75-BA-F30",
+        "R75-BA-M05",
+        "R75-BA-M13",
+        "R75-BA-P02",
+        "R75-BA-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-BA-S05",
+          "location": "PDF pp.8–9 ordering terms"
+        },
+        {
+          "source_id": "R111-BA-S06",
+          "location": "PDF p.4 ordering paragraph 5"
+        }
+      ],
+      "text": "HOLD atomic money: one-time order amounts are not evidence of recurring actual period expense or cash settlement; conditional amounts distinct. Research must not fabricate date-span, annualize, duplicate liability or assert paid status. Seek subsequent official settlement completion and accounting reconciliation independently if material."
+    },
+    {
+      "id": "R111-BA-C14",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F03",
+        "R75-BA-F07",
+        "R75-BA-F23",
+        "R75-BA-F24",
+        "R75-BA-F25",
+        "R75-BA-F29",
+        "R75-BA-M06",
+        "R75-BA-M08",
+        "R75-BA-M09",
+        "R75-BA-P03",
+        "R75-BA-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-BA-S01",
+          "location": "PDF p.43–47 OACP method and foreign airlines table"
+        }
+      ],
+      "text": "Industry link: US regulator brand case counts and historical consent orders indicate cross-border consumer-control role, not a UK industry-wide customer complaint census. No UK GVA, sector totals, per-passenger rate, quality league table, SIC partition or industry Twin certification inferred; separate international customer-service mechanism from UK CAA complaint/service measures."
+    },
+    {
+      "id": "R111-BA-C15",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F04",
+        "R75-BA-F10",
+        "R75-BA-F12",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-F24",
+        "R75-BA-M03",
+        "R75-BA-M13",
+        "R75-BA-M20",
+        "R75-BA-P04",
+        "R75-BA-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R111-BA-S01",
+          "location": "PDF p.47 Table 4 British Airways row"
+        },
+        {
+          "source_id": "R111-BA-S05",
+          "location": "PDF p.1 and pp.8–9"
+        },
+        {
+          "source_id": "R111-BA-S06",
+          "location": "PDF pp.2–4"
+        }
+      ],
+      "text": "Native Inside proposal: time-separated evidence cards for June, August, October 2026 brand complaints, labelled raw regulator counts, with H1 (nested June) and 2025 transition held separately. Drill from complaint categories to exact Table 4 cells and scope warning. Historical Forces timeline pairs refund-channel finding with 2023 order; distinct ground-handler event and consent order, regulator finding vs airline response visibly separate. No trend, rate, proportion of customers, expense chart or alleged current causal link until comparable denominators and approved model."
+    },
+    {
+      "id": "R111-BA-C16",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F01",
+        "R75-BA-F02",
+        "R75-BA-F06",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F12",
+        "R75-BA-F14",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-F24",
+        "R75-BA-F30",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M05",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-M19",
+        "R75-BA-M20",
+        "R75-BA-P01",
+        "R75-BA-P02",
+        "R75-BA-P04",
+        "R75-BA-P05",
+        "R75-BA-P06",
+        "R75-BA-P07"
+      ],
+      "source_refs": [],
+      "text": "Independent review: resolve precise BA legal/canonical identity, foreign-air-carrier authority and brand/operator perimeter; confirm exact Source owner operation, eligibility, rights and currentness per original; separately assess cross-border complaint context, historical orders, direct customer-service figures, comparable economics, current hosting/apps and named supplier service terms. Retain prior R105 GGS/Cityflyer/Euroflyer/BA Holidays/IAG reporting gaps. Confirm trusted current accepted certification readback, not inferred from any research count or served view. No admission, canonical write, model acceptance, publication, seal or scheduling."
+    }
+  ]
+}

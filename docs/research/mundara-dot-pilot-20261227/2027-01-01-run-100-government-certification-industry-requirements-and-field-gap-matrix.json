@@ -1,0 +1,2783 @@
+{
+  "run_index": 100,
+  "wave": "7 (certification-led gap closure; six-industry rotation)",
+  "slot_local": "2027-01-01T08:00:00+00:00 Europe/London",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authority": "Research only; #829 proposed calibration, not independent approval or new Source authority.",
+  "scope": "Existing UKG industry; CSC regulatory enabling role evidence, no perimeter amendment",
+  "requirements_crosswalk": {
+    "UKG": {
+      "industry_scope": "existing UK Central Government industry, CSC role evidence only",
+      "native_industry_schedule": [
+        {
+          "requirement_id": "UKG-I-01",
+          "name": "Geographic/economic perimeter and exclusions",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[0]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R52-UKG-01",
+            "R52-UKG-04",
+            "R52-UKG-08",
+            "R58-UKG-01",
+            "R58-UKG-09",
+            "R64-UKG-01",
+            "R64-UKG-02",
+            "R64-UKG-07",
+            "R64-UKG-09",
+            "R64-UKG-12",
+            "R70-UKG-01",
+            "R70-UKG-02",
+            "R70-UKG-10",
+            "R70-UKG-11",
+            "R76-UKG-01",
+            "R76-UKG-02",
+            "R76-UKG-07",
+            "R82-UKG-03",
+            "R82-UKG-07",
+            "R82-UKG-01",
+            "R82-UKG-02",
+            "R82-UKG-05",
+            "R82-UKG-09",
+            "R88-UKG-F2023-A",
+            "R88-UKG-F2024-A",
+            "R88-UKG-F2025-A",
+            "R88-UKG-F2026-A",
+            "R88-UKG-F2023-C",
+            "R88-UKG-F2023-P",
+            "R88-UKG-F2024-C",
+            "R88-UKG-F2024-P",
+            "R88-UKG-F2025-C",
+            "R88-UKG-F2025-P",
+            "R88-UKG-F2026-C",
+            "R88-UKG-F2026-P",
+            "R94-UKG-F2023-A",
+            "R94-UKG-F2023-B",
+            "R94-UKG-F2023-E",
+            "R94-UKG-F2024-A",
+            "R94-UKG-F2024-B",
+            "R94-UKG-F2024-E",
+            "R94-UKG-F2025-B",
+            "R94-UKG-F2025-E",
+            "R94-UKG-F2026-A",
+            "R94-UKG-F2026-B",
+            "R94-UKG-F2026-E",
+            "R94-UKG-C01",
+            "R94-UKG-C12"
+          ],
+          "before_held_claim_refs": [
+            "R82-UKG-10",
+            "R94-UKG-C07"
+          ],
+          "before_inference_claim_refs": [
+            "R76-UKG-18",
+            "R82-UKG-11",
+            "R88-UKG-C05",
+            "R94-UKG-C05"
+          ],
+          "before_revalidation_claim_refs": [
+            "R94-UKG-F2025-A"
+          ],
+          "after_candidate_claim_refs": [
+            "R100-UKG-F2023-A",
+            "R100-UKG-F2023-B",
+            "R100-UKG-F2023-C",
+            "R100-UKG-F2023-D",
+            "R100-UKG-F2023-E",
+            "R100-UKG-F2023-F",
+            "R100-UKG-F2024-A",
+            "R100-UKG-F2024-B",
+            "R100-UKG-F2024-D",
+            "R100-UKG-F2024-E",
+            "R100-UKG-F2024-F",
+            "R100-UKG-F2025-A",
+            "R100-UKG-F2025-B",
+            "R100-UKG-F2025-C",
+            "R100-UKG-F2025-D",
+            "R100-UKG-F2025-E",
+            "R100-UKG-F2025-F"
+          ],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C01",
+            "R100-UKG-C02",
+            "R100-UKG-C03"
+          ],
+          "after_held_claim_refs": [
+            "R100-UKG-C13"
+          ],
+          "after_inference_claim_refs": [
+            "R100-UKG-C11"
+          ],
+          "after_revalidation_claim_refs": [
+            "R100-UKG-F2024-C"
+          ],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Resolve exact geographic/statutory remit incl devolved and accredited bodies.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-02",
+          "name": "Official classifications and overlap",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[1]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R52-UKG-01",
+            "R52-UKG-02",
+            "R52-UKG-04",
+            "R52-UKG-08",
+            "R70-UKG-01",
+            "R70-UKG-02",
+            "R70-UKG-03",
+            "R70-UKG-04",
+            "R70-UKG-10",
+            "R70-UKG-11",
+            "R76-UKG-01",
+            "R76-UKG-02",
+            "R76-UKG-05",
+            "R76-UKG-07",
+            "R82-UKG-02",
+            "R82-UKG-03",
+            "R82-UKG-05",
+            "R82-UKG-07",
+            "R82-UKG-09",
+            "R94-UKG-F2023-E",
+            "R94-UKG-F2024-E",
+            "R94-UKG-F2025-E",
+            "R94-UKG-F2026-E",
+            "R94-UKG-C01",
+            "R94-UKG-C12"
+          ],
+          "before_held_claim_refs": [
+            "R82-UKG-10",
+            "R94-UKG-C07",
+            "R94-UKG-C13"
+          ],
+          "before_inference_claim_refs": [
+            "R76-UKG-18",
+            "R82-UKG-11",
+            "R88-UKG-C05",
+            "R94-UKG-C05"
+          ],
+          "before_revalidation_claim_refs": [],
+          "after_candidate_claim_refs": [
+            "R100-UKG-F2023-C",
+            "R100-UKG-F2023-D",
+            "R100-UKG-F2023-E",
+            "R100-UKG-F2023-F",
+            "R100-UKG-F2024-D",
+            "R100-UKG-F2024-E",
+            "R100-UKG-F2024-F",
+            "R100-UKG-F2025-C",
+            "R100-UKG-F2025-D",
+            "R100-UKG-F2025-E",
+            "R100-UKG-F2025-F"
+          ],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C01",
+            "R100-UKG-C02",
+            "R100-UKG-C03"
+          ],
+          "after_held_claim_refs": [
+            "R100-UKG-C13"
+          ],
+          "after_inference_claim_refs": [
+            "R100-UKG-C11"
+          ],
+          "after_revalidation_claim_refs": [
+            "R100-UKG-F2024-C"
+          ],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Obtain official institutional and SIC class; reconcile shared services/parent funding and role overlaps.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-03",
+          "name": "Economic size and contribution",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[2]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R52-UKG-03",
+            "R52-UKG-04",
+            "R52-UKG-05",
+            "R52-UKG-06",
+            "R52-UKG-07",
+            "R52-UKG-08",
+            "R52-UKG-09",
+            "R52-UKG-11",
+            "R52-UKG-13",
+            "R52-UKG-14",
+            "R64-UKG-05",
+            "R70-UKG-02",
+            "R70-UKG-03",
+            "R70-UKG-04",
+            "R70-UKG-06",
+            "R70-UKG-09",
+            "R76-UKG-02",
+            "R76-UKG-04",
+            "R76-UKG-05",
+            "R76-UKG-06",
+            "R76-UKG-07",
+            "R76-UKG-08",
+            "R76-UKG-17",
+            "R82-UKG-02",
+            "R82-UKG-03",
+            "R82-UKG-05",
+            "R82-UKG-07",
+            "R82-UKG-08",
+            "R82-UKG-09",
+            "R88-UKG-F2023-A",
+            "R88-UKG-F2024-A",
+            "R88-UKG-F2025-A",
+            "R88-UKG-F2026-A",
+            "R88-UKG-F2023-C",
+            "R88-UKG-F2023-P",
+            "R88-UKG-F2024-C",
+            "R88-UKG-F2024-P",
+            "R88-UKG-F2025-C",
+            "R88-UKG-F2025-P",
+            "R88-UKG-F2026-C",
+            "R88-UKG-F2026-P",
+            "R94-UKG-F2023-A",
+            "R94-UKG-F2023-B",
+            "R94-UKG-F2023-C",
+            "R94-UKG-F2023-D",
+            "R94-UKG-F2023-E",
+            "R94-UKG-F2024-A",
+            "R94-UKG-F2024-B",
+            "R94-UKG-F2024-C",
+            "R94-UKG-F2024-D",
+            "R94-UKG-F2024-E",
+            "R94-UKG-F2025-B",
+            "R94-UKG-F2025-C",
+            "R94-UKG-F2025-D",
+            "R94-UKG-F2025-E",
+            "R94-UKG-F2026-A",
+            "R94-UKG-F2026-B",
+            "R94-UKG-F2026-C",
+            "R94-UKG-F2026-D",
+            "R94-UKG-F2026-E",
+            "R94-UKG-C11",
+            "R94-UKG-C12"
+          ],
+          "before_held_claim_refs": [
+            "R70-UKG-05",
+            "R82-UKG-10",
+            "R94-UKG-C07",
+            "R94-UKG-C13"
+          ],
+          "before_inference_claim_refs": [
+            "R76-UKG-18",
+            "R82-UKG-11",
+            "R88-UKG-C05",
+            "R88-UKG-C06",
+            "R94-UKG-C05"
+          ],
+          "before_revalidation_claim_refs": [
+            "R94-UKG-F2025-A"
+          ],
+          "after_candidate_claim_refs": [
+            "R100-UKG-F2023-A",
+            "R100-UKG-F2023-B",
+            "R100-UKG-F2023-C",
+            "R100-UKG-F2023-D",
+            "R100-UKG-F2023-E",
+            "R100-UKG-F2023-F",
+            "R100-UKG-F2023-G",
+            "R100-UKG-F2024-A",
+            "R100-UKG-F2024-B",
+            "R100-UKG-F2024-D",
+            "R100-UKG-F2024-E",
+            "R100-UKG-F2024-F",
+            "R100-UKG-F2024-G",
+            "R100-UKG-F2025-A",
+            "R100-UKG-F2025-B",
+            "R100-UKG-F2025-C",
+            "R100-UKG-F2025-D",
+            "R100-UKG-F2025-E",
+            "R100-UKG-F2025-F",
+            "R100-UKG-F2025-G"
+          ],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C02",
+            "R100-UKG-C03"
+          ],
+          "after_held_claim_refs": [
+            "R100-UKG-C13"
+          ],
+          "after_inference_claim_refs": [
+            "R100-UKG-C11",
+            "R100-UKG-C12"
+          ],
+          "after_revalidation_claim_refs": [
+            "R100-UKG-F2024-C"
+          ],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "P6.1 independent national accounts and transfer eliminations; no grant as GVA.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-04",
+          "name": "Demand and activity time series",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[3]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R52-UKG-02",
+            "R58-UKG-01",
+            "R58-UKG-02",
+            "R58-UKG-03",
+            "R58-UKG-05",
+            "R58-UKG-06",
+            "R64-UKG-01",
+            "R64-UKG-02",
+            "R64-UKG-04",
+            "R64-UKG-06",
+            "R64-UKG-08",
+            "R64-UKG-10",
+            "R70-UKG-02",
+            "R70-UKG-06",
+            "R70-UKG-07",
+            "R70-UKG-09",
+            "R76-UKG-02",
+            "R76-UKG-06",
+            "R76-UKG-14",
+            "R82-UKG-01",
+            "R82-UKG-02",
+            "R82-UKG-03",
+            "R82-UKG-04",
+            "R82-UKG-07",
+            "R82-UKG-08",
+            "R82-UKG-06",
+            "R82-UKG-09",
+            "R88-UKG-F2023-A",
+            "R88-UKG-F2024-A",
+            "R88-UKG-F2025-A",
+            "R88-UKG-F2026-A",
+            "R88-UKG-F2023-C",
+            "R88-UKG-F2024-C",
+            "R88-UKG-F2025-C",
+            "R88-UKG-F2026-C",
+            "R94-UKG-F2023-A",
+            "R94-UKG-F2023-D",
+            "R94-UKG-F2023-E",
+            "R94-UKG-F2024-A",
+            "R94-UKG-F2024-D",
+            "R94-UKG-F2024-E",
+            "R94-UKG-F2025-D",
+            "R94-UKG-F2025-E",
+            "R94-UKG-F2026-A",
+            "R94-UKG-F2026-D",
+            "R94-UKG-F2026-E",
+            "R94-UKG-C06",
+            "R94-UKG-C08",
+            "R94-UKG-C10",
+            "R94-UKG-C12"
+          ],
+          "before_held_claim_refs": [
+            "R76-UKG-15",
+            "R82-UKG-10"
+          ],
+          "before_inference_claim_refs": [
+            "R88-UKG-C06",
+            "R94-UKG-C05"
+          ],
+          "before_revalidation_claim_refs": [
+            "R94-UKG-F2025-A"
+          ],
+          "after_candidate_claim_refs": [
+            "R100-UKG-F2023-A",
+            "R100-UKG-F2023-D",
+            "R100-UKG-F2023-E",
+            "R100-UKG-F2023-F",
+            "R100-UKG-F2024-A",
+            "R100-UKG-F2024-D",
+            "R100-UKG-F2024-E",
+            "R100-UKG-F2024-F",
+            "R100-UKG-F2025-A",
+            "R100-UKG-F2025-D",
+            "R100-UKG-F2025-E",
+            "R100-UKG-F2025-F"
+          ],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C04",
+            "R100-UKG-C07"
+          ],
+          "after_held_claim_refs": [
+            "R100-UKG-C05"
+          ],
+          "after_inference_claim_refs": [],
+          "after_revalidation_claim_refs": [],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Clarify FY25 appointment count mismatch, seek FY26 demand/activity.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-05",
+          "name": "Economic mechanisms by major role",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[4]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R52-UKG-03",
+            "R52-UKG-04",
+            "R52-UKG-05",
+            "R52-UKG-06",
+            "R52-UKG-07",
+            "R52-UKG-08",
+            "R52-UKG-09",
+            "R52-UKG-11",
+            "R52-UKG-13",
+            "R52-UKG-14",
+            "R64-UKG-04",
+            "R64-UKG-05",
+            "R64-UKG-09",
+            "R64-UKG-10",
+            "R70-UKG-02",
+            "R70-UKG-03",
+            "R70-UKG-04",
+            "R70-UKG-06",
+            "R70-UKG-09",
+            "R76-UKG-02",
+            "R76-UKG-04",
+            "R76-UKG-05",
+            "R76-UKG-06",
+            "R76-UKG-07",
+            "R76-UKG-08",
+            "R76-UKG-14",
+            "R82-UKG-02",
+            "R82-UKG-05",
+            "R82-UKG-08",
+            "R82-UKG-09",
+            "R88-UKG-F2023-A",
+            "R88-UKG-F2024-A",
+            "R88-UKG-F2025-A",
+            "R88-UKG-F2026-A",
+            "R88-UKG-F2023-C",
+            "R88-UKG-F2023-P",
+            "R88-UKG-F2024-C",
+            "R88-UKG-F2024-P",
+            "R88-UKG-F2025-C",
+            "R88-UKG-F2025-P",
+            "R88-UKG-F2026-C",
+            "R88-UKG-F2026-P",
+            "R94-UKG-F2023-A",
+            "R94-UKG-F2023-B",
+            "R94-UKG-F2023-C",
+            "R94-UKG-F2023-D",
+            "R94-UKG-F2023-E",
+            "R94-UKG-F2024-A",
+            "R94-UKG-F2024-B",
+            "R94-UKG-F2024-C",
+            "R94-UKG-F2024-D",
+            "R94-UKG-F2024-E",
+            "R94-UKG-F2025-B",
+            "R94-UKG-F2025-C",
+            "R94-UKG-F2025-D",
+            "R94-UKG-F2025-E",
+            "R94-UKG-F2026-A",
+            "R94-UKG-F2026-B",
+            "R94-UKG-F2026-C",
+            "R94-UKG-F2026-D",
+            "R94-UKG-F2026-E",
+            "R94-UKG-C06",
+            "R94-UKG-C11",
+            "R94-UKG-C12"
+          ],
+          "before_held_claim_refs": [
+            "R70-UKG-05",
+            "R94-UKG-C07"
+          ],
+          "before_inference_claim_refs": [
+            "R76-UKG-18",
+            "R82-UKG-11",
+            "R88-UKG-C05",
+            "R88-UKG-C06",
+            "R94-UKG-C05"
+          ],
+          "before_revalidation_claim_refs": [
+            "R94-UKG-F2025-A"
+          ],
+          "after_candidate_claim_refs": [
+            "R100-UKG-F2023-A",
+            "R100-UKG-F2023-B",
+            "R100-UKG-F2023-C",
+            "R100-UKG-F2023-D",
+            "R100-UKG-F2023-E",
+            "R100-UKG-F2023-F",
+            "R100-UKG-F2023-G",
+            "R100-UKG-F2024-A",
+            "R100-UKG-F2024-B",
+            "R100-UKG-F2024-D",
+            "R100-UKG-F2024-E",
+            "R100-UKG-F2024-F",
+            "R100-UKG-F2024-G",
+            "R100-UKG-F2025-A",
+            "R100-UKG-F2025-B",
+            "R100-UKG-F2025-C",
+            "R100-UKG-F2025-D",
+            "R100-UKG-F2025-E",
+            "R100-UKG-F2025-F",
+            "R100-UKG-F2025-G"
+          ],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C02",
+            "R100-UKG-C03"
+          ],
+          "after_held_claim_refs": [],
+          "after_inference_claim_refs": [
+            "R100-UKG-C11",
+            "R100-UKG-C12"
+          ],
+          "after_revalidation_claim_refs": [
+            "R100-UKG-F2024-C"
+          ],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Reconcile shared-secretariat grant/recharge and expenditure against output.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-06",
+          "name": "Historical comparable periods",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[5]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R52-UKG-02",
+            "R52-UKG-03",
+            "R52-UKG-04",
+            "R52-UKG-05",
+            "R52-UKG-06",
+            "R52-UKG-07",
+            "R52-UKG-08",
+            "R52-UKG-09",
+            "R52-UKG-11",
+            "R52-UKG-13",
+            "R52-UKG-14",
+            "R58-UKG-01",
+            "R58-UKG-02",
+            "R58-UKG-03",
+            "R58-UKG-05",
+            "R58-UKG-06",
+            "R64-UKG-01",
+            "R64-UKG-02",
+            "R64-UKG-04",
+            "R64-UKG-05",
+            "R64-UKG-06",
+            "R64-UKG-08",
+            "R64-UKG-09",
+            "R70-UKG-02",
+            "R70-UKG-03",
+            "R70-UKG-04",
+            "R70-UKG-06",
+            "R70-UKG-07",
+            "R76-UKG-02",
+            "R76-UKG-04",
+            "R76-UKG-06",
+            "R76-UKG-07",
+            "R76-UKG-08",
+            "R76-UKG-14",
+            "R76-UKG-17",
+            "R82-UKG-01",
+            "R82-UKG-02",
+            "R82-UKG-04",
+            "R82-UKG-07",
+            "R82-UKG-08",
+            "R82-UKG-09",
+            "R88-UKG-F2023-A",
+            "R88-UKG-F2024-A",
+            "R88-UKG-F2025-A",
+            "R88-UKG-F2026-A",
+            "R88-UKG-F2023-C",
+            "R88-UKG-F2023-P",
+            "R88-UKG-F2024-C",
+            "R88-UKG-F2024-P",
+            "R88-UKG-F2025-C",
+            "R88-UKG-F2025-P",
+            "R88-UKG-F2026-C",
+            "R88-UKG-F2026-P",
+            "R94-UKG-F2023-A",
+            "R94-UKG-F2023-B",
+            "R94-UKG-F2023-C",
+            "R94-UKG-F2023-D",
+            "R94-UKG-F2023-E",
+            "R94-UKG-F2024-A",
+            "R94-UKG-F2024-B",
+            "R94-UKG-F2024-C",
+            "R94-UKG-F2024-D",
+            "R94-UKG-F2024-E",
+            "R94-UKG-F2025-B",
+            "R94-UKG-F2025-C",
+            "R94-UKG-F2025-D",
+            "R94-UKG-F2025-E",
+            "R94-UKG-F2026-A",
+            "R94-UKG-F2026-B",
+            "R94-UKG-F2026-C",
+            "R94-UKG-F2026-D",
+            "R94-UKG-F2026-E",
+            "R94-UKG-C06",
+            "R94-UKG-C08",
+            "R94-UKG-C10",
+            "R94-UKG-C12"
+          ],
+          "before_held_claim_refs": [
+            "R70-UKG-05",
+            "R76-UKG-03",
+            "R76-UKG-15",
+            "R88-UKG-C08",
+            "R88-UKG-C09",
+            "R94-UKG-C07",
+            "R94-UKG-C13"
+          ],
+          "before_inference_claim_refs": [
+            "R88-UKG-C05",
+            "R88-UKG-C06",
+            "R94-UKG-C05"
+          ],
+          "before_revalidation_claim_refs": [
+            "R94-UKG-F2025-A"
+          ],
+          "after_candidate_claim_refs": [
+            "R100-UKG-F2023-A",
+            "R100-UKG-F2023-B",
+            "R100-UKG-F2023-C",
+            "R100-UKG-F2023-D",
+            "R100-UKG-F2023-E",
+            "R100-UKG-F2023-F",
+            "R100-UKG-F2023-G",
+            "R100-UKG-F2024-A",
+            "R100-UKG-F2024-B",
+            "R100-UKG-F2024-D",
+            "R100-UKG-F2024-E",
+            "R100-UKG-F2024-F",
+            "R100-UKG-F2024-G",
+            "R100-UKG-F2025-A",
+            "R100-UKG-F2025-B",
+            "R100-UKG-F2025-C",
+            "R100-UKG-F2025-D",
+            "R100-UKG-F2025-E",
+            "R100-UKG-F2025-F",
+            "R100-UKG-F2025-G"
+          ],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C02",
+            "R100-UKG-C03"
+          ],
+          "after_held_claim_refs": [
+            "R100-UKG-C05",
+            "R100-UKG-C09",
+            "R100-UKG-C13"
+          ],
+          "after_inference_claim_refs": [
+            "R100-UKG-C11",
+            "R100-UKG-C12"
+          ],
+          "after_revalidation_claim_refs": [
+            "R100-UKG-F2024-C"
+          ],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Retrieve FY26/interim, bridge GFiE and cash presentation change.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-07",
+          "name": "Material participant population and tier approvals",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[6]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R52-UKG-01",
+            "R52-UKG-02",
+            "R52-UKG-03",
+            "R52-UKG-04",
+            "R52-UKG-05",
+            "R52-UKG-07",
+            "R52-UKG-08",
+            "R52-UKG-09",
+            "R52-UKG-10",
+            "R52-UKG-11",
+            "R52-UKG-13",
+            "R52-UKG-14",
+            "R58-UKG-01",
+            "R58-UKG-09",
+            "R64-UKG-01",
+            "R64-UKG-06",
+            "R64-UKG-07",
+            "R64-UKG-09",
+            "R64-UKG-10",
+            "R64-UKG-11",
+            "R64-UKG-12",
+            "R70-UKG-01",
+            "R70-UKG-06",
+            "R70-UKG-09",
+            "R70-UKG-10",
+            "R70-UKG-11",
+            "R76-UKG-01",
+            "R76-UKG-09",
+            "R76-UKG-10",
+            "R76-UKG-11",
+            "R76-UKG-16",
+            "R82-UKG-01",
+            "R82-UKG-03",
+            "R82-UKG-07",
+            "R88-UKG-F2023-A",
+            "R88-UKG-F2024-A",
+            "R88-UKG-F2025-A",
+            "R88-UKG-F2026-A",
+            "R94-UKG-C01",
+            "R94-UKG-C02",
+            "R94-UKG-C08",
+            "R94-UKG-C11"
+          ],
+          "before_held_claim_refs": [
+            "R82-UKG-10",
+            "R88-UKG-C09",
+            "R94-UKG-C13"
+          ],
+          "before_inference_claim_refs": [
+            "R76-UKG-18",
+            "R82-UKG-11"
+          ],
+          "before_revalidation_claim_refs": [],
+          "after_candidate_claim_refs": [
+            "R100-UKG-F2023-D",
+            "R100-UKG-F2023-E",
+            "R100-UKG-F2023-F",
+            "R100-UKG-F2024-D",
+            "R100-UKG-F2024-E",
+            "R100-UKG-F2024-F",
+            "R100-UKG-F2025-D",
+            "R100-UKG-F2025-E",
+            "R100-UKG-F2025-F"
+          ],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C01",
+            "R100-UKG-C02",
+            "R100-UKG-C04",
+            "R100-UKG-C06",
+            "R100-UKG-C07",
+            "R100-UKG-C08"
+          ],
+          "after_held_claim_refs": [
+            "R100-UKG-C13"
+          ],
+          "after_inference_claim_refs": [
+            "R100-UKG-C12",
+            "R100-UKG-C14"
+          ],
+          "after_revalidation_claim_refs": [],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Obtain complete statutory core/arm’s length/accredited/enabling population and identities.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Landscape/Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-08",
+          "name": "Core role profiles",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[7]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R52-UKG-01",
+            "R52-UKG-02",
+            "R52-UKG-08",
+            "R52-UKG-10",
+            "R52-UKG-11",
+            "R58-UKG-02",
+            "R58-UKG-09",
+            "R64-UKG-01",
+            "R64-UKG-07",
+            "R64-UKG-09",
+            "R64-UKG-11",
+            "R64-UKG-12",
+            "R70-UKG-01",
+            "R76-UKG-16",
+            "R82-UKG-03",
+            "R82-UKG-07",
+            "R82-UKG-01",
+            "R94-UKG-C01",
+            "R94-UKG-C02"
+          ],
+          "before_held_claim_refs": [],
+          "before_inference_claim_refs": [],
+          "before_revalidation_claim_refs": [],
+          "after_candidate_claim_refs": [],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C01",
+            "R100-UKG-C04"
+          ],
+          "after_held_claim_refs": [],
+          "after_inference_claim_refs": [],
+          "after_revalidation_claim_refs": [],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Distinguish CSC regulator vs service delivery bodies; full role census.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-09",
+          "name": "Enabling and oversight role profiles",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[8]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R52-UKG-01",
+            "R52-UKG-02",
+            "R52-UKG-03",
+            "R52-UKG-04",
+            "R52-UKG-05",
+            "R52-UKG-07",
+            "R52-UKG-08",
+            "R52-UKG-09",
+            "R52-UKG-10",
+            "R52-UKG-11",
+            "R52-UKG-13",
+            "R52-UKG-14",
+            "R58-UKG-09",
+            "R64-UKG-01",
+            "R64-UKG-06",
+            "R64-UKG-07",
+            "R64-UKG-09",
+            "R64-UKG-10",
+            "R64-UKG-11",
+            "R64-UKG-12",
+            "R70-UKG-01",
+            "R70-UKG-06",
+            "R70-UKG-08",
+            "R70-UKG-09",
+            "R70-UKG-10",
+            "R70-UKG-11",
+            "R76-UKG-01",
+            "R76-UKG-04",
+            "R76-UKG-05",
+            "R76-UKG-09",
+            "R76-UKG-10",
+            "R76-UKG-11",
+            "R76-UKG-12",
+            "R76-UKG-13",
+            "R76-UKG-14",
+            "R76-UKG-16",
+            "R82-UKG-01",
+            "R82-UKG-03",
+            "R82-UKG-05",
+            "R82-UKG-06",
+            "R82-UKG-07",
+            "R82-UKG-08",
+            "R82-UKG-02",
+            "R88-UKG-F2023-A",
+            "R88-UKG-F2024-A",
+            "R88-UKG-F2025-A",
+            "R88-UKG-F2026-A",
+            "R88-UKG-F2023-C",
+            "R88-UKG-F2023-P",
+            "R88-UKG-F2024-C",
+            "R88-UKG-F2024-P",
+            "R88-UKG-F2025-C",
+            "R88-UKG-F2025-P",
+            "R88-UKG-F2026-C",
+            "R88-UKG-F2026-P",
+            "R94-UKG-C01",
+            "R94-UKG-C02",
+            "R94-UKG-C03",
+            "R94-UKG-C04",
+            "R94-UKG-C08",
+            "R94-UKG-C09",
+            "R94-UKG-C11"
+          ],
+          "before_held_claim_refs": [
+            "R82-UKG-10",
+            "R88-UKG-C09"
+          ],
+          "before_inference_claim_refs": [
+            "R76-UKG-18",
+            "R82-UKG-11",
+            "R88-UKG-C05"
+          ],
+          "before_revalidation_claim_refs": [],
+          "after_candidate_claim_refs": [
+            "R100-UKG-F2023-D",
+            "R100-UKG-F2023-E",
+            "R100-UKG-F2023-F",
+            "R100-UKG-F2024-D",
+            "R100-UKG-F2024-E",
+            "R100-UKG-F2024-F",
+            "R100-UKG-F2025-D",
+            "R100-UKG-F2025-E",
+            "R100-UKG-F2025-F"
+          ],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C01",
+            "R100-UKG-C02",
+            "R100-UKG-C04",
+            "R100-UKG-C06",
+            "R100-UKG-C07",
+            "R100-UKG-C08",
+            "R100-UKG-C10"
+          ],
+          "after_held_claim_refs": [],
+          "after_inference_claim_refs": [
+            "R100-UKG-C11",
+            "R100-UKG-C12"
+          ],
+          "after_revalidation_claim_refs": [],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Validate CSC recruitment propriety role, distinct from audit, procurement and GAD.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Landscape/Inside",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-10",
+          "name": "Competition and structure",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[9]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R52-UKG-10",
+            "R64-UKG-10",
+            "R64-UKG-11",
+            "R70-UKG-10",
+            "R70-UKG-11",
+            "R76-UKG-09",
+            "R76-UKG-11",
+            "R82-UKG-05",
+            "R82-UKG-06",
+            "R94-UKG-C11"
+          ],
+          "before_held_claim_refs": [
+            "R88-UKG-C09",
+            "R94-UKG-C13"
+          ],
+          "before_inference_claim_refs": [
+            "R82-UKG-11",
+            "R88-UKG-C06"
+          ],
+          "before_revalidation_claim_refs": [],
+          "after_candidate_claim_refs": [],
+          "after_contextual_candidate_refs": [],
+          "after_held_claim_refs": [
+            "R100-UKG-C13"
+          ],
+          "after_inference_claim_refs": [
+            "R100-UKG-C14"
+          ],
+          "after_revalidation_claim_refs": [],
+          "after_disposition": "held/open or analysis only",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Define statutory demand alternatives, no competitive market inference.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-11",
+          "name": "Role value chains",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[10]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R52-UKG-01",
+            "R52-UKG-10",
+            "R64-UKG-01",
+            "R64-UKG-04",
+            "R64-UKG-05",
+            "R64-UKG-07",
+            "R64-UKG-08",
+            "R64-UKG-09",
+            "R64-UKG-11",
+            "R64-UKG-12",
+            "R70-UKG-01",
+            "R70-UKG-02",
+            "R70-UKG-03",
+            "R70-UKG-04",
+            "R70-UKG-06",
+            "R70-UKG-07",
+            "R70-UKG-08",
+            "R70-UKG-09",
+            "R70-UKG-10",
+            "R70-UKG-11",
+            "R76-UKG-01",
+            "R76-UKG-02",
+            "R76-UKG-04",
+            "R76-UKG-05",
+            "R76-UKG-06",
+            "R76-UKG-09",
+            "R76-UKG-10",
+            "R76-UKG-11",
+            "R76-UKG-12",
+            "R76-UKG-13",
+            "R76-UKG-14",
+            "R76-UKG-16",
+            "R82-UKG-03",
+            "R82-UKG-05",
+            "R82-UKG-08",
+            "R82-UKG-09",
+            "R82-UKG-06",
+            "R82-UKG-07",
+            "R88-UKG-F2023-A",
+            "R88-UKG-F2024-A",
+            "R88-UKG-F2025-A",
+            "R88-UKG-F2026-A",
+            "R88-UKG-F2023-C",
+            "R88-UKG-F2023-P",
+            "R88-UKG-F2024-C",
+            "R88-UKG-F2024-P",
+            "R88-UKG-F2025-C",
+            "R88-UKG-F2025-P",
+            "R88-UKG-F2026-C",
+            "R88-UKG-F2026-P",
+            "R94-UKG-C01",
+            "R94-UKG-C02",
+            "R94-UKG-C03",
+            "R94-UKG-C04",
+            "R94-UKG-C06",
+            "R94-UKG-C08",
+            "R94-UKG-C09",
+            "R94-UKG-C10",
+            "R94-UKG-C11",
+            "R94-UKG-C12"
+          ],
+          "before_held_claim_refs": [
+            "R88-UKG-C09"
+          ],
+          "before_inference_claim_refs": [
+            "R76-UKG-18",
+            "R82-UKG-11",
+            "R88-UKG-C05",
+            "R88-UKG-C06"
+          ],
+          "before_revalidation_claim_refs": [],
+          "after_candidate_claim_refs": [
+            "R100-UKG-F2023-D",
+            "R100-UKG-F2023-E",
+            "R100-UKG-F2023-F",
+            "R100-UKG-F2024-D",
+            "R100-UKG-F2024-E",
+            "R100-UKG-F2024-F",
+            "R100-UKG-F2025-D",
+            "R100-UKG-F2025-E",
+            "R100-UKG-F2025-F"
+          ],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C01",
+            "R100-UKG-C02",
+            "R100-UKG-C03",
+            "R100-UKG-C04",
+            "R100-UKG-C06",
+            "R100-UKG-C07",
+            "R100-UKG-C08",
+            "R100-UKG-C10"
+          ],
+          "after_held_claim_refs": [],
+          "after_inference_claim_refs": [
+            "R100-UKG-C12",
+            "R100-UKG-C14"
+          ],
+          "after_revalidation_claim_refs": [],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Verify statutory recruitment, complaints, audit and feedback pathways.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Inside/Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-12",
+          "name": "Dependencies and control points",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[11]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R52-UKG-01",
+            "R52-UKG-02",
+            "R52-UKG-03",
+            "R52-UKG-04",
+            "R52-UKG-05",
+            "R52-UKG-06",
+            "R52-UKG-07",
+            "R52-UKG-08",
+            "R52-UKG-09",
+            "R52-UKG-10",
+            "R52-UKG-11",
+            "R52-UKG-13",
+            "R52-UKG-14",
+            "R64-UKG-01",
+            "R64-UKG-02",
+            "R64-UKG-04",
+            "R64-UKG-05",
+            "R64-UKG-06",
+            "R64-UKG-07",
+            "R64-UKG-08",
+            "R64-UKG-09",
+            "R64-UKG-10",
+            "R64-UKG-11",
+            "R70-UKG-01",
+            "R70-UKG-03",
+            "R70-UKG-04",
+            "R70-UKG-06",
+            "R70-UKG-07",
+            "R70-UKG-08",
+            "R70-UKG-09",
+            "R70-UKG-10",
+            "R70-UKG-11",
+            "R76-UKG-01",
+            "R76-UKG-06",
+            "R76-UKG-07",
+            "R76-UKG-09",
+            "R76-UKG-10",
+            "R76-UKG-11",
+            "R76-UKG-12",
+            "R76-UKG-13",
+            "R76-UKG-14",
+            "R76-UKG-16",
+            "R82-UKG-03",
+            "R82-UKG-05",
+            "R82-UKG-06",
+            "R82-UKG-07",
+            "R82-UKG-08",
+            "R82-UKG-09",
+            "R82-UKG-04",
+            "R88-UKG-F2023-A",
+            "R88-UKG-F2024-A",
+            "R88-UKG-F2025-A",
+            "R88-UKG-F2026-A",
+            "R88-UKG-F2023-C",
+            "R88-UKG-F2023-P",
+            "R88-UKG-F2024-C",
+            "R88-UKG-F2024-P",
+            "R88-UKG-F2025-C",
+            "R88-UKG-F2025-P",
+            "R88-UKG-F2026-C",
+            "R88-UKG-F2026-P",
+            "R94-UKG-C01",
+            "R94-UKG-C02",
+            "R94-UKG-C03",
+            "R94-UKG-C04",
+            "R94-UKG-C08",
+            "R94-UKG-C09",
+            "R94-UKG-C10",
+            "R94-UKG-C11",
+            "R94-UKG-C12"
+          ],
+          "before_held_claim_refs": [
+            "R88-UKG-C08"
+          ],
+          "before_inference_claim_refs": [
+            "R76-UKG-18",
+            "R82-UKG-11",
+            "R88-UKG-C05",
+            "R88-UKG-C06"
+          ],
+          "before_revalidation_claim_refs": [],
+          "after_candidate_claim_refs": [
+            "R100-UKG-F2023-B",
+            "R100-UKG-F2023-C",
+            "R100-UKG-F2023-G",
+            "R100-UKG-F2024-B",
+            "R100-UKG-F2024-G",
+            "R100-UKG-F2025-B",
+            "R100-UKG-F2025-C",
+            "R100-UKG-F2025-G"
+          ],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C01",
+            "R100-UKG-C02",
+            "R100-UKG-C03",
+            "R100-UKG-C04",
+            "R100-UKG-C06",
+            "R100-UKG-C07",
+            "R100-UKG-C08",
+            "R100-UKG-C10"
+          ],
+          "after_held_claim_refs": [],
+          "after_inference_claim_refs": [
+            "R100-UKG-C12",
+            "R100-UKG-C14"
+          ],
+          "after_revalidation_claim_refs": [
+            "R100-UKG-F2024-C"
+          ],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Verify current sponsor corporate dependencies, audit and legal functions.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Inside/Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-13",
+          "name": "Customers and demand alternatives",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[12]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R64-UKG-11",
+            "R64-UKG-12",
+            "R70-UKG-01",
+            "R70-UKG-02",
+            "R70-UKG-03",
+            "R70-UKG-07",
+            "R70-UKG-09",
+            "R70-UKG-10",
+            "R70-UKG-11",
+            "R76-UKG-01",
+            "R76-UKG-06",
+            "R76-UKG-14",
+            "R76-UKG-16",
+            "R82-UKG-01",
+            "R82-UKG-02",
+            "R82-UKG-03",
+            "R82-UKG-04",
+            "R82-UKG-07",
+            "R82-UKG-08",
+            "R82-UKG-05",
+            "R82-UKG-06",
+            "R88-UKG-F2023-C",
+            "R88-UKG-F2024-C",
+            "R88-UKG-F2025-C",
+            "R88-UKG-F2026-C",
+            "R94-UKG-F2023-E",
+            "R94-UKG-F2024-E",
+            "R94-UKG-F2025-E",
+            "R94-UKG-F2026-E",
+            "R94-UKG-C02",
+            "R94-UKG-C03",
+            "R94-UKG-C06",
+            "R94-UKG-C11",
+            "R94-UKG-C12"
+          ],
+          "before_held_claim_refs": [
+            "R76-UKG-15",
+            "R88-UKG-C09",
+            "R94-UKG-C07",
+            "R94-UKG-C13"
+          ],
+          "before_inference_claim_refs": [
+            "R76-UKG-18",
+            "R88-UKG-C05",
+            "R94-UKG-C05"
+          ],
+          "before_revalidation_claim_refs": [],
+          "after_candidate_claim_refs": [],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C04",
+            "R100-UKG-C07"
+          ],
+          "after_held_claim_refs": [
+            "R100-UKG-C05",
+            "R100-UKG-C13"
+          ],
+          "after_inference_claim_refs": [
+            "R100-UKG-C11"
+          ],
+          "after_revalidation_claim_refs": [],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Establish regulated population/demand scope, no buyer intent.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-14",
+          "name": "Suppliers and inter-industry dependencies",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[13]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R64-UKG-06",
+            "R64-UKG-09",
+            "R64-UKG-10",
+            "R64-UKG-11",
+            "R64-UKG-12",
+            "R70-UKG-03",
+            "R70-UKG-06",
+            "R70-UKG-08",
+            "R70-UKG-10",
+            "R70-UKG-11",
+            "R76-UKG-01",
+            "R76-UKG-04",
+            "R76-UKG-05",
+            "R76-UKG-06",
+            "R76-UKG-09",
+            "R76-UKG-10",
+            "R76-UKG-11",
+            "R76-UKG-12",
+            "R76-UKG-13",
+            "R76-UKG-14",
+            "R76-UKG-16",
+            "R82-UKG-05",
+            "R82-UKG-06",
+            "R82-UKG-03",
+            "R82-UKG-07",
+            "R82-UKG-08",
+            "R88-UKG-F2023-A",
+            "R88-UKG-F2024-A",
+            "R88-UKG-F2025-A",
+            "R88-UKG-F2026-A",
+            "R88-UKG-F2023-C",
+            "R88-UKG-F2024-C",
+            "R88-UKG-F2025-C",
+            "R88-UKG-F2026-C",
+            "R94-UKG-C03",
+            "R94-UKG-C09",
+            "R94-UKG-C11"
+          ],
+          "before_held_claim_refs": [
+            "R82-UKG-10",
+            "R88-UKG-C09",
+            "R94-UKG-C13"
+          ],
+          "before_inference_claim_refs": [
+            "R76-UKG-18",
+            "R82-UKG-11",
+            "R88-UKG-C05",
+            "R88-UKG-C06"
+          ],
+          "before_revalidation_claim_refs": [],
+          "after_candidate_claim_refs": [
+            "R100-UKG-F2023-G",
+            "R100-UKG-F2024-G",
+            "R100-UKG-F2025-G"
+          ],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C03",
+            "R100-UKG-C08"
+          ],
+          "after_held_claim_refs": [
+            "R100-UKG-C09"
+          ],
+          "after_inference_claim_refs": [
+            "R100-UKG-C11"
+          ],
+          "after_revalidation_claim_refs": [],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Evidence actual contracts, recharge basis and role dates; no procurement lead.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-15",
+          "name": "Regulatory landscape and dated obligations",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[14]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R64-UKG-01",
+            "R64-UKG-02",
+            "R64-UKG-07",
+            "R64-UKG-08",
+            "R64-UKG-09",
+            "R64-UKG-10",
+            "R64-UKG-11",
+            "R64-UKG-12",
+            "R70-UKG-01",
+            "R70-UKG-04",
+            "R70-UKG-07",
+            "R70-UKG-10",
+            "R70-UKG-11",
+            "R76-UKG-01",
+            "R82-UKG-05",
+            "R82-UKG-06",
+            "R82-UKG-09",
+            "R82-UKG-08",
+            "R88-UKG-F2023-P",
+            "R88-UKG-F2024-P",
+            "R88-UKG-F2025-P",
+            "R88-UKG-F2026-P",
+            "R94-UKG-C01",
+            "R94-UKG-C04"
+          ],
+          "before_held_claim_refs": [
+            "R76-UKG-03",
+            "R88-UKG-C08",
+            "R94-UKG-C13"
+          ],
+          "before_inference_claim_refs": [],
+          "before_revalidation_claim_refs": [],
+          "after_candidate_claim_refs": [],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C01",
+            "R100-UKG-C04",
+            "R100-UKG-C06",
+            "R100-UKG-C07",
+            "R100-UKG-C10"
+          ],
+          "after_held_claim_refs": [
+            "R100-UKG-C13"
+          ],
+          "after_inference_claim_refs": [
+            "R100-UKG-C14"
+          ],
+          "after_revalidation_claim_refs": [],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Verify current statutory obligations, actors and accountability.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-16",
+          "name": "Economic, societal and environmental forces",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[15]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R52-UKG-01",
+            "R52-UKG-02",
+            "R52-UKG-05",
+            "R52-UKG-09",
+            "R52-UKG-10",
+            "R52-UKG-11",
+            "R52-UKG-13",
+            "R52-UKG-14",
+            "R58-UKG-03",
+            "R58-UKG-04",
+            "R58-UKG-05",
+            "R58-UKG-06",
+            "R64-UKG-02",
+            "R64-UKG-04",
+            "R64-UKG-05",
+            "R64-UKG-06",
+            "R64-UKG-07",
+            "R64-UKG-08",
+            "R64-UKG-10",
+            "R64-UKG-11",
+            "R64-UKG-12",
+            "R70-UKG-04",
+            "R70-UKG-06",
+            "R70-UKG-07",
+            "R70-UKG-08",
+            "R70-UKG-09",
+            "R76-UKG-04",
+            "R76-UKG-08",
+            "R76-UKG-12",
+            "R76-UKG-17",
+            "R82-UKG-09",
+            "R82-UKG-04",
+            "R82-UKG-06",
+            "R94-UKG-C08",
+            "R94-UKG-C09",
+            "R94-UKG-C10"
+          ],
+          "before_held_claim_refs": [],
+          "before_inference_claim_refs": [
+            "R88-UKG-C06"
+          ],
+          "before_revalidation_claim_refs": [],
+          "after_candidate_claim_refs": [],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C06"
+          ],
+          "after_held_claim_refs": [
+            "R100-UKG-C13"
+          ],
+          "after_inference_claim_refs": [
+            "R100-UKG-C11"
+          ],
+          "after_revalidation_claim_refs": [],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Use only compatible workforce/regulatory denominators; no force promotion.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-17",
+          "name": "Technology and competitive disruption",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[16]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R58-UKG-04",
+            "R64-UKG-01",
+            "R64-UKG-02",
+            "R64-UKG-04",
+            "R64-UKG-06",
+            "R64-UKG-07",
+            "R64-UKG-08",
+            "R64-UKG-09",
+            "R64-UKG-10",
+            "R64-UKG-11",
+            "R64-UKG-12",
+            "R70-UKG-08",
+            "R76-UKG-12",
+            "R76-UKG-13",
+            "R76-UKG-17",
+            "R82-UKG-01",
+            "R82-UKG-03",
+            "R82-UKG-04",
+            "R82-UKG-06",
+            "R82-UKG-07",
+            "R82-UKG-08",
+            "R82-UKG-02",
+            "R82-UKG-05",
+            "R94-UKG-C09",
+            "R94-UKG-C10",
+            "R94-UKG-C11"
+          ],
+          "before_held_claim_refs": [
+            "R88-UKG-C08",
+            "R94-UKG-C13"
+          ],
+          "before_inference_claim_refs": [
+            "R88-UKG-C06"
+          ],
+          "before_revalidation_claim_refs": [],
+          "after_candidate_claim_refs": [],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C10"
+          ],
+          "after_held_claim_refs": [
+            "R100-UKG-C13"
+          ],
+          "after_inference_claim_refs": [
+            "R100-UKG-C14"
+          ],
+          "after_revalidation_claim_refs": [],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Retrieve current survey platform/dependencies/outcomes, vendor unknown.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Inside/Forces",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-18",
+          "name": "PESTLE, Five Forces, SWOT synthesis",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[17]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R76-UKG-14",
+            "R94-UKG-C09",
+            "R94-UKG-C10",
+            "R94-UKG-C11",
+            "R94-UKG-C12"
+          ],
+          "before_held_claim_refs": [
+            "R76-UKG-03",
+            "R76-UKG-15",
+            "R88-UKG-C08",
+            "R94-UKG-C13"
+          ],
+          "before_inference_claim_refs": [
+            "R76-UKG-18",
+            "R82-UKG-11",
+            "R88-UKG-C06",
+            "R94-UKG-C05"
+          ],
+          "before_revalidation_claim_refs": [],
+          "after_candidate_claim_refs": [],
+          "after_contextual_candidate_refs": [],
+          "after_held_claim_refs": [
+            "R100-UKG-C13"
+          ],
+          "after_inference_claim_refs": [
+            "R100-UKG-C11",
+            "R100-UKG-C14"
+          ],
+          "after_revalidation_claim_refs": [],
+          "after_disposition": "held/open or analysis only",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Independent analytical schedule and counterevidence, no scores.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-19",
+          "name": "Structural change and programmes",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[18]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R52-UKG-01",
+            "R52-UKG-02",
+            "R52-UKG-03",
+            "R52-UKG-04",
+            "R52-UKG-05",
+            "R52-UKG-06",
+            "R52-UKG-07",
+            "R52-UKG-08",
+            "R52-UKG-09",
+            "R52-UKG-10",
+            "R52-UKG-11",
+            "R52-UKG-13",
+            "R52-UKG-14",
+            "R58-UKG-04",
+            "R64-UKG-02",
+            "R64-UKG-04",
+            "R64-UKG-05",
+            "R64-UKG-06",
+            "R64-UKG-07",
+            "R64-UKG-08",
+            "R64-UKG-09",
+            "R64-UKG-10",
+            "R64-UKG-11",
+            "R64-UKG-12",
+            "R70-UKG-06",
+            "R70-UKG-07",
+            "R70-UKG-08",
+            "R70-UKG-09",
+            "R70-UKG-10",
+            "R76-UKG-04",
+            "R76-UKG-08",
+            "R76-UKG-12",
+            "R76-UKG-13",
+            "R76-UKG-14",
+            "R76-UKG-16",
+            "R76-UKG-17",
+            "R82-UKG-04",
+            "R82-UKG-05",
+            "R82-UKG-06",
+            "R82-UKG-09",
+            "R82-UKG-08",
+            "R88-UKG-F2023-A",
+            "R88-UKG-F2024-A",
+            "R88-UKG-F2025-A",
+            "R88-UKG-F2026-A",
+            "R94-UKG-C02",
+            "R94-UKG-C03",
+            "R94-UKG-C04",
+            "R94-UKG-C08",
+            "R94-UKG-C09",
+            "R94-UKG-C10"
+          ],
+          "before_held_claim_refs": [
+            "R88-UKG-C08",
+            "R88-UKG-C09"
+          ],
+          "before_inference_claim_refs": [
+            "R88-UKG-C06"
+          ],
+          "before_revalidation_claim_refs": [],
+          "after_candidate_claim_refs": [],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C02",
+            "R100-UKG-C04",
+            "R100-UKG-C06",
+            "R100-UKG-C07",
+            "R100-UKG-C10"
+          ],
+          "after_held_claim_refs": [
+            "R100-UKG-C13"
+          ],
+          "after_inference_claim_refs": [
+            "R100-UKG-C11"
+          ],
+          "after_revalidation_claim_refs": [],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Verify GFiE transfer and audit/survey execution; no causality from counts.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Forces/Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-20",
+          "name": "Disclosed contracts, partnerships and commercial questions",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[19]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R64-UKG-10",
+            "R64-UKG-11",
+            "R70-UKG-08",
+            "R70-UKG-10",
+            "R70-UKG-11",
+            "R76-UKG-09",
+            "R76-UKG-10",
+            "R76-UKG-11",
+            "R76-UKG-12",
+            "R76-UKG-13",
+            "R76-UKG-16",
+            "R82-UKG-05",
+            "R82-UKG-06",
+            "R94-UKG-C03",
+            "R94-UKG-C09",
+            "R94-UKG-C11"
+          ],
+          "before_held_claim_refs": [
+            "R82-UKG-10",
+            "R88-UKG-C09",
+            "R94-UKG-C13"
+          ],
+          "before_inference_claim_refs": [],
+          "before_revalidation_claim_refs": [],
+          "after_candidate_claim_refs": [],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C08"
+          ],
+          "after_held_claim_refs": [
+            "R100-UKG-C09",
+            "R100-UKG-C13"
+          ],
+          "after_inference_claim_refs": [
+            "R100-UKG-C14"
+          ],
+          "after_revalidation_claim_refs": [],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Obtain contracts, terms, lifecycle counterparties; cost not contract value.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-21",
+          "name": "Scenarios and decision triggers",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[20]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R58-UKG-04",
+            "R64-UKG-05",
+            "R64-UKG-10",
+            "R64-UKG-12",
+            "R70-UKG-08",
+            "R70-UKG-09",
+            "R76-UKG-12",
+            "R76-UKG-17",
+            "R82-UKG-04",
+            "R82-UKG-06",
+            "R82-UKG-09",
+            "R94-UKG-C11"
+          ],
+          "before_held_claim_refs": [
+            "R88-UKG-C08",
+            "R94-UKG-C13"
+          ],
+          "before_inference_claim_refs": [
+            "R82-UKG-11",
+            "R88-UKG-C06"
+          ],
+          "before_revalidation_claim_refs": [],
+          "after_candidate_claim_refs": [],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C06",
+            "R100-UKG-C10"
+          ],
+          "after_held_claim_refs": [
+            "R100-UKG-C13"
+          ],
+          "after_inference_claim_refs": [
+            "R100-UKG-C11",
+            "R100-UKG-C14"
+          ],
+          "after_revalidation_claim_refs": [],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Independent decision triggers after conflict resolution.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-22",
+          "name": "Temporal revision and conflicts",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[21]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R52-UKG-01",
+            "R52-UKG-02",
+            "R52-UKG-03",
+            "R52-UKG-04",
+            "R52-UKG-05",
+            "R52-UKG-06",
+            "R52-UKG-07",
+            "R52-UKG-08",
+            "R52-UKG-09",
+            "R52-UKG-10",
+            "R52-UKG-11",
+            "R52-UKG-13",
+            "R52-UKG-14",
+            "R58-UKG-01",
+            "R58-UKG-03",
+            "R58-UKG-09",
+            "R64-UKG-01",
+            "R64-UKG-02",
+            "R64-UKG-04",
+            "R64-UKG-05",
+            "R64-UKG-06",
+            "R64-UKG-07",
+            "R64-UKG-08",
+            "R64-UKG-09",
+            "R64-UKG-10",
+            "R64-UKG-12",
+            "R70-UKG-01",
+            "R70-UKG-02",
+            "R70-UKG-03",
+            "R70-UKG-04",
+            "R70-UKG-06",
+            "R70-UKG-07",
+            "R70-UKG-08",
+            "R70-UKG-09",
+            "R70-UKG-10",
+            "R70-UKG-11",
+            "R76-UKG-02",
+            "R76-UKG-04",
+            "R76-UKG-05",
+            "R76-UKG-06",
+            "R76-UKG-07",
+            "R76-UKG-08",
+            "R76-UKG-09",
+            "R76-UKG-10",
+            "R76-UKG-11",
+            "R76-UKG-12",
+            "R76-UKG-13",
+            "R76-UKG-14",
+            "R76-UKG-16",
+            "R76-UKG-17",
+            "R82-UKG-01",
+            "R82-UKG-02",
+            "R82-UKG-03",
+            "R82-UKG-04",
+            "R82-UKG-05",
+            "R82-UKG-06",
+            "R82-UKG-07",
+            "R82-UKG-08",
+            "R82-UKG-09",
+            "R88-UKG-F2023-A",
+            "R88-UKG-F2024-A",
+            "R88-UKG-F2025-A",
+            "R88-UKG-F2026-A",
+            "R88-UKG-F2023-C",
+            "R88-UKG-F2023-P",
+            "R88-UKG-F2024-C",
+            "R88-UKG-F2024-P",
+            "R88-UKG-F2025-C",
+            "R88-UKG-F2025-P",
+            "R88-UKG-F2026-C",
+            "R88-UKG-F2026-P",
+            "R94-UKG-F2023-A",
+            "R94-UKG-F2023-B",
+            "R94-UKG-F2023-C",
+            "R94-UKG-F2023-D",
+            "R94-UKG-F2023-E",
+            "R94-UKG-F2024-A",
+            "R94-UKG-F2024-B",
+            "R94-UKG-F2024-C",
+            "R94-UKG-F2024-D",
+            "R94-UKG-F2024-E",
+            "R94-UKG-F2025-B",
+            "R94-UKG-F2025-C",
+            "R94-UKG-F2025-D",
+            "R94-UKG-F2025-E",
+            "R94-UKG-F2026-A",
+            "R94-UKG-F2026-B",
+            "R94-UKG-F2026-C",
+            "R94-UKG-F2026-D",
+            "R94-UKG-F2026-E",
+            "R94-UKG-C06",
+            "R94-UKG-C12"
+          ],
+          "before_held_claim_refs": [
+            "R70-UKG-05",
+            "R76-UKG-03",
+            "R76-UKG-15",
+            "R82-UKG-10",
+            "R88-UKG-C08",
+            "R88-UKG-C09",
+            "R94-UKG-C07",
+            "R94-UKG-C13"
+          ],
+          "before_inference_claim_refs": [
+            "R76-UKG-18",
+            "R82-UKG-11",
+            "R88-UKG-C05",
+            "R88-UKG-C06",
+            "R94-UKG-C05"
+          ],
+          "before_revalidation_claim_refs": [
+            "R94-UKG-F2025-A"
+          ],
+          "after_candidate_claim_refs": [
+            "R100-UKG-F2023-A",
+            "R100-UKG-F2023-B",
+            "R100-UKG-F2023-C",
+            "R100-UKG-F2023-D",
+            "R100-UKG-F2023-E",
+            "R100-UKG-F2023-F",
+            "R100-UKG-F2023-G",
+            "R100-UKG-F2024-A",
+            "R100-UKG-F2024-B",
+            "R100-UKG-F2024-D",
+            "R100-UKG-F2024-E",
+            "R100-UKG-F2024-F",
+            "R100-UKG-F2024-G",
+            "R100-UKG-F2025-A",
+            "R100-UKG-F2025-B",
+            "R100-UKG-F2025-C",
+            "R100-UKG-F2025-D",
+            "R100-UKG-F2025-E",
+            "R100-UKG-F2025-F",
+            "R100-UKG-F2025-G"
+          ],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C02",
+            "R100-UKG-C03",
+            "R100-UKG-C04",
+            "R100-UKG-C06",
+            "R100-UKG-C07",
+            "R100-UKG-C08"
+          ],
+          "after_held_claim_refs": [
+            "R100-UKG-C05",
+            "R100-UKG-C09",
+            "R100-UKG-C13"
+          ],
+          "after_inference_claim_refs": [
+            "R100-UKG-C11",
+            "R100-UKG-C12"
+          ],
+          "after_revalidation_claim_refs": [
+            "R100-UKG-F2024-C"
+          ],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Carry FY24 correction, FY23 supplier mismatch, FY25 totals/cash conflicts and lifecycle.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-23",
+          "name": "Industry user journey and provenance",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[22]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R52-UKG-01",
+            "R52-UKG-02",
+            "R52-UKG-03",
+            "R52-UKG-04",
+            "R52-UKG-05",
+            "R52-UKG-06",
+            "R52-UKG-07",
+            "R52-UKG-08",
+            "R52-UKG-09",
+            "R52-UKG-10",
+            "R52-UKG-11",
+            "R52-UKG-13",
+            "R52-UKG-14",
+            "R58-UKG-01",
+            "R58-UKG-02",
+            "R58-UKG-03",
+            "R58-UKG-04",
+            "R58-UKG-05",
+            "R58-UKG-06",
+            "R64-UKG-01",
+            "R64-UKG-02",
+            "R64-UKG-04",
+            "R64-UKG-05",
+            "R64-UKG-06",
+            "R64-UKG-07",
+            "R64-UKG-08",
+            "R64-UKG-09",
+            "R64-UKG-10",
+            "R64-UKG-11",
+            "R64-UKG-12",
+            "R70-UKG-01",
+            "R70-UKG-02",
+            "R70-UKG-03",
+            "R70-UKG-04",
+            "R70-UKG-06",
+            "R70-UKG-07",
+            "R70-UKG-08",
+            "R70-UKG-09",
+            "R70-UKG-10",
+            "R70-UKG-11",
+            "R76-UKG-01",
+            "R76-UKG-02",
+            "R76-UKG-04",
+            "R76-UKG-05",
+            "R76-UKG-06",
+            "R76-UKG-07",
+            "R76-UKG-08",
+            "R76-UKG-09",
+            "R76-UKG-10",
+            "R76-UKG-11",
+            "R76-UKG-12",
+            "R76-UKG-13",
+            "R76-UKG-14",
+            "R76-UKG-16",
+            "R76-UKG-17",
+            "R82-UKG-01",
+            "R82-UKG-02",
+            "R82-UKG-03",
+            "R82-UKG-04",
+            "R82-UKG-05",
+            "R82-UKG-06",
+            "R82-UKG-07",
+            "R82-UKG-08",
+            "R82-UKG-09",
+            "R88-UKG-F2023-A",
+            "R88-UKG-F2024-A",
+            "R88-UKG-F2025-A",
+            "R88-UKG-F2026-A",
+            "R88-UKG-F2023-C",
+            "R88-UKG-F2023-P",
+            "R88-UKG-F2024-C",
+            "R88-UKG-F2024-P",
+            "R88-UKG-F2025-C",
+            "R88-UKG-F2025-P",
+            "R88-UKG-F2026-C",
+            "R88-UKG-F2026-P",
+            "R94-UKG-F2023-A",
+            "R94-UKG-F2023-B",
+            "R94-UKG-F2023-C",
+            "R94-UKG-F2023-D",
+            "R94-UKG-F2023-E",
+            "R94-UKG-F2024-A",
+            "R94-UKG-F2024-B",
+            "R94-UKG-F2024-C",
+            "R94-UKG-F2024-D",
+            "R94-UKG-F2024-E",
+            "R94-UKG-F2025-B",
+            "R94-UKG-F2025-C",
+            "R94-UKG-F2025-D",
+            "R94-UKG-F2025-E",
+            "R94-UKG-F2026-A",
+            "R94-UKG-F2026-B",
+            "R94-UKG-F2026-C",
+            "R94-UKG-F2026-D",
+            "R94-UKG-F2026-E",
+            "R94-UKG-C01",
+            "R94-UKG-C02",
+            "R94-UKG-C03",
+            "R94-UKG-C04",
+            "R94-UKG-C06",
+            "R94-UKG-C08",
+            "R94-UKG-C09",
+            "R94-UKG-C10",
+            "R94-UKG-C11",
+            "R94-UKG-C12"
+          ],
+          "before_held_claim_refs": [
+            "R70-UKG-05",
+            "R76-UKG-15"
+          ],
+          "before_inference_claim_refs": [
+            "R76-UKG-18",
+            "R82-UKG-11",
+            "R88-UKG-C05",
+            "R94-UKG-C05"
+          ],
+          "before_revalidation_claim_refs": [
+            "R94-UKG-F2025-A"
+          ],
+          "after_candidate_claim_refs": [
+            "R100-UKG-F2023-A",
+            "R100-UKG-F2023-B",
+            "R100-UKG-F2023-C",
+            "R100-UKG-F2023-D",
+            "R100-UKG-F2023-E",
+            "R100-UKG-F2023-F",
+            "R100-UKG-F2023-G",
+            "R100-UKG-F2024-A",
+            "R100-UKG-F2024-B",
+            "R100-UKG-F2024-D",
+            "R100-UKG-F2024-E",
+            "R100-UKG-F2024-F",
+            "R100-UKG-F2024-G",
+            "R100-UKG-F2025-A",
+            "R100-UKG-F2025-B",
+            "R100-UKG-F2025-C",
+            "R100-UKG-F2025-D",
+            "R100-UKG-F2025-E",
+            "R100-UKG-F2025-F",
+            "R100-UKG-F2025-G"
+          ],
+          "after_contextual_candidate_refs": [
+            "R100-UKG-C01",
+            "R100-UKG-C02",
+            "R100-UKG-C03",
+            "R100-UKG-C04",
+            "R100-UKG-C06",
+            "R100-UKG-C07",
+            "R100-UKG-C08",
+            "R100-UKG-C10"
+          ],
+          "after_held_claim_refs": [
+            "R100-UKG-C05",
+            "R100-UKG-C09",
+            "R100-UKG-C13"
+          ],
+          "after_inference_claim_refs": [
+            "R100-UKG-C11",
+            "R100-UKG-C12",
+            "R100-UKG-C14"
+          ],
+          "after_revalidation_claim_refs": [
+            "R100-UKG-F2024-C"
+          ],
+          "after_disposition": "candidate evidence only; independent stages open",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Independent native graphic and evidence journey, hold contradictory charts.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        },
+        {
+          "requirement_id": "UKG-I-24",
+          "name": "Scope and independent release review",
+          "schedule_tier": "industry",
+          "prior_exact_row": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-requirements-and-field-gap-matrix.json",
+            "blob": "2aa9544cb7b3869bbd4f50fd4e4cc6d0818afa52",
+            "ref": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+            "json_pointer": "$.requirements_crosswalk.UKG.native_industry_schedule[23]"
+          },
+          "applicability": "proposed applicable, no approved exclusion",
+          "before_candidate_claim_refs": [
+            "R52-UKG-01",
+            "R52-UKG-02",
+            "R52-UKG-04",
+            "R52-UKG-06",
+            "R52-UKG-08",
+            "R52-UKG-10",
+            "R64-UKG-01",
+            "R64-UKG-09",
+            "R70-UKG-01",
+            "R70-UKG-10",
+            "R70-UKG-11",
+            "R76-UKG-01",
+            "R82-UKG-01",
+            "R82-UKG-02",
+            "R82-UKG-03",
+            "R82-UKG-04",
+            "R82-UKG-05",
+            "R82-UKG-06",
+            "R82-UKG-07",
+            "R82-UKG-08",
+            "R82-UKG-09",
+            "R94-UKG-C11",
+            "R94-UKG-C12"
+          ],
+          "before_held_claim_refs": [
+            "R70-UKG-05",
+            "R76-UKG-03",
+            "R82-UKG-10",
+            "R88-UKG-C08",
+            "R88-UKG-C09",
+            "R94-UKG-C07",
+            "R94-UKG-C13"
+          ],
+          "before_inference_claim_refs": [
+            "R76-UKG-18",
+            "R82-UKG-11"
+          ],
+          "before_revalidation_claim_refs": [],
+          "after_candidate_claim_refs": [],
+          "after_contextual_candidate_refs": [],
+          "after_held_claim_refs": [
+            "R100-UKG-C05",
+            "R100-UKG-C09",
+            "R100-UKG-C13"
+          ],
+          "after_inference_claim_refs": [
+            "R100-UKG-C14"
+          ],
+          "after_revalidation_claim_refs": [],
+          "after_disposition": "held/open or analysis only",
+          "remaining_action": {
+            "prior": "All unresolved exact R94 row actions carry forward unchanged.",
+            "current": "Independent source/canonical/model/served QA/researcher/architect certification gates.",
+            "independent": "All independent admission, binding, model, served and review gates open."
+          },
+          "target_native_view": "Evidence",
+          "independent_stages": {
+            "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+            "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+            "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+            "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+            "served_coverage": "unchanged, unverified: authorised native UX and version",
+            "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+          }
+        }
+      ],
+      "current_candidate_scope": "Standalone shared-secretariat accounts, distinct regulated population",
+      "independent_stages": {
+        "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+        "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+        "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+        "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+        "served_coverage": "unchanged, unverified: authorised native UX and version",
+        "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+      }
+    }
+  },
+  "industry_before_after_fields": [
+    {
+      "field": "Identity and legal/reporting perimeter",
+      "before": "No exact CSC-specific candidate hit in R100 screen; prior industry obligations from exact R94 unchanged. Live coverage unverified.",
+      "after_candidate": "Statutory independent executive NDPB, three operating segments, sponsor and devolved remit.",
+      "linked_evidence": [
+        "R100-UKG-C01",
+        "R100-UKG-C02",
+        "R100-UKG-C03"
+      ],
+      "applicability": "proposed applicable; no approved exclusion",
+      "target_native_view": "Landscape/Evidence",
+      "potential_accurate_graphic_or_reason": "Scoped role diagram, no SIC.",
+      "explanatory_wording_and_drill_down": "Scoped role diagram, no SIC. Drill to exact original, label candidate and basis.",
+      "remaining_obligation": "Resolve exact geographic/statutory remit incl devolved and accredited bodies.",
+      "stages": {
+        "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+        "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+        "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+        "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+        "served_coverage": "unchanged, unverified: authorised native UX and version",
+        "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+      }
+    },
+    {
+      "field": "Multi-period economics and reconciliation",
+      "before": "No exact CSC-specific candidate hit in R100 screen; prior industry obligations from exact R94 unchanged. Live coverage unverified.",
+      "after_candidate": "Three accessible annual accrual periods, segment reconciliation, sponsor funding; cash reporting break and GFiE scope.",
+      "linked_evidence": [
+        "R100-UKG-F2023-A",
+        "R100-UKG-F2024-A",
+        "R100-UKG-F2025-A",
+        "R100-UKG-F2023-C",
+        "R100-UKG-F2024-C",
+        "R100-UKG-F2025-C",
+        "R100-UKG-F2023-D",
+        "R100-UKG-F2024-D",
+        "R100-UKG-F2025-D",
+        "R100-UKG-F2023-E",
+        "R100-UKG-F2024-E",
+        "R100-UKG-F2025-E",
+        "R100-UKG-F2023-F",
+        "R100-UKG-F2024-F",
+        "R100-UKG-F2025-F",
+        "R100-UKG-C11"
+      ],
+      "applicability": "proposed applicable; no approved exclusion",
+      "target_native_view": "Inside/Evidence",
+      "potential_accurate_graphic_or_reason": "Segment net expenditure bar by three periods, GFiE caveat, no GVA.",
+      "explanatory_wording_and_drill_down": "Segment net expenditure bar by three periods, GFiE caveat, no GVA. Drill to exact original, label candidate and basis.",
+      "remaining_obligation": "Retrieve FY26/interim, bridge GFiE and cash presentation change.",
+      "stages": {
+        "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+        "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+        "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+        "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+        "served_coverage": "unchanged, unverified: authorised native UX and version",
+        "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+      }
+    },
+    {
+      "field": "Functions/customer and service flows",
+      "before": "No exact CSC-specific candidate hit in R100 screen; prior industry obligations from exact R94 unchanged. Live coverage unverified.",
+      "after_candidate": "Senior competitions, recruitment routes, exception requests, complaints/audits, known regulated roles.",
+      "linked_evidence": [
+        "R100-UKG-C04",
+        "R100-UKG-C05",
+        "R100-UKG-C06",
+        "R100-UKG-C07"
+      ],
+      "applicability": "proposed applicable; no approved exclusion",
+      "target_native_view": "Landscape/Inside/Evidence",
+      "potential_accurate_graphic_or_reason": "Regulatory flow and senior competition counts; hold appointment mix.",
+      "explanatory_wording_and_drill_down": "Regulatory flow and senior competition counts; hold appointment mix. Drill to exact original, label candidate and basis.",
+      "remaining_obligation": "Verify statutory recruitment, complaints, audit and feedback pathways.",
+      "stages": {
+        "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+        "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+        "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+        "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+        "served_coverage": "unchanged, unverified: authorised native UX and version",
+        "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+      }
+    },
+    {
+      "field": "Leadership and accountability",
+      "before": "No exact CSC-specific candidate hit in R100 screen; prior industry obligations from exact R94 unchanged. Live coverage unverified.",
+      "after_candidate": "FY25 First Commissioner and AO, Board and JOC accountability.",
+      "linked_evidence": [
+        "R100-UKG-C01",
+        "R100-UKG-C02"
+      ],
+      "applicability": "proposed applicable; no approved exclusion",
+      "target_native_view": "Inside/Evidence",
+      "potential_accurate_graphic_or_reason": "Accountability roles, not unverified current personnel.",
+      "explanatory_wording_and_drill_down": "Accountability roles, not unverified current personnel. Drill to exact original, label candidate and basis.",
+      "remaining_obligation": "Obtain complete statutory core/arm’s length/accredited/enabling population and identities.",
+      "stages": {
+        "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+        "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+        "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+        "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+        "served_coverage": "unchanged, unverified: authorised native UX and version",
+        "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+      }
+    },
+    {
+      "field": "Technology and dependencies",
+      "before": "No exact CSC-specific candidate hit in R100 screen; prior industry obligations from exact R94 unchanged. Live coverage unverified.",
+      "after_candidate": "Cabinet Office ICT, GRS operations, planned survey platform; no execution evidence.",
+      "linked_evidence": [
+        "R100-UKG-C03",
+        "R100-UKG-C10"
+      ],
+      "applicability": "proposed applicable; no approved exclusion",
+      "target_native_view": "Inside/Forces/Evidence",
+      "potential_accurate_graphic_or_reason": "Dependencies with no unverified platform go-live.",
+      "explanatory_wording_and_drill_down": "Dependencies with no unverified platform go-live. Drill to exact original, label candidate and basis.",
+      "remaining_obligation": "Retrieve current survey platform/dependencies/outcomes, vendor unknown.",
+      "stages": {
+        "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+        "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+        "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+        "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+        "served_coverage": "unchanged, unverified: authorised native UX and version",
+        "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+      }
+    },
+    {
+      "field": "Suppliers, customers, contracts and state",
+      "before": "No exact CSC-specific candidate hit in R100 screen; prior industry obligations from exact R94 unchanged. Live coverage unverified.",
+      "after_candidate": "GIAA, NAO, GLD services and recharges, unnamed suppliers; no contract data.",
+      "linked_evidence": [
+        "R100-UKG-F2023-G",
+        "R100-UKG-F2024-G",
+        "R100-UKG-F2025-G",
+        "R100-UKG-C08",
+        "R100-UKG-C09"
+      ],
+      "applicability": "proposed applicable; no approved exclusion",
+      "target_native_view": "Inside/Evidence",
+      "potential_accurate_graphic_or_reason": "Service role edges labelled historical costs; no contract offer.",
+      "explanatory_wording_and_drill_down": "Service role edges labelled historical costs; no contract offer. Drill to exact original, label candidate and basis.",
+      "remaining_obligation": "Obtain contracts, terms, lifecycle counterparties; cost not contract value.",
+      "stages": {
+        "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+        "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+        "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+        "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+        "served_coverage": "unchanged, unverified: authorised native UX and version",
+        "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+      }
+    },
+    {
+      "field": "Dated strategy, forces, mechanisms/outcomes and uncertainty",
+      "before": "No exact CSC-specific candidate hit in R100 screen; prior industry obligations from exact R94 unchanged. Live coverage unverified.",
+      "after_candidate": "GFiE transfer, revised audits, survey plan; conflicts remain.",
+      "linked_evidence": [
+        "R100-UKG-C02",
+        "R100-UKG-C05",
+        "R100-UKG-C06",
+        "R100-UKG-C10",
+        "R100-UKG-C13"
+      ],
+      "applicability": "proposed applicable; no approved exclusion",
+      "target_native_view": "Forces/Evidence",
+      "potential_accurate_graphic_or_reason": "Dated mechanism timeline, not causal or PESTLE scoring.",
+      "explanatory_wording_and_drill_down": "Dated mechanism timeline, not causal or PESTLE scoring. Drill to exact original, label candidate and basis.",
+      "remaining_obligation": "Carry FY24 correction, FY23 supplier mismatch, FY25 totals/cash conflicts and lifecycle.",
+      "stages": {
+        "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+        "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+        "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+        "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+        "served_coverage": "unchanged, unverified: authorised native UX and version",
+        "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+      }
+    }
+  ],
+  "industry_role_census": {
+    "candidate": "CSC independent recruitment and Civil Service Code oversight enabling role; not new profile",
+    "prior_role_census": "R94 exact industry obligations retained; distinct from GAD actuarial and GIAA audit.",
+    "canonical_binding": "existing UKG industry only; independent exact participant/relationship identifiers necessary",
+    "material_populations": [
+      "statutorily covered departments, executive agencies, accredited bodies and devolved civil services; current exact roster held",
+      "CSC Commissioners and secretariat; departmental HR and GRS",
+      "CPA and ACOBA distinct remits/shared secretariat",
+      "Cabinet Office sponsor, corporate ICT/finance/estates",
+      "external applicants, civil servants, complainants (not commercial customers)",
+      "GIAA, NAO and GLD enabling roles",
+      "Companies House, HMRC and other regulated delivery units"
+    ],
+    "role_coverage": "bounded role candidate; no industry population/partition closure"
+  },
+  "stages": {
+    "source_admission": "open: independent owner rights, operation, purpose, audience, currentness and lifecycle",
+    "canonical_binding": "open: existing UKG industry role and CSC shared-secretariat perimeter",
+    "independent_original_review": "open: verify exact originals, qualifiers and novelty",
+    "model_acceptance": "open: accounting/industry reconciliation and counterevidence",
+    "served_coverage": "unchanged, unverified: authorised native UX and version",
+    "certification_review": "open: independent researcher/architect, producer/QA and certification owner"
+  },
+  "counts": {
+    "candidate_factual_groups": 21,
+    "new_candidate_factual_groups": 20,
+    "revalidation_candidate_factual_groups": 1,
+    "candidate_measure_positions": 96,
+    "contextual_items": 14,
+    "held_context_items": 3,
+    "role_level_industry_enrichment_candidates": 1,
+    "enterprise_full": 0,
+    "enterprise_partial_delta": 0,
+    "eligible_retained_reuse": 0,
+    "new_candidate_pair_count": 3,
+    "source_admissions": 0,
+    "independent_acceptance_or_certification": "not assessed, no claim"
+  },
+  "handoff": "Independent P6.1 classification/partition and P6.2 native research only; no automatic admission/integration."
+}

@@ -1,0 +1,897 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R107-SSE",
+  "group_links": [
+    {
+      "group_id": "R107-SSE-G-JV-2023",
+      "requirement_ids": [
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F07",
+        "R77-SSE-F09",
+        "R77-SSE-F21",
+        "R77-SSE-M05",
+        "R77-SSE-M09",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ]
+    },
+    {
+      "group_id": "R107-SSE-G-SSE-INTEREST-2023",
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F09",
+        "R77-SSE-F21",
+        "R77-SSE-M05",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ]
+    },
+    {
+      "group_id": "R107-SSE-G-SSE-TRADE-2023",
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F08",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F21",
+        "R77-SSE-F26",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M05",
+        "R77-SSE-M20",
+        "R77-SSE-P03",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ]
+    },
+    {
+      "group_id": "R107-SSE-G-JV-2024",
+      "requirement_ids": [
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F07",
+        "R77-SSE-F09",
+        "R77-SSE-F21",
+        "R77-SSE-M05",
+        "R77-SSE-M09",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ]
+    },
+    {
+      "group_id": "R107-SSE-G-SSE-INTEREST-2024",
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F09",
+        "R77-SSE-F21",
+        "R77-SSE-M05",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ]
+    },
+    {
+      "group_id": "R107-SSE-G-SSE-TRADE-2024",
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F08",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F21",
+        "R77-SSE-F26",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M05",
+        "R77-SSE-M20",
+        "R77-SSE-P03",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ]
+    },
+    {
+      "group_id": "R107-SSE-G-JV-2025",
+      "requirement_ids": [
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F07",
+        "R77-SSE-F09",
+        "R77-SSE-F21",
+        "R77-SSE-M05",
+        "R77-SSE-M09",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ]
+    },
+    {
+      "group_id": "R107-SSE-G-SSE-INTEREST-2025",
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F09",
+        "R77-SSE-F21",
+        "R77-SSE-M05",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ]
+    },
+    {
+      "group_id": "R107-SSE-G-SSE-TRADE-2025",
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F08",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F21",
+        "R77-SSE-F26",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M05",
+        "R77-SSE-M20",
+        "R77-SSE-P03",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ]
+    },
+    {
+      "group_id": "R107-SSE-G-JV-2026",
+      "requirement_ids": [
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F07",
+        "R77-SSE-F09",
+        "R77-SSE-F21",
+        "R77-SSE-M05",
+        "R77-SSE-M09",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ]
+    },
+    {
+      "group_id": "R107-SSE-G-SSE-INTEREST-2026",
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F09",
+        "R77-SSE-F21",
+        "R77-SSE-M05",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ]
+    },
+    {
+      "group_id": "R107-SSE-G-SSE-TRADE-2026",
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F08",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F21",
+        "R77-SSE-F26",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M05",
+        "R77-SSE-M20",
+        "R77-SSE-P03",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ]
+    },
+    {
+      "group_id": "R107-SSE-G-DISPOSAL-2016",
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F09",
+        "R77-SSE-F20",
+        "R77-SSE-F30",
+        "R77-SSE-M05",
+        "R77-SSE-M19",
+        "R77-SSE-P04"
+      ]
+    },
+    {
+      "group_id": "R107-SSE-G-DISPOSAL-2017",
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F09",
+        "R77-SSE-F20",
+        "R77-SSE-F30",
+        "R77-SSE-M05",
+        "R77-SSE-M19",
+        "R77-SSE-P04"
+      ]
+    },
+    {
+      "group_id": "R107-SSE-G-DISPOSAL-2018",
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F09",
+        "R77-SSE-F20",
+        "R77-SSE-F30",
+        "R77-SSE-M05",
+        "R77-SSE-M19",
+        "R77-SSE-P04"
+      ]
+    },
+    {
+      "group_id": "R107-SSE-G-EXTENSION-COD",
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-P04"
+      ]
+    },
+    {
+      "group_id": "R107-SSE-G-SITE-COD",
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-P04"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R107-SSE-C-LEGAL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F22",
+        "R77-SSE-F29",
+        "R77-SSE-P01",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-SSE-S-CHID",
+          "location": "Company overview: identity, incorporation, SIC, accounts and status"
+        },
+        {
+          "source_id": "R107-SSE-S-CHPSC",
+          "location": "Two active PSC entries and one ceased entry"
+        },
+        {
+          "source_id": "R107-SSE-S-CHFILE",
+          "location": "11 November 2026 accounts filing and dated officer events"
+        },
+        {
+          "source_id": "R107-SSE-S-OM22",
+          "location": "Joint venture partnership paragraph"
+        }
+      ],
+      "text": "Company SC281105 is Clyde Windfarm (Scotland) Limited, active private limited, incorporated 4 March 2005, SIC 35110 electricity production; latest FY ended 31 March 2026, filed 11 November 2026 per public register. Active PSCs are SSE Renewables Onshore Windfarm Holdings Limited NI049557 (shares/votes >50% and <75%, appointment/removal right; notified 6 April 2016) and Greencoat UK Wind Holdco Ltd 08359703 (>25% and <=50% shares/votes; notified 26 June 2018). Issuer 2022 exact ownership shares 50.1% SSE Renewables, 28.2% Greencoat UK Wind Holdco and 21.7% GLIL Corporate Holdings Ltd. PSC bands are not exact control of relevant activities under IFRS. No parent/subsidiary conflation; existing SSE Twin evidence links distinct legal JV and operator roles. Current GLIL formal entity identity and full owner governance agreement held."
+    },
+    {
+      "id": "R107-SSE-C-CONTROL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R107-SSE-G-DISPOSAL-2016",
+        "R107-SSE-G-DISPOSAL-2017",
+        "R107-SSE-G-DISPOSAL-2018"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F06",
+        "R77-SSE-F09",
+        "R77-SSE-F20",
+        "R77-SSE-F22",
+        "R77-SSE-F30",
+        "R77-SSE-M05",
+        "R77-SSE-M19",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-SSE-S-FY16",
+          "location": "PDF p158 note 20.1, initial disposal retained control"
+        },
+        {
+          "source_id": "R107-SSE-S-HY18",
+          "location": "PDF p63 comparative restatement and p72 subsequent dilution"
+        },
+        {
+          "source_id": "R107-SSE-S-HY19",
+          "location": "PDF p78 note 12"
+        }
+      ],
+      "text": "Original 49.9% stake sold March 2016; SSE held 50.1% and initially retained control. On 13 May 2016 contractual rights giving control over relevant activities were relinquished; thereafter equity-accounted JV. The 2017 interim restated 30 Sep 2016 comparator to recognise £59.1m fair value uplift (not annual recurring profit); exercise of agreed dilution when extension reached COD 28 Aug 2017 increased SSE equity share to 70% but not accounting control. Disposal of further 5% on 4 Sep 2017 reduced share to 65%. Partner exercise of further 14.9% on 30 May 2018 returned SSE stake to 50.1%. These events explain why percentage, legal PSC and consolidation perimeter are separate."
+    },
+    {
+      "id": "R107-SSE-C-CONSIDERATION",
+      "kind": "exception",
+      "group_ids": [
+        "R107-SSE-G-DISPOSAL-2016",
+        "R107-SSE-G-DISPOSAL-2017",
+        "R107-SSE-G-DISPOSAL-2018"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F09",
+        "R77-SSE-F20",
+        "R77-SSE-F30",
+        "R77-SSE-M05",
+        "R77-SSE-M13",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-SSE-S-SALE16",
+          "location": "Opening announced £355m transaction"
+        },
+        {
+          "source_id": "R107-SSE-S-FY16",
+          "location": "PDF p158 completed £399.2m cash consideration after costs"
+        },
+        {
+          "source_id": "R107-SSE-S-SALE17",
+          "location": "Announced conditional sale"
+        },
+        {
+          "source_id": "R107-SSE-S-HY18",
+          "location": "PDF p72 £202.2m option before costs"
+        },
+        {
+          "source_id": "R107-SSE-S-HY19",
+          "location": "PDF p78 executed £202.0m"
+        }
+      ],
+      "text": "Announcement 2016 £355m and completion accounts £399.2m cash after costs have distinct definitions; exact bridge not established. Initial stake and completion gain recorded in equity, not profit; 2017 option £202.2m before costs is not 2018 workup £202.0m executed consideration. HOLD exact SPA, settlement/completion bridge, control agreements and gain accounting reconciliation. Do not infer cash proceeds from announcement, double count comparator, or model returns."
+    },
+    {
+      "id": "R107-SSE-C-SERIES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R107-SSE-G-JV-2023",
+        "R107-SSE-G-SSE-INTEREST-2023",
+        "R107-SSE-G-SSE-TRADE-2023",
+        "R107-SSE-G-JV-2024",
+        "R107-SSE-G-SSE-INTEREST-2024",
+        "R107-SSE-G-SSE-TRADE-2024",
+        "R107-SSE-G-JV-2025",
+        "R107-SSE-G-SSE-INTEREST-2025",
+        "R107-SSE-G-SSE-TRADE-2025",
+        "R107-SSE-G-JV-2026",
+        "R107-SSE-G-SSE-INTEREST-2026",
+        "R107-SSE-G-SSE-TRADE-2026"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F02",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F09",
+        "R77-SSE-F21",
+        "R77-SSE-M05",
+        "R77-SSE-M09",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-SSE-S-FY24",
+          "location": "PDF pp106–108 A4–A5"
+        },
+        {
+          "source_id": "R107-SSE-S-FY26",
+          "location": "PDF pp87–89 A4–A5"
+        }
+      ],
+      "text": "Four March financial years FY2023/24/25/26; annual summaries from unaudited investee statements in SSE parent disclosure. FY23 A4 comparative marked restated with cross-reference to note 2.1; FY25 A4 comparator marked restated for moving Neos to Other, no Clyde-specific correction asserted. FY25/26 exact prior candidate source retained, conservative revalidation; FY23 restatement revalidation; FY24 new candidate. JV assets include separate cash row, not double-counted; liabilities/expenses as published negative. Four £127.1m capital loan balances are year-end positions not annual loans issued. Parent share of profit and reconciliation not added to JV whole P&L; precise FY2024 related-party receivable dash retained as dash, no invented value. Independent reviewers decide actual novelty of the scoped extraction."
+    },
+    {
+      "id": "R107-SSE-C-PERIMETER",
+      "kind": "analysis",
+      "group_ids": [
+        "R107-SSE-G-JV-2023",
+        "R107-SSE-G-SSE-INTEREST-2023",
+        "R107-SSE-G-SSE-TRADE-2023",
+        "R107-SSE-G-JV-2024",
+        "R107-SSE-G-SSE-INTEREST-2024",
+        "R107-SSE-G-SSE-TRADE-2024",
+        "R107-SSE-G-JV-2025",
+        "R107-SSE-G-SSE-INTEREST-2025",
+        "R107-SSE-G-SSE-TRADE-2025",
+        "R107-SSE-G-JV-2026",
+        "R107-SSE-G-SSE-INTEREST-2026",
+        "R107-SSE-G-SSE-TRADE-2026"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F07",
+        "R77-SSE-F08",
+        "R77-SSE-F21",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M05",
+        "R77-SSE-M09",
+        "R77-SSE-M13",
+        "R77-SSE-M20",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-SSE-S-FY24",
+          "location": "PDF pp106–108 A4–A5"
+        },
+        {
+          "source_id": "R107-SSE-S-FY26",
+          "location": "PDF pp87–89 A4–A5"
+        }
+      ],
+      "text": "Arithmetic check in each year: reported whole revenue less D&A and other costs reconciles operating profit, interest and tax bridge PAT; separate current-assets and cash rows plus non-current assets less liabilities reconcile net assets within £0.1m rounding; parent net asset share plus adjustments reconcile carrying equity value. FY26 reported whole revenue £206.9m, op profit £133.2m, PAT £82.8m; parent share £41.5m, carrying equity £104.1m and separate loan £127.1m. FY23 materially larger revenue and profit; no causal price/volume explanation without production and realised price decomposition. JV dividends not SSE receipts and not expenses; purchases/sales do not represent complete output/flow by contract. No UK GVA sum or SSE group revenue allocation."
+    },
+    {
+      "id": "R107-SSE-C-SITE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R107-SSE-G-EXTENSION-COD",
+        "R107-SSE-G-SITE-COD"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F15",
+        "R77-SSE-F18",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F29",
+        "R77-SSE-P03",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-SSE-S-HY18",
+          "location": "PDF p72 extension COD"
+        },
+        {
+          "source_id": "R107-SSE-S-COD17",
+          "location": "Completed extension and gross capacity"
+        },
+        {
+          "source_id": "R107-SSE-S-OM22",
+          "location": "Technology, named service role, operator and turbine populations"
+        }
+      ],
+      "text": "SSE Renewables operates Clyde on behalf of the JV partners. Extension 54 Siemens Gamesa 3.2MW turbines = 172.8MW additional generating capacity, COD 28 Aug 2017; gross whole operational site 522.4MW and 206 turbines after extension. Nameplate is not output, contracted export, net SSE share, realised utilisation or generation. No current actual generation series, wind resource, grid-flow and outage data or curtailment terms verified."
+    },
+    {
+      "id": "R107-SSE-C-SUPPLIER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R107-SSE-G-EXTENSION-COD",
+        "R107-SSE-G-SITE-COD"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F15",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F22",
+        "R77-SSE-F26",
+        "R77-SSE-F29",
+        "R77-SSE-F31",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M20",
+        "R77-SSE-P03",
+        "R77-SSE-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-SSE-S-OM22",
+          "location": "Signed agreement, term, extension/whole-site turbine population and director statement"
+        }
+      ],
+      "text": "Signed full-scope 15-year service agreement extension with Clyde Wind Farm (Scotland) Ltd announced 9 Dec 2022: Siemens Gamesa services extension 172.8MW / 54 units through 2037, both Clyde and extension 206 turbines serviced by Siemens Gamesa. The 2037 date applies to extension; original farm contract expiry not established. Named supplier role and specific contract state, no purchase value, SLA or terms inferred. Stuart Hood named director in dated 2022 issuer release; registry records director appointment termination effective 17 Nov 2025. No inference of current role, delegation, purchasing authority or future buyer intent."
+    },
+    {
+      "id": "R107-SSE-C-PPA",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R107-SSE-G-SSE-TRADE-2023",
+        "R107-SSE-G-SSE-TRADE-2024",
+        "R107-SSE-G-SSE-TRADE-2025",
+        "R107-SSE-G-SSE-TRADE-2026"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F12",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F26",
+        "R77-SSE-F29",
+        "R77-SSE-F31",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M04",
+        "R77-SSE-M05",
+        "R77-SSE-M13",
+        "R77-SSE-M20",
+        "R77-SSE-P03",
+        "R77-SSE-P04",
+        "R77-SSE-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-SSE-S-GC24",
+          "location": "PDF p15 power price table Clyde row"
+        },
+        {
+          "source_id": "R107-SSE-S-GC25",
+          "location": "PDF p17 investment manager power and ROC table Clyde row"
+        },
+        {
+          "source_id": "R107-SSE-S-HY19",
+          "location": "PDF p85 related-party disclosures Clyde row and PPA narrative"
+        }
+      ],
+      "text": "Greencoat reports the same Clyde PPA/ROC summary in its FY24/FY25 annuals: investment ownership 28.2%, net capacity 147.3MW and reported net GWh 457.3 (not annual measured gross site output); power off-taker SSE, 94.0% index price and expiry 31 Dec 2031; ROC 1.0/MWh, ROC end 10 Sep 2033, SSE ROC off-taker, buy-out price 93.0%, recycle 94.0%, price expiry 31 Dec 2031. Earlier SSE interim says Clyde energy PPA transactions. Candidate named customer/off-taker role and price mechanism, not actual traded price/volume, procurement or end-of-subsidy date. Exact underlying executed/amended contract, buyer legal entity, index definition, balancing, curtailment, settlement and credit terms unresolved."
+    },
+    {
+      "id": "R107-SSE-C-COUNTERPARTY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R107-SSE-G-SSE-INTEREST-2023",
+        "R107-SSE-G-SSE-INTEREST-2024",
+        "R107-SSE-G-SSE-INTEREST-2025",
+        "R107-SSE-G-SSE-INTEREST-2026"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F08",
+        "R77-SSE-F19",
+        "R77-SSE-F21",
+        "R77-SSE-F26",
+        "R77-SSE-M05",
+        "R77-SSE-M13",
+        "R77-SSE-M20",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-SSE-S-GC25",
+          "location": "PDF pp89–90 note 10; p107 dividends, p108 interest, p109 shareholder loan balance"
+        }
+      ],
+      "text": "Greencoat investment reporting at 31 Dec 2025: 28.2% associate/fair-value investment basis distinct from SSE equity-accounted joint venture. Note 10 Holdco counter-indemnity to SSE for Clyde grid/radar/decommissioning £21.771m security, not cash expenditure or triggered liability. Greencoat 2025/2024 calendar-year cash dividends received £30.907m/£26.085m; shareholder loan interest received £4.303m/£4.291m; FY25 year-end principal £71.503m plus £0.998m interest = £72.501m. Counterparty receipts, separate periods, not SSE cashflows or pro-rata JV distributions. Distinct counterparty financing/security roles, no invented guarantees actually called."
+    },
+    {
+      "id": "R107-SSE-C-COMMUNITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F08",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F23",
+        "R77-SSE-F29",
+        "R77-SSE-F30",
+        "R77-SSE-M06",
+        "R77-SSE-M13",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-SSE-S-COMM25",
+          "location": "Opening awards and community project examples; Colin Millar statement"
+        },
+        {
+          "source_id": "R107-SSE-S-COMM-AR",
+          "location": "Regional Clyde community fund summaries and partner/fund administration"
+        }
+      ],
+      "text": "Award announcement 23 Dec 2025: £1.4m funding awards to 27 projects, not verified cash paid, operating expense or realised socioeconomic impact. Colin Millar identified as Clyde Wind Farm General Manager at announcement only; no current executive or procurement authority implied. Community review identifies separate regional funds and award routes. Keep awards and award-to-outcome evidence distinct; no economic multiplier or intention claim."
+    },
+    {
+      "id": "R107-SSE-C-NATIVE",
+      "kind": "presentation",
+      "group_ids": [
+        "R107-SSE-G-JV-2023",
+        "R107-SSE-G-SSE-INTEREST-2023",
+        "R107-SSE-G-SSE-TRADE-2023",
+        "R107-SSE-G-JV-2024",
+        "R107-SSE-G-SSE-INTEREST-2024",
+        "R107-SSE-G-SSE-TRADE-2024",
+        "R107-SSE-G-JV-2025",
+        "R107-SSE-G-SSE-INTEREST-2025",
+        "R107-SSE-G-SSE-TRADE-2025",
+        "R107-SSE-G-JV-2026",
+        "R107-SSE-G-SSE-INTEREST-2026",
+        "R107-SSE-G-SSE-TRADE-2026",
+        "R107-SSE-G-DISPOSAL-2016",
+        "R107-SSE-G-DISPOSAL-2017",
+        "R107-SSE-G-DISPOSAL-2018",
+        "R107-SSE-G-EXTENSION-COD",
+        "R107-SSE-G-SITE-COD"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F08",
+        "R77-SSE-F09",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F29",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M05",
+        "R77-SSE-M13",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-P04",
+        "R77-SSE-P06",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-SSE-S-FY24",
+          "location": "PDF pp106–108"
+        },
+        {
+          "source_id": "R107-SSE-S-FY26",
+          "location": "PDF pp87–89"
+        },
+        {
+          "source_id": "R107-SSE-S-OM22",
+          "location": "Named roles"
+        },
+        {
+          "source_id": "R107-SSE-S-GC25",
+          "location": "PDF p17 term table"
+        }
+      ],
+      "text": "Proposed Landscape two aligned panels: whole JV FY23–26 revenue, operating profit, PAT and net assets; beneath a non-additive SSE interest panel showing share of profit, carrying equity interest and loan position. Explicit parent-summary/unaudited, financial-year ends, restatement/source-review status; no admission/served claim. Inside role flow: JV generating asset → SSE power/ROC off-taker and SSE operator, Siemens Gamesa maintenance, co-investors and separate shareholder debt; term labels with exact evidence CTA. Forces timeline: actual divestments, control change, extension COD and signed O&M contract; 2031 PPA, 2033 ROC and 2037 service future contractual term boundaries, not delivery outcomes; link original release, locator, revision, units/basis and limitations. Do not chart market share, realised generation, current supplier price or UK GVA."
+    },
+    {
+      "id": "R107-SSE-C-INDUSTRY",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R107-SSE-G-JV-2023",
+        "R107-SSE-G-SSE-INTEREST-2023",
+        "R107-SSE-G-SSE-TRADE-2023",
+        "R107-SSE-G-JV-2024",
+        "R107-SSE-G-SSE-INTEREST-2024",
+        "R107-SSE-G-SSE-TRADE-2024",
+        "R107-SSE-G-JV-2025",
+        "R107-SSE-G-SSE-INTEREST-2025",
+        "R107-SSE-G-SSE-TRADE-2025",
+        "R107-SSE-G-JV-2026",
+        "R107-SSE-G-SSE-INTEREST-2026",
+        "R107-SSE-G-SSE-TRADE-2026",
+        "R107-SSE-G-EXTENSION-COD",
+        "R107-SSE-G-SITE-COD"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F08",
+        "R77-SSE-F29",
+        "R77-SSE-M02",
+        "R77-SSE-M05",
+        "R77-SSE-M08",
+        "R77-SSE-P01",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-SSE-S-CHID",
+          "location": "SIC production of electricity"
+        },
+        {
+          "source_id": "R107-SSE-S-FY26",
+          "location": "A4–A5 Clyde and related-party"
+        },
+        {
+          "source_id": "R107-SSE-S-OM22",
+          "location": "Operator and maintenance roles"
+        }
+      ],
+      "text": "Industry role-census proposal: onshore electricity generation JV (registry SIC 35110), operator, power/ROC route, turbine/O&M supplier and infrastructure-finance shareholders; distinguish these business roles from official SIC assignments. Gross JV reported revenue not GVA or additive to SSE group, bilateral purchases not independent industry output, equity-accounted interest not physical gross output. No confirmed UK value-added allocation or ONS workbook opening; hold any numerical P6.1 partition until independently eligible economic data and elimination/aggregation method. P6.2 research handoff only; no release or integration work."
+    },
+    {
+      "id": "R107-SSE-C-HOLD-ACCOUNTS",
+      "kind": "exception",
+      "group_ids": [
+        "R107-SSE-G-JV-2023",
+        "R107-SSE-G-SSE-INTEREST-2023",
+        "R107-SSE-G-SSE-TRADE-2023",
+        "R107-SSE-G-JV-2024",
+        "R107-SSE-G-SSE-INTEREST-2024",
+        "R107-SSE-G-SSE-TRADE-2024",
+        "R107-SSE-G-JV-2025",
+        "R107-SSE-G-SSE-INTEREST-2025",
+        "R107-SSE-G-SSE-TRADE-2025",
+        "R107-SSE-G-JV-2026",
+        "R107-SSE-G-SSE-INTEREST-2026",
+        "R107-SSE-G-SSE-TRADE-2026"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-M05",
+        "R77-SSE-M09",
+        "R77-SSE-P04",
+        "R77-SSE-P06",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-SSE-S-CHFILE",
+          "location": "Account filings and board changes on register"
+        },
+        {
+          "source_id": "R107-SSE-S-FY26",
+          "location": "A4 parent summary"
+        }
+      ],
+      "text": "Legal-entity signed Companies House account PDFs FY2023 and FY2024 redirected to unqualified/temporary document address; exact clean originals not captured. FY25/26 filing index exists; obtain permitted exact underlying annuals for all four dates and the latest applicable interim or an independently evidenced no-interim reporting obligation; parent summaries cannot substitute. Hold full legal financials, cash flow, asset depreciation policies, accounting treatment, actual dividend recipients, country partition, group consolidation reconciliations, live filing review and exact company ownership agreements. Source controls and FY25 previously held SSE annual original remain held, no reopening."
+    },
+    {
+      "id": "R107-SSE-C-HOLD-OPERATIONS",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F07",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F13",
+        "R77-SSE-F14",
+        "R77-SSE-F15",
+        "R77-SSE-F16",
+        "R77-SSE-F17",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-F27",
+        "R77-SSE-F28",
+        "R77-SSE-F31",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-M10",
+        "R77-SSE-M11",
+        "R77-SSE-M12",
+        "R77-SSE-M13",
+        "R77-SSE-M14",
+        "R77-SSE-M15",
+        "R77-SSE-M16",
+        "R77-SSE-M17",
+        "R77-SSE-M18",
+        "R77-SSE-M20",
+        "R77-SSE-P02",
+        "R77-SSE-P03",
+        "R77-SSE-P04",
+        "R77-SSE-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-SSE-S-OM22",
+          "location": "Supplier/asset roles only"
+        },
+        {
+          "source_id": "R107-SSE-S-GC25",
+          "location": "PPA term summary"
+        },
+        {
+          "source_id": "R107-SSE-S-CHFILE",
+          "location": "Officer event index"
+        }
+      ],
+      "text": "No independently confirmed latest Clyde interim actuals, production volume, availability/load, outage, grid/curtailment, actual workforce/FTE, signed PPA/O&M amendment and current scope, detailed network/hosting/apps data/cyber controls, supplier pricing, full named role census, current decision rights, exact asset licence or comparator market denominators. No supported buyer intentions, commercial opportunity or SWOT/PESTLE causal scores. Vendor original URL query/redirection held; no rights grant or bypass. Missing is not non-applicability; independently seek exact primary evidence, model methods and counter-evidence."
+    },
+    {
+      "id": "R107-SSE-C-STAGES",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-P07",
+        "R77-SSE-F06",
+        "R77-SSE-M05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-SSE-S-FY26",
+          "location": "A4 parent summary candidate only"
+        }
+      ],
+      "text": "Trusted current independent certification/readback unavailable to research. No eligible Source reuse proved. Reuse exact prior matrix pointers only and FY26 exact prior candidate revision, pending independent review. Separate original/novelty, permission/Source lifecycle, canonical scope, factual/model, served/readback and certification stages all remain open. No portfolio activation under issue #841, integration, maturity promotion, live mutation or independent proof issued by researcher."
+    }
+  ]
+}

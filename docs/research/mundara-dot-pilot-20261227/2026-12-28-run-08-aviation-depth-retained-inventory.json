@@ -1,0 +1,2968 @@
+{
+  "as_of": "2026-12-28",
+  "run_index": 8,
+  "wave": 7,
+  "industry": "Commercial Aviation",
+  "authority": "research candidate only; no admission, maturity, canonical or rendered change",
+  "verified_main": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+  "expected_parent": "0c11504ccaee707b1f860b571cd405c23af24c62",
+  "counts": {
+    "existing_profiles_deep_partial_strengthened": 3,
+    "revisited_initial_profiles": 3,
+    "first_dot_enrichment_existing_route": 0,
+    "new_profile_names_or_routes": 0,
+    "full_Twins_certified": 0,
+    "new_Source_admissions": 0,
+    "role_level_only_new_profiles": 0,
+    "new_candidate_observation_groups": 44,
+    "held_observation_groups": 5,
+    "context_or_revalidation_groups": 2,
+    "retained_trace_rows": 119,
+    "unique_exact_pairs": 81,
+    "unique_current_pairs": 19,
+    "unique_noncurrent_or_unlisted_pairs": 62,
+    "claim_pointer_count": 200,
+    "all_bundled_lifecycle_rows_checked": 304,
+    "source_retrieval_attempts": 63,
+    "source_retrieval_ok": 62,
+    "candidate_source_documents": 41,
+    "field_rows": 21,
+    "arithmetic_checks": 38,
+    "cumulative_existing_profiles_enriched": 103,
+    "deep_partial_unique_research_candidates_after_run": 65,
+    "benchmark_recheck_only": 1
+  },
+  "inventory_scope": "All Wave02 aviation source catalogue, retained pin groups, overlay/review records and observation IDs; targeted all matching R2 owners, P5.9, public route and benchmark growth pointers. Inventory is not all eligible reuse; no count of invented reuse.",
+  "selected_wave02_prior_claim_ids": {
+    "easyJet": [
+      "AV02-EJ01",
+      "AV02-EJ02",
+      "AV02-EJ03",
+      "AV02-EJ04",
+      "AV02-EJ05",
+      "AV02-EJ06",
+      "AV02-EJ07"
+    ],
+    "British Airways": [
+      "AV02-BA01",
+      "AV02-BA02",
+      "AV02-BA03",
+      "AV02-BA04",
+      "AV02-BA05",
+      "AV02-BA06"
+    ],
+    "Heathrow": [
+      "AV02-LHR01",
+      "AV02-LHR02",
+      "AV02-LHR03",
+      "AV02-LHR04",
+      "AV02-H801",
+      "AV02-H802",
+      "AV02-H803"
+    ],
+    "NATS": [
+      "AV02-NATS01",
+      "AV02-NATS02",
+      "AV02-NATS03"
+    ]
+  },
+  "retained_reference_rows": [
+    {
+      "origin": "Wave02 retained/growth",
+      "id": "ba",
+      "url": "https://mediacentre.britishairways.com/pressrelease/details/22785",
+      "digest": "35fa0bcdc028ee2171b7f70cd2346677d44a2ee4cc42b783f3fa0b6342a68988",
+      "kind": "growth",
+      "locator": "14 May 2025, operational performance and investment account",
+      "scope": "",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_status": "current"
+    },
+    {
+      "origin": "Wave02 retained/growth",
+      "id": "capture-easyjet",
+      "url": "https://www.easyjet.com/en/news/airline/story/easyjet-chatgpt-flights-package-holidays",
+      "digest": "05d49e7e0ee94e427e6c998dd8ec4cab965d1264db7ba1017e9ef065f501cd44",
+      "kind": "growth",
+      "locator": "Booking completion in issuer announcement",
+      "scope": "",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_status": "current"
+    },
+    {
+      "origin": "Wave02 retained/growth",
+      "id": "ej-dhl",
+      "url": "https://www.dhl.com/gb-en/home/press/press-archive/2024/dhl-appointed-by-easyjet-to-manage-ground-handling-operations-at-liverpool-airport.html",
+      "digest": "93c5c57522de2dc10675c61ddc9134b65789616d08cc112f463c0ef039c9e517",
+      "kind": "growth",
+      "locator": "6 March 2024 announcement, opening and Bristol/Manchester extension",
+      "scope": "",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_status": "current"
+    },
+    {
+      "origin": "Wave02 retained/growth",
+      "id": "ej-growth",
+      "url": "https://www.easyjet.com/en/news/airline/story/easyjet-opens-new-ai-equipped-operations-control-centre",
+      "digest": "a93c73ee5cad560b2e6ebbc63216b2e658b12be843eadacfcc212b66ae77ca17",
+      "kind": "growth",
+      "locator": "22 May 2024, opening and tools description",
+      "scope": "",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_status": "current"
+    },
+    {
+      "origin": "Wave02 retained/growth",
+      "id": "ej-milan",
+      "url": "https://www.lufthansa-technik.com/en/lufthansa-technik-milan-continues-light-base-checks-for-easyjet-985e3a1269191aae",
+      "digest": "8033460a81158b3c068ac221730ea1d00b14927f9b8292f14ba39931b44a65a3",
+      "kind": "growth",
+      "locator": "12 November 2024 announcement, opening and contracted work scope",
+      "scope": "",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_status": "current"
+    },
+    {
+      "origin": "Wave02 retained/growth",
+      "id": "nats",
+      "url": "https://www.nats.aero/investors/business-plan/",
+      "digest": "5e84b3aebaa61492f72301015407091b5a08d9a5fb1c9d9360315cc3f2a032a4",
+      "kind": "growth",
+      "locator": "NR28 section, submission milestone",
+      "scope": "",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_status": "current"
+    },
+    {
+      "origin": "Wave02 retained/growth",
+      "id": "odf5-luton",
+      "url": "https://www.gov.uk/government/news/london-luton-airport-expansion-development-consent-decision-announced",
+      "digest": "e24705ce6198438750d4597d78ae910ad920d0206ab737c3bfc4d4b2b555d7b7",
+      "kind": "growth",
+      "locator": "3 April 2025, Secretary of State decision",
+      "scope": "",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_status": "current"
+    },
+    {
+      "origin": "Wave02 retained/growth",
+      "id": "stansted-skylinks",
+      "url": "https://mediacentre.stanstedairport.com/farrans-appointed-to-construct-new-london-stansted-skylinks/",
+      "digest": "9ebd796e2753945a9691bccdab99ac1e1156b2941b4fa67502f0ddbe2500d412",
+      "kind": "growth",
+      "locator": "7 August 2026 announcement, appointment, delivery scope and named executive",
+      "scope": "",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_status": "current"
+    },
+    {
+      "origin": "Wave02 retained/other_exact_pins",
+      "id": "easyjet-h126",
+      "url": "https://s203.q4cdn.com/522538739/files/doc_financials/2026/q2/1-HY26-Combined-RNS-FINAL.pdf",
+      "digest": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+      "kind": "other_exact_pins",
+      "locator": "Printed pp. 1,2,5; 4 public rows (units/customer/liquidity/fleet) + 4 IE1 rows (holidays/channel/recovery/network). Airline H1 90% LF, revenue/seat £73.36 vs £69.78; headline cost £86.45 vs £79.55; OTP78%, CSAT84%; net cash £434m vs £327m; H1 plan FY29 A319 retirement. Reuse as historical H1 only; newer FY26 plan separate.",
+      "scope": "",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_status": "current"
+    },
+    {
+      "origin": "Wave02 retained/other_exact_pins",
+      "id": "r2-customer-easyjet-contact",
+      "url": "https://ukstories.microsoft.com/features/easyjets-new-ai-powered-customer-service-platform-takes-flight/",
+      "digest": "634d26a4d48d8d0049213c4533ff42c838cf0d0bac9acd1554293dada1655b70",
+      "kind": "other_exact_pins",
+      "locator": "Dynamics 365 contact platform/Copilot; historical vendor case, cannot establish present contract scope or measured benefit.",
+      "scope": "",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_status": "current"
+    },
+    {
+      "origin": "Wave02 retained/other_exact_pins",
+      "id": "r2-nttdata-ba",
+      "url": "https://www.nttdata.com/en-gb/insights/case-studies/british-airways-improves-continuity-planning",
+      "digest": "5083ba9726a3bfbea790521b09a1759f8c0312e81ef47b196922c3d356fa3697",
+      "kind": "other_exact_pins",
+      "locator": "BA continuity planning, Power Platform; DR module distinguished from proposed future integration, not procurement.",
+      "scope": "",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_status": "current"
+    },
+    {
+      "origin": "Wave02 retained/other_exact_pins",
+      "id": "r2-platform-salesforce-heathrow",
+      "url": "https://www.salesforce.com/news/stories/heathrow-airport-customer/",
+      "digest": "75952f3c6189a3bb48eb310b4fff2a27d6eb0989bae81bd808cbdc505f98ce6c",
+      "kind": "other_exact_pins",
+      "locator": "Marketing/Service/Commerce Clouds; Capgemini integration named; two-year original term, renewal not established.",
+      "scope": "",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_status": "current"
+    },
+    {
+      "origin": "Wave02 retained/other_exact_pins",
+      "id": "r2-platform-oracle-heathrow",
+      "url": "https://www.oracle.com/uk/customers/heathrow/",
+      "digest": "dbbd10cfdabbe68a35efa9db7df44699a3e3f9c3aa6d310d632a5a785702e3b0",
+      "kind": "other_exact_pins",
+      "locator": "Fusion Data Intelligence on Fusion Cloud ERP/HCM data; selection not broader scope/term.",
+      "scope": "",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_status": "current"
+    },
+    {
+      "origin": "Wave02 retained/other_exact_pins",
+      "id": "r2-service-deloitte-rolls",
+      "url": "https://www.deloitte.com/uk/en/about/story/impact/driving-ai-powered-integration-rolls-royce.html",
+      "digest": "ea3b41ed1e39759a4fbaab78648df2ad1bf0a213d72b8cfa213e3425cec36ea7",
+      "kind": "other_exact_pins",
+      "locator": "AiRR data/AI integration and Databricks case; Rolls-Royce group vs Civil scope check. Distinct application from engine monitoring.",
+      "scope": "",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_status": "current"
+    },
+    {
+      "origin": "Wave02 retained/other_exact_pins",
+      "id": "r2-platform-databricks-rr",
+      "url": "https://www.databricks.com/customers/rolls-royce",
+      "digest": "f78365602a4c6c201f019cae361db4bef4984efcab45f67f4d6655d389ff742c",
+      "kind": "other_exact_pins",
+      "locator": "Civil Aero streaming/environmental data for in-service engine monitoring; no current commercial terms.",
+      "scope": "",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_status": "current"
+    },
+    {
+      "origin": "Wave02 retained/other_exact_pins",
+      "id": "r2-quantinuum-rr",
+      "url": "https://ir.quantinuum.com/news-releases/news-release-details/quantinuum-rolls-royce-riverlane-and-university-edinburgh-sign",
+      "digest": "b85f089a11f1a76a1acfc66755735a05eb040bc76163a9cfae5a3311b840e527",
+      "kind": "other_exact_pins",
+      "locator": "Rolls-Royce, Riverlane and Edinburgh research collaboration, not buying intent; one primary source across perspectives, not independent evidence.",
+      "scope": "",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_status": "current"
+    },
+    {
+      "origin": "Wave02 retained/other_exact_pins",
+      "id": "bt-fy26",
+      "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+      "digest": "3627c4c7f670b4f35dfbcef5d83dca039f48f03bc13458c8db1f0b2b822b077b",
+      "kind": "other_exact_pins",
+      "locator": "BT reports easyJet connectivity/security win; no value, term or location of workload verified. Cross-industry relationship once.",
+      "scope": "",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_status": "current"
+    },
+    {
+      "origin": "Wave02 retained/conditional_prior_captures",
+      "id": "p59-ryanair",
+      "url": "https://corporate.ryanair.com/news/ryanair-2025-26-pat-rises-40-to-e2-26bn-pre-except-traffic-grows-4-to-208m-despite-boeing-delays/",
+      "digest": "c48a41798e0805d2875fdd358529257613c6cf5e594223bc43ae0e98db31b20a",
+      "kind": "conditional_prior_captures",
+      "locator": "FY26 highlights & Revenue/Costs",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "retained exact prior pin; effective owner record required; no live admission inferred"
+    },
+    {
+      "origin": "Wave02 retained/conditional_prior_captures",
+      "id": "p59-virgin-atlantic",
+      "url": "https://corporate.virginatlantic.com/content/dam/corporate/annual-reports/Virgin-Atlantic-Annual-Report-2025.pdf",
+      "digest": "8cb818182b01901dcb59b1b2c26b17547b7c3b78a9e381928a8c58d2067f5e61",
+      "kind": "conditional_prior_captures",
+      "locator": "Printed p18",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "retained exact prior pin; effective owner record required; no live admission inferred"
+    },
+    {
+      "origin": "Wave02 retained/conditional_prior_captures",
+      "id": "p59-gatwick",
+      "url": "https://www.mediacentre.gatwickairport.com/news/strong-2025-performance-as-investment-innovation-and-operational-excellence-positions-london-gatwick-for-future-growth-e94fa-40f32.html",
+      "digest": "14521af75b4de92adc26889dc8ae56d78283f23efc84aa767b782ebc45025e2e",
+      "kind": "conditional_prior_captures",
+      "locator": "Performance highlights, efficiency/innovation",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "retained exact prior pin; effective owner record required; no live admission inferred"
+    },
+    {
+      "origin": "Wave02 retained/conditional_prior_captures",
+      "id": "p59-mag",
+      "url": "https://mediacentre.magairports.com/record-june-for-uks-largest-airports-group/",
+      "digest": "b9e79c85d3d91693df658c9b8410723153ce05a5be9598a582f6c92e26e6027f",
+      "kind": "conditional_prior_captures",
+      "locator": "Headline traffic",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "retained exact prior pin; effective owner record required; no live admission inferred"
+    },
+    {
+      "origin": "Wave02 retained/conditional_prior_captures",
+      "id": "p510-menzies",
+      "url": "https://menziesaviation.com/services/",
+      "digest": "7ee23de16b623a2d329737f599593f172f4057690847762cda49e1c76109fea2",
+      "kind": "conditional_prior_captures",
+      "locator": "Aviation services",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "retained exact prior pin; effective owner record required; no live admission inferred"
+    },
+    {
+      "origin": "Wave02 retained/conditional_prior_captures",
+      "id": "p510-caa",
+      "url": "https://www.caa.co.uk/about-us/the-civil-aviation-authority/",
+      "digest": "202e1cc16b062cd708e3f442e0b32f8621362599034a657177e7263058623a28",
+      "kind": "conditional_prior_captures",
+      "locator": "Statutory authority, policies/enforcement",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "retained exact prior pin; effective owner record required; no live admission inferred"
+    },
+    {
+      "origin": "Wave02 retained/conditional_prior_captures",
+      "id": "ie1-air-fy",
+      "url": "https://s203.q4cdn.com/522538739/files/content_files/FY26-RNS-FINAL.pdf",
+      "digest": "2327f4937ddabdd21dfce2b3cce20a4075b93194d74b5e86b013ff7622d54b31",
+      "kind": "conditional_prior_captures",
+      "locator": "Printed pp2–3 and results",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "retained exact prior pin; effective owner record required; no live admission inferred"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "SRC-AV-AR25",
+      "url": "https://s203.q4cdn.com/522538739/files/doc_financials/2025/ar/easyJetARA25_DIGITAL_sm.pdf",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": "turn688120view0; turn205793view2; turn205793view3; turn630137view0",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "SRC-AV-IATA26",
+      "url": "https://www.iata.org/en/pressroom/2026-releases/06-07-middle-east-disruptions-high-fuel-prices-halve-airline-industry-profitability",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": "turn825181view0",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "SRC-AV-CAA25",
+      "url": "https://www.caa.co.uk/newsroom/news/uk-aviation-officially-breaks-records-with-over-300m-passenger-journeys-in-2025/",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": "turn825181view2",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "SRC-AV-SAF",
+      "url": "https://www.gov.uk/government/collections/sustainable-aviation-fuel-saf-mandate",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": "turn825181view3",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "SRC-AV-RIGHTS",
+      "url": "https://www.caa.co.uk/commercial-industry/airlines/guidance-on-consumer-law-for-airlines-and-airports/",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": "turn134941view3",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "SRC-AV-AI-SAFETY",
+      "url": "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-artificial-intelligence-roadmap-20-published",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": "turn134941view2",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "SRC-AV-ICC",
+      "url": "https://www.easyjet.com/en/news/airline/story/easyjet-opens-new-ai-equipped-operations-control-centre",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": "turn205793view1",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "SRC-AV-SFP",
+      "url": "https://www.easyjet.com/en/news/airline/story/easyjet-is-all-set-to-launch-s-fleet-performance",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": "turn205793view0",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "SRC-AV-CHAT26",
+      "url": "https://www.easyjet.com/en/news/airline/story/easyjet-chatgpt-flights-package-holidays",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": "turn813765view2",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "SRC-AV-WIFI26",
+      "url": "https://www.easyjet.com/en/news/airline/article/easyjet-wifi-onboard-flights",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": "turn813765view1",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "SRC-AV-HOL26",
+      "url": "https://www.easyjet.com/en/news/holidays/article/easyjet-holidays-is-building-a-better-package-holiday",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": "turn679494search0",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "SRC-AV-OFFER26",
+      "url": "https://www.easyjet.com/en/news/airline/story/acquisition-of-easyjet-updates",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": "turn134941view0",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "SRC-AV-Q326",
+      "url": "https://corporate.easyjet.com/investors/reports-and-presentations/default.aspx",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": "turn630137search0",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "SRC-AV-EURO26",
+      "url": "https://www.eurocontrol.int/publication/eurocontrol-forecast-2026-2032",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": null,
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "V3-EJ-ICC",
+      "url": "https://www.easyjet.com/en/news/airline/story/easyjet-opens-new-ai-equipped-operations-control-centre",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": "turn132119view3; turn808765search0; turn261789view1",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "V3-EJ-OUTCOMES",
+      "url": "https://www.easyjet.com/en/news/airline/story/easyjet-listed-as-the-one-of-europes-most-innovative-companies-in-the-fortune-2026-list",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": "turn400666view1; turn460194view3",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "V3-EJ-MRO",
+      "url": "https://www.easyjet.com/en/news/airline/story/easyjet-is-all-set-to-launch-s-fleet-performance",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": "turn132119view4; turn154346view3",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "V3-UK-SAF",
+      "url": "https://www.gov.uk/government/collections/sustainable-aviation-fuel-saf-mandate",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": "turn400666view3; turn460194view0",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 retained/overlay_and_review_records",
+      "id": "V3-EJ-H126",
+      "url": "https://s203.q4cdn.com/522538739/files/doc_financials/2026/q2/1-HY26-Combined-RNS-FINAL.pdf",
+      "digest": null,
+      "kind": "overlay_and_review_records",
+      "locator": "turn934712view0",
+      "scope": "",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate overlay only; digest may be excerpt not original; URL match alone not eligibility"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "EJ26",
+      "url": "https://s203.q4cdn.com/522538739/files/content_files/FY26-RNS-FINAL.pdf",
+      "digest": "2327f4937ddabdd21dfce2b3cce20a4075b93194d74b5e86b013ff7622d54b31",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Group, airline and holidays separately",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted_prior_pin_unconfirmed"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "RYAR26",
+      "url": "https://investor.ryanair.com/wp-content/uploads/2026/06/Ryanair-2026-Annual-Report.pdf#page=4",
+      "digest": "19c79004fab6a707c69012d9cc752b944272bd59ac93cb6137b75d48e3bba306",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Global group",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "RYH127",
+      "url": "https://corporate.ryanair.com/news/ryanair-h1-pat-falls-15-to-e2-15bn-as-unhedged-oil-doubles-traffic-grows-6-at-lower-fares/",
+      "digest": "0b7c2160634217f0da493a17f7d5493ac7fe08e888db2731e171f648862a8df0",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Group",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "BA25Q",
+      "url": "https://www.iairgroup.com/media/ktnlp1jx/iag-annual-report-and-accounts-2025.pdf?pubDate=20261213#page=38",
+      "digest": null,
+      "kind": "prior research",
+      "locator": "",
+      "scope": "British Airways operating company within IAG",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "held_query_bearing_candidate"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "BAPROS",
+      "url": "https://www.iairgroup.com/media/topmysei/final-prospectus.pdf#page=123",
+      "digest": null,
+      "kind": "prior research",
+      "locator": "",
+      "scope": "BA fleet within IAG",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "held_confidentiality_notice"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "VA25",
+      "url": "https://corporate.virginatlantic.com/content/dam/corporate/annual-reports/Virgin-Atlantic-Annual-Report-2025.pdf#page=19",
+      "digest": "8cb818182b01901dcb59b1b2c26b17547b7c3b78a9e381928a8c58d2067f5e61",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Virgin Atlantic report perimeter",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted_prior_pin_unconfirmed"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "HAL25",
+      "url": "https://www.heathrow.com/content/dam/heathrow/web/common/documents/company/investor/reports-and-presentations/annual-accounts/airport-ltd/HAL_ARA_2025.pdf#page=134",
+      "digest": "d2f8633bc2243e8978129a7def9f944bdaffc2a89adfa3ac44a2cc64f9fe1d2e",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "HAL legal operating company, FRS 102; UK revenues",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "HSP25",
+      "url": "https://mediacentre.heathrow.com/pressrelease/detail/24843",
+      "digest": "26add2803a0822a1fca19e4e61ca0fb3a581d3e2cf6d2f76a7a155c8500a51ac",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Heathrow (SP) consolidated results and financing perimeters",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "H8",
+      "url": "https://www.caa.co.uk/newsroom/news/aviation-regulator-consults-on-heathrow-h8-final-proposals",
+      "digest": "a1ca0c5e2c69a302990da74fafb9b007c739b68175da5d935792e94ce5e9b89d",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Heathrow economic regulation",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "H8CAP",
+      "url": "https://www.caa.co.uk/media/vpkdlg1k/cap3301-h8-final-proposals-summary.pdf#page=5",
+      "digest": "bdf20843c1abf685419f2e2bfe3c6472fc5d931fa6dc7244b549c6666c5329af",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Heathrow economic regulation",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "LGW25",
+      "url": "https://www.mediacentre.gatwickairport.com/news/strong-2025-performance-as-investment-innovation-and-operational-excellence-positions-london-gatwick-for-future-growth-e94fa-40f32.html",
+      "digest": "e2cfa4202e9085bc66f414fbf9005313cbb82187dca57d654ef1305513254a9f",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Gatwick Airport issuer results and plans",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted_prior_pin_unconfirmed"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "LGWINV",
+      "url": "https://www.gatwickairport.com/on/demandware.static/-/Sites-Gatwick-Library/default/dweaeed2db/images/Corporate-PDFs/Reports%20financial/December%202025/Investor%20presentation%20December%202025.pdf",
+      "digest": "ad5b4efc455811659be6d6ccfe18d5d4d9b5624cc1b60d50652fe766b49238f8",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Gatwick issuer investor reporting",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "MAG26",
+      "url": "https://mediacentre.magairports.com/mag-posts-positive-annual-results-as-investment-programmes-continue-to-drive-regional-growth/",
+      "digest": "77d395d330d7192a81e0571a9f49f2b367da5a3a8a2c8717ef4b6aaa8b45d748",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "MAG group: Manchester, Stansted, East Midlands; CAVU international",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "MAGH127",
+      "url": "https://mediacentre.magairports.com/mag-delivers-strong-half-year-performance-despite-challenging-economic-backdrop/",
+      "digest": "107aa9b4e89f2712806b18d7c08fb44b647ad52f2b3b23b6143565d95aba2573",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "MAG group",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "LTN25",
+      "url": "https://mediahub.london-luton.co.uk/news/09012026/record-satisfaction-tops-landmark-year-for-lla",
+      "digest": "e012ba9bf50daf685ef763bf6028c53bcf2d8772a96f70b304e98ebbfff8e4ca",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Airport operator concession vs council-owned airport",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "NATS26",
+      "url": "https://www.nats.aero/news/nats-holdings-limited-annual-report-and-accounts-2026/",
+      "digest": "eeadd21475a171e31a14ba8c4385b980facc606651c0970ec71e355dddffd906",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "NATS Holdings consolidated",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "NATSR",
+      "url": "https://www.nats.aero/wp-content/uploads/2026/06/NATS11958_AnnualReport-2026-StrategicReport.pdf#page=14",
+      "digest": "80dac50597d81e1395541e0ed9b37e7bcd24e5bcfc95bf53c1c463c6ffed9e04",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "NATS Holdings, NERL regulated and Services distinctions",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "RR25",
+      "url": "https://www.rolls-royce.com/media/press-releases/2026/26-02-2026-rr-holdings-plc-2025-full-year-results",
+      "digest": "9c8d14a069da43b3e5bac7f62f1d251bc2ed1e3ca6fb5125a10e09f6876576f2",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Civil Aerospace segment/global MRO, group separate",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "MEN25",
+      "url": "https://menziesaviation.com/news/menzies-aviation-surpasses-3bn-revenue-as-record-expansion-powers-future-growth/",
+      "digest": "01d385a8b22c177f948dd03dab59581dfdc766b9b9fa250d9368088087650a3d",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Global aviation services group",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "MENG2",
+      "url": "https://menziesaviation.com/news/menzies-aviation-completes-largest-integration-in-its-history-and-strengthens-u-s-market-leadership/",
+      "digest": "73c5ed8641e824aa27225ff10b42fdd4f6e93deed00506f11211e882aa961fcc",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "US integration",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "MENJET",
+      "url": "https://menziesaviation.com/news/jet2-selects-menzies-aviation-at-londons-gatwick-airport-and-extends-glasgow-partnership/",
+      "digest": "b8498c6bf6ab7d808a0fcd0aefdbde798c4773972578d0a1011b2b1f4c11bf93",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "UK ground handling",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "MENWIZZ",
+      "url": "https://menziesaviation.com/news/menzies-aviation-extends-wizz-air-partnership-to-16-locations-across-europe/",
+      "digest": "1e79dfdb07cd205d193882f7c4e3717d39068bb477411859186104528639e4d5",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "European and Gatwick ground handling",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "MENCIND",
+      "url": "https://menziesaviation.com/news/menzies-aviation-pilots-ai-powered-cargo-technology-at-londons-heathrow-airport/",
+      "digest": "8caef2b480cff04cf22e682f3ed014ee3ed68bb9439aefe744c80f0e32b9ee9f",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Heathrow cargo handling",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "MENREV",
+      "url": "https://menziesaviation.com/wp-content/uploads/2026/04/Menzies-Aviation-Annual-Review-Sustainability-Report-2025.pdf#page=13",
+      "digest": "49d7e3a511d769ab03d326fd095adcf95bb28e483dba5abec7fcadf44a43813c",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Europe business; UK examples",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "MENSITES",
+      "url": "https://menziesaviation.com/wp-content/uploads/2026/05/Where-we-Operate-May-2026.pdf#page=10",
+      "digest": null,
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Global station directory with UK rows",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_unavailable_requires_revision_review"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "CAAAR",
+      "url": "https://www.caa.co.uk/publication/download/29387",
+      "digest": "8e2d5041eefb8baf38e0dd0d6af77eed419c3a69d68378a03e7ecab622688344",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "CAA regulator",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "JET26",
+      "url": "https://www.jet2plc.com/en/-/media/Jet2/Jet2plc/Jet2Plc_Redesign2025/Reports/2026/Annual_Report/2026_Jet2plc_Annual_Report_Accounts.pdf#page=10",
+      "digest": null,
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Group airline and package holiday model",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted_existing_nonroute_hold"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "LHTFIN",
+      "url": "https://www.lufthansa-technik.com/en/financials",
+      "digest": "708923be28b0a119de4ba60bddf8768dce77ee7088a0960c7e6500adc435bd03",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Global independent MRO group",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "LHTUK",
+      "url": "https://www.lufthansa-technik.com/en/ltlgs-uk",
+      "digest": "76305c5a8006e88a940e59e27c8865cde70bfe389756a36c860f48158fbdffdf",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Hayes facility, UK",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "ACS26",
+      "url": "https://www.aircharterservice.com/_assets/financial-reports/acs-annual-report-2026.pdf#page=15",
+      "digest": "4e46dcf0eacd405b475fc3ef145bbf9abfba1aaf17a5f9bc8f05a2b1ebd9a343",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "ACS Group Ltd, parent Mountfitchet Group; global",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "STSUK",
+      "url": "https://www.stsaviationgroup.com/global-aircraft-base-maintenance-services-2/",
+      "digest": "4a58f3fbed937f76cf4ba3a3f09b64f8212f9f448d213ab414202228ded6a137",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "UK facilities Birmingham, Manchester, Newquay",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "BAESEF",
+      "url": "https://www.iairgroup.com/media/iag-annual-report-and-accounts-2025-cnmv-esef.htm",
+      "digest": "5207564ffce6b27b5ca18cc00f09c4a39f7919c1fd897ed7f7678a7eda210afe",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "IAG consolidated, operating company BA reported in GBP",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "BA24",
+      "url": "https://www.iairgroup.com/media/ibblahwk/ba-fy24-signed-ara-final-signed.pdf",
+      "digest": "6e768699b0e4931858e97a5cc59e1905c370680a6539a0e3077088bb3f7f0c04",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "British Airways plc consolidated Group",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "CAA26CH",
+      "url": "https://www.caa.co.uk/publication/download/27240",
+      "digest": "a318483f1e696d923c9d90c08a57d86bf19eb2221e774ae927c79589ab8ed7b3",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "CAA statutory charging",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "CAA3324",
+      "url": "https://www.caa.co.uk/publication/download/30094",
+      "digest": "8b1f5371533bc30926a8d79502b1b2e5d06c38065c4e32e5a2b9fdd7a105a38f",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "CAA regulated charges consultation",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "RR25ALT",
+      "url": "https://www.rolls-royce.com/investors/results-reports-and-presentations/financial-results/rr-holdings-plc-2025-full-year-results.aspx",
+      "digest": "f1ccb808044a4cf6c9fc6276de58889ba4062463a5388c454d3ede92e48ff44f",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Civil Aerospace segment worldwide, underlying basis",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "RR26FULL",
+      "url": "https://www.rolls-royce.com/investors/results-reports-and-presentations/financial-results/rr-holdings-plc-2026-half-year-results.aspx",
+      "digest": "669892f8e64f1d22b3178c246b5e348ca7a05f880c85b94fdad4b7ee118fea6a",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Civil Aerospace segment worldwide, underlying basis",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "RR26H1",
+      "url": "https://www.rolls-royce.com/media/press-releases/2026/30-07-2026-rr-holdings-plc-2026-half-year-results.aspx",
+      "digest": "326839c49baf284419da0cdb586ef870b0bf6d826b970fc52a9c748b732461f8",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Civil Aerospace operating and transformation commentary",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "CARGO25",
+      "url": "https://www.iagcargo.com/en/press/iag-cargo-delivers-2025-revenues-of-eur1-238-million/",
+      "digest": "8eaffd23f1c807060ba923e56cfaa5f7404af44f23557f2afbf5dd76bf85c9d4",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "IAG Cargo global commercial business",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "CARGOH126",
+      "url": "https://www.iagcargo.com/en/press/iag-cargo-reports-h1-2026-revenue-of-eur570-million/",
+      "digest": "6554fe60b69ee8a29cb7c3bc09f7d84c6e2dcb2ca6f32273546f4fd8569b9989",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "IAG Cargo global commercial business",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "CARGONOV",
+      "url": "https://www.iagcargo.com/es/press/iag-cargo-maskargo-and-qatar-airways-cargo-reach-major-global-cargo-joint-business-milestone-with-more-than-300-destinations/",
+      "digest": "ef201f083a7ac8cca891265d4616093f539180ecaa2cd7efb561d3bd6237352f",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "IAG Cargo, MASkargo and Qatar Airways Cargo joint operation",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "Wave02 candidate catalogue",
+      "id": "CARGODEC",
+      "url": "https://www.iagcargo.com/en/magazine/one-network-more-possibilities-behind-the-global-cargo-joint-business/",
+      "digest": "2a728f68cb3800e5fe5689d57be3081e7ddce2c545a6aa04190169b8d5ed1bf5",
+      "kind": "prior research",
+      "locator": "",
+      "scope": "Joint network across partners, not IAG Cargo's owned assets",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "previous_status": "candidate_not_admitted"
+    },
+    {
+      "origin": "r2-services.py",
+      "id": "r2-service-ntt-uk",
+      "url": "https://www.nttdata.com/en-gb",
+      "digest": "5d056f34176005b533a22333de6093f95063434c21fcf87f5debf14f2133d123",
+      "kind": "owner document reference",
+      "locator": "",
+      "scope": "Customer references inspected December 2026",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "publisher": "NTT DATA",
+      "document_date": null
+    },
+    {
+      "origin": "r2-services.py",
+      "id": "r2-service-ntt-british-airways",
+      "url": "https://www.nttdata.com/en-gb/insights/case-studies/british-airways-improves-continuity-planning",
+      "digest": "5083ba9726a3bfbea790521b09a1759f8c0312e81ef47b196922c3d356fa3697",
+      "kind": "owner document reference",
+      "locator": "",
+      "scope": "Case study inspected December 2026",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "publisher": "NTT DATA",
+      "document_date": null
+    },
+    {
+      "origin": "r2-platforms.py",
+      "id": "r2-platform-salesforce-heathrow",
+      "url": "https://www.salesforce.com/news/stories/heathrow-airport-customer/",
+      "digest": "75952f3c6189a3bb48eb310b4fff2a27d6eb0989bae81bd808cbdc505f98ce6c",
+      "kind": "owner document reference",
+      "locator": "",
+      "scope": "August 2023 customer case",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "publisher": "Salesforce",
+      "document_date": "2023-08-30"
+    },
+    {
+      "origin": "r2-platforms.py",
+      "id": "r2-platform-cisco-sdwan",
+      "url": "https://www.cisco.com/site/us/en/solutions/networking/sdwan/index.html",
+      "digest": "078458a8887a7e64d0e40c67a474ccd20ee41c348da0710eceb4938ba250a058",
+      "kind": "owner document reference",
+      "locator": "",
+      "scope": "Undated product overview inspected",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "publisher": "Cisco",
+      "document_date": null
+    },
+    {
+      "origin": "r2-platforms.py",
+      "id": "r2-platform-oracle-heathrow",
+      "url": "https://www.oracle.com/uk/customers/heathrow/",
+      "digest": "dbbd10cfdabbe68a35efa9db7df44699a3e3f9c3aa6d310d632a5a785702e3b0",
+      "kind": "owner document reference",
+      "locator": "",
+      "scope": "Undated customer case inspected",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "publisher": "Oracle",
+      "document_date": null
+    },
+    {
+      "origin": "r2-customers.py",
+      "id": "r2-customer-easyjet-contact",
+      "url": "https://ukstories.microsoft.com/features/easyjets-new-ai-powered-customer-service-platform-takes-flight/",
+      "digest": "634d26a4d48d8d0049213c4533ff42c838cf0d0bac9acd1554293dada1655b70",
+      "kind": "owner document reference",
+      "locator": "",
+      "scope": "October 2026 supplier case",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "publisher": "Microsoft",
+      "document_date": "2026-10-21"
+    },
+    {
+      "origin": "public.py",
+      "id": "easyjet-h126",
+      "url": "https://s203.q4cdn.com/522538739/files/doc_financials/2026/q2/1-HY26-Combined-RNS-FINAL.pdf",
+      "digest": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+      "kind": "owner document reference",
+      "locator": "",
+      "scope": "Six months ended 31 March 2026",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "publisher": "easyJet plc",
+      "document_date": "2026-05-21"
+    },
+    {
+      "origin": "mundara_growth_facts.json",
+      "id": "ba",
+      "url": "https://mediacentre.britishairways.com/pressrelease/details/22785",
+      "digest": "35fa0bcdc028ee2171b7f70cd2346677d44a2ee4cc42b783f3fa0b6342a68988",
+      "kind": "growth dated evidence",
+      "locator": "14 May 2025, operational performance and investment account",
+      "scope": null,
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_stage": "Issuer-reported transformation"
+    },
+    {
+      "origin": "mundara_growth_facts.json",
+      "id": "capture-easyjet",
+      "url": "https://www.easyjet.com/en/news/airline/story/easyjet-chatgpt-flights-package-holidays",
+      "digest": "05d49e7e0ee94e427e6c998dd8ec4cab965d1264db7ba1017e9ef065f501cd44",
+      "kind": "growth dated evidence",
+      "locator": "Booking completion in issuer announcement",
+      "scope": "October 2026 channel launch",
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_stage": "Public factual context"
+    },
+    {
+      "origin": "mundara_growth_facts.json",
+      "id": "ej-dhl",
+      "url": "https://www.dhl.com/gb-en/home/press/press-archive/2024/dhl-appointed-by-easyjet-to-manage-ground-handling-operations-at-liverpool-airport.html",
+      "digest": "93c5c57522de2dc10675c61ddc9134b65789616d08cc112f463c0ef039c9e517",
+      "kind": "growth dated evidence",
+      "locator": "6 March 2024 announcement, opening and Bristol/Manchester extension",
+      "scope": null,
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_stage": "Supplier-reported signed contract"
+    },
+    {
+      "origin": "mundara_growth_facts.json",
+      "id": "ej-growth",
+      "url": "https://www.easyjet.com/en/news/airline/story/easyjet-opens-new-ai-equipped-operations-control-centre",
+      "digest": "a93c73ee5cad560b2e6ebbc63216b2e658b12be843eadacfcc212b66ae77ca17",
+      "kind": "growth dated evidence",
+      "locator": "22 May 2024, opening and tools description",
+      "scope": null,
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_stage": "Issuer-reported operational change"
+    },
+    {
+      "origin": "mundara_growth_facts.json",
+      "id": "ej-milan",
+      "url": "https://www.lufthansa-technik.com/en/lufthansa-technik-milan-continues-light-base-checks-for-easyjet-985e3a1269191aae",
+      "digest": "8033460a81158b3c068ac221730ea1d00b14927f9b8292f14ba39931b44a65a3",
+      "kind": "growth dated evidence",
+      "locator": "12 November 2024 announcement, opening and contracted work scope",
+      "scope": null,
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_stage": "Supplier-reported signed extension"
+    },
+    {
+      "origin": "mundara_growth_facts.json",
+      "id": "nats",
+      "url": "https://www.nats.aero/investors/business-plan/",
+      "digest": "5e84b3aebaa61492f72301015407091b5a08d9a5fb1c9d9360315cc3f2a032a4",
+      "kind": "growth dated evidence",
+      "locator": "NR28 section, submission milestone",
+      "scope": null,
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_stage": "Programme submission"
+    },
+    {
+      "origin": "mundara_growth_facts.json",
+      "id": "odf5-luton",
+      "url": "https://www.gov.uk/government/news/london-luton-airport-expansion-development-consent-decision-announced",
+      "digest": "e24705ce6198438750d4597d78ae910ad920d0206ab737c3bfc4d4b2b555d7b7",
+      "kind": "growth dated evidence",
+      "locator": "3 April 2025, Secretary of State decision",
+      "scope": null,
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_stage": "Development consent decision"
+    },
+    {
+      "origin": "mundara_growth_facts.json",
+      "id": "stansted-skylinks",
+      "url": "https://mediacentre.stanstedairport.com/farrans-appointed-to-construct-new-london-stansted-skylinks/",
+      "digest": "9ebd796e2753945a9691bccdab99ac1e1156b2941b4fa67502f0ddbe2500d412",
+      "kind": "growth dated evidence",
+      "locator": "7 August 2026 announcement, appointment, delivery scope and named executive",
+      "scope": null,
+      "bundled_lifecycle": "current",
+      "disposition": "reuse prior admitted claim only via original owner/route subject to live withdrawal",
+      "previous_stage": "Named construction appointment"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "id": "SRC-AV-AR25",
+      "url": "https://s203.q4cdn.com/522538739/files/doc_financials/2025/ar/easyJetARA25_DIGITAL_sm.pdf",
+      "digest": "5fefb3d6bc234287136892d079f5e1c1e179c8ebb2523e4ccf346fda6e2912fa",
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "Year ended 30 September 2025",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "primary_retrieved"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "id": "SRC-AV-IATA26",
+      "url": "https://www.iata.org/en/pressroom/2026-releases/06-07-middle-east-disruptions-high-fuel-prices-halve-airline-industry-profitability",
+      "digest": "9565fdbba06476c505ebd426e3b37ab9b21fdf353ba37556448d3296362bcfbd",
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "2026 global forecast; not actual results",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "primary_retrieved"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "id": "SRC-AV-CAA25",
+      "url": "https://www.caa.co.uk/newsroom/news/uk-aviation-officially-breaks-records-with-over-300m-passenger-journeys-in-2025/",
+      "digest": "dfcb43818521fe339585ad024be1d5d09d079d9538fe7c776caf4dadb24ba2a0",
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "Calendar 2025; UK and Crown Dependency airports",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "primary_retrieved"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "id": "SRC-AV-SAF",
+      "url": "https://www.gov.uk/government/collections/sustainable-aviation-fuel-saf-mandate",
+      "digest": "9e9122983fa92f83a5b5d6ce38a6c69366dbbd7187860dabbbb529a8c45b5313",
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "Policy trajectory from 2025; page updated 13 July 2026",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "primary_retrieved"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "id": "SRC-AV-RIGHTS",
+      "url": "https://www.caa.co.uk/commercial-industry/airlines/guidance-on-consumer-law-for-airlines-and-airports/",
+      "digest": "b7a98b13d7e1f5bc55115ad8d49bb38a7f87cb2bb796b51ea195bba92cddff97",
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "UK flight-specific passenger-rights guidance reviewed 9 November 2026",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "primary_retrieved"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "id": "SRC-AV-AI-SAFETY",
+      "url": "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-artificial-intelligence-roadmap-20-published",
+      "digest": "11d0e4986d69ec1178bb9c877ddd7c57d01a56f784e12dacc2727a89c8974d63",
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "2023 roadmap; not a current certification approval",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "primary_retrieved"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "id": "SRC-AV-ICC",
+      "url": "https://www.easyjet.com/en/news/airline/story/easyjet-opens-new-ai-equipped-operations-control-centre",
+      "digest": "6cdd0d89cfadde4bd145d86f249757dae30bcf4046a87a74148a68003f674337",
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "Reported launch May 2024; 2026 effectiveness unverified",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "primary_retrieved"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "id": "SRC-AV-SFP",
+      "url": "https://www.easyjet.com/en/news/airline/story/easyjet-is-all-set-to-launch-s-fleet-performance",
+      "digest": "43ac035af08c414507d0acb0f8dfae25eb0270e44937db7fec1bd21ae583cdd8",
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "Reported product launch 2023; current commercial scope unknown",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "primary_retrieved"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "id": "SRC-AV-CHAT26",
+      "url": "https://www.easyjet.com/en/news/airline/story/easyjet-chatgpt-flights-package-holidays",
+      "digest": "18407c0d3ee1302b5f870ede4663dd7a062bad8b3a3c0324ebe208ebc33880e9",
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "October 2026 channel launch",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "primary_retrieved"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "id": "SRC-AV-WIFI26",
+      "url": "https://www.easyjet.com/en/news/airline/article/easyjet-wifi-onboard-flights",
+      "digest": "a09b3ce3feca236690d9615e39dbaa9ea6ae84de70d0f92f673cb072f2aa2f06",
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "Plan: first half 2027 to early 2028; not deployed fleet-wide",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "primary_retrieved"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "id": "SRC-AV-HOL26",
+      "url": "https://www.easyjet.com/en/news/holidays/article/easyjet-holidays-is-building-a-better-package-holiday",
+      "digest": "86ab9003a3b50a2a2b6fbc3aff09baad3bfc445ef02b6247c3dcd481ac27e990",
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "WTM 2026 management description",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "primary_retrieved"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "id": "SRC-AV-OFFER26",
+      "url": "https://www.easyjet.com/en/news/airline/story/acquisition-of-easyjet-updates",
+      "digest": "5d10b1172b46c175df6917ad52e8080be177af1edfe38a1d7843c3c7ee4cbb98",
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "Reported recommended acquisition; expected completion Q1 calendar 2027, not confirmed",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "primary_retrieved"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "id": "SRC-AV-Q326",
+      "url": "https://corporate.easyjet.com/investors/reports-and-presentations/default.aspx",
+      "digest": "550c6aca2a48e2802f879e9e94ded544b5ae8a7c7445dfc96fb566457a26780c",
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "Quarter ended 30 June 2026; not full-year 2026",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "primary_retrieved"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "id": "SRC-AV-EURO26",
+      "url": "https://www.eurocontrol.int/publication/eurocontrol-forecast-2026-2032",
+      "digest": null,
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "Autumn 2026 forecast",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "citation_only"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "id": "V3-EJ-ICC",
+      "url": "https://www.easyjet.com/en/news/airline/story/easyjet-opens-new-ai-equipped-operations-control-centre",
+      "digest": "c34f5999916619ffaf597ea1ce75ccbb66bdc92b00925fbe2c58f5084c087247",
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "ICC announcement, May 2024",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "primary_retrieved"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "id": "V3-EJ-OUTCOMES",
+      "url": "https://www.easyjet.com/en/news/airline/story/easyjet-listed-as-the-one-of-europes-most-innovative-companies-in-the-fortune-2026-list",
+      "digest": "457af8d1d8e18b571cebeaa5651352a1f0aa8539636c88420b4f2de04bd25200",
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "Qualitative year-on-year company statement, June 2026",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "primary_retrieved"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "id": "V3-EJ-MRO",
+      "url": "https://www.easyjet.com/en/news/airline/story/easyjet-is-all-set-to-launch-s-fleet-performance",
+      "digest": "10b3113e95e047fb272ff0377a7f6bd05328c64e4c22d810d0e504826bdc6ff8",
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "Maintenance platform launch, November 2023",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "primary_retrieved"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "id": "V3-UK-SAF",
+      "url": "https://www.gov.uk/government/collections/sustainable-aviation-fuel-saf-mandate",
+      "digest": "1d3162246e4e1acb6de0f8b30f594ee390e604d73e97f6a4758c4e6d0d322933",
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "UK supply obligation; collection updated July 2026",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "primary_retrieved"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "id": "V3-EJ-H126",
+      "url": "https://s203.q4cdn.com/522538739/files/doc_financials/2026/q2/1-HY26-Combined-RNS-FINAL.pdf",
+      "digest": "1c80ba9954539238ffb71e05dd64e1801c991befbfb39541a1e3fef28fe8a155",
+      "kind": "benchmark source",
+      "locator": "",
+      "scope": "Six months ended 31 March 2026; H1 FY25 comparator",
+      "bundled_lifecycle": "not listed / digest not exact",
+      "disposition": "retain as conditional/held candidate; no admission",
+      "verification": "primary_retrieved"
+    }
+  ],
+  "claim_and_relationship_pointers": [
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-EJ01",
+      "source_refs": "EJ26",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-EJ02",
+      "source_refs": "EJ26",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-EJ03",
+      "source_refs": "EJ26",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-EJ04",
+      "source_refs": "EJ26",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-EJ05",
+      "source_refs": "EJ26",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-EJ06",
+      "source_refs": "EJ26",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-EJ07",
+      "source_refs": "EJ26",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-RY01",
+      "source_refs": "RYAR26",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-RY02",
+      "source_refs": "RYAR26",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-RY03",
+      "source_refs": "RYH127",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-RY04",
+      "source_refs": "RYH127",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-BA01",
+      "source_refs": "BA25Q",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-BA02",
+      "source_refs": "BAPROS",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-VA01",
+      "source_refs": "VA25",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-VA02",
+      "source_refs": "VA25",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-VA03",
+      "source_refs": "VA25",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-LHR01",
+      "source_refs": "HAL25",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-LHR02",
+      "source_refs": "HAL25",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-LHR03",
+      "source_refs": "HSP25",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-LHR04",
+      "source_refs": "HSP25",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-H801",
+      "source_refs": "H8",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-H802",
+      "source_refs": "H8CAP",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-LGW01",
+      "source_refs": "LGW25",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-LGW02",
+      "source_refs": "LGW25",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-LGW03",
+      "source_refs": "LGWINV",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-LGW04",
+      "source_refs": "LGWINV",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-MAG01",
+      "source_refs": "MAG26",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-MAG02",
+      "source_refs": "MAG26",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-STN01",
+      "source_refs": "MAG26",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-MAG03",
+      "source_refs": "MAGH127",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-LTN01",
+      "source_refs": "LTN25",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-LTN02",
+      "source_refs": "LTN25",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-NATS01",
+      "source_refs": "NATSR",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-NATS02",
+      "source_refs": "NATSR",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-NATS03",
+      "source_refs": "NATSR",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-RR01",
+      "source_refs": "RR25",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-RR02",
+      "source_refs": "RR25",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-MEN01",
+      "source_refs": "MEN25",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-MEN02",
+      "source_refs": "MENG2",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-MEN03",
+      "source_refs": "MENJET",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-MEN04",
+      "source_refs": "MENWIZZ",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-MEN05",
+      "source_refs": "MENCIND",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-MEN06",
+      "source_refs": "MENREV",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-MEN07",
+      "source_refs": "MENSITES",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-JET01",
+      "source_refs": "JET26",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-JET02",
+      "source_refs": "JET26",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-LHT01",
+      "source_refs": "LHTFIN",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-LHT02",
+      "source_refs": "LHTUK",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-ACS01",
+      "source_refs": "ACS26",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-ACS02",
+      "source_refs": "ACS26",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-STS01",
+      "source_refs": "STSUK",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-BA03",
+      "source_refs": "BAESEF",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-BA04",
+      "source_refs": "BA24",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-BA05",
+      "source_refs": "BA24",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-BA06",
+      "source_refs": "BAESEF",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-CAA01",
+      "source_refs": "CAAAR",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-CAA02",
+      "source_refs": "CAAAR",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-CAA03",
+      "source_refs": "CAAAR",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-CAA04",
+      "source_refs": "CAAAR",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-CAA05",
+      "source_refs": "CAA26CH",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-CAA06",
+      "source_refs": "CAA3324",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-H803",
+      "source_refs": "H8CAP",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-RR03",
+      "source_refs": "RR25ALT",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-RR04",
+      "source_refs": "RR26FULL",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-RR05",
+      "source_refs": "RR26FULL",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-RR06",
+      "source_refs": "RR26H1",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-CG01",
+      "source_refs": "CARGO25",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-CG02",
+      "source_refs": "CARGOH126",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-CG03",
+      "source_refs": "CARGOH126",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-CG04",
+      "source_refs": "CARGONOV",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "Wave02",
+      "claim_or_relationship_id": "AV02-CG05",
+      "source_refs": "CARGODEC",
+      "kind": "prior candidate/hold; no recertification"
+    },
+    {
+      "origin": "r2-services.py",
+      "claim_or_relationship_id": "r2-service-ntt-uk-clients",
+      "source_refs": "r2-service-ntt-uk",
+      "kind": "retained claim"
+    },
+    {
+      "origin": "r2-services.py",
+      "claim_or_relationship_id": "r2-service-ntt-british-airways",
+      "source_refs": "r2-service-ntt-british-airways",
+      "kind": "retained claim"
+    },
+    {
+      "origin": "r2-services.py",
+      "claim_or_relationship_id": "r2-ntt-british-airways",
+      "source_refs": "r2-service-ntt-british-airways",
+      "kind": "retained relationship"
+    },
+    {
+      "origin": "r2-platforms.py",
+      "claim_or_relationship_id": "r2-platform-salesforce-heathrow-heathrow",
+      "source_refs": "r2-platform-salesforce-heathrow",
+      "kind": "retained claim"
+    },
+    {
+      "origin": "r2-platforms.py",
+      "claim_or_relationship_id": "r2-platform-cisco-sdwan-offer",
+      "source_refs": "r2-platform-cisco-sdwan",
+      "kind": "retained claim"
+    },
+    {
+      "origin": "r2-platforms.py",
+      "claim_or_relationship_id": "r2-platform-cisco-sdwan-nestle",
+      "source_refs": "r2-platform-cisco-sdwan",
+      "kind": "retained claim"
+    },
+    {
+      "origin": "r2-platforms.py",
+      "claim_or_relationship_id": "r2-platform-cisco-sdwan-united",
+      "source_refs": "r2-platform-cisco-sdwan",
+      "kind": "retained claim"
+    },
+    {
+      "origin": "r2-platforms.py",
+      "claim_or_relationship_id": "r2-platform-oracle-heathrow-case",
+      "source_refs": "r2-platform-oracle-heathrow",
+      "kind": "retained claim"
+    },
+    {
+      "origin": "r2-platforms.py",
+      "claim_or_relationship_id": "r2-platform-salesforce-heathrow-programme",
+      "source_refs": "r2-platform-salesforce-heathrow-heathrow",
+      "kind": "retained relationship"
+    },
+    {
+      "origin": "r2-platforms.py",
+      "claim_or_relationship_id": "r2-platform-oracle-heathrow-programme",
+      "source_refs": "r2-platform-oracle-heathrow-case",
+      "kind": "retained relationship"
+    },
+    {
+      "origin": "r2-customers.py",
+      "claim_or_relationship_id": "r2-customer-easyjet-contact",
+      "source_refs": "r2-customer-easyjet-contact",
+      "kind": "retained claim"
+    },
+    {
+      "origin": "r2-customers.py",
+      "claim_or_relationship_id": "easyjet-contact",
+      "source_refs": "r2-customer-easyjet-contact",
+      "kind": "retained relationship"
+    },
+    {
+      "origin": "public.py",
+      "claim_or_relationship_id": "easyjet-h126-units",
+      "source_refs": "easyjet-h126",
+      "kind": "retained claim"
+    },
+    {
+      "origin": "public.py",
+      "claim_or_relationship_id": "easyjet-h126-customer",
+      "source_refs": "easyjet-h126",
+      "kind": "retained claim"
+    },
+    {
+      "origin": "public.py",
+      "claim_or_relationship_id": "easyjet-h126-liquidity",
+      "source_refs": "easyjet-h126",
+      "kind": "retained claim"
+    },
+    {
+      "origin": "public.py",
+      "claim_or_relationship_id": "easyjet-h126-fleet",
+      "source_refs": "easyjet-h126",
+      "kind": "retained claim"
+    },
+    {
+      "origin": "mundara_growth_facts.json",
+      "claim_or_relationship_id": "ba",
+      "source_refs": "https://mediacentre.britishairways.com/pressrelease/details/22785",
+      "kind": "retained dated observation"
+    },
+    {
+      "origin": "mundara_growth_facts.json",
+      "claim_or_relationship_id": "capture-easyjet",
+      "source_refs": "https://www.easyjet.com/en/news/airline/story/easyjet-chatgpt-flights-package-holidays",
+      "kind": "retained dated observation"
+    },
+    {
+      "origin": "mundara_growth_facts.json",
+      "claim_or_relationship_id": "ej-dhl",
+      "source_refs": "https://www.dhl.com/gb-en/home/press/press-archive/2024/dhl-appointed-by-easyjet-to-manage-ground-handling-operations-at-liverpool-airport.html",
+      "kind": "retained dated observation"
+    },
+    {
+      "origin": "mundara_growth_facts.json",
+      "claim_or_relationship_id": "ej-growth",
+      "source_refs": "https://www.easyjet.com/en/news/airline/story/easyjet-opens-new-ai-equipped-operations-control-centre",
+      "kind": "retained dated observation"
+    },
+    {
+      "origin": "mundara_growth_facts.json",
+      "claim_or_relationship_id": "ej-milan",
+      "source_refs": "https://www.lufthansa-technik.com/en/lufthansa-technik-milan-continues-light-base-checks-for-easyjet-985e3a1269191aae",
+      "kind": "retained dated observation"
+    },
+    {
+      "origin": "mundara_growth_facts.json",
+      "claim_or_relationship_id": "nats",
+      "source_refs": "https://www.nats.aero/investors/business-plan/",
+      "kind": "retained dated observation"
+    },
+    {
+      "origin": "mundara_growth_facts.json",
+      "claim_or_relationship_id": "odf5-luton",
+      "source_refs": "https://www.gov.uk/government/news/london-luton-airport-expansion-development-consent-decision-announced",
+      "kind": "retained dated observation"
+    },
+    {
+      "origin": "mundara_growth_facts.json",
+      "claim_or_relationship_id": "stansted-skylinks",
+      "source_refs": "https://mediacentre.stanstedairport.com/farrans-appointed-to-construct-new-london-stansted-skylinks/",
+      "kind": "retained dated observation"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-ECON",
+      "source_refs": [
+        "SRC-AV-IATA26"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-MARKET",
+      "source_refs": [
+        "SRC-AV-CAA25"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-SAF",
+      "source_refs": [
+        "SRC-AV-SAF"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-RIGHTS",
+      "source_refs": [
+        "SRC-AV-RIGHTS"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-SAFETY",
+      "source_refs": [
+        "SRC-AV-AI-SAFETY"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REVENUE",
+      "source_refs": [
+        "SRC-AV-AR25"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-PROFIT",
+      "source_refs": [
+        "SRC-AV-AR25"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-FLEET",
+      "source_refs": [
+        "SRC-AV-AR25"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-NETWORK",
+      "source_refs": [
+        "SRC-AV-AR25"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-STRATEGY",
+      "source_refs": [
+        "SRC-AV-AR25"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-DIGITAL",
+      "source_refs": [
+        "SRC-AV-AR25"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-PROCUREMENT",
+      "source_refs": [
+        "SRC-AV-AR25"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-FUEL",
+      "source_refs": [
+        "SRC-AV-AR25"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-PEERS",
+      "source_refs": [
+        "SRC-AV-AR25"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-SUPPLY-RATING",
+      "source_refs": [
+        "SRC-AV-AR25"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-ICC",
+      "source_refs": [
+        "SRC-AV-ICC"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-MRO",
+      "source_refs": [
+        "SRC-AV-SFP"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-CHAT",
+      "source_refs": [
+        "SRC-AV-CHAT26"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-WIFI",
+      "source_refs": [
+        "SRC-AV-WIFI26"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-HOLIDAYS",
+      "source_refs": [
+        "SRC-AV-HOL26"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-OWNERSHIP",
+      "source_refs": [
+        "SRC-AV-OFFER26"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-Q3",
+      "source_refs": [
+        "SRC-AV-Q326"
+      ],
+      "kind": "benchmark claims"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-MRO",
+      "source_refs": [
+        "AV-MRO"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-CHAT",
+      "source_refs": [
+        "AV-CHAT"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-WIFI",
+      "source_refs": [
+        "AV-WIFI"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-PESTLE-P-AV-CAP-NETWORK",
+      "source_refs": [
+        "AV-ECON"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-PESTLE-P-AV-CAP-OPS",
+      "source_refs": [
+        "AV-ECON"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-PESTLE-E-AV-CAP-NETWORK",
+      "source_refs": [
+        "AV-ECON",
+        "AV-Q3"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-PESTLE-E-AV-CAP-OPS",
+      "source_refs": [
+        "AV-ECON",
+        "AV-Q3"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-PESTLE-S-AV-CAP-SERVICE",
+      "source_refs": [
+        "AV-MARKET",
+        "AV-RIGHTS"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-PESTLE-S-AV-CAP-DIGITAL",
+      "source_refs": [
+        "AV-MARKET",
+        "AV-RIGHTS"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-PESTLE-T-AV-CAP-DATA",
+      "source_refs": [
+        "AV-SAFETY",
+        "AV-CHAT",
+        "AV-ICC"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-PESTLE-T-AV-CAP-DIGITAL",
+      "source_refs": [
+        "AV-SAFETY",
+        "AV-CHAT",
+        "AV-ICC"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-PESTLE-L-AV-CAP-OPS",
+      "source_refs": [
+        "AV-SAFETY",
+        "AV-RIGHTS"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-PESTLE-L-AV-CAP-SERVICE",
+      "source_refs": [
+        "AV-SAFETY",
+        "AV-RIGHTS"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-PESTLE-ENV-AV-CAP-SUSTAIN",
+      "source_refs": [
+        "AV-SAF",
+        "AV-FUEL"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-PESTLE-ENV-AV-CAP-PROCURE",
+      "source_refs": [
+        "AV-SAF",
+        "AV-FUEL"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-FORCE-RIVALRY-AV-CAP-NETWORK",
+      "source_refs": [
+        "AV-PEERS",
+        "AV-ECON"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-FORCE-BUYER-AV-CAP-DIGITAL",
+      "source_refs": [
+        "AV-MARKET",
+        "AV-CHAT"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-FORCE-BUYER-AV-CAP-SERVICE",
+      "source_refs": [
+        "AV-MARKET",
+        "AV-CHAT"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-FORCE-SUPPLIER-AV-CAP-MRO",
+      "source_refs": [
+        "AV-FLEET",
+        "AV-MRO",
+        "AV-FUEL"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-FORCE-SUPPLIER-AV-CAP-PROCURE",
+      "source_refs": [
+        "AV-FLEET",
+        "AV-MRO",
+        "AV-FUEL"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-FORCE-ENTRY-AV-CAP-NETWORK",
+      "source_refs": [
+        "AV-FLEET",
+        "AV-SAFETY"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-FORCE-ENTRY-AV-CAP-OPS",
+      "source_refs": [
+        "AV-FLEET",
+        "AV-SAFETY"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-FORCE-SUBSTITUTE-AV-CAP-NETWORK",
+      "source_refs": [
+        "AV-NETWORK",
+        "AV-MARKET"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-VC-PLAN-AV-CAP-NETWORK",
+      "source_refs": [
+        "AV-NETWORK",
+        "AV-STRATEGY"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-VC-SELL-AV-CAP-DIGITAL",
+      "source_refs": [
+        "AV-CHAT",
+        "AV-HOLIDAYS"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-VC-SELL-AV-CAP-HOLIDAYS",
+      "source_refs": [
+        "AV-CHAT",
+        "AV-HOLIDAYS"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-VC-PREPARE-AV-CAP-MRO",
+      "source_refs": [
+        "AV-FLEET",
+        "AV-MRO",
+        "AV-ICC"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-VC-PREPARE-AV-CAP-OPS",
+      "source_refs": [
+        "AV-FLEET",
+        "AV-MRO",
+        "AV-ICC"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-VC-TURN-AV-CAP-OPS",
+      "source_refs": [
+        "AV-NETWORK",
+        "AV-ICC"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-VC-FLY-AV-CAP-OPS",
+      "source_refs": [
+        "AV-ICC",
+        "AV-SAFETY"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-VC-FLY-AV-CAP-SERVICE",
+      "source_refs": [
+        "AV-ICC",
+        "AV-SAFETY"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-VC-SERVE-AV-CAP-SERVICE",
+      "source_refs": [
+        "AV-RIGHTS",
+        "AV-DIGITAL"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-VC-SERVE-AV-CAP-DIGITAL",
+      "source_refs": [
+        "AV-RIGHTS",
+        "AV-DIGITAL"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-VC-FULFIL-AV-CAP-HOLIDAYS",
+      "source_refs": [
+        "AV-HOLIDAYS"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-VC-IMPROVE-AV-CAP-SUSTAIN",
+      "source_refs": [
+        "AV-FUEL",
+        "AV-PROCUREMENT"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-AV-VC-IMPROVE-AV-CAP-DATA",
+      "source_refs": [
+        "AV-FUEL",
+        "AV-PROCUREMENT"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-001-AV-CAP-OPS",
+      "source_refs": [
+        "AV-ICC",
+        "AV-DIGITAL",
+        "AV-RIGHTS"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-001-AV-CAP-DATA",
+      "source_refs": [
+        "AV-ICC",
+        "AV-DIGITAL",
+        "AV-RIGHTS"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-001-AV-CAP-SERVICE",
+      "source_refs": [
+        "AV-ICC",
+        "AV-DIGITAL",
+        "AV-RIGHTS"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-001-AV-PROG-ICC",
+      "source_refs": [
+        "AV-ICC",
+        "AV-DIGITAL",
+        "AV-RIGHTS"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-002-AV-CAP-DIGITAL",
+      "source_refs": [
+        "AV-CHAT"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-002-AV-CAP-DATA",
+      "source_refs": [
+        "AV-CHAT"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-002-AV-PROG-CHANNEL",
+      "source_refs": [
+        "AV-CHAT"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-003-AV-CAP-HOLIDAYS",
+      "source_refs": [
+        "AV-HOLIDAYS",
+        "AV-STRATEGY",
+        "AV-CHAT"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-003-AV-CAP-SERVICE",
+      "source_refs": [
+        "AV-HOLIDAYS",
+        "AV-STRATEGY",
+        "AV-CHAT"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-003-AV-CAP-DATA",
+      "source_refs": [
+        "AV-HOLIDAYS",
+        "AV-STRATEGY",
+        "AV-CHAT"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-003-AV-PROG-HOLIDAYS",
+      "source_refs": [
+        "AV-HOLIDAYS",
+        "AV-STRATEGY",
+        "AV-CHAT"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-004-AV-CAP-DIGITAL",
+      "source_refs": [
+        "AV-WIFI",
+        "AV-PROCUREMENT"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-004-AV-CAP-OPS",
+      "source_refs": [
+        "AV-WIFI",
+        "AV-PROCUREMENT"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-004-AV-CAP-PROCURE",
+      "source_refs": [
+        "AV-WIFI",
+        "AV-PROCUREMENT"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-004-AV-PROG-CONNECT",
+      "source_refs": [
+        "AV-WIFI",
+        "AV-PROCUREMENT"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-005-AV-CAP-MRO",
+      "source_refs": [
+        "AV-FLEET",
+        "AV-MRO",
+        "AV-SAFETY"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-005-AV-CAP-DATA",
+      "source_refs": [
+        "AV-FLEET",
+        "AV-MRO",
+        "AV-SAFETY"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-005-AV-PROG-FLEET",
+      "source_refs": [
+        "AV-FLEET",
+        "AV-MRO",
+        "AV-SAFETY"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-006-AV-CAP-SUSTAIN",
+      "source_refs": [
+        "AV-FUEL",
+        "AV-SAF",
+        "AV-SUPPLY-RATING"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-006-AV-CAP-PROCURE",
+      "source_refs": [
+        "AV-FUEL",
+        "AV-SAF",
+        "AV-SUPPLY-RATING"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-006-AV-CAP-DATA",
+      "source_refs": [
+        "AV-FUEL",
+        "AV-SAF",
+        "AV-SUPPLY-RATING"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Assessment-Overlay.json",
+      "claim_or_relationship_id": "AV-REL-RCO-EJ-006-AV-PROG-FUEL",
+      "source_refs": [
+        "AV-FUEL",
+        "AV-SAF",
+        "AV-SUPPLY-RATING"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "RC-56374d003b09340d7372",
+      "source_refs": [],
+      "kind": "benchmark claim_reviews"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "RC-388455ecff31896735f0",
+      "source_refs": [],
+      "kind": "benchmark claim_reviews"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "RC-74a1783c73a3a9397160",
+      "source_refs": [],
+      "kind": "benchmark claim_reviews"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "RC-e480c6bd1e1034b6f383",
+      "source_refs": [],
+      "kind": "benchmark claim_reviews"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "RC-0fd9815a2165c9f6a50c",
+      "source_refs": [],
+      "kind": "benchmark claim_reviews"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "RC-40a07c81d346f3525a4d",
+      "source_refs": [],
+      "kind": "benchmark claim_reviews"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "RC-81dbc35a0963e713e550",
+      "source_refs": [],
+      "kind": "benchmark claim_reviews"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "RC-19c6c169b003c88e7bac",
+      "source_refs": [],
+      "kind": "benchmark claim_reviews"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "obs-v1-56374d003b09340d73725c1d29d29239a95aa4d76d5120b5d36a5b6232f13faa",
+      "source_refs": "V3-EJ-ICC",
+      "kind": "benchmark observations"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "obs-v1-388455ecff31896735f0d15033b0e70d0af04d209af1396c317c5e93668e1d44",
+      "source_refs": "V3-EJ-ICC",
+      "kind": "benchmark observations"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "obs-v1-74a1783c73a3a9397160f8a7d1cafa28dcf82d7de18106bb99d4331586dc8f92",
+      "source_refs": "V3-EJ-MRO",
+      "kind": "benchmark observations"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "obs-v1-e480c6bd1e1034b6f3837f019287eb76de4328cc546b357bc5fe447ea23f7d96",
+      "source_refs": "V3-EJ-MRO",
+      "kind": "benchmark observations"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "obs-v1-0fd9815a2165c9f6a50ce8cd4e282c40a05b188dd2a2c990055c657295f382a1",
+      "source_refs": "V3-UK-SAF",
+      "kind": "benchmark observations"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "obs-v1-40a07c81d346f3525a4d52fb64f50e5a028747aef5ad36c1f79be8acb2b65425",
+      "source_refs": "V3-EJ-OUTCOMES",
+      "kind": "benchmark observations"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "obs-v1-81dbc35a0963e713e55004efb49a44a1e51422e2dbc8cea9cd0477cb0a3151fd",
+      "source_refs": "V3-EJ-H126",
+      "kind": "benchmark observations"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "obs-v1-19c6c169b003c88e7bac6320320ef0ba48415943274e9bdb2d1f85ca7d0df22e",
+      "source_refs": "V3-EJ-H126",
+      "kind": "benchmark observations"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "V3-EJ-MRO-FACT",
+      "source_refs": [
+        "RC-e480c6bd1e1034b6f383"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "V3-EJ-ICC-MAP",
+      "source_refs": [
+        "RC-56374d003b09340d7372",
+        "RC-388455ecff31896735f0"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "V3-EJ-MRO-DEPENDENCY",
+      "source_refs": [
+        "RC-74a1783c73a3a9397160",
+        "RC-e480c6bd1e1034b6f383"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "V3-EJ-OUTCOME",
+      "source_refs": [
+        "RC-56374d003b09340d7372",
+        "RC-388455ecff31896735f0",
+        "RC-40a07c81d346f3525a4d",
+        "RC-81dbc35a0963e713e550",
+        "RC-19c6c169b003c88e7bac"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "V3-EJ-SAF-APPLICABILITY",
+      "source_refs": [
+        "RC-0fd9815a2165c9f6a50c"
+      ],
+      "kind": "benchmark relationships"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "EJ-UNDERSTAND-ICC",
+      "source_refs": [
+        "RC-56374d003b09340d7372",
+        "RC-388455ecff31896735f0",
+        "RC-40a07c81d346f3525a4d"
+      ],
+      "kind": "benchmark conclusions"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "EJ-UNDERSTAND-MRO",
+      "source_refs": [
+        "RC-74a1783c73a3a9397160",
+        "RC-e480c6bd1e1034b6f383"
+      ],
+      "kind": "benchmark conclusions"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "EJ-UNDERSTAND-SAF",
+      "source_refs": [
+        "RC-0fd9815a2165c9f6a50c"
+      ],
+      "kind": "benchmark conclusions"
+    },
+    {
+      "origin": "av-Understanding-Review.json",
+      "claim_or_relationship_id": "EJ-UNDERSTAND-H126",
+      "source_refs": [
+        "RC-81dbc35a0963e713e550",
+        "RC-19c6c169b003c88e7bac"
+      ],
+      "kind": "benchmark conclusions"
+    }
+  ],
+  "live_check": "Bundled exact matching across all 304 lifecycle entries; live source/withdrawal and claim owner permission unavailable. No new eligible claims. Reused these scoped lineages as baselines and dedup keys, Wave02 ecosystem remains intact.",
+  "dedup": "Exact URL+digest for revisions; prior source IDs and original claim boundaries; shared BA/LHR and Heathrow/NATS candidate group counted once. New candidate IDs represent incremental observation groups, not individual scalars."
+}

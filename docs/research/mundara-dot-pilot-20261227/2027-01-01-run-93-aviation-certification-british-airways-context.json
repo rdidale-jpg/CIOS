@@ -1,0 +1,462 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R93-BA",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R93-BA-C001",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F02",
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-M05",
+        "R75-BA-M01",
+        "R75-BA-P01",
+        "R75-BA-P02"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-BA-S-loyalty",
+          "location": "PDF p107 table, FY25, IAG Loyalty / Loyalty / Holidays columns and commentary on revenue and cost drivers; p114 division remit"
+        }
+      ],
+      "text": "Reported facts: FY2025 IAG Loyalty segment (not British Airways Plc or BA operating-company segment, global/segment basis, not UK GVA), year ending 2025-12-31, EUR million. External revenue 2,652 (passenger 1,181, other 1,471); IAG intersegment revenue 389; segment revenue 3,041; cost of sales 2,203, employee costs 120, depreciation/amortisation 33, other overheads 137; reported operating profit 548, same before exceptional items. The two displayed division external revenue splits were Loyalty 1,615 (passenger 1,165 plus other 450) and Holidays 1,037 (passenger 16 plus other 1,021); reported operating profits 437 and 111 respectively. Supplemental divisional columns are management presentation, not separately audited statements. The actual reported values are preserved as adjacent IAG segment context rather than misbinding a closed row to BA Plc; see separate reconciliation exception."
+    },
+    {
+      "id": "R93-BA-C002",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F02",
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-M05",
+        "R75-BA-P02"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-BA-S-loyalty",
+          "location": "PDF p107 table and bottom note on supplemental detail; p109 translation/APM comparison"
+        }
+      ],
+      "text": "FY2025 p107 reconciliation exception: displayed Loyalty segment revenue 2,004 and Holidays segment revenue 1,057 total 3,061, versus IAG Loyalty segment revenue 3,041; Holidays external revenue 1,037 with blank intersegment cell, not zero. Division cost-of-sales magnitudes 1,352 and 871 total 2,223 vs segment 2,203. Each displayed division P&L reconciles its own costs and operating profit (Loyalty 437, Holidays 111); group also reconciles 548, and division operating profit sum equals 548. Matching EUR20m gross revenue and cost divergence might indicate inter-division elimination, but source provides no explicit bridge; do not assert cause. Seek IAG reconciliation, exact segment/perimeter and any internal transfers independently. p109 distinguishes EUR548m IAG annual-report actual from EUR593m / GBP507m underlying pre-HMRC VAT dispute (rate 1.17 GBP:EUR); keep APM separate, no conversion of actual or ratio mixing. Closed monetary rows withheld because subject/perimeter differs, discrepancy unresolved, and review authority absent."
+    },
+    {
+      "id": "R93-BA-C003",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F04",
+        "R75-BA-F05",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F11",
+        "R75-BA-F12",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F29",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M05",
+        "R75-BA-M20",
+        "R75-BA-P04",
+        "R75-BA-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-BA-S-loyalty",
+          "location": "PDF p101 diagram, footnotes 1-3; p102 currency partners note; p104 recognition model; p105 margin roles"
+        }
+      ],
+      "text": "Reported operating mechanism: IAG airlines administer their own frequent-flyer schemes and pay IAG Loyalty to credit Avios for flying; external partners also purchase issuance for reward activity. When a member redeems, IAG Loyalty incurs the cost of providing the reward; airline inventory is made available under long-term agreements with predetermined discounted rates. IAG Loyalty says most external partner agreements last around five years and some include brand/geography/product exclusivity; this is a general portfolio statement, not BA or any partner-specific contract term. Loyalty partners using Avios (e.g. Qatar Airways, Finnair, Loganair) keep their own programme-member liability. The source describes collecting cash before redemption, IFRS 15 recognition partly at issuance (partner-dependent) and the majority at redemption; its cash/P&L example is illustrative, not actual cash or BA liabilities. Holidays sources hotel/ground components via negotiated supplier arrangements while airlines generally keep flight margin; package margin and airline demand mechanism attributed to management only. Distinguish operator, currency issuer/programme, redemption provider, partner payer, holiday packager, ground provider and customer."
+    },
+    {
+      "id": "R93-BA-C004",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F04",
+        "R75-BA-F08",
+        "R75-BA-F12",
+        "R75-BA-F18",
+        "R75-BA-F29",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M20",
+        "R75-BA-P04",
+        "R75-BA-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-BA-S-loyalty",
+          "location": "PDF p21 common platform and footnote; p23 reward availability; p99 2025 active-customer definition"
+        }
+      ],
+      "text": "IAG Loyalty describes a common loyalty platform linking airline, consumer and external partners. Seven airlines use Avios as common currency; it reports more than 125 partners and 12m annual reward seats, defined as flown sectors involving Avios including reward and Pay with Avios flights across the ecosystem, not BA standalone seats or customer count. 2025 presentation states over 10m active customers (at least one earn or redeem in previous 12 months); not BA Club active members. BA and Iberia reserve minimum reward-seat availability; Avios-only services were operated by BA, Iberia and Aer Lingus; these are issuer-reported service roles, not route-specific inventory commitments or current counts."
+    },
+    {
+      "id": "R93-BA-C005",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F04",
+        "R75-BA-F05",
+        "R75-BA-F07",
+        "R75-BA-F12",
+        "R75-BA-F21",
+        "R75-BA-F29",
+        "R75-BA-M01",
+        "R75-BA-M05",
+        "R75-BA-M13",
+        "R75-BA-M20",
+        "R75-BA-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-BA-S-loyalty",
+          "location": "PDF p52 Uber-linked BA Club chart and note 1; p16 profitability by BA Club activity and note 1; p88 IAG Loyalty profit chart and note 1"
+        }
+      ],
+      "text": "Reported FY2025 customer engagement association: BA Club members linked to Uber averaged 49 Avios-earning transactions vs 8 for unlinked members; scope includes all earn transactions across the Avios ecosystem, not Uber trip counts. IAG management groups show average Group-level profit multiples of 1x for non-enrolled airline customer, 5x for loyalty member who collects from flights, 11x for member who also collects with other Avios partners, using BA Club activity and including airline, loyalty and Holidays ground profit. Separate IAG Loyalty-specific chart reports approximately breakeven for IAG-air-only engagement and relative 2x/3x figures for broader partner use; not same profit denominator, no absolute amount, cohort sizes or causal identification. These comparisons are management methodology and association only; no BA profit, buyer intent or causal benefit claims."
+    },
+    {
+      "id": "R93-BA-C006",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F04",
+        "R75-BA-F05",
+        "R75-BA-F07",
+        "R75-BA-F10",
+        "R75-BA-F12",
+        "R75-BA-F21",
+        "R75-BA-F29",
+        "R75-BA-M01",
+        "R75-BA-M03",
+        "R75-BA-M05",
+        "R75-BA-P02",
+        "R75-BA-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-BA-S-loyalty",
+          "location": "PDF p63 customer segment metrics/footnotes; p64 complaint ratio note; p71 penetration; p73 trip research; p99 2025 metrics"
+        }
+      ],
+      "text": "Reported Holidays-division indicators: 2025 p99 describes more than 1m Holidays passengers, over 600 holiday locations, ~400 employees, ~10% operating margin and >80% Holidays revenue from BA Club members, not BA Plc group staff, margin or passenger totals. p71 displays 80% Holidays revenue from Club members and 5% Club penetration; period and customer denominator not explicit, retain alongside p99 but do not average. p63 describes 60% hotel revenue from five-star properties and around GBP2,700 average gross package revenue per booking (not margin or net revenue); UK 2025 brand-aware audience consideration for households >GBP100,000; p73 estimates BA Club members take 5–8 leisure trips/yr and around 20–30% of those trips are captured by BA Holidays. p64 reports ~99% complaint-free holidays with a 1% ratio down 20% since 2022; no actual complaint counts or denominator series. All indicator scopes, rounding, sample, dates and method caveats preserved. No closed machine row for approximate / lower-bound / unsupported or adjacent-scope measures; no UK market-share inference."
+    },
+    {
+      "id": "R93-BA-C007",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F22",
+        "R75-BA-F02",
+        "R75-BA-F10",
+        "R75-BA-F16",
+        "R75-BA-F09",
+        "R75-BA-M03",
+        "R75-BA-M20",
+        "R75-BA-P01",
+        "R75-BA-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-BA-S-loyalty",
+          "location": "PDF pp111-116 named leadership and responsibilities; p114 Andrew Flintham remit"
+        }
+      ],
+      "text": "At 3 June 2026 IAG Loyalty identified Adam Daniels as Chair and CEO (since February 2020), Andrew Flintham leading Holidays division including UK British Airways Holidays (joined October 2024), Silvia Espinosa de los Monteros de Simon customer accountability in Loyalty, Rob McDonald commercial/global currency, Darryl Cartmell CFO with strategy/transformation/legal/compliance remit, and Stephen Scott data/technology/AI accountability. These are dated IAG Loyalty roles rather than BA Plc executive appointments. No identity or current role beyond issuer evidence; avoid double-counting roles in BA reporting perimeter."
+    },
+    {
+      "id": "R93-BA-C008",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F04",
+        "R75-BA-F09",
+        "R75-BA-F11",
+        "R75-BA-F12",
+        "R75-BA-F20",
+        "R75-BA-F30",
+        "R75-BA-F29",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M19",
+        "R75-BA-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-BA-S-holidays-pay",
+          "location": "28 Feb 2023 body on option, checkout and deposits"
+        },
+        {
+          "source_id": "R93-BA-S-club-intro",
+          "location": "30 Dec 2024 announcement, effective 1 Apr 2025 offers and eligibility footnotes"
+        },
+        {
+          "source_id": "R93-BA-S-club-update",
+          "location": "5 Feb 2025 revised historical bonus offer, booking/travel dates and cabin table"
+        }
+      ],
+      "text": "Dated service changes: 28 Feb 2023 BA reported Holiday package full/part Avios payment and deposit options available to Executive Club members, not actual volumes. 30 Dec 2024 issuer announced Executive Club rebrand to British Airways Club for 1 Apr 2025; earn Tier Points based on eligible flight spend plus seat selection/baggage, one Tier Point per GBP of eligible spend (not airline-excluded taxes/fees); eligible Holidays package price and qualifying extras were included, announced uncapped. SAF and co-branded credit-card earning mechanisms were announced for specified/later dates; no current status inferred. 5 Feb 2025 replaced initial bonus offer for eligible BA-code bookings to 31 Dec 2025 and travel from 1 Apr, with opt-in and cabin bonuses 75–550 per eligible flight. These are historical programme propositions and dated mechanisms, not proven present terms, system rollout or realised loyalty benefit."
+    },
+    {
+      "id": "R93-BA-C009",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F04",
+        "R75-BA-F08",
+        "R75-BA-F11",
+        "R75-BA-F12",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F29",
+        "R75-BA-F30",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M19",
+        "R75-BA-M20",
+        "R75-BA-P04",
+        "R75-BA-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-BA-S-holidays-amex",
+          "location": "20 May 2026 opening, redemption procedure and endnote 1; BA Holidays / AmEx leadership quotes"
+        }
+      ],
+      "text": "20 May 2026 BA reported extending Companion Voucher use to eligible BA Holidays flight+hotel or flight+car package bookings paid wholly or partly with Avios. Announced promotion runs to 31 Mar 2027; eligible holder submits a short online form within 72 hours of booking and receives 25% of redeemed Avios back subject to cap and detailed T&Cs; one voucher per booking. Tier points still based on package total before Avios/voucher reductions. Issuer identifies American Express co-brand card relationship and BA Holidays package redemption route, not exact contracting legal parties or executed commercial terms. No uptake, redemption volume, underwriting, revenue, buyer intent or proof of current operation."
+    },
+    {
+      "id": "R93-BA-C010",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F04",
+        "R75-BA-F08",
+        "R75-BA-F11",
+        "R75-BA-F12",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F29",
+        "R75-BA-F30",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M19",
+        "R75-BA-M20",
+        "R75-BA-P04",
+        "R75-BA-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-BA-S-holidays-avios",
+          "location": "21 Oct 2026 opening; launch and earlier approach paragraphs; Household Account and About British Airways Holidays"
+        }
+      ],
+      "text": "On 21 Oct 2026 BA Holidays announced a change scheduled for 24 Nov 2026: BA Club members earn six Avios per GBP of whole package price, divided equally among all travellers, with individual share or household pooling (up to seven members, tier points still individual); prior model recorded flight Avios and one bonus Avios per GBP of full package for lead booker. Published release is announcement, not independent proof of implementation/current offer. BA Holidays describes partner flight input, 600 locations in 100 countries, curated hotels, car hire in partnership with Avis and Budget, transfers, activities, booking channels and 24-hour service support. Role relationship not evidence of legal counterparty or specific contract terms. Promotional examples and survey intent not actual booking economics."
+    },
+    {
+      "id": "R93-BA-C011",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F04",
+        "R75-BA-F07",
+        "R75-BA-F09",
+        "R75-BA-F21",
+        "R75-BA-F29",
+        "R75-BA-M13",
+        "R75-BA-M20",
+        "R75-BA-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-BA-S-holidays-avios",
+          "location": "Notes to editors 1; consumer survey paragraph"
+        }
+      ],
+      "text": "BA Holidays commissioned YouGov online survey with 2,063 UK adults, 24–25 Sep 2026, weighted representative UK adults aged 18+. 40% said holiday spend helping save for future travel was important, and 35% indicated strongest likelihood of using loyalty points to reduce future holiday cost. These are reported survey responses, not actual purchasing/booking behaviour, named buyers or a validated demand forecast. Source is issuer reporting commissioned research, not separately captured survey microdata. Use only qualitative customer-context route after independent review."
+    },
+    {
+      "id": "R93-BA-C012",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F09",
+        "R75-BA-F14",
+        "R75-BA-F16",
+        "R75-BA-F20",
+        "R75-BA-F30",
+        "R75-BA-M04",
+        "R75-BA-M19",
+        "R75-BA-M20",
+        "R75-BA-P06",
+        "R75-BA-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-BA-S-loyalty",
+          "location": "PDF p75 Holidays app intended launch and future features; p116 technology leadership remit"
+        }
+      ],
+      "text": "3 Jun 2026 IAG Loyalty investor day set out a Holidays app intended for H2 2026 and further features planned for 2027 (trip info, loyalty account, customer support, personalised AI travel tips). Actual launch/completion and security/access/AI performance not established. IAG Loyalty technology executive remit does not prove BA Plc technical ownership. Separate app object from BA mainline booking/travel app and do not duplicate R75-BA-16."
+    },
+    {
+      "id": "R93-BA-C013",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F05",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F19",
+        "R75-BA-F21",
+        "R75-BA-F26",
+        "R75-BA-F29",
+        "R75-BA-M01",
+        "R75-BA-M05",
+        "R75-BA-M13",
+        "R75-BA-M20",
+        "R75-BA-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-BA-S-loyalty",
+          "location": "PDF p101 reward partner mechanism; pp104-107 timing and package economics; p52 linked-member association"
+        },
+        {
+          "source_id": "R93-BA-S-holidays-amex",
+          "location": "Voucher redemption and promotional window"
+        },
+        {
+          "source_id": "R93-BA-S-holidays-avios",
+          "location": "Proposed offer and package roles"
+        }
+      ],
+      "text": "Inference, not factual admission: member incentives can connect third-party card/retail/airline transactions to airline seats and holiday bookings. Cash issuance, later redemption costs, deferred revenue, inventory capacity and supplier fulfilment can diverge in time and accounting scope, creating a material dependency requiring explicit financial and commercial reconciliation. Association across linked members cannot by itself establish marginal profitability or partner bargaining power. Require BA and IAG contract/accounting evidence, consumer-term revisions, volume/cost cohorts and counterfactual validation before Forces/PESTLE/SWOT or strategy recommendation. No opportunity, targeted buyer or invented score."
+    },
+    {
+      "id": "R93-BA-C014",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F02",
+        "R75-BA-F04",
+        "R75-BA-F05",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F12",
+        "R75-BA-F19",
+        "R75-BA-F21",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M05",
+        "R75-BA-M20",
+        "R75-BA-P04",
+        "R75-BA-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-BA-S-loyalty",
+          "location": "PDF pp101-107 flow and segment table"
+        },
+        {
+          "source_id": "R93-BA-S-holidays-amex",
+          "location": "Qualification and voucher process"
+        },
+        {
+          "source_id": "R93-BA-S-holidays-avios",
+          "location": "Package offer and partner roles"
+        }
+      ],
+      "text": "Native Inside: proposed non-width-coded role-flow graphic with lanes customer / BA airline / IAG Loyalty issuer / BA Holidays packager / hotel & ground partners / card & retail partner, showing earn, issue, redeem, flight fulfilment and ground fulfilment as distinct steps. Label each as reported rule/mechanism and effective announcement date; drill down to original locators. Landscape: ownership/reporting scope labels with IAG Loyalty and Holidays adjacent (not nested BA Plc), FY2025 segment totals and separately labelled division OP only after scope and reconciliation review. No revenue stacked chart until EUR20m divergence resolved and no proxy/relative metrics rendered as absolute. Forces: show association caveats and dated service change, no causal strength or buyer-pressure score. Use explanatory wording rather than graphic where denominator unavailable."
+    },
+    {
+      "id": "R93-BA-C015",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F02",
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F08",
+        "R75-BA-F29",
+        "R75-BA-M02",
+        "R75-BA-M05",
+        "R75-BA-P01",
+        "R75-BA-P02"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-BA-S-loyalty",
+          "location": "PDF pp105-107 package margin/segment structure and accounting scope"
+        }
+      ],
+      "text": "Research handoff to P6.1: distinguish airline transport fulfilment, loyalty financial/retail partner interface, tour-operator package assembly and hotel/ground services as functional economic roles, not official SIC divisions or national accounts. Revenue figures are global IAG reporting segment/management divisions; no UK-only attribution, no GVA, no sum of overlapping air/package/loyalty revenue; internal revenue and unresolved intra-division amounts must be considered. No ONS workbook request, no Source admission or P6.1 data mutation. P6.2 can consider role-flow explanation only as candidate with independent native evidence review."
+    },
+    {
+      "id": "R93-BA-C016",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F04",
+        "R75-BA-F12",
+        "R75-BA-F19",
+        "R75-BA-F20",
+        "R75-BA-F30",
+        "R75-BA-M13",
+        "R75-BA-M19",
+        "R75-BA-P04",
+        "R75-BA-P06"
+      ],
+      "source_refs": [],
+      "text": "Current programme T&Cs original attempt 2027-01-01T01:10:30Z returned HTTP 200 but high-demand interstitial, not terms; exact requested URL https://www.britishairways.com/content/the-british-airways-club/about-the-club/terms-and-conditions. Response digest 224c503644cd21cc2553d003a43b53fd09b89107da0c31848ac56e19fb2fafab, 8999 bytes; not source original and excluded from atomic source index. No bypass, alternate query or reliance. Independently obtain lawful current original and revision/effective dates, actual offer launch and conditions, then reconcile against dated releases."
+    },
+    {
+      "id": "R93-BA-C017",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F02",
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F11",
+        "R75-BA-F12",
+        "R75-BA-F14",
+        "R75-BA-F16",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F20",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-F29",
+        "R75-BA-F30",
+        "R75-BA-F31",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M05",
+        "R75-BA-M13",
+        "R75-BA-M19",
+        "R75-BA-M20",
+        "R75-BA-P01",
+        "R75-BA-P02",
+        "R75-BA-P03",
+        "R75-BA-P04",
+        "R75-BA-P05",
+        "R75-BA-P06",
+        "R75-BA-P07"
+      ],
+      "source_refs": [],
+      "text": "Independent next actions: establish exact legal entities and BA Plc versus BA operating company / IAG Loyalty and Holidays reporting scopes, source owner purpose/audience/rights/lifecycle, current contract and offer terms, payment/recognition/legal and data controllers, partner population and rates where lawfully evidenced, reconcile EUR20m FY2025 supplemental display; seek latest applicable interim and three comparable annual periods for exact scope, preserving BA Holidays reporting reallocation already retained. Resolve service completion and member/complaint denominators, supplier contract lifecycle and risk/cyber data without guessing. Retain original R87 all seven fields and 31/20 family/model indices plus prior FY25 legal, latest interim, query-bearing Cityflyer/Euroflyer and ONS workbook holds. Independent original, novelty, admission, canon, model, served, certification stages open; no full Twin or count."
+    }
+  ]
+}

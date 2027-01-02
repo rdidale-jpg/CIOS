@@ -1,0 +1,852 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R126-EZY",
+  "group_links": [
+    {
+      "group_id": "R126-EZY-G-AESA-COMPLAINTS-2021",
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ]
+    },
+    {
+      "group_id": "R126-EZY-G-AESA-COMPLAINTS-2022",
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ]
+    },
+    {
+      "group_id": "R126-EZY-G-AESA-COMPLAINTS-2024",
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R126-EZY-C-01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R126-EZY-G-AESA-COMPLAINTS-2021",
+        "R126-EZY-G-AESA-COMPLAINTS-2022",
+        "R126-EZY-G-AESA-COMPLAINTS-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-P01",
+        "R75-EZJ-P03",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA21",
+          "location": "Physical/printed PDF p29, Appendix II, Table 11, row EASYJET UK / EUROPE, column Nº RECLAMACIONES, displayed integer 325; footnotes *, **; p28 combined IATA code note; p3 edition date."
+        },
+        {
+          "source_id": "R126-EZY-S-AESA22",
+          "location": "Physical/printed PDF p33, Appendix II, Table 11, row EASYJET EUROPE Airlines GmbH, column Nº RECLAMACIONES, displayed integer 347; footnotes *, **; p31 2021 comparator grouping warning."
+        },
+        {
+          "source_id": "R126-EZY-S-AESA2324",
+          "location": "Physical/printed PDF p40, Appendix IV, Table 16 bis, row EASYJET EUROPE, column Nº RECLAMACIONES, displayed integer 211 (not passenger claimants 449); footnotes *, **; p3 edition correction, p5 ADR change; pp34–36 distinct 2024 operating-carrier ratios; p39 CY2023 omission under threshold."
+        }
+      ],
+      "text": "Spain regulator reporting distinguishes a common IATA UK/Europe row in 2021 from the Europe-only row in 2022 and 2024. AESA annual reports use received complaint records under passenger-rights regulations, not a count of unique people or confirmed breaches. 2021/2022 Appendix II includes transfers and multiple processing statuses; the 2024 named row has 211 complaint records and separately 449 passenger claimants. Do not aggregate or infer global group count, UK domestic performance or internal complaint state. The operating-carrier context must be retained for exact parent subject binding."
+    },
+    {
+      "id": "R126-EZY-C-02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F30",
+        "R75-EZJ-P03",
+        "R75-EZJ-P06",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA2324",
+          "location": "PDF p5 §1 introduction, procedure change"
+        },
+        {
+          "source_id": "R126-EZY-S-AESA25",
+          "location": "PDF p5 §1 introduction, coexistence through 2028-06-01"
+        }
+      ],
+      "text": "AESA 2023/24 report p5 describes a genuine procedural change: flights from 2 June 2023 use the alternative dispute resolution (RAL) channel with binding decisions for airlines; older flights continue under the informational channel. 2025 report p5 specifies coexistence through 1 June 2028 as the limit for older informational complaints. Distinguish external regulator pathway and enforceability, not internal customer-service workflow or assumed compliance."
+    },
+    {
+      "id": "R126-EZY-C-03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P07",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA2324",
+          "location": "PDF pp29–30 and caption p31 (Table 14, 2023); pp34–36 and caption p36 (Table 14 repeated, 2024): operating carrier claimant ratios per 100,000"
+        },
+        {
+          "source_id": "R126-EZY-S-AESA25",
+          "location": "PDF pp30–31 Table 14, original displayed 4,30 / 3,37 / 2,37 per 100.000; p31 footnotes"
+        }
+      ],
+      "text": "Official carrier-specific passenger claimant rates in 2023/24 are contextual only: in 2023 Europe 11.2, Switzerland 7.3, UK 4.9; 2024 Europe 10.8, Switzerland 3.1, UK 2.9 claimants per 100,000 eligible passengers. 2025 report Europe 4.30, Switzerland 3.37, UK 2.37. These are reported, not our calculations. Separate operating-carrier scope, date, chart/table original precision and legal eligibility. Third-party AENA traffic inputs credited; no raw passenger count copied into an atomic record and no reverse-engineering claimant counts. Pinned structured vocabulary has no exact per-100,000 claimant-rate predicate."
+    },
+    {
+      "id": "R126-EZY-C-04",
+      "kind": "exception",
+      "group_ids": [
+        "R126-EZY-G-AESA-COMPLAINTS-2021",
+        "R126-EZY-G-AESA-COMPLAINTS-2022",
+        "R126-EZY-G-AESA-COMPLAINTS-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F04",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P03",
+        "R75-EZJ-P07",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA2324",
+          "location": "PDF p39 Appendix III Table 15 threshold/Other group"
+        },
+        {
+          "source_id": "R126-EZY-S-AESA25",
+          "location": "PDF p33 Appendix II Table 15 admitted RAL threshold/Other group"
+        }
+      ],
+      "text": "CY2023 and CY2025 do not publish separately named easyJet carrier complaint integer rows in Tables 15 and 15 respectively; thresholds and lumped Other mean do not infer zero or any specific count. CY2025 Table 15 is RAL admitted-to-procedure counts, another distinct basis from broad received count. No interpolated datapoint. Prior 2020 AESA PDF explicitly reserves intellectual property/reproduction/storage rights so excluded entirely from index. The portal reproduction exception is attribution-based and not automatically an approved permission; independent Source rights review remains open."
+    },
+    {
+      "id": "R126-EZY-C-05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F18",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M16",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-UKRI-EZY",
+          "location": "JSON $.awardListItem.{projectTitle,projectStatus,grantRefNumber,totalGrantValue,startDate,endDate,leadOrgName,fundingOrgLongName}; $.participantValues[1].{organisationName,projectCost,grantOffer}; $.awardAdditionalData.{hasOutcomes,hasPublications,call}; $.lastPublishedUpdateDate."
+        }
+      ],
+      "text": "UKRI Gateway to Research exact award 10066117, lead participant EASYJET AIRLINE COMPANY LIMITED, Horizon Europe Guarantee; project HEAVEN named, start 2023-01-01 and end 2026-12-31. Last public record update 2026-12-02 marks Active and no outcomes/publications flagged. This is dated grant register state, not evidence of completion after period end, aircraft type certification, implementation or current CAPEX. Programme abstract identifies easyJet operating requirements role in hydrogen-engine development; no reproduction of project description, quantified benefit or realized milestone."
+    },
+    {
+      "id": "R126-EZY-C-06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-UKRI-EZY",
+          "location": "$.awardListItem.totalGrantValue and $.participantValues[1].projectCost, grantOffer; exact award participant and dates"
+        },
+        {
+          "source_id": "R126-EZY-S-UKRIDOC",
+          "location": "OpenAPI schema participantValues/projectCost and grantOffer; awardListItem/totalGrantValue"
+        }
+      ],
+      "text": "UKRI original JSON records totalGrantValue 65982 and participant grantOffer 65982; participant projectCost 94260 for EASYJET AIRLINE COMPANY LIMITED (same participant duplicated once with no monetary fields, do not double count). Publisher UI matching award displays £65,982 and £94,260 in corresponding labels, but raw UI revision is unstable, and stable JSON has no currency field. This is an identified individual award/offer/project-cost scope, not cash paid, actual spend, accounting grant income or consortium amount. Source-supplied role/financial metadata is retained only in contextual review; exact unit-bearing original and approved grant semantics required before atomic monetary candidacy."
+    },
+    {
+      "id": "R126-EZY-C-07",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F30",
+        "R75-EZJ-P04",
+        "R75-EZJ-P06",
+        "R75-EZJ-M05",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-UKRI-EZY",
+          "location": "JSON $.awardListItem.{projectTitle,projectStatus,grantRefNumber,totalGrantValue,startDate,endDate,leadOrgName,fundingOrgLongName}; $.participantValues[1].{organisationName,projectCost,grantOffer}; $.awardAdditionalData.{hasOutcomes,hasPublications,call}; $.lastPublishedUpdateDate."
+        },
+        {
+          "source_id": "R126-EZY-S-UKRIDOC",
+          "location": "OpenAPI schema participantValues projectCost, grantOffer descriptions; awardListItem totalGrantValue, startDate, endDate; defines grant offered to participant and entire grant value; no currency property."
+        }
+      ],
+      "text": "Separate UKRI grant amount original unit not exposed by stable JSON. Current GTR terms text permits attributed information/metadata reuse under OGL v3 including commercial use, but raw rights-page HTML varies; verified text on repeated captures, not a stable fact original. Current UI raw hashes likewise differed; old v2 API retired (410) and legacy host failed (503). Hold numeric grant group pending exact unit-bearing original/reviewer semantic plan. Do not treat planned cost as realized cost or the record labelled Active as current after reporting window."
+    },
+    {
+      "id": "R126-EZY-C-08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-F31",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-CH234",
+          "location": "Company 03034606; #mortgage-heading (0303 4606 0234); #mortgage-created-on; #mortgage-delivered-on; #mortgage-status; #persons-entitled-1; #mortgage-particulars asset type/mark; #mortgage-created-type MR01."
+        }
+      ],
+      "text": "Companies House exact public charge record 0303 4606 0234 for EASYJET AIRLINE COMPANY LIMITED (03034606), created 2026-01-21, delivered 2026-01-21, displays Outstanding at retrieval 2027-01-02. Named person entitled Jpa No. 353 Co., LTD.; asset type/mark A320-251N / OE-LSI. This is a dated security/counterparty role, not proof of a loan balance, lessor contract terms, current ownership, contract expiry, aircraft availability, or operating AOC. No filed document or private amounts reproduced."
+    },
+    {
+      "id": "R126-EZY-C-09",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-F31",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-CH235",
+          "location": "Company 03034606; #mortgage-heading (0303 4606 0235); #mortgage-created-on; #mortgage-delivered-on; #mortgage-status; #persons-entitled-1; #mortgage-particulars asset type/mark; #mortgage-created-type MR01."
+        }
+      ],
+      "text": "Companies House exact public charge record 0303 4606 0235 for EASYJET AIRLINE COMPANY LIMITED (03034606), created 2026-01-21, delivered 2026-01-21, displays Outstanding at retrieval 2027-01-02. Named person entitled Jpa No. 352 Co., LTD.; asset type/mark A320-200 / G-EZRT. This is a dated security/counterparty role, not proof of a loan balance, lessor contract terms, current ownership, contract expiry, aircraft availability, or operating AOC. No filed document or private amounts reproduced."
+    },
+    {
+      "id": "R126-EZY-C-10",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-F31",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-CH236",
+          "location": "Company 03034606; #mortgage-heading (0303 4606 0236); #mortgage-created-on; #mortgage-delivered-on; #mortgage-status; #persons-entitled-1; #mortgage-particulars asset type/mark; #mortgage-created-type MR01."
+        }
+      ],
+      "text": "Companies House exact public charge record 0303 4606 0236 for EASYJET AIRLINE COMPANY LIMITED (03034606), created 2026-01-23, delivered 2026-01-23, displays Outstanding at retrieval 2027-01-02. Named person entitled Jpa No. 351 Co., LTD.; asset type/mark A320-200 / OE-INE. This is a dated security/counterparty role, not proof of a loan balance, lessor contract terms, current ownership, contract expiry, aircraft availability, or operating AOC. No filed document or private amounts reproduced."
+    },
+    {
+      "id": "R126-EZY-C-11",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-F31",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-CH237",
+          "location": "Company 03034606; #mortgage-heading (0303 4606 0237); #mortgage-created-on; #mortgage-delivered-on; #mortgage-status; #persons-entitled-1; #mortgage-particulars asset type/mark; #mortgage-created-type MR01."
+        }
+      ],
+      "text": "Companies House exact public charge record 0303 4606 0237 for EASYJET AIRLINE COMPANY LIMITED (03034606), created 2026-02-20, delivered 2026-02-23, displays Outstanding at retrieval 2027-01-02. Named person entitled Hyde Park Autumn Leasing Co., LTD.; asset type/mark A320-200 / G-EZRX. This is a dated security/counterparty role, not proof of a loan balance, lessor contract terms, current ownership, contract expiry, aircraft availability, or operating AOC. No filed document or private amounts reproduced."
+    },
+    {
+      "id": "R126-EZY-C-12",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-F31",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M07",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-CH238",
+          "location": "Company 03034606; #mortgage-heading (0303 4606 0238); #mortgage-created-on; #mortgage-delivered-on; #mortgage-status; #persons-entitled-1; #mortgage-particulars asset type/mark; #mortgage-created-type MR01."
+        }
+      ],
+      "text": "Companies House exact public charge record 0303 4606 0238 for EASYJET AIRLINE COMPANY LIMITED (03034606), created 2026-03-25, delivered 2026-04-05, displays Outstanding at retrieval 2027-01-02. Named person entitled Regents Park Leasing Co., LTD.; asset type/mark A320-214 / G-EZRY. This is a dated security/counterparty role, not proof of a loan balance, lessor contract terms, current ownership, contract expiry, aircraft availability, or operating AOC. No filed document or private amounts reproduced."
+    },
+    {
+      "id": "R126-EZY-C-13",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F21",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M13",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-CHLIST",
+          "location": "h2 company identity; #company-mortgages 236 charges registered; adjacent filter summary 125 outstanding, 111 satisfied, 0 part satisfied; newest charge codes."
+        }
+      ],
+      "text": "Companies House rolling charge register snapshot at retrieval 2027-01-02 reports 236 registered, 125 Outstanding, 111 Satisfied, 0 part satisfied. This is registrar security population for Company 03034606, not number of distinct assets, aircraft, loan contracts, cash obligations, or consolidated liabilities. Five bounded current-year 2026 individual filings independently inspectible; no inference of full counterparty list or entire current financing population. No suitable pinned predicate for registered-charge population; context only."
+    },
+    {
+      "id": "R126-EZY-C-14",
+      "kind": "analysis",
+      "group_ids": [
+        "R126-EZY-G-AESA-COMPLAINTS-2021",
+        "R126-EZY-G-AESA-COMPLAINTS-2022",
+        "R126-EZY-G-AESA-COMPLAINTS-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F10",
+        "R75-EZJ-F12",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M01",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA2324",
+          "location": "Physical/printed PDF p40, Appendix IV, Table 16 bis, row EASYJET EUROPE, column Nº RECLAMACIONES, displayed integer 211 (not passenger claimants 449); footnotes *, **; p3 edition correction, p5 ADR change; pp34–36 distinct 2024 operating-carrier ratios; p39 CY2023 omission under threshold."
+        },
+        {
+          "source_id": "R126-EZY-S-AESA25",
+          "location": "Physical PDF pp30–31 Table 14 separate carrier row ratios; p33 Table 15 only named rows above 200 admitted RAL complaints; p5 procedure coexistence."
+        },
+        {
+          "source_id": "R126-EZY-S-UKRI-EZY",
+          "location": "JSON $.awardListItem.{projectTitle,projectStatus,grantRefNumber,totalGrantValue,startDate,endDate,leadOrgName,fundingOrgLongName}; $.participantValues[1].{organisationName,projectCost,grantOffer}; $.awardAdditionalData.{hasOutcomes,hasPublications,call}; $.lastPublishedUpdateDate."
+        },
+        {
+          "source_id": "R126-EZY-S-CHLIST",
+          "location": "h2 company identity; #company-mortgages 236 charges registered; adjacent filter summary 125 outstanding, 111 satisfied, 0 part satisfied; newest charge codes."
+        }
+      ],
+      "text": "The current bounded data addresses external regulatory customer-service pathways and a material aircraft/financing dependency category, not independent acceptance of enterprise economics. Published complaint counts cannot establish a trend across changing IATA perimeter and ADR regime; rates need separately reviewed definitions and independent AENA rights. The exact grant and publicly registered security roles help trace investment and capital-dependency mechanisms but cannot estimate spending, funding cost, risk score, aircraft ownership, future deployment or contract opportunity. The group-level economics gap persists."
+    },
+    {
+      "id": "R126-EZY-C-15",
+      "kind": "presentation",
+      "group_ids": [
+        "R126-EZY-G-AESA-COMPLAINTS-2021",
+        "R126-EZY-G-AESA-COMPLAINTS-2022",
+        "R126-EZY-G-AESA-COMPLAINTS-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA2324",
+          "location": "Physical/printed PDF p40, Appendix IV, Table 16 bis, row EASYJET EUROPE, column Nº RECLAMACIONES, displayed integer 211 (not passenger claimants 449); footnotes *, **; p3 edition correction, p5 ADR change; pp34–36 distinct 2024 operating-carrier ratios; p39 CY2023 omission under threshold."
+        },
+        {
+          "source_id": "R126-EZY-S-AESA25",
+          "location": "Physical PDF pp30–31 Table 14 separate carrier row ratios; p33 Table 15 only named rows above 200 admitted RAL complaints; p5 procedure coexistence."
+        },
+        {
+          "source_id": "R126-EZY-S-UKRI-EZY",
+          "location": "JSON $.awardListItem.{projectTitle,projectStatus,grantRefNumber,totalGrantValue,startDate,endDate,leadOrgName,fundingOrgLongName}; $.participantValues[1].{organisationName,projectCost,grantOffer}; $.awardAdditionalData.{hasOutcomes,hasPublications,call}; $.lastPublishedUpdateDate."
+        },
+        {
+          "source_id": "R126-EZY-S-CH238",
+          "location": "Company 03034606; #mortgage-heading (0303 4606 0238); #mortgage-created-on; #mortgage-delivered-on; #mortgage-status; #persons-entitled-1; #mortgage-particulars asset type/mark; #mortgage-created-type MR01."
+        }
+      ],
+      "text": "Potential native Landscape: dated Spain regulatory complaint observations in separate scope cards (2021 UK+Europe, 2022/2024 Europe-only) with period and legal case basis; no connecting trend line. Inside: separate statutory customer escalation and post-2023 binding ADR stages, funding award status vs operating milestone, aircraft charge counterparties with current-as-retrieved status and precise source drill-through. Forces: mechanism commentary separated from tested outcomes; no liability/contract or market prediction. Rendered experience remains unverified and requires independent HUS/ACL/provenance/withdrawal checks."
+    },
+    {
+      "id": "R126-EZY-C-16",
+      "kind": "recommendation",
+      "group_ids": [
+        "R126-EZY-G-AESA-COMPLAINTS-2021",
+        "R126-EZY-G-AESA-COMPLAINTS-2022",
+        "R126-EZY-G-AESA-COMPLAINTS-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-F31",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA2324",
+          "location": "Physical/printed PDF p40, Appendix IV, Table 16 bis, row EASYJET EUROPE, column Nº RECLAMACIONES, displayed integer 211 (not passenger claimants 449); footnotes *, **; p3 edition correction, p5 ADR change; pp34–36 distinct 2024 operating-carrier ratios; p39 CY2023 omission under threshold."
+        },
+        {
+          "source_id": "R126-EZY-S-AESA25",
+          "location": "Physical PDF pp30–31 Table 14 separate carrier row ratios; p33 Table 15 only named rows above 200 admitted RAL complaints; p5 procedure coexistence."
+        },
+        {
+          "source_id": "R126-EZY-S-UKRI-EZY",
+          "location": "JSON $.awardListItem.{projectTitle,projectStatus,grantRefNumber,totalGrantValue,startDate,endDate,leadOrgName,fundingOrgLongName}; $.participantValues[1].{organisationName,projectCost,grantOffer}; $.awardAdditionalData.{hasOutcomes,hasPublications,call}; $.lastPublishedUpdateDate."
+        },
+        {
+          "source_id": "R126-EZY-S-CHLIST",
+          "location": "h2 company identity; #company-mortgages 236 charges registered; adjacent filter summary 125 outstanding, 111 satisfied, 0 part satisfied; newest charge codes."
+        }
+      ],
+      "text": "Independent reviewers reconcile the exact Spain counts to current approved subject/operating carrier scope, Source permissions, same original selectors and unobserved live inventory; explicitly assess current scope/requirements. Retrieve separately verified 2026 claimant data if published after reporting cycle, never infer current result. Verify individual grant currency, actual funding payment/closeout and milestones; reconcile statutory aircraft charge metadata to current accepted asset/counterparty/financial model and reporting dates on its own evidence. Independent semantic, canonical, served and assessment gates remain unresolved. No self-certification, no Source, model or production change."
+    },
+    {
+      "id": "R126-EZY-C-17",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F04",
+        "R75-EZJ-F12",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-P03",
+        "R75-EZJ-P07",
+        "R75-EZJ-M05",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13"
+      ],
+      "source_refs": [],
+      "text": "Consumer Council Northern Ireland exact annual report source discovery and Portuguese ANAC complaint report discovery were retained as blocked routes only; published site terms reserve rights and prohibit commercial usage without consent (CC) or external usage without written consent (ANAC). No numeric facts from either restricted route included. Do not apply an OGL finding from a different document or publisher. The query-bearing ONS workbook and restricted issuer reports remain held."
+    },
+    {
+      "id": "R126-EZY-C-18",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R126-EZY-G-AESA-COMPLAINTS-2021",
+        "R126-EZY-G-AESA-COMPLAINTS-2022",
+        "R126-EZY-G-AESA-COMPLAINTS-2024"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F05",
+        "R75-EZJ-F08",
+        "R75-EZJ-F10",
+        "R75-EZJ-F12",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F24",
+        "R75-EZJ-F29",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P03",
+        "R75-EZJ-P05",
+        "R75-EZJ-P07",
+        "R75-EZJ-M02",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-EZY-S-AESA2324",
+          "location": "Physical/printed PDF p40, Appendix IV, Table 16 bis, row EASYJET EUROPE, column Nº RECLAMACIONES, displayed integer 211 (not passenger claimants 449); footnotes *, **; p3 edition correction, p5 ADR change; pp34–36 distinct 2024 operating-carrier ratios; p39 CY2023 omission under threshold."
+        },
+        {
+          "source_id": "R126-EZY-S-UKRI-EZY",
+          "location": "JSON $.awardListItem.{projectTitle,projectStatus,grantRefNumber,totalGrantValue,startDate,endDate,leadOrgName,fundingOrgLongName}; $.participantValues[1].{organisationName,projectCost,grantOffer}; $.awardAdditionalData.{hasOutcomes,hasPublications,call}; $.lastPublishedUpdateDate."
+        },
+        {
+          "source_id": "R126-EZY-S-CHLIST",
+          "location": "h2 company identity; #company-mortgages 236 charges registered; adjacent filter summary 125 outstanding, 111 satisfied, 0 part satisfied; newest charge codes."
+        }
+      ],
+      "text": "Industry link is scoped role-level only: Spain regulator customer escalation and external aircraft financing/innovation dependencies connect easyJet to ecosystem roles, not UK national output, economic contributions, supplier spend or industry role completeness. Parent UK Commercial Aviation worklist remains distinct; no UK GVA or double count from these foreign carrier observations."
+    }
+  ]
+}

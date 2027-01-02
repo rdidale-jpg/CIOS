@@ -1,0 +1,3965 @@
+{
+  "run_index": 115,
+  "wave": "7 (certification-led six-industry rotation; ongoing Living Twin research)",
+  "slot_local": "2027-01-01T23:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "6b3d16198a6da868aefe9294e7a31defcade6c82",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only; no Source grant, permission, canonical/model/served mutation, certification, production or integration.",
+  "sources": [
+    {
+      "source_id": "R115-UKTEL-S-METHOD",
+      "url": "https://explore-education-statistics.service.gov.uk/methodology/apprenticeships-in-england-by-industry-characteristics-methodology",
+      "sha256": "401b62c55feb8090608684b27dda6c8440460bcdb8e1a9ee19193b31ab338368",
+      "bytes": 80025,
+      "publisher": "Department for Education and Department for Work and Pensions, Explore Education Statistics (EES)",
+      "title": "Apprenticeships in England by industry characteristics: methodology",
+      "document_date": "2026-05-28",
+      "scope": "England ILR matched to LEO/IDBR individual enterprise rather than group; PAYE link; prior back-series reworked",
+      "reporting_period": "2019/20–2023/24",
+      "locator": "Data sources; Data matching and match rates; 2024 methodology change; Definitions; Industry characteristics; Funding",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T23:05:50.535934+00:00",
+      "media_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "last_modified_transport_only": null,
+      "content_disposition": null,
+      "source_status": "candidate_not_admitted; exact original read only",
+      "rights": "Explicit Crown copyright/Open Government Licence v3.0 footer (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Third-party exceptions possible; independently establish CIOS permitted operation, purpose, scope, audience and currentness.",
+      "operation": "Read-only capture contextual evidence after independent rights, operation, permitted purpose/audience and currentness review; no recurring download or canonical binding enabled. No raw redistribution.",
+      "lifecycle": "Only exact retrieved revision; no expiry invented; independent source-owner review, withdrawal and currentness required.",
+      "limitations": "Possible unmatched, misallocated multiple employment and enterprise-size/sector duplicate-counts, timing differences, no direct comparison with prior vintage. Matches relate to workplace rather than residence.",
+      "double_capture_sha256": "401b62c55feb8090608684b27dda6c8440460bcdb8e1a9ee19193b31ab338368",
+      "double_capture_retrieved_at": "2027-01-01T23:05:50.625135+00:00",
+      "double_capture_stable": true
+    },
+    {
+      "source_id": "R115-UKTEL-S-GUIDANCE",
+      "url": "https://explore-education-statistics.service.gov.uk/find-statistics/apprenticeships-in-england-by-industry-characteristics/2023-24/explore",
+      "sha256": "59b051bd5d8ba2ebc3665eefec79acf91390a39556c90fd7d6d621e640cef295",
+      "bytes": 113551,
+      "publisher": "Department for Education and Department for Work and Pensions, Explore Education Statistics (EES)",
+      "title": "Apprenticeships in England by industry characteristics: Explore and download data, Data guidance",
+      "document_date": "2026-05-28",
+      "scope": "Published dataset routes, file conventions, detailed SIC tables, apprenticeship starts and achievements, all matched enterprise sectors",
+      "reporting_period": "2019/20–2023/24",
+      "locator": "Featured tables: detailed industry sector (2 digit SIC); Enterprise characteristics and Standard title data sets; Data guidance / Coverage / File formats and conventions",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T23:07:47.648563+00:00",
+      "media_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "last_modified_transport_only": null,
+      "content_disposition": null,
+      "source_status": "candidate_not_admitted; exact original read only",
+      "rights": "Explicit Crown copyright/Open Government Licence v3.0 footer (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Third-party exceptions possible; independently establish CIOS permitted operation, purpose, scope, audience and currentness.",
+      "operation": "Read-only capture contextual evidence after independent rights, operation, permitted purpose/audience and currentness review; no recurring download or canonical binding enabled. No raw redistribution.",
+      "lifecycle": "Only exact retrieved revision; no expiry invented; independent source-owner review, withdrawal and currentness required.",
+      "limitations": "Counts rounded nearest 10; c suppressed; z unavailable per guidance. Scope England not UK; no unrounded values exposed.",
+      "double_capture_sha256": "59b051bd5d8ba2ebc3665eefec79acf91390a39556c90fd7d6d621e640cef295",
+      "double_capture_retrieved_at": "2027-01-01T23:07:47.673153+00:00",
+      "double_capture_stable": true
+    },
+    {
+      "source_id": "R115-UKTEL-S-SECTOR-CATALOGUE",
+      "url": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/7792ffe9-3833-4d72-88af-8b3cf03266cc",
+      "sha256": "4f046da1290a8aa9905d6b14d6a31f3642f879c0a4f579ee07082a83d7f1b36f",
+      "bytes": 47017,
+      "publisher": "Department for Education and Department for Work and Pensions, Explore Education Statistics (EES)",
+      "title": "Enterprise characteristics of apprenticeship starts and achievements — data catalogue",
+      "document_date": "2026-05-28",
+      "scope": "England including national/regional data, enterprise sector/size/levy",
+      "reporting_period": "2019/20–2023/24",
+      "locator": "Data set details, preview fields and Download using code link; ID 7792ffe9-3833-4d72-88af-8b3cf03266cc",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T23:05:50.869493+00:00",
+      "media_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "last_modified_transport_only": null,
+      "content_disposition": null,
+      "source_status": "candidate_not_admitted; exact original read only",
+      "rights": "Explicit Crown copyright/Open Government Licence v3.0 footer (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Third-party exceptions possible; independently establish CIOS permitted operation, purpose, scope, audience and currentness.",
+      "operation": "Read-only capture contextual evidence after independent rights, operation, permitted purpose/audience and currentness review; no recurring download or canonical binding enabled. No raw redistribution.",
+      "lifecycle": "Only exact retrieved revision; no expiry invented; independent source-owner review, withdrawal and currentness required.",
+      "limitations": "Catalogue provides access to versioned CSV; separate original payload. 2,197,961 rows.",
+      "double_capture_sha256": "4f046da1290a8aa9905d6b14d6a31f3642f879c0a4f579ee07082a83d7f1b36f",
+      "double_capture_retrieved_at": "2027-01-01T23:05:53.510456+00:00",
+      "double_capture_stable": true
+    },
+    {
+      "source_id": "R115-UKTEL-S-SECTOR-CSV",
+      "url": "https://content.explore-education-statistics.service.gov.uk/api/data-set-files/7792ffe9-3833-4d72-88af-8b3cf03266cc/download",
+      "sha256": "9919844773a0ea8f10950bf9ce7e73bdfc8f6e7a728cb783a31ca9b11dd9fa34",
+      "bytes": 520018266,
+      "publisher": "Department for Education and Department for Work and Pensions, Explore Education Statistics (EES)",
+      "title": "Enterprise characteristics of apprenticeship starts and achievements — 2324_EES_ENT_CHAR.csv",
+      "document_date": "2026-05-28",
+      "scope": "England national matched enterprise SIC 61 Telecommunications; separately published employer size, levy and sub-sector rows",
+      "reporting_period": "2019/20–2023/24",
+      "locator": "CSV header + logical rows enumerated as exact_selectors (1-based including header); original numeric text and every filter dimension retained. File size 520018266 bytes.",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T23:06:29.238508+00:00",
+      "media_type": "text/csv",
+      "http_status": 200,
+      "last_modified_transport_only": null,
+      "content_disposition": "attachment; filename=2324_EES_ENT_CHAR.csv; filename*=UTF-8''2324_EES_ENT_CHAR.csv",
+      "source_status": "candidate_not_admitted; exact original read only",
+      "rights": "Explicit Crown copyright/Open Government Licence v3.0 footer (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Third-party exceptions possible; independently establish CIOS permitted operation, purpose, scope, audience and currentness. Companion stable catalogue and Data guidance establish original publication and public terms.",
+      "operation": "Read-only capture contextual evidence after independent rights, operation, permitted purpose/audience and currentness review; no recurring download or canonical binding enabled. No raw redistribution.",
+      "lifecycle": "Only exact retrieved revision; no expiry invented; independent source-owner review, withdrawal and currentness required.",
+      "limitations": "Counts rounded nearest 10, not unrounded integers, unique employees, GVA, wages or complete UK telecom ecosystem. Current CSV promotion adapter/payload size not verified. Original clean terminal publisher endpoint verified twice. Catalogue link explicitly offers CSV and has OGL terms; independent Source permission open.",
+      "double_capture_sha256": "9919844773a0ea8f10950bf9ce7e73bdfc8f6e7a728cb783a31ca9b11dd9fa34",
+      "double_capture_retrieved_at": "2027-01-01T23:06:25.626894+00:00",
+      "double_capture_stable": true,
+      "exact_selectors": [
+        {
+          "logical_csv_row_including_header": 1910,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "1800.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "2390.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1947,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "1400.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "2150.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Large (250+ employees)",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1983,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "210.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "120.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Medium (50-249 employees)",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 2020,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "200.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "120.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Small (0-49 employees)",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 384961,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "2240.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "3030.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202223",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2022-08-01/2023-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 384998,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "1840.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "2830.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202223",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Large (250+ employees)",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2022-08-01/2023-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 385035,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "210.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "90.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202223",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Medium (50-249 employees)",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2022-08-01/2023-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 385073,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "200.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "100.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202223",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Small (0-49 employees)",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2022-08-01/2023-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 792617,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "3730.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "1940.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202122",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2021-08-01/2022-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 792653,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "3280.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "1760.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202122",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Large (250+ employees)",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2021-08-01/2022-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 792690,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "190.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "70.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202122",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Medium (50-249 employees)",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2021-08-01/2022-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 792727,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "260.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "110.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202122",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Small (0-49 employees)",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2021-08-01/2022-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1241380,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "3050.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "2960.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202021",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2020-08-01/2021-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1241417,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "2630.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "2800.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202021",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Large (250+ employees)",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2020-08-01/2021-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1241452,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "160.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "70.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202021",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Medium (50-249 employees)",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2020-08-01/2021-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1241490,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "260.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "90.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202021",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Small (0-49 employees)",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2020-08-01/2021-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1709961,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "2650.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "3020.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "201920",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2019-08-01/2020-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1709998,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "2340.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "2820.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "201920",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Large (250+ employees)",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2019-08-01/2020-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1710033,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "110.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "70.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "201920",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Medium (50-249 employees)",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2019-08-01/2020-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1710071,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "190.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "120.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "201920",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Small (0-49 employees)",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2019-08-01/2020-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 12152,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "370.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "200.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Other",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 20961,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "1440.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "2190.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Supported by ASA levy funds",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 395265,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "350.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "240.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202223",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Other",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2022-08-01/2023-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 404282,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "1880.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "2790.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202223",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Supported by ASA levy funds",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2022-08-01/2023-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 802987,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "440.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "160.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202122",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Other",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2021-08-01/2022-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 812216,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "3290.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "1780.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202122",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Supported by ASA levy funds",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2021-08-01/2022-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1251722,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "370.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "130.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202021",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Other",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2020-08-01/2021-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1260951,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "2690.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "2830.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202021",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Supported by ASA levy funds",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2020-08-01/2021-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1720323,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "240.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "260.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "201920",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Other",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2019-08-01/2020-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1729624,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "2410.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "2760.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "201920",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Supported by ASA levy funds",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Total"
+          },
+          "period": "2019-08-01/2020-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1911,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "1270.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "1340.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Other telecommunications activities"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1912,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "80.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "30.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Satellite telecommunications activities"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1913,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "130.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "70.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Wired telecommunications activities"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1914,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "330.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "960.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Wireless telecommunications activities"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 384962,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "1790.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "2670.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202223",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Other telecommunications activities"
+          },
+          "period": "2022-08-01/2023-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 384963,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "70.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "60.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202223",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Satellite telecommunications activities"
+          },
+          "period": "2022-08-01/2023-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 384964,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "120.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "70.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202223",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Wired telecommunications activities"
+          },
+          "period": "2022-08-01/2023-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 384965,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "260.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "230.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202223",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Wireless telecommunications activities"
+          },
+          "period": "2022-08-01/2023-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 792618,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "3090.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "1680.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202122",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Other telecommunications activities"
+          },
+          "period": "2021-08-01/2022-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 792619,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "140.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "20.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202122",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Satellite telecommunications activities"
+          },
+          "period": "2021-08-01/2022-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 792620,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "130.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "50.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202122",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Wired telecommunications activities"
+          },
+          "period": "2021-08-01/2022-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 792621,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "370.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "190.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202122",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Wireless telecommunications activities"
+          },
+          "period": "2021-08-01/2022-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1241381,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "2290.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "2750.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202021",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Other telecommunications activities"
+          },
+          "period": "2020-08-01/2021-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1241382,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "40.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "20.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202021",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Satellite telecommunications activities"
+          },
+          "period": "2020-08-01/2021-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1241383,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "110.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "40.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202021",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Wired telecommunications activities"
+          },
+          "period": "2020-08-01/2021-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1241384,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "610.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "160.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202021",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Wireless telecommunications activities"
+          },
+          "period": "2020-08-01/2021-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1709962,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "2140.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "2860.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "201920",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Other telecommunications activities"
+          },
+          "period": "2019-08-01/2020-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1709963,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "90.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "30.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "201920",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Satellite telecommunications activities"
+          },
+          "period": "2019-08-01/2020-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1709964,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "50.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "50.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "201920",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Wired telecommunications activities"
+          },
+          "period": "2019-08-01/2020-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 1709965,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 15,
+              "value_as_published": "370.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 16,
+              "value_as_published": "90.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "201920",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "region_code": "",
+            "region_name": "",
+            "standard": "Total",
+            "asa_levy_supported": "Total",
+            "imd": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "two_digit_sector": "Telecommunications",
+            "five_digit_sector": "Wireless telecommunications activities"
+          },
+          "period": "2019-08-01/2020-07-31",
+          "scope_basis": "England workplace; nationally matched ILR/LEO-IDBR individual employer enterprise; SIC 61 and published sub-sector or size/ASA levy total as named",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        }
+      ],
+      "selector_count": 50
+    },
+    {
+      "source_id": "R115-UKTEL-S-AIM-CATALOGUE",
+      "url": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/f38e03f3-948f-4884-8dd1-5f494fd35db8",
+      "sha256": "720a32d63becb47610f03d8a6e62c051a8ce907982742e87c7ba53097a3ade90",
+      "bytes": 45816,
+      "publisher": "Department for Education and Department for Work and Pensions, Explore Education Statistics (EES)",
+      "title": "Standard title and enterprise characteristics of apprenticeship starts and achievements — data catalogue",
+      "document_date": "2026-05-28",
+      "scope": "England all employers and enterprise SIC section; standard title and employer sector/size",
+      "reporting_period": "2023/24",
+      "locator": "Data set details, variables and Download using code link, ID f38e03f3-948f-4884-8dd1-5f494fd35db8",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T23:05:53.673289+00:00",
+      "media_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "last_modified_transport_only": null,
+      "content_disposition": null,
+      "source_status": "candidate_not_admitted; exact original read only",
+      "rights": "Explicit Crown copyright/Open Government Licence v3.0 footer (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Third-party exceptions possible; independently establish CIOS permitted operation, purpose, scope, audience and currentness.",
+      "operation": "Read-only capture contextual evidence after independent rights, operation, permitted purpose/audience and currentness review; no recurring download or canonical binding enabled. No raw redistribution.",
+      "lifecycle": "Only exact retrieved revision; no expiry invented; independent source-owner review, withdrawal and currentness required.",
+      "limitations": "85,728 rows; title-only aim grouping no unique standard code in this CSV; separate title-to-code evidence from newer dataset. Section J not J61.",
+      "double_capture_sha256": "720a32d63becb47610f03d8a6e62c051a8ce907982742e87c7ba53097a3ade90",
+      "double_capture_retrieved_at": "2027-01-01T23:05:53.541576+00:00",
+      "double_capture_stable": true
+    },
+    {
+      "source_id": "R115-UKTEL-S-AIM-CSV",
+      "url": "https://content.explore-education-statistics.service.gov.uk/api/data-set-files/f38e03f3-948f-4884-8dd1-5f494fd35db8/download",
+      "sha256": "e9384aa3354a779d5813ba884fa950ba27ba3ee47d0062f63214c1d7cf44fe27",
+      "bytes": 16577800,
+      "publisher": "Department for Education and Department for Work and Pensions, Explore Education Statistics (EES)",
+      "title": "Standard title and enterprise characteristics of apprenticeship starts and achievements — 2324_ENT_CHAR_STD_TITLE.csv",
+      "document_date": "2026-05-28",
+      "scope": "England across all employer sectors; selected titles and explicitly delimited employer SIC sections",
+      "reporting_period": "2023-08-01/2024-07-31",
+      "locator": "CSV header plus selected logical row numbers in exact_selectors; full dimensions including aim_title, standard, level, employer_size, ssa_tier_1, sector, actual displayed counts/symbols",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T23:05:55.940071+00:00",
+      "media_type": "text/csv",
+      "http_status": 200,
+      "last_modified_transport_only": null,
+      "content_disposition": "attachment; filename=2324_ENT_CHAR_STD_TITLE.csv; filename*=UTF-8''2324_ENT_CHAR_STD_TITLE.csv",
+      "source_status": "candidate_not_admitted; exact original read only",
+      "rights": "Explicit Crown copyright/Open Government Licence v3.0 footer (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Third-party exceptions possible; independently establish CIOS permitted operation, purpose, scope, audience and currentness. Companion stable catalogue and Data guidance establish public licence and file conventions.",
+      "operation": "Read-only capture contextual evidence after independent rights, operation, permitted purpose/audience and currentness review; no recurring download or canonical binding enabled. No raw redistribution.",
+      "lifecycle": "Only exact retrieved revision; no expiry invented; independent source-owner review, withdrawal and currentness required.",
+      "limitations": "Rounded nearest 10; c suppressed, z unavailable; no subtraction/deduction of small cells, no J61-only claim from J section; no legal entity or workforce share. CSV route not independently integrated.",
+      "double_capture_sha256": "e9384aa3354a779d5813ba884fa950ba27ba3ee47d0062f63214c1d7cf44fe27",
+      "double_capture_retrieved_at": "2027-01-01T23:05:56.200838+00:00",
+      "double_capture_stable": true,
+      "exact_selectors": [
+        {
+          "logical_csv_row_including_header": 56345,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "220.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "150.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Network Cable Installer",
+            "level": "Total",
+            "sector": "Total",
+            "employer_size": "Total",
+            "ssa_tier_1": "Engineering and Manufacturing Technologies",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 56355,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "c"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "c"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Network Cable Installer",
+            "level": "Total",
+            "sector": "C:Manufacturing",
+            "employer_size": "Total",
+            "ssa_tier_1": "Engineering and Manufacturing Technologies",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 56361,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "50.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "30.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Network Cable Installer",
+            "level": "Total",
+            "sector": "F:Construction",
+            "employer_size": "Total",
+            "ssa_tier_1": "Engineering and Manufacturing Technologies",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 56377,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "c"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "c"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Network Cable Installer",
+            "level": "Total",
+            "sector": "H:Transportation & Storage",
+            "employer_size": "Total",
+            "ssa_tier_1": "Engineering and Manufacturing Technologies",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 56391,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "50.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "60.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Network Cable Installer",
+            "level": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "ssa_tier_1": "Engineering and Manufacturing Technologies",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 56399,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "c"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "c"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Network Cable Installer",
+            "level": "Total",
+            "sector": "M:Professional, Scientific & Technical Activities",
+            "employer_size": "Total",
+            "ssa_tier_1": "Engineering and Manufacturing Technologies",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 56407,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "c"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "c"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Network Cable Installer",
+            "level": "Total",
+            "sector": "N:Admin & Support Service Activities",
+            "employer_size": "Total",
+            "ssa_tier_1": "Engineering and Manufacturing Technologies",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 56533,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "870.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "380.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Network Engineer",
+            "level": "Total",
+            "sector": "Total",
+            "employer_size": "Total",
+            "ssa_tier_1": "Digital Technology",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 56553,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "30.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "20.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Network Engineer",
+            "level": "Total",
+            "sector": "C:Manufacturing",
+            "employer_size": "Total",
+            "ssa_tier_1": "Digital Technology",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 56561,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "10.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "c"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Network Engineer",
+            "level": "Total",
+            "sector": "F:Construction",
+            "employer_size": "Total",
+            "ssa_tier_1": "Digital Technology",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 56577,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "c"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "10.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Network Engineer",
+            "level": "Total",
+            "sector": "H:Transportation & Storage",
+            "employer_size": "Total",
+            "ssa_tier_1": "Digital Technology",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 56591,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "150.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "110.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Network Engineer",
+            "level": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "ssa_tier_1": "Digital Technology",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 56615,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "30.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "20.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Network Engineer",
+            "level": "Total",
+            "sector": "M:Professional, Scientific & Technical Activities",
+            "employer_size": "Total",
+            "ssa_tier_1": "Digital Technology",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 56623,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "20.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "c"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Network Engineer",
+            "level": "Total",
+            "sector": "N:Admin & Support Service Activities",
+            "employer_size": "Total",
+            "ssa_tier_1": "Digital Technology",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 69164,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "90.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "20.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Radio Network Technician",
+            "level": "Total",
+            "sector": "Total",
+            "employer_size": "Total",
+            "ssa_tier_1": "Digital Technology",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 69170,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "c"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "z"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Radio Network Technician",
+            "level": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "ssa_tier_1": "Digital Technology",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 69174,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "c"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "z"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Radio Network Technician",
+            "level": "Total",
+            "sector": "M:Professional, Scientific & Technical Activities",
+            "employer_size": "Total",
+            "ssa_tier_1": "Digital Technology",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 81382,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "240.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "1410.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Telecoms Field Operative",
+            "level": "Total",
+            "sector": "Total",
+            "employer_size": "Total",
+            "ssa_tier_1": "Engineering and Manufacturing Technologies",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 81392,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "c"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "z"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Telecoms Field Operative",
+            "level": "Total",
+            "sector": "C:Manufacturing",
+            "employer_size": "Total",
+            "ssa_tier_1": "Engineering and Manufacturing Technologies",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 81398,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "30.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "20.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Telecoms Field Operative",
+            "level": "Total",
+            "sector": "F:Construction",
+            "employer_size": "Total",
+            "ssa_tier_1": "Engineering and Manufacturing Technologies",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 81414,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "c"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "c"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Telecoms Field Operative",
+            "level": "Total",
+            "sector": "H:Transportation & Storage",
+            "employer_size": "Total",
+            "ssa_tier_1": "Engineering and Manufacturing Technologies",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 81426,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "160.0"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "1370.0"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Telecoms Field Operative",
+            "level": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "ssa_tier_1": "Engineering and Manufacturing Technologies",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 81444,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "c"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "c"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Telecoms Field Operative",
+            "level": "Total",
+            "sector": "M:Professional, Scientific & Technical Activities",
+            "employer_size": "Total",
+            "ssa_tier_1": "Engineering and Manufacturing Technologies",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 81452,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "c"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "c"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Telecoms Field Operative",
+            "level": "Total",
+            "sector": "N:Admin & Support Service Activities",
+            "employer_size": "Total",
+            "ssa_tier_1": "Engineering and Manufacturing Technologies",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 85246,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "c"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "c"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Wireless Communications Rigger",
+            "level": "Total",
+            "sector": "Total",
+            "employer_size": "Total",
+            "ssa_tier_1": "Construction, Planning and the Built Environment",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 85254,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "c"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "c"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Wireless Communications Rigger",
+            "level": "Total",
+            "sector": "C:Manufacturing",
+            "employer_size": "Total",
+            "ssa_tier_1": "Construction, Planning and the Built Environment",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 85262,
+          "columns": [
+            {
+              "field": "number_of_starts",
+              "position_1_based": 12,
+              "value_as_published": "c"
+            },
+            {
+              "field": "number_of_achievements",
+              "position_1_based": 13,
+              "value_as_published": "c"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "geographic_level": "National",
+            "aim_title": "Wireless Communications Rigger",
+            "level": "Total",
+            "sector": "J:Information & Communication",
+            "employer_size": "Total",
+            "ssa_tier_1": "Construction, Planning and the Built Environment",
+            "standard": "Total"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England workplace; ILR-LEO/IDBR enterprise section or all sectors as named; selected programme aim, all size, level, standard status; not SIC 61",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        }
+      ],
+      "selector_count": 27
+    },
+    {
+      "source_id": "R115-UKTEL-S-LATEST-CATALOGUE-CAPTURE1",
+      "url": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/67dca34b-4cae-492e-aa8d-6276d2a9e5d1",
+      "sha256": "56d52e519a08813ef84be55607f2661737b97fae5f91716bccc5baee4097ede5",
+      "bytes": 48656,
+      "publisher": "Department for Education and Department for Work and Pensions, Explore Education Statistics (EES)",
+      "title": "Subjects - Starts, Achievements, Enrolments by Detailed level, and Standard showing age split by Under 22 and 22+ — catalogue capture 1",
+      "document_date": "2026-12-10",
+      "scope": "England national named standard and age, all industries",
+      "reporting_period": "2020/21–2025/26",
+      "locator": "Data details / Variables / Footnotes / Download data using code; ID 67dca34b-4cae-492e-aa8d-6276d2a9e5d1",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T23:06:14.417334+00:00",
+      "media_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "last_modified_transport_only": null,
+      "content_disposition": null,
+      "source_status": "HOLD original raw revision instability; identical visible main text on two captures; no accepted rights or factual source grant",
+      "rights": "Explicit Crown copyright/Open Government Licence v3.0 footer (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Third-party exceptions possible; independently establish CIOS permitted operation, purpose, scope, audience and currentness. Both exact HTML captures carried identical footer terms but independent revision review required.",
+      "operation": "Read-only capture contextual evidence after independent rights, operation, permitted purpose/audience and currentness review; no recurring download or canonical binding enabled. No raw redistribution.",
+      "lifecycle": "Only exact retrieved revision; no expiry invented; independent source-owner review, withdrawal and currentness required.",
+      "limitations": "Raw HTML digest drift across serial captures despite same visible main; preserved both raw revisions as exception, no promotion. No publication revision substitution.",
+      "double_capture_sha256": "5bdf59e3d240a9d3973d7c7fe52394fe8359dcec15ccde1b3487813a5d1a13ed",
+      "double_capture_retrieved_at": "2027-01-01T23:06:14.210590+00:00",
+      "double_capture_stable": false,
+      "normalized_main_text_equality": true
+    },
+    {
+      "source_id": "R115-UKTEL-S-LATEST-CATALOGUE-CAPTURE2",
+      "url": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/67dca34b-4cae-492e-aa8d-6276d2a9e5d1",
+      "sha256": "5bdf59e3d240a9d3973d7c7fe52394fe8359dcec15ccde1b3487813a5d1a13ed",
+      "bytes": 48656,
+      "publisher": "Department for Education and Department for Work and Pensions, Explore Education Statistics (EES)",
+      "title": "Subjects - Starts, Achievements, Enrolments by Detailed level, and Standard showing age split by Under 22 and 22+ — catalogue capture 2",
+      "document_date": "2026-12-10",
+      "scope": "England national named standard and age, all industries",
+      "reporting_period": "2020/21–2025/26",
+      "locator": "Data details / Variables / Footnotes / Download data using code; ID 67dca34b-4cae-492e-aa8d-6276d2a9e5d1",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T23:06:14.210590+00:00",
+      "media_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "last_modified_transport_only": null,
+      "content_disposition": null,
+      "source_status": "HOLD original raw revision instability; identical visible main text on two captures; no accepted rights or factual source grant",
+      "rights": "Explicit Crown copyright/Open Government Licence v3.0 footer (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Third-party exceptions possible; independently establish CIOS permitted operation, purpose, scope, audience and currentness. Both exact HTML captures carried identical footer terms but independent revision review required.",
+      "operation": "Read-only capture contextual evidence after independent rights, operation, permitted purpose/audience and currentness review; no recurring download or canonical binding enabled. No raw redistribution.",
+      "lifecycle": "Only exact retrieved revision; no expiry invented; independent source-owner review, withdrawal and currentness required.",
+      "limitations": "Raw HTML digest drift across serial captures despite same visible main; preserved both raw revisions as exception, no promotion. No publication revision substitution.",
+      "double_capture_sha256": "56d52e519a08813ef84be55607f2661737b97fae5f91716bccc5baee4097ede5",
+      "double_capture_retrieved_at": "2027-01-01T23:06:14.417334+00:00",
+      "double_capture_stable": false,
+      "normalized_main_text_equality": true
+    },
+    {
+      "source_id": "R115-UKTEL-S-LATEST-CSV",
+      "url": "https://content.explore-education-statistics.service.gov.uk/api/data-set-files/67dca34b-4cae-492e-aa8d-6276d2a9e5d1/download",
+      "sha256": "be4252c4d8fb02290ecb3ca75db89f9550c47e2866bf5eb3e1f7de2e0521484f",
+      "bytes": 4363997,
+      "publisher": "Department for Education and Department for Work and Pensions, Explore Education Statistics (EES)",
+      "title": "Subjects - Starts, Achievements, Enrolments by Detailed level, and Standard showing age split by Under 22 and 22+ — CSV original",
+      "document_date": "2026-12-10",
+      "scope": "England national, all employer sectors; named standard code and title, total age and detailed level",
+      "reporting_period": "2020/21–2025/26",
+      "locator": "CSV logical row plus column and all filter dimensions in exact_selectors; starts, achievements, enrolments. Exact clean terminal publisher endpoint from code download.",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T23:06:15.443303+00:00",
+      "media_type": "text/csv",
+      "http_status": 200,
+      "last_modified_transport_only": null,
+      "content_disposition": "attachment; filename=apps_17b_subject_standards_age22_202526_14.csv; filename*=UTF-8''apps_17b_subject_standards_age22_202526_14.csv",
+      "source_status": "candidate_not_admitted; exact original read only",
+      "rights": "Explicit Crown copyright/Open Government Licence v3.0 footer (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Third-party exceptions possible; independently establish CIOS permitted operation, purpose, scope, audience and currentness. Catalogue footer evidence held due HTML raw revision drift; independent rights/source exact binding required.",
+      "operation": "Read-only capture contextual evidence after independent rights, operation, permitted purpose/audience and currentness review; no recurring download or canonical binding enabled. No raw redistribution.",
+      "lifecycle": "Only exact retrieved revision; no expiry invented; independent source-owner review, withdrawal and currentness required.",
+      "limitations": "Stable raw CSV, catalogue metadata companion HTML hash drift held independently. Values shown as published, tens and low symbols; do not infer exact unrounded counts, low as zero, or cohort conversion. No J61 attribution, employee jobs or actual market deployment.",
+      "double_capture_sha256": "be4252c4d8fb02290ecb3ca75db89f9550c47e2866bf5eb3e1f7de2e0521484f",
+      "double_capture_retrieved_at": "2027-01-01T23:06:14.489286+00:00",
+      "double_capture_stable": true,
+      "exact_selectors": [
+        {
+          "logical_csv_row_including_header": 4039,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "220"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "150"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "430"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Network Cable Installer (ST0485)"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 4040,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "870"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "380"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "2440"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Network Engineer (ST0127)"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 4145,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "90"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "20"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "210"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Radio Network Technician (ST0757)"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 4244,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "240"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "1410"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "1330"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Telecoms Field Operative (ST0832)"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 4289,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "10"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "10"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "20"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202324",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Wireless Communications Rigger (ST0616)"
+          },
+          "period": "2023-08-01/2024-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 10635,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "140"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "140"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "360"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202425",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Network Cable Installer (ST0485)"
+          },
+          "period": "2024-08-01/2025-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 10636,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "970"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "470"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "2310"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202425",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Network Engineer (ST0127)"
+          },
+          "period": "2024-08-01/2025-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 10742,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "230"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "60"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "360"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202425",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Radio Network Technician (ST0757)"
+          },
+          "period": "2024-08-01/2025-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 10849,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "150"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "110"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "290"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202425",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Telecoms Field Operative (ST0832)"
+          },
+          "period": "2024-08-01/2025-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 10891,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "10"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "10"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "10"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202425",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Wireless Communications Rigger (ST0616)"
+          },
+          "period": "2024-08-01/2025-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 17322,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "190"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "120"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "370"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202526",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Network Cable Installer (ST0485)"
+          },
+          "period": "2025-08-01/2026-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 17323,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "810"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "510"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "1950"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202526",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Network Engineer (ST0127)"
+          },
+          "period": "2025-08-01/2026-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 17427,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "190"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "50"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "430"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202526",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Radio Network Technician (ST0757)"
+          },
+          "period": "2025-08-01/2026-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 17540,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "120"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "90"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "240"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202526",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Telecoms Field Operative (ST0832)"
+          },
+          "period": "2025-08-01/2026-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 17579,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "low"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "low"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "10"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202526",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Wireless Communications Rigger (ST0616)"
+          },
+          "period": "2025-08-01/2026-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 23938,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "150"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "low"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "200"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202021",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Network Cable Installer (ST0485)"
+          },
+          "period": "2020-08-01/2021-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 23939,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "820"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "240"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "1740"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202021",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Network Engineer (ST0127)"
+          },
+          "period": "2020-08-01/2021-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 24032,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "40"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "low"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "40"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202021",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Radio Network Technician (ST0757)"
+          },
+          "period": "2020-08-01/2021-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 24130,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "1910"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "low"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "1920"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202021",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Telecoms Field Operative (ST0832)"
+          },
+          "period": "2020-08-01/2021-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 24175,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "30"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "low"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "40"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202021",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Wireless Communications Rigger (ST0616)"
+          },
+          "period": "2020-08-01/2021-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 30381,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "180"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "20"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "360"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202122",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Network Cable Installer (ST0485)"
+          },
+          "period": "2021-08-01/2022-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 30382,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "910"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "200"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "2090"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202122",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Network Engineer (ST0127)"
+          },
+          "period": "2021-08-01/2022-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 30481,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "70"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "low"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "110"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202122",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Radio Network Technician (ST0757)"
+          },
+          "period": "2021-08-01/2022-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 30577,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "3200"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "870"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "5000"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202122",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Telecoms Field Operative (ST0832)"
+          },
+          "period": "2021-08-01/2022-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 30625,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "30"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "10"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "70"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202122",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Wireless Communications Rigger (ST0616)"
+          },
+          "period": "2021-08-01/2022-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 36975,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "170"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "110"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "400"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202223",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Network Cable Installer (ST0485)"
+          },
+          "period": "2022-08-01/2023-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 36976,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "920"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "170"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "2440"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202223",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Network Engineer (ST0127)"
+          },
+          "period": "2022-08-01/2023-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 37081,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "40"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "low"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "150"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202223",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Radio Network Technician (ST0757)"
+          },
+          "period": "2022-08-01/2023-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 37178,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "690"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "2040"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "3920"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202223",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Telecoms Field Operative (ST0832)"
+          },
+          "period": "2022-08-01/2023-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        },
+        {
+          "logical_csv_row_including_header": 37226,
+          "columns": [
+            {
+              "field": "starts",
+              "position_1_based": 9,
+              "value_as_published": "20"
+            },
+            {
+              "field": "achievements",
+              "position_1_based": 10,
+              "value_as_published": "10"
+            },
+            {
+              "field": "enrolments",
+              "position_1_based": 11,
+              "value_as_published": "50"
+            }
+          ],
+          "full_row_dimensions": {
+            "time_period": "202223",
+            "time_identifier": "Academic year",
+            "geographic_level": "National",
+            "country_code": "E92000001",
+            "country_name": "England",
+            "apps_level_detailed": "Total",
+            "age": "Total",
+            "std_fwk_name_stcode": "Wireless Communications Rigger (ST0616)"
+          },
+          "period": "2022-08-01/2023-07-31",
+          "scope_basis": "England national, all employer sectors by named standard/code, Total age and level; actual events in academic year, not industry shares",
+          "displayed_unit": "apprenticeship programme event counts, not people or FTE; rounded disclosure values or symbol as displayed",
+          "classification": "contextual source-attributed reported figure, no closed predicate"
+        }
+      ],
+      "selector_count": 30
+    },
+    {
+      "source_id": "R115-UKTEL-S-BDUK",
+      "url": "https://www.gov.uk/government/news/government-backed-broadband-rollout-plugs-thousands-into-skilled-jobs-and-apprenticeships",
+      "sha256": "16e64a55a99092741dc9c70cf71396c8d2f4e756a84279dbbcc2e60251186815",
+      "bytes": 82634,
+      "publisher": "Department for Digital, Culture, Media and Sport, Building Digital UK and Telecoms Minister",
+      "title": "Government-backed broadband rollout plugs thousands into skilled jobs and apprenticeships",
+      "document_date": "2026-09-25",
+      "scope": "Project Gigabit contractual social-value reported England roles; wider supply chain deployment; Quickline training site context",
+      "reporting_period": "Publication date 25 September 2026; cumulative count start and snapshot cutoff not precisely stated",
+      "locator": "Opening bullets; programme delivery paragraphs; Notes to editors; Project Gigabit; About Quickline",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T23:05:56.482035+00:00",
+      "media_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "last_modified_transport_only": null,
+      "content_disposition": null,
+      "source_status": "candidate_not_admitted; exact original read only",
+      "rights": "Explicit Crown copyright/Open Government Licence v3.0 footer (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Third-party exceptions possible; independently establish CIOS permitted operation, purpose, scope, audience and currentness.",
+      "operation": "Read-only capture contextual evidence after independent rights, operation, permitted purpose/audience and currentness review; no recurring download or canonical binding enabled. No raw redistribution.",
+      "lifecycle": "Only exact retrieved revision; no expiry invented; independent source-owner review, withdrawal and currentness required.",
+      "limitations": "Supplier-reported incremental submissions screened by BDUK, not complete employer census or audited counterfactual; 3,000 lower bound, 460 reported regional roles mixed category, period not fully bounded; no follow external safelinks, no person-level data captured.",
+      "double_capture_sha256": "16e64a55a99092741dc9c70cf71396c8d2f4e756a84279dbbcc2e60251186815",
+      "double_capture_retrieved_at": "2027-01-01T23:05:56.525045+00:00",
+      "double_capture_stable": true
+    }
+  ],
+  "source_pairs": 10,
+  "screening": {
+    "screen_positions": {
+      "pairs": 1141,
+      "cross": 33293,
+      "holds": 37134
+    },
+    "prior_url_or_digest_matches": 0,
+    "eligible_retained_reused": 0,
+    "semantic_comparison": "Previous R109 industry requirements and historical telecom observation/context artifacts inspected; apprenticeship mentions found only R31 V3 issuer-specific 2026 combined programme; no same official England employer-SIC or cross-sector occupational-standard data in accessible prior corpus. No authoritative canonical novelty asserted. Excluded independently reviewed #860 two Network Rail expenditure groups; no duplicate project-specific V3/CityFibre claims. Screen positions can overlap."
+  },
+  "held_and_missing_worklist": [
+    {
+      "id": "R115-UKTEL-C-HOLD-ROUNDING-AND-PREDICATE",
+      "reason": "No closed factual groups authored. Finite pinned structured-fact vocabulary does not define these apprenticeship programme-event predicates; employee headcount, FTE, contracts or funded projects would be false equivalents. Official counts are disclosure-rounded or symbolic, not exact underlying integers. Preserve all actual displayed values and full row/column/period/filters in contextual handoff with independent route, novelty, rights and lifecycle review. No unsupported eligible fact manufactured."
+    },
+    {
+      "id": "R115-UKTEL-C-HOLD-REVISION",
+      "reason": "December 2026 catalogue HTML returned two distinct SHA-256 revisions despite equal normalized visible main text; preserve both independently and do not treat text equality as raw equality or grant authority. CSV bytes itself matched two retrievals. May 2026 release landing page separately returned two different hashes with same main text and is excluded; exact stable method and Data guidance replace it. Independent current revision/rights and adapter support held. The prior ONS query-bearing workbook is not touched."
+    },
+    {
+      "id": "R115-UKTEL-C-HOLD-COMPARABILITY",
+      "reason": "No 2024/25–2025/26 same-vintage SIC61 employer series or latest annual financial/quarterly comparable economics; no latest interim of the same measure yet verified. Do not stitch newer all-sector occupation data onto dated SIC61 employer series; no UK geography expansion. Employer-size/subsector and funding cells may not sum due to rounding/classification; achievement flow not cohort success. BDUK cumulative mixed roles start/end cutoff, distinct apprenticeship subset and employer-level records not exposed. No actual current labour gap, employment, salary, workforce productivity, unique learners, costs or regional share inferred."
+    }
+  ],
+  "held_capture_metadata": [
+    {
+      "source_id": "R115-UKTEL-S-LATEST-CATALOGUE-CAPTURE1",
+      "url": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/67dca34b-4cae-492e-aa8d-6276d2a9e5d1",
+      "first_sha256": "56d52e519a08813ef84be55607f2661737b97fae5f91716bccc5baee4097ede5",
+      "second_sha256": "5bdf59e3d240a9d3973d7c7fe52394fe8359dcec15ccde1b3487813a5d1a13ed",
+      "reason": "Raw HTML hashes disagree; exact current revision and rights readback independently required; only link metadata and candidate contextual limits retained."
+    },
+    {
+      "source_id": "R115-UKTEL-S-LATEST-CATALOGUE-CAPTURE2",
+      "url": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/67dca34b-4cae-492e-aa8d-6276d2a9e5d1",
+      "first_sha256": "5bdf59e3d240a9d3973d7c7fe52394fe8359dcec15ccde1b3487813a5d1a13ed",
+      "second_sha256": "56d52e519a08813ef84be55607f2661737b97fae5f91716bccc5baee4097ede5",
+      "reason": "Raw HTML hashes disagree; exact current revision and rights readback independently required; only link metadata and candidate contextual limits retained."
+    },
+    {
+      "url": "https://explore-education-statistics.service.gov.uk/find-statistics/apprenticeships-in-england-by-industry-characteristics/2023-24",
+      "first_sha256": "2e6f974b1971824dfa30a62175b3073ba8b10696aee48a6595b92bc9a42c5bc6",
+      "second_sha256": "977be0e82b81760590223f8f2850cdffdf6a817d87e769c1f6f80b88f89c5932",
+      "reason": "Retrieved landing page raw SHA drift, visible main equal; excluded from source aliases and evidence; stable methods and data guidance instead."
+    }
+  ]
+}

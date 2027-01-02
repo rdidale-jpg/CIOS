@@ -1,0 +1,756 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R103-V3",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R103-V3-C-WAN_TERM",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F24",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M04",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-V3WAN",
+          "location": "Opening body; signed agreement and up to 15-year term"
+        },
+        {
+          "source_id": "R103-V3-S-DCCWANNEW",
+          "location": "Agreement description, 15-year term"
+        },
+        {
+          "source_id": "R103-V3-S-OFREVCONS",
+          "location": "PDF p41 Table 3.9, 4G WAN row"
+        }
+      ],
+      "text": "On 2 August 2023 Vodafone and its DCC customer announced a signed managed IoT connectivity agreement to build/operate 4G connectivity for GB smart metering. DCC describes 15 years; Vodafone says up to 15 years. Preserve both wordings rather than assert fixed expiry, minimum volume, term option or confirmed post-merger party. Ofgem later lists the 4G WAN contract in RY22/23. Regulatory contract-year reference and announcement date are different evidence types, not a discrepancy resolved by assumption."
+    },
+    {
+      "id": "R103-V3-C-SMETS1_ROLES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F29",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M08",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P03",
+        "R73-V3-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-DCCPLAN",
+          "location": "PDF p76, Table 5.1 SMETS1 main service contracts by cohort"
+        },
+        {
+          "source_id": "R103-V3-S-OF25CONS",
+          "location": "PDF p133, SMETS1 Communications Services S1_CSP1 row"
+        }
+      ],
+      "text": "DCC business plan identifies Vodafone as the UK 2G communications service provider in SMETS1 initial and final operating cohorts. VMO2 and Secure appear in the middle cohort; CGI supplies initial-cohort IT/application hosting and Trilliant and DXC/CGI support final-cohort applications. These are distinct dated service-provider roles, not all Vodafone suppliers or direct energy customers. Ofgem appendix separately lists the RIGs S1_CSP1 contract role. Preserve exact legal party and estate perimeter independently."
+    },
+    {
+      "id": "R103-V3-C-EXTENSION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F24",
+        "R73-V3-F26",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M05",
+        "R73-V3-M07",
+        "R73-V3-M13",
+        "R73-V3-M14",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-DCCPLAN",
+          "location": "PDF pp69,78, customer influence on SMETS1 commercial approach and §5.2.3"
+        }
+      ],
+      "text": "The DCC Dec 2025 final business plan reports the existing Vodafone SMETS1 2G contract due to expire in March 2029 without renewal provision and an agreed 2025 extension to 2033 following customer governance. DCC cites engagement of a subgroup on 24 March 2025 and SEC Panel endorsement 26 March. DCC describes a risk to up to eight million consumers absent an alternative (counterfactual, not actual service loss). Planned estate swap-out and SMS-overage mitigation remain separate activities. No signed amendment, current legal counterparty, guaranteed commercial volume, pricing or quantified realised benefit established."
+    },
+    {
+      "id": "R103-V3-C-FOUR_G_COMPONENTS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F29",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-OFREVCONS",
+          "location": "PDF p41 Table 3.9 role/provider"
+        },
+        {
+          "source_id": "R103-V3-S-OF25CONS",
+          "location": "PDF p134, 4G Comms Hubs & Networks Service Providers"
+        },
+        {
+          "source_id": "R103-V3-S-CGI",
+          "location": "Article body on software development/support and LTE WAN"
+        }
+      ],
+      "text": "Ofgem 2026 provider role tables name Vodafone 4G WAN, Accenture component integration/device manager, Toshiba communications hubs, Critical integration/assurance and IBM cloud hosting for device manager (RY24/25). CGI separately reports software development and support for Vodafone managed-IoT platform under the 15-year agreement. Treat CGI here as partner with a reported service role; no full supplier contract inventory, all hosted workloads, network configurations or spend inferred."
+    },
+    {
+      "id": "R103-V3-C-DSP2_AWARD",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F02",
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F22",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-DCCFIXED",
+          "location": "2 May award article, partner roles and design/build/test"
+        },
+        {
+          "source_id": "R103-V3-S-V3FIXED",
+          "location": "Article body fixed-link scope and named collaborators"
+        },
+        {
+          "source_id": "R103-V3-S-OF25CONS",
+          "location": "PDF p134 DSP2 Service Providers table"
+        },
+        {
+          "source_id": "R103-V3-S-DCCPLAN",
+          "location": "PDF pp82–83 §5.5, DSP2 capability and partner mix"
+        }
+      ],
+      "text": "DCC announced on 2 May 2025 an 18-month competition leading to new DSP modernisation contracts. Vodafone’s separate awarded fixed connectivity links energy suppliers to DSP, in addition to pre-existing meter-facing mobile roles. DCC named CGI system integrator, IBM UK mainframe/cloud DSP build, Netcompany DCC User Interface Specification and Vodafone DSP WAN. Ofgem’s RIG reference DSP_WAN gives RY24/25. Public descriptions record award and then design/build/test, not a confirmed full service cutover. DCC plan expects DSP2 design/build/test completion in 2028; preserve date as expectation."
+    },
+    {
+      "id": "R103-V3-C-LEAD_ACCOUNTABILITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F13",
+        "R73-V3-F20",
+        "R73-V3-F22",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-V3WAN",
+          "location": "Attributed leadership statements"
+        },
+        {
+          "source_id": "R103-V3-S-DCCTRIALNEW",
+          "location": "CTO article and attributed Vodafone infrastructure role"
+        },
+        {
+          "source_id": "R103-V3-S-DCCFIXED",
+          "location": "DCC and supplier spokesperson roles"
+        },
+        {
+          "source_id": "R103-V3-S-V3FIXED",
+          "location": "Attributed Vodafone Business UK and DCC CEO statements"
+        }
+      ],
+      "text": "Dated owner/role evidence: 2 Aug 2023 Vodafone statement identifies Nick Gliddon as UK Business Director, DCC names Angus Flett as CEO; 5 Dec 2024 DCC trial statement names Mike Hewitt CTO and Vodafone Tom Stockwell Head of Critical National Infrastructure; 2 May 2025 both sides name Nick Gliddon CEO Vodafone Business UK and Chris Lovatt DCC CEO. These are roles at disclosure date; current post-merger responsibilities, job holders, board mandate and escalation chain not inferred."
+    },
+    {
+      "id": "R103-V3-C-TRIAL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F12",
+        "R73-V3-F15",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-DCCTRIALNEW",
+          "location": "Real-world testing and conditional rollout paragraphs"
+        },
+        {
+          "source_id": "R103-V3-S-DCCRY2425",
+          "location": "PDF p11, §3.3 4G CH&N outcomes and costs"
+        }
+      ],
+      "text": "DCC December 2024 first homes installation announcement described approximately 10,000 validation hubs as planned, not achieved, and a conditional summer 2025 rollout. Actual RY24/25 DCC submission reports December 2024 service go-live and February 2025 completion of trial with 3,556 devices deployed, including replacement of 650 existing communications hubs. DCC incurred GBP 31.1m on programme build/test in 2024-04-01/2025-03-31 against forecast GBP 38.7m; both are programme-level values across participants, not Vodafone revenue, cost or margin."
+    },
+    {
+      "id": "R103-V3-C-ROLLOUT_TIMELINE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F10",
+        "R73-V3-F12",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M09",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-DCC100KNEW",
+          "location": "Article: 25 Oct milestone, installation by E.ON Next, DESNZ authorisation and message success"
+        },
+        {
+          "source_id": "R103-V3-S-DCCRY2526",
+          "location": "PDF p13, §3.3 4G programme end RY and submission date milestones"
+        },
+        {
+          "source_id": "R103-V3-S-DCC1M",
+          "location": "11 May headline and opening body"
+        }
+      ],
+      "text": "DCC describes authorisation following SEC modification on 30 May 2025, 100,000th hub installation and connection on 25 Oct 2025 carried out by E.ON Next in Cheshire. DCC reports compared with previous RF and 2G/3G technology a 1.2% higher message success rate, but published baseline, population, denominator and reporting window not specified; not a Vodafone SLA. Its 2026 RY submission reports 780,000 4G communication hubs installed by 31 Mar 2026, of installed hubs 99.9% communicating successfully; on 11 May 2026 DCC announced over one million hubs connected and at 31 July submission approximately 1.7m installed. Installed/connected/threshold/rounded quantities differ; each DCC ecosystem measure not Vodafone customer or subscriber count."
+    },
+    {
+      "id": "R103-V3-C-NORTH_AND_BAU",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-DCCRY2526",
+          "location": "PDF p13 §3.3 North capability and annual estate metrics"
+        },
+        {
+          "source_id": "R103-V3-S-DCCPROGRAMMES",
+          "location": "PDF p95 (CH&N p8/17), §1.3.1 Operations"
+        }
+      ],
+      "text": "DCC RY25/26 reports accelerating North 4G rollout capability four months ahead of plan. Programme RY25/26 submission describes closure in May 2025, release of hubs to customers late July, installs ramping August, transition into operational support/governance, and rollout slower than originally anticipated while customers used legacy stock. DCC Operations average 4.49 FTE RY25/26; no Vodafone staffing or full nationwide rollout inferred. Preserve North enablement versus early central/south estate, rollout and hypercare distinctions."
+    },
+    {
+      "id": "R103-V3-C-ALTERNATIVE_ACCESS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F07",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F17",
+        "R73-V3-F24",
+        "R73-V3-F25",
+        "R73-V3-F27",
+        "R73-V3-F29",
+        "R73-V3-M02",
+        "R73-V3-M04",
+        "R73-V3-M07",
+        "R73-V3-M08",
+        "R73-V3-M13",
+        "R73-V3-M16",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-OFSMGS",
+          "location": "PDF p19 §§3.30–3.32 historic DCC WAN and No WAN"
+        },
+        {
+          "source_id": "R103-V3-S-DCCVWAN",
+          "location": "23 March opening and technology/consent descriptions"
+        },
+        {
+          "source_id": "R103-V3-S-DCCLEGACY",
+          "location": "3 November extensions, regions, network and 4G meter count"
+        }
+      ],
+      "text": "Ofgem March 2025 consultation describes DCC WAN via Vodafone, Arqiva and VMO2 and refers to 99.3% overall GB coverage per DCC at the time, not Vodafone mobile signal or actual household install success. DCC 23 Mar 2026 confirmed first successful virtual WAN installs using existing home broadband with customer consent. No named vWAN provider, current coverage denominator or security assurance implied. DCC 3 Nov 2026 reports separate VMO2 Central/South connectivity extension through 2033 and Arqiva North LRR through 2037. Almost four million 4G-connected smart meters at that date is a rounded meter count, not hub count or Vodafone-supplied estate."
+    },
+    {
+      "id": "R103-V3-C-DCC2_GOV",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F19",
+        "R73-V3-F22",
+        "R73-V3-F24",
+        "R73-V3-F30",
+        "R73-V3-M01",
+        "R73-V3-M08",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-OFNEXT",
+          "location": "Decision outcome: formal licence award, term and designated First Transfer Date"
+        },
+        {
+          "source_id": "R103-V3-S-DCCNEWNEW",
+          "location": "2 November not-for-profit transition/core-service announcement"
+        }
+      ],
+      "text": "Ofgem outcome states successor SMCL awarded to DCC2 Ltd, wholly owned by SECCo Ltd, on 14 Apr 2026 with initial term six years from First Transfer Date designated 2 Nov 2026. DCC separately announced 2 Nov transition to not-for-profit model while core smart-meter services continued; reported more than 39 million smart meters network-wide. Exact service licence perimeter and legal contracting parties distinct from the VodafoneThree combined route. Do not infer that each Vodafone agreement was novated or that specific current billing arrangements/contract terms survived unchanged."
+    },
+    {
+      "id": "R103-V3-C-REGULATED_COST",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F23",
+        "R73-V3-F24",
+        "R73-V3-F26",
+        "R73-V3-M05",
+        "R73-V3-M06",
+        "R73-V3-M07",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P02",
+        "R73-V3-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-OFREVCONS",
+          "location": "PDF pp41–42 §§3.53–3.56; Tables 3.9–3.10"
+        },
+        {
+          "source_id": "R103-V3-S-OFREVENUE",
+          "location": "PDF pp31–33 §§2.30–2.35 and Table 2.3; p69 variable costs"
+        }
+      ],
+      "text": "Ofgem 19 May 2026 DCC consultation reports proposed 4G-related requirement GBP 134.4m, split fixed 4G service family GBP 62.227m and variable/internal GBP 72.215m (table basis, rounded headline). Fixed proposed GBP 16.433m first RY, GBP 45.794m next; final decision 25 Sep GBP 16.433m and GBP 39.877m respectively, total GBP 56.310m. Ofgem retained position for existing cost areas and reduced/ringfenced change-project funding. Variable 4G WAN costs are a separate driver. These are multi-provider DCC regulated required revenue allowances, not actual payments or Vodafone revenue. No extraction of redacted operator cost lines, no stacking prior proposal and final allowance."
+    },
+    {
+      "id": "R103-V3-C-REVENUE_DIRECTION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F19",
+        "R73-V3-F23",
+        "R73-V3-F24",
+        "R73-V3-M05",
+        "R73-V3-M06",
+        "R73-V3-M13",
+        "R73-V3-P02",
+        "R73-V3-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-OFREVDIR",
+          "location": "PDF pp1–3 Condition 24 directions; Appendix 1 Table 1.1"
+        },
+        {
+          "source_id": "R103-V3-S-OFREVENUE",
+          "location": "PDF p4 decision executive overview; service family decision pp31–33"
+        }
+      ],
+      "text": "Condition 24 directions to DCC2 dated 23 Sep 2026 set DCC2 overall required revenue GBP 334.888m for the first RY 2 Nov 2026–31 Mar 2027 and GBP 828.147m for RY2027/28. That date precedes the 25 Sep final decision publication; both reflect the overall allowance, not 4G service family alone. Costs can be adjusted through approved drivers; no actual realised supplier payments, expectation of award, margin or commercial pipeline inferred."
+    },
+    {
+      "id": "R103-V3-C-OVERAGE_ACCOUNTING",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F24",
+        "R73-V3-F26",
+        "R73-V3-F31",
+        "R73-V3-M05",
+        "R73-V3-M07",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P02",
+        "R73-V3-P05",
+        "R73-V3-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-DCCRY2526",
+          "location": "PDF p17, SMETS1 Overage Charges"
+        },
+        {
+          "source_id": "R103-V3-S-OF24DEC",
+          "location": "PDF pp5,7,16–26 Q1 Overages and Licence 37 undertaking"
+        },
+        {
+          "source_id": "R103-V3-S-OF25CONS",
+          "location": "PDF p1 consultation deadline; p8 DCC reported costs"
+        }
+      ],
+      "text": "DCC annual submission describes contracts with Vodafone and Secure for network services and management of variable SMS charges. Ofgem final RY24/25 judgement describes two anonymised SMETS1 contracts (c. GBP 25m total overage cost including GBP 9.5m historic settlement and GBP 15.5m other contract charges); determined GBP 5.013m unacceptable cost for which DCC undertaking accepted instead of disallowance. Overall DCC disallowance GBP 11.245m includes other costs. No legal path from anonymised Contract 1/2 to Vodafone or Secure; do not assign overage, disallowance, compensation or price to operator. Future savings/cost mitigation conditional. DCC RY25/26 reported cost proposals remain under Ofgem consultation (deadline 11 Jan 2027)."
+    },
+    {
+      "id": "R103-V3-C-ECON_PARTITION",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F07",
+        "R73-V3-F08",
+        "R73-V3-F23",
+        "R73-V3-F25",
+        "R73-V3-F29",
+        "R73-V3-M05",
+        "R73-V3-M08",
+        "R73-V3-M09",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-OFREVENUE",
+          "location": "PDF pp31–33,69 service-family scope and variable cost drivers"
+        },
+        {
+          "source_id": "R103-V3-S-OF25CONS",
+          "location": "PDF pp133–134 named roles"
+        },
+        {
+          "source_id": "R103-V3-S-DCCRY2526",
+          "location": "PDF p13 DCC hub count"
+        }
+      ],
+      "text": "P6.1 research candidate: telecommunications connectivity provider, device supplier, DCC regulated network orchestrator, systems integrator/hosting and energy supplier billing/installation roles separate. DCC allowance/cost is intermediate service value across parties not Vodafone UK enterprise value-added, while network hub installed/connected or meter connected is physical participation not economic contribution. Do not treat these roles as mutually exclusive SICs, add proposal/actual amounts or assign UK GVA without nonoverlapping national-account geography and output/intermediate-consumption bridge. ONS workbook remains held."
+    },
+    {
+      "id": "R103-V3-C-MECHANISM_ANALYSIS",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F23",
+        "R73-V3-F24",
+        "R73-V3-F26",
+        "R73-V3-F27",
+        "R73-V3-F29",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M06",
+        "R73-V3-M07",
+        "R73-V3-M13",
+        "R73-V3-M14",
+        "R73-V3-M16",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-DCCPLAN",
+          "location": "PDF pp69,76–78 and 82–83"
+        },
+        {
+          "source_id": "R103-V3-S-DCCRY2526",
+          "location": "PDF p13"
+        },
+        {
+          "source_id": "R103-V3-S-DCCVWAN",
+          "location": "Connectivity alternative article"
+        }
+      ],
+      "text": "Evidence suggests a dated transformation mechanism: legacy cellular sunsets motivate managed 4G migration and interim legacy-service extensions, while fixed DSP2 and optional broadband vWAN increase the range of connectivity paths and delivery partners. This is an analysis of dependencies, not a scored Force, supplier market power conclusion, procurement intent or proof of improved outcomes. Test separately against exact executed contracts, current estate per technology, operator-level reliability and actual customer economics."
+    },
+    {
+      "id": "R103-V3-C-NATIVE_PRESENT",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F11",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R103-V3-S-DCC100KNEW",
+          "location": "100,000th connected milestone"
+        },
+        {
+          "source_id": "R103-V3-S-DCCRY2526",
+          "location": "PDF p13"
+        },
+        {
+          "source_id": "R103-V3-S-DCC1M",
+          "location": "Published milestone"
+        },
+        {
+          "source_id": "R103-V3-S-OF25CONS",
+          "location": "PDF pp133–134 role tables"
+        }
+      ],
+      "text": "Proposed native Inside explanation: accessible role-labelled swimlane from communications hub -> mobile WAN / alternate vWAN -> DCC / DSP platform -> fixed DSP WAN to energy suppliers; distinguish legacy SMETS1 IOC/FOC and other cohorts, hardware and platform roles. Show date-specific actual 100,000 threshold Oct 2025, 780k installed March 2026 and >1m connected May as separately labelled cards, no misleading continuous line or additive count. Regulatory allowances in evidence table with proposed/final distinction, never operator financial graphic. Landscape relationship cards and Forces explanatory pathway only upon approved scope, source and model review; drill down to exact original locator."
+    },
+    {
+      "id": "R103-V3-C-PERFORMANCE_RIGHTS_HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F17",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "source_refs": [],
+      "text": "Candidate document rights/operation HOLD: web-indexed DCC Annual Service Report RY2024/25 cover calls the document DCC Confidential. Exact URL/digest and page locator are preserved in detailed held metadata only, not atomic index; no performance rating, raw content or metric reproduced. Seek explicit source-owner public release/approved rights and independent identity/period review. Separately review DCC public release and actual supplier SLA attainment, service-credit/performance reports and data handling scope. No substitute performance score."
+    },
+    {
+      "id": "R103-V3-C-PRIOR_REUSE_HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F08",
+        "R73-V3-F19",
+        "R73-V3-F22",
+        "R73-V3-F24",
+        "R73-V3-M01",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P06"
+      ],
+      "source_refs": [],
+      "text": "Fresh cumulative re-screen identified a prior energy retained candidate for the DCC transfer landing URL (R53 exact revision pair carried into R95 and R101). Initial older comparator screen did not expose that exact prior URL; the current captured revision is excluded from newly captured source index, with exact comparison metadata retained. Do not treat old candidate as eligible or repeat its content. Independent novelty/currentness and Source operations remain open."
+    },
+    {
+      "id": "R103-V3-C-CONTRACT_GAP",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F31",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [],
+      "text": "No exact current executed legacy/4G/fixed contract instruments, post-merger supplier party and DCC2 novation, Vodafone actual cost/revenue/ARPU or three comparable periods, legal UK accounts, actual current provider-level SLA/credit and complete technology/personnel/role inventories established. Do not infer redacted financial terms from DCC service-family allowances, anonymised overage contracts or published rollout counts. Distinct private or held original access remains prohibited. No non-applicability determination."
+    },
+    {
+      "id": "R103-V3-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F13",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F24",
+        "R73-V3-F31",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [],
+      "text": "Next independently verify exact legal identities and independently authorized contract/novations and DCC2 supplier lifecycle, actual issued service partner reports if rights cleared, exact price control determination after Jan consultation and operator/GBP cost recognition, latest applicable interim and three annual periods. Obtain scoped operating and leadership roles, nonoverlapping meter/hub cohorts and achieved network/service controls without sensitive topology or personal data. Independent origin/source/admission, canonical binding, factual and analytical model and entitled served view/QA gates remain open; full-Twin review only after applicable evidence and separate independent authority."
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "records": [
+    {
+      "id": "R122-UKB-F-PAYE-FY2021",
+      "enterprise": "UK Banking",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "banking_sector_paye_receipts",
+          "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+          "period": "2020-04-01/2021-03-31",
+          "basis": "HMRC outturn PAYE Income Tax and NIC (employee earnings/pensions deductions and employer NIC); National Accounts financial-year accruals approximated by cash received 1 May to following 30 April; independently rounded to nearest £0.1 billion",
+          "unit": "GBP million",
+          "value": "20800"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+          "location": "Table_1; A1 Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions); A4 entity matching revision note; A5 independent nearest £0.1 billion rounding; A22 Financial Year 2020-21; B6 PAYE; B22 20.8 (£ billions)"
+        }
+      ]
+    },
+    {
+      "id": "R122-UKB-F-CT-FY2021",
+      "enterprise": "UK Banking",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "banking_sector_corporation_tax_receipts",
+          "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+          "period": "2020-04-01/2021-03-31",
+          "basis": "Official HMRC outturn Corporation Tax cash receipts 1 April to following 31 March from COTAX administrative postings, gross of company tax credits, excluding separately reported Bank Levy, Bank Surcharge and Bank Payroll Tax; published independently rounded to nearest £0.1 billion",
+          "unit": "GBP million",
+          "value": "4100"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+          "location": "Table_1; A1 Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions); A4 entity matching revision note; A5 independent nearest £0.1 billion rounding; A22 Financial Year 2020-21; D6 Corporation Tax; D22 4.1 (£ billions)"
+        }
+      ]
+    },
+    {
+      "id": "R122-UKB-F-PAYE-FY2022",
+      "enterprise": "UK Banking",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "banking_sector_paye_receipts",
+          "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "HMRC outturn PAYE Income Tax and NIC (employee earnings/pensions deductions and employer NIC); National Accounts financial-year accruals approximated by cash received 1 May to following 30 April; independently rounded to nearest £0.1 billion",
+          "unit": "GBP million",
+          "value": "21900"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+          "location": "Table_1; A1 Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions); A4 entity matching revision note; A5 independent nearest £0.1 billion rounding; A23 Financial Year 2021-22; B6 PAYE; B23 21.9 (£ billions)"
+        }
+      ]
+    },
+    {
+      "id": "R122-UKB-F-CT-FY2022",
+      "enterprise": "UK Banking",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "banking_sector_corporation_tax_receipts",
+          "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Official HMRC outturn Corporation Tax cash receipts 1 April to following 31 March from COTAX administrative postings, gross of company tax credits, excluding separately reported Bank Levy, Bank Surcharge and Bank Payroll Tax; published independently rounded to nearest £0.1 billion",
+          "unit": "GBP million",
+          "value": "5500"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+          "location": "Table_1; A1 Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions); A4 entity matching revision note; A5 independent nearest £0.1 billion rounding; A23 Financial Year 2021-22; D6 Corporation Tax; D23 5.5 (£ billions)"
+        }
+      ]
+    },
+    {
+      "id": "R122-UKB-F-PAYE-FY2023",
+      "enterprise": "UK Banking",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "banking_sector_paye_receipts",
+          "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "HMRC outturn PAYE Income Tax and NIC (employee earnings/pensions deductions and employer NIC); National Accounts financial-year accruals approximated by cash received 1 May to following 30 April; independently rounded to nearest £0.1 billion",
+          "unit": "GBP million",
+          "value": "22900"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+          "location": "Table_1; A1 Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions); A4 entity matching revision note; A5 independent nearest £0.1 billion rounding; A24 Financial Year 2022-23; B6 PAYE; B24 22.9 (£ billions)"
+        }
+      ]
+    },
+    {
+      "id": "R122-UKB-F-CT-FY2023",
+      "enterprise": "UK Banking",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "banking_sector_corporation_tax_receipts",
+          "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Official HMRC outturn Corporation Tax cash receipts 1 April to following 31 March from COTAX administrative postings, gross of company tax credits, excluding separately reported Bank Levy, Bank Surcharge and Bank Payroll Tax; published independently rounded to nearest £0.1 billion",
+          "unit": "GBP million",
+          "value": "7000"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+          "location": "Table_1; A1 Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions); A4 entity matching revision note; A5 independent nearest £0.1 billion rounding; A24 Financial Year 2022-23; D6 Corporation Tax; D24 7.0 (£ billions)"
+        }
+      ]
+    },
+    {
+      "id": "R122-UKB-F-PAYE-FY2024",
+      "enterprise": "UK Banking",
+      "classification": "reported fact",
+      "novelty": "revalidation_candidate",
+      "metrics": [
+        {
+          "metric": "banking_sector_paye_receipts",
+          "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+          "period": "2023-04-01/2024-03-31",
+          "basis": "HMRC outturn PAYE Income Tax and NIC (employee earnings/pensions deductions and employer NIC); National Accounts financial-year accruals approximated by cash received 1 May to following 30 April; independently rounded to nearest £0.1 billion",
+          "unit": "GBP million",
+          "value": "25300"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+          "location": "Table_1; A1 Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions); A4 entity matching revision note; A5 independent nearest £0.1 billion rounding; A25 Financial Year 2023-24; B6 PAYE; B25 25.3 (£ billions)"
+        }
+      ]
+    },
+    {
+      "id": "R122-UKB-F-CT-FY2024",
+      "enterprise": "UK Banking",
+      "classification": "reported fact",
+      "novelty": "revalidation_candidate",
+      "metrics": [
+        {
+          "metric": "banking_sector_corporation_tax_receipts",
+          "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+          "period": "2023-04-01/2024-03-31",
+          "basis": "Official HMRC outturn Corporation Tax cash receipts 1 April to following 31 March from COTAX administrative postings, gross of company tax credits, excluding separately reported Bank Levy, Bank Surcharge and Bank Payroll Tax; published independently rounded to nearest £0.1 billion",
+          "unit": "GBP million",
+          "value": "9900"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+          "location": "Table_1; A1 Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions); A4 entity matching revision note; A5 independent nearest £0.1 billion rounding; A25 Financial Year 2023-24; D6 Corporation Tax; D25 9.9 (£ billions)"
+        }
+      ]
+    },
+    {
+      "id": "R122-UKB-F-PAYE-FY2025",
+      "enterprise": "UK Banking",
+      "classification": "reported fact",
+      "novelty": "revalidation_candidate",
+      "metrics": [
+        {
+          "metric": "banking_sector_paye_receipts",
+          "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "HMRC outturn PAYE Income Tax and NIC (employee earnings/pensions deductions and employer NIC); National Accounts financial-year accruals approximated by cash received 1 May to following 30 April; independently rounded to nearest £0.1 billion",
+          "unit": "GBP million",
+          "value": "24400"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+          "location": "Table_1; A1 Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions); A4 entity matching revision note; A5 independent nearest £0.1 billion rounding; A26 Financial Year 2024-25; B6 PAYE; B26 24.4 (£ billions)"
+        }
+      ]
+    },
+    {
+      "id": "R122-UKB-F-CT-FY2025",
+      "enterprise": "UK Banking",
+      "classification": "reported fact",
+      "novelty": "revalidation_candidate",
+      "metrics": [
+        {
+          "metric": "banking_sector_corporation_tax_receipts",
+          "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "Official HMRC outturn Corporation Tax cash receipts 1 April to following 31 March from COTAX administrative postings, gross of company tax credits, excluding separately reported Bank Levy, Bank Surcharge and Bank Payroll Tax; published independently rounded to nearest £0.1 billion",
+          "unit": "GBP million",
+          "value": "9400"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+          "location": "Table_1; A1 Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions); A4 entity matching revision note; A5 independent nearest £0.1 billion rounding; A26 Financial Year 2024-25; D6 Corporation Tax; D26 9.4 (£ billions)"
+        }
+      ]
+    },
+    {
+      "id": "R122-UKB-F-PAYE-FY2026",
+      "enterprise": "UK Banking",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "banking_sector_paye_receipts",
+          "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+          "period": "2025-04-01/2026-03-31",
+          "basis": "HMRC outturn PAYE Income Tax and NIC (employee earnings/pensions deductions and employer NIC); National Accounts financial-year accruals approximated by cash received 1 May to following 30 April; independently rounded to nearest £0.1 billion",
+          "unit": "GBP million",
+          "value": "26800"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+          "location": "Table_1; A1 Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions); A4 entity matching revision note; A5 independent nearest £0.1 billion rounding; A27 Financial Year 2025-26; B6 PAYE; B27 26.8 (£ billions)"
+        }
+      ]
+    },
+    {
+      "id": "R122-UKB-F-CT-FY2026",
+      "enterprise": "UK Banking",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "banking_sector_corporation_tax_receipts",
+          "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+          "period": "2025-04-01/2026-03-31",
+          "basis": "Official HMRC outturn Corporation Tax cash receipts 1 April to following 31 March from COTAX administrative postings, gross of company tax credits, excluding separately reported Bank Levy, Bank Surcharge and Bank Payroll Tax; published independently rounded to nearest £0.1 billion",
+          "unit": "GBP million",
+          "value": "9700"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+          "location": "Table_1; A1 Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions); A4 entity matching revision note; A5 independent nearest £0.1 billion rounding; A27 Financial Year 2025-26; D6 Corporation Tax; D27 9.7 (£ billions)"
+        }
+      ]
+    }
+  ]
+}

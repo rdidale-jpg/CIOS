@@ -1,0 +1,266 @@
+{
+  "run_index": 112,
+  "wave": 7,
+  "slot_local": "2027-01-01T20:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "652b5470c7cd117a928e24c27e1ea4dc527e1292",
+  "research_start_main": "652b5470c7cd117a928e24c27e1ea4dc527e1292",
+  "publication_main_verified": "652b5470c7cd117a928e24c27e1ea4dc527e1292",
+  "exact_expected_parent": "9c162696c87dff29d152fe37353522d9715ba2b3",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "P6_1": {
+    "host": "Government institutional roles not official SIC classifications. Defra England farming financial assistance includes RPA and delivery routes; do not treat grant transfers as GVA or add to consolidated departmental spend. UKGI gross expenditure/financing and portfolio company turnover are separate; no portfolio consolidation, sector GVA or overlapping addition. HMRC customs service procurement award value is not spend, revenue or value added. Preserve buyer/supplier/service distinct roles and scope.",
+    "linked_industry_matrix": "2027-01-01-run-112-government-certification-industry-requirements-and-field-gap-matrix.json",
+    "enterprise_scope": {
+      "DEF": "Department for Environment, Food and Rural Affairs; bounded strand; whole prior requirement scope retained",
+      "HMRC": "HM Revenue & Customs; bounded strand; whole prior requirement scope retained",
+      "UKG": "UK Central Government; bounded strand; whole prior requirement scope retained"
+    },
+    "held_ONS": "No change."
+  },
+  "P6_2": {
+    "existing_subjects": {
+      "DEF": "Department for Environment, Food and Rural Affairs",
+      "HMRC": "HM Revenue & Customs",
+      "UKG": "UK Central Government"
+    },
+    "native_explanation_candidates": [
+      {
+        "strand": "DEF",
+        "id": "R112-D-C-NATIVE-DESIGN",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Landscape: England programme reporting boundary, state funding→scheme→farm/land-manager beneficiaries with delivery partner roles; separate departmental group and national economic view. Inside: three annual reported totals plus direct/ELM shifts in aligned bars, explicit FY25 revised marker and original vs revised inset; independently rounded totals not stacked components; legal split HELD, no pie. Dated operational milestones and LUIS 2.0 workflow; distinguish policy delivery from latent outcomes, proposed/estimated vs actual. Forces: evidence-labelled transition, funding uptake uncertainty, scheme lifecycle, and demand/pressure as analysis only. Drill from each mark to exact scope, period, source SHA/URI, row/column, rounding and exception, independent source and served checks. No current UI mutation.",
+        "record": {
+          "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+          "json_pointer": "$.context_items[16]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R112-D-S-FCP26",
+            "location": "pp4–13/PDF5–14 statutory remit, service and amounts; Annex Tables 7–12 pp14–18/PDF15–19"
+          },
+          {
+            "source_id": "R112-D-S-FCP25",
+            "location": "pp14–15/PDF14–15 FY25 original totals"
+          }
+        ],
+        "requirement_ids": [
+          "R76-DEF-F01",
+          "R76-DEF-F02",
+          "R76-DEF-F03",
+          "R76-DEF-F04",
+          "R76-DEF-F05",
+          "R76-DEF-F06",
+          "R76-DEF-F08",
+          "R76-DEF-F10",
+          "R76-DEF-F12",
+          "R76-DEF-F14",
+          "R76-DEF-F18",
+          "R76-DEF-F19",
+          "R76-DEF-F20",
+          "R76-DEF-F21",
+          "R76-DEF-F22",
+          "R76-DEF-F23",
+          "R76-DEF-F24",
+          "R76-DEF-F30",
+          "R76-DEF-M01",
+          "R76-DEF-M02",
+          "R76-DEF-M03",
+          "R76-DEF-M04",
+          "R76-DEF-M05",
+          "R76-DEF-M09",
+          "R76-DEF-M19",
+          "R76-DEF-M20",
+          "R76-DEF-P01",
+          "R76-DEF-P02",
+          "R76-DEF-P03",
+          "R76-DEF-P04",
+          "R76-DEF-P05",
+          "R76-DEF-P06",
+          "R76-DEF-P07"
+        ],
+        "group_ids": [
+          "R112-D-FY24-PROGRAMME",
+          "R112-D-FY25-ORIGINAL",
+          "R112-D-FY25-REVISED",
+          "R112-D-FY26-PROGRAMME"
+        ]
+      },
+      {
+        "strand": "HMRC",
+        "id": "R112-HMRC-C019",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Proposed Inside/Forces native view: non-weighted dated supplier transition and assurance timeline — award notice, Apr Amber, Aug Green (alpha labels), Sep announcement, Oct rule confirmed, Nov closure reported. Different encoding for intended vs reported actual, source drill-down and open option/current-state exception. No unlabeled maturity score, market-size chart or assumed benefits realization.",
+        "record": {
+          "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+          "json_pointer": "$.context_items[18]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R112-HMRC-T05",
+            "location": "Assessment date and result"
+          },
+          {
+            "source_id": "R112-HMRC-T06",
+            "location": "Assessment date and result"
+          },
+          {
+            "source_id": "R112-HMRC-T10",
+            "location": "Migration announcement"
+          },
+          {
+            "source_id": "R112-HMRC-T07",
+            "location": "Updates"
+          },
+          {
+            "source_id": "R112-HMRC-T08",
+            "location": "Updates"
+          },
+          {
+            "source_id": "R112-HMRC-T13",
+            "location": "$.records[0].releases[2] (id 083723-2025, published 2025-12-17).date; .contracts[0].dateSigned; .awards[0]; .bids.statistics[0]"
+          }
+        ],
+        "requirement_ids": [
+          "R76-HMRC-F04",
+          "R76-HMRC-F08",
+          "R76-HMRC-F14",
+          "R76-HMRC-F18",
+          "R76-HMRC-F19",
+          "R76-HMRC-F20",
+          "R76-HMRC-F21",
+          "R76-HMRC-F22",
+          "R76-HMRC-F30",
+          "R76-HMRC-F31",
+          "R76-HMRC-M04",
+          "R76-HMRC-M19",
+          "R76-HMRC-M20",
+          "R76-HMRC-P03",
+          "R76-HMRC-P04",
+          "R76-HMRC-P05"
+        ],
+        "group_ids": [
+          "R112-HMRC-F001"
+        ]
+      },
+      {
+        "strand": "HMRC",
+        "id": "R112-HMRC-C020",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Proposed Inside/Evidence service-flow explanation: roles trader/intermediary/carrier → TSS digital/contact-centre channel → declaration and duty/payment functions → HMRC customs role; provider edge to Netcompany as named but independently unbound, historical Fujitsu consortium separate. No infrastructure topology, personal records, customer names or unverified data permissions. Offer accessible textual explanation and drill-down.",
+        "record": {
+          "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+          "json_pointer": "$.context_items[19]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R112-HMRC-T07",
+            "location": "Who can register; What you need"
+          },
+          {
+            "source_id": "R112-HMRC-T08",
+            "location": "Who can use this service; service functions"
+          },
+          {
+            "source_id": "R112-HMRC-T06",
+            "location": "Service users; technology description"
+          },
+          {
+            "source_id": "R112-HMRC-T10",
+            "location": "Further Information"
+          }
+        ],
+        "requirement_ids": [
+          "R76-HMRC-F03",
+          "R76-HMRC-F04",
+          "R76-HMRC-F08",
+          "R76-HMRC-F10",
+          "R76-HMRC-F11",
+          "R76-HMRC-F12",
+          "R76-HMRC-F14",
+          "R76-HMRC-F18",
+          "R76-HMRC-F29",
+          "R76-HMRC-M01",
+          "R76-HMRC-M02",
+          "R76-HMRC-M03",
+          "R76-HMRC-M04",
+          "R76-HMRC-M20",
+          "R76-HMRC-P03",
+          "R76-HMRC-P04",
+          "R76-HMRC-P05"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "UKG",
+        "id": "R112-UKG-C-PRESENTATION",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Candidate Landscape: distinguish central finance policy/owner, external operators/asset holders and UKGI representative roles, with scope-specific dated edges. Inside: standalone gross expense/revenue credit/net expense bridge and distinct grant-in-aid financing, plus FTE annual-average chart. Forces: dated mandate ending, CEO transition, governance hub and FInTAG oversight, not inferred benefit or buyer intent. Display original title/locator, actual period and caveats, hold professional services conflict; no mosaic area or aggregated portfolio metric.",
+        "record": {
+          "artifact": "2027-01-01-run-112-government-certification-industry-context.json",
+          "json_pointer": "$.context_items[12]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R112-UKG-S-ukgi26",
+            "location": "Financial statements, staff costs and numbers, Corporate Governance and FInTAG"
+          },
+          {
+            "source_id": "R112-UKG-S-ukgi25",
+            "location": "§22.1 statements"
+          },
+          {
+            "source_id": "R112-UKG-S-ukgi24",
+            "location": "§22.1 statements"
+          },
+          {
+            "source_id": "R112-UKG-S-framework",
+            "location": "§§2–4, 6–22"
+          }
+        ],
+        "requirement_ids": [
+          "UKG-I-01",
+          "UKG-I-02",
+          "UKG-I-03",
+          "UKG-I-04",
+          "UKG-I-05",
+          "UKG-I-06",
+          "UKG-I-07",
+          "UKG-I-08",
+          "UKG-I-09",
+          "UKG-I-11",
+          "UKG-I-12",
+          "UKG-I-13",
+          "UKG-I-14",
+          "UKG-I-15",
+          "UKG-I-16",
+          "UKG-I-17",
+          "UKG-I-19",
+          "UKG-I-20",
+          "UKG-I-22",
+          "UKG-I-23"
+        ],
+        "group_ids": [
+          "R112-UKG-G-FY2024-ACCRUAL",
+          "R112-UKG-G-FY2025-ACCRUAL",
+          "R112-UKG-G-FY2026-ACCRUAL",
+          "R112-UKG-G-FY2024-GIA",
+          "R112-UKG-G-FY2025-GIA",
+          "R112-UKG-G-FY2026-GIA",
+          "R112-UKG-G-FY2024-FTE",
+          "R112-UKG-G-FY2025-FTE",
+          "R112-UKG-G-FY2026-FTE"
+        ]
+      }
+    ],
+    "field_matrix": "2027-01-01-run-112-government-certification-requirements-and-field-gap-matrix.json",
+    "qualification": "Candidate wording/graphics only; HUS, exact drilldown, scope and period; no unsupported scores, rankings, commercial intent or cross-denominator comparisons."
+  },
+  "handoff_only": true
+}

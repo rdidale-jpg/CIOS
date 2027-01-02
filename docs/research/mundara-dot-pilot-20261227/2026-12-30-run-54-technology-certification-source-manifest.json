@@ -1,0 +1,3365 @@
+{
+  "scope": "Research only exact primary revisions; current bundled pins not eligibility; held aliases never admitted",
+  "counts": {
+    "exact_original_pairs": 42,
+    "evidence_linked_pairs": 42,
+    "prior_technology_exact_pairs": 4,
+    "not_in_reconciled_technology_pair_index": 38,
+    "same_literal_url_other_historical_digest_pairs_not_proof_of_revision": 2,
+    "bundled_current_pairs_not_proof_of_eligibility": 0,
+    "held_or_unresolved_source_aliases": 0,
+    "explicit_strand_hold_rows": 49,
+    "prior_failed_response_same_url_pairs_not_revision_changes": 0,
+    "capture_exact_retained_pairs_not_evidence_linked": 0,
+    "failed_capture_attempts": 5,
+    "held_before_request_count": 0,
+    "excluded_held_discovery_response_count": 1,
+    "redirect_only_count": 0,
+    "discovery_only_not_relied_on_count": 11
+  },
+  "exact_revision_pairs": [
+    {
+      "revision_key": "R54-SRC-843abdbe8ec5970d119a",
+      "exact_original_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323924000012/arm-20240331.htm",
+      "sha256": "0a3e6454730dd9761505473082ce20b6b0d83029b052343c28bc6ffc3c186dbc",
+      "prior_technology_revision_match": true,
+      "prior_pair_ref": "TECH-RP-272e91f7d6e0d7c0f7358b",
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-sec24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-ARM-06",
+        "R54-ARM-10",
+        "R54-ARM-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Arm Holdings plc / SEC EDGAR",
+      "title": "Form 20-F fiscal year ended 31 March 2024",
+      "document_date": "2024-05-29",
+      "reporting_period": "FY2024 and stated comparatives",
+      "source_perimeter": "Arm Holdings plc worldwide consolidated group; US GAAP USD nominal; fiscal year ends 31 March; no Arm Limited standalone or UK output attribution",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-sec24",
+          "retrieved_at": "2026-12-29T10:01:24.625534+00:00",
+          "bytes": 3102405,
+          "http_status": "200",
+          "content_type": "text/html",
+          "operation": "Public exact-original factual research, paraphrase only; Source-owner approved use, purpose, audience, eligibility, lifecycle or serving not independently established.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "Original bytes locally rehashed 2026-12-30; original retrieval date preserved and not a new network capture.",
+          "review_restriction": "Consolidated global reporting, no UK resident establishment attribution; exact prior candidate, independent currentness not verified."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-9f7328d4f48ef3be8352",
+      "exact_original_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323925000016/arm-20250331.htm",
+      "sha256": "c5ebb4d478b705af1c92950ac1e935780bda117173e36861e88aec6bb94763de",
+      "prior_technology_revision_match": true,
+      "prior_pair_ref": "TECH-RP-711975429762fea5c0b81f",
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-sec25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-ARM-06",
+        "R54-ARM-07",
+        "R54-ARM-08",
+        "R54-ARM-10",
+        "R54-ARM-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Arm Holdings plc / SEC EDGAR",
+      "title": "Form 20-F fiscal year ended 31 March 2025",
+      "document_date": "2025-05-28",
+      "reporting_period": "FY2025 and stated comparatives",
+      "source_perimeter": "Arm Holdings plc worldwide consolidated group; US GAAP USD nominal; fiscal year ends 31 March; no Arm Limited standalone or UK output attribution",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-sec25",
+          "retrieved_at": "2026-12-29T10:01:24.622225+00:00",
+          "bytes": 3080844,
+          "http_status": "200",
+          "content_type": "text/html",
+          "operation": "Public exact-original factual research, paraphrase only; Source-owner approved use, purpose, audience, eligibility, lifecycle or serving not independently established.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "Original bytes locally rehashed 2026-12-30; original retrieval date preserved and not a new network capture.",
+          "review_restriction": "Consolidated global reporting, no UK resident establishment attribution; exact prior candidate, independent currentness not verified."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-e5efb6fcb266511a67a9",
+      "exact_original_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+      "sha256": "3117bfabb1c03b2ff132a59831400ebecc499a3e72eae2acf3935f6d8159db45",
+      "prior_technology_revision_match": true,
+      "prior_pair_ref": "TECH-RP-bba82881016acf00a4a11e",
+      "prior_technology_same_url_other_digests": [
+        "9abc20dd068a1ba97b94ae8b7f3dd083a2954dc9a1a29f41f659351c0b228e36",
+        "a0cb93cb13135e3e305ea1bb8ff281fc78f8886cd3f691719b661616ad2684f0"
+      ],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [
+        {
+          "sha256": "a0cb93cb13135e3e305ea1bb8ff281fc78f8886cd3f691719b661616ad2684f0",
+          "lifecycle": "current"
+        }
+      ],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-sec26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-ARM-01",
+        "R54-ARM-03",
+        "R54-ARM-04",
+        "R54-ARM-05",
+        "R54-ARM-07",
+        "R54-ARM-08",
+        "R54-ARM-09",
+        "R54-ARM-10",
+        "R54-ARM-11",
+        "R54-ARM-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Arm Holdings plc / SEC EDGAR",
+      "title": "Form 20-F fiscal year ended 31 March 2026",
+      "document_date": "2026-05-26",
+      "reporting_period": "FY2026 and stated comparatives",
+      "source_perimeter": "Arm Holdings plc worldwide consolidated group; US GAAP USD nominal; fiscal year ends 31 March; no Arm Limited standalone or UK output attribution",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-sec26",
+          "retrieved_at": "2026-12-29T10:00:11.881149+00:00",
+          "bytes": 3137012,
+          "http_status": "200",
+          "content_type": "text/html",
+          "operation": "Public exact-original factual research, paraphrase only; Source-owner approved use, purpose, audience, eligibility, lifecycle or serving not independently established.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "Original bytes locally rehashed 2026-12-30; original retrieval date preserved and not a new network capture.",
+          "review_restriction": "Consolidated global reporting, no UK resident establishment attribution; exact prior candidate, independent currentness not verified."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-35fb443f2c60764f8d4a",
+      "exact_original_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000142/arm-20260930.htm",
+      "sha256": "274f8c2fc8ffdc5c115320998fb4fc534dd958d30c46a6a7af31fc8e178d12c9",
+      "prior_technology_revision_match": true,
+      "prior_pair_ref": "TECH-RP-6f04df280234d2c903fc7b",
+      "prior_technology_same_url_other_digests": [
+        "8e9c72ed09f61d1963697c0e40cc92d01058c3c6fe953b3272647f1762970be7"
+      ],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-h127"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-ARM-01",
+        "R54-ARM-02",
+        "R54-ARM-04",
+        "R54-ARM-09",
+        "R54-ARM-10",
+        "R54-ARM-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Arm Holdings plc / SEC EDGAR",
+      "title": "Form 6-K exhibit unaudited condensed consolidated statements to 30 September 2026",
+      "document_date": "2026-11-04",
+      "reporting_period": "H1 FY2027 and H1 FY2026 comparatives",
+      "source_perimeter": "Arm Holdings plc worldwide consolidated group; unaudited US GAAP; six months to 30 September; USD nominal; not annualised",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-h127",
+          "retrieved_at": "2026-12-29T10:01:24.620231+00:00",
+          "bytes": 1397077,
+          "http_status": "200",
+          "content_type": "text/html",
+          "operation": "Public exact-original factual research, paraphrase only; Source-owner approved use, purpose, audience, eligibility, lifecycle or serving not independently established.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "Original bytes locally rehashed 2026-12-30; original retrieval date preserved and not a new network capture.",
+          "review_restriction": "Consolidated global reporting, no UK resident establishment attribution; exact prior candidate, independent currentness not verified."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-36bdd78c626e443de86c",
+      "exact_original_url": "https://www.renesas.com/en/about/newsroom/renesas-unveils-industry-s-first-automotive-multi-domain-soc-built-3-nm-process-technology",
+      "sha256": "dfb6644e9d74edd64c2d550efaaa5c4033e1438abcfcdce8c5951fdb9dbcac9f",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-renesas"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-ARM-14",
+        "R54-ARM-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Renesas Electronics Corporation",
+      "title": "Renesas Unveils Industry’s First Automotive Multi-Domain SoC Built with 3-nm Process Technology | Renesas",
+      "document_date": "2024-11-13",
+      "reporting_period": "Announcement dated 13 November 2024",
+      "source_perimeter": "Renesas R-Car X5H announcement and dated described technical design; foundry role TSMC; not a contract or volume production confirmation",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-renesas",
+          "retrieved_at": "2026-12-30T10:04:21.478309+00:00",
+          "bytes": 242794,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public exact-original factual research, paraphrase only; Source-owner approved use, purpose, audience, eligibility, lifecycle or serving not independently established.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "New clean original HTTP200 response; exact captured SHA-256, query/fragment/hold-filtered locator; candidate only",
+          "review_restriction": "Publisher-scoped release or technical statement; revision/current applicability open. No reproduced original text, independent Source approval or product warranty."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-c18000ea1b580af47f24",
+      "exact_original_url": "https://www.nxp.com/company/about-nxp/newsroom/NW-NXP-PIONEERS-REAL-TIME-S32N55",
+      "sha256": "fadc69a9951f7c8b63a69e4368186de0cacc7598602eddda0dc64e9124cfbf70",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-nxp"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-ARM-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "NXP Semiconductors",
+      "title": "NXP Pioneers Real-Time Super-Integration for Central Vehicle Control with S32N55 Processor | NXP Semiconductors NXP NXP YouTube LinkedIn",
+      "document_date": "2024-04-09",
+      "reporting_period": "Announcement dated 9 April 2024",
+      "source_perimeter": "NXP S32N55 design and then-sampling status; exact named CPU families and distinct OEM roles",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-nxp",
+          "retrieved_at": "2026-12-30T10:04:21.479971+00:00",
+          "bytes": 51894,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public exact-original factual research, paraphrase only; Source-owner approved use, purpose, audience, eligibility, lifecycle or serving not independently established.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "New clean original HTTP200 response; exact captured SHA-256, query/fragment/hold-filtered locator; candidate only",
+          "review_restriction": "Publisher-scoped release or technical statement; revision/current applicability open. No reproduced original text, independent Source approval or product warranty."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-0028a05ce9011ff3b31f",
+      "exact_original_url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-powered-jetson-thor-now-available-accelerating-the-age-of-general-robotics",
+      "sha256": "b3d5d08e215105a3e149860c44f2612d7ce1b5f41b235b7195d8a2f47a6b7730",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-thor"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-ARM-17",
+        "R54-ARM-18"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "NVIDIA Corporation",
+      "title": "NVIDIA Blackwell-Powered Jetson Thor Now Available, Accelerating the Age of General Robotics | NVIDIA Newsroom  Artificial Intelligence Computing Leadership from NVIDIA ic_arrow-back-to-top Facebook LinkedIn Instagram YouTube NVIDIA",
+      "document_date": "2025-08-25",
+      "reporting_period": "Announcement dated 25 August 2025",
+      "source_perimeter": "NVIDIA Jetson AGX Thor kit and T5000 module release announcement, issuer-described downstream adopter and evaluation statuses only",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-thor",
+          "retrieved_at": "2026-12-30T10:04:21.480778+00:00",
+          "bytes": 77862,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public exact-original factual research, paraphrase only; Source-owner approved use, purpose, audience, eligibility, lifecycle or serving not independently established.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "New clean original HTTP200 response; exact captured SHA-256, query/fragment/hold-filtered locator; candidate only",
+          "review_restriction": "Publisher-scoped release or technical statement; revision/current applicability open. No reproduced original text, independent Source approval or product warranty."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-a484921bd584c2d01ef6",
+      "exact_original_url": "https://developer.nvidia.com/blog/introducing-nvidia-jetson-thor-the-ultimate-platform-for-physical-ai/",
+      "sha256": "8fc9dce81731b75afbf540c4098a14c97f7b6dc4f18f8d5e5bc5ad8556413a0b",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-thortech"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-ARM-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "NVIDIA Developer technical blog (named authors)",
+      "title": "Introducing NVIDIA Jetson Thor, the Ultimate Platform for Physical AI | NVIDIA Technical Blog",
+      "document_date": "2025-08-25",
+      "reporting_period": "Technical article dated 25 August 2025",
+      "source_perimeter": "Jetson Thor T5000 vs preliminary T4000 technical specifications and runtime dependencies; use article body not AI-generated summary",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-thortech",
+          "retrieved_at": "2026-12-30T10:04:21.482506+00:00",
+          "bytes": 338021,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Public exact-original factual research, paraphrase only; Source-owner approved use, purpose, audience, eligibility, lifecycle or serving not independently established.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "New clean original HTTP200 response; exact captured SHA-256, query/fragment/hold-filtered locator; candidate only",
+          "review_restriction": "Publisher-scoped release or technical statement; revision/current applicability open. No reproduced original text, independent Source approval or product warranty."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-86632367cd7dcd81ba2e",
+      "exact_original_url": "https://www.renesas.com/en/about/newsroom/renesas-fast-tracks-sdv-innovation-r-car-gen-5-soc-based-end-end-multi-domain-solution-platform",
+      "sha256": "f04e3ed29c4b3395cc6ed0470d63ae0dfeb11c24b81529ceff8be5c053e432bd",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-renesas25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-ARM-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Renesas Electronics Corporation",
+      "title": "Renesas Fast-Tracks SDV Innovation with R-Car Gen 5 SoC-Based End-to-End Multi-Domain Solution Platform | Renesas",
+      "document_date": "2025-12-16",
+      "reporting_period": "Update dated 16 December 2025",
+      "source_perimeter": "Renesas R-Car X5H sampling, development kits, named collaboration statements; no subsequent commercial delivery inferred",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-renesas25",
+          "retrieved_at": "2026-12-30T10:05:59.773916+00:00",
+          "bytes": 239872,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public exact-original factual research, paraphrase only; Source-owner approved use, purpose, audience, eligibility, lifecycle or serving not independently established.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "New clean original HTTP200 response; exact captured SHA-256, query/fragment/hold-filtered locator; candidate only",
+          "review_restriction": "Publisher-scoped release or technical statement; revision/current applicability open. No reproduced original text, independent Source approval or product warranty."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-7287024e5c6d255d487d",
+      "exact_original_url": "https://www.nxp.com/products/processors-and-microcontrollers/s32-automotive-platform/s32n-vehicle-super-integration-processors%3AS32N",
+      "sha256": "ebf3f8accf322f682641f211bf89ff3edc82416a662c69a1551cb29e1546d62a",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-nxpseries"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-ARM-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "NXP Semiconductors",
+      "title": "S32N Vehicle Super-Integration Processors | NXP Semiconductors NXP NXP YouTube LinkedIn",
+      "document_date": "undated; retrieved 2026-12-30",
+      "reporting_period": "Public live product family page snapshot, no publication or effective date printed",
+      "source_perimeter": "S32N5 availability statement and S32N55/S32N7 comparison table; no independent availability or shipment evidence",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D54-ARM-S-nxpseries",
+          "retrieved_at": "2026-12-30T10:05:59.775885+00:00",
+          "bytes": 76563,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public exact-original factual research, paraphrase only; Source-owner approved use, purpose, audience, eligibility, lifecycle or serving not independently established.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "New clean original HTTP200 response; exact captured SHA-256, query/fragment/hold-filtered locator; candidate only",
+          "review_restriction": "Publisher-scoped release or technical statement; revision/current applicability open. No reproduced original text, independent Source approval or product warranty."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-6373eb2b8e956c660176",
+      "exact_original_url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/sfi-april-2025-progress-report.pdf",
+      "sha256": "751d2254866379240a4685cd4a3e9e6c33cac1a104f36df63e17d33c9c23cf8b",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-apr25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-01",
+        "R54-MS-02",
+        "R54-MS-03",
+        "R54-MS-04",
+        "R54-MS-05",
+        "R54-MS-06",
+        "R54-MS-07",
+        "R54-MS-08",
+        "R54-MS-09",
+        "R54-MS-10",
+        "R54-MS-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Microsoft Corporation",
+      "title": "Secure Future Initiative April 2025 progress report",
+      "document_date": "2025-04",
+      "reporting_period": "Second SFI progress report, April 2025; updates since May 2024 with specific reporting windows",
+      "source_perimeter": "Global programme self-report; objectives evolve. Scope and periods differ by metric; no UK allocation or independent assurance.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-apr25",
+          "retrieved_at": "2026-12-30T10:04:53.253059+00:00",
+          "bytes": 5190472,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Global programme self-report; objectives evolve. Scope and periods differ by metric; no UK allocation or independent assurance."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-5890dfdbccc4c4370454",
+      "exact_original_url": "https://www.microsoft.com/en-us/trust-center/security/secure-future-initiative/sfi-progress-report-november-2025",
+      "sha256": "22223d0ddb2d18b1603ee66f9c55226b6ac3a729ba85a530f8621b19bffed802",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-nov25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-01",
+        "R54-MS-03",
+        "R54-MS-04",
+        "R54-MS-05",
+        "R54-MS-06",
+        "R54-MS-07",
+        "R54-MS-08",
+        "R54-MS-10",
+        "R54-MS-11",
+        "R54-MS-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Microsoft Corporation",
+      "title": "November 2025 SFI Progress Report (Trust Center public summary)",
+      "document_date": "2025-11",
+      "reporting_period": "Third SFI progress report, November 2025",
+      "source_perimeter": "Public issuer summary; different scope from prior report; exact full report via query-bearing redirect not fetched.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-nov25",
+          "retrieved_at": "2026-12-30T10:04:53.246845+00:00",
+          "bytes": 237098,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Public issuer summary; different scope from prior report; exact full report via query-bearing redirect not fetched."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-d872892d0350242ce19b",
+      "exact_original_url": "https://www.microsoft.com/en-us/trust-center/security/secure-future-initiative/sfi-progress-report-july-2026",
+      "sha256": "bbe4cb35cdc32078fc4285c40e73fd446b34533b75de1be524c2d6f97697ab27",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-jul26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-01",
+        "R54-MS-05",
+        "R54-MS-06",
+        "R54-MS-07",
+        "R54-MS-08",
+        "R54-MS-09",
+        "R54-MS-10",
+        "R54-MS-11",
+        "R54-MS-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Microsoft Corporation",
+      "title": "July 2026 SFI Progress Report (Trust Center public summary)",
+      "document_date": "2026-07",
+      "reporting_period": "Fourth SFI progress report, July 2026",
+      "source_perimeter": "Public issuer summary; full report link query-bearing, not fetched; self-report not independent audit or UK allocation.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-jul26",
+          "retrieved_at": "2026-12-30T10:04:07.904726+00:00",
+          "bytes": 194094,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Public issuer summary; full report link query-bearing, not fetched; self-report not independent audit or UK allocation."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-1a145c2db5f01c00f975",
+      "exact_original_url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/SFI_September_2024_progress_report.pdf",
+      "sha256": "bef55aaf69914b9c9e963882d935a49d1015959cb8d823d3703fcc46226117db",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-sep24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-01",
+        "R54-MS-02",
+        "R54-MS-03",
+        "R54-MS-04",
+        "R54-MS-05",
+        "R54-MS-06",
+        "R54-MS-07",
+        "R54-MS-08",
+        "R54-MS-10",
+        "R54-MS-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Microsoft Corporation",
+      "title": "Secure Future Initiative September 2024 progress report",
+      "document_date": "2024-09",
+      "reporting_period": "First SFI progress report, as of September 2024",
+      "source_perimeter": "Global self-report, not independently audited programme outcomes; scoped platform populations.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-sep24",
+          "retrieved_at": "2026-12-30T10:04:53.254362+00:00",
+          "bytes": 550622,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Global self-report, not independently audited programme outcomes; scoped platform populations."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-716dabaf2b211eaa96e3",
+      "exact_original_url": "https://www.microsoft.com/en-us/security/blog/2025/04/21/securing-our-future-april-2025-progress-report-on-microsofts-secure-future-initiative/",
+      "sha256": "b9d43b68875504a32cfd2ecf2700887249f6293389468c733ba0afcfdfa3fe61",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-apr25blog"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-02"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Microsoft Corporation, Charlie Bell, EVP Microsoft Security at publication",
+      "title": "Securing our future: April 2025 progress report on Microsoft’s Secure Future Initiative",
+      "document_date": "2025-04-21",
+      "reporting_period": "Second SFI progress report, April 2025",
+      "source_perimeter": "Executive statement corroborates PDF publication month; historical leader role, not current appointment.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-apr25blog",
+          "retrieved_at": "2026-12-30T10:04:53.257919+00:00",
+          "bytes": 289115,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Executive statement corroborates PDF publication month; historical leader role, not current appointment."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-c426cbf8b520aed8dac2",
+      "exact_original_url": "https://www.microsoft.com/en-us/security/blog/2026/07/10/securing-our-future-july-2026-progress-report-on-microsofts-secure-future-initiative/",
+      "sha256": "2d5f6e2fafb8de03d03d88be5c852586404b366c5a9294e1e11e48fbe0cefb98",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-jul26blog"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-03",
+        "R54-MS-04",
+        "R54-MS-05",
+        "R54-MS-07",
+        "R54-MS-08",
+        "R54-MS-09",
+        "R54-MS-10",
+        "R54-MS-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Microsoft Corporation, Salim Chawro, Corporate VP Cloud Security",
+      "title": "Securing our future: July 2026 progress report on Microsoft’s Secure Future Initiative",
+      "document_date": "2026-07-10",
+      "reporting_period": "July 2026; specific reported implementation and planned quantum-safe timetable",
+      "source_perimeter": "Issuer named CVP account supplements public report, not independent verification; no UK attribution.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-jul26blog",
+          "retrieved_at": "2026-12-30T10:07:20.501140+00:00",
+          "bytes": 284029,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Issuer named CVP account supplements public report, not independent verification; no UK attribution."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-33413c861bc7df498d95",
+      "exact_original_url": "https://www.microsoft.com/en-us/security/blog/author/salim-chawro/",
+      "sha256": "0241684b17a91ff25ab42029243906b615c1ec2e76c8a09d7d066a8f79fbc3c4",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-salim"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-03"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Microsoft Corporation",
+      "title": "Salim Chawro author biography, Microsoft Security Blog",
+      "document_date": "undated living biography; captured 30 December 2026",
+      "reporting_period": "Role as disclosed in retrieved revision",
+      "source_perimeter": "Public issuer biography does not establish appointment date, board authority or UK entity responsibility.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-salim",
+          "retrieved_at": "2026-12-30T10:06:10.155614+00:00",
+          "bytes": 249131,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Public issuer biography does not establish appointment date, board authority or UK entity responsibility."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-394b7e8e66734aafb2e2",
+      "exact_original_url": "https://www.microsoft.com/en-us/msrc/blog/2024/08/microsoft-bounty-program-year-in-review-16-6m-in-rewards",
+      "sha256": "859dfb31661e24440869c98fd2853649c65050d5ef6d199770c336f07a0f1015",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-bounty24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Microsoft Corporation, MSRC",
+      "title": "Microsoft Bounty Program Year in Review: $16.6M in Rewards",
+      "document_date": "2024-08-05",
+      "reporting_period": "2024 annual programme-review year; start/end dates not explicitly stated",
+      "source_perimeter": "Issuer-stated global bounty awards and participants; no accounting classification, UK breakdown or exact financial period asserted.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-bounty24",
+          "retrieved_at": "2026-12-30T10:06:55.572870+00:00",
+          "bytes": 90934,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Issuer-stated global bounty awards and participants; no accounting classification, UK breakdown or exact financial period asserted."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-84e0e224be01f2755ff1",
+      "exact_original_url": "https://www.microsoft.com/en-us/msrc/blog/2025/08/microsoft-bounty-program-year-in-review-17-million-in-rewards",
+      "sha256": "8e6e6c2ae63c5b4cb0a7b3148f6561445cae257718ad275ac474c7716586a6ef",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-bounty25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Microsoft Corporation, MSRC",
+      "title": "Microsoft Bounty Program year in review: $17 million in rewards",
+      "document_date": "2025-08-05",
+      "reporting_period": "2025 annual programme-review year; start/end dates not explicitly stated",
+      "source_perimeter": "Issuer-stated global bounty awards, population and activity; scope expanded over time; no UK breakdown.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-bounty25",
+          "retrieved_at": "2026-12-30T10:06:55.584388+00:00",
+          "bytes": 94644,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Issuer-stated global bounty awards, population and activity; scope expanded over time; no UK breakdown."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-5ade5d133b64fa0e94dd",
+      "exact_original_url": "https://www.microsoft.com/en-us/msrc/blog/2026/08/microsoft-bounty-program-year-in-review-more-than-20-million-awarded-biggest-year",
+      "sha256": "6a15ad494873275dfab592a72e0d6b848252cb338976c03d521fa60d1e4c8ad3",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-bounty26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Microsoft Corporation, MSRC",
+      "title": "Microsoft Bounty Program year in review More than $20 million awarded in our biggest year yet",
+      "document_date": "2026-08-03",
+      "reporting_period": "Annual programme-review year July 2025–June 2026 (date boundary confirmed by Dec26 report)",
+      "source_perimeter": "Issuer-stated >$20m, not exact audited expense; explicit expansion in eligible categories impacts comparison.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-bounty26",
+          "retrieved_at": "2026-12-30T10:06:55.592533+00:00",
+          "bytes": 87654,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Issuer-stated >$20m, not exact audited expense; explicit expansion in eligible categories impacts comparison."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-a4bf35bea8e9556ce2c4",
+      "exact_original_url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/protecting-our-customers-as-we-respond-to-a-new-scale-of-vulnerability-discovery",
+      "sha256": "1d9e244efdd12c22fd317e7134a1a1e59b92f5ec3d78459a0c7553302d8f2378",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-bountyDec"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-12",
+        "R54-MS-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Microsoft Corporation, Tom Gallagher VP Engineering MSRC",
+      "title": "Protecting our customers as we respond to a new scale of vulnerability discovery",
+      "document_date": "2026-12-09",
+      "reporting_period": "July–November 2026 awards; Nov 2025/2026 submissions; Aug–Nov 2025/2026 severity; first eleven months 2026 fixes",
+      "source_perimeter": "Issuer-stated global activity, monthly counts and aggregate interim awards, not independent security assurance, cash ledger or UK attribution.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-bountyDec",
+          "retrieved_at": "2026-12-30T10:06:55.596296+00:00",
+          "bytes": 89407,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Issuer-stated global activity, monthly counts and aggregate interim awards, not independent security assurance, cash ledger or UK attribution."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-92ea0fbd63ccd2ea8a86",
+      "exact_original_url": "https://blogs.microsoft.com/on-the-issues/2025/06/04/microsoft-launches-new-european-security-program/",
+      "sha256": "e489f22c21fd875436cea60915de1aea611f61eff4ba5618fae62ae9748c3881",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-esp25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-15",
+        "R54-MS-17",
+        "R54-MS-18"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Microsoft Corporation, Brad Smith Vice Chair and President",
+      "title": "Microsoft launches new European Security Program",
+      "document_date": "2025-06-04",
+      "reporting_period": "June 2025 announcement and disclosed programme mechanisms",
+      "source_perimeter": "Issuer-announced no-cost eligibility, partnerships and proposed investment; no country uptake list, signed agreement or UK output.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-esp25",
+          "retrieved_at": "2026-12-30T10:05:55.170221+00:00",
+          "bytes": 171253,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Issuer-announced no-cost eligibility, partnerships and proposed investment; no country uptake list, signed agreement or UK output."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-8ae37c69fa40f4ede331",
+      "exact_original_url": "https://blogs.microsoft.com/on-the-issues/2026/04/29/one-year-on-progress-on-our-european-digital-commitments/",
+      "sha256": "caf659ede74e30dcd8be3228cdef7a66d8662cda54b42eaf9f236ceb6af22c65",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-esp26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-15",
+        "R54-MS-18"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Microsoft Corporation, Samer Abu-Ltaif and Jeff Bullwinkel EMEA executives",
+      "title": "One year on: Progress on our European digital commitments",
+      "document_date": "2026-04-29",
+      "reporting_period": "April 2026 status update on commitments since April 2025",
+      "source_perimeter": "Issuer self-report on 27 live countries; UK eligibility but specific participation not named in country list.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-esp26",
+          "retrieved_at": "2026-12-30T10:05:22.958025+00:00",
+          "bytes": 184383,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Issuer self-report on 27 live countries; UK eligibility but specific participation not named in country list."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-82553fdfe23e8c33c930",
+      "exact_original_url": "https://blogs.microsoft.com/on-the-issues/2025/04/30/european-digital-commitments/",
+      "sha256": "e8b2f59b49a67ef075a3f7af11d6907a8f9b4afb40837d8ee2ba249f4ec2aaec",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-espCommit"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Microsoft Corporation, Brad Smith Vice Chair and President",
+      "title": "Microsoft announces new European digital commitments",
+      "document_date": "2025-04-30",
+      "reporting_period": "April 2025 announced regional governance and responsibilities",
+      "source_perimeter": "Issuer governance commitment; role/appointment distinction and geographic scope preserved; no independent compliance confirmation.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-espCommit",
+          "retrieved_at": "2026-12-30T10:05:55.171031+00:00",
+          "bytes": 182826,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Issuer governance commitment; role/appointment distinction and geographic scope preserved; no independent compliance confirmation."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-e92abc92b1be807df947",
+      "exact_original_url": "https://www.ncsc.gov.uk/collection/annual-review-2026/future-cyber-defence/national-detect-strategy",
+      "sha256": "e433d9187a76ff9196e39ecb88ee2643989fc521dbf9ce0051b6bd976202b3aa",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-ncscHUNT"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK National Cyber Security Centre",
+      "title": "NCSC Annual Review 2026 – The National Detect Strategy: Building the future of cyber defence, version 1.0",
+      "document_date": "2026-11-03",
+      "reporting_period": "Annual review 1 September 2025–31 August 2026",
+      "source_perimeter": "Government technical authority independent of issuer; participants not customers or licensees, no contract/value, no measured security improvement; timing not narrower than review period.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-ncscHUNT",
+          "retrieved_at": "2026-12-30T10:05:55.174492+00:00",
+          "bytes": 239710,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Government technical authority independent of issuer; participants not customers or licensees, no contract/value, no measured security improvement; timing not narrower than review period."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-4ba818335e099d9b5597",
+      "exact_original_url": "https://www.gov.uk/government/news/uk-and-its-allies-must-stay-one-step-ahead-in-new-ai-arms-race",
+      "sha256": "78b298373dac534967d546b788a381b400427b4dd0a8ea74bab00ae17fe5bc6b",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-lasrGov"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK Cabinet Office and FCDO",
+      "title": "UK and its allies must stay one step ahead in new AI arms race",
+      "document_date": "2024-11-25",
+      "reporting_period": "2024 announcement of initial LASR partnership and public funding",
+      "source_perimeter": "Public government founding scope and committed funding, not Microsoft investment; no Microsoft partner named in original launch.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-lasrGov",
+          "retrieved_at": "2026-12-30T10:07:20.502681+00:00",
+          "bytes": 76357,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Public government founding scope and committed funding, not Microsoft investment; no Microsoft partner named in original launch."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-41e050412bcb345ed9b5",
+      "exact_original_url": "https://www.aisi.gov.uk/blog/partnering-with-microsoft-to-strengthen-frontier-ai-safety",
+      "sha256": "81adc60bdb21a494640fbe80d0199f7122233afbf239b4a6bb7ff8524812fbee",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-aisi"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK AI Security Institute",
+      "title": "Partnering with Microsoft to strengthen frontier AI safety",
+      "document_date": "2026-05-05",
+      "reporting_period": "5 May 2026 partnership announcement",
+      "source_perimeter": "Named government research body and research scope; no proof of actual completed evaluations, procurement or agreement value.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-aisi",
+          "retrieved_at": "2026-12-30T10:07:20.502120+00:00",
+          "bytes": 23127,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Named government research body and research scope; no proof of actual completed evaluations, procurement or agreement value."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-8139e2ce00234c6e2272",
+      "exact_original_url": "https://blogs.microsoft.com/on-the-issues/2026/05/05/advancing-ai-evaluation-with-the-center-for-ai-standards-us-and-innovation-and-the-ai-security-institute-uk/",
+      "sha256": "eef64582a5eb45415e2cdb3940e6b90c153cf6f4fc0ac460e8b71baab682bc30",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-aisiMS"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Microsoft Corporation",
+      "title": "Advancing AI evaluation with the Center for AI Standards and Innovation (US) and the AI Security Institute (UK)",
+      "document_date": "2026-05-05",
+      "reporting_period": "May 2026 announcements of distinct US and UK collaborations",
+      "source_perimeter": "Issuer confirms scoped bilateral programmes; no deliverables completed or public contract value.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-aisiMS",
+          "retrieved_at": "2026-12-30T10:07:46.339283+00:00",
+          "bytes": 170258,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Issuer confirms scoped bilateral programmes; no deliverables completed or public contract value."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-5fef15cef3538fc81a8e",
+      "exact_original_url": "https://www.europol.europa.eu/work-with-us/other-opportunities/cyber-intelligence-extension-programme-ciep",
+      "sha256": "d3313570a2f94ead3aff4e698ee4ba9466029bf0bbe30712379c6e2f8bf429e7",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-europolCIEP"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-18"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "European Union Agency for Law Enforcement Cooperation (Europol)",
+      "title": "Cyber Intelligence Extension Programme (CIEP)",
+      "document_date": "2026-02-27 published; 2026-06-19 updated (publisher HTML NodeLoader metadata)",
+      "reporting_period": "CIEP pilot and early 2025 Lumma operation as described in June 2026 updated revision",
+      "source_perimeter": "Independent institutional counterpart; incident figures global and joint-action scope only; no procurement, revenue, legal contracting endpoint or individual attribution.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-europolCIEP",
+          "retrieved_at": "2026-12-30T10:06:10.153672+00:00",
+          "bytes": 35891,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Independent institutional counterpart; incident figures global and joint-action scope only; no procurement, revenue, legal contracting endpoint or individual attribution."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-15de47e46468a632f1fd",
+      "exact_original_url": "https://www.europol.europa.eu/about-europol/european-cybercrime-centre-ec3/ec3-partners",
+      "sha256": "55c0fd99bef022424b569a6714318a20654ceb79f40c42a9caf452d4a1a95b81",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-europolEC3"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-MS-18"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Europol",
+      "title": "EC3 Partners",
+      "document_date": "2016-09-04 published; 2026-12-16 updated (publisher HTML NodeLoader metadata)",
+      "reporting_period": "Current captured AGIS partner directory as updated 16 December 2026",
+      "source_perimeter": "Counterparty directory, not contract award, financial relation or proof of all operational dependencies.",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "R54-MS-S-europolEC3",
+          "retrieved_at": "2026-12-30T10:06:10.154797+00:00",
+          "bytes": 48349,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read clean public original for factual research only; no raw retention, admission, serving or permissions changes.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": "new capture candidate compared with accessible retained source inventory",
+          "review_restriction": "Counterparty directory, not contract award, financial relation or proof of all operational dependencies."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-c4c72c94dcafb766bd9a",
+      "exact_original_url": "https://www.nqcc.ac.uk/updates/science-minister-andrew-griffith-announces-the-results-of-the-30m-quantum-computing-testbed-competition/",
+      "sha256": "6cf60c5be24d462ff932e16256171e9271fb45958eb441560025522bb0306d51",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-AWARD"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-UKT-01",
+        "R54-UKT-02",
+        "R54-UKT-05"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "NQCC",
+      "title": "Science Minister announces results of £30m testbed competition",
+      "document_date": "2024-02-05; modified 2024-02-14",
+      "reporting_period": "award announced Feb 2024; proposed March 2025 delivery",
+      "source_perimeter": "Public programme announcement, seven winning provider roles; no individual contract amount or current legal identity",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-AWARD",
+          "retrieved_at": "2026-12-30T10:05:46.452419+00:00",
+          "bytes": 57021,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": null,
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-2959a0643eca121790a3",
+      "exact_original_url": "https://www.nqcc.ac.uk/wp-content/uploads/2026/10/NQCC_Quantum-Computing-Testbed-Initiative_Phase-1-report.pdf",
+      "sha256": "e43ff16e9b58f4cd74795a4207c253e33c1d4fad2eb56d5ede3491ad89f4bdd5",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-PHASE1PDF"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-UKT-01",
+        "R54-UKT-02",
+        "R54-UKT-03",
+        "R54-UKT-04",
+        "R54-UKT-05",
+        "R54-UKT-07",
+        "R54-UKT-15",
+        "R54-UKT-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "NQCC",
+      "title": "Quantum Computing Testbed Initiative (QCTI): Phase 1 Report",
+      "document_date": "October 2026; publication landing 2026-10-21",
+      "reporting_period": "Phase 1 2024–2025; Phase 2 plan 2026–2027",
+      "source_perimeter": "Programme-level and provider-attributed first customer, delivery and evaluation; distinct site, readiness and acceptance evidence; not independent audit",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-PHASE1PDF",
+          "retrieved_at": "2026-12-30T10:06:10.416959+00:00",
+          "bytes": 4707204,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": null,
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-8829b0e6c46ec6123f8e",
+      "exact_original_url": "https://www.nqcc.ac.uk/wp-content/uploads/2024/11/NQCC_Annual-Report_2024_web.pdf",
+      "sha256": "777ea6fdd5b5e61c2fbcecf15df77b2792fcae52fb24f46a0836b548ae13c4cc",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-AR24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-UKT-03",
+        "R54-UKT-06",
+        "R54-UKT-08",
+        "R54-UKT-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "NQCC",
+      "title": "Annual Report 2024",
+      "document_date": "November 2024 (publisher annual archive and filename; no exact day in document)",
+      "reporting_period": "2024 report",
+      "source_perimeter": "NQCC operational progress; calendar report, not audited financial statements or full sector census",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-AR24",
+          "retrieved_at": "2026-12-30T10:06:22.871227+00:00",
+          "bytes": 6243101,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": null,
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-2fdc4d2f849eb09ac133",
+      "exact_original_url": "https://www.nqcc.ac.uk/wp-content/uploads/2025/11/NQCC_Annual-Report_2025_web.pdf",
+      "sha256": "79de069a92b7f4ccc093261acc74e0f9c01f7fc0183af373c0aed688c22e2246",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-AR25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-UKT-03",
+        "R54-UKT-06",
+        "R54-UKT-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "NQCC",
+      "title": "Annual Report 2025",
+      "document_date": "November 2025 (publisher archive and filename; no exact day in document)",
+      "reporting_period": "2025 report",
+      "source_perimeter": "Programme highlights and calendar reporting vintage; no annual-versus-cumulative reconciliation",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-AR25",
+          "retrieved_at": "2026-12-30T10:06:22.903224+00:00",
+          "bytes": 6834704,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": null,
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-c6782646691543d9afc5",
+      "exact_original_url": "https://www.nqcc.ac.uk/wp-content/uploads/2026/11/NQCC-Annual-Report-2026.pdf",
+      "sha256": "d7f991181e93cfa138ae9b331e630a278b57dab073073048b12d0c781a4527f5",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-AR26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-UKT-03",
+        "R54-UKT-06",
+        "R54-UKT-07",
+        "R54-UKT-08",
+        "R54-UKT-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "NQCC",
+      "title": "Annual Report 2026",
+      "document_date": "November 2026 (publisher archive updated 2026-11-05; exact report day not established)",
+      "reporting_period": "2026 report; access stats as of 2 Sep 2026",
+      "source_perimeter": "NQCC impact indicators and activity; reporting bases differ, cumulative/annual scope not assumed",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-AR26",
+          "retrieved_at": "2026-12-30T10:06:22.912966+00:00",
+          "bytes": 9050340,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": null,
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-5602a0c2640df86ff01a",
+      "exact_original_url": "https://www.ukri.org/news/proqure-drives-quantum-computing-towards-commercial-reality/",
+      "sha256": "4ebca7de8e278361e9a14db0f8960e773429a74fbc65a4ea65016f91c311c2f1",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-PROQURE"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-UKT-10",
+        "R54-UKT-11",
+        "R54-UKT-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UKRI",
+      "title": "ProQure drives quantum computing towards commercial reality",
+      "document_date": "2026-12-07",
+      "reporting_period": "Phase 1 selection subject to contract; later phases intended",
+      "source_perimeter": "Conditional procurement programme, no signed contract, actual spend, commercial outcomes or exact entity perimeter established",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-PROQURE",
+          "retrieved_at": "2026-12-30T10:05:46.459675+00:00",
+          "bytes": 78890,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": null,
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-643c1354dc4e34707b40",
+      "exact_original_url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+      "sha256": "4841f6b833d73e10d2a2076831a625424dcb5bb5ac734f99e368248248764239",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-POLICY"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-UKT-10",
+        "R54-UKT-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UK Government / DBT and DSIT",
+      "title": "Britain’s quantum pioneers backed to kickstart new era of reindustrialisation",
+      "document_date": "2026-12-05",
+      "reporting_period": "Phase 1 announcement and project proposals",
+      "source_perimeter": "Government policy/selection announcement subject to final contracts; programme future intent distinct from delivered assets",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-POLICY",
+          "retrieved_at": "2026-12-30T10:05:46.463093+00:00",
+          "bytes": 92184,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": null,
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-21ce3e716d7ad534bdeb",
+      "exact_original_url": "https://www.ukri.org/wp-content/uploads/2026/11/EPSRC-191126-QTResearchHubsandSkillsInvestments-FinalReport.pdf",
+      "sha256": "29d709abed791206c378a018e8af1c13b1e4830b3df8349ccd6be9f6bc13f2d1",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-EVALUATION"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-UKT-12",
+        "R54-UKT-13",
+        "R54-UKT-14",
+        "R54-UKT-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Fortia Insight for UKRI/EPSRC",
+      "title": "Evaluation of EPSRC Quantum Technology Research Hubs and Skills Investments 2014–2024, final report",
+      "document_date": "November 2026; publisher update 2026-11-19",
+      "reporting_period": "2014–2024 investment, modelled benefits to 2030/31",
+      "source_perimeter": "Independent commissioned evaluation; historical evidence, attribution assumptions and future projections; not an official annual economic series",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-EVALUATION",
+          "retrieved_at": "2026-12-30T10:06:22.913907+00:00",
+          "bytes": 1596706,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": null,
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-ed40242be218c42e8b0b",
+      "exact_original_url": "https://www.ukri.org/news/how-the-uk-built-a-quantum-technology-nation/",
+      "sha256": "f57573e0c513019d921ca5a8940bf610243edd804ebba18b8a1a0a03e097101f",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-UKRI_EVAL"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-UKT-13",
+        "R54-UKT-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "UKRI",
+      "title": "How the UK built a quantum technology nation",
+      "document_date": "2026-11-06",
+      "reporting_period": "evaluation of 2014–2024; announcement before 19 Nov report revision",
+      "source_perimeter": "Publisher summary of independent evaluation; figures differ from later report, not separate observations of benefit",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-UKRI_EVAL",
+          "retrieved_at": "2026-12-30T10:05:46.454612+00:00",
+          "bytes": 74876,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": null,
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-49e781801d3d84b1e0e8",
+      "exact_original_url": "https://www.ifm.eng.cam.ac.uk/uploads/News/NQCC_Quantum_Computing_Testbed_Pilot_Study_Oct_2025.pdf",
+      "sha256": "d3ce01d6eb95c93ba38aa164b34aab1916c6af76e50ac30843d58a5d15bc9717",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-IFM"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-UKT-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "University of Cambridge Institute for Manufacturing",
+      "title": "NQCC Quantum Computing Testbed Pilot Study",
+      "document_date": "October 2025",
+      "reporting_period": "QCTI delivery phase interview-based pilot study",
+      "source_perimeter": "Study evidence and recommendations, not measured sector-wide adoption or contractual relationships",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-IFM",
+          "retrieved_at": "2026-12-30T10:07:28.004369+00:00",
+          "bytes": 8786173,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": null,
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-5c8bdd6a7061ddf502e7",
+      "exact_original_url": "https://www.gov.uk/government/publications/uk-quantum-growth-alliance-plans-to-accelerate-quantum-adoption/quantum-growth-alliance-statement-of-intent",
+      "sha256": "0332ea044695d8627b380b5e30ba0978ebc34b68f99cc819be6d53e217f71bfe",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-ALLIANCE"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-UKT-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Department for Business, Innovation, Science and Trade",
+      "title": "Quantum Growth Alliance statement of intent",
+      "document_date": "2026-12-05",
+      "reporting_period": "initial commitments; summer 2027 planned deliverables",
+      "source_perimeter": "Role-level end-user evidence plan, no commercial procurement decisions or actual adoption",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-ALLIANCE",
+          "retrieved_at": "2026-12-30T10:05:50.970796+00:00",
+          "bytes": 72864,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": null,
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R54-SRC-85164399e1b1bcdd1906",
+      "exact_original_url": "https://www.gov.uk/government/publications/quantum-regulators-forum-terms-of-reference/quantum-regulators-forum-terms-of-reference",
+      "sha256": "ab537a63bc06808de6a0339b41355241d73757c6c58aba9196367be674a30f39",
+      "prior_technology_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_technology_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-REGFORUM"
+        }
+      ],
+      "used_by_group_ids": [
+        "R54-UKT-16",
+        "R54-UKT-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DSIT",
+      "title": "Quantum Regulators’ Forum terms of reference",
+      "document_date": "first published 2025-06-26; page metadata updated 2026-12-10",
+      "reporting_period": "forum launch 2025-04-28 and published terms",
+      "source_perimeter": "Voluntary coordinating group; publication terms are not current membership, powers or regulation advice",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R54-UKT-REGFORUM",
+          "retrieved_at": "2026-12-30T10:05:50.973825+00:00",
+          "bytes": 83291,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact public original inspected for factual paraphrase and scoped calculations only; candidate/not admitted. Source-owner exact purpose, audience, operation, rights and live lifecycle review pending; no raw original or third-party datasets supplied.",
+          "source_status_reported": "candidate_not_admitted",
+          "capture_disposition": null,
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    }
+  ],
+  "held_source_aliases": [],
+  "explicit_strand_hold_cases": [
+    {
+      "strand": "ARM",
+      "id": "R30-H-ARM-01",
+      "state": "held unchanged",
+      "reason": "Arm Limited standalone FY24/FY25/FY26 issuer clean original direct URLs reattempted, all HTTP403. R24-ARM-21–23 indexed-reader only evidence and prior signed-query Companies House predecessor remain held, no bypass. Current legal interim missing. No new legal numeric atom counted.",
+      "source_attempt_refs": [
+        "D30-ARM-S-legal24",
+        "D30-ARM-S-legal25",
+        "D30-ARM-S-legal26"
+      ],
+      "prior_claims": [
+        "D15-ARM-40",
+        "R24-ARM-21",
+        "R24-ARM-22",
+        "R24-ARM-23"
+      ],
+      "next_action": "Source owner/issuer-approved clean original exact revisions, hashes, retrieval conditions and permission; separately obtain latest legal interim and consolidation-to-UK activity/establishment boundary."
+    },
+    {
+      "strand": "ARM",
+      "id": "R30-H-ARM-02",
+      "state": "hold current clause/provenance uncertainty",
+      "reason": "IPLA/consulting/governance executed original contract exhibits are redacted; no complete subsequent amendment chain, actual fulfillment, missing commercial SOW terms, rights or active expiry verified. Only public described original provisions with date and current FY26 issuer confirmation are research candidates. Do not extrapolate redactions.",
+      "next_action": "Independently establish lawful amendment/revision currentness and approved role scope before modelling; do not seek confidential data or infer rights."
+    },
+    {
+      "strand": "ARM",
+      "id": "R30-H-ARM-03",
+      "state": "held publisher rights and comparative metrics",
+      "reason": "Arm newsroom informational noncommercial/personal-use limitation preserved; earlier Signal65 commissioned benchmark use conditions remain held (D15-ARM-38). No comparative performance score, commercial serving, new commercial intent or product metric from held benchmark; Arm product factual paraphrase for independent research only.",
+      "next_action": "Independent source-owner rights/operation and benchmark measurement validation, actual delivered deployment data; suppress commercial projection."
+    },
+    {
+      "strand": "ARM",
+      "id": "R30-H-ARM-04",
+      "state": "held unresolved named entities",
+      "reason": "Unnamed agency sales counterparty, October 2026 semiconductor purchaser/supplier/November capacity provider remain unresolved; no guessed names, role conflation or contract state promotion. Parent UK/operations and wider geographic attribution remain open.",
+      "next_action": "Exact lawful counterparty disclosure plus contract state and separate legal endpoints; preserve related-party identity and scope; no GVA inferred."
+    },
+    {
+      "strand": "ARM",
+      "id": "R30-H-ARM-05",
+      "state": "held access attempts, not evidence",
+      "reason": "AWS and Google Cloud Blog primary URLs attempted but HTTP403; prior X9gdz and Axion evidence not duplicated. Google corporate original source captured separately to narrow TPU 8tx host perimeter only. No query-bearing paths followed.",
+      "source_attempt_refs": [
+        "D30-ARM-S-graviton",
+        "D30-ARM-S-gravitonga",
+        "D30-ARM-S-gravitonproduct",
+        "D30-ARM-S-gcloud"
+      ],
+      "next_action": "Use exact lawful primary original access or retained eligible observation if verified; do not substitute query-bearing routes."
+    },
+    {
+      "strand": "ARM",
+      "id": "R30-H-ARM-06",
+      "state": "independent governance open",
+      "reason": "Source admission, current lifecycle/withdrawal, owner-approved operation, audience and scope; P7.5 handoff; canonical identity; actual typed model, served journey and independent review all open. TPC004 integration gate and prior ONS query-bearing workbook hold preserved.",
+      "next_action": "Separate owner, researcher/architect and Source review; no integration task, Source mutation, certification or deployment authorized."
+    },
+    {
+      "strand": "ARM",
+      "id": "R36-H-ARM-01",
+      "state": "held exact product currentness and scope",
+      "reason": "M33 assessment/surveillance outcome not verified; M85 current cancellation/lifecycle and test report not confirmed; FuSa issuer claims lack independent certificates/revision/scope. PSA historic records need independent lifecycle review.",
+      "next_action": "Acquire ordered current official reports, exact versions, integrator safety cases, lawful eligibility; do not infer expiry, renewal, active certification or CIOS seal."
+    },
+    {
+      "strand": "ARM",
+      "id": "R36-H-ARM-02",
+      "state": "held deployment and contract census",
+      "reason": "Actual industry customer and supplier legal relationships, contracting state, reported volumes and payment terms unknown for ST, Winbond, HPE/NVIDIA and downstream user chain; no Arm internal operational estate or measurable control effectiveness obtained.",
+      "next_action": "Exact counterpart/contract and deployment disclosures, actual current customer roles, audit controls and measured outcomes; no pipeline or opportunity invented."
+    },
+    {
+      "strand": "ARM",
+      "id": "R36-H-ARM-03",
+      "state": "held comparative legal economics and system usage",
+      "reason": "No additional comparative statutory/interim original captured; retained UK/GVA and $1m finance-income gap held; Bristol approximate reports near/above 4,000 not reconciled; TOP500 distinct configurations cannot be an Arm comparable-performance series.",
+      "next_action": "Source-owner approved clean Arm Limited accounts and lawful comparable legal economics; use directly comparable operational measures and independently reconcile usage count definitions."
+    },
+    {
+      "strand": "ARM",
+      "id": "R42-H-ARM-01",
+      "state": "held tax geography and UK legal perimeter",
+      "reason": "No direct legal-company clean original or resident establishment attribution re-opened. UK/foreign US GAAP tax jurisdiction partitions, cash taxes and global group economics are not UK GVA. No additive tax/employee/operating component.",
+      "next_action": "Independent owner-approved original statutory history and interim, legal consolidation and UK establishment output/consumption methodology, tax geography reconciliation."
+    },
+    {
+      "strand": "ARM",
+      "id": "R42-H-ARM-02",
+      "state": "held execution/accountability and role census",
+      "reason": "No name inferred for cloud provider; confidential contract schedule and October engineering plan actual outcomes remain missing. Named educational/research project partners are role-level only. No Arm-specific grant/co-investment allocations or named commercial contract binding.",
+      "next_action": "Obtain exact current approved programme and corporate operating/contract disclosure for actual delivery, counterpart and financial attribution; independently assess rights and currentness."
+    },
+    {
+      "strand": "ARM",
+      "id": "R42-H-ARM-03",
+      "state": "held exact use authority / discovery-only pages",
+      "reason": "Qualcomm capture was a marketing metadata stub, not substantive evidence; DSbD outcomes landing no new claim. No reuse/admission or inference from either. Previously held URLs were not fetched.",
+      "next_action": "If required, locate and independently approve substantive original source, preserving query-bearing and previous hold restrictions."
+    },
+    {
+      "strand": "ARM",
+      "id": "R48-H-ARM-01",
+      "state": "held unchanged / no retrieval",
+      "reason": "SystemReady detailed technical-resource originals were not retrieved; exact SRS revision and product test report not established. All query-bearing locators remain excluded; no query stripping, bypass, recomputation or source admission.",
+      "source_attempt_refs": [],
+      "prior_claims": [
+        "R36-ARM-01",
+        "R36-ARM-06"
+      ],
+      "next_action": "Source owner/standard publisher supplies exact permitted clean original revision and independent operation approval."
+    },
+    {
+      "strand": "ARM",
+      "id": "R48-H-ARM-02",
+      "state": "open distinct evidence gap",
+      "reason": "Latest interim sensitivity scenario not separately identified. Arm legal-only company historical original scope remains held; no retry against historically failed/held original locators. UK resident establishment output absent.",
+      "source_attempt_refs": [],
+      "prior_claims": [
+        "R24-ARM-21",
+        "R24-ARM-22",
+        "R24-ARM-23"
+      ],
+      "next_action": "Independent Source-owner authorization and clean exact original statutory revision plus comparable interim; current UK output separately scoped."
+    },
+    {
+      "strand": "ARM",
+      "id": "R54-H-ARM-01",
+      "state": "new evidence access gap; held/no retry",
+      "reason": "Renesas original 2024 separate technical blog and 2026 technology-development press release HTTP403; NXP investor original S32N7 release HTTP403; NXP AN15251 portal response is a shell, not visible original application note. No bypass, lookup of transport URL, or claims from these attempted sources; product counterpart claims confined to other independently clean accessible original records captured.",
+      "source_attempt_refs": [
+        "D54-ARM-S-renesasblog",
+        "D54-ARM-S-renesas26",
+        "D54-ARM-S-nxp7",
+        "D54-ARM-S-nxpmanual"
+      ],
+      "prior_claims": [
+        "R54-ARM-14",
+        "R54-ARM-15",
+        "R54-ARM-16"
+      ],
+      "next_action": "Obtain owner-authorized exact original revisions through recognized clean original document/author route, after Source decision; do not retry held/failed locators. Verify actual device revision, qualification and current partner/production status."
+    },
+    {
+      "strand": "ARM",
+      "id": "R54-H-ARM-02",
+      "state": "open missing not non-applicable",
+      "reason": "No latest comparable interim intangible class/functional amortization allocation, independently finalised acquisition valuation or complete contract-by-contract recognition and royalty model inputs. Existing legal/statutory original and UK resident attribution holds unchanged; no new legal accounts, ONS query workbook untouched.",
+      "source_attempt_refs": [],
+      "prior_claims": [
+        "D15-ARM-16",
+        "D15-ARM-29",
+        "R24-ARM-21",
+        "R24-ARM-22",
+        "R24-ARM-23",
+        "R54-ARM-10",
+        "R54-ARM-11",
+        "R54-ARM-12",
+        "R54-ARM-13"
+      ],
+      "next_action": "Independent Source-owner approval; obtain exact similarly defined interim disclosure, contract evidence and valuation finalization; legal company/UK establishment scope must be independently evidenced separately."
+    },
+    {
+      "strand": "MS",
+      "hold": "Query-bearing ONS workbook remains on hold; no download or use. Source owner admission, purpose, audience, identity and withdrawal state not independently verified; exact public originals are candidates only."
+    },
+    {
+      "strand": "MS",
+      "hold": "Microsoft Limited signed UK accounts FY24–25 and FY26 when published remain held/missing; prior Companies House query-bearing/redirect filing originals not revisited. Group consolidated figures and UK FY23 ESG denominator are not substitutes. Clean Irish corporate annual accounts and regional legal scope still missing."
+    },
+    {
+      "strand": "MS",
+      "hold": "Latest Q1 SEC exact same locator prior digest differs; manifest records both captured identities, no replacement or admission. Independently reconcile byte revision and claim location."
+    },
+    {
+      "strand": "MS",
+      "hold": "NGET report/other primary attachment access blocked (403), nscale page failed (503); use only separately clean Ofgem licence and official notices, no exact inaccessible relation claim."
+    },
+    {
+      "strand": "MS",
+      "hold": "Current role/reporting assignments, actual Metaswitch successor scope, named counterparty legal endpoints, actual delivery/contract commercial lifecycle and UK service outcome coverage unresolved."
+    },
+    {
+      "strand": "MS",
+      "hold": "TPC-004 independent live inventory/two-cycle integration gate open; no Integration Dot, schema, source, runtime, or production alteration."
+    },
+    {
+      "strand": "MS",
+      "hold": "Microsoft signing/UK MCA local LRD registration entity, signed FY24–26 UK company and other UK entity accounts, related parties and exact tax/geography/currency reconciliation remain missing/held. Store channel and billing documentation do not prove statutory scope."
+    },
+    {
+      "strand": "MS",
+      "hold": "Azure public data residency and Cobalt blog direct pages returned 403, so no claim relying on those originals; M365 residency/FAQ clean paths redirected to query-bearing transport and were not followed. UK G-Cloud authenticated assurance report not requested or inspected. Anchor award clean original returned 403; existing payment not repeated. Do not compare contradictory planned expansion counts without both exact sources."
+    },
+    {
+      "strand": "MS",
+      "hold": "Arm Cobalt same locator changed digest vs bundled retained source revision; not replacement or prior eligibility. CMA case and Home Office same-locator bytes differed; not reused factual claims; unchanged original CMA B independently matched and used only for new method atoms."
+    },
+    {
+      "strand": "MS",
+      "hold": "No actual UK cloud incident affected-customer count, availability/SLA, compensation, UK installed compute/site/energy/capex data or tested residency; future remediation and efficiency forecast not actual. No new commercial intent, contract economics or source rights."
+    },
+    {
+      "strand": "MS",
+      "hold": "Current Microsoft UK legal entity accounts remain prior held; no signed/query-bearing access or transport bypass. Actual UK LRD seller, upstream pass-through, group/geography, intercompany, corporation tax and scope unresolved; do not allocate buyer award budgets to Microsoft turnover or GVA."
+    },
+    {
+      "strand": "MS",
+      "hold": "Brent and Kent decision pages query-bearing not accessed; clean reports recommendations only. NAO public OCDS award exact but performance unverified. Haringey anonymised winner and date contradictions in official report not repaired by assumption. Oldham, UKAD (403) and GCA (404) failed; no claims based on these sources. Phoenix G-Cloud 404. No named upstream legal entity or commercial opportunity inferred."
+    },
+    {
+      "strand": "MS",
+      "hold": "Care trusts publisher-reported workflow and pilot outcomes; unknown cohort overlaps with national NHS programme, utilization, contract, control and patient outcome. Registry self-certified, not formal product or Source approval. Barts threshold lack baseline and method. No cross-trust aggregation."
+    },
+    {
+      "strand": "MS",
+      "hold": "Thames Valley Park adjacent authority HTML shell yielded no substantive application record; only clean town-council notices and proposal brochure used. Developer/owner/tenant/power contractor and actual application decision remain held; no attribution to Microsoft based on campus address."
+    },
+    {
+      "strand": "MS",
+      "hold": "Haringey Nov 2026 forward-plan PDF original returned HTTP 503; withheld novation identity, no new claim. Do not retry held original silently; retrieve separately clean public council decision under owner review."
+    },
+    {
+      "strand": "MS",
+      "hold": "BTG GII and IFRS revenue differ; FY26 rounded headline not used as exact value. Independent comparable measure basis, legal customer-seller relation and UK allocation still held. No vendor-specific exact interim concentration/cost or executed award."
+    },
+    {
+      "strand": "MS",
+      "hold": "HM Treasury announcement https://www.gov.uk/government/news/uk-financial-system-strengthened-with-new-safeguards-for-major-technology-providers changed bytes relative to retained TECH-RP-463f82dadb9fc5899de192; held for independent revision review, no affected claims counted. Named person from announcement not advanced."
+    },
+    {
+      "strand": "MS",
+      "hold": "MIOL statutory designation is not actual controls achievement. Service population, mapping, named customers, evidence of assessments/tests, contracts and precise EU/UK distinctions require independent action; actual November incident root cause and individual effects not verified."
+    },
+    {
+      "strand": "MS",
+      "hold": "No known held URLs or digest used; 298 prior held locators and 30 failed response digest traces checked, no matches on captures, no query-bearing files fetched. Current Microsoft UK statutory reporting path remains held/unresolved; preserve all prior holds and ONS workbook."
+    },
+    {
+      "strand": "MS",
+      "hold": "Do not attribute IREN supplier-category amounts to Microsoft, or combine upfront, total consideration, expected run rate, commitments and actual payment. Horizon 1 accepted per issuer; network design commercially unresolved."
+    },
+    {
+      "strand": "MS",
+      "hold": "Nebius public exhibit redactions are retained as missing; no reconstruction. Effective 7 Sep vs entered 8 Sep 2025 is differentiated and remaining 2027 forecast unverified; terms/payment and services not full proof."
+    },
+    {
+      "strand": "MS",
+      "hold": "CoreWeave Q3 current top customers unnamed, hold named Microsoft current share. UK data centre use by Microsoft, UK corporate/legal revenues, and investment commitment overlap and realization remain unresolved."
+    },
+    {
+      "strand": "MS",
+      "hold": "Mistral exact contract amount/term/UK deployment and regulatory/controls evidence remain missing. No inference of UK or deployment simply from Europe-based planned capacity and available platform products."
+    },
+    {
+      "strand": "MS",
+      "hold": "Prior 355 held locator rows and 30 failed-response traces screened before exact clean public original requests; CSRB CISA exact original returned 403, no facts captured or relied upon. Query-bearing November/July full-report downloads and links not retrieved; public page captures separately used. Tycoon issuer exact URL failed (no evidence used). Learn public pages contained generic authorization wording; not relied on. Preserve all prior holds, no ONS workbook or UK statutory holds accessed."
+    },
+    {
+      "strand": "MS",
+      "hold": "SFI objectives not CIOS denominators; July summary denominator unknown. App/tenant/credential and network mode counts overlap unknown; MFA, build vs release, asset vs service, CVE/fix vs report vs instance scopes and dates not equivalent. No independent audit or actual security outcome, subscriber or UK deployment inferred."
+    },
+    {
+      "strand": "MS",
+      "hold": "MSRC 2026 annual $20m rounded in Dec release versus >$20m Aug release; keep lower bound, one measurement. 2024/25 exact programme year boundaries not explicit. Interim >$40m not annualized. All programme resource/award/capacity measures do not establish financial statement costs or UK activity."
+    },
+    {
+      "strand": "MS",
+      "hold": "ESP UK eligibility not proof of rollout in UK; UK HUNT is separately counterparty-reported and not evidence that it is ESP. LASR government funding not Microsoft investment; AISI and LASR are distinct, actual contracts/performance unresolved. Europol joint outcomes global and not Microsoft-only."
+    },
+    {
+      "strand": "MS",
+      "hold": "Exact publisher dates on current live author biography unspecified; captured snapshot only. Independent identity/perimeter, source rights/lifecycle, material population, control test, economics and served evidence remain open."
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-H01",
+      "hold": "NQCC programme summaries imply seven deployed at Harwell/NQCC; detailed Phase 1 pp 6–9 distinguishes six NQCC-operated systems and QuEra separate Harwell site/Boston demonstrator. Six accepted for evaluation and one pending; March deadline only partly met. No December current state or comparable system performance."
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-H02",
+      "hold": "2024–26 annual reports are report vintages and milestone snapshots, not comparable annual financial periods. 2025/26 impact windows, partner/collaborator wording, publication type differences and QCTI overlap prevent growth or annualised series; latest comparable interim and 3 annual economics still absent."
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-H03",
+      "hold": "Table 4 projected/adjusted funding vs observed period and early UKRI summary £482m not equivalent. Table 5 revised benefits £545.6m costs £442.8m vs earlier summary £547m/£442m; no revised prior-figure substitution without exact edition reconciliation. Equity underlying coverage and licence/authority not established."
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-H04",
+      "hold": "ProQure 11 recipients subject to final contracts. No award value by party, signed/current delivery state or specific buyer–supplier edges. Named enabling supply-chain roles and research collaborations only. Planned £1bn not realized spend."
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-H05",
+      "hold": "No current regulator membership/secretariat transition, full legal roster, region/economic residence, technology-specific usage, incentive attribution, customer contracts or independently validated benchmark outcomes. No inferred opportunities or GVA. Prior held sources including ONS query-bearing workbook not fetched."
+    }
+  ],
+  "unmatched_group_refs": [],
+  "missing_exact_revision_or_locator_refs": [],
+  "capture_attempts": [
+    {
+      "strand": "ARM",
+      "id": "D54-ARM-S-renesas",
+      "key": "renesas",
+      "url": "https://www.renesas.com/en/about/newsroom/renesas-unveils-industry-s-first-automotive-multi-domain-soc-built-3-nm-process-technology",
+      "retrieved_at": "2026-12-30T10:04:21.478309+00:00",
+      "final_url": "https://www.renesas.com/en/about/newsroom/renesas-unveils-industry-s-first-automotive-multi-domain-soc-built-3-nm-process-technology",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 242794,
+      "sha256": "dfb6644e9d74edd64c2d550efaaa5c4033e1438abcfcdce8c5951fdb9dbcac9f",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.renesas.com/en/about/newsroom/renesas-unveils-industry-s-first-automotive-multi-domain-soc-built-3-nm-process-technology",
+          "status": 200
+        }
+      ],
+      "title": "Renesas Unveils Industry’s First Automotive Multi-Domain SoC Built with 3-nm Process Technology | Renesas",
+      "meta_date": [],
+      "used_in_observations": true,
+      "raw_retained": false,
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "ARM",
+      "id": "D54-ARM-S-nxp",
+      "key": "nxp",
+      "url": "https://www.nxp.com/company/about-nxp/newsroom/NW-NXP-PIONEERS-REAL-TIME-S32N55",
+      "retrieved_at": "2026-12-30T10:04:21.479971+00:00",
+      "final_url": "https://www.nxp.com/company/about-nxp/newsroom/NW-NXP-PIONEERS-REAL-TIME-S32N55",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 51894,
+      "sha256": "fadc69a9951f7c8b63a69e4368186de0cacc7598602eddda0dc64e9124cfbf70",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.nxp.com/company/about-nxp/newsroom/NW-NXP-PIONEERS-REAL-TIME-S32N55",
+          "status": 200
+        }
+      ],
+      "title": "NXP Pioneers Real-Time Super-Integration for Central Vehicle Control with S32N55 Processor | NXP Semiconductors NXP NXP YouTube LinkedIn",
+      "meta_date": [],
+      "used_in_observations": true,
+      "raw_retained": false,
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "ARM",
+      "id": "D54-ARM-S-thor",
+      "key": "thor",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-powered-jetson-thor-now-available-accelerating-the-age-of-general-robotics",
+      "retrieved_at": "2026-12-30T10:04:21.480778+00:00",
+      "final_url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-powered-jetson-thor-now-available-accelerating-the-age-of-general-robotics",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 77862,
+      "sha256": "b3d5d08e215105a3e149860c44f2612d7ce1b5f41b235b7195d8a2f47a6b7730",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-powered-jetson-thor-now-available-accelerating-the-age-of-general-robotics",
+          "status": 200
+        }
+      ],
+      "title": "NVIDIA Blackwell-Powered Jetson Thor Now Available, Accelerating the Age of General Robotics | NVIDIA Newsroom  Artificial Intelligence Computing Leadership from NVIDIA ic_arrow-back-to-top Facebook LinkedIn Instagram YouTube NVIDIA",
+      "meta_date": [],
+      "used_in_observations": true,
+      "raw_retained": false,
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "ARM",
+      "id": "D54-ARM-S-thortech",
+      "key": "thortech",
+      "url": "https://developer.nvidia.com/blog/introducing-nvidia-jetson-thor-the-ultimate-platform-for-physical-ai/",
+      "retrieved_at": "2026-12-30T10:04:21.482506+00:00",
+      "final_url": "https://developer.nvidia.com/blog/introducing-nvidia-jetson-thor-the-ultimate-platform-for-physical-ai/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 338021,
+      "sha256": "8fc9dce81731b75afbf540c4098a14c97f7b6dc4f18f8d5e5bc5ad8556413a0b",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://developer.nvidia.com/blog/introducing-nvidia-jetson-thor-the-ultimate-platform-for-physical-ai/",
+          "status": 200
+        }
+      ],
+      "title": "Introducing NVIDIA Jetson Thor, the Ultimate Platform for Physical AI | NVIDIA Technical Blog",
+      "meta_date": [
+        "2025-08-25T17:57:00+00:00"
+      ],
+      "used_in_observations": true,
+      "raw_retained": false,
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "ARM",
+      "id": "D54-ARM-S-renesasblog",
+      "key": "renesasblog",
+      "url": "https://www.renesas.com/en/blogs/first-r-car-gen-5-soc-optimizes-software-defined-automotive-computing-design",
+      "retrieved_at": "2026-12-30T10:04:21.485213+00:00",
+      "final_url": "https://www.renesas.com/en/blogs/first-r-car-gen-5-soc-optimizes-software-defined-automotive-computing-design",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 15752,
+      "sha256": null,
+      "source_status": "held/not admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.renesas.com/en/blogs/first-r-car-gen-5-soc-optimizes-software-defined-automotive-computing-design",
+          "status": 403
+        }
+      ],
+      "used_in_observations": false,
+      "raw_retained": false,
+      "disposition": "Original HTTP access failed; no retry, fallback transport, claim or original digest. Raw response digest solely a failed-response trace.",
+      "failed_response_sha256": "de5d38a7dab89e0b900195b7df355997be854888e97528d6bff5784bc2be0226",
+      "response_digest": "de5d38a7dab89e0b900195b7df355997be854888e97528d6bff5784bc2be0226",
+      "normalized_http_status": "403",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "ARM",
+      "id": "D54-ARM-S-nxpblog",
+      "key": "nxpblog",
+      "url": "https://www.nxp.com/company/about-nxp/smarter-world-blog/BL-S32N-FAMILY-OF-SCALABLE-PROCESSORS",
+      "retrieved_at": "2026-12-30T10:04:21.488257+00:00",
+      "final_url": "https://www.nxp.com/company/about-nxp/smarter-world-blog/BL-S32N-FAMILY-OF-SCALABLE-PROCESSORS",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 47100,
+      "sha256": "3e28b11eec709a5d70ad72bc895384c9a85ed762569aa5ca3d8801d8b628269b",
+      "source_status": "candidate_not_admitted_context_only",
+      "redirect_chain": [
+        {
+          "url": "https://www.nxp.com/company/about-nxp/smarter-world-blog/BL-S32N-FAMILY-OF-SCALABLE-PROCESSORS",
+          "status": 200
+        }
+      ],
+      "title": "S32N Family of Scalable Processors Super-Integrates Vehicle Functions for Tomorrow's SDVs | NXP Semiconductors NXP NXP YouTube LinkedIn",
+      "meta_date": [],
+      "used_in_observations": false,
+      "raw_retained": false,
+      "disposition": "Discovery only; no new observation/atom or revalidation count; corroborating background not needed for claim.",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "ARM",
+      "id": "D54-ARM-S-renesas25",
+      "key": "renesas25",
+      "url": "https://www.renesas.com/en/about/newsroom/renesas-fast-tracks-sdv-innovation-r-car-gen-5-soc-based-end-end-multi-domain-solution-platform",
+      "retrieved_at": "2026-12-30T10:05:59.773916+00:00",
+      "final_url": "https://www.renesas.com/en/about/newsroom/renesas-fast-tracks-sdv-innovation-r-car-gen-5-soc-based-end-end-multi-domain-solution-platform",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 239872,
+      "sha256": "f04e3ed29c4b3395cc6ed0470d63ae0dfeb11c24b81529ceff8be5c053e432bd",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.renesas.com/en/about/newsroom/renesas-fast-tracks-sdv-innovation-r-car-gen-5-soc-based-end-end-multi-domain-solution-platform",
+          "status": 200
+        }
+      ],
+      "title": "Renesas Fast-Tracks SDV Innovation with R-Car Gen 5 SoC-Based End-to-End Multi-Domain Solution Platform | Renesas",
+      "meta_date": [],
+      "used_in_observations": true,
+      "raw_retained": false,
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "ARM",
+      "id": "D54-ARM-S-renesas26",
+      "key": "renesas26",
+      "url": "https://www.renesas.com/en/about/newsroom/renesas-develops-soc-technologies-automotive-multi-domain-ecus-essential-sdv-era",
+      "retrieved_at": "2026-12-30T10:05:59.774647+00:00",
+      "final_url": "https://www.renesas.com/en/about/newsroom/renesas-develops-soc-technologies-automotive-multi-domain-ecus-essential-sdv-era",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 15804,
+      "sha256": null,
+      "source_status": "held/not admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.renesas.com/en/about/newsroom/renesas-develops-soc-technologies-automotive-multi-domain-ecus-essential-sdv-era",
+          "status": 403
+        }
+      ],
+      "used_in_observations": false,
+      "raw_retained": false,
+      "disposition": "Original HTTP access failed; no retry, fallback transport, claim or original digest. Raw response digest solely a failed-response trace.",
+      "failed_response_sha256": "749d44453cd2dff2caa5e58c899c9be55b89d44c046c79ba6315a06b9828c21d",
+      "response_digest": "749d44453cd2dff2caa5e58c899c9be55b89d44c046c79ba6315a06b9828c21d",
+      "normalized_http_status": "403",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "ARM",
+      "id": "D54-ARM-S-nxpseries",
+      "key": "nxpseries",
+      "url": "https://www.nxp.com/products/processors-and-microcontrollers/s32-automotive-platform/s32n-vehicle-super-integration-processors%3AS32N",
+      "retrieved_at": "2026-12-30T10:05:59.775885+00:00",
+      "final_url": "https://www.nxp.com/products/processors-and-microcontrollers/s32-automotive-platform/s32n-vehicle-super-integration-processors%3AS32N",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 76563,
+      "sha256": "ebf3f8accf322f682641f211bf89ff3edc82416a662c69a1551cb29e1546d62a",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.nxp.com/products/processors-and-microcontrollers/s32-automotive-platform/s32n-vehicle-super-integration-processors%3AS32N",
+          "status": 200
+        }
+      ],
+      "title": "S32N Vehicle Super-Integration Processors | NXP Semiconductors NXP NXP YouTube LinkedIn",
+      "meta_date": [],
+      "used_in_observations": true,
+      "raw_retained": false,
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "ARM",
+      "id": "D54-ARM-S-nxp7",
+      "key": "nxp7",
+      "url": "https://investors.nxp.com/news-releases/news-release-details/nxps-new-s32n7-unlocks-full-potential-sdvs/",
+      "retrieved_at": "2026-12-30T10:05:59.776939+00:00",
+      "final_url": "https://investors.nxp.com/news-releases/news-release-details/nxps-new-s32n7-unlocks-full-potential-sdvs/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "bytes": 495,
+      "sha256": null,
+      "source_status": "held/not admitted",
+      "redirect_chain": [
+        {
+          "url": "https://investors.nxp.com/news-releases/news-release-details/nxps-new-s32n7-unlocks-full-potential-sdvs/",
+          "status": 403
+        }
+      ],
+      "used_in_observations": false,
+      "raw_retained": false,
+      "disposition": "Original HTTP access failed; no retry, fallback transport, claim or original digest. Raw response digest solely a failed-response trace.",
+      "failed_response_sha256": "9db5b81b60119e43365b61ce56624f62f157e5228d127f9d7206c9504b35b26b",
+      "response_digest": "9db5b81b60119e43365b61ce56624f62f157e5228d127f9d7206c9504b35b26b",
+      "normalized_http_status": "403",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "ARM",
+      "id": "D54-ARM-S-nxpmanual",
+      "key": "nxpmanual",
+      "url": "https://docs.nxp.com/bundle/AN15251/page/topics/overview.html",
+      "retrieved_at": "2026-12-30T10:05:59.779140+00:00",
+      "final_url": "https://docs.nxp.com/bundle/AN15251/page/topics/overview.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 168701,
+      "sha256": null,
+      "source_status": "held/not admitted",
+      "redirect_chain": [
+        {
+          "url": "https://docs.nxp.com/bundle/AN15251/page/topics/overview.html",
+          "status": 200
+        }
+      ],
+      "title": "NXP Documentation Portal Zoomin_Logo Alert",
+      "meta_date": [],
+      "used_in_observations": false,
+      "raw_retained": false,
+      "disposition": "HTTP200 portal shell exposed no original application-note content. Digest is shell response trace, not verified original; no alternate transport or claim.",
+      "failed_response_sha256": "9a4fb4003101fd2a3a5b919be2eb9cb2c8df75cbd7a982198cd0531026944478",
+      "response_digest": "9a4fb4003101fd2a3a5b919be2eb9cb2c8df75cbd7a982198cd0531026944478",
+      "normalized_http_status": "200",
+      "research_disposition": "held_discovery_response; captured without claim reliance; not an admitted or eligible original"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-jul26",
+      "key": "jul26",
+      "url": "https://www.microsoft.com/en-us/trust-center/security/secure-future-initiative/sfi-progress-report-july-2026",
+      "retrieved_at": "2026-12-30T10:04:07.904726+00:00",
+      "final_url": "https://www.microsoft.com/en-us/trust-center/security/secure-future-initiative/sfi-progress-report-july-2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 194094,
+      "sha256": "bbe4cb35cdc32078fc4285c40e73fd446b34533b75de1be524c2d6f97697ab27",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/en-us/trust-center/security/secure-future-initiative/sfi-progress-report-july-2026",
+          "status": 200
+        }
+      ],
+      "title": "SFI Progress Report July 2026 | Microsoft Trust Center Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-sfiIndex",
+      "key": "sfiIndex",
+      "url": "https://www.microsoft.com/en-us/trust-center/security/secure-future-initiative",
+      "retrieved_at": "2026-12-30T10:04:07.905812+00:00",
+      "final_url": "https://www.microsoft.com/en-us/trust-center/security/secure-future-initiative",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 233324,
+      "sha256": "1de5fea31b11f949cd711139b24dcb9dba9a17e9362248b461165d8c18bf2809",
+      "source_status": "candidate capture, not used in observation; no admission",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/en-us/trust-center/security/secure-future-initiative",
+          "status": 200
+        }
+      ],
+      "title": "Secure Future Initiative – Secure by Design | Microsoft Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+      "meta_date": [],
+      "limitations": "Public discovery/context capture not used in observation; no raw document retained in handoff.",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-learnSFI",
+      "key": "learnSFI",
+      "url": "https://learn.microsoft.com/en-us/security/zero-trust/sfi/secure-future-initiative-overview",
+      "retrieved_at": "2026-12-30T10:04:07.908707+00:00",
+      "final_url": "https://learn.microsoft.com/en-us/security/zero-trust/sfi/secure-future-initiative-overview",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 53144,
+      "sha256": "3c66e25217dc5ee11fdf910a0c9682b971a77c73680c036a448b49d10374acf2",
+      "source_status": "candidate capture, not used in observation; no admission",
+      "redirect_chain": [
+        {
+          "url": "https://learn.microsoft.com/en-us/security/zero-trust/sfi/secure-future-initiative-overview",
+          "status": 200
+        }
+      ],
+      "title": "Microsoft Secure Future Initiative (SFI) overview | Microsoft Learn",
+      "meta_date": [
+        "2026-11-15T08:35:00Z"
+      ],
+      "limitations": "Public original captured; no incremental claim counted. Learn page template authorization wording not used to support claim.",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-saf",
+      "key": "saf",
+      "url": "https://learn.microsoft.com/en-us/security/saf/overview/whats-new",
+      "retrieved_at": "2026-12-30T10:04:07.911322+00:00",
+      "final_url": "https://learn.microsoft.com/en-us/security/saf/overview/whats-new",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 66113,
+      "sha256": "ac4984cd7fd80574123b8bf8fd90be477c206da5d11609366b78a5973d081384",
+      "source_status": "candidate capture, not used in observation; no admission",
+      "redirect_chain": [
+        {
+          "url": "https://learn.microsoft.com/en-us/security/saf/overview/whats-new",
+          "status": 200
+        }
+      ],
+      "title": "What's new in Microsoft security guidance | Microsoft Learn",
+      "meta_date": [
+        "2026-11-15T08:35:00Z"
+      ],
+      "limitations": "Public original captured; no incremental claim counted. Learn page template authorization wording not used to support claim.",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-nov25",
+      "key": "nov25",
+      "url": "https://www.microsoft.com/en-us/trust-center/security/secure-future-initiative/sfi-progress-report-november-2025",
+      "retrieved_at": "2026-12-30T10:04:53.246845+00:00",
+      "final_url": "https://www.microsoft.com/en-us/trust-center/security/secure-future-initiative/sfi-progress-report-november-2025",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 237098,
+      "sha256": "22223d0ddb2d18b1603ee66f9c55226b6ac3a729ba85a530f8621b19bffed802",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/en-us/trust-center/security/secure-future-initiative/sfi-progress-report-november-2025",
+          "status": 200
+        }
+      ],
+      "title": "SFI Progress Report November 2025 | Microsoft Trust Center Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-apr25",
+      "key": "apr25",
+      "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/sfi-april-2025-progress-report.pdf",
+      "retrieved_at": "2026-12-30T10:04:53.253059+00:00",
+      "final_url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/sfi-april-2025-progress-report.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 5190472,
+      "sha256": "751d2254866379240a4685cd4a3e9e6c33cac1a104f36df63e17d33c9c23cf8b",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/sfi-april-2025-progress-report.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-sep24",
+      "key": "sep24",
+      "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/SFI_September_2024_progress_report.pdf",
+      "retrieved_at": "2026-12-30T10:04:53.254362+00:00",
+      "final_url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/SFI_September_2024_progress_report.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 550622,
+      "sha256": "bef55aaf69914b9c9e963882d935a49d1015959cb8d823d3703fcc46226117db",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/SFI_September_2024_progress_report.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-apr25blog",
+      "key": "apr25blog",
+      "url": "https://www.microsoft.com/en-us/security/blog/2025/04/21/securing-our-future-april-2025-progress-report-on-microsofts-secure-future-initiative/",
+      "retrieved_at": "2026-12-30T10:04:53.257919+00:00",
+      "final_url": "https://www.microsoft.com/en-us/security/blog/2025/04/21/securing-our-future-april-2025-progress-report-on-microsofts-secure-future-initiative/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 289115,
+      "sha256": "b9d43b68875504a32cfd2ecf2700887249f6293389468c733ba0afcfdfa3fe61",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/en-us/security/blog/2025/04/21/securing-our-future-april-2025-progress-report-on-microsofts-secure-future-initiative/",
+          "status": 200
+        }
+      ],
+      "title": "Securing our future: April 2025 progress report on Microsoft’s Secure Future Initiative | Microsoft Security Blog Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+      "meta_date": [
+        "2025-04-21T15:00:00+00:00"
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-csrb24",
+      "key": "csrb24",
+      "url": "https://www.cisa.gov/sites/default/files/2024-04/CSRB_Review_of_the_Summer_2023_MEO_Intrusion_Final_508c.pdf",
+      "retrieved_at": "2026-12-30T10:04:53.259791+00:00",
+      "final_url": "https://www.cisa.gov/sites/default/files/2024-04/CSRB_Review_of_the_Summer_2023_MEO_Intrusion_Final_508c.pdf",
+      "http_status": 403,
+      "content_type": "text/html",
+      "bytes": 513,
+      "sha256": null,
+      "source_status": "held/not admitted, not used",
+      "redirect_chain": [
+        {
+          "url": "https://www.cisa.gov/sites/default/files/2024-04/CSRB_Review_of_the_Summer_2023_MEO_Intrusion_Final_508c.pdf",
+          "status": 403
+        }
+      ],
+      "limitations": "Exact original unavailable; no alternate transport or inference.",
+      "normalized_http_status": "403",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-esp26",
+      "key": "esp26",
+      "url": "https://blogs.microsoft.com/on-the-issues/2026/04/29/one-year-on-progress-on-our-european-digital-commitments/",
+      "retrieved_at": "2026-12-30T10:05:22.958025+00:00",
+      "final_url": "https://blogs.microsoft.com/on-the-issues/2026/04/29/one-year-on-progress-on-our-european-digital-commitments/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 184383,
+      "sha256": "caf659ede74e30dcd8be3228cdef7a66d8662cda54b42eaf9f236ceb6af22c65",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://blogs.microsoft.com/on-the-issues/2026/04/29/one-year-on-progress-on-our-european-digital-commitments/",
+          "status": 200
+        }
+      ],
+      "title": "One year on: Progress on our European digital commitments  - Microsoft On the Issues Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+      "meta_date": [
+        "2026-04-30T06:00:10+00:00"
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-espIndex",
+      "key": "espIndex",
+      "url": "https://blogs.microsoft.com/on-the-issues/",
+      "retrieved_at": "2026-12-30T10:05:22.958496+00:00",
+      "final_url": "https://blogs.microsoft.com/on-the-issues/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 377385,
+      "sha256": "1611516253bcb31b5011c5c7e9eb850913a301571bd99187b4dbfe2dc91dedfc",
+      "source_status": "candidate capture, not used in observation; no admission",
+      "redirect_chain": [
+        {
+          "url": "https://blogs.microsoft.com/on-the-issues/",
+          "status": 200
+        }
+      ],
+      "title": "Microsoft On the Issues - News and perspectives on legal, public policy and citizenship topics Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+      "meta_date": [],
+      "limitations": "Public discovery/context capture not used in observation; no raw document retained in handoff.",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-ncscIndex",
+      "key": "ncscIndex",
+      "url": "https://www.ncsc.gov.uk/collection/annual-review-2026",
+      "retrieved_at": "2026-12-30T10:05:22.959870+00:00",
+      "final_url": "https://www.ncsc.gov.uk/collection/annual-review-2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 234984,
+      "sha256": "d5c2a8e14997282ace2612e91d737314ae7f675cb1d2464a509d642f75ce7e36",
+      "source_status": "candidate capture, not used in observation; no admission",
+      "redirect_chain": [
+        {
+          "url": "https://www.ncsc.gov.uk/collection/annual-review-2026",
+          "status": 200
+        }
+      ],
+      "title": "NCSC Annual Review 2026 | National Cyber Security Centre icons/chevron/16px/black",
+      "meta_date": [],
+      "limitations": "Public discovery/context capture not used in observation; no raw document retained in handoff.",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-ncscShare",
+      "key": "ncscShare",
+      "url": "https://www.ncsc.gov.uk/information/share-defend-capability",
+      "retrieved_at": "2026-12-30T10:05:22.962371+00:00",
+      "final_url": "https://www.ncsc.gov.uk/information/share-defend-capability",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 229711,
+      "sha256": "670d5a362fcee8cd55be539fecef5a57b921301cca8d9efef920142ad88fc9dd",
+      "source_status": "candidate capture, not used in observation; no admission",
+      "redirect_chain": [
+        {
+          "url": "https://www.ncsc.gov.uk/information/share-defend-capability",
+          "status": 200
+        }
+      ],
+      "title": "Share and Defend capability | National Cyber Security Centre icons/chevron/16px/black",
+      "meta_date": [],
+      "limitations": "Public discovery/context capture not used in observation; no raw document retained in handoff.",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-esp25",
+      "key": "esp25",
+      "url": "https://blogs.microsoft.com/on-the-issues/2025/06/04/microsoft-launches-new-european-security-program/",
+      "retrieved_at": "2026-12-30T10:05:55.170221+00:00",
+      "final_url": "https://blogs.microsoft.com/on-the-issues/2025/06/04/microsoft-launches-new-european-security-program/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 171253,
+      "sha256": "e489f22c21fd875436cea60915de1aea611f61eff4ba5618fae62ae9748c3881",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://blogs.microsoft.com/on-the-issues/2025/06/04/microsoft-launches-new-european-security-program/",
+          "status": 200
+        }
+      ],
+      "title": "Microsoft launches new European Security Program - Microsoft On the Issues Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+      "meta_date": [
+        "2025-06-04T10:45:04+00:00"
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-espCommit",
+      "key": "espCommit",
+      "url": "https://blogs.microsoft.com/on-the-issues/2025/04/30/european-digital-commitments/",
+      "retrieved_at": "2026-12-30T10:05:55.171031+00:00",
+      "final_url": "https://blogs.microsoft.com/on-the-issues/2025/04/30/european-digital-commitments/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 182826,
+      "sha256": "e8b2f59b49a67ef075a3f7af11d6907a8f9b4afb40837d8ee2ba249f4ec2aaec",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://blogs.microsoft.com/on-the-issues/2025/04/30/european-digital-commitments/",
+          "status": 200
+        }
+      ],
+      "title": "Microsoft announces new European digital commitments - Microsoft On the Issues Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+      "meta_date": [
+        "2025-04-30T08:15:22+00:00"
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-ncscHUNT",
+      "key": "ncscHUNT",
+      "url": "https://www.ncsc.gov.uk/collection/annual-review-2026/future-cyber-defence/national-detect-strategy",
+      "retrieved_at": "2026-12-30T10:05:55.174492+00:00",
+      "final_url": "https://www.ncsc.gov.uk/collection/annual-review-2026/future-cyber-defence/national-detect-strategy",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 239710,
+      "sha256": "e433d9187a76ff9196e39ecb88ee2643989fc521dbf9ce0051b6bd976202b3aa",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ncsc.gov.uk/collection/annual-review-2026/future-cyber-defence/national-detect-strategy",
+          "status": 200
+        }
+      ],
+      "title": "NCSC Annual Review 2026 | The future of cyber defence | The National Detect Strategy: Building the future of cyber defence | National Cyber Security Centre icons/chevron/16px/black",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-europolCIEP",
+      "key": "europolCIEP",
+      "url": "https://www.europol.europa.eu/work-with-us/other-opportunities/cyber-intelligence-extension-programme-ciep",
+      "retrieved_at": "2026-12-30T10:06:10.153672+00:00",
+      "final_url": "https://www.europol.europa.eu/work-with-us/other-opportunities/cyber-intelligence-extension-programme-ciep",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 35891,
+      "sha256": "d3313570a2f94ead3aff4e698ee4ba9466029bf0bbe30712379c6e2f8bf429e7",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.europol.europa.eu/work-with-us/other-opportunities/cyber-intelligence-extension-programme-ciep",
+          "status": 200
+        }
+      ],
+      "title": "Cyber Intelligence Extension Programme (CIEP) – Strengthening Europe’s cyber intelligence through public-private partnerships | Europol",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-europolEC3",
+      "key": "europolEC3",
+      "url": "https://www.europol.europa.eu/about-europol/european-cybercrime-centre-ec3/ec3-partners",
+      "retrieved_at": "2026-12-30T10:06:10.154797+00:00",
+      "final_url": "https://www.europol.europa.eu/about-europol/european-cybercrime-centre-ec3/ec3-partners",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 48349,
+      "sha256": "55c0fd99bef022424b569a6714318a20654ceb79f40c42a9caf452d4a1a95b81",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.europol.europa.eu/about-europol/european-cybercrime-centre-ec3/ec3-partners",
+          "status": 200
+        }
+      ],
+      "title": "EC3 Partners | Europol",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-salim",
+      "key": "salim",
+      "url": "https://www.microsoft.com/en-us/security/blog/author/salim-chawro/",
+      "retrieved_at": "2026-12-30T10:06:10.155614+00:00",
+      "final_url": "https://www.microsoft.com/en-us/security/blog/author/salim-chawro/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 249131,
+      "sha256": "0241684b17a91ff25ab42029243906b615c1ec2e76c8a09d7d066a8f79fbc3c4",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/en-us/security/blog/author/salim-chawro/",
+          "status": 200
+        }
+      ],
+      "title": "Salim Chawro, Author at Microsoft Security Blog Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-tycoonMS",
+      "key": "tycoonMS",
+      "url": "https://blogs.microsoft.com/on-the-issues/2026/03/04/how-a-global-coalition-disrupted-tycoon/",
+      "retrieved_at": "2026-12-30T10:06:10.155978+00:00",
+      "final_url": "https://blogs.microsoft.com/on-the-issues/2026/03/04/how-a-global-coalition-disrupted-tycoon/",
+      "http_status": 0,
+      "content_type": "",
+      "bytes": 0,
+      "sha256": null,
+      "source_status": "held/not admitted, not used",
+      "redirect_chain": [
+        {
+          "url": "https://blogs.microsoft.com/on-the-issues/2026/03/04/how-a-global-coalition-disrupted-tycoon/",
+          "status": 0
+        }
+      ],
+      "limitations": "Exact original unavailable; no alternate transport or inference.",
+      "normalized_http_status": "0",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-bounty24",
+      "key": "bounty24",
+      "url": "https://www.microsoft.com/en-us/msrc/blog/2024/08/microsoft-bounty-program-year-in-review-16-6m-in-rewards",
+      "retrieved_at": "2026-12-30T10:06:55.572870+00:00",
+      "final_url": "https://www.microsoft.com/en-us/msrc/blog/2024/08/microsoft-bounty-program-year-in-review-16-6m-in-rewards",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 90934,
+      "sha256": "859dfb31661e24440869c98fd2853649c65050d5ef6d199770c336f07a0f1015",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/en-us/msrc/blog/2024/08/microsoft-bounty-program-year-in-review-16-6m-in-rewards",
+          "status": 200
+        }
+      ],
+      "title": "microsoft-bounty-program-year-in-review-16-6m-in-rewards Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-bounty25",
+      "key": "bounty25",
+      "url": "https://www.microsoft.com/en-us/msrc/blog/2025/08/microsoft-bounty-program-year-in-review-17-million-in-rewards",
+      "retrieved_at": "2026-12-30T10:06:55.584388+00:00",
+      "final_url": "https://www.microsoft.com/en-us/msrc/blog/2025/08/microsoft-bounty-program-year-in-review-17-million-in-rewards",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 94644,
+      "sha256": "8e6e6c2ae63c5b4cb0a7b3148f6561445cae257718ad275ac474c7716586a6ef",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/en-us/msrc/blog/2025/08/microsoft-bounty-program-year-in-review-17-million-in-rewards",
+          "status": 200
+        }
+      ],
+      "title": "microsoft-bounty-program-year-in-review-17-million-in-rewards Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-bounty26",
+      "key": "bounty26",
+      "url": "https://www.microsoft.com/en-us/msrc/blog/2026/08/microsoft-bounty-program-year-in-review-more-than-20-million-awarded-biggest-year",
+      "retrieved_at": "2026-12-30T10:06:55.592533+00:00",
+      "final_url": "https://www.microsoft.com/en-us/msrc/blog/2026/08/microsoft-bounty-program-year-in-review-more-than-20-million-awarded-biggest-year",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 87654,
+      "sha256": "6a15ad494873275dfab592a72e0d6b848252cb338976c03d521fa60d1e4c8ad3",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/en-us/msrc/blog/2026/08/microsoft-bounty-program-year-in-review-more-than-20-million-awarded-biggest-year",
+          "status": 200
+        }
+      ],
+      "title": "Microsoft Bounty Program year in review More than $20 million awarded in our biggest year yet Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-bountyDec",
+      "key": "bountyDec",
+      "url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/protecting-our-customers-as-we-respond-to-a-new-scale-of-vulnerability-discovery",
+      "retrieved_at": "2026-12-30T10:06:55.596296+00:00",
+      "final_url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/protecting-our-customers-as-we-respond-to-a-new-scale-of-vulnerability-discovery",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 89407,
+      "sha256": "1d9e244efdd12c22fd317e7134a1a1e59b92f5ec3d78459a0c7553302d8f2378",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/protecting-our-customers-as-we-respond-to-a-new-scale-of-vulnerability-discovery",
+          "status": 200
+        }
+      ],
+      "title": "Protecting our customers as we respond to a new scale of vulnerability discovery Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-jul26blog",
+      "key": "jul26blog",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/07/10/securing-our-future-july-2026-progress-report-on-microsofts-secure-future-initiative/",
+      "retrieved_at": "2026-12-30T10:07:20.501140+00:00",
+      "final_url": "https://www.microsoft.com/en-us/security/blog/2026/07/10/securing-our-future-july-2026-progress-report-on-microsofts-secure-future-initiative/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 284029,
+      "sha256": "2d5f6e2fafb8de03d03d88be5c852586404b366c5a9294e1e11e48fbe0cefb98",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/07/10/securing-our-future-july-2026-progress-report-on-microsofts-secure-future-initiative/",
+          "status": 200
+        }
+      ],
+      "title": "Securing our future: July 2026 progress report on Microsoft's Secure Future Initiative | Microsoft Security Blog Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+      "meta_date": [
+        "2026-07-10T16:00:00+00:00"
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-aisi",
+      "key": "aisi",
+      "url": "https://www.aisi.gov.uk/blog/partnering-with-microsoft-to-strengthen-frontier-ai-safety",
+      "retrieved_at": "2026-12-30T10:07:20.502120+00:00",
+      "final_url": "https://www.aisi.gov.uk/blog/partnering-with-microsoft-to-strengthen-frontier-ai-safety",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 23127,
+      "sha256": "81adc60bdb21a494640fbe80d0199f7122233afbf239b4a6bb7ff8524812fbee",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.aisi.gov.uk/blog/partnering-with-microsoft-to-strengthen-frontier-ai-safety",
+          "status": 200
+        }
+      ],
+      "title": "Partnering with Microsoft to strengthen frontier AI safety | AISI Work",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-lasrGov",
+      "key": "lasrGov",
+      "url": "https://www.gov.uk/government/news/uk-and-its-allies-must-stay-one-step-ahead-in-new-ai-arms-race",
+      "retrieved_at": "2026-12-30T10:07:20.502681+00:00",
+      "final_url": "https://www.gov.uk/government/news/uk-and-its-allies-must-stay-one-step-ahead-in-new-ai-arms-race",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 76357,
+      "sha256": "78b298373dac534967d546b788a381b400427b4dd0a8ea74bab00ae17fe5bc6b",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/government/news/uk-and-its-allies-must-stay-one-step-ahead-in-new-ai-arms-race",
+          "status": 200
+        }
+      ],
+      "title": "UK and its allies must stay one step ahead in new AI arms race - GOV.UK GOV.UK",
+      "meta_date": [
+        "2024-11-25T08:36:37+00:00",
+        "2026-12-21T17:09:00+00:00"
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-aisiMS",
+      "key": "aisiMS",
+      "url": "https://blogs.microsoft.com/on-the-issues/2026/05/05/advancing-ai-evaluation-with-the-center-for-ai-standards-us-and-innovation-and-the-ai-security-institute-uk/",
+      "retrieved_at": "2026-12-30T10:07:46.339283+00:00",
+      "final_url": "https://blogs.microsoft.com/on-the-issues/2026/05/05/advancing-ai-evaluation-with-the-center-for-ai-standards-us-and-innovation-and-the-ai-security-institute-uk/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 170258,
+      "sha256": "eef64582a5eb45415e2cdb3940e6b90c153cf6f4fc0ac460e8b71baab682bc30",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://blogs.microsoft.com/on-the-issues/2026/05/05/advancing-ai-evaluation-with-the-center-for-ai-standards-us-and-innovation-and-the-ai-security-institute-uk/",
+          "status": 200
+        }
+      ],
+      "title": "Advancing AI evaluation with the Center for AI Standards (US) and Innovation and the AI Security Institute (UK) - Microsoft On the Issues Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+      "meta_date": [
+        "2026-05-05T15:02:06+00:00"
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-TESTBEDS",
+      "url": "https://www.nqcc.ac.uk/quantum-computing-testbeds-in-the-uk/",
+      "retrieved_at": "2026-12-30T10:05:46.445020+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 99920,
+      "sha256": "5b4d76540fca911bdba990e78fc618d8a185291a57f7a0a11c866e7867ed21c2",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-PHASE1",
+      "url": "https://www.nqcc.ac.uk/updates/quantum-computing-testbed-initiative-qcti-phase-1-report-published/",
+      "retrieved_at": "2026-12-30T10:05:46.445905+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 56798,
+      "sha256": "f35853b0b6862f82dbcc12abd52c239f812520cd5c67065a8ae2a27c893c2e55",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-AWARD",
+      "url": "https://www.nqcc.ac.uk/updates/science-minister-andrew-griffith-announces-the-results-of-the-30m-quantum-computing-testbed-competition/",
+      "retrieved_at": "2026-12-30T10:05:46.452419+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 57021,
+      "sha256": "6cf60c5be24d462ff932e16256171e9271fb45958eb441560025522bb0306d51",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-UKRI_EVAL",
+      "url": "https://www.ukri.org/news/how-the-uk-built-a-quantum-technology-nation/",
+      "retrieved_at": "2026-12-30T10:05:46.454612+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 74876,
+      "sha256": "f57573e0c513019d921ca5a8940bf610243edd804ebba18b8a1a0a03e097101f",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-PROQURE",
+      "url": "https://www.ukri.org/news/proqure-drives-quantum-computing-towards-commercial-reality/",
+      "retrieved_at": "2026-12-30T10:05:46.459675+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 78890,
+      "sha256": "4ebca7de8e278361e9a14db0f8960e773429a74fbc65a4ea65016f91c311c2f1",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-POLICY",
+      "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+      "retrieved_at": "2026-12-30T10:05:46.463093+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 92184,
+      "sha256": "4841f6b833d73e10d2a2076831a625424dcb5bb5ac734f99e368248248764239",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-ALLIANCE",
+      "url": "https://www.gov.uk/government/publications/uk-quantum-growth-alliance-plans-to-accelerate-quantum-adoption/quantum-growth-alliance-statement-of-intent",
+      "retrieved_at": "2026-12-30T10:05:50.970796+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 72864,
+      "sha256": "0332ea044695d8627b380b5e30ba0978ebc34b68f99cc819be6d53e217f71bfe",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-REGFORUM",
+      "url": "https://www.gov.uk/government/publications/quantum-regulators-forum-terms-of-reference/quantum-regulators-forum-terms-of-reference",
+      "retrieved_at": "2026-12-30T10:05:50.973825+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 83291,
+      "sha256": "ab537a63bc06808de6a0339b41355241d73757c6c58aba9196367be674a30f39",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-PHASE1PDF",
+      "url": "https://www.nqcc.ac.uk/wp-content/uploads/2026/10/NQCC_Quantum-Computing-Testbed-Initiative_Phase-1-report.pdf",
+      "retrieved_at": "2026-12-30T10:06:10.416959+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 4707204,
+      "sha256": "e43ff16e9b58f4cd74795a4207c253e33c1d4fad2eb56d5ede3491ad89f4bdd5",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-ANNUAL_LANDING",
+      "url": "https://www.nqcc.ac.uk/resources/annual-reports/",
+      "retrieved_at": "2026-12-30T10:06:10.422277+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 66306,
+      "sha256": "ced57e57f44293124abb4b550c0bb643fa0ff082cda27f17c5db71fc2f93e699",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-EVAL_LANDING",
+      "url": "https://www.ukri.org/publications/quantum-technology-research-hubs-and-skills-investments-evaluation/",
+      "retrieved_at": "2026-12-30T10:06:10.423235+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 68131,
+      "sha256": "fd1852bd034e210c9bf04131127a8d0ffa6d6fe70bc907a8f24dfbc1530b7030",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-AR24",
+      "url": "https://www.nqcc.ac.uk/wp-content/uploads/2024/11/NQCC_Annual-Report_2024_web.pdf",
+      "retrieved_at": "2026-12-30T10:06:22.871227+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 6243101,
+      "sha256": "777ea6fdd5b5e61c2fbcecf15df77b2792fcae52fb24f46a0836b548ae13c4cc",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-AR25",
+      "url": "https://www.nqcc.ac.uk/wp-content/uploads/2025/11/NQCC_Annual-Report_2025_web.pdf",
+      "retrieved_at": "2026-12-30T10:06:22.903224+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 6834704,
+      "sha256": "79de069a92b7f4ccc093261acc74e0f9c01f7fc0183af373c0aed688c22e2246",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-AR26",
+      "url": "https://www.nqcc.ac.uk/wp-content/uploads/2026/11/NQCC-Annual-Report-2026.pdf",
+      "retrieved_at": "2026-12-30T10:06:22.912966+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 9050340,
+      "sha256": "d7f991181e93cfa138ae9b331e630a278b57dab073073048b12d0c781a4527f5",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-EVALUATION",
+      "url": "https://www.ukri.org/wp-content/uploads/2026/11/EPSRC-191126-QTResearchHubsandSkillsInvestments-FinalReport.pdf",
+      "retrieved_at": "2026-12-30T10:06:22.913907+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 1596706,
+      "sha256": "29d709abed791206c378a018e8af1c13b1e4830b3df8349ccd6be9f6bc13f2d1",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-IFM",
+      "url": "https://www.ifm.eng.cam.ac.uk/uploads/News/NQCC_Quantum_Computing_Testbed_Pilot_Study_Oct_2025.pdf",
+      "retrieved_at": "2026-12-30T10:07:28.004369+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 8786173,
+      "sha256": "d3ce01d6eb95c93ba38aa164b34aab1916c6af76e50ac30843d58a5d15bc9717",
+      "normalized_http_status": "200"
+    }
+  ],
+  "failed_capture_holds": [
+    {
+      "strand": "ARM",
+      "id": "D54-ARM-S-renesasblog",
+      "url": "https://www.renesas.com/en/blogs/first-r-car-gen-5-soc-optimizes-software-defined-automotive-computing-design",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "ARM",
+      "id": "D54-ARM-S-renesas26",
+      "url": "https://www.renesas.com/en/about/newsroom/renesas-develops-soc-technologies-automotive-multi-domain-ecus-essential-sdv-era",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "ARM",
+      "id": "D54-ARM-S-nxp7",
+      "url": "https://investors.nxp.com/news-releases/news-release-details/nxps-new-s32n7-unlocks-full-potential-sdvs/",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-csrb24",
+      "url": "https://www.cisa.gov/sites/default/files/2024-04/CSRB_Review_of_the_Summer_2023_MEO_Intrusion_Final_508c.pdf",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-tycoonMS",
+      "url": "https://blogs.microsoft.com/on-the-issues/2026/03/04/how-a-global-coalition-disrupted-tycoon/",
+      "http_status": "0",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    }
+  ],
+  "held_before_request": [],
+  "redirect_only_captures": [],
+  "discovery_only_not_relied_on_captures": [
+    {
+      "strand": "ARM",
+      "id": "D54-ARM-S-nxpblog",
+      "url": "https://www.nxp.com/company/about-nxp/smarter-world-blog/BL-S32N-FAMILY-OF-SCALABLE-PROCESSORS",
+      "http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-sfiIndex",
+      "url": "https://www.microsoft.com/en-us/trust-center/security/secure-future-initiative",
+      "http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-learnSFI",
+      "url": "https://learn.microsoft.com/en-us/security/zero-trust/sfi/secure-future-initiative-overview",
+      "http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-saf",
+      "url": "https://learn.microsoft.com/en-us/security/saf/overview/whats-new",
+      "http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-espIndex",
+      "url": "https://blogs.microsoft.com/on-the-issues/",
+      "http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-ncscIndex",
+      "url": "https://www.ncsc.gov.uk/collection/annual-review-2026",
+      "http_status": "200"
+    },
+    {
+      "strand": "MS",
+      "id": "R54-MS-S-ncscShare",
+      "url": "https://www.ncsc.gov.uk/information/share-defend-capability",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-TESTBEDS",
+      "url": "https://www.nqcc.ac.uk/quantum-computing-testbeds-in-the-uk/",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-PHASE1",
+      "url": "https://www.nqcc.ac.uk/updates/quantum-computing-testbed-initiative-qcti-phase-1-report-published/",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-ANNUAL_LANDING",
+      "url": "https://www.nqcc.ac.uk/resources/annual-reports/",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKT",
+      "id": "R54-UKT-EVAL_LANDING",
+      "url": "https://www.ukri.org/publications/quantum-technology-research-hubs-and-skills-investments-evaluation/",
+      "http_status": "200"
+    }
+  ],
+  "excluded_held_discovery_responses": [
+    {
+      "strand": "ARM",
+      "id": "D54-ARM-S-nxpmanual",
+      "url": "https://docs.nxp.com/bundle/AN15251/page/topics/overview.html",
+      "http_status": "200",
+      "action": "Maintain source/semantic hold; no claims rely on captured response."
+    }
+  ],
+  "retained_capture_matches": [],
+  "query_bearing_ons_workbook": "original hold remains; no access, no stripping/reconstruction"
+}

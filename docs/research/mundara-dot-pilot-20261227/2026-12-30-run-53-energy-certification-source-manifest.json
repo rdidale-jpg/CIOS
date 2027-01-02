@@ -1,0 +1,3744 @@
+{
+  "scope": "Research only exact primary revisions; current bundled pins not eligibility; held aliases never admitted",
+  "counts": {
+    "exact_original_pairs": 43,
+    "evidence_linked_pairs": 43,
+    "prior_energy_exact_pairs": 3,
+    "not_in_reconciled_energy_pair_index": 40,
+    "same_literal_url_changed_digest_pairs": 1,
+    "bundled_current_pairs_not_proof_of_eligibility": 0,
+    "held_or_unresolved_source_aliases": 0,
+    "explicit_strand_hold_rows": 58,
+    "prior_failed_response_same_url_pairs_not_revision_changes": 0,
+    "capture_only_exact_retained_pairs": 0,
+    "failed_capture_attempts": 0,
+    "held_before_request_count": 1,
+    "excluded_held_discovery_response_count": 2,
+    "redirect_only_count": 0,
+    "discovery_only_not_relied_on_count": 24
+  },
+  "exact_revision_pairs": [
+    {
+      "revision_key": "R53-SRC-e89024be7beea4c599e3",
+      "exact_original_url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/174/ed3-finance-annex-redacted.pdf",
+      "sha256": "13d1073d2c8f227fa757ed292ea203a35ba7a7f24dfb743269a55bb601afa962",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NG",
+          "source_alias": "R53-NG-S-fin"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-NG-01",
+        "R53-NG-05",
+        "R53-NG-06",
+        "R53-NG-07",
+        "R53-NG-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "National Grid Electricity Distribution",
+      "title": "ED3 Business Plan 2028–2033: Finance Annex (public redacted)",
+      "document_date": "November 2026 (footer)",
+      "reporting_period": "ED3 proposal models and sensitivity assumptions; 25/26 CPIH real prices unless otherwise stated",
+      "source_perimeter": "Four licensed DNOs; notional and actual capital structure scenario models, not audited results; public redacted annex",
+      "retrievals": [
+        {
+          "strand": "NG",
+          "source_alias": "R53-NG-S-fin",
+          "retrieved_at": "2026-12-30T09:00:28.056257+00:00",
+          "bytes": 8977613,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original checked for research factual paraphrase only; independent Source owner approval, exact operation purpose/audience, lifecycle and claim admission not established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Dated disclosure, defined scope and reporting basis only, no claim of completeness or current Source approval."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-d95750b3d0081ce44c99",
+      "exact_original_url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/162/nged-ed3-assurance-statement-redacted.pdf",
+      "sha256": "1211814520de9be0682e447f9197b0de607aec2a32e74fe8813066a996935772",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NG",
+          "source_alias": "R53-NG-S-assurance"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-NG-01",
+        "R53-NG-02",
+        "R53-NG-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "National Grid Electricity Distribution",
+      "title": "NGED ED3 Business Plan Assurance Statement (public redacted)",
+      "document_date": "November 2026 (footer)",
+      "reporting_period": "November ED3 proposal board assurance; model market conditions June 2026",
+      "source_perimeter": "NGED Board statement for four distribution licensees; qualified financeability, internal assurance not independent rating agency",
+      "retrievals": [
+        {
+          "strand": "NG",
+          "source_alias": "R53-NG-S-assurance",
+          "retrieved_at": "2026-12-30T09:00:28.057839+00:00",
+          "bytes": 1610932,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original checked for research factual paraphrase only; independent Source owner approval, exact operation purpose/audience, lifecycle and claim admission not established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Dated disclosure, defined scope and reporting basis only, no claim of completeness or current Source approval."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-7125f027aef7d6a0d0d1",
+      "exact_original_url": "https://www.ofgem.gov.uk/guidance/business-plan-guidance-electricity-distribution-price-control-ed3",
+      "sha256": "c81ca12f32f2d9f4bd27c85c2aa7acb1e573acdc4315a4adbfd20f196ed38bea",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NG",
+          "source_alias": "R53-NG-S-ofguid"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-NG-02"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Ofgem",
+      "title": "Business plan guidance: electricity distribution price control (ED3)",
+      "document_date": "2026-05-21 published; last updated 2026-10-12",
+      "reporting_period": "RIIO-ED3 business plan guidance and future 2027 determinations",
+      "source_perimeter": "GB DNO regulatory process; not company-specific approval",
+      "retrievals": [
+        {
+          "strand": "NG",
+          "source_alias": "R53-NG-S-ofguid",
+          "retrieved_at": "2026-12-30T09:00:02.975977+00:00",
+          "bytes": 215724,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public primary original checked for research factual paraphrase only; independent Source owner approval, exact operation purpose/audience, lifecycle and claim admission not established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Dated disclosure, defined scope and reporting basis only, no claim of completeness or current Source approval."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-d1dca5eeeb2142103c08",
+      "exact_original_url": "https://www.ofgem.gov.uk/sites/default/files/2026-05/ED3%20Business%20Plan%20Guidance-20260520110129.pdf",
+      "sha256": "9a6d2d60cf1c2e2beef9b1b38feadb1b2dd2b1119720e5a3a0c7bc885673e56a",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NG",
+          "source_alias": "R53-NG-S-ofbpg"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-NG-02"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Ofgem",
+      "title": "ED3 Business Plan Guidance (revised September 2026, original cover date May 2026)",
+      "document_date": "2026-05-21 original cover date; revised version listed by issuer 2026-09-22 (PDF metadata 23 September)",
+      "reporting_period": "RIIO-ED3 guidance, financial information requirements",
+      "source_perimeter": "GB DNO business plan regulatory process; occasional Draft header noted, not an NGED plan determination",
+      "retrievals": [
+        {
+          "strand": "NG",
+          "source_alias": "R53-NG-S-ofbpg",
+          "retrieved_at": "2026-12-30T09:00:28.061882+00:00",
+          "bytes": 1058712,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original checked for research factual paraphrase only; independent Source owner approval, exact operation purpose/audience, lifecycle and claim admission not established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Dated disclosure, defined scope and reporting basis only, no claim of completeness or current Source approval."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-bdde2556b1f9fe4adf01",
+      "exact_original_url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/175/ed3-business-plan-redacted.pdf",
+      "sha256": "c93cd5473b5e0a03c1d4970298900aacdf899475a04842c77f6e4a56ba60abae",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NG",
+          "source_alias": "R53-NG-S-plan"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-NG-03",
+        "R53-NG-04",
+        "R53-NG-06",
+        "R53-NG-07",
+        "R53-NG-08",
+        "R53-NG-09",
+        "R53-NG-11",
+        "R53-NG-15",
+        "R53-NG-16",
+        "R53-NG-17",
+        "R53-NG-18"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "National Grid Electricity Distribution",
+      "title": "ED3 Business Plan 2028–2033: Powering What Matters (public redacted plan)",
+      "document_date": "2026-11 (PDF metadata created 29 Nov 2026; exact public issue day not stated; November board approval attested in assurance)",
+      "reporting_period": "Proposed RIIO-ED3 1 April 2028–31 March 2033; ED2 comparative forecast and baseline where specifically labelled",
+      "source_perimeter": "Four NGED regulated distribution licence areas; not NGET, global consolidated group, or Ofgem determination",
+      "retrievals": [
+        {
+          "strand": "NG",
+          "source_alias": "R53-NG-S-plan",
+          "retrieved_at": "2026-12-30T09:00:02.971209+00:00",
+          "bytes": 21789561,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original checked for research factual paraphrase only; independent Source owner approval, exact operation purpose/audience, lifecycle and claim admission not established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Dated disclosure, defined scope and reporting basis only, no claim of completeness or current Source approval."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-641d91354a8149edd777",
+      "exact_original_url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/167/ed3-delivery-strategy-redacted.pdf",
+      "sha256": "193c554067f87cea7aea2e99b283cda82003bf91cc63c9b5a7b097a0eff1787f",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NG",
+          "source_alias": "R53-NG-S-dels"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-NG-03",
+        "R53-NG-10",
+        "R53-NG-11",
+        "R53-NG-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "National Grid Electricity Distribution",
+      "title": "ED3 Business Plan 2028–2033: Delivery Strategy (public redacted)",
+      "document_date": "2026-11 (PDF metadata created 26 Nov; exact public issue day not stated)",
+      "reporting_period": "ED3 delivery proposals FY2028/29–FY2032/33; indicative ED4 FY2033/34–FY2037/38; pre-submission ED2 market engagement",
+      "source_perimeter": "NGED four distribution licences; ASTI supporting delivery interface separate; redacted public revision",
+      "retrievals": [
+        {
+          "strand": "NG",
+          "source_alias": "R53-NG-S-dels",
+          "retrieved_at": "2026-12-30T09:00:28.055519+00:00",
+          "bytes": 6415207,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original checked for research factual paraphrase only; independent Source owner approval, exact operation purpose/audience, lifecycle and claim admission not established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Dated disclosure, defined scope and reporting basis only, no claim of completeness or current Source approval."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-6620b71c28be5fcd2f0b",
+      "exact_original_url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/166/ed3-it-and-telecoms-strategy-redacted.pdf",
+      "sha256": "22c4ee995996718b35c8a39bd010ff69ae3573c528bd935f026722f38014524f",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NG",
+          "source_alias": "R53-NG-S-it"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-NG-14",
+        "R53-NG-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "National Grid Electricity Distribution",
+      "title": "ED3 Business Plan 2028–2033: IT & Telecoms Strategy (public redacted)",
+      "document_date": "2026-11 (PDF metadata created 27 Nov; exact public issue day not stated)",
+      "reporting_period": "ED2 foundations and ED3 proposed roadmap / investment; dated milestone targets",
+      "source_perimeter": "NGED IT and operational telecoms function; not National Grid Telecoms Ltd statutory accounts; redacted public strategy",
+      "retrievals": [
+        {
+          "strand": "NG",
+          "source_alias": "R53-NG-S-it",
+          "retrieved_at": "2026-12-30T09:00:28.058928+00:00",
+          "bytes": 7492796,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original checked for research factual paraphrase only; independent Source owner approval, exact operation purpose/audience, lifecycle and claim admission not established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Dated disclosure, defined scope and reporting basis only, no claim of completeness or current Source approval."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-0cf08def0fe97df648fb",
+      "exact_original_url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/98/ed3-distribution-system-operator-strategy-redacted.pdf",
+      "sha256": "667223375ea5bf8539e8cc5b2e25f916aec45f0d8b6be584620096911761cba9",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NG",
+          "source_alias": "R53-NG-S-dso"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-NG-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "National Grid Electricity Distribution",
+      "title": "ED3 Business Plan 2028–2033: Distribution System Operator Strategy (public redacted)",
+      "document_date": "2026-11 (PDF metadata created 26 Nov; exact public issue day not stated)",
+      "reporting_period": "ED3 proposed distribution system operation commitments with ED2 baselines",
+      "source_perimeter": "NGED DSO role within distribution licensee perimeter, separate from NESO and transmission operator; redacted public strategy",
+      "retrievals": [
+        {
+          "strand": "NG",
+          "source_alias": "R53-NG-S-dso",
+          "retrieved_at": "2026-12-30T09:00:28.059513+00:00",
+          "bytes": 4461291,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original checked for research factual paraphrase only; independent Source owner approval, exact operation purpose/audience, lifecycle and claim admission not established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Dated disclosure, defined scope and reporting basis only, no claim of completeness or current Source approval."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-0dd7822576eb120099de",
+      "exact_original_url": "https://www.sserenewables.com/offshore-wind/operational-wind-farms/seagreen/",
+      "sha256": "baaf49266268196298aa8d8897f1479b11f63acef9ec07a2722bb851f379642c",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-sg"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-05",
+        "R53-SSE-06",
+        "R53-SSE-10",
+        "R53-SSE-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "SSE Renewables",
+      "title": "Seagreen operational project",
+      "document_date": "Undated living page",
+      "reporting_period": "2019–2024 milestones, ownership/operating description as captured",
+      "source_perimeter": "Seagreen Wind Energy Limited (SWEL), UK Seagreen Phase 1 1,075MW offshore generation project, SSE 49% interest; generation project and JV separately scoped from Seagreen Holdco 1, OFTO and development extension.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-sg",
+          "retrieved_at": "2026-12-30T08:59:47.136354+00:00",
+          "bytes": 40238,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Currentness unverified; investment, jobs and project capacity are issuer claims, not audited GVA or measured outputs."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-fd14f12feacf05fdb1f1",
+      "exact_original_url": "https://www.sse.com/news-and-views/2023/10/scotland-s-largest-offshore-wind-farm-now-fully-operational/",
+      "sha256": "9bb91dae1be784402231cf6480fae104f2d97701658bac3480d5744c1f7ff2cf",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-sgopen"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-05",
+        "R53-SSE-06",
+        "R53-SSE-09",
+        "R53-SSE-10"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "SSE plc",
+      "title": "Scotland’s largest offshore wind farm fully operational",
+      "document_date": "2023-10-17",
+      "reporting_period": "Construction 2020–23; full operation October 2023",
+      "source_perimeter": "Seagreen Wind Energy Limited (SWEL), UK Seagreen Phase 1 1,075MW offshore generation project, SSE 49% interest; generation project and JV separately scoped from Seagreen Holdco 1, OFTO and development extension.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-sgopen",
+          "retrieved_at": "2026-12-30T08:59:47.137438+00:00",
+          "bytes": 45419,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Historical issuer disclosure; ownership at October 2023 differs from subsequent ownership."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-bd6534c33bc52462ef4e",
+      "exact_original_url": "https://www.sserenewables.com/news-and-views/2025/03/agreement-for-sale-of-seagreen-transmission-assets/",
+      "sha256": "fbd39ae8fe24b2c05a8d9b27d53dc3931c2c848230697f775b93ad2a57415919",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-sgof"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-05",
+        "R53-SSE-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "SSE Renewables",
+      "title": "Agreement for sale of Seagreen transmission assets",
+      "document_date": "2025-03-10",
+      "reporting_period": "Signed sale agreement March 2025",
+      "source_perimeter": "Seagreen Phase 1 offshore transmission assets (not generation turbines), transferred/transfer agreement separately dated; project company licensee Seagreen Phase 1 OFTO Project Limited 15968947, GB.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-sgof",
+          "retrieved_at": "2026-12-30T08:59:47.138563+00:00",
+          "bytes": 32511,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Sale agreement as announced, not transaction settlement accounting; 24-year transmission term issuer stated; current executed licence and terms to verify."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-0ac6a3376f8702cba979",
+      "exact_original_url": "https://www.ofgem.gov.uk/sites/default/files/2025-03/Seagreen-CAR-Final.pdf",
+      "sha256": "45297e098f35f553db67f420e3e0c653de21dbe61c9b312fce06a1bdc21c549a",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-sgcostpdf"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-08",
+        "R53-SSE-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Ofgem / Gas and Electricity Markets Authority",
+      "title": "Offshore Transmission: Cost Assessment for the Seagreen Wind Energy Limited Offshore Windfarm Transmission Assets",
+      "document_date": "2025-03-05",
+      "reporting_period": "Transfer value stages Dec 2021, Dec 2022, May 2023, Sep 2024; published March 2025",
+      "source_perimeter": "Seagreen Phase 1 offshore transmission assets (not generation turbines), transferred/transfer agreement separately dated; project company licensee Seagreen Phase 1 OFTO Project Limited 15968947, GB.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-sgcostpdf",
+          "retrieved_at": "2026-12-30T08:59:47.145512+00:00",
+          "bytes": 520099,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulatory cost assessment, not actual cash consideration, net book value or SSE Group share; conflicting round9 headline retained separately; rounding noted."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-05e6e0261908fbe1eb67",
+      "exact_original_url": "https://www.ofgem.gov.uk/offshore-electricity-transmission-ofto/ofto-tender-rounds/ofto-tender-round-9",
+      "sha256": "6e546788ccb5beb053223e4e1133b978659e98a9af072df5e1ad10defa1cd5ba",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-round9"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-06",
+        "R53-SSE-07",
+        "R53-SSE-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Ofgem",
+      "title": "OFTO Tender Round 9",
+      "document_date": "Undated living summary",
+      "reporting_period": "Round initiated Jan 2022; status as captured",
+      "source_perimeter": "Seagreen Phase 1 offshore transmission assets (not generation turbines), transferred/transfer agreement separately dated; project company licensee Seagreen Phase 1 OFTO Project Limited 15968947, GB.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-round9",
+          "retrieved_at": "2026-12-30T08:59:47.154248+00:00",
+          "bytes": 195453,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Living portfolio headline conflicts with exact cost assessment and current ownership; headline values not unqualified FTV or generation capacity."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-376b80f37c515a6ad9b7",
+      "exact_original_url": "https://www.ofgem.gov.uk/sites/default/files/2025-03/LG-Seagreen-29%285%29-Notice.pdf",
+      "sha256": "6b92d999df944fd5818dda77b943ca8f8a29c2c896aeecb66e8a306864211a82",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-sgconfirmPDF"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Ofgem / GEMA",
+      "title": "Notice under regulation 29(5) confirming determination to grant licence",
+      "document_date": "2025-03-05",
+      "reporting_period": "Determination 17 Feb 2025, confirmation 5 Mar 2025",
+      "source_perimeter": "Seagreen Phase 1 offshore transmission assets (not generation turbines), transferred/transfer agreement separately dated; project company licensee Seagreen Phase 1 OFTO Project Limited 15968947, GB.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-sgconfirmPDF",
+          "retrieved_at": "2026-12-30T09:00:20.809073+00:00",
+          "bytes": 72880,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Exact statutory notice; separate actual grant notice and private asset-sale closing evidence."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-79993e0fc4339295a468",
+      "exact_original_url": "https://www.ofgem.gov.uk/sites/default/files/2025-03/notice-under-section-49A-of-reasons-for-modification-of-the-transmission-licence.pdf",
+      "sha256": "759004a0db106aeaa686b4a2259215000afe4b595198bf4e8e815a1a7a573e86",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-sggrantPDF"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Ofgem / GEMA",
+      "title": "Notice under section 49A of reasons for transmission licence modification",
+      "document_date": "2025-03-05",
+      "reporting_period": "Grant 5 March 2025",
+      "source_perimeter": "Seagreen Phase 1 offshore transmission assets (not generation turbines), transferred/transfer agreement separately dated; project company licensee Seagreen Phase 1 OFTO Project Limited 15968947, GB.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-sggrantPDF",
+          "retrieved_at": "2026-12-30T09:01:41.080012+00:00",
+          "bytes": 100816,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Grant/legal company identifier evidenced; current amendments and fully executed licence remain separate."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-77afb813b999f7e2d43d",
+      "exact_original_url": "https://www.pttep.com/en/newsroom/press-releases/87/pttep-makes-a-strategic-investment-in-the-largest-offshore-wind-farm-in-scotland-the-uk-underscoring-its-continuous-growth-into-clean-energy-business",
+      "sha256": "db8ef8ba984e06b96f50373ff4d9a2edb2607503749ccfff81b77061fc7789f3",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-pttep"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-05",
+        "R53-SSE-10"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "PTT Exploration and Production PCL (PTTEP)",
+      "title": "PTTEP strategic investment in Seagreen",
+      "document_date": "2023-12-22",
+      "reporting_period": "SPA dated 22 Dec 2023",
+      "source_perimeter": "Seagreen Wind Energy Limited (SWEL), UK Seagreen Phase 1 1,075MW offshore generation project, SSE 49% interest; generation project and JV separately scoped from Seagreen Holdco 1, OFTO and development extension.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-pttep",
+          "retrieved_at": "2026-12-30T08:59:47.166518+00:00",
+          "bytes": 86819,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Indirect stake through TER Seagreen Holdco; transaction announced subject to completion; approximate consideration only; quoted CEO future outlook not treated as realised."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-d75bd782404a9f12e4cb",
+      "exact_original_url": "https://totalenergies.com/company/projects/wind/seagreen-north-sea-scotland",
+      "sha256": "fd37e5bcf79e86b00aae5e32ff5d37519ddf11861564a1eaf7fcf8886bfeb39b",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-total"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-05",
+        "R53-SSE-10"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "TotalEnergies",
+      "title": "Seagreen offshore project profile",
+      "document_date": "Undated living page",
+      "reporting_period": "October 2023 commissioning; ownership as captured",
+      "source_perimeter": "Seagreen Wind Energy Limited (SWEL), UK Seagreen Phase 1 1,075MW offshore generation project, SSE 49% interest; generation project and JV separately scoped from Seagreen Holdco 1, OFTO and development extension.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-total",
+          "retrieved_at": "2026-12-30T08:59:47.170301+00:00",
+          "bytes": 88302,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Current issuer role statement, not contract, legal party, current marketing volumes or offtake terms."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-3360b4cb317448b2ba87",
+      "exact_original_url": "https://www.sserenewables.com/offshore-wind/projects/seagreen1a/",
+      "sha256": "c31f7121aa691adcf352a0fd153c2815ee9ec2dce2594aa3ba08e2ba71d860bf",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-sg1a"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "SSE Renewables",
+      "title": "Seagreen1A development extension",
+      "document_date": "Undated living page",
+      "reporting_period": "Consented plans as captured",
+      "source_perimeter": "Seagreen 1A proposed extension, separate development scope and Cockenzie connection, not commissioned Seagreen Phase 1.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-sg1a",
+          "retrieved_at": "2026-12-30T08:59:51.443987+00:00",
+          "bytes": 35450,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Consent and plan are not construction/FID/commissioning evidence; JV ownership percentages from separate holding/KPI source; do not import Phase 1 PTTEP ownership."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-551f2d12dcd84f4fbed8",
+      "exact_original_url": "https://www.sserenewables.com/offshore-wind/operational-wind-farms/beatrice/",
+      "sha256": "e6808ce2591d49612aa743caa513f001476405d96a8ab1ad4f34b52dc6b81e50",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-bea"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "SSE Renewables",
+      "title": "Beatrice operational project",
+      "document_date": "Undated living page",
+      "reporting_period": "Development/commissioning 2016–2019; undated ownership",
+      "source_perimeter": "Beatrice Offshore Windfarm Limited (BOWL), UK 588MW offshore generation asset, SSE 40% equity interest; JV separate from Beatrice Holdco and independent transmission licensee.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-bea",
+          "retrieved_at": "2026-12-30T08:59:52.064024+00:00",
+          "bytes": 36421,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Ownership and operating descriptions need dated revalidation against latest TRIG exit disclosure; planned/legacy investor share not current."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-3543f46fcc23a3a14573",
+      "exact_original_url": "https://www.ofgem.gov.uk/offshore-electricity-transmission-ofto/ofto-tender-rounds/ofto-tender-round-6",
+      "sha256": "66d541c1bff10d88dbd40da5a12add365d11ffd6f483276da97e20761d249fbb",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-round6"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Ofgem",
+      "title": "OFTO Tender Round 6",
+      "document_date": "Undated living summary",
+      "reporting_period": "Tender round from October 2018; status as captured",
+      "source_perimeter": "TC Beatrice OFTO Limited, independent regulated GB offshore transmission licensee; connected Beatrice generation project operated by SSE not same company, revenue or asset perimeter.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-round6",
+          "retrieved_at": "2026-12-30T08:59:59.855738+00:00",
+          "bytes": 199150,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Separate generation capacity context and OFTO transfer value headline; exact cost assessment PDF public link has RESTRICTED cover and is held from claim reliance."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-1c77a60d5e4647eb8f8d",
+      "exact_original_url": "https://www.ofgem.gov.uk/sites/default/files/2021-07/Beatrice_5_Reg-29%285%29Notice_to_grant_licence.pdf",
+      "sha256": "7b2b5723ccfc6e8ea4493502f759618f62c8bd1c291a038d8b674d0553b4881e",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-beaconfirmPDF"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Ofgem / GEMA",
+      "title": "Confirmation of determination to grant TC Beatrice OFTO transmission licence",
+      "document_date": "2021-07-27",
+      "reporting_period": "Determination 9 July, confirmation 27 July 2021",
+      "source_perimeter": "TC Beatrice OFTO Limited, independent regulated GB offshore transmission licensee; connected Beatrice generation project operated by SSE not same company, revenue or asset perimeter.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-beaconfirmPDF",
+          "retrieved_at": "2026-12-30T09:01:41.074584+00:00",
+          "bytes": 50921,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Exact grant determination confirmation, not transfer closing statement; current company control and title changes unverified."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-a21c0ecfa0dba64a67d1",
+      "exact_original_url": "https://www.ofgem.gov.uk/sites/default/files/2024-05/TC_Beatrice_EE1121_Final_Direction.pdf",
+      "sha256": "17482c1b1a32abc51d76c8b9f68a1cb09c4675e61e413f1e145e0f0fd9698d5b",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-beafaultPDF"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Ofgem / GEMA",
+      "title": "Direction under amended standard condition E12-J4 for TC Beatrice OFTO Exceptional Event claim",
+      "document_date": "2024-05-24",
+      "reporting_period": "Event 26 Nov 2021; decision 24 May 2024",
+      "source_perimeter": "TC Beatrice OFTO Limited, independent regulated GB offshore transmission licensee; connected Beatrice generation project operated by SSE not same company, revenue or asset perimeter.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-beafaultPDF",
+          "retrieved_at": "2026-12-30T09:01:41.071939+00:00",
+          "bytes": 185317,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulatory incentive adjustment not generated electricity or actual lost export amount; 2021 event separate from 2025 fault."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-19b5f850437dd9032ea5",
+      "exact_original_url": "https://www.ofgem.gov.uk/consultation/tc-beatrice-ofto-incremental-capacity-claim-2024-2025",
+      "sha256": "cd309402cc7bdaac4d6bbe48270537ecd83aa283fd854f7977c0fe07515654e9",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-bcapacity"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Ofgem",
+      "title": "TC Beatrice OFTO Incremental Capacity Claim 2024 to 2025",
+      "document_date": "2026-11-24",
+      "reporting_period": "Consultation closed, awaiting decision at retrieval",
+      "source_perimeter": "TC Beatrice OFTO Limited, independent regulated GB offshore transmission licensee; connected Beatrice generation project operated by SSE not same company, revenue or asset perimeter.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-bcapacity",
+          "retrieved_at": "2026-12-30T09:01:13.866897+00:00",
+          "bytes": 201079,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Consultation status page says closed 24 December; PDF response deadline 23 December; do not infer effective licence change."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-48e33f82040dc1dbce6b",
+      "exact_original_url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/Proposed-Modifications-To-TC-Beatrice-OFTO-Limited-Offshore-Transmission-Licence.pdf",
+      "sha256": "e4026b4637c131ba82afde6ac69dd3556bc719d09d2c439b9511ec62cb91c189",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-bcapPDF"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Ofgem / GEMA",
+      "title": "Statutory Consultation on Proposed Modifications to TC Beatrice OFTO Limited Offshore Transmission Licence",
+      "document_date": "2026-11-24",
+      "reporting_period": "2025/26 and 2026/27 onward proposed revenue adjustment",
+      "source_perimeter": "TC Beatrice OFTO Limited, independent regulated GB offshore transmission licensee; connected Beatrice generation project operated by SSE not same company, revenue or asset perimeter.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-bcapPDF",
+          "retrieved_at": "2026-12-30T09:01:41.066528+00:00",
+          "bytes": 158149,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Consultation, not operative licence or actual cash; third-party onshore connection works reported complete; regulator excludes expected attribution to connected generator."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-1fbebee7eedd862c2c9e",
+      "exact_original_url": "https://www.sse.com/media/135hnkhv/2023-24-full-year-results-statement.pdf",
+      "sha256": "5372b986d6932993a4afa37b432e6fd64e481d3b02bfc2aaaa4e4ecc994fcbd2",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-fy24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-01",
+        "R53-SSE-02",
+        "R53-SSE-03",
+        "R53-SSE-04",
+        "R53-SSE-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "SSE plc",
+      "title": "Preliminary results year ended 31 March 2024",
+      "document_date": "2024-05-22",
+      "reporting_period": "FY24 ended 31 March 2024; FY23 comparative",
+      "source_perimeter": "SSE plc UK/IE/other consolidated group disclosures; relevant amounts only explicitly attributed to individual UK wind JV entitlement or related transactions.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-fy24",
+          "retrieved_at": "2026-12-30T09:01:41.065679+00:00",
+          "bytes": 2267314,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Exact preliminary/interim release rather than held annual-report files; JV proportional debt, loan equity classification and related-party transaction scopes preserved; candidate only; no independent admission."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-b5fa98d71462fa0308a2",
+      "exact_original_url": "https://www.sse.com/media/0oyhxdqq/fy25-preliminary-results-statement.pdf",
+      "sha256": "8c70d54a025802cc762ac7a61c2d76a49705aa0b3786ac027f8282adf2915857",
+      "prior_energy_revision_match": true,
+      "prior_pair_ref": "EN-RP-719a1214065383b30d0f47",
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-fy25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-01",
+        "R53-SSE-02",
+        "R53-SSE-03",
+        "R53-SSE-04",
+        "R53-SSE-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "SSE plc",
+      "title": "Preliminary results year ended 31 March 2025",
+      "document_date": "2025-05-21",
+      "reporting_period": "FY25 ended 31 March 2025; FY24 comparative",
+      "source_perimeter": "SSE plc UK/IE/other consolidated group disclosures; relevant amounts only explicitly attributed to individual UK wind JV entitlement or related transactions.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-fy25",
+          "retrieved_at": "2026-12-30T03:03:25.292975+00:00",
+          "bytes": 1878786,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Exact preliminary/interim release rather than held annual-report files; JV proportional debt, loan equity classification and related-party transaction scopes preserved; candidate only; no independent admission."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-ed9b5eac550e56826204",
+      "exact_original_url": "https://www.sse.com/media/kdcflbec/full-year-results-statement-2025-6.pdf",
+      "sha256": "bc5392dd8ec962ca4bf1b5fa8912958ebfbe53d4c4229788f29f5663ec6072dc",
+      "prior_energy_revision_match": true,
+      "prior_pair_ref": "EN-RP-06f78075bd9dc114a93829",
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-fy26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-01",
+        "R53-SSE-02",
+        "R53-SSE-03",
+        "R53-SSE-04",
+        "R53-SSE-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "SSE plc",
+      "title": "Preliminary results year ended 31 March 2026",
+      "document_date": "2026-05-28",
+      "reporting_period": "FY26 ended 31 March 2026; FY25 comparative",
+      "source_perimeter": "SSE plc UK/IE/other consolidated group disclosures; relevant amounts only explicitly attributed to individual UK wind JV entitlement or related transactions.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-fy26",
+          "retrieved_at": "2026-12-30T03:03:25.296174+00:00",
+          "bytes": 1741648,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Exact preliminary/interim release rather than held annual-report files; JV proportional debt, loan equity classification and related-party transaction scopes preserved; candidate only; no independent admission."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-7e8137102274cfbed652",
+      "exact_original_url": "https://www.sse.com/media/jufdibx4/hy26-27-interim-results-statement.pdf",
+      "sha256": "f27a54eb8a0001f03113b5968e19e4bf83e57e39d9387366dd9a164a9a93b7a2",
+      "prior_energy_revision_match": true,
+      "prior_pair_ref": "EN-RP-bc85fc983aa72d95d6b37e",
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-h1"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-01",
+        "R53-SSE-02",
+        "R53-SSE-03",
+        "R53-SSE-04",
+        "R53-SSE-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "SSE plc",
+      "title": "Interim results six months ended 30 September 2026",
+      "document_date": "2026-11-18",
+      "reporting_period": "H1 FY27 ended 30 September 2026; H1 FY26 comparator",
+      "source_perimeter": "SSE plc UK/IE/other consolidated group disclosures; relevant amounts only explicitly attributed to individual UK wind JV entitlement or related transactions.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-h1",
+          "retrieved_at": "2026-12-30T03:03:25.297035+00:00",
+          "bytes": 2045171,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Exact preliminary/interim release rather than held annual-report files; JV proportional debt, loan equity classification and related-party transaction scopes preserved; candidate only; no independent admission."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-3ca1b2281394a2d0378f",
+      "exact_original_url": "https://www.trig-ltd.com/wp-content/uploads/2025/08/TRIG-FY-2023-Annual-Report.pdf",
+      "sha256": "6e62fff3e990ddbb9703340b3e6a7c299f7357f4fe6d1c150b9797b7cd877d34",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-trig23"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-12",
+        "R53-SSE-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "The Renewables Infrastructure Group Limited",
+      "title": "Annual Report and Financial Statements 2023",
+      "document_date": "2024-02-27 (Board approved)",
+      "reporting_period": "FY2023, ended 31 Dec 2023",
+      "source_perimeter": "The Renewables Infrastructure Group Limited (TRIG), investor portfolio interest in UK Beatrice project; valuation share and disposition from TRIG perspective, not project total or SSE group performance.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-trig23",
+          "retrieved_at": "2026-12-30T09:00:20.778505+00:00",
+          "bytes": 9059948,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Investor view of project; operation statements, committed portfolio valuation percentages and disposition terms only, no inferred project annual turnover/earnings, not UK GVA; report approved vs release index distinction."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-a1d48d1062a191dba4f3",
+      "exact_original_url": "https://www.trig-ltd.com/wp-content/uploads/2025/08/TRIG-FY-2024-Annual-Report.pdf",
+      "sha256": "2f6d8f355f7d7a8d367602a479a2a3b2feee436407869274aa5979fdb2ef5a00",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-trig24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-12",
+        "R53-SSE-13",
+        "R53-SSE-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "The Renewables Infrastructure Group Limited",
+      "title": "Annual Report and Financial Statements 2024",
+      "document_date": "2025-02-24 (Board approved; results index 27 Feb)",
+      "reporting_period": "FY2024 ended 31 Dec 2024",
+      "source_perimeter": "The Renewables Infrastructure Group Limited (TRIG), investor portfolio interest in UK Beatrice project; valuation share and disposition from TRIG perspective, not project total or SSE group performance.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-trig24",
+          "retrieved_at": "2026-12-30T09:00:20.781795+00:00",
+          "bytes": 15133278,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Investor view of project; operation statements, committed portfolio valuation percentages and disposition terms only, no inferred project annual turnover/earnings, not UK GVA; report approved vs release index distinction."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-bbad5ca1180e06ddca11",
+      "exact_original_url": "https://www.trig-ltd.com/wp-content/uploads/2026/03/TRIG-2025-Annual-Report.pdf",
+      "sha256": "37befb5ddb9fc64ae83c8195d6fe89caf52b1ce4ba826db326babf6ee4d1a62b",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-trig25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-12",
+        "R53-SSE-13",
+        "R53-SSE-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "The Renewables Infrastructure Group Limited",
+      "title": "Annual Report and Financial Statements 2025",
+      "document_date": "2026-02-26 (Board approved; results index 16 Mar)",
+      "reporting_period": "FY2025 ended 31 Dec 2025",
+      "source_perimeter": "The Renewables Infrastructure Group Limited (TRIG), investor portfolio interest in UK Beatrice project; valuation share and disposition from TRIG perspective, not project total or SSE group performance.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-trig25",
+          "retrieved_at": "2026-12-30T09:00:20.793061+00:00",
+          "bytes": 10448665,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Investor view of project; operation statements, committed portfolio valuation percentages and disposition terms only, no inferred project annual turnover/earnings, not UK GVA; report approved vs release index distinction."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-be5937fd66314962fdd7",
+      "exact_original_url": "https://www.trig-ltd.com/wp-content/uploads/2026/08/TRIG-HY-2026-Interim-Report.pdf",
+      "sha256": "2b05acaae2694591311bf74c0ad5c638e720d6d3ef7c70179db7d610390aa10d",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-trig26h1"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-12",
+        "R53-SSE-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "The Renewables Infrastructure Group Limited",
+      "title": "H1 2026 Interim Report",
+      "document_date": "2026-08-06 (Board approved; results index 7 Aug)",
+      "reporting_period": "Six months ended 30 June 2026",
+      "source_perimeter": "The Renewables Infrastructure Group Limited (TRIG), investor portfolio interest in UK Beatrice project; valuation share and disposition from TRIG perspective, not project total or SSE group performance.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-trig26h1",
+          "retrieved_at": "2026-12-30T09:00:20.799585+00:00",
+          "bytes": 1626539,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Investor view of project; operation statements, committed portfolio valuation percentages and disposition terms only, no inferred project annual turnover/earnings, not UK GVA; report approved vs release index distinction."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-7e35056f1bd91ed8dd77",
+      "exact_original_url": "https://www.trig-ltd.com/investors/",
+      "sha256": "0e78ebaf8d43ab71d9c71c39c89a3339a0a2f1b3b58a3315cdf694555f939c41",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-triginvest"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-SSE-12",
+        "R53-SSE-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "TRIG",
+      "title": "Investors / Regulatory News index",
+      "document_date": "Undated living index",
+      "reporting_period": "29 October 2026 announcement title visible at retrieval",
+      "source_perimeter": "The Renewables Infrastructure Group Limited (TRIG), investor portfolio interest in UK Beatrice project; valuation share and disposition from TRIG perspective, not project total or SSE group performance.",
+      "retrievals": [
+        {
+          "strand": "SSE",
+          "source_alias": "R53-SSE-S-triginvest",
+          "retrieved_at": "2026-12-30T09:01:32.680526+00:00",
+          "bytes": 110400,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Public primary original, factual paraphrase or explicit arithmetic for research only; source-owner approval, purpose/audience and effective lifecycle not established. No protected source text or attachments delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Index only: exact completion article query-bearing, deliberately not retrieved. No terms/party/current ownership inferred on title alone."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-8ae0e36f4b83232b8113",
+      "exact_original_url": "https://assets.publishing.service.gov.uk/media/6aba968e8cb3c0580e5012d0/DUKES_2026_Chapter_4.pdf",
+      "sha256": "331ed483ff54c5b3a69222c2eda6642129cb8b8117a8e69f5d8364f343bc0187",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-DUKESPDF"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-UKE-01",
+        "R53-UKE-02",
+        "R53-UKE-03",
+        "R53-UKE-05"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DESNZ",
+      "title": "DUKES 2026 Chapter 4 Natural Gas",
+      "document_date": "2026 edition, parent page public update 29 September 2026",
+      "reporting_period": "UK annual 2025 and revised 1998–2024; energy basis",
+      "source_perimeter": "UK annual 2025 and revised 1998–2024; energy basis",
+      "retrievals": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-DUKESPDF",
+          "retrieved_at": "2026-12-30T08:59:44.980722+00:00",
+          "bytes": 591111,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact original capture and digest, static read and paraphrased claims/aggregate numbers only. No external link traversal, no underlying raw materials retained in research PR; independent rights, operation, purpose, audience and currentness pending.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-a00a996424dc2f57f9f6",
+      "exact_original_url": "https://assets.publishing.service.gov.uk/media/6a69f4332c4b5ba9d1242a68/DUKES_4.1.xlsx",
+      "sha256": "a117e2fb7ba83985168184940590897d59b1c2d092eff18dd5dcb5f1520ecf95",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-DUKESXLSX"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-UKE-01",
+        "R53-UKE-02",
+        "R53-UKE-03",
+        "R53-UKE-11",
+        "R53-UKE-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DESNZ",
+      "title": "DUKES table 4.1 Natural gas commodity balance (GWh)",
+      "document_date": "30 July 2026 per cover sheet",
+      "reporting_period": "UK calendar-year commodity balance; revisions 1998–2024",
+      "source_perimeter": "UK calendar-year commodity balance; revisions 1998–2024",
+      "retrievals": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-DUKESXLSX",
+          "retrieved_at": "2026-12-30T08:59:44.981808+00:00",
+          "bytes": 51026,
+          "http_status": "200",
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "operation": "Exact original capture and digest, static read and paraphrased claims/aggregate numbers only. No external link traversal, no underlying raw materials retained in research PR; independent rights, operation, purpose, audience and currentness pending.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-bda7b2c5ec76523f9ef6",
+      "exact_original_url": "https://assets.publishing.service.gov.uk/media/6b217694151adcdc01d0c85e/Energy_Trends_December_2026.pdf",
+      "sha256": "7827bb20090a9fcef7df5a40300dc47b53fa938d2e139bdfd3dcfeb76c3d4407",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-ETPDF"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-UKE-04"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DESNZ",
+      "title": "Energy Trends December 2026",
+      "document_date": "17 December 2026",
+      "reporting_period": "UK Q3 2026 vs Q3 2025, latest published quarterly gas commentary",
+      "source_perimeter": "UK Q3 2026 vs Q3 2025, latest published quarterly gas commentary",
+      "retrievals": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-ETPDF",
+          "retrieved_at": "2026-12-30T08:59:44.985572+00:00",
+          "bytes": 3037178,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact original capture and digest, static read and paraphrased claims/aggregate numbers only. No external link traversal, no underlying raw materials retained in research PR; independent rights, operation, purpose, audience and currentness pending.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-6bf92ab801ae09767818",
+      "exact_original_url": "https://assets.publishing.service.gov.uk/media/6adb6893d798ae11e9bc5c6e/National_Risk_Assessment_on_Security_of_Gas_Supply_2026.pdf",
+      "sha256": "104804adcbb25817529f082e3d342d2345ad4e30dbe58d4e508b2058648ef932",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-RISKPDF"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-UKE-09",
+        "R53-UKE-11",
+        "R53-UKE-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DESNZ",
+      "title": "National Risk Assessment on Security of Gas Supply 2026",
+      "document_date": "23 October 2026",
+      "reporting_period": "UK security; GB system/storage; 2025 data, 2026/27 stress scenarios",
+      "source_perimeter": "UK security; GB system/storage; 2025 data, 2026/27 stress scenarios",
+      "retrievals": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-RISKPDF",
+          "retrieved_at": "2026-12-30T08:59:44.989298+00:00",
+          "bytes": 325884,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact original capture and digest, static read and paraphrased claims/aggregate numbers only. No external link traversal, no underlying raw materials retained in research PR; independent rights, operation, purpose, audience and currentness pending.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-5adc781e5d503f9b824e",
+      "exact_original_url": "https://www.gov.uk/government/publications/statutory-security-of-supply-report-2026/statutory-security-of-supply-report-2026-accessible-webpage",
+      "sha256": "8732259547cf4db2bea66f19a057e2e73d7529ce12c8dd8cadc83ee3dec5508b",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [
+        "f707646018c7410e7490f1971dab4db8ca512092706ec935451adc97c6348ba6",
+        "fdc008a344fc8c19a2eb623906171a8be1258e87948c2648a70ada31a8ab9a3c"
+      ],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-SSSR"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-UKE-05",
+        "R53-UKE-09",
+        "R53-UKE-10",
+        "R53-UKE-12",
+        "R53-UKE-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DESNZ and Ofgem",
+      "title": "Statutory Security of Supply Report 2026 (accessible webpage)",
+      "document_date": "9 December 2026",
+      "reporting_period": "GB gas and UK supply; 2021–25 mix; 2026/27 winter outlook and forward assessment",
+      "source_perimeter": "GB gas and UK supply; 2021–25 mix; 2026/27 winter outlook and forward assessment",
+      "retrievals": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-SSSR",
+          "retrieved_at": "2026-12-30T08:59:03.517272+00:00",
+          "bytes": 464772,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact original capture and digest, static read and paraphrased claims/aggregate numbers only. No external link traversal, no underlying raw materials retained in research PR; independent rights, operation, purpose, audience and currentness pending.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-8a6e011bcc7cad38fe69",
+      "exact_original_url": "https://www.gov.uk/government/publications/future-market-arrangements-for-gas-supply-and-power-generation/policy-paper-on-gas-future-market-arrangements-for-supply-and-power-generation",
+      "sha256": "e0bcc0dae5452b338586334680018048fec0a8682c950e1348b1fd56b06bcedd",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-POLICY"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-UKE-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "DESNZ",
+      "title": "Policy paper on gas: future market arrangements for supply and power generation",
+      "document_date": "17 December 2026 per public-updated metadata",
+      "reporting_period": "GB gas security and UK gas supply policy proposals; future dependent on decisions",
+      "source_perimeter": "GB gas security and UK gas supply policy proposals; future dependent on decisions",
+      "retrievals": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-POLICY",
+          "retrieved_at": "2026-12-30T08:59:03.520006+00:00",
+          "bytes": 124367,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact original capture and digest, static read and paraphrased claims/aggregate numbers only. No external link traversal, no underlying raw materials retained in research PR; independent rights, operation, purpose, audience and currentness pending.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-b5872a8281e5efc4dbd8",
+      "exact_original_url": "https://www.nationalgas.com/sites/default/files/documents/17353_NGT_Winter_ReviewConsultation_2024_AW05.pdf",
+      "sha256": "055fb1eb12f168e445061e5a0d39eb95d83e37722f498e10782e7fa1c77640ac",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-REVIEW24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-UKE-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "National Gas Transmission",
+      "title": "Gas Transmission Winter Review and Consultation June 2024",
+      "document_date": "June 2024 per PDF cover; archive date 6 June 2024",
+      "reporting_period": "GB National Transmission System winter 2023/24; separate GB end use/export/storage",
+      "source_perimeter": "GB National Transmission System winter 2023/24; separate GB end use/export/storage",
+      "retrievals": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-REVIEW24",
+          "retrieved_at": "2026-12-30T08:59:49.552440+00:00",
+          "bytes": 5635492,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact original capture and digest, static read and paraphrased claims/aggregate numbers only. No external link traversal, no underlying raw materials retained in research PR; independent rights, operation, purpose, audience and currentness pending.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-747d4a9828414b939f4f",
+      "exact_original_url": "https://www.nationalgas.com/sites/default/files/documents/Gas%20Winter%20Review%202024_25.pdf",
+      "sha256": "eacba74060c6d358d48bd43c05b36bef620d3345f6ed9f78b32f128d20667a81",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-REVIEW2025"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-UKE-06",
+        "R53-UKE-07",
+        "R53-UKE-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "National Gas",
+      "title": "Gas Winter Review 2024/25",
+      "document_date": "18 June 2025 per publisher archive",
+      "reporting_period": "GB NTS winter 2024/25 with 2022/23 and 2023/24 actual comparisons",
+      "source_perimeter": "GB NTS winter 2024/25 with 2022/23 and 2023/24 actual comparisons",
+      "retrievals": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-REVIEW2025",
+          "retrieved_at": "2026-12-30T09:02:18.469515+00:00",
+          "bytes": 8897311,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact original capture and digest, static read and paraphrased claims/aggregate numbers only. No external link traversal, no underlying raw materials retained in research PR; independent rights, operation, purpose, audience and currentness pending.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-63e2440b686d81a95d48",
+      "exact_original_url": "https://www.nationalgas.com/sites/default/files/documents/Gas%20Winter%20Review%202026.pdf",
+      "sha256": "fa77c558899fa668e3e7f78868a6daaf3e650d6908d33f24b3a35c1b51c683da",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-REVIEW26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-UKE-06",
+        "R53-UKE-07",
+        "R53-UKE-08",
+        "R53-UKE-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "National Gas",
+      "title": "Gas Winter Review 2025/26",
+      "document_date": "23 June 2026 per publisher archive",
+      "reporting_period": "GB NTS 1 October 2025–31 March 2026",
+      "source_perimeter": "GB NTS 1 October 2025–31 March 2026",
+      "retrievals": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-REVIEW26",
+          "retrieved_at": "2026-12-30T08:59:49.381957+00:00",
+          "bytes": 9413984,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact original capture and digest, static read and paraphrased claims/aggregate numbers only. No external link traversal, no underlying raw materials retained in research PR; independent rights, operation, purpose, audience and currentness pending.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R53-SRC-36de3499d93734b19523",
+      "exact_original_url": "https://www.nationalgas.com/sites/default/files/documents/Gas%20Winter%20Outlook%202026.pdf",
+      "sha256": "f35509eae692e3dee6be779162aa6df4c726e28671738bbb88de2e2606b956f4",
+      "prior_energy_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_energy_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-OUTLOOK26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R53-UKE-06",
+        "R53-UKE-09",
+        "R53-UKE-10",
+        "R53-UKE-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "National Gas",
+      "title": "Gas Winter Outlook 2026",
+      "document_date": "October 2026 per publisher archive",
+      "reporting_period": "GB winter 2026/27 conditions and forecasts; separate 2025/26 comparison",
+      "source_perimeter": "GB winter 2026/27 conditions and forecasts; separate 2025/26 comparison",
+      "retrievals": [
+        {
+          "strand": "UKE",
+          "source_alias": "R53-UKE-OUTLOOK26",
+          "retrieved_at": "2026-12-30T09:02:18.470993+00:00",
+          "bytes": 12412715,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact original capture and digest, static read and paraphrased claims/aggregate numbers only. No external link traversal, no underlying raw materials retained in research PR; independent rights, operation, purpose, audience and currentness pending.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    }
+  ],
+  "held_source_aliases": [],
+  "explicit_strand_hold_cases": [
+    {
+      "strand": "NG",
+      "id": "R29-H-NG-01",
+      "state": "held",
+      "reason": "Previously held NGET legal FY26/FY25/FY24 signed-query documents remain held. Reattempt clean issuer report index/FY24 locator returned HTTP403; Companies House FY26 clean document locator redirects to query-bearing transport, target never followed; filing lists 502/503. No original legal financial statement content counted. Latest NGET/NGED applicable legal interim missing."
+    },
+    {
+      "strand": "NG",
+      "id": "R29-H-NG-02",
+      "state": "held restriction",
+      "reason": "Public DNV report explicitly identifies confidential content and reproduction/usage constraints; Ofgem load re-opener overview explicitly marks internal use. Excluded entirely from claim evidence, no text/body/hash in substantive source ledger; public letters and eligibility annex used instead."
+    },
+    {
+      "strand": "NG",
+      "id": "R29-H-NG-03",
+      "state": "scope incomplete",
+      "reason": "Exact current licence consolidations/annual PCFt redlines, implementation and delivery/output state for PCF/ASTI; project contract/payment, privacy-safe actual performance and EAM currentness remain missing."
+    },
+    {
+      "strand": "NG",
+      "id": "R29-H-NG-04",
+      "state": "prior held predecessor",
+      "reason": "D12-NG-32 query-bearing predecessor remains held; alternate clean NGED documents in R23 as unadmitted candidates only, no recertification or new research repetition."
+    },
+    {
+      "strand": "NG",
+      "id": "R29-H-NG-05",
+      "state": "held",
+      "reason": "ONS query-bearing workbook untouched; no Source controls altered."
+    },
+    {
+      "strand": "NG",
+      "id": "R29-H-NG-06",
+      "state": "independent gates open",
+      "reason": "Exact previous research revisions do not imply eligible reuse; current Source owner purpose/audience/lifecycle, canonical identity, model and live served independent review still open, TPC-004 gate remains open."
+    },
+    {
+      "strand": "NG",
+      "id": "R35-H-NG-07",
+      "state": "contradiction held",
+      "reason": "NGED targets service page five qualitative relative-direction labels contradict raw IIS numeric data; BP p9 quality-of-service snapshot duplicates including exceptional events label for two series. Hold relative claim and reconciliation until original RRP definitions/issuer correction."
+    },
+    {
+      "strand": "NG",
+      "id": "R35-H-NG-08",
+      "state": "scope break held",
+      "reason": "FY26 environmental Scope1+2 includes HVAC new boundary; three years reported but not exact like-for-like. Regulatory reporting vintages not subtracted or stacked. Earlier FY24/FY25 RFPR captured discovery/context, no new claims counted and earlier R12 regulatory history retained."
+    },
+    {
+      "strand": "NG",
+      "id": "R41-H-NG-09",
+      "state": "missing/held original",
+      "reason": "Original NG fleet webpage 403, no claim taken. No reroute through unofficial mirror. Prior source held exact NGET accounts/DNV/load overview and ONS query-bearing workbook remain untouched."
+    },
+    {
+      "strand": "NG",
+      "id": "R41-H-NG-10",
+      "state": "scope and reconciliation held",
+      "reason": "Ofgem nominal cap/floor amounts vs NPV, calendar-year Article 19 receipts and financial-year EPA, legal annual EUR statements and Group GBP IFRS scope all separate. IFA2 final stated PTA/WPA sign/formula and payment mechanism not reconstructed. No unverified GVA/market calculation."
+    },
+    {
+      "strand": "NG",
+      "id": "R41-H-NG-11",
+      "state": "reporting-vintage break held",
+      "reason": "BritNed CY24 historical income and totals align across vintages; original/current cash and balance-component presentations differ; source vintages preserved. Exact audit note, 2023 original annual date, latest applicable interim, current rules effective date and legal identity review unresolved."
+    },
+    {
+      "strand": "NG",
+      "id": "R47-H-NG-12",
+      "state": "held statutory reporting originals and interim",
+      "reason": "NGET issuer reports-UK and RIIO-T2 pages return HTTP 403; Companies House query-bearing signed account transport previous hold left untouched. No claim reconstructed from snippet or mirror. RRP25 annual actual ends FY25; FY26 plan not FY26 actual. No interim verified."
+    },
+    {
+      "strand": "NG",
+      "id": "R47-H-NG-13",
+      "state": "regulatory inconsistency",
+      "reason": "QoCS FY24 main data table 7.2290 vs duplicated chart-side 6.5382; preserve both exact locators and withhold plotted point pending source-owner reconciliation. Demand annual MW labelled chart vs GVA five-year apparent-power basis: no unit conversion or GVA inference. NIA in-progress vs complete status caveat."
+    },
+    {
+      "strand": "NG",
+      "id": "R47-H-NG-14",
+      "state": "grant/contract status and forecast scope",
+      "reason": "SIF award and regulatory funding direction are not invoice, confirmed receipt, contract, customer intent, operational technology or project completion. PROMUPS amended direction asserts no further extension; actual close and signed WSP partner contract unverified. RRP25 estimated price-control versions and FY26 forecast distinct from IFRS actuals."
+    },
+    {
+      "strand": "NG",
+      "id": "R53-H-NG-15",
+      "state": "ED3 future decision and price basis",
+      "reason": "November issuer proposal, not regulator determination; May 2026 Ofgem BPG landing lists revised guidance Sept, PDF retains one Draft header and original cover date. Preserve exact revision and qualifications. 2027 future draft/final determination not yet verified. Main plan headline £12bn chart lacks explicit CPIH base; finance annex alone specifies 2025/26 basis. Prior ED2 actuals distinct from new expectation."
+    },
+    {
+      "strand": "NG",
+      "id": "R53-H-NG-16",
+      "state": "Held portal discovery exposure recorded / independent clean linked document originals only",
+      "reason": "Before current R53 retained inventory exposed earlier nonclaim locator holds, web search/open exposed the issuer document-library landing for locator discovery; R35 nonclaim captures of root, document-library and our-commitments are held. This discovery exposure was not relied on for factual observations, no claim extracted or direct fetch/revalidation after hold identified. No zero-access assertion. New ED3 business plan exact clean original URL obtained via independent public discovery and confirmed as direct link in issuer chapter; document links in exact PDF lead to distinct redacted originals. Original held locators and digests retained without rerouting/strip or reuse."
+    },
+    {
+      "strand": "NG",
+      "id": "R53-H-NG-17",
+      "state": "financeability and published redaction",
+      "reason": "Board narrow internal model opinion; underlying financial model addendum is redacted; no reconstruction of tables, actual credit ratings or assurance on wider financeability. Named KPMG role only; underlying original report not captured. No equity purchase or lending inferred."
+    },
+    {
+      "strand": "NG",
+      "id": "R53-H-NG-18",
+      "state": "operating and supply chain status and denominators",
+      "reason": "Delivery Strategy p4 refers to 27 depots across four licences, p5 Table 1 wording suggests that count per licence; do not derive 108 or plot count. MPP expression, event admission, application, MoU and QUDM stage counts may overlap and no funnel ratios. Named project allocations and SNP contracts future. Amazon Connect product use not evidence of contract terms."
+    },
+    {
+      "strand": "NG",
+      "id": "R53-H-NG-19",
+      "state": "economic contribution and outcomes",
+      "reason": "Attributed regional Growth Plan £15.1bn projected direct GVA 2026–35 and 63,700 jobs by 2035 not enterprise actual or independently model-verified; underlying model held, no economic-mosaic addition, no UK SIC mapping. All ED3 service/tech/workforce proposals distinct from current actual. ONS query-bearing workbook remains held and untouched."
+    },
+    {
+      "strand": "SSE",
+      "id": "H-SSE-01",
+      "type": "material contradiction",
+      "records": [
+        "R23-SSE-13"
+      ],
+      "disposition": "hold FY25 SHEPD volume-related recovery sign",
+      "action": "Finance owner/regulator definitive signed series, preserve exact FY25 wording vs FY26 comparator."
+    },
+    {
+      "strand": "SSE",
+      "id": "H-SSE-02",
+      "type": "comparative variant",
+      "records": [
+        "R23-SSE-09"
+      ],
+      "disposition": "hold £0.1m SHEPD general use revenue FY25 cell from exact comparison",
+      "action": "Resolve restatement vs rounding with legal reporting owner; totals unchanged, no silent correction."
+    },
+    {
+      "strand": "SSE",
+      "id": "H-SSE-03",
+      "type": "legal/group reconciliation",
+      "records": [
+        "R23-SSE-10"
+      ],
+      "disposition": "hold inference that residual equals eliminations; non-additive scope",
+      "action": "Acquire group-note reconciliation owner decision; explicit components only."
+    },
+    {
+      "strand": "SSE",
+      "id": "H-SSE-04",
+      "type": "Source governance",
+      "records": [],
+      "disposition": "query-bearing ONS workbook and any query/signed/held transport remain held; no query URLs fetched; south23 direct source returned HTTP404 and no claim from it",
+      "action": "Source owner independently verify exact admissible identity/revision and permitted operation; no bypass."
+    },
+    {
+      "strand": "SSE",
+      "id": "H-SSE-05",
+      "type": "certification/independent gates",
+      "records": [],
+      "disposition": "No accepted whole material population, effective source admissions, model and served proof or independent certification authority exercised; TPC-004 remains open",
+      "action": "Independent review only; not automatic integration, deployment, publication, eligibility or maturity promotion."
+    },
+    {
+      "strand": "SSE",
+      "id": "H-SSE-06",
+      "type": "prior project scope/control contradiction",
+      "records": [
+        "R23-SSE-26"
+      ],
+      "disposition": "Existing whole Berwick project differing 4.1/4.15/4.3 GW estimates and CIP agreed-vs-closed discrepancy remain held (D13-EXT-SSE08/09); 1,380MW awarded Phase B scope vs rounded 1.4 GW description distinguished",
+      "action": "Verify actual closing and group control treatment, exact consent/phase design; no FID or broadened capacity claim."
+    },
+    {
+      "strand": "SSE",
+      "id": "H29-SSE-01",
+      "type": "material reporting conflict",
+      "records": [
+        "R29-SSE-02"
+      ],
+      "disposition": "Hold conflicting APR £5,431.1m subtotal vs RFPR £5,431.4m, and APR p16 £3,493.3m vs p28 £3,496.0m RRP total. Do not resolve by arithmetic alone; £243m remains provisional before Ofgem closeout.",
+      "action": "SHE Transmission reporting owner and Ofgem final closeout: exact RRP/PCFM scope and reconciliation; confirm rounding/basis."
+    },
+    {
+      "strand": "SSE",
+      "id": "H29-SSE-02",
+      "type": "material count denominator",
+      "records": [
+        "R29-SSE-08"
+      ],
+      "disposition": "FY24 RFPR 154 vs APR over 300 licensed connection offers; no comparable count series until scope resolved.",
+      "action": "Request reporting owner definitions and RRP primary dataset."
+    },
+    {
+      "strand": "SSE",
+      "id": "H29-SSE-03",
+      "type": "regulatory reward comparative conflict",
+      "records": [
+        "R29-SSE-07",
+        "R29-SSE-09",
+        "R29-SSE-10"
+      ],
+      "disposition": "FY25 IIG income as 0.64m original vs 0.62m restated reference; APR reported monetary reward against explicit 2018/19 prices unaligned; Fetteresso vs programme saving scope.",
+      "action": "Obtain regulatory reporting and PCFM exact current revision, basis, and scope; retain competing values and no conversion."
+    },
+    {
+      "strand": "SSE",
+      "id": "H29-SSE-04",
+      "type": "restricted/redacted commercial data",
+      "records": [
+        "R29-SSE-13",
+        "R29-SSE-14",
+        "R29-SSE-15"
+      ],
+      "disposition": "Confidential ASTI project cost denominator and SHET APM register redacted; no fetch or reconstruction, no contract price/commitment/approval.",
+      "action": "Use solely independently approved eligible public disclosures or maintain hold; relevant current governance applies."
+    },
+    {
+      "strand": "SSE",
+      "id": "H29-SSE-05",
+      "type": "new/unknown currentness and reporting scope",
+      "records": [
+        "R29-SSE-20"
+      ],
+      "disposition": "Sustainability report restates prior years and includes apparent 2026/26 heading defect; no prior revision bridge exact; source statement reporting FY25/26 and totals support candidate only.",
+      "action": "Obtain owner-reviewed restated prior supplemental schedule and exact publication date."
+    },
+    {
+      "strand": "SSE",
+      "id": "H29-SSE-06",
+      "type": "generation and scope depth not closed",
+      "records": [
+        "R29-SSE-22",
+        "R29-SSE-23"
+      ],
+      "disposition": "Standalone latest generation CSS multi-period compatible series not established; current published evidence query surfaced FY24 only. Do not claim FY25/26 missing as non-applicable. Dogger Bank operational milestones, contracting parties and procurement details open; no additional participant shell.",
+      "action": "Acquire approved current licence remit, financial and output schedules, actual multi-year GB generation/supply and JV economics, actual new vessel/port stage and named counterparty legal identity."
+    },
+    {
+      "strand": "SSE",
+      "id": "H35-SSE-01",
+      "type": "capacity denominator conflict",
+      "records": [
+        "R35-SSE-17",
+        "R35-SSE-18"
+      ],
+      "disposition": "944.8MW April Q4 KPI vs 952.34MW later DSO report; different access-product/physical connection endpoint 735 vs 934MW. No preferred total or inferred conversion; candidate/held.",
+      "action": "Obtain source-owner exact snapshot/cutoff and current measure definition; retain all variants, do not sum."
+    },
+    {
+      "strand": "SSE",
+      "id": "H35-SSE-02",
+      "type": "regulatory and statutory reconciliation",
+      "records": [
+        "R35-SSE-03",
+        "R35-SSE-04",
+        "R35-SSE-07",
+        "R35-SSE-08"
+      ],
+      "disposition": "Price bases, transfer adjustment and historical RRP restatement unresolved; no completed cost or revenue reconciliation. Preserve R23 revenue sign discrepancy.",
+      "action": "Review exact R3/R4/R7, CVR RRP and statutory ledgers, independently approve signs, vintage and transfer scope."
+    },
+    {
+      "strand": "SSE",
+      "id": "H35-SSE-03",
+      "type": "benefits current revision",
+      "records": [
+        "R35-SSE-16"
+      ],
+      "disposition": "FY26 costs estimates pending July 2026 actual update; claimed gross/net benefit model not cash/GVA and attribution gaps raised by regulator.",
+      "action": "Acquire exact current methodology/actual revision and independent model acceptance."
+    },
+    {
+      "strand": "SSE",
+      "id": "H35-SSE-04",
+      "type": "original revision date and contract terms",
+      "records": [
+        "R35-SSE-20"
+      ],
+      "disposition": "Signing page path October, body 3 December; retain exact URL/digest and date mismatch, no invented contract fee or dates.",
+      "action": "Verify latest official licence and original legal completion and service terms via eligible source."
+    },
+    {
+      "strand": "SSE",
+      "id": "H41-SSE-01",
+      "type": "prior source quarantine",
+      "records": [],
+      "disposition": "AR24, FY25 financial statements and AR26 exact discovery-only/nonclaim revisions disallowed; not fetched, not substituted. Separate dated preliminary results originals only.",
+      "action": "Independent owner review of each historical held URL/revision and permissible purpose/operation; never infer admission from clean preliminary results."
+    },
+    {
+      "strand": "SSE",
+      "id": "H41-SSE-02",
+      "type": "historical basis and precision",
+      "records": [
+        "R41-SSE-01",
+        "R41-SSE-02",
+        "R41-SSE-03",
+        "R41-SSE-05",
+        "R41-SSE-06",
+        "R41-SSE-17"
+      ],
+      "disposition": "FY25/26 basis break for merged gas storage; 1MW thermal difference; FY25/26 constraints geographic and rounding change; actual generation vs compensated output; no assumed same measure.",
+      "action": "Review exact accounting and technical basis reconciliation; no forced merged historical series."
+    },
+    {
+      "strand": "SSE",
+      "id": "H41-SSE-03",
+      "type": "gas storage denominator and future operating state",
+      "records": [
+        "R41-SSE-08"
+      ],
+      "disposition": "Approximate conventional underground storage share, denominator and as-of unknown; Atwick conditional rewatering not actual; retain previous D13 source history.",
+      "action": "Obtain current independent UK conventional storage census and actual facility working gas/contracted storage."
+    },
+    {
+      "strand": "SSE",
+      "id": "H41-SSE-04",
+      "type": "project status and location conflict",
+      "records": [
+        "R41-SSE-09",
+        "R41-SSE-11",
+        "R41-SSE-12"
+      ],
+      "disposition": "Monk early 2026 target vs living specific project construction and portfolio development label; do not assume operating. Fiddlers Ferry precise Cheshire location evidenced, 2025 Monk general release location erroneous.",
+      "action": "Dated site commissioning/status confirmation and exact current role registry."
+    },
+    {
+      "strand": "SSE",
+      "id": "H41-SSE-05",
+      "type": "auction award and economic reconciliation",
+      "records": [
+        "R41-SSE-14"
+      ],
+      "disposition": "Provisional CMUs, 1MW arithmetic gap, 50% JV share and Marchwood full economic entitlement until Dec 2029 only, later unit-level final register unverified; separate whole-market clearing price.",
+      "action": "Verify individual final award and tolling arrangement timing/measurement; no multiplication into revenue."
+    },
+    {
+      "strand": "SSE",
+      "id": "H41-SSE-06",
+      "type": "source contradiction on Keadby 2 commissioning",
+      "records": [
+        "R41-SSE-15"
+      ],
+      "disposition": "Dated specific release 15 Mar 2023 vs undated hub March 2022; keep both exact source pointers with hub conflict held.",
+      "action": "Owner validate historical commission date and reconcile hub, do not promote source or fix canonical row automatically."
+    },
+    {
+      "strand": "SSE",
+      "id": "H47-SSE-01",
+      "type": "prior Source quarantine",
+      "records": [],
+      "disposition": "All held source locators and digest quarantine through R47 respected. Held AR24/25/26 not fetched; exact clean preliminary results/interim separately recognized retained candidate source revisions. ONS workbook remains held.",
+      "action": "Owner exact-source identity, use/operation, lifecycle and rights review independently; no automatic eligibility."
+    },
+    {
+      "strand": "SSE",
+      "id": "H47-SSE-02",
+      "type": "historical reporting perimeter",
+      "records": [
+        "R47-SSE-02",
+        "R47-SSE-03",
+        "R47-SSE-04"
+      ],
+      "disposition": "FY24 Business Energy restated with integration; FY26 combined ECS reports FY25 comparator; standalone and UK-only economics not inferable. Aged debt vs bad debt, internal vs external revenue and gas vs electricity units distinct. Prior combined external revenue/aggregate capex reused only as revalidation.",
+      "action": "Acquire legal and geographic economics, reconcile precision and accounting basis changes."
+    },
+    {
+      "strand": "SSE",
+      "id": "H47-SSE-03",
+      "type": "regulatory scope/currentness",
+      "records": [
+        "R47-SSE-09",
+        "R47-SSE-10",
+        "R47-SSE-11",
+        "R47-SSE-12",
+        "R47-SSE-13"
+      ],
+      "disposition": "SPC27 final regulator decision vs proposed licence conditions; consultation still-open; Q2 broad I&C vs price control small I&C, slight domestic distribution of parties mismatch; October 2025 price allowance incl non-tariff costs.",
+      "action": "Check actual final licence, market customer census, cost apportionment/outturn and tarification before Source/modelling."
+    },
+    {
+      "strand": "SSE",
+      "id": "H47-SSE-04",
+      "type": "technology/contract state",
+      "records": [
+        "R47-SSE-05",
+        "R47-SSE-06",
+        "R47-SSE-07",
+        "R47-SSE-08",
+        "R47-SSE-14",
+        "R47-SSE-15",
+        "R47-SSE-16",
+        "R47-SSE-17"
+      ],
+      "disposition": "GB Evolve billing platform separate from NI gas system upgrade and NI Evolve distribution operator. Planned/reported tech spend, conditional projects, partnership, fixed-rate PPA and 2027 reported PayPoint expiry no executed terms or inferred tender/decision rights.",
+      "action": "Verify independently scoped legal party, supplier roles and contract status, technology assets, deployment/outcomes; no automatic buyer or opportunity inference."
+    },
+    {
+      "strand": "SSE",
+      "id": "H47-SSE-05",
+      "type": "Lloyds cross-sector duplicate unresolved",
+      "records": [],
+      "disposition": "Exact source dated 6 Nov 2024 retained as discovery only; existing contract identity and cross-sector novelty not verified, no new claim counted.",
+      "action": "Join existing Lloyds and SSE relation/contract evidence before any future candidate addition."
+    },
+    {
+      "strand": "SSE",
+      "id": "H53-SSE-01",
+      "type": "existing Source quarantine",
+      "records": [],
+      "disposition": "Preflight checked all current held/failed URLs and digests, global hold indexes; FY24/25/26 annual-report files remain held with no fetch and no substitute mirrors. Distinct clean preliminary FY24, previously captured exact FY25/FY26/H1FY27 release originals only; exact retained local candidate revisions reverified, no admission. ONS workbook stays held.",
+      "action": "Owner exact-source identity, operation, purpose/audience, current lifecycle and rights approval; preserve no-fetch hold."
+    },
+    {
+      "strand": "SSE",
+      "id": "H53-SSE-02",
+      "type": "project financing / related-party scope",
+      "records": [
+        "R53-SSE-01",
+        "R53-SSE-02",
+        "R53-SSE-03",
+        "R53-SSE-04"
+      ],
+      "disposition": "3 annual and latest H1 data for explicitly proportional JV debt/advances and bilateral Group-to-JV trading flows. No annualisation, UK GVA, plant earnings, gross project debt or consolidation inference; gross shareholder advances include equity-classified portion.",
+      "action": "Exact project company statutory accounts and legal relationships, revenue/profit/cash/geographic/contract and ownership definitions, comparable actual operating output and current status."
+    },
+    {
+      "strand": "SSE",
+      "id": "H53-SSE-03",
+      "type": "capacity and FTV contradiction",
+      "records": [
+        "R53-SSE-06",
+        "R53-SSE-07",
+        "R53-SSE-08",
+        "R53-SSE-09"
+      ],
+      "disposition": "Ofgem round9 living headline £1.3bn vs detailed assessment £621.2m; 1,140 MW installed vs issuer 1,075 MW. Different/doubtful basis, no unqualified merge/chart. Nexans claim revised aggregate vs categories also inconsistent; neither amount proven cash settlement.",
+      "action": "Independently reconcile exact source dates, technical capacity nomenclature, regulatory transfer valuation and actual deal/variation settlement."
+    },
+    {
+      "strand": "SSE",
+      "id": "H53-SSE-04",
+      "type": "Beatrice detailed cost-assessment restriction",
+      "records": [
+        "R53-SSE-12"
+      ],
+      "disposition": "Official Ofgem landing page provided exact cost-assessment PDF, captured before document cover restriction visible. Even with public link and general copyright text, cover says RESTRICTED; no claim/metric extracted or relied on; source held, no alternate copy. Public undated round6 headline separately noted with basis qualification.",
+      "action": "Source owner ascertain rights, appropriate operation and original assessment status/revision; no reliance while held."
+    },
+    {
+      "strand": "SSE",
+      "id": "H53-SSE-05",
+      "type": "Beatrice shareholder completion and geographic contradiction",
+      "records": [
+        "R53-SSE-12",
+        "R53-SSE-13"
+      ],
+      "disposition": "TRIG signed sale agreement H1 report; original October 29 completion link query-bearing, not fetched; index title only. Do not infer actual buyer, price/closing terms or current four-way cap table. TRIG 2023 valuation table location England conflicts with own Scotland project roster; no region/geo totals or portfolio valuation allocation until resolved.",
+      "action": "Acquire original completion document through independently permitted operation without stripping query or using mirror; verify legal share register, consideration and group consolidation. Reconcile same-report geography."
+    },
+    {
+      "strand": "SSE",
+      "id": "H53-SSE-06",
+      "type": "different reliability events and regulator proposal status",
+      "records": [
+        "R53-SSE-14",
+        "R53-SSE-15",
+        "R53-SSE-16"
+      ],
+      "disposition": "2021 Ofgem approved incentive adjustment not 2025 third-party export fault; 50% limit not actual lost generation. 2026 third-party Blackhillock proposal closed awaiting decision; 23 vs 24 Dec response/closure metadata retained. Proposed OFTO uplift explicitly not expected attributed to Beatrice connected generator.",
+      "action": "Current exact incident, actual repair/insurance settlement, Optipitch deployment/outcomes, final licence decision and measured actual revenues; no inferred customer, contract or live opportunity."
+    },
+    {
+      "strand": "UKE",
+      "source_status": "held discovery response",
+      "original_url": "https://assets.publishing.service.gov.uk/media/6b2176a0151adcdc01d0c85f/ET_4.1_DEC_26.xlsx",
+      "reason": "2123 worksheet formula tags; no cached values extracted, no calculation or external hyperlink traversal. PDF alternative used only."
+    },
+    {
+      "strand": "UKE",
+      "source_status": "candidate scope limitation",
+      "original_url": "https://assets.publishing.service.gov.uk/media/6a69f4332c4b5ba9d1242a68/DUKES_4.1.xlsx",
+      "reason": "ZIP preflight zero formula tags, no externalLinks, connections, query parts, macro/OLE/embedding entries; 11 external hyperlink relationship types only. Static data-only read, never followed links. No change to ONS workbook hold."
+    },
+    {
+      "strand": "UKE",
+      "source_status": "held conflict",
+      "original_url": "https://assets.publishing.service.gov.uk/media/6adb6893d798ae11e9bc5c6e/National_Risk_Assessment_on_Security_of_Gas_Supply_2026.pdf",
+      "reason": "Gross gas supply printed 330 TWh/72 bcm inconsistent; N−1 displayed rounded inputs/residual/margin do not reconcile exactly. Source publisher clarification required; no corrected figure or score."
+    },
+    {
+      "strand": "UKE",
+      "source_status": "held conflict",
+      "original_url": "https://www.nationalgas.com/sites/default/files/documents/Gas%20Winter%20Outlook%202026.pdf",
+      "reason": "Different Review and Outlook actual/weather-corrected NTS demand values; Outlook notes shrinkage, no assumed full numerical bridge; no blended graph."
+    },
+    {
+      "strand": "UKE",
+      "source_status": "held lifecycle",
+      "reason": "SSSR same literal URL different retained snapshots; new scoped current capture only. Preserve older digest references and independent currentness/lifecycle review."
+    },
+    {
+      "strand": "UKE",
+      "source_status": "held original policy controls",
+      "reason": "ONS query-bearing workbook untouched; no reconstruction, no Source admission, no canonical legal/role/SIC or GVA allocation."
+    }
+  ],
+  "unmatched_group_refs": [],
+  "missing_exact_revision_or_locator_refs": [],
+  "capture_attempts": [
+    {
+      "strand": "NG",
+      "id": "R53-NG-S-plan",
+      "key": "plan",
+      "url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/175/ed3-business-plan-redacted.pdf",
+      "retrieved_at": "2026-12-30T09:00:02.971209+00:00",
+      "final_url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/175/ed3-business-plan-redacted.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 21789561,
+      "sha256": "c93cd5473b5e0a03c1d4970298900aacdf899475a04842c77f6e4a56ba60abae",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/175/ed3-business-plan-redacted.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "NG",
+      "id": "R53-NG-S-deliver",
+      "key": "deliver",
+      "url": "https://poweringwhatmatters.nationalgrid.co.uk/ensuring-our-plan-is-deliverable",
+      "retrieved_at": "2026-12-30T09:00:02.974539+00:00",
+      "final_url": "https://poweringwhatmatters.nationalgrid.co.uk/ensuring-our-plan-is-deliverable",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 164847,
+      "sha256": "73d51cc7caee347107e197fe5da2efc25535765110ed170f1de9bb6f56283c4d",
+      "source_status": "discovery/retained-context only; not admitted, no claims extracted; retained hold policy applies until review",
+      "redirect_chain": [
+        {
+          "url": "https://poweringwhatmatters.nationalgrid.co.uk/ensuring-our-plan-is-deliverable",
+          "status": 200
+        }
+      ],
+      "title": "National Grid  - Ensuring Our Plan is Deliverable\n",
+      "meta_date": [],
+      "limitations": "Original clean discovery capture not relied on for candidate atoms; no raw body in handoff.",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "NG",
+      "id": "R53-NG-S-cust",
+      "key": "cust",
+      "url": "https://poweringwhatmatters.nationalgrid.co.uk/great-customer-experience",
+      "retrieved_at": "2026-12-30T09:00:02.975644+00:00",
+      "final_url": "https://poweringwhatmatters.nationalgrid.co.uk/great-customer-experience",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 167681,
+      "sha256": "fc6d9add9aac3772ef33f1675a96e3f39a79455880d6b29a7269fb2729b4013a",
+      "source_status": "discovery/retained-context only; not admitted, no claims extracted; retained hold policy applies until review",
+      "redirect_chain": [
+        {
+          "url": "https://poweringwhatmatters.nationalgrid.co.uk/great-customer-experience",
+          "status": 200
+        }
+      ],
+      "title": "National Grid  - Great Customer Experience\n",
+      "meta_date": [],
+      "limitations": "Original clean discovery capture not relied on for candidate atoms; no raw body in handoff.",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "NG",
+      "id": "R53-NG-S-ofguid",
+      "key": "ofguid",
+      "url": "https://www.ofgem.gov.uk/guidance/business-plan-guidance-electricity-distribution-price-control-ed3",
+      "retrieved_at": "2026-12-30T09:00:02.975977+00:00",
+      "final_url": "https://www.ofgem.gov.uk/guidance/business-plan-guidance-electricity-distribution-price-control-ed3",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 215724,
+      "sha256": "c81ca12f32f2d9f4bd27c85c2aa7acb1e573acdc4315a4adbfd20f196ed38bea",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/guidance/business-plan-guidance-electricity-distribution-price-control-ed3",
+          "status": 200
+        }
+      ],
+      "title": "Business plan guidance: electricity distribution price control (ED3) | Ofgem",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "NG",
+      "id": "R53-NG-S-dels",
+      "key": "dels",
+      "url": "https://poweringwhatmatters.nationalgrid.co.uk/delivery-strategy",
+      "retrieved_at": "2026-12-30T09:00:28.055519+00:00",
+      "final_url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/167/ed3-delivery-strategy-redacted.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 6415207,
+      "sha256": "193c554067f87cea7aea2e99b283cda82003bf91cc63c9b5a7b097a0eff1787f",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://poweringwhatmatters.nationalgrid.co.uk/delivery-strategy",
+          "status": 301
+        },
+        {
+          "url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/167/ed3-delivery-strategy-redacted.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "NG",
+      "id": "R53-NG-S-fin",
+      "key": "fin",
+      "url": "https://poweringwhatmatters.nationalgrid.co.uk/finance-annex",
+      "retrieved_at": "2026-12-30T09:00:28.056257+00:00",
+      "final_url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/174/ed3-finance-annex-redacted.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 8977613,
+      "sha256": "13d1073d2c8f227fa757ed292ea203a35ba7a7f24dfb743269a55bb601afa962",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://poweringwhatmatters.nationalgrid.co.uk/finance-annex",
+          "status": 301
+        },
+        {
+          "url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/174/ed3-finance-annex-redacted.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "NG",
+      "id": "R53-NG-S-assurance",
+      "key": "assurance",
+      "url": "https://poweringwhatmatters.nationalgrid.co.uk/assurance-statement",
+      "retrieved_at": "2026-12-30T09:00:28.057839+00:00",
+      "final_url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/162/nged-ed3-assurance-statement-redacted.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1610932,
+      "sha256": "1211814520de9be0682e447f9197b0de607aec2a32e74fe8813066a996935772",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://poweringwhatmatters.nationalgrid.co.uk/assurance-statement",
+          "status": 301
+        },
+        {
+          "url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/162/nged-ed3-assurance-statement-redacted.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "NG",
+      "id": "R53-NG-S-it",
+      "key": "it",
+      "url": "https://poweringwhatmatters.nationalgrid.co.uk/it-and-telecoms-strategy",
+      "retrieved_at": "2026-12-30T09:00:28.058928+00:00",
+      "final_url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/166/ed3-it-and-telecoms-strategy-redacted.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 7492796,
+      "sha256": "22c4ee995996718b35c8a39bd010ff69ae3573c528bd935f026722f38014524f",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://poweringwhatmatters.nationalgrid.co.uk/it-and-telecoms-strategy",
+          "status": 301
+        },
+        {
+          "url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/166/ed3-it-and-telecoms-strategy-redacted.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "NG",
+      "id": "R53-NG-S-dso",
+      "key": "dso",
+      "url": "https://poweringwhatmatters.nationalgrid.co.uk/dso-strategy",
+      "retrieved_at": "2026-12-30T09:00:28.059513+00:00",
+      "final_url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/98/ed3-distribution-system-operator-strategy-redacted.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 4461291,
+      "sha256": "667223375ea5bf8539e8cc5b2e25f916aec45f0d8b6be584620096911761cba9",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://poweringwhatmatters.nationalgrid.co.uk/dso-strategy",
+          "status": 301
+        },
+        {
+          "url": "https://poweringwhatmatters.nationalgrid.co.uk/downloads/98/ed3-distribution-system-operator-strategy-redacted.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "NG",
+      "id": "R53-NG-S-ofbpg",
+      "key": "ofbpg",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-05/ED3%20Business%20Plan%20Guidance-20260520110129.pdf",
+      "retrieved_at": "2026-12-30T09:00:28.061882+00:00",
+      "final_url": "https://www.ofgem.gov.uk/sites/default/files/2026-05/ED3%20Business%20Plan%20Guidance-20260520110129.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1058712,
+      "sha256": "9a6d2d60cf1c2e2beef9b1b38feadb1b2dd2b1119720e5a3a0c7bc885673e56a",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/sites/default/files/2026-05/ED3%20Business%20Plan%20Guidance-20260520110129.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-sg",
+      "key": "sg",
+      "url": "https://www.sserenewables.com/offshore-wind/operational-wind-farms/seagreen/",
+      "retrieved_at": "2026-12-30T08:59:47.136354+00:00",
+      "final_url": "https://www.sserenewables.com/offshore-wind/operational-wind-farms/seagreen/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 40238,
+      "sha256": "baaf49266268196298aa8d8897f1479b11f63acef9ec07a2722bb851f379642c",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.sserenewables.com/offshore-wind/operational-wind-farms/seagreen/",
+          "status": 200
+        }
+      ],
+      "title": "Seagreen Offshore Wind Farm: Clean Energy Generation at Scale | SSE Renewables | SSE Renewables",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-sgopen",
+      "key": "sgopen",
+      "url": "https://www.sse.com/news-and-views/2023/10/scotland-s-largest-offshore-wind-farm-now-fully-operational/",
+      "retrieved_at": "2026-12-30T08:59:47.137438+00:00",
+      "final_url": "https://www.sse.com/news-and-views/2023/10/scotland-s-largest-offshore-wind-farm-now-fully-operational/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 45419,
+      "sha256": "9bb91dae1be784402231cf6480fae104f2d97701658bac3480d5744c1f7ff2cf",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.sse.com/news-and-views/2023/10/scotland-s-largest-offshore-wind-farm-now-fully-operational/",
+          "status": 200
+        }
+      ],
+      "title": "Scotland’s largest offshore wind farm now fully operational | SSE",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-sgof",
+      "key": "sgof",
+      "url": "https://www.sserenewables.com/news-and-views/2025/03/agreement-for-sale-of-seagreen-transmission-assets/",
+      "retrieved_at": "2026-12-30T08:59:47.138563+00:00",
+      "final_url": "https://www.sserenewables.com/news-and-views/2025/03/agreement-for-sale-of-seagreen-transmission-assets/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 32511,
+      "sha256": "fbd39ae8fe24b2c05a8d9b27d53dc3931c2c848230697f775b93ad2a57415919",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.sserenewables.com/news-and-views/2025/03/agreement-for-sale-of-seagreen-transmission-assets/",
+          "status": 200
+        }
+      ],
+      "title": "Agreement for sale of Seagreen transmission assets | SSE Renewables",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-sgcost",
+      "key": "sgcost",
+      "url": "https://www.ofgem.gov.uk/decision/offshore-transmission-cost-assessment-seagreen-transmission-assets",
+      "retrieved_at": "2026-12-30T08:59:47.142292+00:00",
+      "final_url": "https://www.ofgem.gov.uk/decision/offshore-transmission-cost-assessment-seagreen-transmission-assets",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 202013,
+      "sha256": "27fefd89f9346001cc291fea5486f1d992d526db4cfb3b72df854aca1e118322",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/decision/offshore-transmission-cost-assessment-seagreen-transmission-assets",
+          "status": 200
+        }
+      ],
+      "title": "Offshore transmission: cost assessment for the Seagreen transmission assets | Ofgem",
+      "meta_date": [],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-sgcostpdf",
+      "key": "sgcostpdf",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2025-03/Seagreen-CAR-Final.pdf",
+      "retrieved_at": "2026-12-30T08:59:47.145512+00:00",
+      "final_url": "https://www.ofgem.gov.uk/sites/default/files/2025-03/Seagreen-CAR-Final.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 520099,
+      "sha256": "45297e098f35f553db67f420e3e0c653de21dbe61c9b312fce06a1bdc21c549a",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/sites/default/files/2025-03/Seagreen-CAR-Final.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-sgconfirm",
+      "key": "sgconfirm",
+      "url": "https://www.ofgem.gov.uk/decision/seagreen-phase-1-ofto-project-limited-notice-confirmation-determination-grant-licence",
+      "retrieved_at": "2026-12-30T08:59:47.148519+00:00",
+      "final_url": "https://www.ofgem.gov.uk/decision/seagreen-phase-1-ofto-project-limited-notice-confirmation-determination-grant-licence",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 199872,
+      "sha256": "42a16d1076a7a8942f0a4dca052a9051c02963b73588008f6c508b4ae37f6ea5",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/decision/seagreen-phase-1-ofto-project-limited-notice-confirmation-determination-grant-licence",
+          "status": 200
+        }
+      ],
+      "title": "Seagreen Phase 1 OFTO Project Limited: notice of confirmation of determination to grant the licence | Ofgem",
+      "meta_date": [],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-round9",
+      "key": "round9",
+      "url": "https://www.ofgem.gov.uk/offshore-electricity-transmission-ofto/ofto-tender-rounds/ofto-tender-round-9",
+      "retrieved_at": "2026-12-30T08:59:47.154248+00:00",
+      "final_url": "https://www.ofgem.gov.uk/offshore-electricity-transmission-ofto/ofto-tender-rounds/ofto-tender-round-9",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 195453,
+      "sha256": "6e546788ccb5beb053223e4e1133b978659e98a9af072df5e1ad10defa1cd5ba",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/offshore-electricity-transmission-ofto/ofto-tender-rounds/ofto-tender-round-9",
+          "status": 200
+        }
+      ],
+      "title": "OFTO Tender Round 9 | Ofgem",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-sgnotice",
+      "key": "sgnotice",
+      "url": "https://www.ofgem.gov.uk/decision/notice-determination-grant-licence-seagreen-phase-1-under-regulation-282",
+      "retrieved_at": "2026-12-30T08:59:47.159567+00:00",
+      "final_url": "https://www.ofgem.gov.uk/decision/notice-determination-grant-licence-seagreen-phase-1-under-regulation-282",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 198946,
+      "sha256": "363e47ee9337cf3e65ab630874d080654ddde7693042985f48612c293d0f7923",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/decision/notice-determination-grant-licence-seagreen-phase-1-under-regulation-282",
+          "status": 200
+        }
+      ],
+      "title": "Notice of Determination to Grant Licence (Seagreen Phase 1) under regulation 28(2) | Ofgem",
+      "meta_date": [],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-pttep",
+      "key": "pttep",
+      "url": "https://www.pttep.com/en/newsroom/press-releases/87/pttep-makes-a-strategic-investment-in-the-largest-offshore-wind-farm-in-scotland-the-uk-underscoring-its-continuous-growth-into-clean-energy-business",
+      "retrieved_at": "2026-12-30T08:59:47.166518+00:00",
+      "final_url": "https://www.pttep.com/en/newsroom/press-releases/87/pttep-makes-a-strategic-investment-in-the-largest-offshore-wind-farm-in-scotland-the-uk-underscoring-its-continuous-growth-into-clean-energy-business",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 86819,
+      "sha256": "db8ef8ba984e06b96f50373ff4d9a2edb2607503749ccfff81b77061fc7789f3",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.pttep.com/en/newsroom/press-releases/87/pttep-makes-a-strategic-investment-in-the-largest-offshore-wind-farm-in-scotland-the-uk-underscoring-its-continuous-growth-into-clean-energy-business",
+          "status": 200
+        }
+      ],
+      "title": "\n        PTTEP makes a strategic investment in the largest offshore wind farm in Scotland, the UK, underscoring its continuous growth into clean energy business | PTTEP\n    ",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-total",
+      "key": "total",
+      "url": "https://totalenergies.com/company/projects/wind/seagreen-north-sea-scotland",
+      "retrieved_at": "2026-12-30T08:59:47.170301+00:00",
+      "final_url": "https://totalenergies.com/company/projects/wind/seagreen-north-sea-scotland",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 88302,
+      "sha256": "fd37e5bcf79e86b00aae5e32ff5d37519ddf11861564a1eaf7fcf8886bfeb39b",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://totalenergies.com/company/projects/wind/seagreen-north-sea-scotland",
+          "status": 200
+        }
+      ],
+      "title": "Seagreen: Offshore Wind Farm Turns Wind Into Current | TotalEnergies.com",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-sg1a",
+      "key": "sg1a",
+      "url": "https://www.sserenewables.com/offshore-wind/projects/seagreen1a/",
+      "retrieved_at": "2026-12-30T08:59:51.443987+00:00",
+      "final_url": "https://www.sserenewables.com/offshore-wind/projects/seagreen1a/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 35450,
+      "sha256": "c31f7121aa691adcf352a0fd153c2815ee9ec2dce2594aa3ba08e2ba71d860bf",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.sserenewables.com/offshore-wind/projects/seagreen1a/",
+          "status": 200
+        }
+      ],
+      "title": "Seagreen1A: Scotland's Offshore Wind Expansion Project | SSE Renewables | SSE Renewables",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-bea",
+      "key": "bea",
+      "url": "https://www.sserenewables.com/offshore-wind/operational-wind-farms/beatrice/",
+      "retrieved_at": "2026-12-30T08:59:52.064024+00:00",
+      "final_url": "https://www.sserenewables.com/offshore-wind/operational-wind-farms/beatrice/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 36421,
+      "sha256": "e6808ce2591d49612aa743caa513f001476405d96a8ab1ad4f34b52dc6b81e50",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.sserenewables.com/offshore-wind/operational-wind-farms/beatrice/",
+          "status": 200
+        }
+      ],
+      "title": "Beatrice Offshore Wind Farm: Scotland’s Major Renewable Energy Project | SSE Renewables | SSE Renewables",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-beaof",
+      "key": "beaof",
+      "url": "https://www.ofgem.gov.uk/decision/offshore-transmission-cost-assessment-beatrice-transmission-assets",
+      "retrieved_at": "2026-12-30T08:59:59.854969+00:00",
+      "final_url": "https://www.ofgem.gov.uk/decision/offshore-transmission-cost-assessment-beatrice-transmission-assets",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 201879,
+      "sha256": "16a47c24f65abdd1fa33a14ac488ad22dd6df3fb2dff8689660572bf17abc4d9",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/decision/offshore-transmission-cost-assessment-beatrice-transmission-assets",
+          "status": 200
+        }
+      ],
+      "title": "Offshore Transmission: cost assessment for the Beatrice transmission assets | Ofgem",
+      "meta_date": [],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-round6",
+      "key": "round6",
+      "url": "https://www.ofgem.gov.uk/offshore-electricity-transmission-ofto/ofto-tender-rounds/ofto-tender-round-6",
+      "retrieved_at": "2026-12-30T08:59:59.855738+00:00",
+      "final_url": "https://www.ofgem.gov.uk/offshore-electricity-transmission-ofto/ofto-tender-rounds/ofto-tender-round-6",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 199150,
+      "sha256": "66d541c1bff10d88dbd40da5a12add365d11ffd6f483276da97e20761d249fbb",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/offshore-electricity-transmission-ofto/ofto-tender-rounds/ofto-tender-round-6",
+          "status": 200
+        }
+      ],
+      "title": "OFTO Tender Round 6 | Ofgem",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-trigreps",
+      "key": "trigreps",
+      "url": "https://www.trig-ltd.com/investors/reports-publications",
+      "retrieved_at": "2026-12-30T08:59:59.856471+00:00",
+      "final_url": "https://www.trig-ltd.com/investors/reports-publications",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 273970,
+      "sha256": "9db790616d11f338f5db19ac1aabc95819cb61839baca3367782121d6f54c2e4",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.trig-ltd.com/investors/reports-publications",
+          "status": 200
+        }
+      ],
+      "title": "Reports & publications - TRIG",
+      "meta_date": [],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-beacostpdf",
+      "key": "beacostpdf",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2021-07/Beatrice_CAR_final%20for%20publication.pdf",
+      "retrieved_at": "2026-12-30T09:00:20.775443+00:00",
+      "final_url": "https://www.ofgem.gov.uk/sites/default/files/2021-07/Beatrice_CAR_final%20for%20publication.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 426040,
+      "sha256": "f04442d0df4bcc8fa07eab0ed92b41099170a7228893277eabfd4f46d97f6f65",
+      "source_status": "held public link with RESTRICTED document cover; no claim reliance",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/sites/default/files/2021-07/Beatrice_CAR_final%20for%20publication.pdf",
+          "status": 200
+        }
+      ],
+      "limitations": "Discovered conflicting RESTRICTED mark after original retrieval from official landing page; no further use or alternate extraction; independent Source rights/operation review. Temporary original/extracted working files removed; metadata retained only.",
+      "normalized_http_status": "200",
+      "research_disposition": "held_discovery_response; captured without claim reliance; not an admitted or eligible original"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-beafault",
+      "key": "beafault",
+      "url": "https://www.ofgem.gov.uk/decision/tc-beatrice-ofto-limited-exceptional-event-claim-final-direction",
+      "retrieved_at": "2026-12-30T09:00:20.776858+00:00",
+      "final_url": "https://www.ofgem.gov.uk/decision/tc-beatrice-ofto-limited-exceptional-event-claim-final-direction",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 199202,
+      "sha256": "ccec54aa7685a8595a8443b82120228d8e0ef18b10ec8d18313440801ba8a17b",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/decision/tc-beatrice-ofto-limited-exceptional-event-claim-final-direction",
+          "status": 200
+        }
+      ],
+      "title": "TC Beatrice OFTO Limited Exceptional Event claim - final direction | Ofgem",
+      "meta_date": [],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-trig23",
+      "key": "trig23",
+      "url": "https://www.trig-ltd.com/wp-content/uploads/2025/08/TRIG-FY-2023-Annual-Report.pdf",
+      "retrieved_at": "2026-12-30T09:00:20.778505+00:00",
+      "final_url": "https://www.trig-ltd.com/wp-content/uploads/2025/08/TRIG-FY-2023-Annual-Report.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 9059948,
+      "sha256": "6e62fff3e990ddbb9703340b3e6a7c299f7357f4fe6d1c150b9797b7cd877d34",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.trig-ltd.com/wp-content/uploads/2025/08/TRIG-FY-2023-Annual-Report.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-trig24",
+      "key": "trig24",
+      "url": "https://www.trig-ltd.com/wp-content/uploads/2025/08/TRIG-FY-2024-Annual-Report.pdf",
+      "retrieved_at": "2026-12-30T09:00:20.781795+00:00",
+      "final_url": "https://www.trig-ltd.com/wp-content/uploads/2025/08/TRIG-FY-2024-Annual-Report.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 15133278,
+      "sha256": "2f6d8f355f7d7a8d367602a479a2a3b2feee436407869274aa5979fdb2ef5a00",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.trig-ltd.com/wp-content/uploads/2025/08/TRIG-FY-2024-Annual-Report.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-trig25",
+      "key": "trig25",
+      "url": "https://www.trig-ltd.com/wp-content/uploads/2026/03/TRIG-2025-Annual-Report.pdf",
+      "retrieved_at": "2026-12-30T09:00:20.793061+00:00",
+      "final_url": "https://www.trig-ltd.com/wp-content/uploads/2026/03/TRIG-2025-Annual-Report.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 10448665,
+      "sha256": "37befb5ddb9fc64ae83c8195d6fe89caf52b1ce4ba826db326babf6ee4d1a62b",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.trig-ltd.com/wp-content/uploads/2026/03/TRIG-2025-Annual-Report.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-trig26h1",
+      "key": "trig26h1",
+      "url": "https://www.trig-ltd.com/wp-content/uploads/2026/08/TRIG-HY-2026-Interim-Report.pdf",
+      "retrieved_at": "2026-12-30T09:00:20.799585+00:00",
+      "final_url": "https://www.trig-ltd.com/wp-content/uploads/2026/08/TRIG-HY-2026-Interim-Report.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1626539,
+      "sha256": "2b05acaae2694591311bf74c0ad5c638e720d6d3ef7c70179db7d610390aa10d",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.trig-ltd.com/wp-content/uploads/2026/08/TRIG-HY-2026-Interim-Report.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-sgconfirmPDF",
+      "key": "sgconfirmPDF",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2025-03/LG-Seagreen-29%285%29-Notice.pdf",
+      "retrieved_at": "2026-12-30T09:00:20.809073+00:00",
+      "final_url": "https://www.ofgem.gov.uk/sites/default/files/2025-03/LG-Seagreen-29%285%29-Notice.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 72880,
+      "sha256": "6b92d999df944fd5818dda77b943ca8f8a29c2c896aeecb66e8a306864211a82",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/sites/default/files/2025-03/LG-Seagreen-29%285%29-Notice.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-sggrant",
+      "key": "sggrant",
+      "url": "https://www.ofgem.gov.uk/decision/seagreen-phase-1-ofto-project-limited-notice-reasons-modification-offshore-transmission-licence",
+      "retrieved_at": "2026-12-30T09:00:20.832098+00:00",
+      "final_url": "https://www.ofgem.gov.uk/decision/seagreen-phase-1-ofto-project-limited-notice-reasons-modification-offshore-transmission-licence",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 199858,
+      "sha256": "f20e81a9ebbc69b443b9286919c4e569bfc5e973385d544e524af04db0155dec",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/decision/seagreen-phase-1-ofto-project-limited-notice-reasons-modification-offshore-transmission-licence",
+          "status": 200
+        }
+      ],
+      "title": "Seagreen Phase 1 OFTO Project Limited: notice of reasons for modification of the offshore transmission licence | Ofgem",
+      "meta_date": [],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-beaconfirm",
+      "key": "beaconfirm",
+      "url": "https://www.ofgem.gov.uk/publications/tc-beatrice-ofto-limited-notice-under-regulation-295-confirmation-determination-grant-licence",
+      "retrieved_at": "2026-12-30T09:00:20.842789+00:00",
+      "final_url": "https://www.ofgem.gov.uk/publications/tc-beatrice-ofto-limited-notice-under-regulation-295-confirmation-determination-grant-licence",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 199955,
+      "sha256": "ae4dbfdf1f9ca963cfb49885f3d799c1cbc03e65d03381ba0f8815e486b1292f",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/publications/tc-beatrice-ofto-limited-notice-under-regulation-295-confirmation-determination-grant-licence",
+          "status": 200
+        }
+      ],
+      "title": "TC Beatrice OFTO Limited - notice under regulation 29(5) of confirmation of determination to grant the licence | Ofgem",
+      "meta_date": [],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-fy24pub",
+      "key": "fy24pub",
+      "url": "https://www.sse.com/news-and-views/2024/05/sse-announces-full-year-202324-financial-results/",
+      "retrieved_at": "2026-12-30T09:01:13.865942+00:00",
+      "final_url": "https://www.sse.com/news-and-views/2024/05/sse-announces-full-year-202324-financial-results/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 46989,
+      "sha256": "271d7e87b81005e538891960f02d24866ec6be4dffa03fc1f26cc6b139825781",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.sse.com/news-and-views/2024/05/sse-announces-full-year-202324-financial-results/",
+          "status": 200
+        }
+      ],
+      "title": "SSE has published its full-year results 2023/24 | SSE",
+      "meta_date": [],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-bcapacity",
+      "key": "bcapacity",
+      "url": "https://www.ofgem.gov.uk/consultation/tc-beatrice-ofto-incremental-capacity-claim-2024-2025",
+      "retrieved_at": "2026-12-30T09:01:13.866897+00:00",
+      "final_url": "https://www.ofgem.gov.uk/consultation/tc-beatrice-ofto-incremental-capacity-claim-2024-2025",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 201079,
+      "sha256": "cd309402cc7bdaac4d6bbe48270537ecd83aa283fd854f7977c0fe07515654e9",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/consultation/tc-beatrice-ofto-incremental-capacity-claim-2024-2025",
+          "status": 200
+        }
+      ],
+      "title": "TC Beatrice OFTO Incremental Capacity Claim 2024 to 2025 | Ofgem",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-triginvest",
+      "key": "triginvest",
+      "url": "https://www.trig-ltd.com/investors/",
+      "retrieved_at": "2026-12-30T09:01:32.680526+00:00",
+      "final_url": "https://www.trig-ltd.com/investors/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 110400,
+      "sha256": "0e78ebaf8d43ab71d9c71c39c89a3339a0a2f1b3b58a3315cdf694555f939c41",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.trig-ltd.com/investors/",
+          "status": 200
+        }
+      ],
+      "title": "Investors - TRIG",
+      "meta_date": [],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-fy24",
+      "key": "fy24",
+      "url": "https://www.sse.com/media/135hnkhv/2023-24-full-year-results-statement.pdf",
+      "retrieved_at": "2026-12-30T09:01:41.065679+00:00",
+      "final_url": "https://www.sse.com/media/135hnkhv/2023-24-full-year-results-statement.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 2267314,
+      "sha256": "5372b986d6932993a4afa37b432e6fd64e481d3b02bfc2aaaa4e4ecc994fcbd2",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.sse.com/media/135hnkhv/2023-24-full-year-results-statement.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-bcapPDF",
+      "key": "bcapPDF",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/Proposed-Modifications-To-TC-Beatrice-OFTO-Limited-Offshore-Transmission-Licence.pdf",
+      "retrieved_at": "2026-12-30T09:01:41.066528+00:00",
+      "final_url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/Proposed-Modifications-To-TC-Beatrice-OFTO-Limited-Offshore-Transmission-Licence.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 158149,
+      "sha256": "e4026b4637c131ba82afde6ac69dd3556bc719d09d2c439b9511ec62cb91c189",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/Proposed-Modifications-To-TC-Beatrice-OFTO-Limited-Offshore-Transmission-Licence.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-bcapNotice",
+      "key": "bcapNotice",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/Beatrice-Notice-November-2026.pdf",
+      "retrieved_at": "2026-12-30T09:01:41.069467+00:00",
+      "final_url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/Beatrice-Notice-November-2026.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 419951,
+      "sha256": "d1d5495ef1c9fd705a1003c4b2f3872e5e25254675acddfdad879a67163bf32b",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/Beatrice-Notice-November-2026.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-beafaultPDF",
+      "key": "beafaultPDF",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2024-05/TC_Beatrice_EE1121_Final_Direction.pdf",
+      "retrieved_at": "2026-12-30T09:01:41.071939+00:00",
+      "final_url": "https://www.ofgem.gov.uk/sites/default/files/2024-05/TC_Beatrice_EE1121_Final_Direction.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 185317,
+      "sha256": "17482c1b1a32abc51d76c8b9f68a1cb09c4675e61e413f1e145e0f0fd9698d5b",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/sites/default/files/2024-05/TC_Beatrice_EE1121_Final_Direction.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-beaconfirmPDF",
+      "key": "beaconfirmPDF",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2021-07/Beatrice_5_Reg-29%285%29Notice_to_grant_licence.pdf",
+      "retrieved_at": "2026-12-30T09:01:41.074584+00:00",
+      "final_url": "https://www.ofgem.gov.uk/sites/default/files/2021-07/Beatrice_5_Reg-29%285%29Notice_to_grant_licence.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 50921,
+      "sha256": "7b2b5723ccfc6e8ea4493502f759618f62c8bd1c291a038d8b674d0553b4881e",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/sites/default/files/2021-07/Beatrice_5_Reg-29%285%29Notice_to_grant_licence.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-sggrantPDF",
+      "key": "sggrantPDF",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2025-03/notice-under-section-49A-of-reasons-for-modification-of-the-transmission-licence.pdf",
+      "retrieved_at": "2026-12-30T09:01:41.080012+00:00",
+      "final_url": "https://www.ofgem.gov.uk/sites/default/files/2025-03/notice-under-section-49A-of-reasons-for-modification-of-the-transmission-licence.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 100816,
+      "sha256": "759004a0db106aeaa686b4a2259215000afe4b595198bf4e8e815a1a7a573e86",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.ofgem.gov.uk/sites/default/files/2025-03/notice-under-section-49A-of-reasons-for-modification-of-the-transmission-licence.pdf",
+          "status": 200
+        }
+      ],
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-fy25",
+      "key": "fy25",
+      "url": "https://www.sse.com/media/0oyhxdqq/fy25-preliminary-results-statement.pdf",
+      "retrieved_at": "2026-12-30T03:03:25.292975+00:00",
+      "final_url": "https://www.sse.com/media/0oyhxdqq/fy25-preliminary-results-statement.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1878786,
+      "sha256": "8c70d54a025802cc762ac7a61c2d76a49705aa0b3786ac027f8282adf2915857",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.sse.com/media/0oyhxdqq/fy25-preliminary-results-statement.pdf",
+          "status": 200
+        }
+      ],
+      "retained_capture_reverified_local_utc": "2026-12-30T09:03:01.575054+00:00",
+      "original_capture_id": "R47-SSE-S-fy25",
+      "capture_operation": "Reverify exact retained local candidate original and digest only; not fetched again, original retrieval timestamp preserved; no eligible reuse",
+      "normalized_http_status": "200",
+      "exact_prior_capture_pair_ref": "EN-RP-719a1214065383b30d0f47",
+      "research_disposition": "retained candidate exact revision revalidated in capture; no eligible reuse or new claim inferred"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-fy26",
+      "key": "fy26",
+      "url": "https://www.sse.com/media/kdcflbec/full-year-results-statement-2025-6.pdf",
+      "retrieved_at": "2026-12-30T03:03:25.296174+00:00",
+      "final_url": "https://www.sse.com/media/kdcflbec/full-year-results-statement-2025-6.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1741648,
+      "sha256": "bc5392dd8ec962ca4bf1b5fa8912958ebfbe53d4c4229788f29f5663ec6072dc",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.sse.com/media/kdcflbec/full-year-results-statement-2025-6.pdf",
+          "status": 200
+        }
+      ],
+      "retained_capture_reverified_local_utc": "2026-12-30T09:03:01.596008+00:00",
+      "original_capture_id": "R47-SSE-S-fy26",
+      "capture_operation": "Reverify exact retained local candidate original and digest only; not fetched again, original retrieval timestamp preserved; no eligible reuse",
+      "normalized_http_status": "200",
+      "exact_prior_capture_pair_ref": "EN-RP-06f78075bd9dc114a93829",
+      "research_disposition": "retained candidate exact revision revalidated in capture; no eligible reuse or new claim inferred"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-h1",
+      "key": "h1",
+      "url": "https://www.sse.com/media/jufdibx4/hy26-27-interim-results-statement.pdf",
+      "retrieved_at": "2026-12-30T03:03:25.297035+00:00",
+      "final_url": "https://www.sse.com/media/jufdibx4/hy26-27-interim-results-statement.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 2045171,
+      "sha256": "f27a54eb8a0001f03113b5968e19e4bf83e57e39d9387366dd9a164a9a93b7a2",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.sse.com/media/jufdibx4/hy26-27-interim-results-statement.pdf",
+          "status": 200
+        }
+      ],
+      "retained_capture_reverified_local_utc": "2026-12-30T09:03:01.617906+00:00",
+      "original_capture_id": "R47-SSE-S-h1",
+      "capture_operation": "Reverify exact retained local candidate original and digest only; not fetched again, original retrieval timestamp preserved; no eligible reuse",
+      "normalized_http_status": "200",
+      "exact_prior_capture_pair_ref": "EN-RP-bc85fc983aa72d95d6b37e",
+      "research_disposition": "retained candidate exact revision revalidated in capture; no eligible reuse or new claim inferred"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-trigcompletion",
+      "key": "trigcompletion",
+      "url": null,
+      "source_status": "held before request; query-bearing original not fetched",
+      "http_status": 0,
+      "literal_url_sha256": "839ee2a1f555504718ba9084ca484c62b921e37500af4d054c28757733b0fc76",
+      "discovery_locator": "https://www.trig-ltd.com/investors/",
+      "location": "Regulatory News, 29 October 2026 completion announcement title",
+      "limitations": "Query-bearing exact original announcement not fetched; no alternate hosted copy or mirrored RNS used; title only, dates/consent/consideration and post-transaction ownership held.",
+      "normalized_http_status": "0",
+      "research_disposition": "held_before_request; no HTTP request attempted due existing hold"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-DUKESPAGE",
+      "url": "https://www.gov.uk/government/statistics/natural-gas-chapter-4-digest-of-united-kingdom-energy-statistics-dukes",
+      "retrieved_at": "2026-12-30T08:59:03.513418+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 101005,
+      "sha256": "6d0571a6ee255f0ae8a2a4beb36383d0b90f4aacf6da46ea9802fda3509c960b",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-ETPAGE",
+      "url": "https://www.gov.uk/government/statistics/gas-section-4-energy-trends",
+      "retrieved_at": "2026-12-30T08:59:03.514464+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 161972,
+      "sha256": "b504455fba428e43efb9c59a07b776353fce59012b956131eab90cb62b13614d",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-RISKPAGE",
+      "url": "https://www.gov.uk/government/publications/uk-national-risk-assessment-on-security-of-gas-supply-2026",
+      "retrieved_at": "2026-12-30T08:59:03.516756+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 69859,
+      "sha256": "c3db7275b8f4225d88b864964571b5511d4969404af598568bf9aeccc3e8d4bc",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-SSSR",
+      "url": "https://www.gov.uk/government/publications/statutory-security-of-supply-report-2026/statutory-security-of-supply-report-2026-accessible-webpage",
+      "retrieved_at": "2026-12-30T08:59:03.517272+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 464772,
+      "sha256": "8732259547cf4db2bea66f19a057e2e73d7529ce12c8dd8cadc83ee3dec5508b",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-POLICY",
+      "url": "https://www.gov.uk/government/publications/future-market-arrangements-for-gas-supply-and-power-generation/policy-paper-on-gas-future-market-arrangements-for-supply-and-power-generation",
+      "retrieved_at": "2026-12-30T08:59:03.520006+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 124367,
+      "sha256": "e0bcc0dae5452b338586334680018048fec0a8682c950e1348b1fd56b06bcedd",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-WINTEROUT",
+      "url": "https://www.nationalgas.com/media/news/national-gas-publishes-2026-gas-winter-outlook",
+      "retrieved_at": "2026-12-30T08:59:03.528275+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 92426,
+      "sha256": "4741aa403b3b3d5d2e80c90ce09a1ddd3c338e088d15830a1593ee12389fb379",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-WINTERREVIEW",
+      "url": "https://www.nationalgas.com/media/publications/gas-winter-review",
+      "retrieved_at": "2026-12-30T08:59:07.320332+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 100472,
+      "sha256": "552720f4fe034cc84e96b5d9fee00451bf825a66d1671ae04a035afd96cb723a",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-DUKESPDF",
+      "url": "https://assets.publishing.service.gov.uk/media/6aba968e8cb3c0580e5012d0/DUKES_2026_Chapter_4.pdf",
+      "retrieved_at": "2026-12-30T08:59:44.980722+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 591111,
+      "sha256": "331ed483ff54c5b3a69222c2eda6642129cb8b8117a8e69f5d8364f343bc0187",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-DUKESXLSX",
+      "url": "https://assets.publishing.service.gov.uk/media/6a69f4332c4b5ba9d1242a68/DUKES_4.1.xlsx",
+      "retrieved_at": "2026-12-30T08:59:44.981808+00:00",
+      "status": "200",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 51026,
+      "sha256": "a117e2fb7ba83985168184940590897d59b1c2d092eff18dd5dcb5f1520ecf95",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-ETPDF",
+      "url": "https://assets.publishing.service.gov.uk/media/6b217694151adcdc01d0c85e/Energy_Trends_December_2026.pdf",
+      "retrieved_at": "2026-12-30T08:59:44.985572+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 3037178,
+      "sha256": "7827bb20090a9fcef7df5a40300dc47b53fa938d2e139bdfd3dcfeb76c3d4407",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-ETXLSX",
+      "url": "https://assets.publishing.service.gov.uk/media/6b2176a0151adcdc01d0c85f/ET_4.1_DEC_26.xlsx",
+      "retrieved_at": "2026-12-30T08:59:44.988471+00:00",
+      "status": "200",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 150689,
+      "sha256": "f83106b2032921489382b1dfbfdcf8aa5cadf6d665d8e4b225e6c27a999f0d60",
+      "source_status": "held discovery response; 2123 formula tags; no cached values read/evaluated; use exact statistical PDF only",
+      "normalized_http_status": "200",
+      "research_disposition": "held_discovery_response; captured without claim reliance; not an admitted or eligible original"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-RISKPDF",
+      "url": "https://assets.publishing.service.gov.uk/media/6adb6893d798ae11e9bc5c6e/National_Risk_Assessment_on_Security_of_Gas_Supply_2026.pdf",
+      "retrieved_at": "2026-12-30T08:59:44.989298+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 325884,
+      "sha256": "104804adcbb25817529f082e3d342d2345ad4e30dbe58d4e508b2058648ef932",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-OUTLOOKPAGE",
+      "url": "https://www.nationalgas.com/media/publications/gas-winter-outlook",
+      "retrieved_at": "2026-12-30T08:59:44.998486+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 101314,
+      "sha256": "4562f42e5cc0d88354da51494c157b1791343dad80cc6d8ba06725047e26870d",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-REVIEW26",
+      "url": "https://www.nationalgas.com/sites/default/files/documents/Gas%20Winter%20Review%202026.pdf",
+      "retrieved_at": "2026-12-30T08:59:49.381957+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 9413984,
+      "sha256": "fa77c558899fa668e3e7f78868a6daaf3e650d6908d33f24b3a35c1b51c683da",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-REVIEW25",
+      "url": "https://www.nationalgas.com/sites/default/files/documents/Gas%20Winter%20Review%20Summary%202026.pdf",
+      "retrieved_at": "2026-12-30T08:59:49.490269+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 240620,
+      "sha256": "04e7646a53d73e834a9a0a0ff345b863a5e4c10b99b2a84da723465f3172db76",
+      "source_status": "discovery only; mistakenly named review25 at capture; actual 2026 summary, not 2025 publication; no claim uses this response",
+      "normalized_http_status": "200",
+      "research_disposition": "discovery_only_not_relied_on; not part of evidence manifests"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-REVIEW24",
+      "url": "https://www.nationalgas.com/sites/default/files/documents/17353_NGT_Winter_ReviewConsultation_2024_AW05.pdf",
+      "retrieved_at": "2026-12-30T08:59:49.552440+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 5635492,
+      "sha256": "055fb1eb12f168e445061e5a0d39eb95d83e37722f498e10782e7fa1c77640ac",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-REVIEW2025",
+      "url": "https://www.nationalgas.com/sites/default/files/documents/Gas%20Winter%20Review%202024_25.pdf",
+      "retrieved_at": "2026-12-30T09:02:18.469515+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 8897311,
+      "sha256": "eacba74060c6d358d48bd43c05b36bef620d3345f6ed9f78b32f128d20667a81",
+      "normalized_http_status": "200"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-OUTLOOK26",
+      "url": "https://www.nationalgas.com/sites/default/files/documents/Gas%20Winter%20Outlook%202026.pdf",
+      "retrieved_at": "2026-12-30T09:02:18.470993+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 12412715,
+      "sha256": "f35509eae692e3dee6be779162aa6df4c726e28671738bbb88de2e2606b956f4",
+      "normalized_http_status": "200"
+    }
+  ],
+  "failed_capture_holds": [],
+  "held_before_request": [
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-trigcompletion",
+      "url": null,
+      "http_status": null,
+      "action": "Preserve existing no-fetch hold; no substitute evidence."
+    }
+  ],
+  "redirect_only_captures": [],
+  "discovery_only_not_relied_on_captures": [
+    {
+      "strand": "NG",
+      "id": "R53-NG-S-deliver",
+      "url": "https://poweringwhatmatters.nationalgrid.co.uk/ensuring-our-plan-is-deliverable",
+      "http_status": "200"
+    },
+    {
+      "strand": "NG",
+      "id": "R53-NG-S-cust",
+      "url": "https://poweringwhatmatters.nationalgrid.co.uk/great-customer-experience",
+      "http_status": "200"
+    },
+    {
+      "strand": "NG",
+      "id": "R53-NG-S-dels",
+      "url": "https://poweringwhatmatters.nationalgrid.co.uk/delivery-strategy",
+      "http_status": "200"
+    },
+    {
+      "strand": "NG",
+      "id": "R53-NG-S-fin",
+      "url": "https://poweringwhatmatters.nationalgrid.co.uk/finance-annex",
+      "http_status": "200"
+    },
+    {
+      "strand": "NG",
+      "id": "R53-NG-S-assurance",
+      "url": "https://poweringwhatmatters.nationalgrid.co.uk/assurance-statement",
+      "http_status": "200"
+    },
+    {
+      "strand": "NG",
+      "id": "R53-NG-S-it",
+      "url": "https://poweringwhatmatters.nationalgrid.co.uk/it-and-telecoms-strategy",
+      "http_status": "200"
+    },
+    {
+      "strand": "NG",
+      "id": "R53-NG-S-dso",
+      "url": "https://poweringwhatmatters.nationalgrid.co.uk/dso-strategy",
+      "http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-sgcost",
+      "url": "https://www.ofgem.gov.uk/decision/offshore-transmission-cost-assessment-seagreen-transmission-assets",
+      "http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-sgconfirm",
+      "url": "https://www.ofgem.gov.uk/decision/seagreen-phase-1-ofto-project-limited-notice-confirmation-determination-grant-licence",
+      "http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-sgnotice",
+      "url": "https://www.ofgem.gov.uk/decision/notice-determination-grant-licence-seagreen-phase-1-under-regulation-282",
+      "http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-beaof",
+      "url": "https://www.ofgem.gov.uk/decision/offshore-transmission-cost-assessment-beatrice-transmission-assets",
+      "http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-trigreps",
+      "url": "https://www.trig-ltd.com/investors/reports-publications",
+      "http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-beafault",
+      "url": "https://www.ofgem.gov.uk/decision/tc-beatrice-ofto-limited-exceptional-event-claim-final-direction",
+      "http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-sggrant",
+      "url": "https://www.ofgem.gov.uk/decision/seagreen-phase-1-ofto-project-limited-notice-reasons-modification-offshore-transmission-licence",
+      "http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-beaconfirm",
+      "url": "https://www.ofgem.gov.uk/publications/tc-beatrice-ofto-limited-notice-under-regulation-295-confirmation-determination-grant-licence",
+      "http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-fy24pub",
+      "url": "https://www.sse.com/news-and-views/2024/05/sse-announces-full-year-202324-financial-results/",
+      "http_status": "200"
+    },
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-bcapNotice",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/Beatrice-Notice-November-2026.pdf",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-DUKESPAGE",
+      "url": "https://www.gov.uk/government/statistics/natural-gas-chapter-4-digest-of-united-kingdom-energy-statistics-dukes",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-ETPAGE",
+      "url": "https://www.gov.uk/government/statistics/gas-section-4-energy-trends",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-RISKPAGE",
+      "url": "https://www.gov.uk/government/publications/uk-national-risk-assessment-on-security-of-gas-supply-2026",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-WINTEROUT",
+      "url": "https://www.nationalgas.com/media/news/national-gas-publishes-2026-gas-winter-outlook",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-WINTERREVIEW",
+      "url": "https://www.nationalgas.com/media/publications/gas-winter-review",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-OUTLOOKPAGE",
+      "url": "https://www.nationalgas.com/media/publications/gas-winter-outlook",
+      "http_status": "200"
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-REVIEW25",
+      "url": "https://www.nationalgas.com/sites/default/files/documents/Gas%20Winter%20Review%20Summary%202026.pdf",
+      "http_status": "200"
+    }
+  ],
+  "excluded_held_discovery_responses": [
+    {
+      "strand": "SSE",
+      "id": "R53-SSE-S-beacostpdf",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2021-07/Beatrice_CAR_final%20for%20publication.pdf",
+      "http_status": "200",
+      "action": "Maintain source/semantic hold; no claims rely on captured response."
+    },
+    {
+      "strand": "UKE",
+      "id": "R53-UKE-ETXLSX",
+      "url": "https://assets.publishing.service.gov.uk/media/6b2176a0151adcdc01d0c85f/ET_4.1_DEC_26.xlsx",
+      "http_status": "200",
+      "action": "Maintain source/semantic hold; no claims rely on captured response."
+    }
+  ],
+  "retained_capture_matches": [],
+  "query_bearing_ons_workbook": "original hold remains; no access, no stripping/reconstruction"
+}

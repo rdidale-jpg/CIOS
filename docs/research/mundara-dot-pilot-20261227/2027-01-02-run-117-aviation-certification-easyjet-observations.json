@@ -1,0 +1,26 @@
+{
+  "records": [
+    {
+      "id": "R117-EZY-G-UK-DOMESTIC-SHARE-2024",
+      "enterprise": "easyJet plc",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "market_share",
+          "scope": "easyJet UK Ltd operating legal entity only: UK domestic scheduled flight operations by UK-registered airlines",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported 2024 flight-operations share in UK ETS Authority consultation footnote 8, displayed whole percent; denominator: total domestic scheduled flights operated by UK-registered airlines",
+          "unit": "percent",
+          "value": "33"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R117-EZY-S-ETSREG",
+          "location": "Section 1 Domestic aviation sector > footnote 8 li[id=\"fn:8\"] p; 2024; easyJet UK Ltd operated 33%; displayed unit %, integer 33; denominator total domestic scheduled flights operated by UK-registered airlines; CAA Domestic Scheduled Services 2024 Table 1.7.4 credited."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,716 @@
+{
+  "schema": "R132_retained_ENAC_source_semantic_stage_transition",
+  "exact_parent": "a5a333a590203325f110d6c7c39330a73e5d0725",
+  "main": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+  "exact_current_catalogue_blob": "3b683394802edf0f98e1917ef60c43873ca89d33",
+  "prior_R131_readback_pointer": {
+    "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-energy-and-aviation-certification-retained-alternative-original-review.json",
+    "blob": "04c4f1ecc31df8c3aa2d9cc08038202246be6731"
+  },
+  "retained_original_byte_rehashes_same_day_prior_capture": [
+    {
+      "url": "https://www.enac.gov.it/app/uploads/2025/07/Dati-di-traffico-2024-v.0.7_cover_c.pdf",
+      "sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+      "qualification": "R131 original bytes locally rehashed, not R132 new retrieval; #865 hosted exact direct retrieval separate."
+    },
+    {
+      "url": "https://www.enac.gov.it/app/uploads/2026/05/Dati-di-traffico-2025-v.0.7.pdf",
+      "sha256": "f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729",
+      "qualification": "R131 original bytes locally rehashed, not R132 new retrieval; #865 hosted exact direct retrieval separate."
+    }
+  ],
+  "groups": [
+    {
+      "retained_group_id": "R127-EZY-G-IT-ALL-2024",
+      "historical_observation_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "blob": "6bda397fa00b2ce8964fc7e8b24b9e9718b7b826",
+        "pointer": "$.records[0]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "current_parent_observation_sha": "6bda397fa00b2ce8964fc7e8b24b9e9718b7b826",
+      "whole_group_digest": "3bb5b9b2debba8b80be09a762f7bf6aa0c5992047374679f7d2c49690c87fb1e",
+      "candidate_axis": {
+        "metric": "market_share",
+        "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC all carrier passenger transport to/from Italian airports, domestic flight departures counted once, international flights departures and arrivals; commercial scheduled/charter only",
+        "period": "2024-01-01/2024-12-31",
+        "basis": "Reported market share: Figure 56 – Top-5 traffico passeggeri – totalità dei vettori, Quota su tot displayed 7,5%; displayed passenger numerator 13.727.432; denominator: 182,4 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+        "unit": "percent",
+        "value": "7.5"
+      },
+      "prior_R131_exact_bytes_display_comparison": {
+        "raw_sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+        "original_displayed_value": "7,5%",
+        "matches": true,
+        "source_url": "https://www.enac.gov.it/app/uploads/2025/07/Dati-di-traffico-2024-v.0.7_cover_c.pdf",
+        "original_locator": "Printed/physical p64, Figure 56 – Top-5 traffico passeggeri – totalità dei vettori; EasyJet Europe, Quota su tot, 7,5%; numerator 13.727.432; denominator: 182,4 mln passengers; exact counting basis and conflict notes in detailed source-selector QA.",
+        "original_displayed_unit": "percent",
+        "exact_box_locator": [
+          "box",
+          64,
+          3876,
+          2613,
+          4044,
+          2616
+        ],
+        "previous_source_rights": [
+          {
+            "source_id": "R127-EZY-S-ENAC24",
+            "status": "candidate_not_admitted",
+            "rights": "Candidate statutory open-by-default basis, not a named PDF licence or researcher-granted admission: exact official Italian CAD Legislative Decree 82/2005 Article 52(2) published data/docs released open by default absent explicit licence, excluding personal data; Article 1(1)(l-ter) defines open data as including commercial re-use; Article 2(2) identifies public administrations/public entities. Official AgID final technical guidance §6.1 physical/printed p86 confirms statutory default applies without express licence, while recommending individual licences and respecting third-party rights. Dates/URLs/SHA of rights originals in manifest. ENAC PDF credits its own statistics directorate; no explicit restriction found in these PDF textual pages or ENAC landing. Only ENAC-derived aggregate public regulatory facts; no underlying airport operator records, charts/artwork or protected text copied. R123 exact original rights HOLD is not overridden: independent Source reviewer must assess statutory applicability, third-party rights, current revision and operation/audience. No named CC-BY licence claimed for ENAC PDFs.",
+            "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use."
+          }
+        ]
+      },
+      "current_catalogue_binding_index": 41,
+      "exact_independently_reviewed_binding": {
+        "subject": "easyJet plc",
+        "field": "market_share",
+        "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC all carrier passenger transport to/from Italian airports, domestic flight departures counted once, international flights departures and arrivals; commercial scheduled/charter only",
+        "period": "2024-01-01/2024-12-31",
+        "basis": "Reported market share: Figure 56 – Top-5 traffico passeggeri – totalità dei vettori, Quota su tot displayed 7,5%; displayed passenger numerator 13.727.432; denominator: 182,4 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+        "unit": "percent",
+        "url": "https://www.enac.gov.it/app/uploads/2025/07/Dati-di-traffico-2024-v.0.7_cover_c.pdf",
+        "sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+        "format": "pdf",
+        "selector": [
+          "box",
+          64,
+          3874,
+          2614,
+          4046,
+          2617
+        ],
+        "context": [
+          [
+            [
+              "box",
+              64,
+              866,
+              2614,
+              1404,
+              2617
+            ],
+            "EasyJet Europe"
+          ],
+          [
+            [
+              "box",
+              64,
+              3705,
+              1737,
+              4213,
+              1740
+            ],
+            "Quota su tot"
+          ],
+          [
+            [
+              "box",
+              64,
+              3426,
+              1439,
+              4093,
+              1442
+            ],
+            "totalità dei vettori"
+          ],
+          [
+            [
+              "box",
+              1,
+              593,
+              1724,
+              1695,
+              1727
+            ],
+            "2024"
+          ],
+          [
+            [
+              "box",
+              63,
+              3569,
+              2446,
+              4065,
+              2449
+            ],
+            "182,4"
+          ],
+          [
+            [
+              "box",
+              64,
+              2681,
+              2614,
+              3063,
+              2617
+            ],
+            "13.727.432"
+          ]
+        ],
+        "review_ref": "r127-enac-independent-original-review-20270102",
+        "locator": "ENAC Dati di traffico 2024, p64, EasyJet Europe carrier row, Quota su tot; numerator 13.727.432; denominator 182,4 million passengers. See original methodology and carrier classification."
+      },
+      "designated_proposal_digest": true,
+      "stage": "Independently reviewed exact whole-group source and semantic binding in merged #866. Current live per-group Source, append/replay and served/certification evidence not inferred from catalogue; see actual separate readback.",
+      "historical_group_reauthored": false,
+      "proposed_families": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "retained_group_id": "R127-EZY-G-IT-DOMESTIC-2024",
+      "historical_observation_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "blob": "6bda397fa00b2ce8964fc7e8b24b9e9718b7b826",
+        "pointer": "$.records[1]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "current_parent_observation_sha": "6bda397fa00b2ce8964fc7e8b24b9e9718b7b826",
+      "whole_group_digest": "b121bbe2ca6efea17a49166b0c9d5bdeb6c6fa10b276d04ef3722459de37f228",
+      "candidate_axis": {
+        "metric": "market_share",
+        "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC Italian domestic services only, domestic departures counted once to avoid double counting; commercial scheduled/charter only",
+        "period": "2024-01-01/2024-12-31",
+        "basis": "Reported market share: Figure 57 national domestic carrier traffic discussion, quota displayed 7,7%; displayed passenger numerator 2,8 mln; denominator: 36,3 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+        "unit": "percent",
+        "value": "7.7"
+      },
+      "prior_R131_exact_bytes_display_comparison": {
+        "raw_sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+        "original_displayed_value": "7,7%",
+        "matches": true,
+        "source_url": "https://www.enac.gov.it/app/uploads/2025/07/Dati-di-traffico-2024-v.0.7_cover_c.pdf",
+        "original_locator": "Printed/physical p64, Figure 57 national domestic carrier traffic discussion; EasyJet Europe, quota, 7,7%; numerator 2,8 mln; denominator: 36,3 mln passengers; exact counting basis and conflict notes in detailed source-selector QA.",
+        "original_displayed_unit": "percent",
+        "exact_box_locator": [
+          "box",
+          64,
+          3599,
+          6343,
+          3836,
+          6346
+        ],
+        "previous_source_rights": [
+          {
+            "source_id": "R127-EZY-S-ENAC24",
+            "status": "candidate_not_admitted",
+            "rights": "Candidate statutory open-by-default basis, not a named PDF licence or researcher-granted admission: exact official Italian CAD Legislative Decree 82/2005 Article 52(2) published data/docs released open by default absent explicit licence, excluding personal data; Article 1(1)(l-ter) defines open data as including commercial re-use; Article 2(2) identifies public administrations/public entities. Official AgID final technical guidance §6.1 physical/printed p86 confirms statutory default applies without express licence, while recommending individual licences and respecting third-party rights. Dates/URLs/SHA of rights originals in manifest. ENAC PDF credits its own statistics directorate; no explicit restriction found in these PDF textual pages or ENAC landing. Only ENAC-derived aggregate public regulatory facts; no underlying airport operator records, charts/artwork or protected text copied. R123 exact original rights HOLD is not overridden: independent Source reviewer must assess statutory applicability, third-party rights, current revision and operation/audience. No named CC-BY licence claimed for ENAC PDFs.",
+            "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use."
+          }
+        ]
+      },
+      "current_catalogue_binding_index": null,
+      "exact_independently_reviewed_binding": null,
+      "designated_proposal_digest": false,
+      "stage": "No exact reviewed expression in current catalogue/policy axes; HOLD complete historical group; do not infer per-URL permission or create plan.",
+      "historical_group_reauthored": false,
+      "proposed_families": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "retained_group_id": "R127-EZY-G-IT-INTERNATIONAL-2024",
+      "historical_observation_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "blob": "6bda397fa00b2ce8964fc7e8b24b9e9718b7b826",
+        "pointer": "$.records[2]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "current_parent_observation_sha": "6bda397fa00b2ce8964fc7e8b24b9e9718b7b826",
+      "whole_group_digest": "045dcd2149d9f36bc29ac939e584d9ff35e78f858960839ff855c1e7b6d8cf99",
+      "candidate_axis": {
+        "metric": "market_share",
+        "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC international services with an airport in Italy as origin or destination, both arrivals and departures at Italian airports; commercial scheduled/charter only",
+        "period": "2024-01-01/2024-12-31",
+        "basis": "Reported market share: Figure 58 international carrier traffic discussion, quota displayed 7,5%; displayed passenger numerator 10,9 mln; denominator: 146,1 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+        "unit": "percent",
+        "value": "7.5"
+      },
+      "prior_R131_exact_bytes_display_comparison": {
+        "raw_sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+        "original_displayed_value": "7,5%",
+        "matches": true,
+        "source_url": "https://www.enac.gov.it/app/uploads/2025/07/Dati-di-traffico-2024-v.0.7_cover_c.pdf",
+        "original_locator": "Printed/physical p65, Figure 58 international carrier traffic discussion; EasyJet Europe, quota, 7,5%; numerator 10,9 mln; denominator: 146,1 mln passengers; exact counting basis and conflict notes in detailed source-selector QA.",
+        "original_displayed_unit": "percent",
+        "exact_box_locator": [
+          "box",
+          65,
+          3098,
+          5933,
+          3336,
+          5936
+        ],
+        "previous_source_rights": [
+          {
+            "source_id": "R127-EZY-S-ENAC24",
+            "status": "candidate_not_admitted",
+            "rights": "Candidate statutory open-by-default basis, not a named PDF licence or researcher-granted admission: exact official Italian CAD Legislative Decree 82/2005 Article 52(2) published data/docs released open by default absent explicit licence, excluding personal data; Article 1(1)(l-ter) defines open data as including commercial re-use; Article 2(2) identifies public administrations/public entities. Official AgID final technical guidance §6.1 physical/printed p86 confirms statutory default applies without express licence, while recommending individual licences and respecting third-party rights. Dates/URLs/SHA of rights originals in manifest. ENAC PDF credits its own statistics directorate; no explicit restriction found in these PDF textual pages or ENAC landing. Only ENAC-derived aggregate public regulatory facts; no underlying airport operator records, charts/artwork or protected text copied. R123 exact original rights HOLD is not overridden: independent Source reviewer must assess statutory applicability, third-party rights, current revision and operation/audience. No named CC-BY licence claimed for ENAC PDFs.",
+            "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use."
+          }
+        ]
+      },
+      "current_catalogue_binding_index": null,
+      "exact_independently_reviewed_binding": null,
+      "designated_proposal_digest": false,
+      "stage": "No exact reviewed expression in current catalogue/policy axes; HOLD complete historical group; do not infer per-URL permission or create plan.",
+      "historical_group_reauthored": false,
+      "proposed_families": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "retained_group_id": "R127-EZY-G-IT-LOWCOST-2024",
+      "historical_observation_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "blob": "6bda397fa00b2ce8964fc7e8b24b9e9718b7b826",
+        "pointer": "$.records[3]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "current_parent_observation_sha": "6bda397fa00b2ce8964fc7e8b24b9e9718b7b826",
+      "whole_group_digest": "9ee145f7c87e0db3d58c2355a0872126ac7ed1754eaddc87a045b6ec19849793",
+      "candidate_axis": {
+        "metric": "market_share",
+        "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC low-cost carrier passenger subset to/from Italy; domestic departures once, international arrivals and departures; source carrier classification; commercial scheduled/charter only",
+        "period": "2024-01-01/2024-12-31",
+        "basis": "Reported market share: Figure 60 – Top-5 traffico passeggeri – vettori low cost, Quota su tot displayed 12,0%; displayed passenger numerator 13.727.432; denominator: 114,2 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+        "unit": "percent",
+        "value": "12.0"
+      },
+      "prior_R131_exact_bytes_display_comparison": {
+        "raw_sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+        "original_displayed_value": "12,0%",
+        "matches": true,
+        "source_url": "https://www.enac.gov.it/app/uploads/2025/07/Dati-di-traffico-2024-v.0.7_cover_c.pdf",
+        "original_locator": "Printed/physical p68, Figure 60 – Top-5 traffico passeggeri – vettori low cost; EasyJet Europe, Quota su tot, 12,0%; numerator 13.727.432; denominator: 114,2 mln passengers; exact counting basis and conflict notes in detailed source-selector QA.",
+        "original_displayed_unit": "percent",
+        "exact_box_locator": [
+          "box",
+          68,
+          3827,
+          4418,
+          4013,
+          4421
+        ],
+        "previous_source_rights": [
+          {
+            "source_id": "R127-EZY-S-ENAC24",
+            "status": "candidate_not_admitted",
+            "rights": "Candidate statutory open-by-default basis, not a named PDF licence or researcher-granted admission: exact official Italian CAD Legislative Decree 82/2005 Article 52(2) published data/docs released open by default absent explicit licence, excluding personal data; Article 1(1)(l-ter) defines open data as including commercial re-use; Article 2(2) identifies public administrations/public entities. Official AgID final technical guidance §6.1 physical/printed p86 confirms statutory default applies without express licence, while recommending individual licences and respecting third-party rights. Dates/URLs/SHA of rights originals in manifest. ENAC PDF credits its own statistics directorate; no explicit restriction found in these PDF textual pages or ENAC landing. Only ENAC-derived aggregate public regulatory facts; no underlying airport operator records, charts/artwork or protected text copied. R123 exact original rights HOLD is not overridden: independent Source reviewer must assess statutory applicability, third-party rights, current revision and operation/audience. No named CC-BY licence claimed for ENAC PDFs.",
+            "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use."
+          }
+        ]
+      },
+      "current_catalogue_binding_index": 42,
+      "exact_independently_reviewed_binding": {
+        "subject": "easyJet plc",
+        "field": "low_cost_carrier_market_share",
+        "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC low-cost carrier passenger subset to/from Italy; domestic departures once, international arrivals and departures; source carrier classification; commercial scheduled/charter only",
+        "period": "2024-01-01/2024-12-31",
+        "basis": "Reported market share: Figure 60 – Top-5 traffico passeggeri – vettori low cost, Quota su tot displayed 12,0%; displayed passenger numerator 13.727.432; denominator: 114,2 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+        "unit": "percent",
+        "url": "https://www.enac.gov.it/app/uploads/2025/07/Dati-di-traffico-2024-v.0.7_cover_c.pdf",
+        "sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+        "format": "pdf",
+        "selector": [
+          "box",
+          68,
+          3825,
+          4418,
+          4014,
+          4421
+        ],
+        "context": [
+          [
+            [
+              "box",
+              68,
+              864,
+              4418,
+              1341,
+              4421
+            ],
+            "EasyJet Europe"
+          ],
+          [
+            [
+              "box",
+              68,
+              3691,
+              3911,
+              4142,
+              3914
+            ],
+            "Quota su tot"
+          ],
+          [
+            [
+              "box",
+              68,
+              3063,
+              1227,
+              3861,
+              1230
+            ],
+            "vettori low cost"
+          ],
+          [
+            [
+              "box",
+              1,
+              593,
+              1724,
+              1695,
+              1727
+            ],
+            "2024"
+          ],
+          [
+            [
+              "box",
+              68,
+              4587,
+              1227,
+              4865,
+              1230
+            ],
+            "114,2"
+          ],
+          [
+            [
+              "box",
+              68,
+              2756,
+              4418,
+              3094,
+              4421
+            ],
+            "13.727.432"
+          ]
+        ],
+        "review_ref": "r127-enac-independent-original-review-20270102",
+        "locator": "ENAC Dati di traffico 2024, p68, EasyJet Europe carrier row, Quota su tot; numerator 13.727.432; denominator 114,2 million passengers. See original methodology and carrier classification."
+      },
+      "designated_proposal_digest": false,
+      "stage": "Independently reviewed exact whole-group source and semantic binding in merged #866. Current live per-group Source, append/replay and served/certification evidence not inferred from catalogue; see actual separate readback.",
+      "historical_group_reauthored": false,
+      "proposed_families": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "retained_group_id": "R127-EZY-G-IT-DOMESTIC-2025",
+      "historical_observation_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "blob": "6bda397fa00b2ce8964fc7e8b24b9e9718b7b826",
+        "pointer": "$.records[4]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "current_parent_observation_sha": "6bda397fa00b2ce8964fc7e8b24b9e9718b7b826",
+      "whole_group_digest": "b7ed7273216ff6e314ee45aa1d89a3681aeed9477e98864000f45326fe00f513",
+      "candidate_axis": {
+        "metric": "market_share",
+        "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC Italian domestic services only, domestic departures counted once to avoid double counting; commercial scheduled/charter only",
+        "period": "2025-01-01/2025-12-31",
+        "basis": "Reported market share: Figure 51 national domestic carrier traffic discussion, quota displayed 6,8%; displayed passenger numerator 2,5 mln; denominator: 36,2 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+        "unit": "percent",
+        "value": "6.8"
+      },
+      "prior_R131_exact_bytes_display_comparison": {
+        "raw_sha256": "f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729",
+        "original_displayed_value": "6,8%",
+        "matches": true,
+        "source_url": "https://www.enac.gov.it/app/uploads/2026/05/Dati-di-traffico-2025-v.0.7.pdf",
+        "original_locator": "Printed/physical p63, Figure 51 national domestic carrier traffic discussion; EasyJet Europe, quota, 6,8%; numerator 2,5 mln; denominator: 36,2 mln passengers; exact counting basis and conflict notes in detailed source-selector QA.",
+        "original_displayed_unit": "percent",
+        "exact_box_locator": [
+          "box",
+          63,
+          4334,
+          6779,
+          4572,
+          6782
+        ],
+        "previous_source_rights": [
+          {
+            "source_id": "R127-EZY-S-ENAC25",
+            "status": "candidate_not_admitted",
+            "rights": "Candidate statutory open-by-default basis, not a named PDF licence or researcher-granted admission: exact official Italian CAD Legislative Decree 82/2005 Article 52(2) published data/docs released open by default absent explicit licence, excluding personal data; Article 1(1)(l-ter) defines open data as including commercial re-use; Article 2(2) identifies public administrations/public entities. Official AgID final technical guidance §6.1 physical/printed p86 confirms statutory default applies without express licence, while recommending individual licences and respecting third-party rights. Dates/URLs/SHA of rights originals in manifest. ENAC PDF credits its own statistics directorate; no explicit restriction found in these PDF textual pages or ENAC landing. Only ENAC-derived aggregate public regulatory facts; no underlying airport operator records, charts/artwork or protected text copied. R123 exact original rights HOLD is not overridden: independent Source reviewer must assess statutory applicability, third-party rights, current revision and operation/audience. No named CC-BY licence claimed for ENAC PDFs.",
+            "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use."
+          }
+        ]
+      },
+      "current_catalogue_binding_index": null,
+      "exact_independently_reviewed_binding": null,
+      "designated_proposal_digest": false,
+      "stage": "No exact reviewed expression in current catalogue/policy axes; HOLD complete historical group; do not infer per-URL permission or create plan.",
+      "historical_group_reauthored": false,
+      "proposed_families": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "retained_group_id": "R127-EZY-G-IT-INTERNATIONAL-2025",
+      "historical_observation_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "blob": "6bda397fa00b2ce8964fc7e8b24b9e9718b7b826",
+        "pointer": "$.records[5]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "current_parent_observation_sha": "6bda397fa00b2ce8964fc7e8b24b9e9718b7b826",
+      "whole_group_digest": "11d5bbc0c6538538d2971563053acfb7d9a798710520eff62ca2187f391daf75",
+      "candidate_axis": {
+        "metric": "market_share",
+        "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC international services with an airport in Italy as origin or destination, both arrivals and departures at Italian airports; commercial scheduled/charter only",
+        "period": "2025-01-01/2025-12-31",
+        "basis": "Reported market share: Figure 52 international carrier traffic discussion, quota displayed 7,8%; displayed passenger numerator 12,3 mln; denominator: 157,2 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+        "unit": "percent",
+        "value": "7.8"
+      },
+      "prior_R131_exact_bytes_display_comparison": {
+        "raw_sha256": "f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729",
+        "original_displayed_value": "7,8%",
+        "matches": true,
+        "source_url": "https://www.enac.gov.it/app/uploads/2026/05/Dati-di-traffico-2025-v.0.7.pdf",
+        "original_locator": "Printed/physical p64, Figure 52 international carrier traffic discussion; EasyJet Europe, quota, 7,8%; numerator 12,3 mln; denominator: 157,2 mln passengers; exact counting basis and conflict notes in detailed source-selector QA.",
+        "original_displayed_unit": "percent",
+        "exact_box_locator": [
+          "box",
+          64,
+          2691,
+          6150,
+          2930,
+          6153
+        ],
+        "previous_source_rights": [
+          {
+            "source_id": "R127-EZY-S-ENAC25",
+            "status": "candidate_not_admitted",
+            "rights": "Candidate statutory open-by-default basis, not a named PDF licence or researcher-granted admission: exact official Italian CAD Legislative Decree 82/2005 Article 52(2) published data/docs released open by default absent explicit licence, excluding personal data; Article 1(1)(l-ter) defines open data as including commercial re-use; Article 2(2) identifies public administrations/public entities. Official AgID final technical guidance §6.1 physical/printed p86 confirms statutory default applies without express licence, while recommending individual licences and respecting third-party rights. Dates/URLs/SHA of rights originals in manifest. ENAC PDF credits its own statistics directorate; no explicit restriction found in these PDF textual pages or ENAC landing. Only ENAC-derived aggregate public regulatory facts; no underlying airport operator records, charts/artwork or protected text copied. R123 exact original rights HOLD is not overridden: independent Source reviewer must assess statutory applicability, third-party rights, current revision and operation/audience. No named CC-BY licence claimed for ENAC PDFs.",
+            "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use."
+          }
+        ]
+      },
+      "current_catalogue_binding_index": null,
+      "exact_independently_reviewed_binding": null,
+      "designated_proposal_digest": false,
+      "stage": "No exact reviewed expression in current catalogue/policy axes; HOLD complete historical group; do not infer per-URL permission or create plan.",
+      "historical_group_reauthored": false,
+      "proposed_families": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "retained_group_id": "R127-EZY-G-IT-LOWCOST-2025",
+      "historical_observation_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+        "blob": "6bda397fa00b2ce8964fc7e8b24b9e9718b7b826",
+        "pointer": "$.records[6]",
+        "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+      },
+      "current_parent_observation_sha": "6bda397fa00b2ce8964fc7e8b24b9e9718b7b826",
+      "whole_group_digest": "dad384000a8dfb7fc95ed6db7a7a76d32ef9c2ab5c2180f2a9635780d6b2a66f",
+      "candidate_axis": {
+        "metric": "market_share",
+        "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC low-cost carrier passenger subset to/from Italy; domestic departures once, international arrivals and departures; source carrier classification; commercial scheduled/charter only",
+        "period": "2025-01-01/2025-12-31",
+        "basis": "Reported market share: Figure 54 – Top-5 traffico passeggeri – vettori low cost, Quota su tot displayed 12,1%; displayed passenger numerator 14.731.109; denominator: 121,7 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+        "unit": "percent",
+        "value": "12.1"
+      },
+      "prior_R131_exact_bytes_display_comparison": {
+        "raw_sha256": "f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729",
+        "original_displayed_value": "12,1%",
+        "matches": true,
+        "source_url": "https://www.enac.gov.it/app/uploads/2026/05/Dati-di-traffico-2025-v.0.7.pdf",
+        "original_locator": "Printed/physical p67, Figure 54 – Top-5 traffico passeggeri – vettori low cost; EasyJet Europe, Quota su tot, 12,1%; numerator 14.731.109; denominator: 121,7 mln passengers; exact counting basis and conflict notes in detailed source-selector QA.",
+        "original_displayed_unit": "percent",
+        "exact_box_locator": [
+          "box",
+          67,
+          3827,
+          5065,
+          4013,
+          5068
+        ],
+        "previous_source_rights": [
+          {
+            "source_id": "R127-EZY-S-ENAC25",
+            "status": "candidate_not_admitted",
+            "rights": "Candidate statutory open-by-default basis, not a named PDF licence or researcher-granted admission: exact official Italian CAD Legislative Decree 82/2005 Article 52(2) published data/docs released open by default absent explicit licence, excluding personal data; Article 1(1)(l-ter) defines open data as including commercial re-use; Article 2(2) identifies public administrations/public entities. Official AgID final technical guidance §6.1 physical/printed p86 confirms statutory default applies without express licence, while recommending individual licences and respecting third-party rights. Dates/URLs/SHA of rights originals in manifest. ENAC PDF credits its own statistics directorate; no explicit restriction found in these PDF textual pages or ENAC landing. Only ENAC-derived aggregate public regulatory facts; no underlying airport operator records, charts/artwork or protected text copied. R123 exact original rights HOLD is not overridden: independent Source reviewer must assess statutory applicability, third-party rights, current revision and operation/audience. No named CC-BY licence claimed for ENAC PDFs.",
+            "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use."
+          }
+        ]
+      },
+      "current_catalogue_binding_index": 43,
+      "exact_independently_reviewed_binding": {
+        "subject": "easyJet plc",
+        "field": "low_cost_carrier_market_share",
+        "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC low-cost carrier passenger subset to/from Italy; domestic departures once, international arrivals and departures; source carrier classification; commercial scheduled/charter only",
+        "period": "2025-01-01/2025-12-31",
+        "basis": "Reported market share: Figure 54 – Top-5 traffico passeggeri – vettori low cost, Quota su tot displayed 12,1%; displayed passenger numerator 14.731.109; denominator: 121,7 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+        "unit": "percent",
+        "url": "https://www.enac.gov.it/app/uploads/2026/05/Dati-di-traffico-2025-v.0.7.pdf",
+        "sha256": "f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729",
+        "format": "pdf",
+        "selector": [
+          "box",
+          67,
+          3826,
+          5065,
+          4015,
+          5068
+        ],
+        "context": [
+          [
+            [
+              "box",
+              67,
+              864,
+              5065,
+              1341,
+              5068
+            ],
+            "EasyJet Europe"
+          ],
+          [
+            [
+              "box",
+              67,
+              3691,
+              4289,
+              4143,
+              4292
+            ],
+            "Quota su tot"
+          ],
+          [
+            [
+              "box",
+              67,
+              3064,
+              1268,
+              3861,
+              1271
+            ],
+            "vettori low cost"
+          ],
+          [
+            [
+              "box",
+              22,
+              3531,
+              971,
+              3941,
+              974
+            ],
+            "2025"
+          ],
+          [
+            [
+              "box",
+              67,
+              4586,
+              1268,
+              4865,
+              1271
+            ],
+            "121,7"
+          ],
+          [
+            [
+              "box",
+              67,
+              2756,
+              5065,
+              3094,
+              5068
+            ],
+            "14.731.109"
+          ]
+        ],
+        "review_ref": "r127-enac-independent-original-review-20270102",
+        "locator": "ENAC Dati di traffico 2025, p67, EasyJet Europe carrier row, Quota su tot; numerator 14.731.109; denominator 121,7 million passengers. See original methodology and carrier classification."
+      },
+      "designated_proposal_digest": false,
+      "stage": "Independently reviewed exact whole-group source and semantic binding in merged #866. Current live per-group Source, append/replay and served/certification evidence not inferred from catalogue; see actual separate readback.",
+      "historical_group_reauthored": false,
+      "proposed_families": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ]
+    }
+  ],
+  "counts": {
+    "retained_groups_reconciled": 7,
+    "exact_independent_catalogue_bindings_observed": 3,
+    "without_exact_plan": 4,
+    "new_group_rows": 0,
+    "new_source_acquisition_count": 0
+  },
+  "qualification": "The independent reviewed proof and source category transition preceded or occurred outside research. Three archived candidate groups linked exactly, four unreviewed axes remain HOLD. No researcher authoring of a reviewer catalogue. Current actual production receipts separate; no certification claim."
+}

@@ -1,0 +1,762 @@
+{
+  "run_index": 106,
+  "wave": 7,
+  "slot_local": "2027-01-01T14:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+  "exact_expected_parent": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only; #829 proposed calibration only, no independent approval, no Source/canonical/model/served/production/certification or integration action. Ongoing owner direction.",
+  "sources": [
+    {
+      "source_id": "R106-UKG-S-tna24",
+      "url": "https://assets.publishing.service.gov.uk/media/66a11d5049b9c0597fdb0443/The_National_Archives_Annual_Report_and_Accounts_2023-24_Web_Accessible.pdf",
+      "sha256": "dde3ee171167559d3f402b436546b2aac5e37a89dd0e901b9801759b5b90725b",
+      "original_url": "https://assets.publishing.service.gov.uk/media/66a11d5049b9c0597fdb0443/The_National_Archives_Annual_Report_and_Accounts_2023-24_Web_Accessible.pdf",
+      "original_sha256": "dde3ee171167559d3f402b436546b2aac5e37a89dd0e901b9801759b5b90725b",
+      "publisher": "The National Archives",
+      "original_title": "The National Archives Annual report and accounts 2023/2024",
+      "document_date": "2024-07-24",
+      "document_date_basis": "Accounting Officer signed Statement of Financial Position (printed and PDF p120) on 2024-07-24; ordered printed 2024-07-25; publisher landing page published 2024-07-25",
+      "publication_date": "2024-07-25",
+      "landing_url": "https://www.gov.uk/government/publications/the-national-archives-annual-report-and-accounts-2023-to-2024",
+      "reporting_period": "2023-04-01/2024-03-31; comparator columns and explicitly cited calendar-year KPIs separate",
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts; Advisory Council annual report annex not counted separately",
+      "section_or_page_locator": "Exact locations inside linked groups/context; publisher copyright notice reviewed.",
+      "location": "Exact printed/PDF page or numbered section in linked records/context.",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T14:07:42.663389+00:00",
+      "bytes": 9318607,
+      "http_status": 200,
+      "rights": "Crown copyright 2024, OGL v3.0 except exclusions (printed/PDF p4); no owner-granted CIOS Source operation, purpose, audience, lifecycle or admission assumed.",
+      "operation": "Public clean original GET, local analysis of public report, only facts/paraphrase and provenance retained; owner decision not inferred",
+      "source_operation": "Public clean original GET and local candidate research; no protected raw copied to research PR",
+      "source_status": "candidate_not_admitted",
+      "lifecycle": "No exact URL or digest match in available R106 comparator (including prior held screen); current owner operation/rights/withdrawal and audience unverified; no lifecycle or eligibility inferred. Mutable HTML revision exact digest pinned.",
+      "limitations": "Annual TNA statutory accounts, not DCMS consolidated results or GVA. Scope/classification breaks, one-off licensing, accessibility, budget basis and contract values held as linked. Monetary and structured data only at explicit locators.",
+      "exact_original_sha256_rechecked": true,
+      "raw_original_not_persisted": true,
+      "linked_candidate_and_context_ids": [
+        "R106-UKG-F2024-A",
+        "R106-UKG-F2024-B",
+        "R106-UKG-F2024-C",
+        "R106-UKG-F2024-D",
+        "R106-UKG-F2024-E",
+        "R106-UKG-F2024-F",
+        "R106-UKG-F2024-G",
+        "R106-UKG-F2024-H",
+        "R106-UKG-F2024-J",
+        "R106-UKG-FCY2023-K",
+        "R106-UKG-C03",
+        "R106-UKG-C04",
+        "R106-UKG-C05",
+        "R106-UKG-C06",
+        "R106-UKG-C11",
+        "R106-UKG-C12"
+      ],
+      "binding_candidate": "existing UK Central Government Industry Twin enabling role only; independent exact TNA canonical identity/scope and evidence binding open",
+      "independent_source_admission": "open; no owner permission or admission"
+    },
+    {
+      "source_id": "R106-UKG-S-tna25",
+      "url": "https://assets.publishing.service.gov.uk/media/687a5dc25f0f5104b9806ba9/annual-report-and-accounts-2024-25__1_.pdf",
+      "sha256": "df104a371fb769a835a75811b5d1721d097e3150962bcf6002db5a124eb8c709",
+      "original_url": "https://assets.publishing.service.gov.uk/media/687a5dc25f0f5104b9806ba9/annual-report-and-accounts-2024-25__1_.pdf",
+      "original_sha256": "df104a371fb769a835a75811b5d1721d097e3150962bcf6002db5a124eb8c709",
+      "publisher": "The National Archives",
+      "original_title": "The National Archives Annual report and accounts 2024/2025",
+      "document_date": "2025-07-16",
+      "document_date_basis": "Accounting Officer signed Statement of Financial Position (printed and PDF p95) on 2025-07-16; ordered printed 2025-07-17; publisher landing page published 2025-07-18",
+      "publication_date": "2025-07-18",
+      "landing_url": "https://www.gov.uk/government/publications/the-national-archives-annual-report-and-accounts-2024-25",
+      "reporting_period": "2024-04-01/2025-03-31; comparator columns and explicitly cited calendar-year KPIs separate",
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts; Advisory Council annual report annex not counted separately",
+      "section_or_page_locator": "Exact locations inside linked groups/context; publisher copyright notice reviewed.",
+      "location": "Exact printed/PDF page or numbered section in linked records/context.",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T14:07:41.519469+00:00",
+      "bytes": 4139725,
+      "http_status": 200,
+      "rights": "Crown copyright 2025, OGL v3.0 except exclusions (printed/PDF p4); no owner-granted CIOS Source operation, purpose, audience, lifecycle or admission assumed.",
+      "operation": "Public clean original GET, local analysis of public report, only facts/paraphrase and provenance retained; owner decision not inferred",
+      "source_operation": "Public clean original GET and local candidate research; no protected raw copied to research PR",
+      "source_status": "candidate_not_admitted",
+      "lifecycle": "No exact URL or digest match in available R106 comparator (including prior held screen); current owner operation/rights/withdrawal and audience unverified; no lifecycle or eligibility inferred. Mutable HTML revision exact digest pinned.",
+      "limitations": "Annual TNA statutory accounts, not DCMS consolidated results or GVA. Scope/classification breaks, one-off licensing, accessibility, budget basis and contract values held as linked. Monetary and structured data only at explicit locators.",
+      "exact_original_sha256_rechecked": true,
+      "raw_original_not_persisted": true,
+      "linked_candidate_and_context_ids": [
+        "R106-UKG-F2025-A",
+        "R106-UKG-F2025-B",
+        "R106-UKG-F2025-C",
+        "R106-UKG-F2025-D",
+        "R106-UKG-F2025-E",
+        "R106-UKG-F2025-F",
+        "R106-UKG-F2025-G",
+        "R106-UKG-F2025-H",
+        "R106-UKG-F2025-J",
+        "R106-UKG-C02",
+        "R106-UKG-C03",
+        "R106-UKG-C04",
+        "R106-UKG-C05",
+        "R106-UKG-C06",
+        "R106-UKG-C08",
+        "R106-UKG-C10",
+        "R106-UKG-C11",
+        "R106-UKG-C12",
+        "R106-UKG-C13"
+      ],
+      "binding_candidate": "existing UK Central Government Industry Twin enabling role only; independent exact TNA canonical identity/scope and evidence binding open",
+      "independent_source_admission": "open; no owner permission or admission"
+    },
+    {
+      "source_id": "R106-UKG-S-tna26",
+      "url": "https://assets.publishing.service.gov.uk/media/6a58d7b4908b618a53702f07/The_National_Archives_Annual_report_and_accounts_2025-26.pdf",
+      "sha256": "4ef5569999686abbc343ee88178c88cfba877a9c22b36352aa41805c6bf07ffc",
+      "original_url": "https://assets.publishing.service.gov.uk/media/6a58d7b4908b618a53702f07/The_National_Archives_Annual_report_and_accounts_2025-26.pdf",
+      "original_sha256": "4ef5569999686abbc343ee88178c88cfba877a9c22b36352aa41805c6bf07ffc",
+      "publisher": "The National Archives (Department for Culture, Media and Sport GOV.UK publication)",
+      "original_title": "The National Archives Annual report and accounts 2025/2026",
+      "document_date": "2026-07-09",
+      "document_date_basis": "Accounting Officer signed Statement of Financial Position (printed and PDF p100) on 2026-07-09; ordered printed 2026-07-14; publisher landing page published 2026-07-16",
+      "publication_date": "2026-07-16",
+      "landing_url": "https://www.gov.uk/government/publications/the-national-archives-annual-report-and-accounts-2025-to-2026",
+      "reporting_period": "2025-04-01/2026-03-31; comparator columns and explicitly cited calendar-year KPIs separate",
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts; Advisory Council annual report annex not counted separately",
+      "section_or_page_locator": "Exact locations inside linked groups/context; publisher copyright notice reviewed.",
+      "location": "Exact printed/PDF page or numbered section in linked records/context.",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T14:07:42.480587+00:00",
+      "bytes": 3968814,
+      "http_status": 200,
+      "rights": "Crown copyright 2026, OGL v3.0 except exclusions (printed/PDF p4); no owner-granted CIOS Source operation, purpose, audience, lifecycle or admission assumed.",
+      "operation": "Public clean original GET, local analysis of public report, only facts/paraphrase and provenance retained; owner decision not inferred",
+      "source_operation": "Public clean original GET and local candidate research; no protected raw copied to research PR",
+      "source_status": "candidate_not_admitted",
+      "lifecycle": "No exact URL or digest match in available R106 comparator (including prior held screen); current owner operation/rights/withdrawal and audience unverified; no lifecycle or eligibility inferred. Mutable HTML revision exact digest pinned.",
+      "limitations": "Annual TNA statutory accounts, not DCMS consolidated results or GVA. Scope/classification breaks, one-off licensing, accessibility, budget basis and contract values held as linked. Monetary and structured data only at explicit locators.",
+      "exact_original_sha256_rechecked": true,
+      "raw_original_not_persisted": true,
+      "linked_candidate_and_context_ids": [
+        "R106-UKG-F2026-A",
+        "R106-UKG-F2026-B",
+        "R106-UKG-F2026-C",
+        "R106-UKG-F2026-D",
+        "R106-UKG-F2026-E",
+        "R106-UKG-F2026-F",
+        "R106-UKG-F2026-G",
+        "R106-UKG-F2026-H",
+        "R106-UKG-F2026-J",
+        "R106-UKG-FCY2024-K",
+        "R106-UKG-FCY2025-K",
+        "R106-UKG-C01",
+        "R106-UKG-C02",
+        "R106-UKG-C03",
+        "R106-UKG-C04",
+        "R106-UKG-C05",
+        "R106-UKG-C06",
+        "R106-UKG-C07",
+        "R106-UKG-C08",
+        "R106-UKG-C09",
+        "R106-UKG-C10",
+        "R106-UKG-C11",
+        "R106-UKG-C12",
+        "R106-UKG-C13",
+        "R106-UKG-C14",
+        "R106-UKG-C15",
+        "R106-UKG-C16"
+      ],
+      "binding_candidate": "existing UK Central Government Industry Twin enabling role only; independent exact TNA canonical identity/scope and evidence binding open",
+      "independent_source_admission": "open; no owner permission or admission"
+    },
+    {
+      "source_id": "R106-UKG-S-framework",
+      "url": "https://www.gov.uk/government/publications/the-national-archives-framework-document-2026-to-2029/the-national-archives-framework-document-2026-to-2029",
+      "sha256": "66377a40b7d180cb0fb9395bf24fc22475740525dd8ac9b0fd789e09b4be4cd4",
+      "original_url": "https://www.gov.uk/government/publications/the-national-archives-framework-document-2026-to-2029/the-national-archives-framework-document-2026-to-2029",
+      "original_sha256": "66377a40b7d180cb0fb9395bf24fc22475740525dd8ac9b0fd789e09b4be4cd4",
+      "publisher": "Department for Digital, Culture, Media and Sport as displayed",
+      "original_title": "The National Archives framework document 2026 to 2029",
+      "document_date": "2026-10-30",
+      "document_date_basis": "Page header: Updated 30 October 2026 (exact capture revision); original framework signature dates not assumed",
+      "publication_date": "2026-10-30",
+      "landing_url": "https://www.gov.uk/government/publications/the-national-archives-framework-document-2026-to-2029/the-national-archives-framework-document-2026-to-2029",
+      "reporting_period": "2026 to 2029 framework; 2025–2030 strategic priorities §6; published/update date not FY actual",
+      "scope": "DCMS/TNA governance framework incl conditional public-sector subsidiaries/JVs; King’s Printer for Scotland arrangement expressly outside (§5.1)",
+      "section_or_page_locator": "Exact locations inside linked groups/context; publisher copyright notice reviewed.",
+      "location": "Exact printed/PDF page or numbered section in linked records/context.",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T14:10:47.337519+00:00",
+      "bytes": 217976,
+      "http_status": 200,
+      "rights": "Crown copyright 2026 OGL v3.0 except exclusions (licence notice); no owner-granted CIOS Source operation, purpose, audience, lifecycle or admission assumed.",
+      "operation": "Public clean original GET, local analysis of public report, only facts/paraphrase and provenance retained; owner decision not inferred",
+      "source_operation": "Public clean original GET and local candidate research; no protected raw copied to research PR",
+      "source_status": "candidate_not_admitted",
+      "lifecycle": "No exact URL or digest match in available R106 comparator (including prior held screen); current owner operation/rights/withdrawal and audience unverified; no lifecycle or eligibility inferred. Mutable HTML revision exact digest pinned.",
+      "limitations": "Current captured policy framework, not a statutory grant of new powers, official SIC classification, audited performance or supplier contract.",
+      "exact_original_sha256_rechecked": true,
+      "raw_original_not_persisted": true,
+      "linked_candidate_and_context_ids": [
+        "R106-UKG-C01",
+        "R106-UKG-C02",
+        "R106-UKG-C10",
+        "R106-UKG-C14",
+        "R106-UKG-C15"
+      ],
+      "binding_candidate": "existing UK Central Government Industry Twin enabling role only; independent exact TNA canonical identity/scope and evidence binding open",
+      "independent_source_admission": "open; no owner permission or admission"
+    }
+  ],
+  "deduplicated_exact_revision_pairs": [
+    {
+      "source_id": "R106-UKG-S-tna24",
+      "url": "https://assets.publishing.service.gov.uk/media/66a11d5049b9c0597fdb0443/The_National_Archives_Annual_Report_and_Accounts_2023-24_Web_Accessible.pdf",
+      "sha256": "dde3ee171167559d3f402b436546b2aac5e37a89dd0e901b9801759b5b90725b"
+    },
+    {
+      "source_id": "R106-UKG-S-tna25",
+      "url": "https://assets.publishing.service.gov.uk/media/687a5dc25f0f5104b9806ba9/annual-report-and-accounts-2024-25__1_.pdf",
+      "sha256": "df104a371fb769a835a75811b5d1721d097e3150962bcf6002db5a124eb8c709"
+    },
+    {
+      "source_id": "R106-UKG-S-tna26",
+      "url": "https://assets.publishing.service.gov.uk/media/6a58d7b4908b618a53702f07/The_National_Archives_Annual_report_and_accounts_2025-26.pdf",
+      "sha256": "4ef5569999686abbc343ee88178c88cfba877a9c22b36352aa41805c6bf07ffc"
+    },
+    {
+      "source_id": "R106-UKG-S-framework",
+      "url": "https://www.gov.uk/government/publications/the-national-archives-framework-document-2026-to-2029/the-national-archives-framework-document-2026-to-2029",
+      "sha256": "66377a40b7d180cb0fb9395bf24fc22475740525dd8ac9b0fd789e09b4be4cd4"
+    }
+  ],
+  "capture_attempts": [
+    {
+      "attempted_url": "https://www.gov.uk/government/publications/the-national-archives-annual-report-and-accounts-2023-to-2024",
+      "outcome": "exact public original HTTP 200",
+      "source_id": "R106-UKG-S-tna24",
+      "caveat": "No admission; exact original revision captured"
+    },
+    {
+      "attempted_url": "https://www.gov.uk/government/publications/the-national-archives-annual-report-and-accounts-2024-25",
+      "outcome": "exact public original HTTP 200",
+      "source_id": "R106-UKG-S-tna25",
+      "caveat": "No admission; exact original revision captured"
+    },
+    {
+      "attempted_url": "https://www.gov.uk/government/publications/the-national-archives-annual-report-and-accounts-2025-to-2026",
+      "outcome": "exact public original HTTP 200",
+      "source_id": "R106-UKG-S-tna26",
+      "caveat": "No admission; exact original revision captured"
+    },
+    {
+      "attempted_url": "https://www.gov.uk/government/publications/the-national-archives-framework-document-2026-to-2029/the-national-archives-framework-document-2026-to-2029",
+      "outcome": "exact public original HTTP 200",
+      "source_id": "R106-UKG-S-framework",
+      "caveat": "No admission; exact original revision captured"
+    },
+    {
+      "attempted_url": "https://www.nationalarchives.gov.uk/freedom-of-information/performance-and-steps-for-improvement/",
+      "outcome": "HTTP Error 403: Forbidden",
+      "source_id": null,
+      "caveat": "No alternate/redirect query; no raw published; held original unavailable"
+    }
+  ],
+  "source_screen_by_alias": {
+    "R106-UKG-S-tna24": {
+      "pairs": {
+        "positions": 1179,
+        "url_matches": 0,
+        "sha256_matches": 0
+      },
+      "cross": {
+        "positions": 31953,
+        "url_matches": 0,
+        "sha256_matches": 0
+      },
+      "holds": {
+        "positions": 36522,
+        "url_matches": 0,
+        "sha256_matches": 0
+      }
+    },
+    "R106-UKG-S-tna25": {
+      "pairs": {
+        "positions": 1179,
+        "url_matches": 0,
+        "sha256_matches": 0
+      },
+      "cross": {
+        "positions": 31953,
+        "url_matches": 0,
+        "sha256_matches": 0
+      },
+      "holds": {
+        "positions": 36522,
+        "url_matches": 0,
+        "sha256_matches": 0
+      }
+    },
+    "R106-UKG-S-tna26": {
+      "pairs": {
+        "positions": 1179,
+        "url_matches": 0,
+        "sha256_matches": 0
+      },
+      "cross": {
+        "positions": 31953,
+        "url_matches": 0,
+        "sha256_matches": 0
+      },
+      "holds": {
+        "positions": 36522,
+        "url_matches": 0,
+        "sha256_matches": 0
+      }
+    },
+    "R106-UKG-S-framework": {
+      "pairs": {
+        "positions": 1179,
+        "url_matches": 0,
+        "sha256_matches": 0
+      },
+      "cross": {
+        "positions": 31953,
+        "url_matches": 0,
+        "sha256_matches": 0
+      },
+      "holds": {
+        "positions": 36522,
+        "url_matches": 0,
+        "sha256_matches": 0
+      }
+    }
+  },
+  "held_and_missing_worklist": [
+    {
+      "id": "R106-UKG-C06",
+      "issue": "Physical accessions FY24 469694 pieces, 3168m explicitly excluding special projects including MOD; FY25 1098969 and 5980.37m and FY26 1192702 and 5436.14m reported inclusive of MOD project. FY25 footnote describes prior year MOD shares despite reported comparator from exclusion basis; do not infer corrections, total growth or precise MOD count. FY25 table labels calendar-year FOI as annual ranges (2024-25 and 2023-24) despite footnote comparison in 2024; use FY26 explicit CY2024 and FY24 explicit CY2023 disclosures (not FY label). Independent original Cabinet Office statistical review remains needed."
+    },
+    {
+      "id": "R106-UKG-C12",
+      "issue": "Year-end minimum contractual future lease receipts FY24/25/26 GBP0.361m/0.400m/2.224m; not realized income and kept in context. At FY24 FM extension disclosed £1.66m to Dec 2024; FY25 extension £0.974m to Aug 2025; FY26 new multiyear building-security £4.4m scheduled until Aug 2030 and total FM £12.4m until Aug 2032. These are dated report states, vendor names absent, not actual cash payments. Microsoft licence contract quoted at £1.01m FY25 vs £0.592m FY26 with same August 2027 end; basis (remaining vs total/variation) unclarified. No correction or current supplier contract claim, do not add these values to remaining commitment table. Deepstore is facility named in FY26, no assumed legal lessor/contract identity. Exact procurement award/contract IDs, current dates and extensions held."
+    },
+    {
+      "id": "R106-UKG-C13",
+      "issue": "FY25 p27 budget table prints £000 header but values/narrative use scale in millions (£47.0m RDEL, £54.4m total DEL), and FY26 p34 prior-year capital expense comparison states £7.9m while FY25 p27 reports £7.4m capital outturn. Could reflect base/definition difference; do not normalize or correct budget/capital trend without audited SoPS and evidence of restatement. FY26 net operating expense £52.510m differs from RDEL £52.428m; no conflation. Independent original reconciliation of statement-to-Supply and exact metrics required."
+    },
+    {
+      "id": "R106-UKG-C17",
+      "issue": "Search for latest FY27 actual/interim accounts found FY26 ARA and Oct 2026 governance revision but no comparable interim financial actual. TNA public FOI performance page direct original request returned HTTP 403; do not rely on search snippets or use alternate/suppressed paths. No conclusion that interim figures are nonexistent. Full current role census, current Source lifecycle/rights and exact identity of named counterparties, contracts and operational milestones not independently assessed. ONS query workbook remains held, no fetch."
+    }
+  ],
+  "group_location_basis_and_limitations": [
+    {
+      "group_id": "R106-UKG-F2024-A",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna24",
+          "location": "Printed and PDF p119: Statement of comprehensive net expenditure; current year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2023-04-01/2024-03-31",
+      "limitations": "Revenue credits negative as presented; operating funds and net expense not UK GVA. FY25/26 loss on disposal separately reported in statement, omitted from this selected subtotal series; FY26 RDEL not equal net operating expenditure.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2024-B",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna24",
+          "location": "Printed and PDF p120: Statement of financial position, 31 March closing balances; current year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2023-04-01/2024-03-31",
+      "limitations": "Assets and obligations at year end. Heritage collections unvalued/not in carrying amounts, not GVA; no implied asset market valuation.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2024-C",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna24",
+          "location": "Printed and PDF p121: Statement of cash flows, annual flows; current year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2023-04-01/2024-03-31",
+      "limitations": "Financing is voted public Supply, not revenue. 2025/26 capital donations included in investing net figure (+£0.144m/+£0.256m), not additional capex. Do not aggregate with sponsor spending.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2024-D",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna24",
+          "location": "Printed and PDF p131: Operating expenditure note: selected staff, supplier cost, grant and depreciation breakdown; current year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2023-04-01/2024-03-31",
+      "limitations": "These are expenditure components, not incremental to total, not individual purchase/award/contract amounts or named vendor spend.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2024-E",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna24",
+          "location": "Printed and PDF p134: Income note; positive revenue and other income breakdown; current year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2023-04-01/2024-03-31",
+      "limitations": "Income shown positively in note, opposite SoCNE cost credits, not double-counted; £2.2m FY25 one-off Ancestry licensing resale clarified FY26 Note 3. Other income includes recharges and grants; not value added.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2024-F",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna24",
+          "location": "Printed and PDF p147: Future financial commitments; date-specific contractual obligations (not actual cash forecasts); current year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2023-04-01/2024-03-31",
+      "limitations": "Remaining disclosed non-cancellable payments at 31 March (not leases/PFI in commitment table); actual contractual obligation balance, not actual future payments or forecast. Beyond-five-year dash FY24/25 omitted. Prospective operating lease receipts separately in context. Contracts and terms dated; not current award or supplier identity.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2024-G",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna24",
+          "location": "Printed and PDF p100: audited table of average FTE persons employed, total current-year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2023-04-01/2024-03-31",
+      "limitations": "Average FTE not closing headcount. Other staff and capital projects included. Subareas separately in context, not additional workforce.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2024-H",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna24",
+          "location": "Printed and PDF p99: workforce breakdown, staff numbers headcount at reporting date"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2024-03-31",
+      "limitations": "Closing headcount distinct from period FTE.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2024-J",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna24",
+          "location": "Printed and PDF p51: input indicators, time to deliver original records on site"
+        }
+      ],
+      "scope": "The National Archives, on-site original records delivery service",
+      "period": "2023-04-01/2024-03-31",
+      "limitations": "Service-specific rate, not overall records delivered or FOI compliance.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2025-A",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna25",
+          "location": "Printed and PDF p94: Statement of comprehensive net expenditure; current year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2024-04-01/2025-03-31",
+      "limitations": "Revenue credits negative as presented; operating funds and net expense not UK GVA. FY25/26 loss on disposal separately reported in statement, omitted from this selected subtotal series; FY26 RDEL not equal net operating expenditure.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2025-B",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna25",
+          "location": "Printed and PDF p95: Statement of financial position, 31 March closing balances; current year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2024-04-01/2025-03-31",
+      "limitations": "Assets and obligations at year end. Heritage collections unvalued/not in carrying amounts, not GVA; no implied asset market valuation.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2025-C",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna25",
+          "location": "Printed and PDF p96: Statement of cash flows, annual flows; current year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2024-04-01/2025-03-31",
+      "limitations": "Financing is voted public Supply, not revenue. 2025/26 capital donations included in investing net figure (+£0.144m/+£0.256m), not additional capex. Do not aggregate with sponsor spending.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2025-D",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna25",
+          "location": "Printed and PDF p106: Operating expenditure note: selected staff, supplier cost, grant and depreciation breakdown; current year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2024-04-01/2025-03-31",
+      "limitations": "These are expenditure components, not incremental to total, not individual purchase/award/contract amounts or named vendor spend.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2025-E",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna25",
+          "location": "Printed and PDF p109: Income note; positive revenue and other income breakdown; current year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2024-04-01/2025-03-31",
+      "limitations": "Income shown positively in note, opposite SoCNE cost credits, not double-counted; £2.2m FY25 one-off Ancestry licensing resale clarified FY26 Note 3. Other income includes recharges and grants; not value added.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2025-F",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna25",
+          "location": "Printed and PDF p123: Future financial commitments; date-specific contractual obligations (not actual cash forecasts); current year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2024-04-01/2025-03-31",
+      "limitations": "Remaining disclosed non-cancellable payments at 31 March (not leases/PFI in commitment table); actual contractual obligation balance, not actual future payments or forecast. Beyond-five-year dash FY24/25 omitted. Prospective operating lease receipts separately in context. Contracts and terms dated; not current award or supplier identity.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2025-G",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna25",
+          "location": "Printed and PDF p76: audited table of average FTE persons employed, total current-year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2024-04-01/2025-03-31",
+      "limitations": "Average FTE not closing headcount. Other staff and capital projects included. Subareas separately in context, not additional workforce.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2025-H",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna25",
+          "location": "Printed and PDF p75: workforce breakdown, staff numbers headcount at reporting date"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2025-03-31",
+      "limitations": "Closing headcount distinct from period FTE.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2025-J",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna25",
+          "location": "Printed and PDF p30: input indicators, time to deliver original records on site"
+        }
+      ],
+      "scope": "The National Archives, on-site original records delivery service",
+      "period": "2024-04-01/2025-03-31",
+      "limitations": "Service-specific rate, not overall records delivered or FOI compliance.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2026-A",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna26",
+          "location": "Printed and PDF p99: Statement of comprehensive net expenditure; current year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2025-04-01/2026-03-31",
+      "limitations": "Revenue credits negative as presented; operating funds and net expense not UK GVA. FY25/26 loss on disposal separately reported in statement, omitted from this selected subtotal series; FY26 RDEL not equal net operating expenditure.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2026-B",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna26",
+          "location": "Printed and PDF p100: Statement of financial position, 31 March closing balances; current year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2025-04-01/2026-03-31",
+      "limitations": "Assets and obligations at year end. Heritage collections unvalued/not in carrying amounts, not GVA; no implied asset market valuation.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2026-C",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna26",
+          "location": "Printed and PDF p101: Statement of cash flows, annual flows; current year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2025-04-01/2026-03-31",
+      "limitations": "Financing is voted public Supply, not revenue. 2025/26 capital donations included in investing net figure (+£0.144m/+£0.256m), not additional capex. Do not aggregate with sponsor spending.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2026-D",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna26",
+          "location": "Printed and PDF p111: Operating expenditure note: selected staff, supplier cost, grant and depreciation breakdown; current year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2025-04-01/2026-03-31",
+      "limitations": "These are expenditure components, not incremental to total, not individual purchase/award/contract amounts or named vendor spend.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2026-E",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna26",
+          "location": "Printed and PDF p114: Income note; positive revenue and other income breakdown; current year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2025-04-01/2026-03-31",
+      "limitations": "Income shown positively in note, opposite SoCNE cost credits, not double-counted; £2.2m FY25 one-off Ancestry licensing resale clarified FY26 Note 3. Other income includes recharges and grants; not value added.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2026-F",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna26",
+          "location": "Printed and PDF p127: Future financial commitments; date-specific contractual obligations (not actual cash forecasts); current year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2025-04-01/2026-03-31",
+      "limitations": "Remaining disclosed non-cancellable payments at 31 March (not leases/PFI in commitment table); actual contractual obligation balance, not actual future payments or forecast. Beyond-five-year dash FY24/25 omitted. Prospective operating lease receipts separately in context. Contracts and terms dated; not current award or supplier identity.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2026-G",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna26",
+          "location": "Printed and PDF p80: audited table of average FTE persons employed, total current-year column"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2025-04-01/2026-03-31",
+      "limitations": "Average FTE not closing headcount. Other staff and capital projects included. Subareas separately in context, not additional workforce.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2026-H",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna26",
+          "location": "Printed and PDF p79: workforce breakdown, staff numbers headcount at reporting date"
+        }
+      ],
+      "scope": "The National Archives (TNA), UK non-ministerial department standalone accounts",
+      "period": "2026-03-31",
+      "limitations": "Closing headcount distinct from period FTE.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-F2026-J",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna26",
+          "location": "Printed and PDF p37: input indicators, time to deliver original records on site"
+        }
+      ],
+      "scope": "The National Archives, on-site original records delivery service",
+      "period": "2025-04-01/2026-03-31",
+      "limitations": "Service-specific rate, not overall records delivered or FOI compliance.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-FCY2023-K",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna24",
+          "location": "Printed and PDF p51: input indicator for FOI/EIR and explicit calendar year, explanatory footnote"
+        }
+      ],
+      "scope": "The National Archives, FOI and Environmental Information Regulation performance",
+      "period": "2023-01-01/2023-12-31",
+      "limitations": "Source reports Cabinet Office series; original underlying FOI statistical file not captured. CY2024 confirmed by FY26 source; no FY labels or quarterly substitutions.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-FCY2024-K",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna26",
+          "location": "Printed and PDF p37: input indicator for FOI/EIR and explicit calendar year, explanatory footnote"
+        }
+      ],
+      "scope": "The National Archives, FOI and Environmental Information Regulation performance",
+      "period": "2024-01-01/2024-12-31",
+      "limitations": "Source reports Cabinet Office series; original underlying FOI statistical file not captured. CY2024 confirmed by FY26 source; no FY labels or quarterly substitutions.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    },
+    {
+      "group_id": "R106-UKG-FCY2025-K",
+      "source_refs": [
+        {
+          "source_id": "R106-UKG-S-tna26",
+          "location": "Printed and PDF p37: input indicator for FOI/EIR and explicit calendar year, explanatory footnote"
+        }
+      ],
+      "scope": "The National Archives, FOI and Environmental Information Regulation performance",
+      "period": "2025-01-01/2025-12-31",
+      "limitations": "Source reports Cabinet Office series; original underlying FOI statistical file not captured. CY2024 confirmed by FY26 source; no FY labels or quarterly substitutions.",
+      "conversion": "GBP thousands divided exactly by 1,000 where monetary; structured values unchanged. Basis and sign preserved."
+    }
+  ],
+  "source_manifest_counts": {
+    "groups": 30,
+    "new_candidate_groups": 30,
+    "revalidation_candidate_groups": 0,
+    "measure_positions": 191,
+    "context_items": 18,
+    "reported_fact_context_items": 9,
+    "exception_context_items": 4,
+    "exact_source_revisions": 4,
+    "requirements": 24,
+    "fields": 7,
+    "eligible_exact_reuse": 0,
+    "role_level_industry_enrichment_candidates": 1,
+    "new_enterprise_profiles": 0
+  },
+  "governance": "Candidate only. Preserve prior source holds and ONS workbook, no raw/protected reproduction, no integration, eligibility, certification or production action."
+}

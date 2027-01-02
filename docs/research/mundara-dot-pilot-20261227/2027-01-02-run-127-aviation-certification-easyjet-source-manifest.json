@@ -1,0 +1,860 @@
+{
+  "mission_id": "R127-EZY",
+  "sources": [
+    {
+      "source_id": "R127-EZY-S-ENAC24",
+      "url": "https://www.enac.gov.it/app/uploads/2025/07/Dati-di-traffico-2024-v.0.7_cover_c.pdf",
+      "sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+      "source_bytes": 23167387,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Ente Nazionale per l’Aviazione Civile (ENAC), Direzione Vigilanza Tariffaria e Statistiche Trasporto Aereo (Italy)",
+      "original_title": "Dati di traffico 2024",
+      "document_date": "2025-07-10",
+      "document_date_basis": "ENAC publication landing 10/07/2025, PDF modification 2025-07-10; original file PDF double capture",
+      "reporting_period": "2024-01-01/2024-12-31; comparative Table VET2 2023",
+      "scope": "Italy carrier traffic, ENAC carrier-level population, scheduled/charter traffic; distinct EasyJet Europe, Easyjet UK, EasyJet Switzerland",
+      "locator": "Physical/printed PDF §1.1.2 p13; §2.1.3 pp63–68 figs56–60; §5.1 pp115,117,118 Table VET1/VET2/VET3.",
+      "limitations": "Footnote16 p63 domestic departures only, foreign routes arrivals+departures; p65 fn17; not airport throughput double count or group-wide passenger totals. p67 fn18 carrier-classification revision, low-cost comparison holds if scope changes. p64 total table 13.727.432 vs Table VET 13.727.225, and p64 displayed growth 5.2% vs detailed VET2 8.5%; no growth candidate; reported market share kept with its own original basis. 2024 domestic textual 8.9% 2022 comparison inconsistent with preceding-year discussion; no prior-year share derived. Distinct carrier labels and countries per VET1; p68 flag image does not govern identity. Exact prior PDF R123 source rights HOLD not overridden.",
+      "rights": "Candidate statutory open-by-default basis, not a named PDF licence or researcher-granted admission: exact official Italian CAD Legislative Decree 82/2005 Article 52(2) published data/docs released open by default absent explicit licence, excluding personal data; Article 1(1)(l-ter) defines open data as including commercial re-use; Article 2(2) identifies public administrations/public entities. Official AgID final technical guidance §6.1 physical/printed p86 confirms statutory default applies without express licence, while recommending individual licences and respecting third-party rights. Dates/URLs/SHA of rights originals in manifest. ENAC PDF credits its own statistics directorate; no explicit restriction found in these PDF textual pages or ENAC landing. Only ENAC-derived aggregate public regulatory facts; no underlying airport operator records, charts/artwork or protected text copied. R123 exact original rights HOLD is not overridden: independent Source reviewer must assess statutory applicability, third-party rights, current revision and operation/audience. No named CC-BY licence claimed for ENAC PDFs.",
+      "prior_url_and_hash_matches": 1,
+      "prior_screen_hits": [
+        {
+          "comparator": "holds",
+          "source_url": "https://www.enac.gov.it/app/uploads/2025/07/Dati-di-traffico-2024-v.0.7_cover_c.pdf",
+          "source_sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+          "file": "2027-01-02-run-123-aviation-certification-source-manifest.json",
+          "blob": "74d5f84b0acefe69a126511e12fbc16fd04e2d69",
+          "pointer": "$.capture_attempts[0].capture",
+          "status": "hold_not_indexed"
+        }
+      ],
+      "metric_selectors": [
+        {
+          "group_id": "R127-EZY-G-IT-ALL-2024",
+          "metric": "market_share",
+          "page": 64,
+          "caption": "Figure 56 – Top-5 traffico passeggeri – totalità dei vettori",
+          "row_subject": "EasyJet Europe",
+          "column_or_narrative_label": "Quota su tot",
+          "displayed_original_value": "7,5%",
+          "displayed_original_unit": "%",
+          "value": "7.5",
+          "unit": "percent",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC all carrier passenger transport to/from Italian airports, domestic flight departures counted once, international flights departures and arrivals; commercial scheduled/charter only",
+          "basis": "Reported market share: Figure 56 – Top-5 traffico passeggeri – totalità dei vettori, Quota su tot displayed 7,5%; displayed passenger numerator 13.727.432; denominator: 182,4 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+          "source_id": "R127-EZY-S-ENAC24",
+          "locator": "Physical/printed PDF p64; Figure 56 EasyJet Europe row, quota su tot; p63 footnote 16 carrier-counting basis. Numerator from same displayed table 13.727.432; p63 total carrier passenger traffic 182,4 mln, not airport throughput; p117 VET2 has distinct 13.727.225 counts and not used to recompute share. Original displayed 7,5%; original passenger numerator 13.727.432; scope denominator 182,4 mln passengers.",
+          "qa": "literal label, displayed market share, numerator/context checked against exact PDF; source rights/semantics/identity independent"
+        },
+        {
+          "group_id": "R127-EZY-G-IT-DOMESTIC-2024",
+          "metric": "market_share",
+          "page": 64,
+          "caption": "Figure 57 national domestic carrier traffic discussion",
+          "row_subject": "EasyJet Europe",
+          "column_or_narrative_label": "quota",
+          "displayed_original_value": "7,7%",
+          "displayed_original_unit": "%",
+          "value": "7.7",
+          "unit": "percent",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC Italian domestic services only, domestic departures counted once to avoid double counting; commercial scheduled/charter only",
+          "basis": "Reported market share: Figure 57 national domestic carrier traffic discussion, quota displayed 7,7%; displayed passenger numerator 2,8 mln; denominator: 36,3 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+          "source_id": "R127-EZY-S-ENAC24",
+          "locator": "Physical/printed PDF p64; p64 paragraph introducing Fig57 named EasyJet Europe; p65 Figure57 market share label confirms 7,7%; p63 fn16. Same report p118 VET3 domestic row 2.793.086, not used to recompute displayed share. Original displayed 7,7%; original passenger numerator 2,8 mln; scope denominator 36,3 mln passengers.",
+          "qa": "literal label, displayed market share, numerator/context checked against exact PDF; source rights/semantics/identity independent"
+        },
+        {
+          "group_id": "R127-EZY-G-IT-INTERNATIONAL-2024",
+          "metric": "market_share",
+          "page": 65,
+          "caption": "Figure 58 international carrier traffic discussion",
+          "row_subject": "EasyJet Europe",
+          "column_or_narrative_label": "quota",
+          "displayed_original_value": "7,5%",
+          "displayed_original_unit": "%",
+          "value": "7.5",
+          "unit": "percent",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC international services with an airport in Italy as origin or destination, both arrivals and departures at Italian airports; commercial scheduled/charter only",
+          "basis": "Reported market share: Figure 58 international carrier traffic discussion, quota displayed 7,5%; displayed passenger numerator 10,9 mln; denominator: 146,1 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+          "source_id": "R127-EZY-S-ENAC24",
+          "locator": "Physical/printed PDF p65; p65 narrative Fig58 named EasyJet Europe, market share 7,5%; p66 Fig58 confirms; p65 fn17; p118 VET3 international row 10.934.139 distinct detailed count. Original displayed 7,5%; original passenger numerator 10,9 mln; scope denominator 146,1 mln passengers.",
+          "qa": "literal label, displayed market share, numerator/context checked against exact PDF; source rights/semantics/identity independent"
+        },
+        {
+          "group_id": "R127-EZY-G-IT-LOWCOST-2024",
+          "metric": "market_share",
+          "page": 68,
+          "caption": "Figure 60 – Top-5 traffico passeggeri – vettori low cost",
+          "row_subject": "EasyJet Europe",
+          "column_or_narrative_label": "Quota su tot",
+          "displayed_original_value": "12,0%",
+          "displayed_original_unit": "%",
+          "value": "12.0",
+          "unit": "percent",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC low-cost carrier passenger subset to/from Italy; domestic departures once, international arrivals and departures; source carrier classification; commercial scheduled/charter only",
+          "basis": "Reported market share: Figure 60 – Top-5 traffico passeggeri – vettori low cost, Quota su tot displayed 12,0%; displayed passenger numerator 13.727.432; denominator: 114,2 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+          "source_id": "R127-EZY-S-ENAC24",
+          "locator": "Physical/printed PDF p68; p68 Figure60 EasyJet Europe row quota su tot 12,0%; same page 114,2 mln low-cost total; p63 fn16; p67 fn18 carrier reclassification. Flag image ignored, operator identity is literal label and Austrian row at p117. Original displayed 12,0%; original passenger numerator 13.727.432; scope denominator 114,2 mln passengers.",
+          "qa": "literal label, displayed market share, numerator/context checked against exact PDF; source rights/semantics/identity independent"
+        }
+      ]
+    },
+    {
+      "source_id": "R127-EZY-S-ENAC25",
+      "url": "https://www.enac.gov.it/app/uploads/2026/05/Dati-di-traffico-2025-v.0.7.pdf",
+      "sha256": "f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729",
+      "source_bytes": 20195613,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Ente Nazionale per l’Aviazione Civile (ENAC), Direzione Vigilanza Tariffaria e Statistiche Trasporto Aereo (Italy)",
+      "original_title": "Dati di traffico 2025",
+      "document_date": "2026-07-07",
+      "document_date_basis": "ENAC landing 11/05/2026; captured PDF metadata creation/modification 2026-07-07; exact byte revision, not assumed initial publication date",
+      "reporting_period": "2025-01-01/2025-12-31; comparative Table VET2 2024",
+      "scope": "Italy carrier traffic, ENAC carrier-level population, scheduled/charter traffic; distinct EasyJet Europe, Easyjet UK, EasyJet Switzerland",
+      "locator": "Physical/printed PDF §1.2.2 p14; §2.1.3 pp62–67 figs50–54; §5.1 pp113,115,116 Table VET1/VET2/VET3.",
+      "limitations": "p62 fn11 domestic departures only, foreign routes arrivals+departures; p64 fn12. p63 Fig50 total table attributes 15.230.262 and 7.9% to EasyJet Europe and 14.731.109 to Wizz Air Malta, reverse of detailed carrier ranking and p67 low-cost table; whole all-carrier 2025 share/rank HOLD, no guessed correction. p67 12.1% low-cost share printed numerator aligns closely to independent VET values, but prose change +4.4 points conflicts with 2024 printed 12.0%, and p66 fn13 class revision; no comparative change or causal inference. Other carrier counts context only. Exact prior PDF R123 rights HOLD not overridden.",
+      "rights": "Candidate statutory open-by-default basis, not a named PDF licence or researcher-granted admission: exact official Italian CAD Legislative Decree 82/2005 Article 52(2) published data/docs released open by default absent explicit licence, excluding personal data; Article 1(1)(l-ter) defines open data as including commercial re-use; Article 2(2) identifies public administrations/public entities. Official AgID final technical guidance §6.1 physical/printed p86 confirms statutory default applies without express licence, while recommending individual licences and respecting third-party rights. Dates/URLs/SHA of rights originals in manifest. ENAC PDF credits its own statistics directorate; no explicit restriction found in these PDF textual pages or ENAC landing. Only ENAC-derived aggregate public regulatory facts; no underlying airport operator records, charts/artwork or protected text copied. R123 exact original rights HOLD is not overridden: independent Source reviewer must assess statutory applicability, third-party rights, current revision and operation/audience. No named CC-BY licence claimed for ENAC PDFs.",
+      "prior_url_and_hash_matches": 1,
+      "prior_screen_hits": [
+        {
+          "comparator": "holds",
+          "source_url": "https://www.enac.gov.it/app/uploads/2026/05/Dati-di-traffico-2025-v.0.7.pdf",
+          "source_sha256": "f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729",
+          "file": "2027-01-02-run-123-aviation-certification-source-manifest.json",
+          "blob": "74d5f84b0acefe69a126511e12fbc16fd04e2d69",
+          "pointer": "$.capture_attempts[1].capture",
+          "status": "hold_not_indexed"
+        }
+      ],
+      "metric_selectors": [
+        {
+          "group_id": "R127-EZY-G-IT-DOMESTIC-2025",
+          "metric": "market_share",
+          "page": 63,
+          "caption": "Figure 51 national domestic carrier traffic discussion",
+          "row_subject": "EasyJet Europe",
+          "column_or_narrative_label": "quota",
+          "displayed_original_value": "6,8%",
+          "displayed_original_unit": "%",
+          "value": "6.8",
+          "unit": "percent",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC Italian domestic services only, domestic departures counted once to avoid double counting; commercial scheduled/charter only",
+          "basis": "Reported market share: Figure 51 national domestic carrier traffic discussion, quota displayed 6,8%; displayed passenger numerator 2,5 mln; denominator: 36,2 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+          "source_id": "R127-EZY-S-ENAC25",
+          "locator": "Physical/printed PDF p63; p63 paragraph introducing Fig51 named EasyJet Europe with share 6,8%; p64 Fig51, p62 fn11; p116 VET3 domestic row 2.473.611, exact displayed share not recomputed. Original displayed 6,8%; original passenger numerator 2,5 mln; scope denominator 36,2 mln passengers.",
+          "qa": "literal label, displayed market share, numerator/context checked against exact PDF; source rights/semantics/identity independent"
+        },
+        {
+          "group_id": "R127-EZY-G-IT-INTERNATIONAL-2025",
+          "metric": "market_share",
+          "page": 64,
+          "caption": "Figure 52 international carrier traffic discussion",
+          "row_subject": "EasyJet Europe",
+          "column_or_narrative_label": "quota",
+          "displayed_original_value": "7,8%",
+          "displayed_original_unit": "%",
+          "value": "7.8",
+          "unit": "percent",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC international services with an airport in Italy as origin or destination, both arrivals and departures at Italian airports; commercial scheduled/charter only",
+          "basis": "Reported market share: Figure 52 international carrier traffic discussion, quota displayed 7,8%; displayed passenger numerator 12,3 mln; denominator: 157,2 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+          "source_id": "R127-EZY-S-ENAC25",
+          "locator": "Physical/printed PDF p64; p64 narrative Fig52 EasyJet Europe share 7,8%; p65 Fig52, p64 fn12; p116 VET3 international row 12.257.371, exact displayed share not recomputed. Original displayed 7,8%; original passenger numerator 12,3 mln; scope denominator 157,2 mln passengers.",
+          "qa": "literal label, displayed market share, numerator/context checked against exact PDF; source rights/semantics/identity independent"
+        },
+        {
+          "group_id": "R127-EZY-G-IT-LOWCOST-2025",
+          "metric": "market_share",
+          "page": 67,
+          "caption": "Figure 54 – Top-5 traffico passeggeri – vettori low cost",
+          "row_subject": "EasyJet Europe",
+          "column_or_narrative_label": "Quota su tot",
+          "displayed_original_value": "12,1%",
+          "displayed_original_unit": "%",
+          "value": "12.1",
+          "unit": "percent",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "ENAC EasyJet Europe operating carrier (Austria), excludes UK/Swiss carriers and plc Group; ENAC low-cost carrier passenger subset to/from Italy; domestic departures once, international arrivals and departures; source carrier classification; commercial scheduled/charter only",
+          "basis": "Reported market share: Figure 54 – Top-5 traffico passeggeri – vettori low cost, Quota su tot displayed 12,1%; displayed passenger numerator 14.731.109; denominator: 121,7 mln passengers, not unique customers, revenue share or airport totals; no recalculation.",
+          "source_id": "R127-EZY-S-ENAC25",
+          "locator": "Physical/printed PDF p67; p67 Figure54 EasyJet Europe row quota su tot 12,1%; same page 121,7 mln low-cost total; p62 fn11 and p66 fn13; p115 VET2 separate carrier count 14.730.982 corroborates order of magnitude. Ignore conflicting p63 Fig50 all-carrier table, hold all-carrier share and all change/causal claims; no correction. Original displayed 12,1%; original passenger numerator 14.731.109; scope denominator 121,7 mln passengers.",
+          "qa": "literal label, displayed market share, numerator/context checked against exact PDF; source rights/semantics/identity independent"
+        }
+      ]
+    },
+    {
+      "source_id": "R127-EZY-S-EUCELLARPDF",
+      "url": "https://publications.europa.eu/resource/cellar/004e2eb7-fda9-11f1-b38b-01aa75ed71a1.0006.01/DOC_1",
+      "sha256": "c4c3752524c21217a1a52c0fe4d2114cf0f702675f690c36e563bb60a0a0c55c",
+      "source_bytes": 343480,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf;type=pdfa2a;charset=UTF-8",
+      "double_fetch_sha256": "c4c3752524c21217a1a52c0fe4d2114cf0f702675f690c36e563bb60a0a0c55c",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "European Commission / Publications Office of the European Union",
+      "original_title": "Official Journal C/2026/6673: Prior notification of a concentration (Case M.12643 – APOLLO / SHI / EASYJET), candidate for simplified procedure",
+      "document_date": "2026-12-22",
+      "document_date_basis": "Official Journal C series masthead and ELI C/2026/6673/oj",
+      "reporting_period": "Notification 2026-12-10; publication 2026-12-22; bid announced 2026-08-06",
+      "scope": "Whole of named easyJet plc, Apollo via Apollo Capital Management, and Sir Stelios Haji-Ioannou; proposed joint control under EU Merger Regulation",
+      "locator": "Physical/printed pp1–2, numbered paragraphs 1–4; para2 activities and currently described approximate holding; para3 final decision reserved; para4 observations within 10 days.",
+      "limitations": "Official dated procedural notice only; no current completion, decision, final shares, equity consideration or current private model scope verified. Approximate holding not exact structured fact. Other-party underlying filings not reproduced. Ongoing case search read cannot establish current state without exact bytes; direct case URL 503 held. Alternate ELI returns HTTP202 empty and no original admitted.",
+      "rights": "Commission Decision 2011/833/EU of 12 Dec 2011, Articles 1, 2, 4, 6: publicly produced Commission documents held/published by Publications Office can be re-used commercially/non-commercially, subject to rights, attribution, non-distortion and exclusions. Exact original EUDEC in detailed rights evidence, no query-bearing document. European Commission legal notice (EULEGAL) separately states CC BY 4.0 for EU-owned website content unless otherwise stated; EUR-Lex legal notice search read confirms general Decision legal-document re-use independently, raw EUR-Lex bytes unavailable (held). Official Journal text is EU-produced public notice not parties’ submissions; no underlying protected transaction documents, true current holdings, personal details beyond named public transaction party, logos or legal advice. Separate authorised Source policy/semantic/identity review required.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": []
+    },
+    {
+      "source_id": "R127-EZY-S-EUDEC",
+      "url": "https://publications.europa.eu/resource/cellar/cb76d4a0-c886-40bd-99d7-8db018a723d0.0010.03/DOC_1",
+      "sha256": "2d5bc877b9a5aad948af21c680aca1d3409f41df5dd0dcc57ef9b1b225f60982",
+      "source_bytes": 48730,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/xhtml+xml;charset=UTF-8",
+      "double_fetch_sha256": "2d5bc877b9a5aad948af21c680aca1d3409f41df5dd0dcc57ef9b1b225f60982",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "European Commission / Publications Office of the European Union",
+      "original_title": "Commission Decision of 12 December 2011 on reuse of Commission documents (2011/833/EU)",
+      "document_date": "2011-12-12",
+      "document_date_basis": "OJ L330,14.12.2011, text publication",
+      "reporting_period": "Decision text as published, not an enterprise operating period",
+      "scope": "Reuse of public Commission documents produced by or for Commission, published/held by Publications Office",
+      "locator": "Articles 1, 2, 4 and 6; Art2 exclusions, Art4 commercial reuse, Art6 use conditions.",
+      "limitations": "Official legal text exact clean Cellar XHTML; no legal determination on candidate specific operation or Source grant. Third-party document/personal data/industrial property exceptions apply.",
+      "rights": "EU legal act public reuse by Decision within its own terms; only minimum source-attributed research.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": []
+    },
+    {
+      "source_id": "R127-EZY-S-CAD1",
+      "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_I-sezione_I-articolo_1.html",
+      "sha256": "ad7f3b3d7fbf23308602b9211e3234741ae650a9735c79b5864fa3eecfac3988",
+      "source_bytes": 100525,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "text/html",
+      "double_fetch_sha256": "ad7f3b3d7fbf23308602b9211e3234741ae650a9735c79b5864fa3eecfac3988",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Presidenza del Consiglio dei Ministri / Dipartimento per la trasformazione digitale, Docs Italia",
+      "original_title": "Codice dell’amministrazione digitale, Art.1 Definizioni",
+      "document_date": "2005-03-07",
+      "document_date_basis": "Legislative Decree 7 March 2005, n.82; Docs Italia stable consolidated text, modification date not inferred",
+      "reporting_period": "Current-as-retrieved official stable html text",
+      "scope": "Definitions of open data and open formats, including commercial re-use",
+      "locator": "Article 1(1)(l-ter) definition; statutory provision permitting use by anyone including commercial purposes.",
+      "limitations": "Not a determination of ENAC record-specific rights or applicable exclusions.",
+      "rights": "Docs Italia legal notice CC BY 4.0 except third-party, open-by-default; legal text consulted with attribution.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": []
+    },
+    {
+      "source_id": "R127-EZY-S-CAD2",
+      "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_I-sezione_I-articolo_2.html",
+      "sha256": "39eaa917f2c1857f88c035bb9bf8d638b1c362f4bacfe818eeecd53fe79c6645",
+      "source_bytes": 95957,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "text/html",
+      "double_fetch_sha256": "39eaa917f2c1857f88c035bb9bf8d638b1c362f4bacfe818eeecd53fe79c6645",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Presidenza del Consiglio dei Ministri / Dipartimento per la trasformazione digitale, Docs Italia",
+      "original_title": "Codice dell’amministrazione digitale, Art.2 Finalità e ambito di applicazione",
+      "document_date": "2005-03-07",
+      "document_date_basis": "Legislative Decree 7 March 2005, n.82; Docs Italia stable consolidated text, modification date not inferred",
+      "reporting_period": "Current-as-retrieved official stable html text",
+      "scope": "Public administrations/public entities and statutory scope",
+      "locator": "Article 2(2) subject scope.",
+      "limitations": "Does not itself establish exact candidate applicability; independent rights assessment remains.",
+      "rights": "Docs Italia legal notice CC BY 4.0 except third-party; legal text consulted with attribution.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": []
+    },
+    {
+      "source_id": "R127-EZY-S-CAD52",
+      "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_V-sezione_I-articolo_52.html",
+      "sha256": "e5abbc83f6171dea877de9d5a04a80e60a342957b28f8c6f614668d0b6fa261a",
+      "source_bytes": 94979,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "text/html",
+      "double_fetch_sha256": "e5abbc83f6171dea877de9d5a04a80e60a342957b28f8c6f614668d0b6fa261a",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Presidenza del Consiglio dei Ministri / Dipartimento per la trasformazione digitale, Docs Italia",
+      "original_title": "Codice dell’amministrazione digitale, Art.52 Accesso telematico e riutilizzo dei dati",
+      "document_date": "2005-03-07",
+      "document_date_basis": "Legislative Decree 7 March 2005, n.82; Docs Italia stable consolidated text, modification date not inferred",
+      "reporting_period": "Current-as-retrieved official stable html text",
+      "scope": "Published data/documents of Art.2(2) bodies, absence of specific licence and personal-data exception",
+      "locator": "Article 52(2), default release as open data absent explicit licence; personal-data exception.",
+      "limitations": "No named ENAC report-specific licence or Source grant; reviewer determines applicability to PDF aggregates.",
+      "rights": "Docs Italia legal notice CC BY 4.0 except third parties; legal text consulted with attribution.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": []
+    },
+    {
+      "source_id": "R127-EZY-S-AGIDLIC",
+      "url": "https://www.agid.gov.it/sites/agid/files/2024-05/lg-open-data_v.1.0_1.pdf",
+      "sha256": "5d3ce8627747fc7aeb027c45a86e1295016b3f09cd8c0ed56009a534174e426c",
+      "source_bytes": 4041421,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "5d3ce8627747fc7aeb027c45a86e1295016b3f09cd8c0ed56009a534174e426c",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Research read/digest/locator verification and minimum attributed factual candidate/context capture only; no Source grant, publication or third-party raw reproduction.",
+      "lifecycle": "Exact clean URL, HTTP 200, byte-identical double capture on 2027-01-02; independent current Source lifecycle unknown, refetch before review/use.",
+      "publisher": "Agenzia per l’Italia Digitale (AgID), Italy",
+      "original_title": "Linee Guida recanti regole tecniche per l’apertura dei dati e il riutilizzo dell’informazione del settore pubblico, v1.0",
+      "document_date": "2023-08-04",
+      "document_date_basis": "Cover version 1.0, PDF modification metadata 4 Aug 2023 and creation 28 Jul 2023; exact PDF hosted under May 2024 path; no inferred reissue date",
+      "reporting_period": "Guidance on Italian public sector information re-use",
+      "scope": "National technical rules/open-by-default, third-party and personal data limitations",
+      "locator": "Physical/printed p86 §6.1; cover IP CC BY 4.0; p86 Article 52 default and recommendation of explicit licences.",
+      "limitations": "Guidance supports statutory candidate basis, not definitive clearance of underlying traffic-report rights; no copied guidance text.",
+      "rights": "AGID PDF cover explicitly CC BY 4.0; attribution.",
+      "prior_url_and_hash_matches": 0,
+      "prior_screen_hits": [],
+      "metric_selectors": []
+    }
+  ],
+  "scope": "Existing easyJet plc enterprise research subject (AV-ENT-001), no new Twin. Distinct plc and Group vs operating carriers; separate UK, Austria/Europe, Switzerland carrier rows, package holidays and public proposed Apollo/SHI control. Do not infer completed changes or transfer legal entity values into consolidated totals. Foreign market not UK national GVA.",
+  "blocked_attempts": [
+    {
+      "alias": "R127-EZY-H-OJ",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "Official EUR-Lex ELI returns HTTP202 empty; actual original separately resolved by CELEX metadata to exact clean Cellar PDF.",
+      "attempts": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/C/2026/6673/oj/eng",
+          "effective_url": "https://eur-lex.europa.eu/eli/C/2026/6673/oj/eng",
+          "status": 202,
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "type": "text/html; charset=UTF-8"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/C/2026/6673/oj/eng",
+          "effective_url": "https://eur-lex.europa.eu/eli/C/2026/6673/oj/eng",
+          "status": 202,
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "type": "text/html; charset=UTF-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R127-EZY-H-OJPDF",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "ELI PDF route HTTP202 empty; direct original resolved via Cellar.",
+      "attempts": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/C/2026/6673/oj/eng/pdf",
+          "effective_url": "https://eur-lex.europa.eu/eli/C/2026/6673/oj/eng/pdf",
+          "status": 202,
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "type": "text/html; charset=UTF-8"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/C/2026/6673/oj/eng/pdf",
+          "effective_url": "https://eur-lex.europa.eu/eli/C/2026/6673/oj/eng/pdf",
+          "status": 202,
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "type": "text/html; charset=UTF-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R127-EZY-H-ELI",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "Data.europa.eu ELI redirects to HTTP202 empty; direct Cellar original available.",
+      "attempts": [
+        {
+          "url": "https://data.europa.eu/eli/C/2026/6673/oj/eng",
+          "effective_url": "https://eur-lex.europa.eu/eli/C/2026/6673/oj/eng",
+          "status": 202,
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "type": "text/html; charset=UTF-8"
+        },
+        {
+          "url": "https://data.europa.eu/eli/C/2026/6673/oj/eng",
+          "effective_url": "https://eur-lex.europa.eu/eli/C/2026/6673/oj/eng",
+          "status": 202,
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "type": "text/html; charset=UTF-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R127-EZY-H-CASE",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "503 twice; search snippet is not current exact docket/source. Prior R51 held unresolved locator.",
+      "attempts": [
+        {
+          "url": "https://competition-cases.ec.europa.eu/cases/M.12643",
+          "effective_url": "https://competition-cases.ec.europa.eu/cases/M.12643",
+          "status": 503,
+          "bytes": 255,
+          "sha256": "37e8dc5e1072f40c9b97dff85a1b6be6c2713d86873ea64e6c23c8b207e252ab",
+          "type": "text/html; charset=UTF-8"
+        },
+        {
+          "url": "https://competition-cases.ec.europa.eu/cases/M.12643",
+          "effective_url": "https://competition-cases.ec.europa.eu/cases/M.12643",
+          "status": 503,
+          "bytes": 255,
+          "sha256": "37e8dc5e1072f40c9b97dff85a1b6be6c2713d86873ea64e6c23c8b207e252ab",
+          "type": "text/html; charset=UTF-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R127-EZY-H-EULIC",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "EUR-Lex legal notice HTTP202 empty; Commission Decision actual clean original retrieved separately.",
+      "attempts": [
+        {
+          "url": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html",
+          "effective_url": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html",
+          "status": 202,
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "type": "text/html; charset=UTF-8"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html",
+          "effective_url": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html",
+          "status": 202,
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "type": "text/html; charset=UTF-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R127-EZY-H-ENACLAND25",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "ENAC landing raw HTML changed; used to locate direct versioned PDF/date, no landing indexed or facts from page.",
+      "attempts": [
+        {
+          "url": "https://www.enac.gov.it/pubblicazioni/dati-di-traffico-2025/",
+          "effective_url": "https://www.enac.gov.it/pubblicazioni/dati-di-traffico-2025/",
+          "status": 200,
+          "bytes": 127628,
+          "sha256": "2eb63241cc3cbf9dcb60cc2ef23ef6ed48d45a73aa55f83b4c3dc744ddc8fff5",
+          "type": "text/html; charset=UTF-8"
+        },
+        {
+          "url": "https://www.enac.gov.it/pubblicazioni/dati-di-traffico-2025/",
+          "effective_url": "https://www.enac.gov.it/pubblicazioni/dati-di-traffico-2025/",
+          "status": 200,
+          "bytes": 127628,
+          "sha256": "818d24e247319e6e9f5c036f341bacaa41fa6f814d0cfc96f86bedbaa5d7304b",
+          "type": "text/html; charset=UTF-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R127-EZY-H-ENACLAND24",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "ENAC landing raw HTML changed; used to locate direct versioned PDF/date, no landing indexed or facts from page.",
+      "attempts": [
+        {
+          "url": "https://www.enac.gov.it/pubblicazioni/dati-di-traffico-2024/",
+          "effective_url": "https://www.enac.gov.it/pubblicazioni/dati-di-traffico-2024/",
+          "status": 200,
+          "bytes": 126992,
+          "sha256": "b90e2c213f8863c36762772a0841a225a6b840fe4287d31d588de1e3c1e79c3f",
+          "type": "text/html; charset=UTF-8"
+        },
+        {
+          "url": "https://www.enac.gov.it/pubblicazioni/dati-di-traffico-2024/",
+          "effective_url": "https://www.enac.gov.it/pubblicazioni/dati-di-traffico-2024/",
+          "status": 200,
+          "bytes": 126992,
+          "sha256": "8fbf3568907ab73788cc286ca56e66d31eab110c32f098db940ecae30e4d37a1",
+          "type": "text/html; charset=UTF-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R127-EZY-H-ENACLAND23",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "Raw HTML changes and query-bearing Google Drive link; third annual PDF not acquired, no reconstructed share.",
+      "attempts": [
+        {
+          "url": "https://www.enac.gov.it/pubblicazioni/dati-di-traffico-2023/",
+          "effective_url": "https://www.enac.gov.it/pubblicazioni/dati-di-traffico-2023/",
+          "status": 200,
+          "bytes": 127249,
+          "sha256": "9cdae9470762889ff0997b7b48837ef59f46706c94b61a3011272ffcc9481de4",
+          "type": "text/html; charset=UTF-8"
+        },
+        {
+          "url": "https://www.enac.gov.it/pubblicazioni/dati-di-traffico-2023/",
+          "effective_url": "https://www.enac.gov.it/pubblicazioni/dati-di-traffico-2023/",
+          "status": 200,
+          "bytes": 127249,
+          "sha256": "a4eec74c0a5c6626cdcbceb4dc0598f698de018613bc472aa118d3df43e40390",
+          "type": "text/html; charset=UTF-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R127-EZY-H-ENACROOT",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "ENAC root HTML changes; no indexed original and no explicit PDF-specific licence found.",
+      "attempts": [
+        {
+          "url": "https://www.enac.gov.it/",
+          "effective_url": "https://www.enac.gov.it/",
+          "status": 200,
+          "bytes": 197631,
+          "sha256": "e1562699dd3338731e5805d38490f9f56c9a66480b02e63f1dcd5178976aa5f5",
+          "type": "text/html; charset=UTF-8"
+        },
+        {
+          "url": "https://www.enac.gov.it/",
+          "effective_url": "https://www.enac.gov.it/",
+          "status": 200,
+          "bytes": 197631,
+          "sha256": "e4a622875a04148e932eb8f70e50bffafe7deb17e10ef8f2c6f7510feaf8023a",
+          "type": "text/html; charset=UTF-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R127-EZY-H-OJCELEX",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "Guessed CELEX direct PDF endpoint 404; direct exact Cellar manifestation acquired separately.",
+      "attempts": [
+        {
+          "url": "https://publications.europa.eu/resource/celex/52026M12643.ENG.pdf",
+          "effective_url": "https://publications.europa.eu/resource/celex/52026M12643.ENG.pdf",
+          "status": 404,
+          "bytes": 63,
+          "sha256": "47e9956aa4e4a0b4b753f68ae169540b57fec906b5063fc5eb1903e09bfda5e3",
+          "type": ""
+        },
+        {
+          "url": "https://publications.europa.eu/resource/celex/52026M12643.ENG.pdf",
+          "effective_url": "https://publications.europa.eu/resource/celex/52026M12643.ENG.pdf",
+          "status": 404,
+          "bytes": 63,
+          "sha256": "47e9956aa4e4a0b4b753f68ae169540b57fec906b5063fc5eb1903e09bfda5e3",
+          "type": ""
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R127-EZY-H-OJCELEX2",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "Guessed publication URI 404; not used.",
+      "attempts": [
+        {
+          "url": "https://op.europa.eu/en/web/eu-law-and-publications/publication-detail/-/publication/52026M12643",
+          "effective_url": "https://op.europa.eu/en/web/eu-law-and-publications/publication-detail/-/publication/52026M12643",
+          "status": 404,
+          "bytes": 362803,
+          "sha256": "e9b380d1d422e5c077c5f43fb634e8decbfff2878a425956e3760c14afa3d6ef",
+          "type": "text/html;charset=UTF-8"
+        },
+        {
+          "url": "https://op.europa.eu/en/web/eu-law-and-publications/publication-detail/-/publication/52026M12643",
+          "effective_url": "https://op.europa.eu/en/web/eu-law-and-publications/publication-detail/-/publication/52026M12643",
+          "status": 404,
+          "bytes": 362803,
+          "sha256": "2423a5fa3361c6df0885f4e4c7f96790e1f25c08eee73c65c3394de5658de66b",
+          "type": "text/html;charset=UTF-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R127-EZY-H-EULIC2",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "EUR-Lex notice query-bearing path returns 202 empty; held, not source candidate.",
+      "attempts": [
+        {
+          "url": "[held query-bearing locator; SHA256 f968e530e13a944bdde27d63fb4399de6497cb2baf11573b84e3dddb75c27e7f]",
+          "effective_url": "[held query-bearing locator; SHA256 f968e530e13a944bdde27d63fb4399de6497cb2baf11573b84e3dddb75c27e7f]",
+          "status": 202,
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "type": "text/html; charset=UTF-8"
+        },
+        {
+          "url": "[held query-bearing locator; SHA256 f968e530e13a944bdde27d63fb4399de6497cb2baf11573b84e3dddb75c27e7f]",
+          "effective_url": "[held query-bearing locator; SHA256 f968e530e13a944bdde27d63fb4399de6497cb2baf11573b84e3dddb75c27e7f]",
+          "status": 202,
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "type": "text/html; charset=UTF-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R127-EZY-H-OJP2",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "Query-bearing EUR-Lex original attempt returns 202 empty; held, actual stable clean Cellar original found.",
+      "attempts": [
+        {
+          "url": "[held query-bearing locator; SHA256 236bed13e4bd2fa9f244ad53e805a2da57442447f087239241b458704933f478]",
+          "effective_url": "[held query-bearing locator; SHA256 236bed13e4bd2fa9f244ad53e805a2da57442447f087239241b458704933f478]",
+          "status": 202,
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "type": "text/html; charset=UTF-8"
+        },
+        {
+          "url": "[held query-bearing locator; SHA256 236bed13e4bd2fa9f244ad53e805a2da57442447f087239241b458704933f478]",
+          "effective_url": "[held query-bearing locator; SHA256 236bed13e4bd2fa9f244ad53e805a2da57442447f087239241b458704933f478]",
+          "status": 202,
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "type": "text/html; charset=UTF-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R127-EZY-H-EUCELLAR",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "CELEX metadata resolves through an HTTP redirect; not used as fact original. Actual exact OJ direct PDF source acquired.",
+      "attempts": [
+        {
+          "url": "https://publications.europa.eu/resource/celex/52026M12643",
+          "effective_url": "http://publications.europa.eu/resource/cellar/004e2eb7-fda9-11f1-b38b-01aa75ed71a1/rdf/object/full",
+          "status": 200,
+          "bytes": 15862,
+          "sha256": "e8781ba89497ca4dd9f94099bf270e721e868f93d697092642321d24ff81e8ad",
+          "type": "application/rdf+xml;charset=UTF-8"
+        },
+        {
+          "url": "https://publications.europa.eu/resource/celex/52026M12643",
+          "effective_url": "http://publications.europa.eu/resource/cellar/004e2eb7-fda9-11f1-b38b-01aa75ed71a1/rdf/object/full",
+          "status": 200,
+          "bytes": 15862,
+          "sha256": "e8781ba89497ca4dd9f94099bf270e721e868f93d697092642321d24ff81e8ad",
+          "type": "application/rdf+xml;charset=UTF-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R127-EZY-H-EUCELLAR0",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "Metadata route redirects to HTTP RDF; independently resolved clean direct OJ PDF; no RDF claim.",
+      "attempts": [
+        {
+          "url": "https://publications.europa.eu/resource/cellar/004e2eb7-fda9-11f1-b38b-01aa75ed71a1",
+          "effective_url": "http://publications.europa.eu/resource/cellar/004e2eb7-fda9-11f1-b38b-01aa75ed71a1/rdf/object/full",
+          "status": 200,
+          "bytes": 15862,
+          "sha256": "e8781ba89497ca4dd9f94099bf270e721e868f93d697092642321d24ff81e8ad",
+          "type": "application/rdf+xml;charset=UTF-8"
+        },
+        {
+          "url": "https://publications.europa.eu/resource/cellar/004e2eb7-fda9-11f1-b38b-01aa75ed71a1",
+          "effective_url": "http://publications.europa.eu/resource/cellar/004e2eb7-fda9-11f1-b38b-01aa75ed71a1/rdf/object/full",
+          "status": 200,
+          "bytes": 15862,
+          "sha256": "e8781ba89497ca4dd9f94099bf270e721e868f93d697092642321d24ff81e8ad",
+          "type": "application/rdf+xml;charset=UTF-8"
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R127-EZY-H-ENACOPEN",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "Regulator publicity about open data dashboard inaccessible via direct attempt; no indexed original, no named PDF licence inferred.",
+      "attempts": [
+        {
+          "url": "https://comunicati.enac.gov.it/it/announcement/show/enac-lancia-la-nuova-dashboard-interattiva-tutti-i-dati-del-traffico-aereo-a-portata-di-clic-uno-strumento-user-friendly-per-lanalisi-dei-dati-in-tempo-reale-e-storici",
+          "effective_url": null,
+          "status": null,
+          "bytes": null,
+          "sha256": null,
+          "type": null
+        },
+        {
+          "url": "https://comunicati.enac.gov.it/it/announcement/show/enac-lancia-la-nuova-dashboard-interattiva-tutti-i-dati-del-traffico-aereo-a-portata-di-clic-uno-strumento-user-friendly-per-lanalisi-dei-dati-in-tempo-reale-e-storici",
+          "effective_url": null,
+          "status": null,
+          "bytes": null,
+          "sha256": null,
+          "type": null
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    },
+    {
+      "alias": "R127-EZY-H-ENACPR",
+      "purpose": "source discovery/rights/lifecycle hold",
+      "reason": "Press release candidate inaccessible; concrete PDF original is authoritative; no news facts captured.",
+      "attempts": [
+        {
+          "url": "https://comunicati.enac.gov.it/it/announcement/show/enac-pubblica-i-dati-di-traffico-2025-aumento-del-5-rispetto-al-2024-per-un-totale-di-oltre-2297-milioni-di-passeggeri-negli-aeroporti-italiani",
+          "effective_url": null,
+          "status": null,
+          "bytes": null,
+          "sha256": null,
+          "type": null
+        },
+        {
+          "url": "https://comunicati.enac.gov.it/it/announcement/show/enac-pubblica-i-dati-di-traffico-2025-aumento-del-5-rispetto-al-2024-per-un-totale-di-oltre-2297-milioni-di-passeggeri-negli-aeroporti-italiani",
+          "effective_url": null,
+          "status": null,
+          "bytes": null,
+          "sha256": null,
+          "type": null
+        }
+      ],
+      "disposition": "held outside atomic index; no new eligibility or canonical acceptance"
+    }
+  ],
+  "rights_and_publication_route_evidence": {
+    "EUDEC": {
+      "url": "https://publications.europa.eu/resource/cellar/cb76d4a0-c886-40bd-99d7-8db018a723d0.0010.03/DOC_1",
+      "sha256": "2d5bc877b9a5aad948af21c680aca1d3409f41df5dd0dcc57ef9b1b225f60982",
+      "source_bytes": 48730,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/xhtml+xml;charset=UTF-8",
+      "double_fetch_sha256": "2d5bc877b9a5aad948af21c680aca1d3409f41df5dd0dcc57ef9b1b225f60982",
+      "locator": "Articles 1,2,4,6 official scope/use/conditions"
+    },
+    "EULEGAL": {
+      "url": "https://commission.europa.eu/legal-notice_en",
+      "sha256": "359699f531e4eef2e48c0070c06c6624882eabc885adb5288764b52b682b1ca8",
+      "source_bytes": 155475,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "double_fetch_sha256": "359699f531e4eef2e48c0070c06c6624882eabc885adb5288764b52b682b1ca8",
+      "locator": "European Commission copyright notice, CC BY 4.0 as qualified by exclusions; site content only"
+    },
+    "CAD1": {
+      "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_I-sezione_I-articolo_1.html",
+      "sha256": "ad7f3b3d7fbf23308602b9211e3234741ae650a9735c79b5864fa3eecfac3988",
+      "source_bytes": 100525,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "text/html",
+      "double_fetch_sha256": "ad7f3b3d7fbf23308602b9211e3234741ae650a9735c79b5864fa3eecfac3988",
+      "locator": "Article 1(1)(l-ter) open data definition"
+    },
+    "CAD2": {
+      "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_I-sezione_I-articolo_2.html",
+      "sha256": "39eaa917f2c1857f88c035bb9bf8d638b1c362f4bacfe818eeecd53fe79c6645",
+      "source_bytes": 95957,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "text/html",
+      "double_fetch_sha256": "39eaa917f2c1857f88c035bb9bf8d638b1c362f4bacfe818eeecd53fe79c6645",
+      "locator": "Article 2(2) covered entities"
+    },
+    "CAD52": {
+      "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_V-sezione_I-articolo_52.html",
+      "sha256": "e5abbc83f6171dea877de9d5a04a80e60a342957b28f8c6f614668d0b6fa261a",
+      "source_bytes": 94979,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "text/html",
+      "double_fetch_sha256": "e5abbc83f6171dea877de9d5a04a80e60a342957b28f8c6f614668d0b6fa261a",
+      "locator": "Article 52(2) published data open-by-default clause"
+    },
+    "AGIDLIC": {
+      "url": "https://www.agid.gov.it/sites/agid/files/2024-05/lg-open-data_v.1.0_1.pdf",
+      "sha256": "5d3ce8627747fc7aeb027c45a86e1295016b3f09cd8c0ed56009a534174e426c",
+      "source_bytes": 4041421,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "double_fetch_sha256": "5d3ce8627747fc7aeb027c45a86e1295016b3f09cd8c0ed56009a534174e426c",
+      "locator": "p86 statutory open-by-default and licence recommendation"
+    },
+    "EUXHTML": {
+      "url": "https://publications.europa.eu/resource/cellar/004e2eb7-fda9-11f1-b38b-01aa75ed71a1.0006.03/DOC_1",
+      "sha256": "674606ce8427dd7f7e8ca054f87a21996ed290500b003280bd54a5b8479a90c8",
+      "source_bytes": 9870,
+      "retrieval_date": "2027-01-02",
+      "http_status": 200,
+      "content_type": "application/xhtml+xml;charset=UTF-8",
+      "double_fetch_sha256": "674606ce8427dd7f7e8ca054f87a21996ed290500b003280bd54a5b8479a90c8",
+      "locator": "Alternate exact same OJ XHTML representation, corresponding notice text; used only cross-check, not additional group source"
+    }
+  },
+  "prior_HOLD_resolution_candidate": "R123 R123-EZY-H-E24PDF/E25PDF same exact PDF digests, prior rights unresolved and no atomic/context facts. R127 supplies exact statutory legal basis and candidate selectors, not overriding earlier Source HOLD or creating admission. R51 case URI earlier unresolved; exact OJ direct official Cellar original now independently inspectible, case status still held.",
+  "deduplication": {
+    "screen": "R126 exact retained Aviation/cross/holds URL and SHA; two exact matched ENAC held captures, no prior extracted observations for either. Other exact indexed original sources no prior matching URL/SHA in this screen. 6539 historical typed positions screened; prior UK domestic and France DGAC grouped market share separate scope, no ENAC Italy scope. No exact prior axes; canonical novelty not established.",
+    "retained_eligible_reuse": 0,
+    "retained_exact_held_revision_matches": 2,
+    "retained_comparator_repeat_suppressed": 3
+  },
+  "source_review": {
+    "candidate": "Seven scope-specific actual reported market-share candidates from two stable ENAC original PDFs; prior rights hold remains pending; exact statutory rights basis and OJ proposed-group perimeter evidence contextual. No independently accepted closure.",
+    "source_admission": "Open; ENAC R123 rights hold and statutory default applicability independent, EU OJ exact scope/reuse conditions independently reviewed; no grant inferred.",
+    "canonical_binding": "Open; independently approved plc and individual carrier perimeter, relationship/licensor state, current canonical identity and novelty/readback; exact accepted current inventory unavailable to this strand.",
+    "independent_original_review": "Open; no researcher-created independent semantic plan. ENAC source conflicts and original selector/basis review; OJ pending vs completed distinct.",
+    "model_acceptance": "Open; native economics, market and legal relationship models require reviewed Evidence/Observation lineage, object/role and temporal reconciliation; no approved denominator.",
+    "served_coverage": "Unobserved; actual Landscape/Inside/Forces provenance drilldown, entitlement/HUS and withdrawal proof must be independently tested.",
+    "certification_review": "No trusted accepted current denominator, evidence readback, served proof, independent disposition for E01–E12; no certification or accepted closure."
+  }
+}

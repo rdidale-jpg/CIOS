@@ -1,0 +1,736 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R112-HMRC-TSS",
+  "group_links": [
+    {
+      "group_id": "R112-HMRC-F001",
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F25",
+        "R76-HMRC-F26",
+        "R76-HMRC-F29",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M05",
+        "R76-HMRC-M07",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P04"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R112-HMRC-C001",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F01",
+        "R76-HMRC-F02",
+        "R76-HMRC-F03",
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-P01",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T05",
+          "location": "Service description; Service users"
+        },
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Service description; Service users"
+        },
+        {
+          "source_id": "R112-HMRC-T08",
+          "location": "Who can use this service; What you can use the Trader Support Service to do"
+        }
+      ],
+      "text": "HMRC TSS is a public, free-to-user support service for goods moving between Great Britain and Northern Ireland, linked to Windsor Framework compliance. Roles include micro to large traders, import/export businesses, customs intermediaries and carriers, contact centre support. GDS characterises service as covering most GB-to-NI freight and a lesser reverse-direction share, without numeric denominator. This is a departmental subfunction, not a legal subsidiary or UK-wide customs coverage."
+    },
+    {
+      "id": "R112-HMRC-C002",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F14",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T07",
+          "location": "Who can register; What you’ll need; Next steps"
+        },
+        {
+          "source_id": "R112-HMRC-T08",
+          "location": "Who can use this service; What you can use the Trader Support Service to do"
+        }
+      ],
+      "text": "EORI eligibility (XI, GB, or EU issued) and public trader registration role. Service supports declarations and declaration assistance, duty balance/payment, organisation details, customs authorisations, representation permissions and organisation user roles. Registration guidance revised 3 Dec 2026 removes requirement to supply parent organisation EORI. No private customer or user-level data captured."
+    },
+    {
+      "id": "R112-HMRC-C003",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R112-HMRC-F001"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F01",
+        "R76-HMRC-F08",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F25",
+        "R76-HMRC-F26",
+        "R76-HMRC-F29",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M07",
+        "R76-HMRC-M20",
+        "R76-HMRC-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.records[0].releases[2] (id 083723-2025, published 2025-12-17).buyer; .awards[0].suppliers[0]; .contracts[0]"
+        },
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Further Information"
+        }
+      ],
+      "text": "Exact procurement buyer HM Revenue & Customs (FTS identifier GB-FTS-140123) and award supplier Netcompany UK Limited (Companies House identifier GB-COH-08568559), named provider role only pending canonical binding. Procurement id CW104397; award/contract id 083723-2025-CW104397-1, linked contract signed 16 Dec 2025. Active recorded at 17 Dec publication, not current actual state. The award allows subcontracting (hasSubcontracting=true), but no subcontractor identity or allocation established."
+    },
+    {
+      "id": "R112-HMRC-C004",
+      "kind": "context",
+      "group_ids": [
+        "R112-HMRC-F001"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F09",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F26",
+        "R76-HMRC-F31",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.records[0].releases[2] (id 083723-2025, published 2025-12-17).contracts[0].value.amount and .currency; $.records[0].releases[1] (id 005479-2025).tender.value"
+        }
+      ],
+      "text": "Contract recorded GBP 245,186,136 (GBP million 245.186136, original JSON integer, GBP). Initial tender value in 17 Feb 2025 release GBP 370,000,000 (GBP million 370); this is not a spend result or comparable awarded value. Neither source establishes realized payment, current committed value, VAT basis, lifetime resource cost or savings. Retain native amounts as context, not financial statements or monetary interval facts."
+    },
+    {
+      "id": "R112-HMRC-C005",
+      "kind": "exception",
+      "group_ids": [
+        "R112-HMRC-F001"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F09",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F26",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M05",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.records[0].releases[2] (id 083723-2025, published 2025-12-17).tender.lots[0].status and .hasOptions; .awards[0].status; .contracts[0].status; $.records[0].releases[1].tender.lots[0].hasOptions"
+        },
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Further Information"
+        }
+      ],
+      "text": "HOLD contract lifecycle and options reconciliation: award and contract in December 2025 notice are active but same release lot 1 says cancelled and hasOptions=false (initial tender same flag). September 2026 HMRC narrative describes a five-year Netcompany contract and two potential one-year extensions. Seek exact rectification/amendment and signed terms, confirm if those flags are publication artifacts or legally material. No current award state, actual extension, effective option date or savings inferred. Counts in F001 are bounded to notice entries and original bids statistic, not an assertion of active portfolio or legal lifecycle."
+    },
+    {
+      "id": "R112-HMRC-C006",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F08",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F20",
+        "R76-HMRC-F22",
+        "R76-HMRC-F29",
+        "R76-HMRC-F30",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Date, lead and Further Information; quoted role attribution"
+        }
+      ],
+      "text": "HMRC 22 Sep 2026 names Gill Evans as Director of Customs Services and Operations for the migration announcement (role at disclosure; current leadership and contracting ownership not established). HMRC identifies incumbent Fujitsu-led consortium with Fujitsu as main provider since 2020 and new provider Netcompany. Supplier transition evidence, no legal identity assumption for Fujitsu consortium or subcontractor names."
+    },
+    {
+      "id": "R112-HMRC-C007",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-F30",
+        "R76-HMRC-M06",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T05",
+          "location": "Result; decisions 1, 2, 4, 5 and Next Steps"
+        },
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Date; Result; decisions 1–14"
+        }
+      ],
+      "text": "GDS service assessment dated 23 Apr 2026 (published 29 May) overall Alpha Amber; points 1,2,4,5 amber: incomplete insight into contact-centre-reliant users due third-party contractual access constraints, limited consideration of alternatives/user journeys, clarity and accessibility testing gaps. It permitted private beta conditionally. 28 Aug 2026 alpha assessment (published 12 Oct) overall Green, all 14 points Green. Comparison shows documented alpha-stage assessment change, not proof of accessibility, beta/live acceptance, realized KPI, or independent CIOS certification."
+    },
+    {
+      "id": "R112-HMRC-C008",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F14",
+        "R76-HMRC-F16",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M16",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T05",
+          "location": "Problem to be solved; Things the service team has done well"
+        },
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Problem to be solved; Things the service team has done well; points 3, 10–13"
+        }
+      ],
+      "text": "Public GDS reports describe new TSS using configurable COTS platform ERMIS with bespoke frontend, performance analytics and user research to inform iteration. Intended improvements to accuracy, accessibility, usability, changing regulations and reduced contact-centre strain are objectives, not measured outcomes. No inferred vendor of ERMIS beyond source, application dependencies, private topology or model inventory. GOV.UK One Login integration was recommended; actual go-live not established."
+    },
+    {
+      "id": "R112-HMRC-C009",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F13",
+        "R76-HMRC-F14",
+        "R76-HMRC-F15",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Things the service team has done well; decisions 6–11, 14"
+        },
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "HMRC programme description"
+        }
+      ],
+      "text": "Public alpha review reports multidisciplinary skills and specialist expertise within HMRC and external bodies; no named individual workforce allocation or FTE. GDS recommendations on privacy, security assessment, reliability and service measurement remain distinct from completion. HMRC reports GOV.UK-hosted platform, not actual infrastructure, underlying host/provider, cloud estate or security control readback; omit security implementation details."
+    },
+    {
+      "id": "R112-HMRC-C010",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F12",
+        "R76-HMRC-F14",
+        "R76-HMRC-F19",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-F30",
+        "R76-HMRC-M03",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Announcement 22 September; enrolment and private beta paragraphs"
+        },
+        {
+          "source_id": "R112-HMRC-T07",
+          "location": "Updates 22 October and 30 November 2026"
+        },
+        {
+          "source_id": "R112-HMRC-T08",
+          "location": "Update 30 November 2026"
+        }
+      ],
+      "text": "Dated migration: HMRC Sep announcement proposed new-movement switch 20 Oct; registration guidance update dated 22 Oct confirms requirement for new movements from 20 Oct and legacy handling for pre-switch movements. 30 Nov updates to registration and declaration guides report outgoing service closed and all movements to be completed using the new service. Exact closure instant, transaction success, actual complete migration and post-transition incident/availability readback not disclosed."
+    },
+    {
+      "id": "R112-HMRC-C011",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F06",
+        "R76-HMRC-F12",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F30",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "66,000 business contact, beta and profile update paragraphs"
+        }
+      ],
+      "text": "22 Sep HMRC release says more than 66,000 registered businesses were contacted and hundreds of successful declarations occurred during private beta begun July. Lower-bound and imprecise claims; not customer_count, exact declaration_count, retention, actual migration fraction or service-volume denominator; 5–30 minute account-update indication not measured average or sustained productivity. Preserve original scope without forcing atomic predicate."
+    },
+    {
+      "id": "R112-HMRC-C012",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F12",
+        "R76-HMRC-F13",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Announcement and Further Information"
+        },
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.records[0].releases[2] (id 083723-2025, published 2025-12-17).contracts[0].value"
+        }
+      ],
+      "text": "Remaining economic/KPI gap: latest interim and three comparable annual periods of actual TSS spending, supplier invoice/payment evidence, resource and unit costs, declarations and service-channel outcomes, complaints, accessibility, volumes and staff. Contract amount, lower-bound business contact, and GDS assessment do not meet annual or performance evidence. Existing whole-HMRC and prior WMBC/SDIL reconciliations remain unchanged."
+    },
+    {
+      "id": "R112-HMRC-C013",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F14",
+        "R76-HMRC-F15",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-M04",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T05",
+          "location": "Decision 1; Next Steps"
+        },
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Decisions 9–14"
+        }
+      ],
+      "text": "No independent current live service, operational SLA/readback, privacy/hosting assurance, full inventory, permissioned data provenance, named subcontractor, actual handover/exit plan, production change validation or CIOS independent requirement-level assessment available. The public alpha Green cannot switch to maintenance mode or award certification."
+    },
+    {
+      "id": "R112-HMRC-C014",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F08",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M05",
+        "R76-HMRC-M13",
+        "R76-HMRC-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.publisher; $.license; records release chain"
+        }
+      ],
+      "text": "Alternate exact FTS release package /api/1.0/ocdsReleasePackages/083723-2025 returned HTTP 200 twice with different SHA-256; exclude T12. FTS notice/PDF and Contracts Finder routes returned access failures, redirect or wrong endpoint; preserve as held metadata, never claim exact revision. The separately published stable record-package URL T13 matched twice and is the sole procurement source used."
+    },
+    {
+      "id": "R112-HMRC-C015",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F03",
+        "R76-HMRC-F04",
+        "R76-HMRC-F06",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [],
+      "text": "Customs declarants/declaration volumes FY2025 landing/table and separate commentary/methodology had prior exact held or retained hits, R52/R100 entries. No recapture/recount included. Landing was reached on reconnaissance before overlap check; no values extracted or evidence relied upon. Reconcile prior eligible operation/purpose and actual metrics independently; ONS query-bearing workbook remains held."
+    },
+    {
+      "id": "R112-HMRC-C016",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F08",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-F26",
+        "R76-HMRC-F29",
+        "R76-HMRC-M04",
+        "R76-HMRC-M06",
+        "R76-HMRC-M07",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T05",
+          "location": "Decision 1 and Next Steps"
+        },
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Decision 1 and ongoing advice"
+        },
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Further Information and migration"
+        }
+      ],
+      "text": "Interpretation: dependency on supplier handover and insight into contact-centre user needs is a plausible material risk mechanism supported by documented alpha observations, not an evidenced current deficiency, supplier-power score, causal realized benefit or commercial opportunity. A different supplier and Green alpha review do not prove supplier exit and knowledge transfer complete."
+    },
+    {
+      "id": "R112-HMRC-C017",
+      "kind": "hypothesis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F14",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-M03",
+        "R76-HMRC-M13",
+        "R76-HMRC-M14",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Problem to be solved; point 10"
+        },
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Migration and beta paragraphs"
+        }
+      ],
+      "text": "Testable hypothesis (not result): if the redesigned journey reduces avoidable assisted service while maintaining access and declaration accuracy, assisted-contact rates per eligible movement may decline without deterioration in acceptance/correction rates. Need comparable baseline/after denominators, accessibility, case mix, staffing and independently reported benefits. No metric invented or target set."
+    },
+    {
+      "id": "R112-HMRC-C018",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R112-HMRC-F001"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F03",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F08",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-M02",
+        "R76-HMRC-M05",
+        "R76-HMRC-M06",
+        "R76-HMRC-M08",
+        "R76-HMRC-M09",
+        "R76-HMRC-P01",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T08",
+          "location": "Free-to-use service and duty payment functions"
+        },
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.records[0].releases[2] (id 083723-2025, published 2025-12-17).buyer; .awards[0].suppliers; .contracts[0].value"
+        }
+      ],
+      "text": "Central Government industry Twin service/value-chain candidate: HMRC statutory administrative role, supplier outsourced platform support, traders and logistics actors as beneficiaries/participants. Tax duties are administered trust receipts, not HMRC output; contract recorded value is not supplier UK GVA or government annual intermediate consumption; no cross-sector addition or SIC classification inferred. Role edges non-exhaustive, named suppliers separate from public body identity."
+    },
+    {
+      "id": "R112-HMRC-C019",
+      "kind": "presentation",
+      "group_ids": [
+        "R112-HMRC-F001"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F14",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F30",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T05",
+          "location": "Assessment date and result"
+        },
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Assessment date and result"
+        },
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Migration announcement"
+        },
+        {
+          "source_id": "R112-HMRC-T07",
+          "location": "Updates"
+        },
+        {
+          "source_id": "R112-HMRC-T08",
+          "location": "Updates"
+        },
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.records[0].releases[2] (id 083723-2025, published 2025-12-17).date; .contracts[0].dateSigned; .awards[0]; .bids.statistics[0]"
+        }
+      ],
+      "text": "Proposed Inside/Forces native view: non-weighted dated supplier transition and assurance timeline — award notice, Apr Amber, Aug Green (alpha labels), Sep announcement, Oct rule confirmed, Nov closure reported. Different encoding for intended vs reported actual, source drill-down and open option/current-state exception. No unlabeled maturity score, market-size chart or assumed benefits realization."
+    },
+    {
+      "id": "R112-HMRC-C020",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F03",
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F14",
+        "R76-HMRC-F18",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T07",
+          "location": "Who can register; What you need"
+        },
+        {
+          "source_id": "R112-HMRC-T08",
+          "location": "Who can use this service; service functions"
+        },
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Service users; technology description"
+        },
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Further Information"
+        }
+      ],
+      "text": "Proposed Inside/Evidence service-flow explanation: roles trader/intermediary/carrier → TSS digital/contact-centre channel → declaration and duty/payment functions → HMRC customs role; provider edge to Netcompany as named but independently unbound, historical Fujitsu consortium separate. No infrastructure topology, personal records, customer names or unverified data permissions. Offer accessible textual explanation and drill-down."
+    },
+    {
+      "id": "R112-HMRC-C021",
+      "kind": "recommendation",
+      "group_ids": [
+        "R112-HMRC-F001"
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F13",
+        "R76-HMRC-F14",
+        "R76-HMRC-F15",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F31",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.records[0].releases[2] (id 083723-2025, published 2025-12-17).tender.lots[0]; .awards[0]; .contracts[0]"
+        },
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Points 9–14"
+        },
+        {
+          "source_id": "R112-HMRC-T07",
+          "location": "Guidance revision"
+        }
+      ],
+      "text": "Independent reviewer actions: recapture six exact revisions and verify licence, purpose, audience, operation and current lifecycle; check binding to existing HMRC scope and supplier named identifiers, count nature/lot and canonical novelty; reconcile cancelled-lot/active-award/options discrepancy using current procurement variation notices and official contract; seek actual cost/payment, three annual/most recent interim service cohorts and outcomes, named accountability, data permission, security and current model/served assessment. Keep earlier requirements open and no integration activation."
+    },
+    {
+      "id": "R112-HMRC-C022",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-HMRC-F07",
+        "R76-HMRC-F25",
+        "R76-HMRC-F26",
+        "R76-HMRC-F27",
+        "R76-HMRC-F28",
+        "R76-HMRC-M07",
+        "R76-HMRC-M08",
+        "R76-HMRC-M10",
+        "R76-HMRC-M11",
+        "R76-HMRC-M12",
+        "R76-HMRC-M15",
+        "R76-HMRC-M16",
+        "R76-HMRC-M17",
+        "R76-HMRC-M18",
+        "R76-HMRC-P01",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05"
+      ],
+      "source_refs": [],
+      "text": "Competitive/strategic analytical obligations remain unresolved: three bids from one procurement and supplier selection cannot establish market share, rivalry score, supplier concentration, strategic options, AI-native entrants, substitution or advantage. Independent applicability and material population decisions remain open; no unsupported commercial opportunity, buyer intent or readiness score."
+    }
+  ]
+}

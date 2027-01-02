@@ -1,0 +1,2633 @@
+{
+  "run_index": 12,
+  "date": "2026-12-28",
+  "strand": "National Grid",
+  "disposition": "research-only, no eligible or rendered claim",
+  "observations": [
+    {
+      "id": "D12-NG-01",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "identity/legal perimeter",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "Note 2 segmental analysis, p146; Note 3(g), p151; Note 10 divestitures"
+        },
+        {
+          "source_id": "D12-NGS-sec_h127_6k",
+          "location": "Note 2, Segmental analysis – segment descriptions; Note 4, Community Offshore Wind disposal"
+        }
+      ],
+      "observation": "National Grid plc is the reporting group. UK ET covers England/Wales high-voltage electricity transmission; UK ED the four regional distribution networks. NGV includes UK interconnectors and US generation/LNG, not UK ET/ED. ESO was sold 1 Oct 2024; NG Renewables 29 May 2025 and Grain LNG 28 Nov 2025; Group disposed of its 27.27% Community Offshore Wind interest 4 Aug 2026 for £75m ($100m).",
+      "reporting_period": "2024-10-01 through 2026-09-30",
+      "scope": "Group portfolio/reporting segment and disposal dates",
+      "metrics": [
+        {
+          "name": "offshore JV interest sold",
+          "value": 27.27,
+          "unit": "% ownership",
+          "basis": "reported"
+        },
+        {
+          "name": "offshore JV proceeds GBP",
+          "value": 75,
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "offshore JV proceeds USD",
+          "value": 100,
+          "unit": "USD million",
+          "basis": "reported"
+        }
+      ],
+      "limitations": "Disposed assets are not current National Grid roles. Historic comparative group totals reflect different perimeters. The USD price is reported parallel amount, not addable. UK gas transmission and distribution must not be inferred from US gas roles.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Labeled perimeter tree with historic disposals separately as dated events; no stacked ecosystem total",
+        "explanatory_wording": "National Grid plc is the reporting group. UK ET covers England/Wales high-voltage electricity transmission; UK ED the four regional distribution networks. NGV includes UK interconnectors and US generation/LNG, not UK ET/ED. ESO was sold 1 Oct 2024; NG Renewables 29 May 2025 and Grain LNG 28 Nov 2025; Group disposed of its 27.27% Community Offshore Wind interest 4 Aug 2026 for £75m ($100m).",
+        "drill_down": "Group → UK ET, UK ED, NGV (UK vs US), disposed entities; show note 2 and note 4/10",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-01",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "Note 2 segmental analysis, p146; Note 3(g), p151; Note 10 divestitures",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NGS-sec_h127_6k",
+          "identity": "DOT12-S-4d4e275731289f1035fd",
+          "exact_locator": "Note 2, Segmental analysis – segment descriptions; Note 4, Community Offshore Wind disposal",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-02",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "identity/legal perimeter",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-ch_plc",
+          "location": "Overview – company number and Nature of business (SIC)"
+        },
+        {
+          "source_id": "D12-NGS-ch_nget",
+          "location": "Overview – company number and Nature of business (SIC)"
+        },
+        {
+          "source_id": "D12-NGS-ch_nged_overview",
+          "location": "Overview – company number and Nature of business (SIC)"
+        },
+        {
+          "source_id": "D12-NGS-ch_nged_sw",
+          "location": "Overview – company number and SIC"
+        },
+        {
+          "source_id": "D12-NGS-ch_nged_em",
+          "location": "Overview – company number and SIC"
+        },
+        {
+          "source_id": "D12-NGS-ch_nged_wm",
+          "location": "Overview – company number and SIC"
+        },
+        {
+          "source_id": "D12-NGS-ch_nged_swales",
+          "location": "Overview – company number and SIC"
+        },
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "Note 2, p146"
+        }
+      ],
+      "observation": "Registered National Grid plc 04031152 is SIC 70100 (head office), NGET 02366977 SIC 35120 (transmission), NGED 09223384 and South West 02366894, East Midlands 02366923, West Midlands 03600574, South Wales 02366985 each SIC 35130 (distribution). Preserve existing canonical group route and nested legal identities rather than seven extra profiles.",
+      "reporting_period": "Register snapshot 2026-12-28 and FY26 note 2",
+      "scope": "UK legal entity/company registration and operating segment context",
+      "metrics": [],
+      "limitations": "Companies House SIC is registered classification; operating role labels are not SIC nor proof of GVA. NGED plc and its operating companies must not be added together. Actual licensed legal scope needs Ofgem licence cross-check.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Parent/child entity scope table; no quantitative role share",
+        "explanatory_wording": "Registered National Grid plc 04031152 is SIC 70100 (head office), NGET 02366977 SIC 35120 (transmission), NGED 09223384 and South West 02366894, East Midlands 02366923, West Midlands 03600574, South Wales 02366985 each SIC 35130 (distribution). Preserve existing canonical group route and nested legal identities rather than seven extra profiles.",
+        "drill_down": "Click each company number to Companies House; segment to legal reconciliation held separately",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-02",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-ch_plc",
+          "identity": "DOT12-S-43467bf14a4777cbf23a",
+          "exact_locator": "Overview – company number and Nature of business (SIC)",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NGS-ch_nget",
+          "identity": "DOT12-S-fdbfb42a46f3b5a5312e",
+          "exact_locator": "Overview – company number and Nature of business (SIC)",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NGS-ch_nged_overview",
+          "identity": "DOT12-S-fe19a47c6a816bed9935",
+          "exact_locator": "Overview – company number and Nature of business (SIC)",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NGS-ch_nged_sw",
+          "identity": "DOT12-S-870de9e3a103cbdd5f5c",
+          "exact_locator": "Overview – company number and SIC",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NGS-ch_nged_em",
+          "identity": "DOT12-S-185065e2af26e5943834",
+          "exact_locator": "Overview – company number and SIC",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NGS-ch_nged_wm",
+          "identity": "DOT12-S-a3a8a5cbde357be98302",
+          "exact_locator": "Overview – company number and SIC",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NGS-ch_nged_swales",
+          "identity": "DOT12-S-1ee24df85899537d089f",
+          "exact_locator": "Overview – company number and SIC",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "Note 2, p146",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-03",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "identity/legal perimeter",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-ch_nget_psc",
+          "location": "Active PSC: National Grid Holdings Limited, notified 16 April 2016; registration and Nature of control"
+        },
+        {
+          "source_id": "D12-NGS-ch_nged_psc",
+          "location": "Active PSC: National Grid Electricity Distribution Holdings Limited, notified 14 June 2021; registration and Nature of control"
+        },
+        {
+          "source_id": "D12-NGS-ch_nget_history",
+          "location": "AA dated 09 Aug 2026; group accounts made up to 31 March 2026, 117 pages"
+        },
+        {
+          "source_id": "D12-NGS-ch_nged",
+          "location": "AA dated 09 Aug 2026; group accounts made up to 31 March 2026, 159 pages"
+        }
+      ],
+      "observation": "Companies House identifies National Grid Holdings Limited (03096772) as NGET’s direct registrable controller, and National Grid Electricity Distribution Holdings Limited (10991462) as NGED plc’s direct registrable controller. Each is recorded with at least 75% shares/votes and director appointment/removal rights. FY26 legal group accounts for both were registered 9 Aug 2026.",
+      "reporting_period": "Register snapshot 2026-12-28",
+      "scope": "UK NGET and NGED consolidated legal group control and filings",
+      "metrics": [
+        {
+          "name": "minimum ownership threshold",
+          "value": 75,
+          "unit": "%",
+          "basis": "PSC threshold, not exact ownership"
+        }
+      ],
+      "limitations": "PSC lower threshold is not a 100% ownership assertion; holds company accounts separately and avoid implying direct ownership by listed plc. Signed temporary acquisition transport holds both financial PDFs.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Legal relationships with direct controller labels and filing dates",
+        "explanatory_wording": "Companies House identifies National Grid Holdings Limited (03096772) as NGET’s direct registrable controller, and National Grid Electricity Distribution Holdings Limited (10991462) as NGED plc’s direct registrable controller. Each is recorded with at least 75% shares/votes and director appointment/removal rights. FY26 legal group accounts for both were registered 9 Aug 2026.",
+        "drill_down": "PSC and filing locators, show signed-transport hold as source gap",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-03",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-ch_nget_psc",
+          "identity": "DOT12-S-20f8ac92c8b0857c0620",
+          "exact_locator": "Active PSC: National Grid Holdings Limited, notified 16 April 2016; registration and Nature of control",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NGS-ch_nged_psc",
+          "identity": "DOT12-S-ece63a651f2eac07fcc8",
+          "exact_locator": "Active PSC: National Grid Electricity Distribution Holdings Limited, notified 14 June 2021; registration and Nature of control",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NGS-ch_nget_history",
+          "identity": "DOT12-S-89723e4fa5704c4aa24f",
+          "exact_locator": "AA dated 09 Aug 2026; group accounts made up to 31 March 2026, 117 pages",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NGS-ch_nged",
+          "identity": "DOT12-S-ecefad13d567479f7687",
+          "exact_locator": "AA dated 09 Aug 2026; group accounts made up to 31 March 2026, 159 pages",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-04",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "multi-period economics",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "Note 2(a), p147 – total sales, sales between segments and sales to third parties"
+        }
+      ],
+      "observation": "Group-operating segment ET revenue reconciles as gross less internal sales across FY26/25/24: 2,898−87=2,811; 2,619−135=2,484; 2,735−40=2,695. ED: 1,937−0=1,937; 2,424−3=2,421; 1,795−5=1,790.",
+      "reporting_period": "FY ended 31 March (2026, 2025, 2024 in that order)",
+      "scope": "Defined UK ET and ED Group segments, GBP million reported",
+      "metrics": [
+        {
+          "name": "ET gross",
+          "value": [
+            2898,
+            2619,
+            2735
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ET intersegment eliminations",
+          "value": [
+            87,
+            135,
+            40
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ET external",
+          "value": [
+            2811,
+            2484,
+            2695
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED gross",
+          "value": [
+            1937,
+            2424,
+            1795
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED intersegment eliminations",
+          "value": [
+            0,
+            3,
+            5
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED external",
+          "value": [
+            1937,
+            2421,
+            1790
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        }
+      ],
+      "limitations": "These are audited Group segment figures, not statutory legal-company totals or GVA. Use external when combining two segments; gross when reconciling segment operating profit. No FX normalization required for UK segment.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Two small multiple columns per FY; gross→external waterfall when expanded",
+        "explanatory_wording": "Group-operating segment ET revenue reconciles as gross less internal sales across FY26/25/24: 2,898−87=2,811; 2,619−135=2,484; 2,735−40=2,695. ED: 1,937−0=1,937; 2,424−3=2,421; 1,795−5=1,790.",
+        "drill_down": "FY → segment → note 2(a) internal eliminations",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "NG-FY-SEGMENT-EXTERNAL-2024-26",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "Note 2(a), p147 – total sales, sales between segments and sales to third parties",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-05",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "multi-period economics",
+      "classification": "reported_fact_and_reproducible_arithmetic",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "Note 2(a), p147; Note 3(h), pp151–153 geographical split by primary market and accounting standard"
+        }
+      ],
+      "observation": "UK-destination third-party revenue fell from £9,063m FY24 to £6,707m FY25 to £5,472m FY26. FY26 reconciles ET 2,811 + ED 1,937 + NGV UK 652 (713−61) + Other UK 72. FY25: 2,484+2,421+ESO 1,012+NGV UK 778 (889−111)+Other UK 12. FY24: 2,695+1,790+ESO 3,753+NGV UK 802 (878−76)+Other UK 23.",
+      "reporting_period": "FY ended 31 March (2026, 2025, 2024 in that order)",
+      "scope": "Group third-party revenue allocated by customer destination, UK",
+      "metrics": [
+        {
+          "name": "UK destination external revenue",
+          "value": [
+            5472,
+            6707,
+            9063
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "NGV UK destination",
+          "value": [
+            652,
+            778,
+            802
+          ],
+          "unit": "GBP million",
+          "basis": "calculated sum of IFRS 15 and other revenue in same table"
+        },
+        {
+          "name": "other UK destination",
+          "value": [
+            72,
+            12,
+            23
+          ],
+          "unit": "GBP million",
+          "basis": "calculated same table"
+        },
+        {
+          "name": "former ESO",
+          "value": [
+            0,
+            1012,
+            3753
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "group continuing revenue",
+          "value": [
+            17687,
+            18378,
+            19850
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        }
+      ],
+      "limitations": "Reported UK destination revenue is not UK production GVA and not directly comparable across ESO sale and other portfolio changes. Do not infer economic share. NGV UK includes changing assets incl Grain LNG and adjustments; not pure interconnector gross revenue.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Stacked UK destination revenue by reported partition, ESO disposal marker; separate group total only",
+        "explanatory_wording": "UK-destination third-party revenue fell from £9,063m FY24 to £6,707m FY25 to £5,472m FY26. FY26 reconciles ET 2,811 + ED 1,937 + NGV UK 652 (713−61) + Other UK 72. FY25: 2,484+2,421+ESO 1,012+NGV UK 778 (889−111)+Other UK 12. FY24: 2,695+1,790+ESO 3,753+NGV UK 802 (878−76)+Other UK 23.",
+        "drill_down": "Click UK partition for Note 3(h) by accounting standard and source-period reconciliation",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "NG-UK-DEST-REV-2024-26",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "Note 2(a), p147; Note 3(h), pp151–153 geographical split by primary market and accounting standard",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-06",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "multi-period economics and functions",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "Note 3(h), p151 (FY26) and p152 (FY25); Note 3(a)/(b), p150"
+        }
+      ],
+      "observation": "External UK ET FY26 revenue consists of £2,597m transmission IFRS15, £29m other IFRS15 and £185m other standards; FY25 £2,265m, £29m, £190m. ED FY26 £1,859m distribution, £73m other IFRS15 and £5m other standards; FY25 £2,327m, £90m and £4m. ED other IFRS15 mainly engineering recharges.",
+      "reporting_period": "FY2025/26 vs FY2024/25",
+      "scope": "UK ET and UK ED Group segments, external third party",
+      "metrics": [
+        {
+          "name": "ET transmission",
+          "value": [
+            2597,
+            2265
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ET other IFRS15",
+          "value": [
+            29,
+            29
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ET other standards",
+          "value": [
+            185,
+            190
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED distribution",
+          "value": [
+            1859,
+            2327
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED other IFRS15",
+          "value": [
+            73,
+            90
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED other standards",
+          "value": [
+            5,
+            4
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        }
+      ],
+      "limitations": "Revenue outside IFRS15 includes transitional service and regulatory accounting items in overall note; do not assign all other amount to one contract or GVA. These sum to D12-NG-04, not additional revenue.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Service-line breakdown separately for ET and ED; no GVA label",
+        "explanatory_wording": "External UK ET FY26 revenue consists of £2,597m transmission IFRS15, £29m other IFRS15 and £185m other standards; FY25 £2,265m, £29m, £190m. ED FY26 £1,859m distribution, £73m other IFRS15 and £5m other standards; FY25 £2,327m, £90m and £4m. ED other IFRS15 mainly engineering recharges.",
+        "drill_down": "IFRS15 vs other → note 3(h) footnotes → exact entity",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-06",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "Note 3(h), p151 (FY26) and p152 (FY25); Note 3(a)/(b), p150",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-07",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "functions/customer and service flows",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "Note 2(a), p147 concentration; Note 3(a), p150; Note 3(g), p151 historical agent treatment"
+        },
+        {
+          "source_id": "D12-NGS-sec_h127_6k",
+          "location": "Note 2(a) segment revenue following geographical table; Note 3 revenue"
+        }
+      ],
+      "observation": "NESO is the invoiced counterparty for principal UK ET transmission service revenues, with equal monthly invoice and settlement instalments. Transmission users fund the charging system; prior ESO acted as agent for transmission operators and recognised net transmission collections, while balancing service revenue was on a principal basis. This is a distinct current post-ESO-sale service/payment edge, not a retail supplier contract.",
+      "reporting_period": "FY2025/26, H1 2026/27; historic ESO before 1 Oct 2024",
+      "scope": "NESO ↔ UK ET Group transmission service; historic ESO agent distinction",
+      "metrics": [],
+      "limitations": "Issuer does not identify exact NGET legal-company contract ID or total NESO receipts in this statement. No other single customer reached 10% of Group annual revenue in periods presented. Do not sum pass-through or treat NESO as end electricity purchaser. Shared cross-profile edge count once with NESO strand.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Directional services and settlement flow; no unsupported thickness/value",
+        "explanatory_wording": "NESO is the invoiced counterparty for principal UK ET transmission service revenues, with equal monthly invoice and settlement instalments. Transmission users fund the charging system; prior ESO acted as agent for transmission operators and recognised net transmission collections, while balancing service revenue was on a principal basis. This is a distinct current post-ESO-sale service/payment edge, not a retail supplier contract.",
+        "drill_down": "Click NESO route → role/service edge, Note 2(a)/3(g), historic/current separation",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "NGET-NESO-TRANSMISSION-MONTHLY-SERVICE-SETTLEMENT",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "Note 2(a), p147 concentration; Note 3(a), p150; Note 3(g), p151 historical agent treatment",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NGS-sec_h127_6k",
+          "identity": "DOT12-S-4d4e275731289f1035fd",
+          "exact_locator": "Note 2(a) segment revenue following geographical table; Note 3 revenue",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "deduplication_note": "Canonical review pointer for current NGET → NESO invoicing edge. D12-NESO-06 net agency evidence corroborates opposite side, D12-NESO-18 only FY25 predecessor-era transfer flow; entity edge counted once.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-08",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "multi-period economics",
+      "classification": "reported_fact_and_reproducible_arithmetic",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "Financial review, p75–76 ET and ED segment commentary"
+        }
+      ],
+      "observation": "ET FY26/FY25 gross revenues £2,898m/£2,619m less operating costs £1,293m/£1,342m give statutory profit £1,605m/£1,277m. Timing additions £77m/£151m give underlying £1,682m/£1,428m. ED gross £1,937m/£2,424m less costs £815m/£826m give statutory £1,122m/£1,598m; exceptional addback £0m/£12m and timing £116m/−£407m give underlying £1,238m/£1,203m.",
+      "reporting_period": "FY2025/26 vs FY2024/25",
+      "scope": "UK ET and ED segment gross IFRS revenue/statutory and alternative performance measure (APM) reconciliations",
+      "metrics": [
+        {
+          "name": "ET gross revenue",
+          "value": [
+            2898,
+            2619
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ET operating costs",
+          "value": [
+            1293,
+            1342
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ET statutory op profit",
+          "value": [
+            1605,
+            1277
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ET timing addback",
+          "value": [
+            77,
+            151
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ET underlying op profit",
+          "value": [
+            1682,
+            1428
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED gross revenue",
+          "value": [
+            1937,
+            2424
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED operating costs",
+          "value": [
+            815,
+            826
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED statutory op profit",
+          "value": [
+            1122,
+            1598
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED exceptional addback",
+          "value": [
+            0,
+            12
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED timing adjustment",
+          "value": [
+            116,
+            -407
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED underlying op profit",
+          "value": [
+            1238,
+            1203
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        }
+      ],
+      "limitations": "Underlying is issuer-defined non-GAAP, not audited standalone earnings. Statutory/underlying trends diverge in distribution because of timing of volume/price K-factor recovery; +3% underlying vs −30% statutory. Gross revenue used for segment op profit; do not combine gross revenue with external measure.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Separate segment statutory-to-underlying waterfall by year; costs shown as negative",
+        "explanatory_wording": "ET FY26/FY25 gross revenues £2,898m/£2,619m less operating costs £1,293m/£1,342m give statutory profit £1,605m/£1,277m. Timing additions £77m/£151m give underlying £1,682m/£1,428m. ED gross £1,937m/£2,424m less costs £815m/£826m give statutory £1,122m/£1,598m; exceptional addback £0m/£12m and timing £116m/−£407m give underlying £1,238m/£1,203m.",
+        "drill_down": "Note 2(b) statutory, p75–76 Financial review APM and timing explanation",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "NG-ET-ED-FY-OP-PROFIT-BRIDGE-25-26",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "Financial review, p75–76 ET and ED segment commentary",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-09",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "multi-period economics",
+      "classification": "reported_fact_and_reproducible_arithmetic",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "Financial review, p75–76 ET/ED, analysed as follows; Note 2(b), p148"
+        }
+      ],
+      "observation": "FY26/FY25 ET regulated controllable costs including pensions £290m/£293m, other operating costs £62m/£54m, depreciation/amortisation £550m/£540m; net revenue £2,507m/£2,164m. ED corresponding £311m/£302m, £49m/£78m, £271m/£249m, net revenue £1,753m/£2,239m.",
+      "reporting_period": "FY2025/26 vs FY2024/25",
+      "scope": "UK ET/ED Group financial review, net revenue composition",
+      "metrics": [
+        {
+          "name": "ET net revenue",
+          "value": [
+            2507,
+            2164
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ET controllable costs incl pensions",
+          "value": [
+            290,
+            293
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ET other cost",
+          "value": [
+            62,
+            54
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ET D&A",
+          "value": [
+            550,
+            540
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED net revenue",
+          "value": [
+            1753,
+            2239
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED controllable costs incl pensions",
+          "value": [
+            311,
+            302
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED other cost",
+          "value": [
+            49,
+            78
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED D&A",
+          "value": [
+            271,
+            249
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        }
+      ],
+      "limitations": "Net revenue less these cost components = adjusted operating profit, not separate GVA components. Gross vs net pass-through difference retained as scope not speculative supplier spending.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Cost component decomposition into net revenue and adjusted profit, not gross sales shares",
+        "explanatory_wording": "FY26/FY25 ET regulated controllable costs including pensions £290m/£293m, other operating costs £62m/£54m, depreciation/amortisation £550m/£540m; net revenue £2,507m/£2,164m. ED corresponding £311m/£302m, £49m/£78m, £271m/£249m, net revenue £1,753m/£2,239m.",
+        "drill_down": "Cost rows → p75/76; adjusted profit bridge D12-NG-08",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-09",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "Financial review, p75–76 ET/ED, analysed as follows; Note 2(b), p148",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-10",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "multi-period economics",
+      "classification": "reported_fact_and_reproducible_arithmetic",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec_h127_6k",
+          "location": "Note 2(a), Revenue; geographical destination table"
+        }
+      ],
+      "observation": "H1 2026/27 vs 2025/26 ET gross 1,823/1,443 minus intersegment 57/37 gives external 1,766/1,406. ED gross 922/901 minus 3/5 gives external 919/896. Group UK destination external revenue £3,167m/£2,702m and Group total £8,138m/£7,065m.",
+      "reporting_period": "Six months ended 30 September (2026, 2025 in that order)",
+      "scope": "UK ET/ED Group segments and UK-destination Group revenue",
+      "metrics": [
+        {
+          "name": "ET gross",
+          "value": [
+            1823,
+            1443
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ET intragroup",
+          "value": [
+            57,
+            37
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ET external",
+          "value": [
+            1766,
+            1406
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED gross",
+          "value": [
+            922,
+            901
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED intragroup",
+          "value": [
+            3,
+            5
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED external",
+          "value": [
+            919,
+            896
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "UK destination external",
+          "value": [
+            3167,
+            2702
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "Group external",
+          "value": [
+            8138,
+            7065
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        }
+      ],
+      "limitations": "Matched H1 periods only, not annualized. Group other revenue includes £142m exceptional fair value gain in current period. Group UK destination not necessarily UK production value. Same disclosure family as retained H1 PDF; only distinct segment revenue groups proposed.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "H1 matched pairs with separate FY tab, gross-to-external reconciliation",
+        "explanatory_wording": "H1 2026/27 vs 2025/26 ET gross 1,823/1,443 minus intersegment 57/37 gives external 1,766/1,406. ED gross 922/901 minus 3/5 gives external 919/896. Group UK destination external revenue £3,167m/£2,702m and Group total £8,138m/£7,065m.",
+        "drill_down": "Note 2(a) source and Note 4 exceptional gain; no annualization",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [
+        "national-grid-h127"
+      ],
+      "canonical_measure_key": "NG-ET-ED-H1-EXTERNAL-25-26",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec_h127_6k",
+          "identity": "DOT12-S-4d4e275731289f1035fd",
+          "exact_locator": "Note 2(a), Revenue; geographical destination table",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-11",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "multi-period economics",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec_h127_6k",
+          "location": "Financial review: UK ET and UK ED statutory and underlying operating profit; Note 4 Major transformation programme"
+        }
+      ],
+      "observation": "Retained H1 statutory profit anchors are supplemented by underlying ET £1,227m/£846m and ED £550m/£551m. ET underlying net revenue increased £441m, controllable costs increased £23m; ED underlying net revenue increased £13m with offsetting costs and depreciation. Note 4 reclassifies £15m prior Group transformation costs from exceptional to ordinary operating costs, after revised programme falls below exceptional threshold.",
+      "reporting_period": "Six months ended 30 September (2026, 2025 in that order)",
+      "scope": "UK ET/ED group segment operating review; transformation reclassification Group-wide",
+      "metrics": [
+        {
+          "name": "ET underlying op profit",
+          "value": [
+            1227,
+            846
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED underlying op profit",
+          "value": [
+            550,
+            551
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ET underlying net revenue change",
+          "value": 441,
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ET controllable cost increase",
+          "value": 23,
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED underlying net revenue change",
+          "value": 13,
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "prior Group transformation reclassification",
+          "value": 15,
+          "unit": "GBP million",
+          "basis": "reported"
+        }
+      ],
+      "limitations": "Retained statutory £1,147m/£810m and £477m/£488m not recounted. Narrative mentions prior £3m ET exceptional before accounting reclassification; reconcile using Note 4/APM bridge rather than adding that prior charge twice. Underlying metric not statutory; no standalone legal scope.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Underlying profit paired; link adjusted basis; no exact H1 bridge until source-note tie-out",
+        "explanatory_wording": "Retained H1 statutory profit anchors are supplemented by underlying ET £1,227m/£846m and ED £550m/£551m. ET underlying net revenue increased £441m, controllable costs increased £23m; ED underlying net revenue increased £13m with offsetting costs and depreciation. Note 4 reclassifies £15m prior Group transformation costs from exceptional to ordinary operating costs, after revised programme falls below exceptional threshold.",
+        "drill_down": "H1 source note 4 and group APM table; compare retained statutory group",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [
+        "grid-h127-profit",
+        "national-grid-h127"
+      ],
+      "canonical_measure_key": "D12-NG-11",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec_h127_6k",
+          "identity": "DOT12-S-4d4e275731289f1035fd",
+          "exact_locator": "Financial review: UK ET and UK ED statutory and underlying operating profit; Note 4 Major transformation programme",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-12",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "multi-period economics",
+      "classification": "reported_fact_and_reproducible_arithmetic",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "Other unaudited financial information – Regulated asset base, p245; asset growth p248; regulated RoE p246"
+        }
+      ],
+      "observation": "UK ET RAV £23,847m/£20,525m and ED RAV £13,139m/£12,254m at FY26/FY25 (FY25 re-presented). Combined £36,986m/£32,779m increase £4,207m or 12.8%. ET regulated RoE 8.2%/8.3%, ED 8.1%/7.9% (incl 2% long-run inflation assumption), not ordinary IFRS return on equity.",
+      "reporting_period": "31 March 2026 vs 31 March 2025 re-presented",
+      "scope": "Regulatory asset base and return metrics of UK regulated businesses; unaudited issuer APM",
+      "metrics": [
+        {
+          "name": "ET RAV",
+          "value": [
+            23847,
+            20525
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED RAV",
+          "value": [
+            13139,
+            12254
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "UK combined RAV",
+          "value": [
+            36986,
+            32779
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "UK combined RAV growth",
+          "value": 12.8,
+          "unit": "%",
+          "basis": "reported"
+        },
+        {
+          "name": "ET regulated RoE",
+          "value": [
+            8.2,
+            8.3
+          ],
+          "unit": "%",
+          "basis": "reported"
+        },
+        {
+          "name": "ED regulated RoE",
+          "value": [
+            8.1,
+            7.9
+          ],
+          "unit": "%",
+          "basis": "reported"
+        }
+      ],
+      "limitations": "RAV includes Ofgem slow-money capitalisation/indexation and is not IFRS PP&E, GVA or funding commitment. Prior FY25 unadjusted UK RAV £32,805m in gearing table is a different comparison basis. RoE calculated using regulatory capital structure; no IFRS reconciliation practical.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "RAV small multiples with comparable re-presented base; separate regulated RoE chart",
+        "explanatory_wording": "UK ET RAV £23,847m/£20,525m and ED RAV £13,139m/£12,254m at FY26/FY25 (FY25 re-presented). Combined £36,986m/£32,779m increase £4,207m or 12.8%. ET regulated RoE 8.2%/8.3%, ED 8.1%/7.9% (incl 2% long-run inflation assumption), not ordinary IFRS return on equity.",
+        "drill_down": "RAV note and p248 opening balance adjustment; no assets-to-GVA conversion",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-12",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "Other unaudited financial information – Regulated asset base, p245; asset growth p248; regulated RoE p246",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-13",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "functions/customer and service flows",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "Note 3(a) and (b), p150; Note 3(h), p151"
+        }
+      ],
+      "observation": "Transmission and distribution charges relate to access/use over time under Ofgem-set allowed revenues. ED bills monthly with typical 14-day terms. Upfront customer connection contributions are treated as contract liabilities and released over asset life; diversion work without future service is recognized as construction is completed.",
+      "reporting_period": "FY2025/26 accounting policy",
+      "scope": "UK ET/ED service and billing model in IFRS notes",
+      "metrics": [
+        {
+          "name": "ED typical payment term",
+          "value": 14,
+          "unit": "days",
+          "basis": "reported"
+        }
+      ],
+      "limitations": "No named retail electricity provider or contractual tariff asserted. Contract liability accounting timing does not measure current capital cost or current cash generation. Licence/transmission participant relationship separate from electricity retail supply.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Qualitative service, payment and recognition flow chart",
+        "explanatory_wording": "Transmission and distribution charges relate to access/use over time under Ofgem-set allowed revenues. ED bills monthly with typical 14-day terms. Upfront customer connection contributions are treated as contract liabilities and released over asset life; diversion work without future service is recognized as construction is completed.",
+        "drill_down": "Expand connection vs usage vs diversion accounting policy",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-13",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "Note 3(a) and (b), p150; Note 3(h), p151",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-14",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "leadership/accountability",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "Corporate Governance – Our Board, p92; Remuneration p126 footnote and succession disclosure"
+        },
+        {
+          "source_id": "D12-NGS-sec_operating",
+          "location": "Exhibit 99.1 – 3 Aug announcement, effective 1 Sep; Executive Committee list"
+        }
+      ],
+      "observation": "Group Board leadership: Paula Rosput Reynolds chair since 31 May 2021; Zoë Yujnovich joined Board 1 Sep 2025 and became CEO 17 Nov 2025; Andy Agg CFO since 1 Jan 2019. Effective 1 Sep 2026 roles: Cordi O’Hara UK President (ET, ED; regional NGV), Sally Librera interim US President; Carl Trowell Global Capital; Alice Delahunty Technology & Innovation; Emma Hardaker-Jones People; Justine Campbell Legal; CFO also accountable for Strategy, M&A and growth. Geographic management changes did not alter five operating-segment reporting structure.",
+      "reporting_period": "Board at FY26 and new GEC effective 2026-09-01",
+      "scope": "Group board and executive accountability, UK region and global functions",
+      "metrics": [],
+      "limitations": "Named group executives not assumed to hold statutory directorships in NGET/NGED. Interim US explicitly not confirmed permanent. Retained 13→8 change not counted again; roles and financial/operating boundary are substantive new detail. UK ET/ED sub-unit leads need clean current document.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Dated reporting/accountability matrix; dashed functional vs regional ties, no unsupported org lines",
+        "explanatory_wording": "Group Board leadership: Paula Rosput Reynolds chair since 31 May 2021; Zoë Yujnovich joined Board 1 Sep 2025 and became CEO 17 Nov 2025; Andy Agg CFO since 1 Jan 2019. Effective 1 Sep 2026 roles: Cordi O’Hara UK President (ET, ED; regional NGV), Sally Librera interim US President; Carl Trowell Global Capital; Alice Delahunty Technology & Innovation; Emma Hardaker-Jones People; Justine Campbell Legal; CFO also accountable for Strategy, M&A and growth. Geographic management changes did not alter five operating-segment reporting structure.",
+        "drill_down": "SEC 6-K named roles and annual Board page; operational subunit leadership gap",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [
+        "grid-h127-people"
+      ],
+      "canonical_measure_key": "D12-NG-14",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "Corporate Governance – Our Board, p92; Remuneration p126 footnote and succession disclosure",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NGS-sec_operating",
+          "identity": "DOT12-S-e0d9ab44551b175a441e",
+          "exact_locator": "Exhibit 99.1 – 3 Aug announcement, effective 1 Sep; Executive Committee list",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-15",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "dated strategy/forces/mechanisms",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "Strategic report UK ET highlights and Investment, p19"
+        }
+      ],
+      "observation": "National Grid ET launched its Electricity Transmission Partnership in July 2025 with around £1.7bn allocated to framework partners at FY26; around £8bn anticipated substation construction work over RIIO-T3 across around 130 projects. Primary supply chain was in place for all 17 ASTI projects by FY26, six having begun construction in FY25.",
+      "reporting_period": "FY2025/26 delivery status; RIIO-T3 Apr 2026–Mar 2031 prospect",
+      "scope": "National Grid UK ET issuer-reported delivery mechanisms and plans",
+      "metrics": [
+        {
+          "name": "ETP allocation",
+          "value": 1.7,
+          "unit": "GBP billion",
+          "basis": "approx allocated to framework partners"
+        },
+        {
+          "name": "anticipated portfolio",
+          "value": 8,
+          "unit": "GBP billion",
+          "basis": "approx future work not completed spend"
+        },
+        {
+          "name": "anticipated projects",
+          "value": 130,
+          "unit": "projects",
+          "basis": "approx future portfolio"
+        },
+        {
+          "name": "ASTI supply chains in place",
+          "value": 17,
+          "unit": "projects",
+          "basis": "reported"
+        },
+        {
+          "name": "ASTI construction started FY25",
+          "value": 6,
+          "unit": "projects",
+          "basis": "reported"
+        }
+      ],
+      "limitations": "Framework allocations and expected project volume are not recognized supplier revenue; aggregate project pipeline/Ofgem allowable spend not interchangeable. No supplier-by-supplier award table sourced. Company-stated potential transformation mechanism, not automatic SWOT.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Timeline and mechanism cards distinguishing launch, allocated, planned, supply-chain readiness",
+        "explanatory_wording": "National Grid ET launched its Electricity Transmission Partnership in July 2025 with around £1.7bn allocated to framework partners at FY26; around £8bn anticipated substation construction work over RIIO-T3 across around 130 projects. Primary supply chain was in place for all 17 ASTI projects by FY26, six having begun construction in FY25.",
+        "drill_down": "ET Partnership and ASTI source p19; link vendor awards D12-NG-27/28; exclude DCO decision duplicates",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-15",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "Strategic report UK ET highlights and Investment, p19",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-16",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "technology dependencies/measured outcomes",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "UK ET Innovation and Reliability and safety, p19"
+        },
+        {
+          "source_id": "D12-NGS-sec_h127_6k",
+          "location": "Strategic overview – Technology & Innovation; 3D-printed foundations transition to deployment"
+        }
+      ],
+      "observation": "UK ET’s next generation SCADA control system was planned to go live June 2027 at FY26 reporting. EAM introduction aimed to consolidate asset-level risk and cost data. FY26 trial with Hyperion Robotics and University of Sheffield tested lower-carbon printed concrete substation foundations; H1 2026/27 issuer reported first supplier order after trial, not named for that order.",
+      "reporting_period": "FY2025/26 status and H1 2026/27 update; SCADA forecast June 2027",
+      "scope": "UK ET capability deployment and research collaboration; group H1 construction technology update",
+      "metrics": [
+        {
+          "name": "SCADA target month",
+          "value": "2027-06",
+          "unit": "date",
+          "basis": "plan"
+        }
+      ],
+      "limitations": "Do not claim SCADA live, underlying vendor identity, EAM achieved benefit, named supplier won first production order, or trial forecast as achieved savings. Strategic disclosure not security-sensitive topology.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Technology lifecycle table: trial→order, planned cutover, intended asset management",
+        "explanatory_wording": "UK ET’s next generation SCADA control system was planned to go live June 2027 at FY26 reporting. EAM introduction aimed to consolidate asset-level risk and cost data. FY26 trial with Hyperion Robotics and University of Sheffield tested lower-carbon printed concrete substation foundations; H1 2026/27 issuer reported first supplier order after trial, not named for that order.",
+        "drill_down": "See p19 and H1 innovation; no architecture or procurement speculation",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-16",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "UK ET Innovation and Reliability and safety, p19",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NGS-sec_h127_6k",
+          "identity": "DOT12-S-4d4e275731289f1035fd",
+          "exact_locator": "Strategic overview – Technology & Innovation; 3D-printed foundations transition to deployment",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-17",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "technology dependencies/measured outcomes",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "UK ET Innovation, p19"
+        }
+      ],
+      "observation": "UK ET energised over 300 km of dynamic line rating during FY26, installed a further 300 km, and estimated consumer savings above £23.4m in FY26 and £230m across RIIO-T2. Another 260 km was planned in FY27.",
+      "reporting_period": "FY2025/26; RIIO-T2 cumulative; FY2026/27 plan",
+      "scope": "UK ET dynamic line rating deployment and issuer-reported savings",
+      "metrics": [
+        {
+          "name": "energised",
+          "value": 300,
+          "unit": "km",
+          "basis": "greater than"
+        },
+        {
+          "name": "further installed",
+          "value": 300,
+          "unit": "km",
+          "basis": "reported approximate"
+        },
+        {
+          "name": "FY26 consumer savings",
+          "value": 23.4,
+          "unit": "GBP million",
+          "basis": "greater than issuer estimate"
+        },
+        {
+          "name": "RIIO-T2 consumer savings",
+          "value": 230,
+          "unit": "GBP million",
+          "basis": "greater than cumulative issuer estimate"
+        },
+        {
+          "name": "FY27 planned",
+          "value": 260,
+          "unit": "km",
+          "basis": "plan"
+        }
+      ],
+      "limitations": "Installed not necessarily energized; no summation of installed/energized lengths without overlap confirmation. Savings estimates lack independent methodology/baseline and annual within cumulative; do not add or treat as group cash flow.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Status-coded km rows and separate savings periods; > symbol shown",
+        "explanatory_wording": "UK ET energised over 300 km of dynamic line rating during FY26, installed a further 300 km, and estimated consumer savings above £23.4m in FY26 and £230m across RIIO-T2. Another 260 km was planned in FY27.",
+        "drill_down": "Innovation section and independent Ofgem output validation gap",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-17",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "UK ET Innovation, p19",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-18",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "functions/customer and service flows",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "UK ET Reliability and safety, People, p19"
+        },
+        {
+          "source_id": "D12-NGS-sec_h127_6k",
+          "location": "Strategic overview – Asset, UK ET reliability"
+        }
+      ],
+      "observation": "UK ET FY26 network reliability 99.99999%, one Energy Not Supplied event; LTIFR 0.11 against own 0.10 target. Permanent headcount 4,718, experienced hires 712, graduates/trainees 261 in FY26. H1 FY27 zero energy-not-supplied events, a separate half-year measure.",
+      "reporting_period": "FY2025/26 and six months ended 2026-09-30",
+      "scope": "UK ET own network and staff reporting; injury rate and reliability issuer methodology",
+      "metrics": [
+        {
+          "name": "FY26 network reliability",
+          "value": 99.99999,
+          "unit": "%",
+          "basis": "reported"
+        },
+        {
+          "name": "FY26 ENS events",
+          "value": 1,
+          "unit": "events",
+          "basis": "reported"
+        },
+        {
+          "name": "FY26 LTIFR",
+          "value": 0.11,
+          "unit": "rate",
+          "basis": "issuer LTIFR metric; denominator in KPI methodology"
+        },
+        {
+          "name": "LTIFR target",
+          "value": 0.1,
+          "unit": "rate",
+          "basis": "target"
+        },
+        {
+          "name": "FY26 permanent headcount",
+          "value": 4718,
+          "unit": "employees",
+          "basis": "reported"
+        },
+        {
+          "name": "FY26 experienced hires",
+          "value": 712,
+          "unit": "people",
+          "basis": "reported"
+        },
+        {
+          "name": "FY26 graduates and trainees hired",
+          "value": 261,
+          "unit": "people",
+          "basis": "reported"
+        },
+        {
+          "name": "H1 FY27 ENS events",
+          "value": 0,
+          "unit": "events",
+          "basis": "reported"
+        }
+      ],
+      "limitations": "Avoid direct ET-vs-ED reliability ranking due different network units/basis; FY/H1 events not annualized. Not complete skill coverage or staffing spend. Confirm metric denominator in KPI source before normalized chart.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Separate headline service KPIs with exact period and workforce composition as counts",
+        "explanatory_wording": "UK ET FY26 network reliability 99.99999%, one Energy Not Supplied event; LTIFR 0.11 against own 0.10 target. Permanent headcount 4,718, experienced hires 712, graduates/trainees 261 in FY26. H1 FY27 zero energy-not-supplied events, a separate half-year measure.",
+        "drill_down": "KPI methodology p19 and H1 Asset section; retention and contractor workforce missing",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-18",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "UK ET Reliability and safety, People, p19",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NGS-sec_h127_6k",
+          "identity": "DOT12-S-4d4e275731289f1035fd",
+          "exact_locator": "Strategic overview – Asset, UK ET reliability",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-19",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "functions/customer and service flows",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "UK ED Highlights, Investment, Customers and Reliability p20"
+        }
+      ],
+      "observation": "UK ED served over eight million homes/businesses, had over 14 GW generation connected, enabled 120,000 low-carbon technology connections in FY26, and increased secondary network capacity 250 MVA (+39% on prior year). Consumer vulnerability programme supported over 21,000 customers with £22m bill savings in calendar 2025. Broad Measure Customer Satisfaction 9/10.",
+      "reporting_period": "FY2025/26; vulnerability programme calendar 2025",
+      "scope": "NGED regional distribution business network and issuer service metrics",
+      "metrics": [
+        {
+          "name": "served premises",
+          "value": 8,
+          "unit": "million homes/businesses",
+          "basis": "greater than"
+        },
+        {
+          "name": "total connected generation",
+          "value": 14,
+          "unit": "GW",
+          "basis": "greater than"
+        },
+        {
+          "name": "low-carbon technology connections",
+          "value": 120000,
+          "unit": "connections",
+          "basis": "reported"
+        },
+        {
+          "name": "incremental secondary capacity",
+          "value": 250,
+          "unit": "MVA",
+          "basis": "reported"
+        },
+        {
+          "name": "secondary capacity increase vs prior",
+          "value": 39,
+          "unit": "%",
+          "basis": "reported"
+        },
+        {
+          "name": "vulnerable customers supported",
+          "value": 21000,
+          "unit": "customers",
+          "basis": "greater than"
+        },
+        {
+          "name": "reported vulnerability savings",
+          "value": 22,
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "customer satisfaction",
+          "value": 9,
+          "unit": "score out of 10",
+          "basis": "reported"
+        }
+      ],
+      "limitations": "Different units (GW/MVA, customers, connections); no combined denominator or monetary contribution. Bill savings as issuer claim, not independent demonstrated attributable value. Score is disclosed customer measure, not CIOS maturity score.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Small metrics with period tags separate capacity, service, vulnerable customer support",
+        "explanatory_wording": "UK ED served over eight million homes/businesses, had over 14 GW generation connected, enabled 120,000 low-carbon technology connections in FY26, and increased secondary network capacity 250 MVA (+39% on prior year). Consumer vulnerability programme supported over 21,000 customers with £22m bill savings in calendar 2025. Broad Measure Customer Satisfaction 9/10.",
+        "drill_down": "Group p20 definitions, legal NGED and Ofgem comparability gap",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-19",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "UK ED Highlights, Investment, Customers and Reliability p20",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-20",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "functions/customer and service flows",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "UK ED Customers and Reliability p20"
+        },
+        {
+          "source_id": "D12-NGS-sec_h127_6k",
+          "location": "Strategic overview – Asset and Customer: extreme heat and customer communications"
+        }
+      ],
+      "observation": "During Storm Goretti FY26, UK ED reported over 1,300 incidents affecting approximately 246,000 customers, with 73% restored within 24 hours; FY reliability 99.98795%. H1 FY27 extreme heat caused additional local outages; over 1.4m affected customers received proactive communications.",
+      "reporting_period": "FY2025/26 Storm Goretti episode; H1 FY2026/27",
+      "scope": "UK ED service resilience and customer communication",
+      "metrics": [
+        {
+          "name": "Goretti incidents",
+          "value": 1300,
+          "unit": "incidents",
+          "basis": "greater than"
+        },
+        {
+          "name": "Goretti customers impacted",
+          "value": 246000,
+          "unit": "customers",
+          "basis": "approx"
+        },
+        {
+          "name": "restored within 24h",
+          "value": 73,
+          "unit": "%",
+          "basis": "share of affected customers"
+        },
+        {
+          "name": "network reliability",
+          "value": 99.98795,
+          "unit": "%",
+          "basis": "reported"
+        },
+        {
+          "name": "proactive communications H1 FY27",
+          "value": 1.4,
+          "unit": "million customers",
+          "basis": "greater than"
+        }
+      ],
+      "limitations": "Specific measured episode, not proof of overall risk trend. Issuer-reported restoration and communication metrics; no causal impact of any technology asserted. Do not conflate customers and communications or count one person multiple times.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Event card with restoration rate and service mechanism; no speculative severe weather forecast",
+        "explanatory_wording": "During Storm Goretti FY26, UK ED reported over 1,300 incidents affecting approximately 246,000 customers, with 73% restored within 24 hours; FY reliability 99.98795%. H1 FY27 extreme heat caused additional local outages; over 1.4m affected customers received proactive communications.",
+        "drill_down": "Issuer p20 / H1 asset and customer, climate/environment pressure vs outcomes explicitly separated",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-20",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "UK ED Customers and Reliability p20",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NGS-sec_h127_6k",
+          "identity": "DOT12-S-4d4e275731289f1035fd",
+          "exact_locator": "Strategic overview – Asset and Customer: extreme heat and customer communications",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-21",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "supplier/customer contract role and state",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "UK ED Highlights p20"
+        },
+        {
+          "source_id": "D12-NGS-sec_h127_6k",
+          "location": "Strategic overview – Asset: DSO flexibility avoided curtailment"
+        }
+      ],
+      "observation": "At FY26 UK ED DSO reported 309,514 registered flexibility assets and 3,064 MW of available dispatch capacity. EQUINOX heat-pump flexibility trial moved over 8,000 heat pumps into routine flexibility markets alongside Octopus Energy and Scottish Power. By H1 FY27 DSO reported 295 GWh curtailment avoided to date and 25% more outage studies than prior H1.",
+      "reporting_period": "FY2025/26 and H1 2026/27",
+      "scope": "UK ED DSO; named collaborating energy retailers/aggregators",
+      "metrics": [
+        {
+          "name": "registered flexibility assets",
+          "value": 309514,
+          "unit": "assets",
+          "basis": "reported"
+        },
+        {
+          "name": "available dispatch capacity",
+          "value": 3064,
+          "unit": "MW",
+          "basis": "reported"
+        },
+        {
+          "name": "heat pumps in routine markets",
+          "value": 8000,
+          "unit": "heat pumps",
+          "basis": "greater than"
+        },
+        {
+          "name": "curtailment avoided H1 to date",
+          "value": 295,
+          "unit": "GWh",
+          "basis": "issuer estimate/measurement"
+        },
+        {
+          "name": "outage study increase",
+          "value": 25,
+          "unit": "%",
+          "basis": "reported"
+        }
+      ],
+      "limitations": "Available capacity vs actual dispatched not equivalent; curtailment estimate methodology not supplied. Octopus/Scottish Power collaboration, not evidence of contract amount, supplier agreement or procurement intent.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Flexibility mechanism flow and separate unit metrics; no market share or contract value",
+        "explanatory_wording": "At FY26 UK ED DSO reported 309,514 registered flexibility assets and 3,064 MW of available dispatch capacity. EQUINOX heat-pump flexibility trial moved over 8,000 heat pumps into routine flexibility markets alongside Octopus Energy and Scottish Power. By H1 FY27 DSO reported 295 GWh curtailment avoided to date and 25% more outage studies than prior H1.",
+        "drill_down": "Role edges Octopus and Scottish Power, p20; dispatch/source methodology held",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-21",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "UK ED Highlights p20",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NGS-sec_h127_6k",
+          "identity": "DOT12-S-4d4e275731289f1035fd",
+          "exact_locator": "Strategic overview – Asset: DSO flexibility avoided curtailment",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-22",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "technology dependencies/measured outcomes",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "UK ED Innovation and Customers, p20"
+        },
+        {
+          "source_id": "D12-NGS-sec_h127_6k",
+          "location": "Strategic overview – Technology & Innovation: UK contact centre"
+        }
+      ],
+      "observation": "UK ED rolled out Amazon Connect and digitized agent knowledge; H1 FY27 issuer reported around 10% lower call abandonment and 90% first contact resolution, serving around eight million UK ED customers. Low-voltage monitors, predictive customer-service analytics, automated curtailment reporting and AI-enabled public data chatbot are reported in FY26.",
+      "reporting_period": "FY2025/26 rollout and H1 FY2026/27 results",
+      "scope": "UK ED customer service and operational digital systems",
+      "metrics": [
+        {
+          "name": "call abandonment reduction",
+          "value": 10,
+          "unit": "%",
+          "basis": "around; percentage vs percentage points not further specified"
+        },
+        {
+          "name": "first-contact resolution",
+          "value": 90,
+          "unit": "%",
+          "basis": "reported"
+        }
+      ],
+      "limitations": "Issuer attribution not controlled comparison; absolute baseline and duration absent. Amazon Connect is evidenced technology relationship, not contract terms or AWS cloud scope. No technology vendor for LV monitors or knowledge platform asserted.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Technology→function→measured indicator table, not generic tech logo wall",
+        "explanatory_wording": "UK ED rolled out Amazon Connect and digitized agent knowledge; H1 FY27 issuer reported around 10% lower call abandonment and 90% first contact resolution, serving around eight million UK ED customers. Low-voltage monitors, predictive customer-service analytics, automated curtailment reporting and AI-enabled public data chatbot are reported in FY26.",
+        "drill_down": "UK ED Customer and H1 innovation; contract/data boundaries missing",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-22",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "UK ED Innovation and Customers, p20",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NGS-sec_h127_6k",
+          "identity": "DOT12-S-4d4e275731289f1035fd",
+          "exact_locator": "Strategic overview – Technology & Innovation: UK contact centre",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-23",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "technology dependencies/measured outcomes",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec_h127_6k",
+          "location": "Strategic overview – Technology & Innovation: Capital Control Tower, generative scheduling and digital twins"
+        }
+      ],
+      "observation": "Capital Control Tower supports direct sourcing, alternative haulage and substation standardization. Generative scheduling identified 100 days potential acceleration on EGL1 timeline. National Grid reported using Sensat digital site models on North London Reinforcement to reduce site visits and speed decisions; Exodigo used in Walpole and Propel NY (US).",
+      "reporting_period": "H1 FY2026/27",
+      "scope": "Group capital delivery technology; EGL1 joint venture and UK North London project separate from US use",
+      "metrics": [
+        {
+          "name": "potential EGL1 schedule acceleration identified",
+          "value": 100,
+          "unit": "days",
+          "basis": "identified potential, not realized project completion gain"
+        }
+      ],
+      "limitations": "Sensat role/tool use supported; no vendor contract dates/value. No quantified savings for UK Sensat use; Exodigo evidence US not transferred to UK. Avoid double count DCO/planning timelines.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Capability/use-case and realized vs identified effect labels; no 100 day achieved KPI",
+        "explanatory_wording": "Capital Control Tower supports direct sourcing, alternative haulage and substation standardization. Generative scheduling identified 100 days potential acceleration on EGL1 timeline. National Grid reported using Sensat digital site models on North London Reinforcement to reduce site visits and speed decisions; Exodigo used in Walpole and Propel NY (US).",
+        "drill_down": "Expand EGL1, North London, and labelled US-only evidence; H1 innovation",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-23",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec_h127_6k",
+          "identity": "DOT12-S-4d4e275731289f1035fd",
+          "exact_locator": "Strategic overview – Technology & Innovation: Capital Control Tower, generative scheduling and digital twins",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-24",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "technology dependencies/measured outcomes",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec_h127_6k",
+          "location": "Strategic overview – Technology & Innovation: GridCare, Emerald AI; Functions section"
+        }
+      ],
+      "observation": "Group disclosed UK ET work with GridCare to identify flexible large-load connection capacity after a US deployment; Emerald AI had a successful UK pilot and was being considered for more UK ED use. Group Finance consolidated data onto one platform, moved processes to Enterprise Business Services, and launched NextGen ERP phase one in the US in Aug 2026; Harvey and Brief AI were named for legal-function tools.",
+      "reporting_period": "H1 FY2026/27",
+      "scope": "UK ET/ED pilots, group shared functions, US ERP deployment distinguished",
+      "metrics": [],
+      "limitations": "No UK GridCare MW achieved, production-wide Emerald AI deployment, UK ERP rollout or named ERP vendor asserted. Legal AI vendor use described but contract and geography unspecified. This is distinct from previously retained ServiceNow corporate platform case; neither proves operational SCADA.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Scope and stage matrix: UK collaboration, UK pilot, group function, US release",
+        "explanatory_wording": "Group disclosed UK ET work with GridCare to identify flexible large-load connection capacity after a US deployment; Emerald AI had a successful UK pilot and was being considered for more UK ED use. Group Finance consolidated data onto one platform, moved processes to Enterprise Business Services, and launched NextGen ERP phase one in the US in Aug 2026; Harvey and Brief AI were named for legal-function tools.",
+        "drill_down": "Technology & Innovation and Functions source excerpts, no extrapolation",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [
+        "r2-platform-snow-grid"
+      ],
+      "canonical_measure_key": "D12-NG-24",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec_h127_6k",
+          "identity": "DOT12-S-4d4e275731289f1035fd",
+          "exact_locator": "Strategic overview – Technology & Innovation: GridCare, Emerald AI; Functions section",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-25",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "supplier/customer contract role and state",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-piclo_nged",
+          "location": "Notice 27 Jan 2026 – long-term trades; FAQs – Day-Ahead Trade Window and Market Gateway integration"
+        }
+      ],
+      "observation": "Piclo states it integrates short/long-term NGDSO flexibility trading and day-ahead competitions with NGDSO’s Market Gateway, letting providers participate through Piclo with permission to transfer asset data. Product examples include scheduled availability, scheduled utilisation and operational utilisation.",
+      "reporting_period": "Notice 2026-01-27; profile snapshot 2026-12-28",
+      "scope": "NGED DSO platform counterparty and provider workflow",
+      "metrics": [],
+      "limitations": "Platform relationship not contract award value; providers not named as award winners. No procurement status inferred from product documentation. Asset registration/consent explicitly a workflow, not API/security implementation advice.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Role/service workflow NGDSO→Piclo/Market Gateway→flex providers; no spend arrows",
+        "explanatory_wording": "Piclo states it integrates short/long-term NGDSO flexibility trading and day-ahead competitions with NGDSO’s Market Gateway, letting providers participate through Piclo with permission to transfer asset data. Product examples include scheduled availability, scheduled utilisation and operational utilisation.",
+        "drill_down": "Date-stamped partner notice and FAQ; source-owner review of dynamic page",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-25",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-piclo_nged",
+          "identity": "DOT12-S-2591bfba790dd049044e",
+          "exact_locator": "Notice 27 Jan 2026 – long-term trades; FAQs – Day-Ahead Trade Window and Market Gateway integration",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-26",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "dated strategy/forces/mechanisms",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-piclo_nged",
+          "location": "Notice 31 Jul 2026 – Responder; Notice 23 Sep 2026 – Long-Term Flexibility Tender; top-level current status"
+        }
+      ],
+      "observation": "July 2026 Responder trial offered forward-shifting flexible demand ahead of storms, separate from existing rounds. September 2026 notice described 826 zones, 2.82 TWh requirement and up to £4.6m opportunity; awards planned January 2027, service Apr 2027–Mar 2028. Page at retrieval explicitly says not currently procuring on Piclo.",
+      "reporting_period": "Notices 2026-07-31 and 2026-09-23; future delivery Apr 2027–Mar 2028; live status 2026-12-28",
+      "scope": "NGED DSO procurement notices and timeline, Piclo counterparty",
+      "metrics": [
+        {
+          "name": "zones",
+          "value": 826,
+          "unit": "zones",
+          "basis": "reported"
+        },
+        {
+          "name": "requirement",
+          "value": 2.82,
+          "unit": "TWh",
+          "basis": "tender requirement, not delivered"
+        },
+        {
+          "name": "market opportunity max",
+          "value": 4.6,
+          "unit": "GBP million",
+          "basis": "up to, as announced; not award"
+        },
+        {
+          "name": "award planned",
+          "value": "2027-01",
+          "unit": "date",
+          "basis": "target"
+        },
+        {
+          "name": "delivery planned",
+          "value": "2027-04 to 2028-03",
+          "unit": "period",
+          "basis": "target"
+        }
+      ],
+      "limitations": "No confirmed contract, winners, value, active tender or commercial buyer intent. Query exact awarded register after Jan 2027; current page status supersedes historical tender opportunity as of retrieval. No CAPEX/GVA mapping.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Tender lifecycle notice→planned award→service; no live opportunity CTA",
+        "explanatory_wording": "July 2026 Responder trial offered forward-shifting flexible demand ahead of storms, separate from existing rounds. September 2026 notice described 826 zones, 2.82 TWh requirement and up to £4.6m opportunity; awards planned January 2027, service Apr 2027–Mar 2028. Page at retrieval explicitly says not currently procuring on Piclo.",
+        "drill_down": "Notice dates and retrieval state; award explicitly unknown",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-26",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-piclo_nged",
+          "identity": "DOT12-S-2591bfba790dd049044e",
+          "exact_locator": "Notice 31 Jul 2026 – Responder; Notice 23 Sep 2026 – Long-Term Flexibility Tender; top-level current status",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-27",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "supplier/customer contract role and state",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-ge_hvdc",
+          "location": "Release 13 Mar 2025, opening award paragraph"
+        }
+      ],
+      "observation": "GE Vernova confirmed membership as one of four suppliers in National Grid’s HVDC converter framework. Converter framework approximately £24.6bn aggregate; entire two-part HVDC framework £59bn aggregate. Five-year term, possible three-year extension.",
+      "reporting_period": "Framework award announcement 2025-03-13",
+      "scope": "National Grid HVDC framework; GE Vernova supplier-side disclosure",
+      "metrics": [
+        {
+          "name": "combined framework value",
+          "value": 59,
+          "unit": "GBP billion",
+          "basis": "aggregate not contracted vendor revenue"
+        },
+        {
+          "name": "converter framework value",
+          "value": 24.6,
+          "unit": "GBP billion",
+          "basis": "aggregate subset not additional value"
+        },
+        {
+          "name": "converter suppliers",
+          "value": 4,
+          "unit": "suppliers",
+          "basis": "reported"
+        },
+        {
+          "name": "base term",
+          "value": 5,
+          "unit": "years",
+          "basis": "reported"
+        },
+        {
+          "name": "possible extension",
+          "value": 3,
+          "unit": "years",
+          "basis": "reported"
+        }
+      ],
+      "limitations": "Framework membership not call-off, committed spend, present backlog or awarded revenue to GE. £24.6bn subset of £59bn, no addition. Other suppliers not named from this source, no inferred supplier share.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Contract state badge/table framework member, no value on individual supplier edge",
+        "explanatory_wording": "GE Vernova confirmed membership as one of four suppliers in National Grid’s HVDC converter framework. Converter framework approximately £24.6bn aggregate; entire two-part HVDC framework £59bn aggregate. Five-year term, possible three-year extension.",
+        "drill_down": "Supplier original 13 Mar 2025; request award/call-off registers and legal entity counterparty",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-27",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-ge_hvdc",
+          "identity": "DOT12-S-251087421409667a9a01",
+          "exact_locator": "Release 13 Mar 2025, opening award paragraph",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-28",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "supplier/customer contract role and state",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-ge_egl1",
+          "location": "Release 12 Dec 2023; award and scope paragraphs"
+        }
+      ],
+      "observation": "GE Vernova-led consortium with MYTILINEOS awarded £1bn converter design/supply/construction package by Eastern Green Link 1, joint venture between National Grid Electricity Transmission and SP Transmission. Package concerns converter stations for 2 GW HVDC subsea transmission project.",
+      "reporting_period": "Award 2023-12-12",
+      "scope": "EGL1 JV project package, supplier-side disclosure",
+      "metrics": [
+        {
+          "name": "package award",
+          "value": 1,
+          "unit": "GBP billion",
+          "basis": "consortium award, not GE-only or NGET direct"
+        },
+        {
+          "name": "project transfer capacity",
+          "value": 2,
+          "unit": "GW",
+          "basis": "design capacity"
+        }
+      ],
+      "limitations": "Historical award separate from later 2025 framework; do not count membership, capex and project package as additive or split award absent evidence. No completion/date, payment or vendor revenue inferred. JV counterparty not plc direct.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "JV and consortium relationship graphic showing award state, aggregate label not edge to individual member",
+        "explanatory_wording": "GE Vernova-led consortium with MYTILINEOS awarded £1bn converter design/supply/construction package by Eastern Green Link 1, joint venture between National Grid Electricity Transmission and SP Transmission. Package concerns converter stations for 2 GW HVDC subsea transmission project.",
+        "drill_down": "EGL1 named JV and contractor source; no duplicate regulator/consent observation",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-28",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-ge_egl1",
+          "identity": "DOT12-S-55bfee025bfe977adcf8",
+          "exact_locator": "Release 12 Dec 2023; award and scope paragraphs",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-29",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "supplier/customer contract role and state",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-ge_chester",
+          "location": "Release 27 Aug 2026; opening selection paragraph and scope paragraph"
+        }
+      ],
+      "observation": "GE Vernova was selected by Laing O’Rourke for GIS delivery at a National Grid electricity transmission upgrade. Supplier is to provide equipment, protection/control and design-through-commissioning services; SF6-free technology is planned.",
+      "reporting_period": "Selection announced 2026-08-27",
+      "scope": "National Grid transmission project; Laing O’Rourke→GE Vernova selection relationship",
+      "metrics": [
+        {
+          "name": "switchgear class",
+          "value": 400,
+          "unit": "kV",
+          "basis": "planned system class"
+        }
+      ],
+      "limitations": "This is a subcontract/supplier selection, not a direct National Grid–GE contract. No amount, completion, live deployment, or quantified avoided emissions. Avoid operational security topology and supply vulnerabilities.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Delivery chain with explicit indirect supplier and planned technology",
+        "explanatory_wording": "GE Vernova was selected by Laing O’Rourke for GIS delivery at a National Grid electricity transmission upgrade. Supplier is to provide equipment, protection/control and design-through-commissioning services; SF6-free technology is planned.",
+        "drill_down": "Supplier’s selection statement, exact project name source; no direct contract/amount or delivery claim",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-29",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-ge_chester",
+          "identity": "DOT12-S-3d239fb6c016161cbf05",
+          "exact_locator": "Release 27 Aug 2026; opening selection paragraph and scope paragraph",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-30",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "dated strategy/forces/mechanisms",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-sec_h127_6k",
+          "location": "Group capital investment, UK ET and ED segment explanations; Strategic overview – Capital"
+        }
+      ],
+      "observation": "Against retained H1 UK ET and ED capex aggregates, issuer reported incremental ET ASTI offshore £433m and onshore £306m and capitalized interest £51m; ED connections spend +£33m and network reinforcement +£21m. UK ED connection investment +36%; works completed for over 380 MW generation to primary network and over 9,700 new/upgraded secondary/low-voltage connections totaling 250 MW.",
+      "reporting_period": "H1 FY2026/27 vs H1 FY2025/26",
+      "scope": "UK ET & ED group segment capex change decomposition and physical delivery",
+      "metrics": [
+        {
+          "name": "ET incremental ASTI offshore",
+          "value": 433,
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ET incremental ASTI onshore",
+          "value": 306,
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ET incremental capitalised interest",
+          "value": 51,
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED connections spend increase",
+          "value": 33,
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED reinforcement increase",
+          "value": 21,
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "ED connections investment increase",
+          "value": 36,
+          "unit": "%",
+          "basis": "reported"
+        },
+        {
+          "name": "ED generated primary network works completed",
+          "value": 380,
+          "unit": "MW",
+          "basis": "greater than"
+        },
+        {
+          "name": "ED secondary/LV connections",
+          "value": 9700,
+          "unit": "connections",
+          "basis": "greater than"
+        },
+        {
+          "name": "ED secondary/LV capacity",
+          "value": 250,
+          "unit": "MW",
+          "basis": "reported"
+        }
+      ],
+      "limitations": "Selected capex variance factors not exhaustive full bridge; are components of existing H1 capital investment anchors, not incremental separate spend or GVA. Works completed for generation not same as energized. Secondary/primary scopes and MW/MVA separate.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Variance bars of disclosed components plus unallocated remainder explicitly labelled not fully reconciled; separate physical capacity indicators",
+        "explanatory_wording": "Against retained H1 UK ET and ED capex aggregates, issuer reported incremental ET ASTI offshore £433m and onshore £306m and capitalized interest £51m; ED connections spend +£33m and network reinforcement +£21m. UK ED connection investment +36%; works completed for over 380 MW generation to primary network and over 9,700 new/upgraded secondary/low-voltage connections totaling 250 MW.",
+        "drill_down": "Retained capex anchors → H1 capital investment explanation; no duplicate totals",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [
+        "nrg-ng-h127-capex",
+        "national-grid-h127"
+      ],
+      "canonical_measure_key": "D12-NG-30",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-sec_h127_6k",
+          "identity": "DOT12-S-4d4e275731289f1035fd",
+          "exact_locator": "Group capital investment, UK ET and ED segment explanations; Strategic overview – Capital",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-NG-31",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "multi-period economics / legal reconciliation HOLD",
+      "classification": "reported_fact_and_reproducible_arithmetic",
+      "novelty": "new_verified_held_research_not_admitted",
+      "source_status": "candidate_held_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-nget_ch_pdf",
+          "location": "Printed p1 Financial highlights (PDF page 3; visual inspection and OCR); FY25 exceptional footnote"
+        },
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "pp75,147–148 segment results; p245 RAV"
+        }
+      ],
+      "observation": "Held legal consolidated NGET reported FY26/FY25 revenue £2,896m/£2,619m, statutory operating profit £1,573m/£1,241m, PBT £1,389m/£1,015m, cash generated from operations £2,162m/£2,049m, capital investment £4,383m/£2,999m and RAV £23,847m/£20,570m. Differences vs Group ET gross revenue −£2m/£0m and statutory operating profit −£32m/−£36m; RAV FY25 local £45m above re-presented Group ET RAV. FY25 legal exceptional £12m included £11m settlement of net pension assets relating to ESO sale and £1m Group transformation.",
+      "reporting_period": "FY2025/26 vs FY2024/25",
+      "scope": "National Grid Electricity Transmission plc consolidated accounts vs UK ET Group reporting segment",
+      "metrics": [
+        {
+          "name": "NGET consolidated revenue",
+          "value": [
+            2896,
+            2619
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "NGET statutory op profit",
+          "value": [
+            1573,
+            1241
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "NGET PBT",
+          "value": [
+            1389,
+            1015
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "NGET cash generated from operations",
+          "value": [
+            2162,
+            2049
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "NGET capital investment",
+          "value": [
+            4383,
+            2999
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "NGET RAV",
+          "value": [
+            23847,
+            20570
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "legal less Group ET gross revenue",
+          "value": [
+            -2,
+            0
+          ],
+          "unit": "GBP million",
+          "basis": "calculated"
+        },
+        {
+          "name": "legal less Group ET statutory op profit",
+          "value": [
+            -32,
+            -36
+          ],
+          "unit": "GBP million",
+          "basis": "calculated"
+        }
+      ],
+      "limitations": "Held CH document acquired via signed temporary query transport. Printed page visually checked; no admission. Exact reconciliation adjustments not disclosed in summary; do not infer from similarities or force alignment. RAV not IFRS, GVA, or capex. Independently verify clean legal issuer PDF and detailed consolidation bridge first.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "No render while held; eventual side-by-side reconciliation table with unmatched differences, not blended line",
+        "explanatory_wording": "Held legal consolidated NGET reported FY26/FY25 revenue £2,896m/£2,619m, statutory operating profit £1,573m/£1,241m, PBT £1,389m/£1,015m, cash generated from operations £2,162m/£2,049m, capital investment £4,383m/£2,999m and RAV £23,847m/£20,570m. Differences vs Group ET gross revenue −£2m/£0m and statutory operating profit −£32m/−£36m; RAV FY25 local £45m above re-presented Group ET RAV. FY25 legal exceptional £12m included £11m settlement of net pension assets relating to ESO sale and £1m Group transformation.",
+        "drill_down": "NGET p1 and Group p75/147/148; reconciliation notes p38 and Note 5/financial statements after governance review",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-31",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-nget_ch_pdf",
+          "identity": "DOT12-S-69f6f07108f023087896",
+          "exact_locator": "Printed p1 Financial highlights (PDF page 3; visual inspection and OCR); FY25 exceptional footnote",
+          "source_disposition": "held/not admitted"
+        },
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "pp75,147–148 segment results; p245 RAV",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "D12-NG-32",
+      "enterprise": "National Grid",
+      "existing_route": "energy/national-grid",
+      "field": "multi-period economics / customer flow HOLD",
+      "classification": "reported_fact_and_reproducible_arithmetic",
+      "novelty": "new_verified_held_research_not_admitted",
+      "source_status": "candidate_held_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D12-NGS-nged_ch_pdf",
+          "location": "Printed p4 Financial highlights (PDF p4); printed p96 notes 3–4 (PDF p96), visually checked and OCR; customer classes and operating costs"
+        },
+        {
+          "source_id": "D12-NGS-sec26",
+          "location": "pp75,147,151 Group segment revenue and costs; p245 RAV"
+        }
+      ],
+      "observation": "Held NGED legal consolidated FY26/FY25 revenue £1,986.6m/£2,477.2m, PBT £766.7m/£1,250.4m, cash generated from operations £1,516.9m/£1,768.5m, RAV £13,198.5m/£12,306.6m. IFRS15 customer revenue £1,982.1m/£2,473.0m splits licensed energy suppliers £1,859.5m/£2,330.0m, other DNO customers £116.1m/£136.9m, other business £6.5m/£6.1m. FY26 £3,507.6m contract liabilities recognised over weighted average remaining asset lives 69 years. Operating costs £927.6m/£927.3m. Revenue legal less Group ED gross +£49.6m/+£53.2m, cost legal less Group ED +£112.6m/+£101.3m.",
+      "reporting_period": "FY2025/26 vs FY2024/25; contract liability balance 31 March 2026",
+      "scope": "National Grid Electricity Distribution plc consolidated accounts customer classes and legal vs Group ED reporting segment",
+      "metrics": [
+        {
+          "name": "NGED legal revenue",
+          "value": [
+            1986.6,
+            2477.2
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "NGED legal PBT",
+          "value": [
+            766.7,
+            1250.4
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "NGED cash generated",
+          "value": [
+            1516.9,
+            1768.5
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "NGED RAV",
+          "value": [
+            13198.5,
+            12306.6
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "customer contract revenue",
+          "value": [
+            1982.1,
+            2473.0
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "licensed energy suppliers",
+          "value": [
+            1859.5,
+            2330.0
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "other DNO customer",
+          "value": [
+            116.1,
+            136.9
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "other businesses",
+          "value": [
+            6.5,
+            6.1
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "capital contribution contract liabilities",
+          "value": 3507.6,
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "weighted average remaining assets life",
+          "value": 69,
+          "unit": "years",
+          "basis": "reported"
+        },
+        {
+          "name": "network asset net book value",
+          "value": [
+            18.1,
+            17.0
+          ],
+          "unit": "GBP billion",
+          "basis": "reported"
+        },
+        {
+          "name": "total operating costs",
+          "value": [
+            927.6,
+            927.3
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "legal opex payroll",
+          "value": [
+            192.1,
+            179.3
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "legal opex depreciation",
+          "value": [
+            343.3,
+            320.5
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "legal opex other operating charges",
+          "value": [
+            265.5,
+            291.4
+          ],
+          "unit": "GBP million",
+          "basis": "reported"
+        },
+        {
+          "name": "legal less Group ED gross revenue",
+          "value": [
+            49.6,
+            53.2
+          ],
+          "unit": "GBP million",
+          "basis": "calculated"
+        },
+        {
+          "name": "legal less Group ED costs",
+          "value": [
+            112.6,
+            101.3
+          ],
+          "unit": "GBP million",
+          "basis": "calculated"
+        }
+      ],
+      "limitations": "Held signed-query transport; local visual verification not approval. Notes state UK operating revenue, not value added. Contract liabilities balance not revenue/annual construction spending; customer classes not named firms. Parent segment costs and legal costs not comparable without consolidation/accounting scope. Local strategic overview p4 says group does not operate commercial generation in discussion of UK electricity industry; do not generalize globally, as parent Note 2 and 3 explicitly document US generation. Resolve scope with issuer; no legal group or GVA promotion.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "No render while held; eventual legal-v-segment bridge and customer-class bar only after eligible",
+        "explanatory_wording": "Held NGED legal consolidated FY26/FY25 revenue £1,986.6m/£2,477.2m, PBT £766.7m/£1,250.4m, cash generated from operations £1,516.9m/£1,768.5m, RAV £13,198.5m/£12,306.6m. IFRS15 customer revenue £1,982.1m/£2,473.0m splits licensed energy suppliers £1,859.5m/£2,330.0m, other DNO customers £116.1m/£136.9m, other business £6.5m/£6.1m. FY26 £3,507.6m contract liabilities recognised over weighted average remaining asset lives 69 years. Operating costs £927.6m/£927.3m. Revenue legal less Group ED gross +£49.6m/+£53.2m, cost legal less Group ED +£112.6m/+£101.3m.",
+        "drill_down": "Exact p4 and p96, compare Group p75 and note 2/3; source-owner review",
+        "render_status": "not published; only after source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D12-NG-32",
+      "source_identity_refs": [
+        {
+          "alias": "D12-NGS-nged_ch_pdf",
+          "identity": "DOT12-S-07e6d5b85f77e107c9a5",
+          "exact_locator": "Printed p4 Financial highlights (PDF p4); printed p96 notes 3–4 (PDF p96), visually checked and OCR; customer classes and operating costs",
+          "source_disposition": "held/not admitted"
+        },
+        {
+          "alias": "D12-NGS-sec26",
+          "identity": "DOT12-S-dfb4c90171027cdbdf9c",
+          "exact_locator": "pp75,147,151 Group segment revenue and costs; p245 RAV",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    }
+  ],
+  "qa": {
+    "passed": [
+      "Unique ids and linked captured source ids checked; 30 non-held direct candidate groups + 2 held, not 32 accepted claims.",
+      "FY ET/ED eliminations exact and UK geographical reconciliations exact; revenue group vs legal and regulatory asset vs IFRS deliberately distinct.",
+      "FY statutory/underlying bridges checked arithmetically; signed-transport legal accounts held.",
+      "Both held printed pages visually verified (NGET p1; NGED p4 and p96); OCR corrected against scanned image e.g. NGET PBT 1015 not misread value.",
+      "No retained H1 headline claim or Sea Link DCO decision counted again; current candidate component detail distinct; D12-NG-07 cross-profile shared edge only once.",
+      "No raw documents or token-bearing transport URL persisted; no pages/quotes copied; only paraphrased facts/metrics."
+    ],
+    "remaining": [
+      "Clean issuer nationalgrid.com documents and leadership pages returned 403; source manifest records unsuccessful captures. Direct CH legal PDFs use signed redirect, remains held even though contents visually verified.",
+      "No repository Source eligibility/lifecycle or rendered-screen status independently certified; accepted architecture not modified; no runtime assertions.",
+      "Corporate current UK leadership below GEC unresolved because direct issuer pages inaccessible; no web snippet promoted.",
+      "No cost/usage meter in strand."
+    ]
+  }
+}

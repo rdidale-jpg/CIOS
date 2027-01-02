@@ -1,0 +1,162 @@
+{
+  "records": [
+    {
+      "id": "R126-UKA-G-FY24-ASSET-STOCK",
+      "enterprise": "UK Commercial Aviation",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "public_airport_equity_carrying_value",
+          "scope": "Welsh Government consolidated account Other Financial Assets related to Cardiff International Airport Limited (CIAL): equity investment via WGC Holdco Limited and direct government loan, not CIAL accounts",
+          "period": "2023-04-01/2024-03-31",
+          "basis": "Reported investment valuation at 31 March 2024, net of impairment, via WGC Holdco; creditor/investor account, not company own equity",
+          "unit": "GBP million",
+          "value": "21.9"
+        },
+        {
+          "metric": "public_airport_loan_principal",
+          "scope": "Welsh Government consolidated account Other Financial Assets related to Cardiff International Airport Limited (CIAL): equity investment via WGC Holdco Limited and direct government loan, not CIAL accounts",
+          "period": "2023-04-01/2024-03-31",
+          "basis": "Reported outstanding loan at 31 March 2024; separate accrued interest disclosed in addition, loan net of write-offs/impairments",
+          "unit": "GBP million",
+          "value": "26.3"
+        },
+        {
+          "metric": "public_airport_loan_accrued_interest",
+          "scope": "Welsh Government consolidated account Other Financial Assets related to Cardiff International Airport Limited (CIAL): equity investment via WGC Holdco Limited and direct government loan, not CIAL accounts",
+          "period": "2023-04-01/2024-03-31",
+          "basis": "Reported separately accrued loan interest at 31 March 2024, not yet due to Welsh Government; not additive to FY25 inclusive loan",
+          "unit": "GBP million",
+          "value": "5.7"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2324",
+          "location": "PDF p. 187, Note 6 Other Financial Assets, CIAL paragraph: 31 Mar 2024 £21.9m investment, £26.3m loan; separate £5.7m accrued interest. GBP million narrative."
+        }
+      ]
+    },
+    {
+      "id": "R126-UKA-G-FY24-EQUITY-CHANGE",
+      "enterprise": "UK Commercial Aviation",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "public_airport_equity_investment",
+          "scope": "Welsh Government as sole investor via WGC Holdco Limited, CIAL equity financing and valuation decisions (2023-24 annual changes only)",
+          "period": "2023-04-01/2024-03-31",
+          "basis": "Actual one-off commercial basis equity investment during 2023-24 to implement regulatory next-generation screening technology; not loan or grant",
+          "unit": "GBP million",
+          "value": "6.6"
+        },
+        {
+          "metric": "public_airport_equity_impairment",
+          "scope": "Welsh Government as sole investor via WGC Holdco Limited, CIAL equity financing and valuation decisions (2023-24 annual changes only)",
+          "period": "2023-04-01/2024-03-31",
+          "basis": "Reported additional impairment included in 31 March 2024 investment valuation; amount as impairment magnitude, not cash payment",
+          "unit": "GBP million",
+          "value": "2.5"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2324",
+          "location": "PDF p. 187, Note 6 Other Financial Assets, separate paragraph During 2023-24: £6.6m equity investment, valuation inclusive of further £2.5m impairment."
+        }
+      ]
+    },
+    {
+      "id": "R126-UKA-G-FY25-ASSET-STOCK",
+      "enterprise": "UK Commercial Aviation",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "public_airport_equity_carrying_value",
+          "scope": "Welsh Government consolidated account Other Financial Assets related to Cardiff International Airport Limited (CIAL): equity investment via WGC Holdco Limited and direct government loan, not CIAL accounts",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "Reported investment in CIAL via WGC Holdco at 31 March 2025, net value in Other Financial Assets, not company own equity",
+          "unit": "GBP million",
+          "value": "21.9"
+        },
+        {
+          "metric": "public_airport_loan_balance_including_capitalised_interest",
+          "scope": "Welsh Government consolidated account Other Financial Assets related to Cardiff International Airport Limited (CIAL): equity investment via WGC Holdco Limited and direct government loan, not CIAL accounts",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "Reported loan at 31 March 2025 inclusive of capitalised interest; net of write-offs and impairments; not directly comparable with FY24 loan excluding separate accrued interest",
+          "unit": "GBP million",
+          "value": "36"
+        },
+        {
+          "metric": "public_airport_loan_capitalised_interest",
+          "scope": "Welsh Government consolidated account Other Financial Assets related to Cardiff International Airport Limited (CIAL): equity investment via WGC Holdco Limited and direct government loan, not CIAL accounts",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "Reported capitalised interest embedded in outstanding loan at 31 March 2025, not yet due; component of £36m, not an extra asset",
+          "unit": "GBP million",
+          "value": "8.8"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2425",
+          "location": "PDF p. 201, Note 6 Other Financial Assets, CIAL paragraph: 31 Mar 2025 £21.9m investment and £36m loan inclusive of £8.8m capitalised interest. GBP million."
+        }
+      ]
+    },
+    {
+      "id": "R126-UKA-G-FY26-LOAN-STOCK",
+      "enterprise": "UK Commercial Aviation",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "public_airport_loan_balance_including_capitalised_interest",
+          "scope": "Welsh Government direct loan to Cardiff International Airport Limited (CIAL), Other Financial Assets, loan stock only; not CIAL accounts or industry-wide debt",
+          "period": "2025-04-01/2026-03-31",
+          "basis": "Reported loan at 31 March 2026 inclusive of capitalised interest; net of write-offs; component is not additive",
+          "unit": "GBP million",
+          "value": "39"
+        },
+        {
+          "metric": "public_airport_loan_capitalised_interest",
+          "scope": "Welsh Government direct loan to Cardiff International Airport Limited (CIAL), Other Financial Assets, loan stock only; not CIAL accounts or industry-wide debt",
+          "period": "2025-04-01/2026-03-31",
+          "basis": "Reported capitalised interest embedded in outstanding loan at 31 March 2026, not yet due; component of £39m, not an extra asset",
+          "unit": "GBP million",
+          "value": "11.8"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2526",
+          "location": "PDF p. 199, Note 6 Other Financial Assets, CIAL loan paragraph: 31 Mar 2026 £39m loan inclusive of £11.8m capitalised interest. GBP million."
+        }
+      ]
+    },
+    {
+      "id": "R126-UKA-G-APR2025-SUBSIDY-PAYMENT",
+      "enterprise": "UK Commercial Aviation",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "public_airport_subsidy_payment",
+          "scope": "Welsh Government first actual subsidy payment to Cardiff International Airport under March 2025 approved phased package; April 2025 only",
+          "period": "2025-04-01/2025-04-30",
+          "basis": "Reported first actual hypothecated subsidy payment in April 2025; not entire ten-year ceiling, annual grant total or airport company revenue",
+          "unit": "GBP million",
+          "value": "20"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R126-UKA-S-wg-2526",
+          "location": "PDF p. 24, narrative Central Government and Public Corporations hypothecated funding, £20m paid in April 2025; cross-confirm p. 199 exact first payment £20m."
+        }
+      ]
+    }
+  ]
+}

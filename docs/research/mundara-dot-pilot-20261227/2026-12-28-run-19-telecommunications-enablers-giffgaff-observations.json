@@ -1,0 +1,1307 @@
+{
+  "run_index": 19,
+  "date": "2026-12-28",
+  "strand": "giffgaff",
+  "disposition": "research-only, no eligible or rendered claim",
+  "observations": [
+    {
+      "id": "D19-GIFF-01",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "identity/legal perimeter",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_and_run18",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-ch",
+          "location": "Overview company details"
+        },
+        {
+          "source_id": "D19-GIFF-S-psc",
+          "location": "Active PSC / nature of control"
+        },
+        {
+          "source_id": "D19-GIFF-S-parent25",
+          "location": "Subsidiary list: giffgaff Limited and ordinary shares"
+        },
+        {
+          "source_id": "D19-GIFF-S-impact25",
+          "location": "PDF p4 identity/history"
+        }
+      ],
+      "observation": "GIFFGAFF LIMITED 04196996 is active, incorporated 9 Apr 2001; the brand launched 2009. Registry PSC Telefónica UK Limited 01743099 has at least 75% shares and votes plus appointment/removal rights; annual bond report lists giffgaff as 100% owned ordinary-share subsidiary in the bond group.",
+      "reporting_period": "Registry 28 Dec 2026; bond report FY25",
+      "scope": "Legal identity and intermediate ownership",
+      "metrics": {},
+      "limitations": "PSC threshold vs group consolidation percentages are distinct; no separate network or GVA.",
+      "retained_context_ids": [
+        "TEL6-O062"
+      ],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-01",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Legal entity/brand lineage; ownership dates explicit",
+        "explanatory_wording": "GIFFGAFF LIMITED 04196996 is active, incorporated 9 Apr 2001; the brand launched 2009. Registry PSC Telefónica UK Limited 01743099 has at least 75% shares and votes plus appointment/removal rights; annual bond report lists giffgaff as 100% owned ordinary-share subsidiary in the bond group.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-ch",
+          "identity": "DOT19-S-49c3cb2fee8df321fbc3",
+          "exact_locator": "Overview company details",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-GIFF-S-psc",
+          "identity": "DOT19-S-389d41cce865fd5bf556",
+          "exact_locator": "Active PSC / nature of control",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-GIFF-S-parent25",
+          "identity": "DOT19-S-b0137893277fdeb761de",
+          "exact_locator": "Subsidiary list: giffgaff Limited and ordinary shares",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-GIFF-S-impact25",
+          "identity": "DOT19-S-6e5a99c765dfebc69023",
+          "exact_locator": "PDF p4 identity/history",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "PSC threshold vs group consolidation percentages are distinct; no separate network or GVA.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Legal entity/brand lineage; ownership dates explicit",
+        "explanatory_wording": "GIFFGAFF LIMITED 04196996 is active, incorporated 9 Apr 2001; the brand launched 2009. Registry PSC Telefónica UK Limited 01743099 has at least 75% shares and votes plus appointment/removal rights; annual bond report lists giffgaff as 100% owned ordinary-share subsidiary in the bond group.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-GIFF-02",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "multi-period economics",
+      "classification": "retained arithmetic / current source hold",
+      "novelty": "retained_revalidation_only",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-accounts25",
+          "location": "Retained TEL6-O061 printed p27 / PDF p29 income statement; current 302 transport held"
+        },
+        {
+          "source_id": "D19-GIFF-S-filings",
+          "location": "FY25 and FY24 full accounts entries"
+        }
+      ],
+      "observation": "Retained FY25/24 income statement shows increased turnover but lower gross and operating profit; recalculated gross margin 18.35% vs 20.74%, operating margin 1.82% vs 5.08%. Exact former digest d1836c56f5ae2df086c91831e4668fc1924dd384ba2a3a083bd9740d936f3d99. No new original bytes obtained.",
+      "reporting_period": "FY25 vs FY24 to Dec31",
+      "scope": "UK legal company 04196996",
+      "metrics": {
+        "unit": "GBP thousand and %",
+        "periods": [
+          "2025",
+          "2024"
+        ],
+        "retained_revenue": [
+          633783,
+          605864
+        ],
+        "retained_gross_profit": [
+          116284,
+          125668
+        ],
+        "retained_operating_profit": [
+          11551,
+          30755
+        ],
+        "derived_gross_margin_pct": [
+          18.35,
+          20.74
+        ],
+        "derived_operating_margin_pct": [
+          1.82,
+          5.08
+        ]
+      },
+      "limitations": "Calculated from prior non-admitted values; not freshly verified and cannot add to VMO2; balance sheet, cashflow and FY23 not acquired. Suppress financial graphic until permitted original exact revision review.",
+      "retained_context_ids": [
+        "TEL6-O061"
+      ],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-02",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Suppress; retained source hold",
+        "explanatory_wording": "Retained FY25/24 income statement shows increased turnover but lower gross and operating profit; recalculated gross margin 18.35% vs 20.74%, operating margin 1.82% vs 5.08%. Exact former digest d1836c56f5ae2df086c91831e4668fc1924dd384ba2a3a083bd9740d936f3d99. No new original bytes obtained.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-accounts25",
+          "identity": "DOT19-S-cac8ae8551395e633def",
+          "exact_locator": "Retained TEL6-O061 printed p27 / PDF p29 income statement; current 302 transport held",
+          "source_disposition": "held/not admitted"
+        },
+        {
+          "alias": "D19-GIFF-S-filings",
+          "identity": "DOT19-S-0a92a89d5094c0e51703",
+          "exact_locator": "FY25 and FY24 full accounts entries",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Calculated from prior non-admitted values; not freshly verified and cannot add to VMO2; balance sheet, cashflow and FY23 not acquired. Suppress financial graphic until permitted original exact revision review.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Suppress; retained source hold",
+        "explanatory_wording": "Retained FY25/24 income statement shows increased turnover but lower gross and operating profit; recalculated gross margin 18.35% vs 20.74%, operating margin 1.82% vs 5.08%. Exact former digest d1836c56f5ae2df086c91831e4668fc1924dd384ba2a3a083bd9740d936f3d99. No new original bytes obtained.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "context_or_retained_revalidation"
+    },
+    {
+      "id": "D19-GIFF-03",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "identity/legal perimeter; multi-period economics",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-ch",
+          "location": "Accounts dates"
+        },
+        {
+          "source_id": "D19-GIFF-S-filings",
+          "location": "Full accounts entries"
+        }
+      ],
+      "observation": "Registry shows latest filed accounts to 31 Dec 2025; next accounts to 31 Dec 2026 due 30 Sep 2027. Current FY26 and independent FY23 comparison therefore unavailable from this source; filing metadata is not the financial statements.",
+      "reporting_period": "as of 28 Dec 2026",
+      "scope": "UK legal company",
+      "metrics": {},
+      "limitations": "Does not establish FY26 outcome; FY25 file itself held.",
+      "retained_context_ids": [
+        "TEL6-O061"
+      ],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-03",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "No trend past FY25",
+        "explanatory_wording": "Registry shows latest filed accounts to 31 Dec 2025; next accounts to 31 Dec 2026 due 30 Sep 2027. Current FY26 and independent FY23 comparison therefore unavailable from this source; filing metadata is not the financial statements.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-ch",
+          "identity": "DOT19-S-49c3cb2fee8df321fbc3",
+          "exact_locator": "Accounts dates",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-GIFF-S-filings",
+          "identity": "DOT19-S-0a92a89d5094c0e51703",
+          "exact_locator": "Full accounts entries",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Does not establish FY26 outcome; FY25 file itself held.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "No trend past FY25",
+        "explanatory_wording": "Registry shows latest filed accounts to 31 Dec 2025; next accounts to 31 Dec 2026 due 30 Sep 2027. Current FY26 and independent FY23 comparison therefore unavailable from this source; filing metadata is not the financial statements.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D19-GIFF-04",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "leadership/accountability",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_and_run18",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-officers",
+          "location": "Current officers"
+        },
+        {
+          "source_id": "D19-GIFF-S-impact25",
+          "location": "PDF p3 CEO address; p46 CFO closing"
+        }
+      ],
+      "observation": "The impact report identifies CEO Kate Dohaney and CFO Matt Birch; current registry active directors Katelyn Dohaney (appointed 28 Jan 2026) and Mark David Hardman (23 Aug 2022), corporate secretary VMED O2 Secretaries Ltd (10 Nov 2009).",
+      "reporting_period": "FY25 report published July 2026; registry 28 Dec 2026",
+      "scope": "giffgaff legal board and named executive roles",
+      "metrics": {},
+      "limitations": "No whole operating model or named service owners inferred.",
+      "retained_context_ids": [],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-04",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Named dated accountability cards",
+        "explanatory_wording": "The impact report identifies CEO Kate Dohaney and CFO Matt Birch; current registry active directors Katelyn Dohaney (appointed 28 Jan 2026) and Mark David Hardman (23 Aug 2022), corporate secretary VMED O2 Secretaries Ltd (10 Nov 2009).",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-officers",
+          "identity": "DOT19-S-4178602663b39c98fe81",
+          "exact_locator": "Current officers",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-GIFF-S-impact25",
+          "identity": "DOT19-S-6e5a99c765dfebc69023",
+          "exact_locator": "PDF p3 CEO address; p46 CFO closing",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No whole operating model or named service owners inferred.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Named dated accountability cards",
+        "explanatory_wording": "The impact report identifies CEO Kate Dohaney and CFO Matt Birch; current registry active directors Katelyn Dohaney (appointed 28 Jan 2026) and Mark David Hardman (23 Aug 2022), corporate secretary VMED O2 Secretaries Ltd (10 Nov 2009).",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-GIFF-05",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "leadership/accountability; strategy/forces/mechanisms",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_and_run18",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-impact25",
+          "location": "PDF pp6,8 ESG committee"
+        }
+      ],
+      "observation": "ESG Committee set up in 2025, chaired by CFO, met quarterly. Cross-functional members champion two area-specific targets; areas described include legal, commerce, finance, product, people and marketing.",
+      "reporting_period": "FY25",
+      "scope": "giffgaff governance",
+      "metrics": {},
+      "limitations": "Reported committee design, no risk-control effectiveness verdict.",
+      "retained_context_ids": [],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-05",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Function/accountability matrix",
+        "explanatory_wording": "ESG Committee set up in 2025, chaired by CFO, met quarterly. Cross-functional members champion two area-specific targets; areas described include legal, commerce, finance, product, people and marketing.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-impact25",
+          "identity": "DOT19-S-6e5a99c765dfebc69023",
+          "exact_locator": "PDF pp6,8 ESG committee",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Reported committee design, no risk-control effectiveness verdict.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Function/accountability matrix",
+        "explanatory_wording": "ESG Committee set up in 2025, chaired by CFO, met quarterly. Cross-functional members champion two area-specific targets; areas described include legal, commerce, finance, product, people and marketing.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-GIFF-06",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "functions/customer/service flows",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_and_run18",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-impact25",
+          "location": "PDF pp4,11,14 community and member data"
+        }
+      ],
+      "observation": "Issuer reports 4.2m members, over 3,895 research Pioneers and 10,415 new community posts in 2025. Community and Pioneers support feedback and testing; usage-based plan recommendation and Payback are separate flows.",
+      "reporting_period": "FY25 report",
+      "scope": "brand members and community cohorts",
+      "metrics": {
+        "members": 4200000,
+        "pioneers_more_than": 3895,
+        "new_posts": 10415,
+        "basis": "issuer report; different cohort measures"
+      },
+      "limitations": "Member count is not active unique subscriptions or network lines; no additive base.",
+      "retained_context_ids": [],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-06",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Community feedback→test→service loop",
+        "explanatory_wording": "Issuer reports 4.2m members, over 3,895 research Pioneers and 10,415 new community posts in 2025. Community and Pioneers support feedback and testing; usage-based plan recommendation and Payback are separate flows.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-impact25",
+          "identity": "DOT19-S-6e5a99c765dfebc69023",
+          "exact_locator": "PDF pp4,11,14 community and member data",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Member count is not active unique subscriptions or network lines; no additive base.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Community feedback→test→service loop",
+        "explanatory_wording": "Issuer reports 4.2m members, over 3,895 research Pioneers and 10,415 new community posts in 2025. Community and Pioneers support feedback and testing; usage-based plan recommendation and Payback are separate flows.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-GIFF-07",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "functions/customer/service flows; strategy/forces/mechanisms",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_and_run18",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-impact25",
+          "location": "PDF p4 Best Plan Advice"
+        }
+      ],
+      "observation": "Best Plan Advice emails use member usage to recommend plans; an average of 17,000 members per month who opened them then moved to lower-cost plans, estimated savings £74,000 per month in 2025.",
+      "reporting_period": "FY25",
+      "scope": "email-opening member cohort",
+      "metrics": {
+        "monthly_members_average": 17000,
+        "monthly_savings_estimate_gbp": 74000
+      },
+      "limitations": "Estimated savings, not actual audited or recurring annual total; no causal counterfactual.",
+      "retained_context_ids": [],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-07",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Usage→recommendation→plan change; cohort caveat",
+        "explanatory_wording": "Best Plan Advice emails use member usage to recommend plans; an average of 17,000 members per month who opened them then moved to lower-cost plans, estimated savings £74,000 per month in 2025.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-impact25",
+          "identity": "DOT19-S-6e5a99c765dfebc69023",
+          "exact_locator": "PDF p4 Best Plan Advice",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Estimated savings, not actual audited or recurring annual total; no causal counterfactual.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Usage→recommendation→plan change; cohort caveat",
+        "explanatory_wording": "Best Plan Advice emails use member usage to recommend plans; an average of 17,000 members per month who opened them then moved to lower-cost plans, estimated savings £74,000 per month in 2025.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-GIFF-08",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "functions/customer/service flows; strategy/forces/mechanisms",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_and_run18",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-impact25",
+          "location": "PDF p19 member satisfaction table"
+        }
+      ],
+      "observation": "Reported NPS 51.2 in 2024 and 51.9 in 2025; 2026 target 52.5; help centre satisfaction 4.21/5 in 2025. These are publisher service measures not CIOS scores.",
+      "reporting_period": "2024–25, target 2026",
+      "scope": "giffgaff members/survey",
+      "metrics": {
+        "NPS_2024": 51.2,
+        "NPS_2025": 51.9,
+        "NPS_2026_target": 52.5,
+        "help_satisfaction_2025_out_of_5": 4.21
+      },
+      "limitations": "Sampling/FY2026 actual not provided; show target distinctly.",
+      "retained_context_ids": [],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-08",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Two actual markers, separate future target",
+        "explanatory_wording": "Reported NPS 51.2 in 2024 and 51.9 in 2025; 2026 target 52.5; help centre satisfaction 4.21/5 in 2025. These are publisher service measures not CIOS scores.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-impact25",
+          "identity": "DOT19-S-6e5a99c765dfebc69023",
+          "exact_locator": "PDF p19 member satisfaction table",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Sampling/FY2026 actual not provided; show target distinctly.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Two actual markers, separate future target",
+        "explanatory_wording": "Reported NPS 51.2 in 2024 and 51.9 in 2025; 2026 target 52.5; help centre satisfaction 4.21/5 in 2025. These are publisher service measures not CIOS scores.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-GIFF-09",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "technology/dependencies; functions/customer/service flows",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_and_run18",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-impact25",
+          "location": "PDF pp35–36 eSIM use and mechanism"
+        }
+      ],
+      "observation": "eSIMs launched 2024 and became standard option in PAYG/pay monthly journeys during 2025; 247,947 activations in 2025; reported eSIM use rose 102k users (+71%) year-on-year. Report separately says half orders in those journeys are eSIM, activation rate over 80%.",
+      "reporting_period": "FY25 and report-date order rates",
+      "scope": "giffgaff compatible devices / selected product orders",
+      "metrics": {
+        "activations": 247947,
+        "incremental_users": 102000,
+        "year_on_year_user_growth_pct": 71,
+        "selected_order_share_pct": 50,
+        "activation_rate_greater_than_pct": 80
+      },
+      "limitations": "Distinct activations, user change and order shares; not common denominator, no base inferred.",
+      "retained_context_ids": [],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-09",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Digital provisioning process and separate KPI tiles",
+        "explanatory_wording": "eSIMs launched 2024 and became standard option in PAYG/pay monthly journeys during 2025; 247,947 activations in 2025; reported eSIM use rose 102k users (+71%) year-on-year. Report separately says half orders in those journeys are eSIM, activation rate over 80%.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-impact25",
+          "identity": "DOT19-S-6e5a99c765dfebc69023",
+          "exact_locator": "PDF pp35–36 eSIM use and mechanism",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Distinct activations, user change and order shares; not common denominator, no base inferred.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Digital provisioning process and separate KPI tiles",
+        "explanatory_wording": "eSIMs launched 2024 and became standard option in PAYG/pay monthly journeys during 2025; 247,947 activations in 2025; reported eSIM use rose 102k users (+71%) year-on-year. Report separately says half orders in those journeys are eSIM, activation rate over 80%.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-GIFF-10",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "technology/dependencies; supplier/customer/contract roles",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_and_run18",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-impact25",
+          "location": "PDF pp11,35,37 recycling and refurbishment"
+        }
+      ],
+      "observation": "Likewize began supporting giffgaff Recycle early 2025; device trade-ins expanded beyond phones. Report records 4,310 trade-ins, 478 zero-value devices donated to Relove, 66% sold devices refurbished (15% more units than FY24).",
+      "reporting_period": "FY25",
+      "scope": "giffgaff product channel",
+      "metrics": {
+        "trade_ins": 4310,
+        "zero_value_donated": 478,
+        "refurbished_mix_pct": 66,
+        "refurb_units_yoy_pct": 15
+      },
+      "limitations": "No supplier value/volume attribution, contract term or counterfactual; distinct count bases.",
+      "retained_context_ids": [],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-10",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Device circular flow; supplier/charity distinct",
+        "explanatory_wording": "Likewize began supporting giffgaff Recycle early 2025; device trade-ins expanded beyond phones. Report records 4,310 trade-ins, 478 zero-value devices donated to Relove, 66% sold devices refurbished (15% more units than FY24).",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-impact25",
+          "identity": "DOT19-S-6e5a99c765dfebc69023",
+          "exact_locator": "PDF pp11,35,37 recycling and refurbishment",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No supplier value/volume attribution, contract term or counterfactual; distinct count bases.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Device circular flow; supplier/charity distinct",
+        "explanatory_wording": "Likewize began supporting giffgaff Recycle early 2025; device trade-ins expanded beyond phones. Report records 4,310 trade-ins, 478 zero-value devices donated to Relove, 66% sold devices refurbished (15% more units than FY24).",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-GIFF-11",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "supplier/customer/contract roles; functions/customer/service flows",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_and_run18",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-impact25",
+          "location": "PDF pp11,35 logistics/customer service"
+        }
+      ],
+      "observation": "DPD handles handset and broadband kit deliveries; in 2025 40% product deliveries by electric vehicles, nearly 20,000 more EV deliveries than 2024. Firstsource provides customer service under a relationship reported to have started 2009.",
+      "reporting_period": "FY25; relationship since 2009",
+      "scope": "giffgaff named service relationship",
+      "metrics": {
+        "EV_delivery_share_pct": 40,
+        "increment_vs_2024_approx": 20000
+      },
+      "limitations": "No contract price, duration, legal counterparty or current post-closure volume.",
+      "retained_context_ids": [],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-11",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Named supplier role map, no spending estimates",
+        "explanatory_wording": "DPD handles handset and broadband kit deliveries; in 2025 40% product deliveries by electric vehicles, nearly 20,000 more EV deliveries than 2024. Firstsource provides customer service under a relationship reported to have started 2009.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-impact25",
+          "identity": "DOT19-S-6e5a99c765dfebc69023",
+          "exact_locator": "PDF pp11,35 logistics/customer service",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No contract price, duration, legal counterparty or current post-closure volume.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Named supplier role map, no spending estimates",
+        "explanatory_wording": "DPD handles handset and broadband kit deliveries; in 2025 40% product deliveries by electric vehicles, nearly 20,000 more EV deliveries than 2024. Firstsource provides customer service under a relationship reported to have started 2009.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-GIFF-12",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "supplier/customer/contract roles; leadership/accountability",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_and_run18",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-impact25",
+          "location": "PDF pp8,12 partners and suppliers"
+        }
+      ],
+      "observation": "Supplier onboarding uses parent Supplier Code of Conduct and Quality and Sustainability Schedule; resource pack and internal procurement guidance exist. Report states major contracts include sustainability requirements.",
+      "reporting_period": "FY25",
+      "scope": "giffgaff/VMO2 supplier governance",
+      "metrics": {},
+      "limitations": "No individual supplier compliance, actual contract wording or audit verified.",
+      "retained_context_ids": [],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-12",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Supplier control checkpoints",
+        "explanatory_wording": "Supplier onboarding uses parent Supplier Code of Conduct and Quality and Sustainability Schedule; resource pack and internal procurement guidance exist. Report states major contracts include sustainability requirements.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-impact25",
+          "identity": "DOT19-S-6e5a99c765dfebc69023",
+          "exact_locator": "PDF pp8,12 partners and suppliers",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No individual supplier compliance, actual contract wording or audit verified.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Supplier control checkpoints",
+        "explanatory_wording": "Supplier onboarding uses parent Supplier Code of Conduct and Quality and Sustainability Schedule; resource pack and internal procurement guidance exist. Report states major contracts include sustainability requirements.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-GIFF-13",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "supplier/customer/contract roles; strategy/forces/mechanisms",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_and_run18",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-impact25",
+          "location": "PDF p26 partnership impact"
+        }
+      ],
+      "observation": "Big Issue multi-year partner programme delivered 687 phones, supported 832 individuals, 2,951 financial/digital interventions in 2025 and reports 24% job placement rate. Devices enable digital access/contactless sales as reported.",
+      "reporting_period": "FY25",
+      "scope": "named social programme, not customer procurement",
+      "metrics": {
+        "phones": 687,
+        "individuals_supported": 832,
+        "interventions": 2951,
+        "job_placement_rate_pct": 24
+      },
+      "limitations": "Cohorts/denominators differ; placement rate subject to publisher methodology; no causal claim or commercial value.",
+      "retained_context_ids": [],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-13",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Mechanism and output cards, not revenue",
+        "explanatory_wording": "Big Issue multi-year partner programme delivered 687 phones, supported 832 individuals, 2,951 financial/digital interventions in 2025 and reports 24% job placement rate. Devices enable digital access/contactless sales as reported.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-impact25",
+          "identity": "DOT19-S-6e5a99c765dfebc69023",
+          "exact_locator": "PDF p26 partnership impact",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Cohorts/denominators differ; placement rate subject to publisher methodology; no causal claim or commercial value.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Mechanism and output cards, not revenue",
+        "explanatory_wording": "Big Issue multi-year partner programme delivered 687 phones, supported 832 individuals, 2,951 financial/digital interventions in 2025 and reports 24% job placement rate. Devices enable digital access/contactless sales as reported.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-GIFF-14",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "strategy/forces/mechanisms; technology/dependencies",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_and_run18",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-impact25",
+          "location": "PDF p16 Keeping members connected / 3G switch-off"
+        }
+      ],
+      "observation": "In 2025 issuer contacted 151 members with older devices about 3G shutdown; 19 accepted free 4G-capable devices. Shows targeted transition support, not whole network migration.",
+      "reporting_period": "FY25",
+      "scope": "giffgaff subset identified by issuer",
+      "metrics": {
+        "contacted": 151,
+        "accepted": 19
+      },
+      "limitations": "Counts not a UK shutdown completion measure.",
+      "retained_context_ids": [],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-14",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Outreach→offer→accepted device",
+        "explanatory_wording": "In 2025 issuer contacted 151 members with older devices about 3G shutdown; 19 accepted free 4G-capable devices. Shows targeted transition support, not whole network migration.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-impact25",
+          "identity": "DOT19-S-6e5a99c765dfebc69023",
+          "exact_locator": "PDF p16 Keeping members connected / 3G switch-off",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Counts not a UK shutdown completion measure.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Outreach→offer→accepted device",
+        "explanatory_wording": "In 2025 issuer contacted 151 members with older devices about 3G shutdown; 19 accepted free 4G-capable devices. Shows targeted transition support, not whole network migration.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-GIFF-15",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "strategy/forces/mechanisms",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_and_run18",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-impact25",
+          "location": "PDF p40 GHG inventory table and targets"
+        }
+      ],
+      "observation": "Reported location-based GHG totals 39,736 tCO2e (2020), 37,811 (2024), 34,535 (2025); target net zero by 2040. 2025 vs 2024 −8.66%, vs 2020 −13.09% derived. Scope 3 is not operational emissions alone.",
+      "reporting_period": "2020, 2024, 2025; target 2040",
+      "scope": "giffgaff issuer inventory location-based",
+      "metrics": {
+        "tCO2e_location_based": {
+          "2020": 39736,
+          "2024": 37811,
+          "2025": 34535
+        },
+        "derived_yoy_pct": -8.66,
+        "derived_base_pct": -13.09
+      },
+      "limitations": "Reported inventory not independently audited here; footnote moves downstream transport to upstream transport from 2024, category trends not comparable; avoid summing parent or calculating GVA.",
+      "retained_context_ids": [],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-15",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Non-contiguous reported years with target annotation",
+        "explanatory_wording": "Reported location-based GHG totals 39,736 tCO2e (2020), 37,811 (2024), 34,535 (2025); target net zero by 2040. 2025 vs 2024 −8.66%, vs 2020 −13.09% derived. Scope 3 is not operational emissions alone.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-impact25",
+          "identity": "DOT19-S-6e5a99c765dfebc69023",
+          "exact_locator": "PDF p40 GHG inventory table and targets",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Reported inventory not independently audited here; footnote moves downstream transport to upstream transport from 2024, category trends not comparable; avoid summing parent or calculating GVA.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Non-contiguous reported years with target annotation",
+        "explanatory_wording": "Reported location-based GHG totals 39,736 tCO2e (2020), 37,811 (2024), 34,535 (2025); target net zero by 2040. 2025 vs 2024 −8.66%, vs 2020 −13.09% derived. Scope 3 is not operational emissions alone.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-GIFF-16",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "strategy/forces/mechanisms; technology/dependencies",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-kate",
+          "location": "Initial staff post, datePublished 2026-09-14"
+        },
+        {
+          "source_id": "D19-GIFF-S-closepost",
+          "location": "Initial staff post, datePublished 2026-12-08"
+        }
+      ],
+      "observation": "September CEO update outlined member value, differentiation and delivery pace; cited network communications, roaming page and in-app chat notifications. Broadband refinement/scaling intent was then stated, but December notice supersedes it.",
+      "reporting_period": "Sep→Dec 2026",
+      "scope": "issuer stated strategy",
+      "metrics": {},
+      "limitations": "Dated plan not current buyer intent; no performance evidence for page changes.",
+      "retained_context_ids": [],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-16",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Strategy timeline with supersession marker",
+        "explanatory_wording": "September CEO update outlined member value, differentiation and delivery pace; cited network communications, roaming page and in-app chat notifications. Broadband refinement/scaling intent was then stated, but December notice supersedes it.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-kate",
+          "identity": "DOT19-S-994fbf940ee7843dd9f6",
+          "exact_locator": "Initial staff post, datePublished 2026-09-14",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-GIFF-S-closepost",
+          "identity": "DOT19-S-c004e5334e6b395207f4",
+          "exact_locator": "Initial staff post, datePublished 2026-12-08",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Dated plan not current buyer intent; no performance evidence for page changes.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Strategy timeline with supersession marker",
+        "explanatory_wording": "September CEO update outlined member value, differentiation and delivery pace; cited network communications, roaming page and in-app chat notifications. Broadband refinement/scaling intent was then stated, but December notice supersedes it.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D19-GIFF-17",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "strategy/forces/mechanisms; functions/customer/service flows",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_and_run18",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-closepost",
+          "location": "Initial issuer post dated Dec 8"
+        },
+        {
+          "source_id": "D19-GIFF-S-closure",
+          "location": "What is happening / mobile unaffected"
+        },
+        {
+          "source_id": "D19-GIFF-S-kate",
+          "location": "Initial September post"
+        },
+        {
+          "source_id": "D19-GIFF-S-mediainfo",
+          "location": "Company information"
+        }
+      ],
+      "observation": "On 8 Dec 2026 giffgaff announced it had stopped taking new broadband orders, would close service by end Apr 2027, and intended to focus on mobile plans and handsets. Mobile and Payback unaffected. Historical September scale plan and undated marketing/2025 launch are not current product expansion.",
+      "reporting_period": "2026-12-08 announcement; end Apr 2027 target",
+      "scope": "giffgaff retail broadband only",
+      "metrics": {},
+      "limitations": "Actual shutdown not yet verified; no inference that nexfibre or VMO2 network closes. Cross-strand relationship single event.",
+      "retained_context_ids": [
+        "TEL6-O062"
+      ],
+      "related_profiles": [
+        "nexfibre",
+        "Virgin Media O2"
+      ],
+      "canonical_measure_key": "D19-GIFF-17",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Launch→scale intent→orders stopped→planned closing",
+        "explanatory_wording": "On 8 Dec 2026 giffgaff announced it had stopped taking new broadband orders, would close service by end Apr 2027, and intended to focus on mobile plans and handsets. Mobile and Payback unaffected. Historical September scale plan and undated marketing/2025 launch are not current product expansion.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-closepost",
+          "identity": "DOT19-S-c004e5334e6b395207f4",
+          "exact_locator": "Initial issuer post dated Dec 8",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-GIFF-S-closure",
+          "identity": "DOT19-S-667ee62c74a9e50bc3d3",
+          "exact_locator": "What is happening / mobile unaffected",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-GIFF-S-kate",
+          "identity": "DOT19-S-994fbf940ee7843dd9f6",
+          "exact_locator": "Initial September post",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-GIFF-S-mediainfo",
+          "identity": "DOT19-S-e3f4823a74530c9382b1",
+          "exact_locator": "Company information",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Actual shutdown not yet verified; no inference that nexfibre or VMO2 network closes. Cross-strand relationship single event.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Launch→scale intent→orders stopped→planned closing",
+        "explanatory_wording": "On 8 Dec 2026 giffgaff announced it had stopped taking new broadband orders, would close service by end Apr 2027, and intended to focus on mobile plans and handsets. Mobile and Payback unaffected. Historical September scale plan and undated marketing/2025 launch are not current product expansion.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-GIFF-18",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "functions/customer/service flows; supplier/customer/contract roles",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_and_run18",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-closure",
+          "location": "Moving to Virgin Media / How it works / Important details"
+        },
+        {
+          "source_id": "D19-GIFF-S-closepost",
+          "location": "Initial issuer post migration"
+        }
+      ],
+      "observation": "Live broadband members can leave with no giffgaff exit charge; optional 12-month Virgin Media new contract at same current price, no April 2027 rise; personalized links planned Jan and installations from 1 Feb; retains fibre cable but new hub and credit check/direct debit required.",
+      "reporting_period": "Dec 2026 guidance; Jan–Apr 2027 planned",
+      "scope": "affected giffgaff broadband members",
+      "metrics": {},
+      "limitations": "Not automatically transferred; no conversion, terms signed, or cohort count known. Not acquisition or network disposal.",
+      "retained_context_ids": [],
+      "related_profiles": [
+        "Virgin Media O2"
+      ],
+      "canonical_measure_key": "D19-GIFF-18",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Optional migration vs alternative supplier swim lane",
+        "explanatory_wording": "Live broadband members can leave with no giffgaff exit charge; optional 12-month Virgin Media new contract at same current price, no April 2027 rise; personalized links planned Jan and installations from 1 Feb; retains fibre cable but new hub and credit check/direct debit required.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-closure",
+          "identity": "DOT19-S-667ee62c74a9e50bc3d3",
+          "exact_locator": "Moving to Virgin Media / How it works / Important details",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-GIFF-S-closepost",
+          "identity": "DOT19-S-c004e5334e6b395207f4",
+          "exact_locator": "Initial issuer post migration",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not automatically transferred; no conversion, terms signed, or cohort count known. Not acquisition or network disposal.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Optional migration vs alternative supplier swim lane",
+        "explanatory_wording": "Live broadband members can leave with no giffgaff exit charge; optional 12-month Virgin Media new contract at same current price, no April 2027 rise; personalized links planned Jan and installations from 1 Feb; retains fibre cable but new hub and credit check/direct debit required.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-GIFF-19",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "technology/dependencies; supplier/customer/contract roles",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_and_run18",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-closure",
+          "location": "eero router / order in progress / extra support"
+        }
+      ],
+      "observation": "Existing eero router remains with member; giffgaff supports through end April 2027 then eero takes direct support. Pending installs completed externally can proceed; orders without external install are cancelled; agents handle vulnerable-member needs.",
+      "reporting_period": "Dec 2026 guidance to Apr 2027",
+      "scope": "retail customer support/device dependency",
+      "metrics": {},
+      "limitations": "No actual migration completion, vendor contract or service warranty inferred.",
+      "retained_context_ids": [],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-19",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Pending order decision tree, future dates labelled",
+        "explanatory_wording": "Existing eero router remains with member; giffgaff supports through end April 2027 then eero takes direct support. Pending installs completed externally can proceed; orders without external install are cancelled; agents handle vulnerable-member needs.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-closure",
+          "identity": "DOT19-S-667ee62c74a9e50bc3d3",
+          "exact_locator": "eero router / order in progress / extra support",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No actual migration completion, vendor contract or service warranty inferred.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Pending order decision tree, future dates labelled",
+        "explanatory_wording": "Existing eero router remains with member; giffgaff supports through end April 2027 then eero takes direct support. Pending installs completed externally can proceed; orders without external install are cancelled; agents handle vulnerable-member needs.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-GIFF-20",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "supplier/customer/contract roles; functions/customer/service flows",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_and_run18",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-closure",
+          "location": "Regulatory footer, FCA firm references 680957/987889"
+        }
+      ],
+      "observation": "Issuer footer identifies giffgaff as credit intermediary, not lender; Klarna Financial Services UK Ltd (14290857) provides finance products exclusively, subject to eligibility/terms.",
+      "reporting_period": "live page 28 Dec 2026",
+      "scope": "UK consumer device credit role",
+      "metrics": {},
+      "limitations": "Issuer representation not separately verified FCA status; no commercial economics or credit exposure.",
+      "retained_context_ids": [],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-20",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Device sale→intermediary→finance provider",
+        "explanatory_wording": "Issuer footer identifies giffgaff as credit intermediary, not lender; Klarna Financial Services UK Ltd (14290857) provides finance products exclusively, subject to eligibility/terms.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-closure",
+          "identity": "DOT19-S-667ee62c74a9e50bc3d3",
+          "exact_locator": "Regulatory footer, FCA firm references 680957/987889",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Issuer representation not separately verified FCA status; no commercial economics or credit exposure.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Device sale→intermediary→finance provider",
+        "explanatory_wording": "Issuer footer identifies giffgaff as credit intermediary, not lender; Klarna Financial Services UK Ltd (14290857) provides finance products exclusively, subject to eligibility/terms.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D19-GIFF-21",
+      "enterprise": "giffgaff",
+      "existing_route": "/mundara/uk/telecommunications/giffgaff",
+      "field": "functions/customer/service flows; supplier/customer/contract roles",
+      "classification": "reported factual observation",
+      "novelty": "new_candidate_vs_prior_wave06_and_run18",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D19-GIFF-S-parent25",
+          "location": "Business overview / Consumer / c) giffgaff"
+        },
+        {
+          "source_id": "D19-GIFF-S-impact25",
+          "location": "PDF p11 customer service and p4 propositions"
+        }
+      ],
+      "observation": "Parent FY25 bond report says mobile provision principally online-only, no own call centres/stores, majority prepaid but contract options introduced in 2023. Impact report identifies Firstsource outsourced customer service: distinguish no owned call centres from service support. Handsets new/refurbished and SIM-only choices are product routes.",
+      "reporting_period": "FY25 bond report; historical launch 2023",
+      "scope": "giffgaff retail brand within VMED O2",
+      "metrics": {},
+      "limitations": "No exact customer mix share, cost allocation, employment/vendor delivery terms or active subscriber data; parent description not separate financial segment. Firstsource edge D19-GIFF-11 counted once.",
+      "retained_context_ids": [],
+      "related_profiles": [],
+      "canonical_measure_key": "D19-GIFF-21",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Retail channel and product paths; no invented service cost",
+        "explanatory_wording": "Parent FY25 bond report says mobile provision principally online-only, no own call centres/stores, majority prepaid but contract options introduced in 2023. Impact report identifies Firstsource outsourced customer service: distinguish no owned call centres from service support. Handsets new/refurbished and SIM-only choices are product routes.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D19-GIFF-S-parent25",
+          "identity": "DOT19-S-b0137893277fdeb761de",
+          "exact_locator": "Business overview / Consumer / c) giffgaff",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D19-GIFF-S-impact25",
+          "identity": "DOT19-S-6e5a99c765dfebc69023",
+          "exact_locator": "PDF p11 customer service and p4 propositions",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No exact customer mix share, cost allocation, employment/vendor delivery terms or active subscriber data; parent description not separate financial segment. Firstsource edge D19-GIFF-11 counted once.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Retail channel and product paths; no invented service cost",
+        "explanatory_wording": "Parent FY25 bond report says mobile provision principally online-only, no own call centres/stores, majority prepaid but contract options introduced in 2023. Impact report identifies Firstsource outsourced customer service: distinguish no owned call centres from service support. Handsets new/refurbished and SIM-only choices are product routes.",
+        "drill_down": "Candidate → exact original URL, revision SHA and cited section → date, scope, basis and limitation → Source owner review",
+        "render_status": "not admitted, not rendered"
+      },
+      "entities": [
+        "giffgaff"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    }
+  ],
+  "qa": {
+    "held": "Original Companies House accounts redirect held; no query/token fetched. Reconciliation derived on retained candidate only. Impact p8 volunteering differs p28, no new quantified claim. Scope of 4.2m and 2025 metrics not active connections."
+  },
+  "next_actions": [
+    "Confirm owner canonical route and all subsidiary/ownership chain; distinct brand and VMO2 reporting.",
+    "Permitted FY25/24 and FY23 actual PDF retrieval, balance sheet/cash flow, segment and UK scope reconciliation; FY26 not current annual.",
+    "Identify subscriber definition, product mix, service process owners, customer outcomes and migration actuals.",
+    "Named technology, product/customer, risk and supplier operational responsibility; current changes after decision.",
+    "Application/platform inventory, supplier dependencies, control owners, SLA and tested outcomes; actual shutdown.",
+    "Exact parties/contract dates, renewal, obligations, current status and actual payments; recipient count/migration take-up.",
+    "Independent verification of migration/closure outcome, reasons/impact/cost not disclosed, no unsupported PESTLE/SWOT or causal metrics."
+  ],
+  "economic_handoff": "Retail MVNO/brand on host network and historical retail fibre proposition; no additive physical network or group turnover. Separate devices/circular refurb and finance intermediation. No SIC-based GVA allocation; hold workbook.",
+  "retained_inventory": {
+    "target_anchors": [
+      "TEL6-O061",
+      "TEL6-O062",
+      "p510-giffgaff-role"
+    ],
+    "FY25_original_digest": "d1836c56f5ae2df086c91831e4668fc1924dd384ba2a3a083bd9740d936f3d99",
+    "source_owner_eligible_reused": 0,
+    "prior_run18_related": "VMO2 parent annual bond report; role context not duplicate revenue"
+  },
+  "prior_authority": {
+    "baseline": "TEL6-O061/O062, P5.10 giffgaff role, Run18 VMO2 group/bond; P7.2 route; no owner receipt"
+  }
+}

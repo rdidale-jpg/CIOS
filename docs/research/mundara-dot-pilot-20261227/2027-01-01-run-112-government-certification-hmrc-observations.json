@@ -1,0 +1,34 @@
+{
+  "records": [
+    {
+      "id": "R112-HMRC-F001",
+      "enterprise": "HM Revenue & Customs",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "procurement_bids_received",
+          "scope": "HMRC Trader Support Service procurement CW104397, lot 1, award-notice published snapshot",
+          "period": "2025-12-17",
+          "basis": "Published award notice reports total bids received for lot 1 in bids statistics measure bids; snapshot of the procurement, not annual HMRC bids or award date",
+          "unit": "bids",
+          "value": "3"
+        },
+        {
+          "metric": "contract_awards",
+          "scope": "HMRC Trader Support Service procurement CW104397, lot 1, award-notice published snapshot",
+          "period": "2025-12-17",
+          "basis": "Count of award entries in the published 083723-2025 notice for lot 1, reported award entry status active and linked signed contract; publication-date snapshot, not decision-date or whole HMRC awards",
+          "unit": "contracts",
+          "value": "1"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.records[0].releases[2] (083723-2025): .bids.statistics[0] (measure=bids, relatedLot=1, value=3, JSON integer); .awards[0] (id 083723-2025-CW104397-1, relatedLots=[1], status=active, sole entry); .contracts[0].awardID and .dateSigned=2025-12-16"
+        }
+      ]
+    }
+  ]
+}

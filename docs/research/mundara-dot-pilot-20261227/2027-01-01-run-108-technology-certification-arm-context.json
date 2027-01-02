@@ -1,0 +1,909 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R108-ARM",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R108-ARM-C-REG",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F02",
+        "R72-ARM-F03",
+        "R72-ARM-F24",
+        "R72-ARM-F29",
+        "R72-ARM-M01",
+        "R72-ARM-P01",
+        "R72-ARM-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-OV",
+          "location": "Company status, type, registered SIC, confirmation statement"
+        },
+        {
+          "source_id": "R108-ARM-S-FH",
+          "location": "CS01 16 November 2026 filing index"
+        }
+      ],
+      "text": "Revalidation of already-known legal identity (D15-ARM-03): the registry describes Arm Limited 02557590 as an active private limited company and SIC 82990. The confirmation statement made 14 November 2026 is indexed as filed 16 November without updates. The identity/status is not a new profile; SIC is a registry category, not a value-added estimate. Prior inaccessible locator rechecked, no eligibility hold removed."
+    },
+    {
+      "id": "R108-ARM-C-RLE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F02",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F22",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-M01",
+        "R72-ARM-M02",
+        "R72-ARM-M17",
+        "R72-ARM-P01",
+        "R72-ARM-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-PSC",
+          "location": "Active Arm Holdings Plc entry, registration 11299879, notice date and nature of control; Kronos I ceased entry"
+        }
+      ],
+      "text": "The UK legal entity Arm Limited’s register lists Arm Holdings Plc 11299879 as active relevant legal entity, notified 21 August 2023, with at least 75% shares, at least 75% voting rights and the right to appoint or remove directors; Kronos I (Uk) Limited ceased that day. This is direct registry control classification, not precise ownership proportion, ultimate control or resolution of R90 listed-share contradiction."
+    },
+    {
+      "id": "R108-ARM-C-FILING",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F02",
+        "R72-ARM-F03",
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F13",
+        "R72-ARM-F24",
+        "R72-ARM-M01",
+        "R72-ARM-M05",
+        "R72-ARM-M08",
+        "R72-ARM-M09",
+        "R72-ARM-P01",
+        "R72-ARM-P02",
+        "R72-ARM-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-FH",
+          "location": "CS01 16 Nov 2026; AA rows 15 Sep 2026, 15 Sep 2025 and 25 Sep 2024"
+        }
+      ],
+      "text": "FYs ending 31 March 2024, 2025 and 2026 accounts indexed as filed 25 Sep 2024, 15 Sep 2025 and 15 Sep 2026. Clean document retrieval returned generic HTML, not filed PDFs, and recent confirmation statement PDF also inaccessible. Prior D15-ARM-40 and R24-ARM-21–23 UK legal financial holds carry, including latest interim applicability. No extraction, signed-query reuse, amounts or current UK accounts certification; obtain permitted exact originals and reconciliation."
+    },
+    {
+      "id": "R108-ARM-C-PROC",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F10",
+        "R72-ARM-F14",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F22",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F31",
+        "R72-ARM-M01",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M06",
+        "R72-ARM-M07",
+        "R72-ARM-M14",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-SUP",
+          "location": "Responsible procurement, category planning and Procurement operations"
+        },
+        {
+          "source_id": "R108-ARM-S-SUPPOL",
+          "location": "Supplier roles and procurement guidance"
+        }
+      ],
+      "text": "Arm describes group procurement as a centre-led, category-based function performing category planning, sourcing, contracting, supplier management and purchasing; Finance Accounts Payable supports invoice payment. The supplier-role list reinforces prior R24-ARM-14, not reauthored as new; additional contextual detail links IT infrastructure to the global R&D function and smaller/local providers to procurement. Distinct from R96 public AI-factory procurement (R96-ARM-C-PROC/FAB/ALICE), not a repeated buyer award or named supplier census."
+    },
+    {
+      "id": "R108-ARM-C-ARIBA",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F08",
+        "R72-ARM-F10",
+        "R72-ARM-F14",
+        "R72-ARM-F15",
+        "R72-ARM-F17",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F22",
+        "R72-ARM-F29",
+        "R72-ARM-F31",
+        "R72-ARM-M01",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M06",
+        "R72-ARM-M07",
+        "R72-ARM-M13",
+        "R72-ARM-M14",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-BECOME",
+          "location": "Opening deployment, sourcing event, supplier enablement and registration paragraphs"
+        },
+        {
+          "source_id": "R108-ARM-S-SUPPOL",
+          "location": "SAP Ariba platform introduction"
+        }
+      ],
+      "text": "Arm reports implemented SAP Ariba for e-sourcing and transactional procure-to-pay. Invited respondents can participate in electronic information/proposal requests after supplier code and NDA acceptance; a network account does not alone confer Arm approval. Separate Arm registration requires supporting due-diligence information via platform. This is an internal named platform and process, not evidence of SAP legal counterparty, expenditure, contract, version or performance."
+    },
+    {
+      "id": "R108-ARM-C-PO",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F10",
+        "R72-ARM-F14",
+        "R72-ARM-F15",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F22",
+        "R72-ARM-F29",
+        "R72-ARM-F31",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M06",
+        "R72-ARM-M07",
+        "R72-ARM-M13",
+        "R72-ARM-M14",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-BECOME",
+          "location": "Suppliers by geography; Supplying Products; Locations where Arm has not deployed SAP Ariba"
+        }
+      ],
+      "text": "Arm describes electronic purchase orders as supply authorisation and valid order reference as requirement for invoice payment. Guidance covers thirteen named supplier geographies including UK, but expressly provides for locations lacking Ariba: local processes under group standards and PO or other unique request/receipt/invoice identifier. This is distinct from universal rollout or measured payment timeliness; no effective dates or site/population coverage obtained."
+    },
+    {
+      "id": "R108-ARM-C-RISK",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F10",
+        "R72-ARM-F17",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F21",
+        "R72-ARM-F22",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F31",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M06",
+        "R72-ARM-M07",
+        "R72-ARM-M10",
+        "R72-ARM-M11",
+        "R72-ARM-M13",
+        "R72-ARM-M14",
+        "R72-ARM-M16",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-WORK",
+          "location": "Responsible Procurement, anti-bribery and supplier assessment sections"
+        }
+      ],
+      "text": "Prior R24-ARM-14 already describes due diligence, questionnaire and follow-up process; the earlier reporting-period conflict stays held. New process detail in this separate undated source is the requirement for independently verified self-assessment conditioned on supplier category or spend level, possible on-site audits, supplier-code contractual/equivalent provisions and specific assessment themes of information security and financial stability. Exact thresholds, coverage, results and remedies are absent; reported policy, not independent proof."
+    },
+    {
+      "id": "R108-ARM-C-SALE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F02",
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F10",
+        "R72-ARM-F15",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F22",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F31",
+        "R72-ARM-M01",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M06",
+        "R72-ARM-M08",
+        "R72-ARM-M14",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-SALE",
+          "location": "Scope, order formation, contracting entity, products and services, license and payment terms"
+        }
+      ],
+      "text": "Generic supply terms describe an order-confirmation acceptance mechanism with seller legal entity identified through the order/quotation/confirmation/invoice. Specific license or additional agreements prevail as applicable; software is licensed, physical product title follows full payment, support/maintenance follows applicable terms. Standard invoice payment period is 30 days unless otherwise specified. These are standard terms, not an actual contract, all core IP licenses, or realized sales/cash."
+    },
+    {
+      "id": "R108-ARM-C-SERVICE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F10",
+        "R72-ARM-F11",
+        "R72-ARM-F15",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F29",
+        "R72-ARM-F31",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M06",
+        "R72-ARM-M07",
+        "R72-ARM-M14",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-SALE",
+          "location": "Service tokens and design review service conditions"
+        }
+      ],
+      "text": "Published conditions describe service tokens valid one year from purchase and design-review activity requiring applicable license and completion within validity; service delivery may depend on customer resources and site or remote arrangements. The stated process does not identify an executed service, price, customer, delivery, acceptance or realized benefit."
+    },
+    {
+      "id": "R108-ARM-C-PADDLE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F02",
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F10",
+        "R72-ARM-F14",
+        "R72-ARM-F15",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F31",
+        "R72-ARM-M01",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M06",
+        "R72-ARM-M08",
+        "R72-ARM-M14",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-TOS",
+          "location": "Arm Developer Tools Store, supply contract/reseller and software licensing clauses"
+        },
+        {
+          "source_id": "R108-ARM-S-PADTERMS",
+          "location": "Parties and supplier product terms; 31 March 2026 date"
+        }
+      ],
+      "text": "Arm identifies Paddle.com as online reseller and merchant of record for Developer Tools Store orders, handling transaction-facing support/refunds; separate Arm/affiliate license and product support roles apply. Paddle generic buyer terms dated 31 March 2026 designate different contracting entities by purchase location (US, Canada and elsewhere). No Arm-specific contract instrument, regional legal party, customer or fee/volume is evidenced. This named narrow channel is not the entire Arm royalty/licensing chain."
+    },
+    {
+      "id": "R108-ARM-C-TAX",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F02",
+        "R72-ARM-F03",
+        "R72-ARM-F05",
+        "R72-ARM-F09",
+        "R72-ARM-F10",
+        "R72-ARM-F17",
+        "R72-ARM-F22",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F30",
+        "R72-ARM-M01",
+        "R72-ARM-M04",
+        "R72-ARM-M05",
+        "R72-ARM-M10",
+        "R72-ARM-M11",
+        "R72-ARM-M13",
+        "R72-ARM-M16",
+        "R72-ARM-M17",
+        "R72-ARM-P01",
+        "R72-ARM-P02",
+        "R72-ARM-P06",
+        "R72-ARM-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-TAX",
+          "location": "Opening UK scope; tax risk management; external auditors and HMRC cooperation"
+        }
+      ],
+      "text": "Tax strategy is stated on behalf of all UK Arm companies for year ending 31 March 2026. It describes management/global tax responsibilities, Audit Committee oversight, quarterly external auditor review of uncertain tax positions, SOX-based controls, annual risk reporting and code training/attestation, and engagement with HMRC. Policy statement supplements UK scope and accountability, not measured compliance, tax amounts, UK value added, or independent audit of control effectiveness."
+    },
+    {
+      "id": "R108-ARM-C-IP",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F11",
+        "R72-ARM-F15",
+        "R72-ARM-F16",
+        "R72-ARM-F17",
+        "R72-ARM-F19",
+        "R72-ARM-F24",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-M01",
+        "R72-ARM-M02",
+        "R72-ARM-M03",
+        "R72-ARM-M10",
+        "R72-ARM-M11",
+        "R72-ARM-M14",
+        "R72-ARM-M17",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-PAT",
+          "location": "Front page, §§4–5 technical description, §§51–53 conclusion"
+        }
+      ],
+      "text": "UK IPO decision O/519/21 dated 8 July 2021 concerns joint applicants Arm Limited and Apical Ltd on GB1808595.1, filed 24 May 2018 and published GB2574052 A 27 November 2019. It ruled claims 1, 19 and 21 excluded as computer programs as such while claims 3–4 were not so excluded; allowed amendment/search before refusal. This is a historical scope-limited legal mechanism around image-frame object classification, not present patent grant, actual product, IP ownership or a current force."
+    },
+    {
+      "id": "R108-ARM-C-QMS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F09",
+        "R72-ARM-F10",
+        "R72-ARM-F11",
+        "R72-ARM-F15",
+        "R72-ARM-F17",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F22",
+        "R72-ARM-F24",
+        "R72-ARM-F30",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M07",
+        "R72-ARM-M11",
+        "R72-ARM-M13",
+        "R72-ARM-M14",
+        "R72-ARM-M16",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-QUALITY",
+          "location": "Quality and lifecycle"
+        },
+        {
+          "source_id": "R108-ARM-S-QUALPOL",
+          "location": "Quality policy commitments"
+        },
+        {
+          "source_id": "R108-ARM-S-ASSURE",
+          "location": "Quality assurance and certification; Arm Management System, Quality assured, ISO 9001 and functional safety"
+        }
+      ],
+      "text": "Arm reports a management system linking objectives and processes, ISO 9001 certification since 2001, risk-oriented internal audit and external certification-body audits. Published page attributes operations and quality perspectives to Hobson Bullman (VP Operations) and Amr Haggag (Head of Global Quality). Design-for-Six-Sigma checklist and functional-safety/security IP portfolio are described. No current certificate, legal/site scope, accredited body or audit findings verified; customer chip certifications are separate."
+    },
+    {
+      "id": "R108-ARM-C-LIFECYCLE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F09",
+        "R72-ARM-F10",
+        "R72-ARM-F11",
+        "R72-ARM-F14",
+        "R72-ARM-F15",
+        "R72-ARM-F16",
+        "R72-ARM-F17",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F22",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M07",
+        "R72-ARM-M13",
+        "R72-ARM-M14",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-MILESTONE",
+          "location": "Concept, Investigation, Develop, Rollout and Delivery Lifecycle Management sections"
+        }
+      ],
+      "text": "Published product-lifecycle mechanism moves through concept/design and verification strategy, investigation/planning and safety/security, development formal and simulation testing/coverage/architecture/power verification, then rollout with continuing engineering test. Common delivery lifecycle framework is tailored to project needs with shared feedback, measures and lessons. No actual product/version gate pass, platform estate or measured outcome established."
+    },
+    {
+      "id": "R108-ARM-C-SUPPORT",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F10",
+        "R72-ARM-F15",
+        "R72-ARM-F17",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F22",
+        "R72-ARM-F29",
+        "R72-ARM-F31",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M06",
+        "R72-ARM-M07",
+        "R72-ARM-M13",
+        "R72-ARM-M14",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-CUSTOMER",
+          "location": "Technical support, customer satisfaction measurement, resources, Product security vulnerability process"
+        }
+      ],
+      "text": "Arm describes surveying support cases and tracking response/resolution, provision of documentation, validation, training and design review, and a security issue disclosure/validation process based on ISO/IEC 29147, including working with partners on available remedies. This is process evidence with no named case, exact scope or measured timeline, not proof of internal security, full customer flow or achieved quality."
+    },
+    {
+      "id": "R108-ARM-C-MEASURE",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F12",
+        "R72-ARM-F13",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F26",
+        "R72-ARM-M05",
+        "R72-ARM-M06",
+        "R72-ARM-M07",
+        "R72-ARM-M08",
+        "R72-ARM-M09",
+        "R72-ARM-M13",
+        "R72-ARM-M14",
+        "R72-ARM-P02",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-CUSTOMER",
+          "location": "Customer support satisfaction indicator"
+        },
+        {
+          "source_id": "R108-ARM-S-BECOME",
+          "location": "Transactional process payment objective"
+        },
+        {
+          "source_id": "R108-ARM-S-ASSURE",
+          "location": "Quality assurance and certification"
+        }
+      ],
+      "text": "Arm’s own typical technical-support satisfaction indicator is 95%; no denominator, dates, geography or calculation basis. Hold measure in context, no time-series group. Procurement on-time payment, supplier audits and quality system are mechanisms/aims, not validated actual success rates. Require period, denominator, audited or exact measured data and independent applicability before proposing factual rows."
+    },
+    {
+      "id": "R108-ARM-C-CONTRACT",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F08",
+        "R72-ARM-F10",
+        "R72-ARM-F14",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F31",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M06",
+        "R72-ARM-M08",
+        "R72-ARM-M14",
+        "R72-ARM-M19",
+        "R72-ARM-P04",
+        "R72-ARM-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-BECOME",
+          "location": "Implemented platform and onboarding"
+        },
+        {
+          "source_id": "R108-ARM-S-TOS",
+          "location": "Merchant-of-record terms"
+        },
+        {
+          "source_id": "R108-ARM-S-PADTERMS",
+          "location": "Regional contractual parties"
+        },
+        {
+          "source_id": "R108-ARM-S-SALE",
+          "location": "Supply terms"
+        }
+      ],
+      "text": "Exact SAP and Paddle instruments, legal parties, dates, rollout/population, scope, pricing/licensing, order/acceptance, renewal, concentration, continuity and outcomes absent. R24-ARM-04 EDA payables and R42-ARM-10 cloud commitments are separate historical accounting dependencies, not this platform or merchant; R24-ARM-10 related-party approval rules are also separate. Actual Arm buyer/supplier legal entities and transactions require named evidence; no synthetic contract or inferred customer. Do not equate vendor/platform role, seller, merchant, service provider and license owner."
+    },
+    {
+      "id": "R108-ARM-C-CERT-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F17",
+        "R72-ARM-F22",
+        "R72-ARM-F24",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-M01",
+        "R72-ARM-M04",
+        "R72-ARM-M11",
+        "R72-ARM-M13",
+        "R72-ARM-M14",
+        "R72-ARM-M16",
+        "R72-ARM-P01",
+        "R72-ARM-P04",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-ASSURE",
+          "location": "ISO 9001 and functional safety"
+        },
+        {
+          "source_id": "R108-ARM-S-PAT",
+          "location": "Decision and conclusion"
+        },
+        {
+          "source_id": "R108-ARM-S-TAX",
+          "location": "UK scope and policy"
+        }
+      ],
+      "text": "Obtain independent current QMS and applicable product/safety audit certificates by entity/site/product/version, role currency and exact patent register status; issuer claim and old decision do not award a CIOS seal or establish current legal rights. UK ultimate ownership and R90 listed-share contradiction remain separate; candidate PSC entry supplies a threshold, not exact percentages."
+    },
+    {
+      "id": "R108-ARM-C-ACCESS-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F02",
+        "R72-ARM-F03",
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F11",
+        "R72-ARM-F14",
+        "R72-ARM-F15",
+        "R72-ARM-F17",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-M01",
+        "R72-ARM-M05",
+        "R72-ARM-M08",
+        "R72-ARM-M09",
+        "R72-ARM-M14",
+        "R72-ARM-P02",
+        "R72-ARM-P04",
+        "R72-ARM-P06",
+        "R72-ARM-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-FH",
+          "location": "Filing history index only"
+        },
+        {
+          "source_id": "R108-ARM-S-MILESTONE",
+          "location": "Generic lifecycle policy"
+        },
+        {
+          "source_id": "R108-ARM-S-CUSTOMER",
+          "location": "Generic security and support process"
+        }
+      ],
+      "text": "UK accounts documents, GtR individual portfolio, developer security and specific support booking page remain uncaptured or shell-only; request exact permitted bytes and source-owner operation, then verify. No query-bearing ONS workbook or signed URL values retained/queried. Prior missing source/UK accounts/model gates are unresolved."
+    },
+    {
+      "id": "R108-ARM-C-ROLE-ANALYSIS",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F02",
+        "R72-ARM-F08",
+        "R72-ARM-F10",
+        "R72-ARM-F14",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F22",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F31",
+        "R72-ARM-M01",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M08",
+        "R72-ARM-M14",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-SUP",
+          "location": "Group procurement roles"
+        },
+        {
+          "source_id": "R108-ARM-S-BECOME",
+          "location": "Procure-to-pay"
+        },
+        {
+          "source_id": "R108-ARM-S-TOS",
+          "location": "Developer Tools Store roles"
+        },
+        {
+          "source_id": "R108-ARM-S-PADTERMS",
+          "location": "Buyer terms"
+        }
+      ],
+      "text": "Separate internal buy-side procurement, external merchant-of-record and license channels, physical and software supply terms and UK tax/registry legal boundaries. Diagram of process roles is appropriate as attributed snapshots, not transactional volume, contract or live-system audit. SAP Ariba internal deployment is distinct from R96 EuroHPC public compute purchasing."
+    },
+    {
+      "id": "R108-ARM-C-FORCES",
+      "kind": "hypothesis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F17",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F25",
+        "R72-ARM-F26",
+        "R72-ARM-F27",
+        "R72-ARM-F28",
+        "R72-ARM-F30",
+        "R72-ARM-M03",
+        "R72-ARM-M06",
+        "R72-ARM-M10",
+        "R72-ARM-M11",
+        "R72-ARM-M12",
+        "R72-ARM-M15",
+        "R72-ARM-M16",
+        "R72-ARM-M17",
+        "R72-ARM-M18",
+        "R72-ARM-M20",
+        "R72-ARM-P04",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-BECOME",
+          "location": "Platform and local exception"
+        },
+        {
+          "source_id": "R108-ARM-S-WORK",
+          "location": "Risk screening"
+        },
+        {
+          "source_id": "R108-ARM-S-TOS",
+          "location": "Reseller terms"
+        },
+        {
+          "source_id": "R108-ARM-S-ASSURE",
+          "location": "Quality controls"
+        }
+      ],
+      "text": "Investigate whether concentration in processes or reseller channels, or supplier/quality controls, creates a material dependency, risk or advantage. Scope, materiality, outcomes, time, counter-evidence and qualified force/model review still needed. No demonstrated dependency failure, SWOT/PESTLE or score, nor commercial opportunity."
+    },
+    {
+      "id": "R108-ARM-C-NATIVE",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F08",
+        "R72-ARM-F10",
+        "R72-ARM-F14",
+        "R72-ARM-F15",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F22",
+        "R72-ARM-F29",
+        "R72-ARM-F31",
+        "R72-ARM-M01",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M14",
+        "R72-ARM-M19",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-PSC",
+          "location": "Current RLE and historic ceased entry"
+        },
+        {
+          "source_id": "R108-ARM-S-BECOME",
+          "location": "Sourcing, registration, PO and non-deployed sites"
+        },
+        {
+          "source_id": "R108-ARM-S-TOS",
+          "location": "Store merchant role"
+        },
+        {
+          "source_id": "R108-ARM-S-MILESTONE",
+          "location": "Lifecycle sections"
+        }
+      ],
+      "text": "Inside candidate workflow split: Group Procurement and Finance swimlanes; sourcing invitation, eligibility checks, approved registration, PO, invoice, payment; branch for local non-Ariba route and no performance arrow. Separate Store reseller vs license/service path and quality-stage sequence. Landscape legal entity vs issuer graph showing registry threshold not exact ownership. Evidence drill-through to policy sections, dates and qualifications; no metric plot for undated 95%."
+    },
+    {
+      "id": "R108-ARM-C-INDUSTRY",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F02",
+        "R72-ARM-F03",
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F08",
+        "R72-ARM-F29",
+        "R72-ARM-M01",
+        "R72-ARM-M05",
+        "R72-ARM-M08",
+        "R72-ARM-M09",
+        "R72-ARM-P01",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R108-ARM-S-OV",
+          "location": "Registered SIC"
+        },
+        {
+          "source_id": "R108-ARM-S-TAX",
+          "location": "All UK companies declared scope"
+        },
+        {
+          "source_id": "R108-ARM-S-SUPPOL",
+          "location": "Supplier geography/role"
+        },
+        {
+          "source_id": "R108-ARM-S-TOS",
+          "location": "Developer tools store reseller"
+        }
+      ],
+      "text": "P6.1 candidate separation of UK-resident IP/R&D, global corporate procurement, domestic or overseas support, software royalty and merchant services. Distinct company, legal role, residence and service flows must not be additive or equated to official SIC class. No allocated UK output or GVA from registry, group or channel; query-bearing ONS workbook hold unchanged."
+    },
+    {
+      "id": "R108-ARM-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F02",
+        "R72-ARM-F03",
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F10",
+        "R72-ARM-F14",
+        "R72-ARM-F15",
+        "R72-ARM-F17",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F21",
+        "R72-ARM-F22",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-M01",
+        "R72-ARM-M02",
+        "R72-ARM-M05",
+        "R72-ARM-M08",
+        "R72-ARM-M09",
+        "R72-ARM-M13",
+        "R72-ARM-M14",
+        "R72-ARM-M19",
+        "R72-ARM-P01",
+        "R72-ARM-P02",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-P07"
+      ],
+      "source_refs": [],
+      "text": "Independent review: exact UK filed accounts and interim applicability; scope mapping to parent/issuer and tax cohort; SAP/Paddle legal boundaries and transaction/rollout measures; actual product quality and customer-support evidence with quantified scope; present current role and effective certificate, assessment readback, source operations and claim-level novelty. Continue only distinct gaps, no repetition or manufactured metrics."
+    }
+  ]
+}

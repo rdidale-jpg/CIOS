@@ -1,0 +1,577 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R127-CF",
+  "group_links": [
+    {
+      "group_id": "R127-CF-G-SOUTH-202312-12074634",
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ]
+    },
+    {
+      "group_id": "R127-CF-G-SOUTH-202412-12076047",
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ]
+    },
+    {
+      "group_id": "R127-CF-G-SOUTH-202512-12077452",
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R127-CF-C-BUYER-202312",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R127-CF-G-SOUTH-202312-12074634"
+      ],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202312-PDF",
+          "location": "Named CityFibre supplier rows; exact page/line, displayed amount, date, reference, code and purpose in detailed source selectors"
+        },
+        {
+          "source_id": "R127-CF-S-SOUTH-202312-TXT",
+          "location": "Period start/end date, Data perimeter, Licence, Attributes and net-of-VAT basis"
+        }
+      ],
+      "text": "Southend-on-Sea City Council published 3 named supplier rows in this reporting month. 05/12/2023 ref 12074568 GBP 2,531.18 code 7132 Internet (p4 line 24); 05/12/2023 ref 12074568 GBP 2,531.18 code 7132 Internet (p4 line 25); 29/12/2023 ref 12074634 GBP 3,404.48 code 5130 Communications Telephone Call Charges (p33 line 35). Each amount is a published buyer ledger line, not confirmed cash settlement, revenue or signed contract. Only rows with one named-supplier line for the same reported date/reference are closed candidates; all shared-reference lines retained together as context without separate transaction identities or aggregation."
+    },
+    {
+      "id": "R127-CF-C-BUYER-202412",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R127-CF-G-SOUTH-202412-12076047"
+      ],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202412-PDF",
+          "location": "Named CityFibre supplier rows; exact page/line, displayed amount, date, reference, code and purpose in detailed source selectors"
+        },
+        {
+          "source_id": "R127-CF-S-SOUTH-202412-TXT",
+          "location": "Period start/end date, Data perimeter, Licence, Attributes and net-of-VAT basis"
+        }
+      ],
+      "text": "Southend-on-Sea City Council published 1 named supplier rows in this reporting month. 24/12/2024 ref 12076047 GBP 3,404.48 code 7130 Internet (p40 line 28). Each amount is a published buyer ledger line, not confirmed cash settlement, revenue or signed contract. Only rows with one named-supplier line for the same reported date/reference are closed candidates; all shared-reference lines retained together as context without separate transaction identities or aggregation."
+    },
+    {
+      "id": "R127-CF-C-BUYER-202512",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R127-CF-G-SOUTH-202512-12077452"
+      ],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202512-PDF",
+          "location": "Named CityFibre supplier rows; exact page/line, displayed amount, date, reference, code and purpose in detailed source selectors"
+        },
+        {
+          "source_id": "R127-CF-S-SOUTH-202512-TXT",
+          "location": "Period start/end date, Data perimeter, Licence, Attributes and net-of-VAT basis"
+        }
+      ],
+      "text": "Southend-on-Sea City Council published 1 named supplier rows in this reporting month. 23/12/2025 ref 12077452 GBP 3,404.48 code 7130 Internet (p42 line 74). Each amount is a published buyer ledger line, not confirmed cash settlement, revenue or signed contract. Only rows with one named-supplier line for the same reported date/reference are closed candidates; all shared-reference lines retained together as context without separate transaction identities or aggregation."
+    },
+    {
+      "id": "R127-CF-C-BUYER-202510",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202510-PDF",
+          "location": "Named CityFibre supplier rows; exact page/line, displayed amount, date, reference, code and purpose in detailed source selectors"
+        },
+        {
+          "source_id": "R127-CF-S-SOUTH-202510-TXT",
+          "location": "Period start/end date, Data perimeter, Licence, Attributes and net-of-VAT basis"
+        }
+      ],
+      "text": "Southend-on-Sea City Council published 11 named supplier rows in this reporting month. 01/10/2025 ref 12077181 GBP 575.3 code 7130 Internet (p1 line 12); 01/10/2025 ref 12077181 GBP 3,903.36 code 7130 Internet (p1 line 13); 29/10/2025 ref 12077255 GBP 762.8 code 7130 Internet (p40 line 53); 29/10/2025 ref 12077255 GBP 712.79 code 7130 Internet (p40 line 54); 29/10/2025 ref 12077255 GBP 81,619.60 code 7130 Internet (p40 line 55); 29/10/2025 ref 12077255 GBP 762.8 code 7130 Internet (p40 line 56); 29/10/2025 ref 12077255 GBP 762.8 code 7130 Internet (p40 line 57); 29/10/2025 ref 12077255 GBP 11,064.56 code 7130 Internet (p40 line 58); 29/10/2025 ref 12077255 GBP 552.8 code 7130 Internet (p40 line 59); 29/10/2025 ref 12077255 GBP 552.8 code 7130 Internet (p40 line 60); 29/10/2025 ref 12077255 GBP 1,425.58 code 7130 Internet (p40 line 61). Each amount is a published buyer ledger line, not confirmed cash settlement, revenue or signed contract. Only rows with one named-supplier line for the same reported date/reference are closed candidates; all shared-reference lines retained together as context without separate transaction identities or aggregation."
+    },
+    {
+      "id": "R127-CF-C-BUYER-202511",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202511-PDF",
+          "location": "Named CityFibre supplier rows; exact page/line, displayed amount, date, reference, code and purpose in detailed source selectors"
+        },
+        {
+          "source_id": "R127-CF-S-SOUTH-202511-TXT",
+          "location": "Period start/end date, Data perimeter, Licence, Attributes and net-of-VAT basis"
+        }
+      ],
+      "text": "Southend-on-Sea City Council published 2 named supplier rows in this reporting month. 28/11/2025 ref 12077384 GBP 762.80 code 7130 Internet (p33 line 23); 28/11/2025 ref 12077384 GBP 4,255.60 code 7130 Internet (p33 line 24). Each amount is a published buyer ledger line, not confirmed cash settlement, revenue or signed contract. Only rows with one named-supplier line for the same reported date/reference are closed candidates; all shared-reference lines retained together as context without separate transaction identities or aggregation."
+    },
+    {
+      "id": "R127-CF-C-REPEATED-HOLD",
+      "kind": "exception",
+      "group_ids": [
+        "R127-CF-G-SOUTH-202312-12074634",
+        "R127-CF-G-SOUTH-202412-12076047",
+        "R127-CF-G-SOUTH-202512-12077452"
+      ],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202312-PDF",
+          "location": "p4 supplier lines ref 12074568, 05/12/2023, duplicate displayed 2,531.18"
+        },
+        {
+          "source_id": "R127-CF-S-SOUTH-202510-PDF",
+          "location": "p1, p40 same-reference supplier lines; ref 12077255 and repeated 762.8 and 552.8 displayed amounts"
+        },
+        {
+          "source_id": "R127-CF-S-SOUTH-202511-PDF",
+          "location": "p33 supplier lines share date and ref 12077384"
+        }
+      ],
+      "text": "15 displayed ledger lines have multiple named-supplier lines sharing date/reference, including 7 lines with visibly identical labels/amounts (two December 2023; three October 2025 762.8 and two October 2025 552.8). Distinct posted amounts also share batch references. No independent unique invoice/transaction line key beyond original display positions, no assumed deduplication or multiplication, no sum, no total procurement commitment, no closed candidate identity for these lines. Independent buyer confirmation/ledger review requested."
+    },
+    {
+      "id": "R127-CF-C-DECEMBER-COMPARISON",
+      "kind": "analysis",
+      "group_ids": [
+        "R127-CF-G-SOUTH-202312-12074634",
+        "R127-CF-G-SOUTH-202412-12076047",
+        "R127-CF-G-SOUTH-202512-12077452"
+      ],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202312-PDF",
+          "location": "p33, row 29/12/2023 ref 12074634; 3,404.48"
+        },
+        {
+          "source_id": "R127-CF-S-SOUTH-202412-PDF",
+          "location": "p40, row 24/12/2024 ref 12076047; 3,404.48"
+        },
+        {
+          "source_id": "R127-CF-S-SOUTH-202512-PDF",
+          "location": "p42, row 23/12/2025 ref 12077452; 3,404.48"
+        }
+      ],
+      "text": "Three precisely reported monthly lines show the same net GBP 3,404.48 value in three distinct December reports and distinct date/reference axes. Earlier buyer code 5130 is Highways And Transport Services with telephone-call-charge purpose; later 7130 is Central Services with Internet purpose. Evidence supports recurrence of a named public buyer relationship and change in buyer account labels, not annual spend, stable contract price, recurrence of identical service, reclassification cause, confirmed invoice settlement or supplier revenue. Prior R97 January–October 2026 CSV context and DN228938 contract-register candidate are navigated only, not repeated or linked as same contract."
+    },
+    {
+      "id": "R127-CF-C-BUYER-BOUNDARY",
+      "kind": "context",
+      "group_ids": [
+        "R127-CF-G-SOUTH-202312-12074634",
+        "R127-CF-G-SOUTH-202412-12076047",
+        "R127-CF-G-SOUTH-202512-12077452"
+      ],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [],
+      "text": "R97’s exact retained Southend DN228938 register candidate names Cityfibre Ltd for dark-fibre services and value field GBP 3,240,000; signed term/extension, tax and value basis and current legal party remain unestablished. R115’s Coventry buyer/payment identifiers are a different counterparty. Neither establishes a CityFibre group accounting perimeter, nor links these transactions to the dark-fibre contract, and Southend ledger supplier name lacks a company-number binding. Existing R103 CityFibre Limited and separate holdco identities remain proposed only. No new revenue, contract amount, legal identity or canonical binding claimed."
+    },
+    {
+      "id": "R127-CF-C-GIGABIT-SCOPE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F10",
+        "R55-CITY-F11",
+        "R55-CITY-F15",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F23",
+        "R55-CITY-F24",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M04",
+        "R55-CITY-M05",
+        "R55-CITY-M06",
+        "R55-CITY-M08",
+        "R55-CITY-M09",
+        "R55-CITY-M19",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-CFC-LETTER",
+          "location": "PDF p1, ministerial date/signature and paragraphs on contract redesign, initial/deferred and commercial scope"
+        }
+      ],
+      "text": "On 16 July 2026 ministerial correspondence explained that CityFibre and BDUK had agreed contract redesign following changes in the commercial delivery plans. The letter reports initial scope 173,500 premises and deferred scope 27,600; pre-redesign scope almost 400,000, built connections almost 72,800, and around 114,200 removed premises either commercially connected or in future commercial plans. Do not treat approximate/combined actual-plus-plan numbers as actual, contract size as premises passed, or combine these scopes with R55 monthly contract data. This is dated evidence of purchaser/subsidy perimeter and deferral mechanism, not a newly awarded contract or confirmed later coverage. Rights for this specific deposited source remain held."
+    },
+    {
+      "id": "R127-CF-C-GIGABIT-RIGHTS-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R55-CITY-F04",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F23",
+        "R55-CITY-F24",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-M02",
+        "R55-CITY-M06",
+        "R55-CITY-M19",
+        "R55-CITY-P01",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-CFC-LETTER",
+          "location": "PDF p1, no explicit licence notice; deposited letter metadata only"
+        }
+      ],
+      "text": "Independent source-specific public/commercial reuse and source semantic review are required. Direct UK Parliament question/rights pages and Find a Tender original were inaccessible (HTTP403); no factual values authored from their search previews. The July letter is a historical report, not an exact current inventory or source-decision receipt. Future plans and combined categories remain contextual; no supported contracted-premises/initial-scope predicate inferred."
+    },
+    {
+      "id": "R127-CF-C-MODEL",
+      "kind": "analysis",
+      "group_ids": [
+        "R127-CF-G-SOUTH-202312-12074634",
+        "R127-CF-G-SOUTH-202412-12076047",
+        "R127-CF-G-SOUTH-202512-12077452"
+      ],
+      "requirement_ids": [
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F10",
+        "R55-CITY-F19",
+        "R55-CITY-F23",
+        "R55-CITY-F24",
+        "R55-CITY-F26",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M06",
+        "R55-CITY-M07",
+        "R55-CITY-M08",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-CF-S-CFC-LETTER",
+          "location": "p1 redesign and differentiated initial/deferred/commercial scope"
+        }
+      ],
+      "text": "Separate public network-demand buyer ledger evidence from BDUK subsidy contracting, retail/wholesale service delivery and commercial-rollout dependency. The ministerial redesign supplies a plausible evidenced mechanism for scope revision when commercial rollout changes; no quantified effect on seller revenue, cash flows, market power, opportunity or actual service acceptance. Preserve distinct buyer, funding, supplier, beneficiary and network roles."
+    },
+    {
+      "id": "R127-CF-C-PRESENT",
+      "kind": "presentation",
+      "group_ids": [
+        "R127-CF-G-SOUTH-202312-12074634",
+        "R127-CF-G-SOUTH-202412-12076047",
+        "R127-CF-G-SOUTH-202512-12077452"
+      ],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M19",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [],
+      "text": "Candidate native Inside view: three separate dated transaction-line markers, exact displayed GBP amounts and account-code labels, drill-down to the monthly reporting period, supplier display name, date/reference, PDF page and original Net Amount. Explicitly show 2023 telephone charge vs later Internet coding, without asserting similar service, annual trend, totals or revenue. Display held same-reference rows only in a separate evidence table with ambiguity note, not plotted or summed. Separate dated Landscape/Forces contract redesign narrative with initial/deferred vs commercial scope and approximate qualifiers; no visual claiming current coverage. Independent experience acceptance required."
+    },
+    {
+      "id": "R127-CF-C-INDUSTRY",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R127-CF-G-SOUTH-202312-12074634",
+        "R127-CF-G-SOUTH-202412-12076047",
+        "R127-CF-G-SOUTH-202512-12077452"
+      ],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F23",
+        "R55-CITY-F29",
+        "R55-CITY-F31",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-M09",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06"
+      ],
+      "source_refs": [],
+      "text": "P6.1/P6.2 handoff: local-government ICT demand; statutory/project subsidy buyer role and public beneficiary; wholesale infrastructure supply and commercial rollout separately. Ledger values cannot establish producer GVA, UK telecom industry total or distinct contracts/SIC categories. R97 and R55 are retained planning evidence; no canonical aggregation or production mutation."
+    },
+    {
+      "id": "R127-CF-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [
+        "R127-CF-G-SOUTH-202312-12074634",
+        "R127-CF-G-SOUTH-202412-12076047",
+        "R127-CF-G-SOUTH-202512-12077452"
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F07",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F10",
+        "R55-CITY-F11",
+        "R55-CITY-F12",
+        "R55-CITY-F13",
+        "R55-CITY-F14",
+        "R55-CITY-F15",
+        "R55-CITY-F16",
+        "R55-CITY-F17",
+        "R55-CITY-F18",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F23",
+        "R55-CITY-F24",
+        "R55-CITY-F25",
+        "R55-CITY-F26",
+        "R55-CITY-F27",
+        "R55-CITY-F28",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M03",
+        "R55-CITY-M04",
+        "R55-CITY-M05",
+        "R55-CITY-M06",
+        "R55-CITY-M07",
+        "R55-CITY-M08",
+        "R55-CITY-M09",
+        "R55-CITY-M10",
+        "R55-CITY-M11",
+        "R55-CITY-M12",
+        "R55-CITY-M13",
+        "R55-CITY-M14",
+        "R55-CITY-M15",
+        "R55-CITY-M16",
+        "R55-CITY-M17",
+        "R55-CITY-M18",
+        "R55-CITY-M19",
+        "R55-CITY-M20",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P04",
+        "R55-CITY-P05",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "source_refs": [],
+      "text": "Independent reviewer verify public Source operation, licence attribution, exact original/selector and closed predicate; current #862 proposals are finite and not a complete semantic plan or live receipt for Southend. Resolve legal CityFibre company identity and buyer/vendor/contract linkage, reference-level duplicates and signed/current scope; obtain exact comparative statutory annual/interim actuals, workforce, leadership, operating technology/quality, customer/supplier contract and resilience evidence. Preserve ONS query workbook and restricted issuer holds. No accepted current requirement inventory, model, served experience or certification readback. Continue gap-led research, no self-approved Source or certificate."
+    }
+  ]
+}

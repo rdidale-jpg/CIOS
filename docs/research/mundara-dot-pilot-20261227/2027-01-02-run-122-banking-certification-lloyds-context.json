@@ -1,0 +1,880 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R122-LBG-UK-BBLS-lender-perimeters",
+  "group_links": [
+    {
+      "group_id": "R122-LBG-LB-BBLS-D23",
+      "requirement_ids": [
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F04",
+        "R74-LBG-F07",
+        "R74-LBG-F21",
+        "R74-LBG-F25",
+        "R74-LBG-M08",
+        "R74-LBG-M09",
+        "R74-LBG-P03",
+        "R74-LBG-P05"
+      ]
+    },
+    {
+      "group_id": "R122-LBG-BOS-BBLS-D23",
+      "requirement_ids": [
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F04",
+        "R74-LBG-F07",
+        "R74-LBG-F21",
+        "R74-LBG-F25",
+        "R74-LBG-M08",
+        "R74-LBG-M09",
+        "R74-LBG-P03",
+        "R74-LBG-P05"
+      ]
+    },
+    {
+      "group_id": "R122-LBG-LB-BBLS-D24",
+      "requirement_ids": [
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F04",
+        "R74-LBG-F07",
+        "R74-LBG-F21",
+        "R74-LBG-F25",
+        "R74-LBG-M08",
+        "R74-LBG-M09",
+        "R74-LBG-P03",
+        "R74-LBG-P05"
+      ]
+    },
+    {
+      "group_id": "R122-LBG-BOS-BBLS-D24",
+      "requirement_ids": [
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F04",
+        "R74-LBG-F07",
+        "R74-LBG-F21",
+        "R74-LBG-F25",
+        "R74-LBG-M08",
+        "R74-LBG-M09",
+        "R74-LBG-P03",
+        "R74-LBG-P05"
+      ]
+    },
+    {
+      "group_id": "R122-LBG-LB-BBLS-D25",
+      "requirement_ids": [
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F04",
+        "R74-LBG-F07",
+        "R74-LBG-F21",
+        "R74-LBG-F25",
+        "R74-LBG-M08",
+        "R74-LBG-M09",
+        "R74-LBG-P03",
+        "R74-LBG-P05"
+      ]
+    },
+    {
+      "group_id": "R122-LBG-BOS-BBLS-D25",
+      "requirement_ids": [
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F04",
+        "R74-LBG-F07",
+        "R74-LBG-F21",
+        "R74-LBG-F25",
+        "R74-LBG-M08",
+        "R74-LBG-M09",
+        "R74-LBG-P03",
+        "R74-LBG-P05"
+      ]
+    },
+    {
+      "group_id": "R122-LBG-LB-BBLS-S26",
+      "requirement_ids": [
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F04",
+        "R74-LBG-F07",
+        "R74-LBG-F21",
+        "R74-LBG-F25",
+        "R74-LBG-M08",
+        "R74-LBG-M09",
+        "R74-LBG-P03",
+        "R74-LBG-P05"
+      ]
+    },
+    {
+      "group_id": "R122-LBG-BOS-BBLS-S26",
+      "requirement_ids": [
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F04",
+        "R74-LBG-F07",
+        "R74-LBG-F21",
+        "R74-LBG-F25",
+        "R74-LBG-M08",
+        "R74-LBG-M09",
+        "R74-LBG-P03",
+        "R74-LBG-P05"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R122-LBG-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R122-LBG-LB-BBLS-D23"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-LBG-S-D23-ODS",
+          "location": "Table_1!A19:G19 (row Lloyds Bank Plc); Table_2!A19:G19 (row Lloyds Bank Plc); Table_3!A19:G19 (row Lloyds Bank Plc); Table_4!A19:G19 (row Lloyds Bank Plc); headings row 3 and title A1; Contents notes"
+        }
+      ],
+      "text": "2023-12-31, UK BBLS, official separate named lender Lloyds Bank Plc. Table 3 actual snapshot values at original displayed units; B facility count and C drawn value plus indicative suspected-fraud positions: B19 Number of facilities = 282,545; C19 Drawn value (£m) = 8,540.47; E19 Suspected fraud value (£m) [Note 1] = 358.58; F19 Suspected fraud as proportion of drawn BBLS value (%) [Note 2] = 4.20%; G19 Claimed value (reason “fraud”) (£m) [Note 1] = 130.68. Table 1 lifecycle £m: B19 Outstanding balance On Schedule (£m) = 2,934.96; C19 Outstanding balance Arrears (£m) = 355.03; D19 Outstanding balance Defaulted (£m) = 103.08; E19 Outstanding balance Claimed (£m) = 101.07; F19 Final amount Settled (£m) = 1,573.43; G19 Final amount Fully Repaid (£m) = 1,149.85. Table 2 as-displayed integer facility counts: B19 Outstanding volume On Schedule = 165,811; C19 Outstanding volume Arrears = 17,671; D19 Outstanding volume Defaulted = 4,072; E19 Outstanding volume Claimed = 3,998; F19 Final volume Settled = 54,539; G19 Final volume Fully Repaid = 36,454. Table 4 suspected-fraud subset of Table 1 amounts: B19 Outstanding balance On Schedule (£m) = 21.25; C19 Outstanding balance Arrears (£m) = 9.11; D19 Outstanding balance Defaulted (£m) = 1.13; E19 Outstanding balance Claimed (£m) = 1.27; F19 Final amount Settled (£m) = 200.70; G19 Final amount Fully Repaid (£m) = 64.79. Figures retain source labels/scale and cannot be treated as actual annual income or exact period monetary flows; on-schedule BBLS balance is projected, not audited actual. Suspected fraud flags are lender assessments and not proven fraud; no individual/customer identities. Counts are facilities, not unique customers; supported structured facility predicate absent and no fabricated interval."
+    },
+    {
+      "id": "R122-LBG-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R122-LBG-BOS-BBLS-D23"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-LBG-S-D23-ODS",
+          "location": "Table_1!A8:G8 (row Bank of Scotland plc); Table_2!A8:G8 (row Bank of Scotland plc); Table_3!A8:G8 (row Bank of Scotland plc); Table_4!A8:G8 (row Bank of Scotland plc); headings row 3 and title A1; Contents notes"
+        }
+      ],
+      "text": "2023-12-31, UK BBLS, official separate named lender Bank of Scotland plc. Table 3 actual snapshot values at original displayed units; B facility count and C drawn value plus indicative suspected-fraud positions: B8 Number of facilities = 34,785; C8 Drawn value (£m) = 1,046.51; E8 Suspected fraud value (£m) [Note 1] = 36.29; F8 Suspected fraud as proportion of drawn BBLS value (%) [Note 2] = 3.47%; G8 Claimed value (reason “fraud”) (£m) [Note 1] = 17.24. Table 1 lifecycle £m: B8 Outstanding balance On Schedule (£m) = 371.32; C8 Outstanding balance Arrears (£m) = 33.39; D8 Outstanding balance Defaulted (£m) = 10.52; E8 Outstanding balance Claimed (£m) = 9.86; F8 Final amount Settled (£m) = 171.63; G8 Final amount Fully Repaid (£m) = 151.36. Table 2 as-displayed integer facility counts: B8 Outstanding volume On Schedule = 21,309; C8 Outstanding volume Arrears = 1,818; D8 Outstanding volume Defaulted = 437; E8 Outstanding volume Claimed = 414; F8 Final volume Settled = 6,139; G8 Final volume Fully Repaid = 4,668. Table 4 suspected-fraud subset of Table 1 amounts: B8 Outstanding balance On Schedule (£m) = 1.14; C8 Outstanding balance Arrears (£m) = 0.33; D8 Outstanding balance Defaulted (£m) = 0.05; E8 Outstanding balance Claimed (£m) = 0.21; F8 Final amount Settled (£m) = 23.84; G8 Final amount Fully Repaid (£m) = 6.09. Figures retain source labels/scale and cannot be treated as actual annual income or exact period monetary flows; on-schedule BBLS balance is projected, not audited actual. Suspected fraud flags are lender assessments and not proven fraud; no individual/customer identities. Counts are facilities, not unique customers; supported structured facility predicate absent and no fabricated interval."
+    },
+    {
+      "id": "R122-LBG-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R122-LBG-LB-BBLS-D24"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-LBG-S-D24-ODS",
+          "location": "Table_1!A19:G19 (row Lloyds Bank Plc); Table_2!A19:G19 (row Lloyds Bank Plc); Table_3!A19:G19 (row Lloyds Bank Plc); Table_4!A19:G19 (row Lloyds Bank Plc); headings row 3 and title A1; Contents notes"
+        }
+      ],
+      "text": "2024-12-31, UK BBLS, official separate named lender Lloyds Bank Plc. Table 3 actual snapshot values at original displayed units; B facility count and C drawn value plus indicative suspected-fraud positions: B19 Number of facilities = 281,331; C19 Drawn value (£m) = 8,484.74; E19 Suspected fraud value (£m) [Note 1] = 336.36; F19 Suspected fraud as proportion of drawn BBLS value (%) [Note 2] = 3.96%; G19 Claimed value (reason “fraud”) (£m) [Note 1] = 107.42. Table 1 lifecycle £m: B19 Outstanding balance On Schedule (£m) = 1,876.22; C19 Outstanding balance Arrears (£m) = 229.05; D19 Outstanding balance Defaulted (£m) = 39.33; E19 Outstanding balance Claimed (£m) = 82.03; F19 Final amount Settled (£m) = 1,917.70; G19 Final amount Fully Repaid (£m) = 1,299.19. Table 2 as-displayed integer facility counts: B19 Outstanding volume On Schedule = 149,276; C19 Outstanding volume Arrears = 14,379; D19 Outstanding volume Defaulted = 1,995; E19 Outstanding volume Claimed = 4,028; F19 Final volume Settled = 69,410; G19 Final volume Fully Repaid = 42,243. Table 4 suspected-fraud subset of Table 1 amounts: B19 Outstanding balance On Schedule (£m) = 12.94; C19 Outstanding balance Arrears (£m) = 7.85; D19 Outstanding balance Defaulted (£m) = 0.97; E19 Outstanding balance Claimed (£m) = 0.43; F19 Final amount Settled (£m) = 201.57; G19 Final amount Fully Repaid (£m) = 54.98. Figures retain source labels/scale and cannot be treated as actual annual income or exact period monetary flows; on-schedule BBLS balance is projected, not audited actual. Suspected fraud flags are lender assessments and not proven fraud; no individual/customer identities. Counts are facilities, not unique customers; supported structured facility predicate absent and no fabricated interval."
+    },
+    {
+      "id": "R122-LBG-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R122-LBG-BOS-BBLS-D24"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-LBG-S-D24-ODS",
+          "location": "Table_1!A8:G8 (row Bank of Scotland plc); Table_2!A8:G8 (row Bank of Scotland plc); Table_3!A8:G8 (row Bank of Scotland plc); Table_4!A8:G8 (row Bank of Scotland plc); headings row 3 and title A1; Contents notes"
+        }
+      ],
+      "text": "2024-12-31, UK BBLS, official separate named lender Bank of Scotland plc. Table 3 actual snapshot values at original displayed units; B facility count and C drawn value plus indicative suspected-fraud positions: B8 Number of facilities = 34,673; C8 Drawn value (£m) = 1,041.74; E8 Suspected fraud value (£m) [Note 1] = 34.84; F8 Suspected fraud as proportion of drawn BBLS value (%) [Note 2] = 3.34%; G8 Claimed value (reason “fraud”) (£m) [Note 1] = 15.18. Table 1 lifecycle £m: B8 Outstanding balance On Schedule (£m) = 234.43; C8 Outstanding balance Arrears (£m) = 21.87; D8 Outstanding balance Defaulted (£m) = 4.19; E8 Outstanding balance Claimed (£m) = 8.08; F8 Final amount Settled (£m) = 205.99; G8 Final amount Fully Repaid (£m) = 173.78. Table 2 as-displayed integer facility counts: B8 Outstanding volume On Schedule = 19,350; C8 Outstanding volume Arrears = 1,517; D8 Outstanding volume Defaulted = 219; E8 Outstanding volume Claimed = 420; F8 Final volume Settled = 7,705; G8 Final volume Fully Repaid = 5,462. Table 4 suspected-fraud subset of Table 1 amounts: B8 Outstanding balance On Schedule (£m) = 0.67; C8 Outstanding balance Arrears (£m) = 0.37; D8 Outstanding balance Defaulted (£m) = 0.00; E8 Outstanding balance Claimed (£m) = 0.11; F8 Final amount Settled (£m) = 23.91; G8 Final amount Fully Repaid (£m) = 5.48. Figures retain source labels/scale and cannot be treated as actual annual income or exact period monetary flows; on-schedule BBLS balance is projected, not audited actual. Suspected fraud flags are lender assessments and not proven fraud; no individual/customer identities. Counts are facilities, not unique customers; supported structured facility predicate absent and no fabricated interval."
+    },
+    {
+      "id": "R122-LBG-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R122-LBG-LB-BBLS-D25"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-LBG-S-D25-ODS",
+          "location": "Table_1!A19:G19 (row Lloyds Bank Plc); Table_2!A19:G19 (row Lloyds Bank Plc); Table_3!A19:G19 (row Lloyds Bank Plc); Table_4!A19:G19 (row Lloyds Bank Plc); headings row 3 and title A1; Contents notes"
+        }
+      ],
+      "text": "2025-12-31, UK BBLS, official separate named lender Lloyds Bank Plc. Table 3 actual snapshot values at original displayed units; B facility count and C drawn value plus indicative suspected-fraud positions: B19 Number of facilities = 281,242; C19 Drawn value (£m) = 8,481.12; E19 Suspected fraud value (£m) [Note 1] = 333.26; F19 Suspected fraud as proportion of drawn BBLS value (%) [Note 2] = 3.93%; G19 Claimed value (reason “fraud”) (£m) [Note 1] = 108.30. Table 1 lifecycle £m: B19 Outstanding balance On Schedule (£m) = 994.47; C19 Outstanding balance Arrears (£m) = 157.27; D19 Outstanding balance Defaulted (£m) = 51.90; E19 Outstanding balance Claimed (£m) = 30.79; F19 Final amount Settled (£m) = 2,103.29; G19 Final amount Fully Repaid (£m) = 1,510.31. Table 2 as-displayed integer facility counts: B19 Outstanding volume On Schedule = 132,316; C19 Outstanding volume Arrears = 13,986; D19 Outstanding volume Defaulted = 3,486; E19 Outstanding volume Claimed = 1,964; F19 Final volume Settled = 79,130; G19 Final volume Fully Repaid = 50,360. Table 4 suspected-fraud subset of Table 1 amounts: B19 Outstanding balance On Schedule (£m) = 7.21; C19 Outstanding balance Arrears (£m) = 6.32; D19 Outstanding balance Defaulted (£m) = 0.43; E19 Outstanding balance Claimed (£m) = 0.16; F19 Final amount Settled (£m) = 202.25; G19 Final amount Fully Repaid (£m) = 57.38. Figures retain source labels/scale and cannot be treated as actual annual income or exact period monetary flows; on-schedule BBLS balance is projected, not audited actual. Suspected fraud flags are lender assessments and not proven fraud; no individual/customer identities. Counts are facilities, not unique customers; supported structured facility predicate absent and no fabricated interval."
+    },
+    {
+      "id": "R122-LBG-C06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R122-LBG-BOS-BBLS-D25"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-LBG-S-D25-ODS",
+          "location": "Table_1!A8:G8 (row Bank of Scotland plc); Table_2!A8:G8 (row Bank of Scotland plc); Table_3!A8:G8 (row Bank of Scotland plc); Table_4!A8:G8 (row Bank of Scotland plc); headings row 3 and title A1; Contents notes"
+        }
+      ],
+      "text": "2025-12-31, UK BBLS, official separate named lender Bank of Scotland plc. Table 3 actual snapshot values at original displayed units; B facility count and C drawn value plus indicative suspected-fraud positions: B8 Number of facilities = 34,662; C8 Drawn value (£m) = 1,041.35; E8 Suspected fraud value (£m) [Note 1] = 34.63; F8 Suspected fraud as proportion of drawn BBLS value (%) [Note 2] = 3.33%; G8 Claimed value (reason “fraud”) (£m) [Note 1] = 15.13. Table 1 lifecycle £m: B8 Outstanding balance On Schedule (£m) = 119.34; C8 Outstanding balance Arrears (£m) = 15.65; D8 Outstanding balance Defaulted (£m) = 6.31; E8 Outstanding balance Claimed (£m) = 2.27; F8 Final amount Settled (£m) = 223.55; G8 Final amount Fully Repaid (£m) = 200.87. Table 2 as-displayed integer facility counts: B8 Outstanding volume On Schedule = 17,312; C8 Outstanding volume Arrears = 1,547; D8 Outstanding volume Defaulted = 453; E8 Outstanding volume Claimed = 160; F8 Final volume Settled = 8,684; G8 Final volume Fully Repaid = 6,506. Table 4 suspected-fraud subset of Table 1 amounts: B8 Outstanding balance On Schedule (£m) = 0.34; C8 Outstanding balance Arrears (£m) = 0.33; D8 Outstanding balance Defaulted (£m) = 0.08; E8 Outstanding balance Claimed (£m) = 0.00; F8 Final amount Settled (£m) = 23.92; G8 Final amount Fully Repaid (£m) = 5.48. Figures retain source labels/scale and cannot be treated as actual annual income or exact period monetary flows; on-schedule BBLS balance is projected, not audited actual. Suspected fraud flags are lender assessments and not proven fraud; no individual/customer identities. Counts are facilities, not unique customers; supported structured facility predicate absent and no fabricated interval."
+    },
+    {
+      "id": "R122-LBG-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R122-LBG-LB-BBLS-S26"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-LBG-S-S26-ODS",
+          "location": "Table_1!A18:G18 (row Lloyds Bank Plc); Table_2!A18:G18 (row Lloyds Bank Plc); Table_3!A18:G18 (row Lloyds Bank Plc); Table_4!A18:G18 (row Lloyds Bank Plc); headings row 3 and title A1; Contents notes"
+        }
+      ],
+      "text": "2026-09-30, UK BBLS, official separate named lender Lloyds Bank Plc. Table 3 actual snapshot values at original displayed units; B facility count and C drawn value plus indicative suspected-fraud positions: B18 Number of facilities = 281,242; C18 Drawn value (£m) = 8,481.12; E18 Suspected fraud value (£m) [Note 1] = 331.46; F18 Suspected fraud as proportion of drawn BBLS value (%) [Note 2] = 3.91%; G18 Claimed value (reason “fraud”) (£m) [Note 1] = 108.33. Table 1 lifecycle £m: B18 Outstanding balance On Schedule (£m) = 562.68; C18 Outstanding balance Arrears (£m) = 85.39; D18 Outstanding balance Defaulted (£m) = 18.13; E18 Outstanding balance Claimed (£m) = 31.26; F18 Final amount Settled (£m) = 2,203.15; G18 Final amount Fully Repaid (£m) = 3,721.42. Table 2 as-displayed integer facility counts: B18 Outstanding volume On Schedule = 55,913; C18 Outstanding volume Arrears = 7,522; D18 Outstanding volume Defaulted = 1,664; E18 Outstanding volume Claimed = 2,545; F18 Final volume Settled = 85,953; G18 Final volume Fully Repaid = 127,645. Table 4 suspected-fraud subset of Table 1 amounts: B18 Outstanding balance On Schedule (£m) = 4.66; C18 Outstanding balance Arrears (£m) = 4.56; D18 Outstanding balance Defaulted (£m) = 0.14; E18 Outstanding balance Claimed (£m) = 0.01; F18 Final amount Settled (£m) = 202.50; G18 Final amount Fully Repaid (£m) = 67.45. Figures retain source labels/scale and cannot be treated as actual annual income or exact period monetary flows; on-schedule BBLS balance is projected, not audited actual. Suspected fraud flags are lender assessments and not proven fraud; no individual/customer identities. Counts are facilities, not unique customers; supported structured facility predicate absent and no fabricated interval."
+    },
+    {
+      "id": "R122-LBG-C08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F25",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-LBG-S-S26-ODS",
+          "location": "Table_6!A72:G72; Table_7!A72:G72; Table_8!A72:G72; Table_9!A72:G72; row label Lloyds Bank Plc; titles A1, headings row 3"
+        }
+      ],
+      "text": "2026-09-30, CBILS latest snapshot only, separate lender Lloyds Bank Plc. Table 6: B72 Outstanding balance On Schedule (£m) = 16.20; C72 Outstanding balance Arrears (£m) = 7.66; D72 Outstanding balance Defaulted (£m) = 0.05; E72 Outstanding balance Claimed (£m) = 0.97; F72 Final amount Settled (£m) = 65.61; G72 Final amount Fully Repaid (£m) = 1,953.82; Table 7: B72 Outstanding volume On Schedule = 679; C72 Outstanding volume Arrears = 41; D72 Outstanding volume Defaulted = 5; E72 Outstanding volume Claimed = 26; F72 Final volume Settled = 804; G72 Final volume Fully Repaid = 7,827; Table 8: B72 Number of facilities = 9,382; C72 Drawn value (£m) = 2,325.73; D72 Proportion of drawn CBILS value (%) = 9.00%; E72 Suspected fraud value (£m) [Note 6] = 1.07; F72 Suspected fraud as proportion of drawn CBILS value (%) [Note 7] = 0.05%; G72 Claimed value (reason “fraud”) (£m) [Note 6] = 0.09; Table 9: B72 Outstanding balance On Schedule (£m) = 0.00; C72 Outstanding balance Arrears (£m) = 0.00; D72 Outstanding balance Defaulted (£m) = 0.00; E72 Outstanding balance Claimed (£m) = 0.00; F72 Final amount Settled (£m) = 0.21; G72 Final amount Fully Repaid (£m) = 0.71. Preserved contextual comparators for separate programme-role and runoff/lifecycle coverage, no additional share group manufactured; do not add across schemes or infer customer counts, bank income, full group totals or outcomes of fraud investigations. These snapshot values do not provide annual monetary intervals."
+    },
+    {
+      "id": "R122-LBG-C09",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F25",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-LBG-S-S26-ODS",
+          "location": "Table_10!A13:G13; Table_11!A13:G13; Table_12!A13:G13; row label Lloyds Bank Plc; titles A1, headings row 3"
+        }
+      ],
+      "text": "2026-09-30, CLBILS latest snapshot only, separate lender Lloyds Bank Plc. Table 10: B13 Outstanding balance On Schedule (£m) = 0.00; C13 Outstanding balance Arrears (£m) = 0.00; D13 Outstanding balance Defaulted (£m) = 0.00; E13 Outstanding balance Claimed (£m) = 0.00; F13 Final amount Settled (£m) = 0.00; G13 Final amount Fully Repaid (£m) = 564.38; Table 11: B13 Outstanding volume On Schedule = 0; C13 Outstanding volume Arrears = 0; D13 Outstanding volume Defaulted = 0; E13 Outstanding volume Claimed = 0; F13 Final volume Settled = 0; G13 Final volume Fully Repaid = 49; Table 12: B13 Number of facilities = 49; C13 Drawn value (£m) = 564.38; D13 Proportion of drawn CLBILS value (%) = 12.43%; E13 Suspected fraud value (£m) = 0.00; F13 Suspected fraud as proportion of drawn CLBILS value (%) = 0.00%; G13 Claimed value (reason “fraud”) (£m) = 0.00. Preserved contextual comparators for separate programme-role and runoff/lifecycle coverage, no additional share group manufactured; do not add across schemes or infer customer counts, bank income, full group totals or outcomes of fraud investigations. These snapshot values do not provide annual monetary intervals."
+    },
+    {
+      "id": "R122-LBG-C10",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R122-LBG-BOS-BBLS-S26"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-LBG-S-S26-ODS",
+          "location": "Table_1!A8:G8 (row Bank of Scotland plc); Table_2!A8:G8 (row Bank of Scotland plc); Table_3!A8:G8 (row Bank of Scotland plc); Table_4!A8:G8 (row Bank of Scotland plc); headings row 3 and title A1; Contents notes"
+        }
+      ],
+      "text": "2026-09-30, UK BBLS, official separate named lender Bank of Scotland plc. Table 3 actual snapshot values at original displayed units; B facility count and C drawn value plus indicative suspected-fraud positions: B8 Number of facilities = 34,662; C8 Drawn value (£m) = 1,041.35; E8 Suspected fraud value (£m) [Note 1] = 34.55; F8 Suspected fraud as proportion of drawn BBLS value (%) [Note 2] = 3.32%; G8 Claimed value (reason “fraud”) (£m) [Note 1] = 15.14. Table 1 lifecycle £m: B8 Outstanding balance On Schedule (£m) = 61.75; C8 Outstanding balance Arrears (£m) = 8.42; D8 Outstanding balance Defaulted (£m) = 1.53; E8 Outstanding balance Claimed (£m) = 3.31; F8 Final amount Settled (£m) = 233.42; G8 Final amount Fully Repaid (£m) = 511.68. Table 2 as-displayed integer facility counts: B8 Outstanding volume On Schedule = 6,902; C8 Outstanding volume Arrears = 820; D8 Outstanding volume Defaulted = 182; E8 Outstanding volume Claimed = 275; F8 Final volume Settled = 9,413; G8 Final volume Fully Repaid = 17,070. Table 4 suspected-fraud subset of Table 1 amounts: B8 Outstanding balance On Schedule (£m) = 0.22; C8 Outstanding balance Arrears (£m) = 0.25; D8 Outstanding balance Defaulted (£m) = 0.04; E8 Outstanding balance Claimed (£m) = 0.00; F8 Final amount Settled (£m) = 23.92; G8 Final amount Fully Repaid (£m) = 6.17. Figures retain source labels/scale and cannot be treated as actual annual income or exact period monetary flows; on-schedule BBLS balance is projected, not audited actual. Suspected fraud flags are lender assessments and not proven fraud; no individual/customer identities. Counts are facilities, not unique customers; supported structured facility predicate absent and no fabricated interval."
+    },
+    {
+      "id": "R122-LBG-C11",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F25",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-LBG-S-S26-ODS",
+          "location": "Table_6!A18:G18; Table_7!A18:G18; Table_8!A18:G18; Table_9!A18:G18; row label Bank of Scotland plc; titles A1, headings row 3"
+        }
+      ],
+      "text": "2026-09-30, CBILS latest snapshot only, separate lender Bank of Scotland plc. Table 6: B18 Outstanding balance On Schedule (£m) = 3.28; C18 Outstanding balance Arrears (£m) = 0.20; D18 Outstanding balance Defaulted (£m) = 0.11; E18 Outstanding balance Claimed (£m) = 0.00; F18 Final amount Settled (£m) = 8.36; G18 Final amount Fully Repaid (£m) = 327.82; Table 7: B18 Outstanding volume On Schedule = 120; C18 Outstanding volume Arrears = 4; D18 Outstanding volume Defaulted = 2; E18 Outstanding volume Claimed = 0; F18 Final volume Settled = 99; G18 Final volume Fully Repaid = 1,066; Table 8: B18 Number of facilities = 1,291; C18 Drawn value (£m) = 380.12; D18 Proportion of drawn CBILS value (%) = 1.47%; E18 Suspected fraud value (£m) [Note 6] = 0.00; F18 Suspected fraud as proportion of drawn CBILS value (%) [Note 7] = 0.00%; G18 Claimed value (reason “fraud”) (£m) [Note 6] = 0.00; Table 9: B18 Outstanding balance On Schedule (£m) = 0.00; C18 Outstanding balance Arrears (£m) = 0.00; D18 Outstanding balance Defaulted (£m) = 0.00; E18 Outstanding balance Claimed (£m) = 0.00; F18 Final amount Settled (£m) = 0.00; G18 Final amount Fully Repaid (£m) = 0.00. Preserved contextual comparators for separate programme-role and runoff/lifecycle coverage, no additional share group manufactured; do not add across schemes or infer customer counts, bank income, full group totals or outcomes of fraud investigations. These snapshot values do not provide annual monetary intervals."
+    },
+    {
+      "id": "R122-LBG-C12",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F25",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-LBG-S-S26-ODS",
+          "location": "Table_10!A7:G7; Table_11!A7:G7; Table_12!A7:G7; row label Bank of Scotland plc; titles A1, headings row 3"
+        }
+      ],
+      "text": "2026-09-30, CLBILS latest snapshot only, separate lender Bank of Scotland plc. Table 10: B7 Outstanding balance On Schedule (£m) = 0.00; C7 Outstanding balance Arrears (£m) = 0.00; D7 Outstanding balance Defaulted (£m) = 0.00; E7 Outstanding balance Claimed (£m) = 0.00; F7 Final amount Settled (£m) = 0.00; G7 Final amount Fully Repaid (£m) = 59.05; Table 11: B7 Outstanding volume On Schedule = 0; C7 Outstanding volume Arrears = 0; D7 Outstanding volume Defaulted = 0; E7 Outstanding volume Claimed = 0; F7 Final volume Settled = 0; G7 Final volume Fully Repaid = 8; Table 12: B7 Number of facilities = 8; C7 Drawn value (£m) = 59.05; D7 Proportion of drawn CLBILS value (%) = 1.30%; E7 Suspected fraud value (£m) = 0.00; F7 Suspected fraud as proportion of drawn CLBILS value (%) = 0.00%; G7 Claimed value (reason “fraud”) (£m) = 0.00. Preserved contextual comparators for separate programme-role and runoff/lifecycle coverage, no additional share group manufactured; do not add across schemes or infer customer counts, bank income, full group totals or outcomes of fraud investigations. These snapshot values do not provide annual monetary intervals."
+    },
+    {
+      "id": "R122-LBG-C13",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R122-LBG-LB-BBLS-D23",
+        "R122-LBG-BOS-BBLS-D23",
+        "R122-LBG-LB-BBLS-D24",
+        "R122-LBG-BOS-BBLS-D24",
+        "R122-LBG-LB-BBLS-D25",
+        "R122-LBG-BOS-BBLS-D25",
+        "R122-LBG-LB-BBLS-S26",
+        "R122-LBG-BOS-BBLS-S26"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F04",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M01",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-P01",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-LBG-S-D23-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        },
+        {
+          "source_id": "R122-LBG-S-D24-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        },
+        {
+          "source_id": "R122-LBG-S-D25-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        },
+        {
+          "source_id": "R122-LBG-S-S26-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        }
+      ],
+      "text": "Each exact published workbook separately names Lloyds Bank Plc and Bank of Scotland plc in the accredited lender tables. The existing R116 RFL relationship evidence independently linked those two participant legal entities beneath Lloyds Banking Group; the R122 source supports separate BBLS lender programme participation, not a merged or newly created scope. The workbook describes the government guarantee for BBLS facilities; guarantee, lender and business borrower roles are separate. British Business Bank/department published scheme monitoring, not a bank subsidiary relationship. Exact legal contract, named customer, booked lender account/group reporting reconciliation, actual loan service implementation and contract terms are not established."
+    },
+    {
+      "id": "R122-LBG-C14",
+      "kind": "analysis",
+      "group_ids": [
+        "R122-LBG-LB-BBLS-D23",
+        "R122-LBG-BOS-BBLS-D23",
+        "R122-LBG-LB-BBLS-D24",
+        "R122-LBG-BOS-BBLS-D24",
+        "R122-LBG-LB-BBLS-D25",
+        "R122-LBG-BOS-BBLS-D25",
+        "R122-LBG-LB-BBLS-S26",
+        "R122-LBG-BOS-BBLS-S26"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F03",
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F07",
+        "R74-LBG-F21",
+        "R74-LBG-F25",
+        "R74-LBG-M05",
+        "R74-LBG-M08",
+        "R74-LBG-M09",
+        "R74-LBG-M13",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-LBG-S-D23-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        },
+        {
+          "source_id": "R122-LBG-S-D24-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        },
+        {
+          "source_id": "R122-LBG-S-D25-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        },
+        {
+          "source_id": "R122-LBG-S-S26-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        }
+      ],
+      "text": "Within BBLS only, compare named lender shares over comparable year-end snapshots and latest September 2026 snapshot. A lender share measures its cumulative programme-wide draw value relative to all lenders, not current market share of UK lending, gross origination, loss, growth or group competitiveness. Changes may reflect removals, revisions, lender transfer or denominator change; the latest workbook records a 2026 Clydesdale/Nationwide scheme transfer, further limiting competitor comparisons. Amounts/outstanding and final categories are not additive to draw values due repayment/recovery/write-off; no hidden exact percentage is derived or restatement asserted."
+    },
+    {
+      "id": "R122-LBG-C15",
+      "kind": "exception",
+      "group_ids": [
+        "R122-LBG-LB-BBLS-D23",
+        "R122-LBG-BOS-BBLS-D23",
+        "R122-LBG-LB-BBLS-D24",
+        "R122-LBG-BOS-BBLS-D24",
+        "R122-LBG-LB-BBLS-D25",
+        "R122-LBG-BOS-BBLS-D25",
+        "R122-LBG-LB-BBLS-S26",
+        "R122-LBG-BOS-BBLS-S26"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-LBG-S-D23-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        },
+        {
+          "source_id": "R122-LBG-S-D24-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        },
+        {
+          "source_id": "R122-LBG-S-D25-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        },
+        {
+          "source_id": "R122-LBG-S-S26-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        }
+      ],
+      "text": "Snapshot monetary rows depict programme life events and draw amounts without exact annual flow interval; some measures projected and suspected-fraud indicators qualify the reporting. Exact displayed integer facility counts are material, but the pinned structured predicate vocabulary does not establish a loan-facility count axis. Keep these in context; no conversion to unique customers, workforce, contracts or monetary interval. Independent reviewer must choose supported semantics and original/source/novelty route."
+    },
+    {
+      "id": "R122-LBG-C16",
+      "kind": "exception",
+      "group_ids": [
+        "R122-LBG-LB-BBLS-D23",
+        "R122-LBG-BOS-BBLS-D23",
+        "R122-LBG-LB-BBLS-D24",
+        "R122-LBG-BOS-BBLS-D24",
+        "R122-LBG-LB-BBLS-D25",
+        "R122-LBG-BOS-BBLS-D25",
+        "R122-LBG-LB-BBLS-S26",
+        "R122-LBG-BOS-BBLS-S26"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F29",
+        "R74-LBG-F30",
+        "R74-LBG-M01",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-LBG-S-D23-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        },
+        {
+          "source_id": "R122-LBG-S-D24-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        },
+        {
+          "source_id": "R122-LBG-S-D25-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        },
+        {
+          "source_id": "R122-LBG-S-S26-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        }
+      ],
+      "text": "Eight current auxiliary GOV.UK release/definition HTML revisions differ from immutable R116 digests; hold, not new sources. Exact previous historical rights and definitions preserved by R116 manifest pointers; ODS exact bytes match both current captures and immutable prior revision. Current metadata rights/attachment link checks are not current eligibility, substantive factual sources or source grants. Independent review must resolve updated rights/lifecycle and legal subject binding."
+    },
+    {
+      "id": "R122-LBG-C17",
+      "kind": "exception",
+      "group_ids": [
+        "R122-LBG-LB-BBLS-D23",
+        "R122-LBG-BOS-BBLS-D23",
+        "R122-LBG-LB-BBLS-D24",
+        "R122-LBG-BOS-BBLS-D24",
+        "R122-LBG-LB-BBLS-D25",
+        "R122-LBG-BOS-BBLS-D25",
+        "R122-LBG-LB-BBLS-S26",
+        "R122-LBG-BOS-BBLS-S26"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F13",
+        "R74-LBG-F14",
+        "R74-LBG-F15",
+        "R74-LBG-F16",
+        "R74-LBG-F17",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F20",
+        "R74-LBG-F22",
+        "R74-LBG-F31",
+        "R74-LBG-M03",
+        "R74-LBG-M04",
+        "R74-LBG-M05",
+        "R74-LBG-M17",
+        "R74-LBG-M20",
+        "R74-LBG-P02",
+        "R74-LBG-P04",
+        "R74-LBG-P06",
+        "R74-LBG-P07"
+      ],
+      "source_refs": [],
+      "text": "Current independent certification readback unavailable. Need exact eligible original group and subsidiary financial statements and latest interim, named accountable leaders, bank IT/application lifecycle, resilience and actual controls, customers/suppliers/counterparties with contract scope, delivery outcomes and native served evidence. No prior R116, R110, R104 or R98 held gap has been silently closed. R116 dormant-assets relationship separate from BBLS."
+    },
+    {
+      "id": "R122-LBG-C18",
+      "kind": "presentation",
+      "group_ids": [
+        "R122-LBG-LB-BBLS-D23",
+        "R122-LBG-BOS-BBLS-D23",
+        "R122-LBG-LB-BBLS-D24",
+        "R122-LBG-BOS-BBLS-D24",
+        "R122-LBG-LB-BBLS-D25",
+        "R122-LBG-BOS-BBLS-D25",
+        "R122-LBG-LB-BBLS-S26",
+        "R122-LBG-BOS-BBLS-S26"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F02",
+        "R74-LBG-F04",
+        "R74-LBG-F07",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F21",
+        "R74-LBG-F25",
+        "R74-LBG-M02",
+        "R74-LBG-M08",
+        "R74-LBG-M09",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05",
+        "R74-LBG-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-LBG-S-D23-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        },
+        {
+          "source_id": "R122-LBG-S-D24-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        },
+        {
+          "source_id": "R122-LBG-S-D25-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        },
+        {
+          "source_id": "R122-LBG-S-S26-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        }
+      ],
+      "text": "Propose native Landscape small multiples with two separate legal lender lines of BBLS-only cumulative draw-value shares at four snapshot dates. Show original two-decimal displayed percentages, source cell drill-down, labels and as-of dates. Inside service-flow diagram shows HMG guarantee, scheme portal/monitoring, separate legal lender facilities, business borrower and lifecycle states; clearly distinguish balances/final amounts, actual/reporting flags and holds. Do not show total LBG market share or imply that all customers/operating outcomes are covered."
+    },
+    {
+      "id": "R122-LBG-C19",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R122-LBG-LB-BBLS-D23",
+        "R122-LBG-BOS-BBLS-D23",
+        "R122-LBG-LB-BBLS-D24",
+        "R122-LBG-BOS-BBLS-D24",
+        "R122-LBG-LB-BBLS-D25",
+        "R122-LBG-BOS-BBLS-D25",
+        "R122-LBG-LB-BBLS-S26",
+        "R122-LBG-BOS-BBLS-S26"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F03",
+        "R74-LBG-F04",
+        "R74-LBG-F08",
+        "R74-LBG-F21",
+        "R74-LBG-F25",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M09",
+        "R74-LBG-M20",
+        "R74-LBG-P03",
+        "R74-LBG-P05",
+        "R74-LBG-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-LBG-S-D23-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        },
+        {
+          "source_id": "R122-LBG-S-D24-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        },
+        {
+          "source_id": "R122-LBG-S-D25-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        },
+        {
+          "source_id": "R122-LBG-S-S26-ODS",
+          "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+        }
+      ],
+      "text": "Distinct public-guarantee ecosystem mechanism, not a SIC category, enterprise revenue or direct GVA. Do not sum two lender percentages into LBG consolidated share, add scheme-specific shares across denominators, treat all programme draw volumes as economic output, or double count HMG guarantee and bank lending flow. Retain exact linked source scope for P6.1/P6.2 review only."
+    },
+    {
+      "id": "R122-LBG-C20",
+      "kind": "recommendation",
+      "group_ids": [
+        "R122-LBG-LB-BBLS-D23",
+        "R122-LBG-BOS-BBLS-D23",
+        "R122-LBG-LB-BBLS-D24",
+        "R122-LBG-BOS-BBLS-D24",
+        "R122-LBG-LB-BBLS-D25",
+        "R122-LBG-BOS-BBLS-D25",
+        "R122-LBG-LB-BBLS-S26",
+        "R122-LBG-BOS-BBLS-S26"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F02",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F12",
+        "R74-LBG-F19",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-F31",
+        "R74-LBG-M03",
+        "R74-LBG-M05",
+        "R74-LBG-M20",
+        "R74-LBG-P02",
+        "R74-LBG-P04",
+        "R74-LBG-P05",
+        "R74-LBG-P06",
+        "R74-LBG-P07"
+      ],
+      "source_refs": [],
+      "text": "Independent reviewer should bind the exact existing subject to the two subsidiary lender scopes, verify immutable source bytes, policy operation, original displayed unit/denominator and historical conflict, reconcile mature credit lifecycle to actual Group and exact legal-entity economics without sponsor guarantee double counting, review role/accountability and onboarding/servicing dependencies, and obtain trustworthy current accepted certification/readback. Continue gap mode until that review; no new task, Source action or production update."
+    }
+  ]
+}

@@ -1,0 +1,2268 @@
+{
+  "run_index": 99,
+  "wave": 7,
+  "slot_local": "2027-01-01T07:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only candidate; no Source admission, permission, canonical, model, served, deployment or certification action.",
+  "scope": "Existing UK Commercial Aviation industry Twin; ADR/PACT service role overlay; no enterprise binding, current eligibility or SIC/GVA assertion",
+  "native_industry_schedule": [
+    {
+      "requirement_id": "UKA-01",
+      "name": "Geographic/economic perimeter and exclusions",
+      "section": "I01",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[0]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [
+          "R93-UKA-C-ROLE"
+        ],
+        "R93_after_held_refs": [],
+        "R93_after_inference_refs": [
+          "R93-UKA-C-GVA-EXCLUDE"
+        ],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "Resolve mixed civil/geographic remit, UK CAT-only denominator, DfT cross-sector role without economic double count; no additional UK scope inferred."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [
+          "R99-UKA-G-FY23-CDRL",
+          "R99-UKA-G-FY23-CEDR",
+          "R99-UKA-G-FY23-PACT"
+        ],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-DATE",
+            "R99-UKA-C-FY23-COUNTS",
+            "R99-UKA-C-REVIEW-ID"
+          ],
+          "industry_aggregation": [
+            "R99-UKA-C-AGGREGATION"
+          ],
+          "exception": [
+            "R99-UKA-C-REMAINING"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-02",
+      "name": "Official classifications and overlap",
+      "section": "I01",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[1]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [],
+        "R93_after_held_refs": [],
+        "R93_after_inference_refs": [
+          "R93-UKA-C-GVA-EXCLUDE"
+        ],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "Obtain exact approved official classification/crosswalk, independent economist test public administration/operational-role exclusion, preserve workbook hold."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "industry_aggregation": [
+            "R99-UKA-C-AGGREGATION"
+          ],
+          "exception": [
+            "R99-UKA-C-REMAINING"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-03",
+      "name": "Economic size and contribution",
+      "section": "I02",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[2]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [],
+        "R93_after_held_refs": [],
+        "R93_after_inference_refs": [
+          "R93-UKA-C-GVA-EXCLUDE"
+        ],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "Do not convert AAIB/CAA counts to economic value. Seek official UK domestic output and intermediate consumption or DfT branch accounting boundary; no new GVA contribution."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-FY23-AWARDS"
+          ],
+          "industry_aggregation": [
+            "R99-UKA-C-AGGREGATION"
+          ],
+          "exception": [
+            "R99-UKA-C-REMAINING"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-04",
+      "name": "Demand and activity time series",
+      "section": "I02",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[3]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [
+          "R93-UKA-C-AAIB-2023",
+          "R93-UKA-C-AAIB-2024",
+          "R93-UKA-C-AAIB-2025"
+        ],
+        "R93_after_held_refs": [
+          "R93-UKA-C-MOR-2023",
+          "R93-UKA-C-MOR-2024",
+          "R93-UKA-C-MOR-2025"
+        ],
+        "R93_after_inference_refs": [],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "Seek 2026 applicable interim/annual public aggregate; separate notification/report/event/incident bases, CAT denominator and publication vs occurrence periods; independent rights gate for MOR aggregates."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [
+          "R99-UKA-G-FY23-CDRL",
+          "R99-UKA-G-FY23-CEDR",
+          "R99-UKA-G-FY23-PACT",
+          "R99-UKA-G-FY25-CEDR-SERVICE"
+        ],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-DATE",
+            "R99-UKA-C-FY23-COUNTS",
+            "R99-UKA-C-FY23-AWARDS",
+            "R99-UKA-C-TIMELINESS",
+            "R99-UKA-C-SERVICE-COMPLAINTS"
+          ],
+          "exception": [
+            "R99-UKA-C-FY23-STOCK-HOLD",
+            "R99-UKA-C-REVIEW-VOLUME-HOLD",
+            "R99-UKA-C-REMAINING"
+          ],
+          "context": [
+            "R99-UKA-C-FY24-25-REVALIDATION"
+          ],
+          "presentation": [
+            "R99-UKA-C-PRESENT"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-05",
+      "name": "Economic mechanisms by major role",
+      "section": "I02",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[4]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [],
+        "R93_after_held_refs": [],
+        "R93_after_inference_refs": [
+          "R93-UKA-C-GVA-EXCLUDE"
+        ],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "Governance funding mechanism not expenditure: obtain branch resource/accounts perimeter, actual appropriations, separate contracted spend and domestic activity. No model acceptance."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [
+          "R99-UKA-G-FY23-CDRL",
+          "R99-UKA-G-FY23-CEDR",
+          "R99-UKA-G-FY23-PACT",
+          "R99-UKA-G-FY25-CEDR-SERVICE"
+        ],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-FY23-COUNTS",
+            "R99-UKA-C-FY23-AWARDS",
+            "R99-UKA-C-CONTRACTS",
+            "R99-UKA-C-FLOW",
+            "R99-UKA-C-TIMELINESS",
+            "R99-UKA-C-SERVICE-COMPLAINTS"
+          ],
+          "exception": [
+            "R99-UKA-C-FY23-STOCK-HOLD",
+            "R99-UKA-C-REVIEW-VOLUME-HOLD",
+            "R99-UKA-C-REMAINING"
+          ],
+          "context": [
+            "R99-UKA-C-FY24-25-REVALIDATION"
+          ],
+          "industry_aggregation": [
+            "R99-UKA-C-AGGREGATION"
+          ],
+          "presentation": [
+            "R99-UKA-C-PRESENT"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-06",
+      "name": "Historical comparable periods",
+      "section": "I02",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[5]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [
+          "R93-UKA-C-AAIB-2023",
+          "R93-UKA-C-AAIB-2024",
+          "R93-UKA-C-AAIB-2025"
+        ],
+        "R93_after_held_refs": [
+          "R93-UKA-C-ACTION-CONFLICT",
+          "R93-UKA-C-MOR-2023",
+          "R93-UKA-C-MOR-2024",
+          "R93-UKA-C-MOR-2025"
+        ],
+        "R93_after_inference_refs": [],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "2023/24/25 AAIB notifications and MOR receipts history only; latest comparable 2026 period missing; resolve 2025 action count contradiction and preserve cohort boundaries. 2023 CAT start and comprehensive outputs not obtained."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [
+          "R99-UKA-G-FY23-CDRL",
+          "R99-UKA-G-FY23-CEDR",
+          "R99-UKA-G-FY23-PACT"
+        ],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-DATE",
+            "R99-UKA-C-FY23-COUNTS",
+            "R99-UKA-C-FY23-AWARDS"
+          ],
+          "exception": [
+            "R99-UKA-C-FY23-STOCK-HOLD",
+            "R99-UKA-C-REVIEW-VOLUME-HOLD",
+            "R99-UKA-C-REMAINING"
+          ],
+          "context": [
+            "R99-UKA-C-FY24-25-REVALIDATION"
+          ],
+          "presentation": [
+            "R99-UKA-C-PRESENT"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-07",
+      "name": "Material participant population and tier approvals",
+      "section": "I03",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[6]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [
+          "R93-UKA-C-ROLE",
+          "R93-UKA-C-ORG-LEAD"
+        ],
+        "R93_after_held_refs": [],
+        "R93_after_inference_refs": [
+          "R93-UKA-C-GVA-EXCLUDE"
+        ],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "Independently resolve AAIB as DfT statutory oversight role, CAA regulator identity, exact existing canonical relationship; no separate enterprise shell; census incomplete."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-REVIEW-ID",
+            "R99-UKA-C-CONTRACTS",
+            "R99-UKA-C-WORKFORCE"
+          ],
+          "industry_aggregation": [
+            "R99-UKA-C-AGGREGATION"
+          ],
+          "exception": [
+            "R99-UKA-C-REMAINING"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-08",
+      "name": "Core role profiles",
+      "section": "I03",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[7]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [],
+        "R93_after_held_refs": [],
+        "R93_after_inference_refs": [],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "No core-role delta in this UKA strand; carry prior gaps. Enterprise missions separate."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-CONTRACTS"
+          ],
+          "industry_aggregation": [
+            "R99-UKA-C-AGGREGATION"
+          ],
+          "exception": [
+            "R99-UKA-C-REMAINING"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-09",
+      "name": "Enabling and oversight role profiles",
+      "section": "I03",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[8]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [
+          "R93-UKA-C-ROLE",
+          "R93-UKA-C-GOV-FINANCE",
+          "R93-UKA-C-ORG-LEAD",
+          "R93-UKA-C-AAIB-2023",
+          "R93-UKA-C-AAIB-2024",
+          "R93-UKA-C-AAIB-2025"
+        ],
+        "R93_after_held_refs": [
+          "R93-UKA-C-MOR-2023",
+          "R93-UKA-C-MOR-2024",
+          "R93-UKA-C-MOR-2025",
+          "R93-UKA-C-REPORTING-MECHANISM"
+        ],
+        "R93_after_inference_refs": [
+          "R93-UKA-C-SAFETY-FEEDBACK",
+          "R93-UKA-C-GVA-EXCLUDE"
+        ],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "Review DfT/AAIB/CAA cross-sector oversight role distinct from NATS and private operator safety processes; seek current statutory/authenticated binding and material participant census."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [
+          "R99-UKA-G-FY23-CDRL",
+          "R99-UKA-G-FY23-CEDR",
+          "R99-UKA-G-FY23-PACT",
+          "R99-UKA-G-FY25-CEDR-SERVICE"
+        ],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-FY23-COUNTS",
+            "R99-UKA-C-FY23-AWARDS",
+            "R99-UKA-C-REVIEW-ID",
+            "R99-UKA-C-CONTRACTS",
+            "R99-UKA-C-FLOW",
+            "R99-UKA-C-TIMELINESS",
+            "R99-UKA-C-SERVICE-COMPLAINTS",
+            "R99-UKA-C-WORKFORCE",
+            "R99-UKA-C-TECHNOLOGY",
+            "R99-UKA-C-SERVICE-QA",
+            "R99-UKA-C-SATISFACTION"
+          ],
+          "exception": [
+            "R99-UKA-C-REVIEW-VOLUME-HOLD",
+            "R99-UKA-C-REMAINING"
+          ],
+          "industry_aggregation": [
+            "R99-UKA-C-AGGREGATION"
+          ],
+          "presentation": [
+            "R99-UKA-C-PRESENT"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-10",
+      "name": "Competition and structure",
+      "section": "I03",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[9]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [],
+        "R93_after_held_refs": [],
+        "R93_after_inference_refs": [],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "No competition delta; control roles do not establish concentration or commercial rivalry."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-CONTRACTS"
+          ],
+          "industry_aggregation": [
+            "R99-UKA-C-AGGREGATION"
+          ],
+          "exception": [
+            "R99-UKA-C-REMAINING"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-11",
+      "name": "Role value chains",
+      "section": "I04",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[10]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [
+          "R93-UKA-C-ROLE",
+          "R93-UKA-C-GOV-FINANCE",
+          "R93-UKA-C-AAIB-2023",
+          "R93-UKA-C-AAIB-2024",
+          "R93-UKA-C-AAIB-2025"
+        ],
+        "R93_after_held_refs": [
+          "R93-UKA-C-MOR-2023",
+          "R93-UKA-C-MOR-2024",
+          "R93-UKA-C-MOR-2025",
+          "R93-UKA-C-REPORTING-MECHANISM"
+        ],
+        "R93_after_inference_refs": [
+          "R93-UKA-C-SAFETY-FEEDBACK"
+        ],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "Review AAIB/CAA governance and distinct reporting/investigation flow; verify independent role edge and current register; do not infer enterprise relationship or contract."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [
+          "R99-UKA-G-FY23-CDRL",
+          "R99-UKA-G-FY23-CEDR",
+          "R99-UKA-G-FY23-PACT",
+          "R99-UKA-G-FY25-CEDR-SERVICE"
+        ],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-FY23-COUNTS",
+            "R99-UKA-C-FY23-AWARDS",
+            "R99-UKA-C-CONTRACTS",
+            "R99-UKA-C-FLOW",
+            "R99-UKA-C-TIMELINESS",
+            "R99-UKA-C-SERVICE-COMPLAINTS",
+            "R99-UKA-C-WORKFORCE",
+            "R99-UKA-C-TECHNOLOGY",
+            "R99-UKA-C-SERVICE-QA"
+          ],
+          "industry_aggregation": [
+            "R99-UKA-C-AGGREGATION"
+          ],
+          "presentation": [
+            "R99-UKA-C-PRESENT"
+          ],
+          "exception": [
+            "R99-UKA-C-REMAINING"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-12",
+      "name": "Dependencies and control points",
+      "section": "I04",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[11]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [
+          "R93-UKA-C-ROLE",
+          "R93-UKA-C-GOV-FINANCE",
+          "R93-UKA-C-ORG-LEAD",
+          "R93-UKA-C-AI-POC"
+        ],
+        "R93_after_held_refs": [
+          "R93-UKA-C-MOR-2023",
+          "R93-UKA-C-MOR-2024",
+          "R93-UKA-C-MOR-2025",
+          "R93-UKA-C-REPORTING-MECHANISM"
+        ],
+        "R93_after_inference_refs": [
+          "R93-UKA-C-SAFETY-FEEDBACK"
+        ],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "Verify protected information purpose/access, regulator reporting and investigation response/control, dated governance delegation, AI manual evidence review; no model or process deployment assumed."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [
+          "R99-UKA-G-FY25-CEDR-SERVICE"
+        ],
+        "context_refs_by_kind": {
+          "exception": [
+            "R99-UKA-C-FY23-STOCK-HOLD",
+            "R99-UKA-C-REVIEW-VOLUME-HOLD",
+            "R99-UKA-C-REMAINING"
+          ],
+          "fact_requiring_other_route": [
+            "R99-UKA-C-FLOW",
+            "R99-UKA-C-TIMELINESS",
+            "R99-UKA-C-SERVICE-COMPLAINTS",
+            "R99-UKA-C-WORKFORCE",
+            "R99-UKA-C-TECHNOLOGY",
+            "R99-UKA-C-SERVICE-QA",
+            "R99-UKA-C-SATISFACTION"
+          ],
+          "recommendation": [
+            "R99-UKA-C-RECOMMENDATIONS"
+          ],
+          "presentation": [
+            "R99-UKA-C-PRESENT"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-13",
+      "name": "Customers and demand alternatives",
+      "section": "I05",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[12]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [],
+        "R93_after_held_refs": [],
+        "R93_after_inference_refs": [],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "No customer/demand alternatives delta. Reporters and investigation participants not commercial customers."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [
+          "R99-UKA-G-FY23-CDRL",
+          "R99-UKA-G-FY23-CEDR",
+          "R99-UKA-G-FY23-PACT",
+          "R99-UKA-G-FY25-CEDR-SERVICE"
+        ],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-FY23-COUNTS",
+            "R99-UKA-C-FY23-AWARDS",
+            "R99-UKA-C-CONTRACTS",
+            "R99-UKA-C-FLOW",
+            "R99-UKA-C-SERVICE-COMPLAINTS",
+            "R99-UKA-C-SATISFACTION"
+          ],
+          "industry_aggregation": [
+            "R99-UKA-C-AGGREGATION"
+          ],
+          "presentation": [
+            "R99-UKA-C-PRESENT"
+          ],
+          "exception": [
+            "R99-UKA-C-REMAINING"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-14",
+      "name": "Suppliers and inter-industry dependencies",
+      "section": "I05",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[13]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [],
+        "R93_after_held_refs": [],
+        "R93_after_inference_refs": [],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "No actual supplier-contract delta. Named technology tool use does not attest procurement; obtain independent scoped source for material dependencies, relationship and commercial terms."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-CONTRACTS",
+            "R99-UKA-C-WORKFORCE",
+            "R99-UKA-C-TECHNOLOGY"
+          ],
+          "industry_aggregation": [
+            "R99-UKA-C-AGGREGATION"
+          ],
+          "exception": [
+            "R99-UKA-C-REMAINING"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-15",
+      "name": "Regulatory landscape and dated obligations",
+      "section": "I06",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[14]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [
+          "R93-UKA-C-ROLE",
+          "R93-UKA-C-GOV-FINANCE",
+          "R93-UKA-C-AAIB-2023",
+          "R93-UKA-C-AAIB-2024",
+          "R93-UKA-C-AAIB-2025"
+        ],
+        "R93_after_held_refs": [
+          "R93-UKA-C-MOR-2023",
+          "R93-UKA-C-MOR-2024",
+          "R93-UKA-C-MOR-2025",
+          "R93-UKA-C-REPORTING-MECHANISM"
+        ],
+        "R93_after_inference_refs": [
+          "R93-UKA-C-SAFETY-FEEDBACK"
+        ],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "Seek accessible exact current statutory text and amendments (2018 instrument URL returned HTTP503); verify AAIB and CAA lines, regulatory exceptions, guidance date, review authority. No legal assertion from inaccessible instrument."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-REVIEW-ID",
+            "R99-UKA-C-CONTRACTS",
+            "R99-UKA-C-FLOW",
+            "R99-UKA-C-TIMELINESS",
+            "R99-UKA-C-SERVICE-QA"
+          ],
+          "recommendation": [
+            "R99-UKA-C-RECOMMENDATIONS"
+          ],
+          "exception": [
+            "R99-UKA-C-REMAINING"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-16",
+      "name": "Economic, societal and environmental forces",
+      "section": "I06",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[15]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [
+          "R93-UKA-C-AI-POC"
+        ],
+        "R93_after_held_refs": [
+          "R93-UKA-C-ACTION-CONFLICT"
+        ],
+        "R93_after_inference_refs": [
+          "R93-UKA-C-SAFETY-FEEDBACK"
+        ],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "Validate mechanisms, source basis and exposure before interpretation; conflicted actions do not demonstrate change in safety; no force score."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-SATISFACTION"
+          ],
+          "recommendation": [
+            "R99-UKA-C-RECOMMENDATIONS"
+          ],
+          "exception": [
+            "R99-UKA-C-REMAINING"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-17",
+      "name": "Technology and competitive disruption",
+      "section": "I06",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[16]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [
+          "R93-UKA-C-AI-POC"
+        ],
+        "R93_after_held_refs": [
+          "R93-UKA-C-REPORTING-MECHANISM"
+        ],
+        "R93_after_inference_refs": [],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "AI transcription POC outcome conditional, not production KPI or vendor relationship; obtain independently sourced validated outcomes, technology governance and adoption state."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-FLOW",
+            "R99-UKA-C-WORKFORCE",
+            "R99-UKA-C-TECHNOLOGY"
+          ],
+          "recommendation": [
+            "R99-UKA-C-RECOMMENDATIONS"
+          ],
+          "presentation": [
+            "R99-UKA-C-PRESENT"
+          ],
+          "exception": [
+            "R99-UKA-C-REMAINING"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-18",
+      "name": "PESTLE, Five Forces, SWOT synthesis",
+      "section": "I06",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[17]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [],
+        "R93_after_held_refs": [],
+        "R93_after_inference_refs": [
+          "R93-UKA-C-SAFETY-FEEDBACK"
+        ],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "Proposed oversight learning mechanism for model review only; do not infer PESTLE/Five Forces/SWOT from raw reporting trend."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-SATISFACTION"
+          ],
+          "recommendation": [
+            "R99-UKA-C-RECOMMENDATIONS"
+          ],
+          "presentation": [
+            "R99-UKA-C-PRESENT"
+          ],
+          "exception": [
+            "R99-UKA-C-REMAINING"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-19",
+      "name": "Structural change and programmes",
+      "section": "I07",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[18]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [
+          "R93-UKA-C-ORG-LEAD",
+          "R93-UKA-C-AI-POC"
+        ],
+        "R93_after_held_refs": [],
+        "R93_after_inference_refs": [],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "Validate current Chief Inspector/capability, AI POC progression and administrative governance; no programme outcome beyond reported task trial."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-TIMELINESS",
+            "R99-UKA-C-WORKFORCE",
+            "R99-UKA-C-TECHNOLOGY",
+            "R99-UKA-C-SERVICE-QA"
+          ],
+          "recommendation": [
+            "R99-UKA-C-RECOMMENDATIONS"
+          ],
+          "presentation": [
+            "R99-UKA-C-PRESENT"
+          ],
+          "exception": [
+            "R99-UKA-C-REMAINING"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-20",
+      "name": "Disclosed contracts, partnerships and commercial questions",
+      "section": "I07",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[19]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [],
+        "R93_after_held_refs": [],
+        "R93_after_inference_refs": [],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "No named commercial contract/partnership/customer or intent. Preserve all prior held roles and exact contract evidence requirements."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-CONTRACTS",
+            "R99-UKA-C-FLOW",
+            "R99-UKA-C-TECHNOLOGY",
+            "R99-UKA-C-SERVICE-QA"
+          ],
+          "industry_aggregation": [
+            "R99-UKA-C-AGGREGATION"
+          ],
+          "exception": [
+            "R99-UKA-C-REMAINING"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-21",
+      "name": "Scenarios and decision triggers",
+      "section": "I07",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[20]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [
+          "R93-UKA-C-AI-POC"
+        ],
+        "R93_after_held_refs": [],
+        "R93_after_inference_refs": [
+          "R93-UKA-C-SAFETY-FEEDBACK"
+        ],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "Do not turn changes in report volume into a demand/safety forecast; test denominator/refreshed evidence and independent scenario acceptance."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "recommendation": [
+            "R99-UKA-C-RECOMMENDATIONS"
+          ],
+          "presentation": [
+            "R99-UKA-C-PRESENT"
+          ],
+          "exception": [
+            "R99-UKA-C-REMAINING"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-22",
+      "name": "Temporal revision and conflicts",
+      "section": "I08",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[21]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [
+          "R93-UKA-C-GOV-FINANCE",
+          "R93-UKA-C-ORG-LEAD",
+          "R93-UKA-C-AAIB-2023",
+          "R93-UKA-C-AAIB-2024",
+          "R93-UKA-C-AAIB-2025",
+          "R93-UKA-C-AI-POC"
+        ],
+        "R93_after_held_refs": [
+          "R93-UKA-C-ACTION-CONFLICT",
+          "R93-UKA-C-MOR-2023",
+          "R93-UKA-C-MOR-2024",
+          "R93-UKA-C-MOR-2025",
+          "R93-UKA-C-REPORTING-MECHANISM"
+        ],
+        "R93_after_inference_refs": [
+          "R93-UKA-C-GVA-EXCLUDE"
+        ],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "Preserve 2025 AAIB action 96 vs 97 internal/source conflict and prior-year direction conflict; seek correction. Check duplicated 69/29 actions context against dated register. Undated CAA guidance/table not given invented release dates."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [
+          "R99-UKA-G-FY23-CDRL",
+          "R99-UKA-G-FY23-CEDR",
+          "R99-UKA-G-FY23-PACT",
+          "R99-UKA-G-FY25-CEDR-SERVICE"
+        ],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-DATE",
+            "R99-UKA-C-FY23-COUNTS",
+            "R99-UKA-C-FY23-AWARDS",
+            "R99-UKA-C-REVIEW-ID",
+            "R99-UKA-C-TIMELINESS",
+            "R99-UKA-C-SERVICE-COMPLAINTS",
+            "R99-UKA-C-SERVICE-QA",
+            "R99-UKA-C-SATISFACTION"
+          ],
+          "exception": [
+            "R99-UKA-C-FY23-STOCK-HOLD",
+            "R99-UKA-C-REVIEW-VOLUME-HOLD",
+            "R99-UKA-C-REMAINING"
+          ],
+          "context": [
+            "R99-UKA-C-FY24-25-REVALIDATION"
+          ],
+          "recommendation": [
+            "R99-UKA-C-RECOMMENDATIONS"
+          ],
+          "presentation": [
+            "R99-UKA-C-PRESENT"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-23",
+      "name": "Industry user journey and provenance",
+      "section": "I08",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[22]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [
+          "R93-UKA-C-ROLE",
+          "R93-UKA-C-GOV-FINANCE",
+          "R93-UKA-C-ORG-LEAD",
+          "R93-UKA-C-AAIB-2023",
+          "R93-UKA-C-AAIB-2024",
+          "R93-UKA-C-AAIB-2025",
+          "R93-UKA-C-AI-POC"
+        ],
+        "R93_after_held_refs": [
+          "R93-UKA-C-ACTION-CONFLICT",
+          "R93-UKA-C-MOR-2023",
+          "R93-UKA-C-MOR-2024",
+          "R93-UKA-C-MOR-2025",
+          "R93-UKA-C-REPORTING-MECHANISM"
+        ],
+        "R93_after_inference_refs": [
+          "R93-UKA-C-SAFETY-FEEDBACK",
+          "R93-UKA-C-GVA-EXCLUDE"
+        ],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "Evidence view; distinct panels with scope and source and no chart of action conflict or GVA. Native display unchanged until separately accepted Source, model and verified served version."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [
+          "R99-UKA-G-FY23-CDRL",
+          "R99-UKA-G-FY23-CEDR",
+          "R99-UKA-G-FY23-PACT",
+          "R99-UKA-G-FY25-CEDR-SERVICE"
+        ],
+        "context_refs_by_kind": {
+          "fact_requiring_other_route": [
+            "R99-UKA-C-DATE",
+            "R99-UKA-C-REVIEW-ID"
+          ],
+          "exception": [
+            "R99-UKA-C-FY23-STOCK-HOLD",
+            "R99-UKA-C-REVIEW-VOLUME-HOLD",
+            "R99-UKA-C-REMAINING"
+          ],
+          "context": [
+            "R99-UKA-C-FY24-25-REVALIDATION"
+          ],
+          "presentation": [
+            "R99-UKA-C-PRESENT"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    {
+      "requirement_id": "UKA-24",
+      "name": "Scope and independent release review",
+      "section": "I08",
+      "schedule_tier": "industry",
+      "prior_exact_row": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.requirements_crosswalk.UKA.native_industry_schedule[23]"
+      },
+      "applicability": "Applicable planning obligation; no independently accepted exclusion or closure",
+      "before": {
+        "R93_after_candidate_refs": [],
+        "R93_after_context_refs": [],
+        "R93_after_held_refs": [
+          "R93-UKA-C-ACTION-CONFLICT"
+        ],
+        "R93_after_inference_refs": [],
+        "R93_remaining_action": {
+          "prior": "All unresolved actions retained at exact prior row; do not treat any prior or current requirement as complete.",
+          "current": [
+            "Independent Source-owner rights, confidentiality/purpose, canonical binding, material population, original verification, model approval, served actor/live QA, and authorised researcher/architect/certification review. No gate closed."
+          ],
+          "independent": "open: independently inspect exact original, measurement or qualifier, scope, novelty, conflicts and applicable prior evidence; open: exact current owner operation, rights, purpose, audience and lifecycle; all new evidence candidate/held; open: reconcile reporting perimeter, counter-evidence and model; contextual analysis is not accepted model."
+        },
+        "carry_prior_R27": true
+      },
+      "after": {
+        "new_candidate_group_refs": [],
+        "context_refs_by_kind": {
+          "industry_aggregation": [
+            "R99-UKA-C-AGGREGATION"
+          ],
+          "presentation": [
+            "R99-UKA-C-PRESENT"
+          ],
+          "exception": [
+            "R99-UKA-C-REMAINING"
+          ]
+        },
+        "disposition": "candidate evidence/context or hold linked; no accepted closure"
+      },
+      "remaining_action": {
+        "prior": "All prior R93/R27 applicable obligations preserved at exact pointer.",
+        "current": "Resolve exact scheme/applicable reporting perimeter, contract membership, current regulation, scope, actual service and economics, stock/closure inconsistencies; evidence needed as specified in contexts. Missing fact/model remains open, not N/A.",
+        "independent": {
+          "research_authoring": "candidate shape check only",
+          "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+          "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+          "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+          "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+          "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+          "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+        }
+      },
+      "target_native_view": "evidence view",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    }
+  ],
+  "field_before_after": {
+    "identity_perimeter": {
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.industry_before_after_fields.identity_perimeter"
+      },
+      "before": "Before R87 HIAL/APD and prior CAA/NATS work; no AAIB/MOR exact references observed. After AAIB public independent DfT function and mixed UK/Crown Dependencies/OT plus overseas support; no canonical identity or UK allocation resolved.",
+      "requirements": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-07",
+        "UKA-09",
+        "UKA-15"
+      ],
+      "after_group_refs": [
+        "R99-UKA-G-FY23-CDRL",
+        "R99-UKA-G-FY23-CEDR",
+        "R99-UKA-G-FY23-PACT",
+        "R99-UKA-G-FY25-CEDR-SERVICE"
+      ],
+      "after_context_refs": [
+        "R99-UKA-C-DATE",
+        "R99-UKA-C-FY23-COUNTS",
+        "R99-UKA-C-FY23-AWARDS",
+        "R99-UKA-C-REVIEW-ID",
+        "R99-UKA-C-CONTRACTS",
+        "R99-UKA-C-FLOW",
+        "R99-UKA-C-REVIEW-VOLUME-HOLD",
+        "R99-UKA-C-TIMELINESS",
+        "R99-UKA-C-SERVICE-COMPLAINTS",
+        "R99-UKA-C-WORKFORCE",
+        "R99-UKA-C-TECHNOLOGY",
+        "R99-UKA-C-SERVICE-QA",
+        "R99-UKA-C-SATISFACTION",
+        "R99-UKA-C-RECOMMENDATIONS",
+        "R99-UKA-C-AGGREGATION",
+        "R99-UKA-C-PRESENT",
+        "R99-UKA-C-REMAINING"
+      ],
+      "applicability": "Applicable; missing or held evidence remains open.",
+      "remaining_action": "Independent source, binding and model review; see linked exact contexts and R93 carry-forward. Current scope/actual operating and finance population not complete.",
+      "target_native_view": "Landscape / evidence / Forces",
+      "presentation": "Conditional role-flow, source/period/basis evidence drilldown; suppress unsupported aggregation, comparative rankings and conflicting time series.",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    "economic_performance": {
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.industry_before_after_fields.economic_performance"
+      },
+      "before": "Before APD/airport financial candidate history not AAIB branch economics. After 3 distinct annual notification/MOR activity periods only; funding process context; no actual branch finance, GVA or latest interim.",
+      "requirements": [
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-22"
+      ],
+      "after_group_refs": [
+        "R99-UKA-G-FY23-CDRL",
+        "R99-UKA-G-FY23-CEDR",
+        "R99-UKA-G-FY23-PACT",
+        "R99-UKA-G-FY25-CEDR-SERVICE"
+      ],
+      "after_context_refs": [
+        "R99-UKA-C-DATE",
+        "R99-UKA-C-FY23-COUNTS",
+        "R99-UKA-C-FY23-AWARDS",
+        "R99-UKA-C-FY23-STOCK-HOLD",
+        "R99-UKA-C-FY24-25-REVALIDATION",
+        "R99-UKA-C-REVIEW-ID",
+        "R99-UKA-C-CONTRACTS",
+        "R99-UKA-C-FLOW",
+        "R99-UKA-C-REVIEW-VOLUME-HOLD",
+        "R99-UKA-C-TIMELINESS",
+        "R99-UKA-C-SERVICE-COMPLAINTS",
+        "R99-UKA-C-SERVICE-QA",
+        "R99-UKA-C-SATISFACTION",
+        "R99-UKA-C-RECOMMENDATIONS",
+        "R99-UKA-C-AGGREGATION",
+        "R99-UKA-C-PRESENT",
+        "R99-UKA-C-REMAINING"
+      ],
+      "applicability": "Applicable; missing or held evidence remains open.",
+      "remaining_action": "Independent source, binding and model review; see linked exact contexts and R93 carry-forward. Current scope/actual operating and finance population not complete.",
+      "target_native_view": "Landscape / evidence / Forces",
+      "presentation": "Conditional role-flow, source/period/basis evidence drilldown; suppress unsupported aggregation, comparative rankings and conflicting time series.",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    "functions_customer_flows": {
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.industry_before_after_fields.functions_customer_flows"
+      },
+      "before": "After separate own remit, regulator report and independent investigation; participants not commercial customers.",
+      "requirements": [
+        "UKA-08",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13"
+      ],
+      "after_group_refs": [
+        "R99-UKA-G-FY23-CDRL",
+        "R99-UKA-G-FY23-CEDR",
+        "R99-UKA-G-FY23-PACT",
+        "R99-UKA-G-FY25-CEDR-SERVICE"
+      ],
+      "after_context_refs": [
+        "R99-UKA-C-FY23-COUNTS",
+        "R99-UKA-C-FY23-AWARDS",
+        "R99-UKA-C-FY23-STOCK-HOLD",
+        "R99-UKA-C-REVIEW-ID",
+        "R99-UKA-C-CONTRACTS",
+        "R99-UKA-C-FLOW",
+        "R99-UKA-C-REVIEW-VOLUME-HOLD",
+        "R99-UKA-C-TIMELINESS",
+        "R99-UKA-C-SERVICE-COMPLAINTS",
+        "R99-UKA-C-WORKFORCE",
+        "R99-UKA-C-TECHNOLOGY",
+        "R99-UKA-C-SERVICE-QA",
+        "R99-UKA-C-SATISFACTION",
+        "R99-UKA-C-RECOMMENDATIONS",
+        "R99-UKA-C-AGGREGATION",
+        "R99-UKA-C-PRESENT",
+        "R99-UKA-C-REMAINING"
+      ],
+      "applicability": "Applicable; missing or held evidence remains open.",
+      "remaining_action": "Independent source, binding and model review; see linked exact contexts and R93 carry-forward. Current scope/actual operating and finance population not complete.",
+      "target_native_view": "Landscape / evidence / Forces",
+      "presentation": "Conditional role-flow, source/period/basis evidence drilldown; suppress unsupported aggregation, comparative rankings and conflicting time series.",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    "leadership": {
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.industry_before_after_fields.leadership"
+      },
+      "before": "After Chief Inspector Jan 2026 transition and six specialist teams; no staff counts/FTES or current proof.",
+      "requirements": [
+        "UKA-07",
+        "UKA-09",
+        "UKA-12",
+        "UKA-15",
+        "UKA-24"
+      ],
+      "after_group_refs": [
+        "R99-UKA-G-FY23-CDRL",
+        "R99-UKA-G-FY23-CEDR",
+        "R99-UKA-G-FY23-PACT",
+        "R99-UKA-G-FY25-CEDR-SERVICE"
+      ],
+      "after_context_refs": [
+        "R99-UKA-C-FY23-COUNTS",
+        "R99-UKA-C-FY23-AWARDS",
+        "R99-UKA-C-FY23-STOCK-HOLD",
+        "R99-UKA-C-REVIEW-ID",
+        "R99-UKA-C-CONTRACTS",
+        "R99-UKA-C-FLOW",
+        "R99-UKA-C-REVIEW-VOLUME-HOLD",
+        "R99-UKA-C-TIMELINESS",
+        "R99-UKA-C-SERVICE-COMPLAINTS",
+        "R99-UKA-C-WORKFORCE",
+        "R99-UKA-C-TECHNOLOGY",
+        "R99-UKA-C-SERVICE-QA",
+        "R99-UKA-C-SATISFACTION",
+        "R99-UKA-C-RECOMMENDATIONS",
+        "R99-UKA-C-AGGREGATION",
+        "R99-UKA-C-PRESENT",
+        "R99-UKA-C-REMAINING"
+      ],
+      "applicability": "Applicable; missing or held evidence remains open.",
+      "remaining_action": "Independent source, binding and model review; see linked exact contexts and R93 carry-forward. Current scope/actual operating and finance population not complete.",
+      "target_native_view": "Landscape / evidence / Forces",
+      "presentation": "Conditional role-flow, source/period/basis evidence drilldown; suppress unsupported aggregation, comparative rankings and conflicting time series.",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    "technology_dependencies": {
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.industry_before_after_fields.technology_dependencies"
+      },
+      "before": "After exact public CAA ECCAIRS2 guidance and AAIB isolated AI POC/manual review, confidential payload protections; no supplier contract, spend or proven production-wide impact.",
+      "requirements": [
+        "UKA-14",
+        "UKA-17",
+        "UKA-19"
+      ],
+      "after_group_refs": [],
+      "after_context_refs": [
+        "R99-UKA-C-CONTRACTS",
+        "R99-UKA-C-FLOW",
+        "R99-UKA-C-TIMELINESS",
+        "R99-UKA-C-WORKFORCE",
+        "R99-UKA-C-TECHNOLOGY",
+        "R99-UKA-C-SERVICE-QA",
+        "R99-UKA-C-RECOMMENDATIONS",
+        "R99-UKA-C-AGGREGATION",
+        "R99-UKA-C-PRESENT",
+        "R99-UKA-C-REMAINING"
+      ],
+      "applicability": "Applicable; missing or held evidence remains open.",
+      "remaining_action": "Independent source, binding and model review; see linked exact contexts and R93 carry-forward. Current scope/actual operating and finance population not complete.",
+      "target_native_view": "Landscape / evidence / Forces",
+      "presentation": "Conditional role-flow, source/period/basis evidence drilldown; suppress unsupported aggregation, comparative rankings and conflicting time series.",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    "supplier_customer_contract": {
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.industry_before_after_fields.supplier_customer_contract"
+      },
+      "before": "No named actual commercial relationship, contracts or buyer intent. DfT HR/IT/admin/procurement support role only.",
+      "requirements": [
+        "UKA-13",
+        "UKA-14",
+        "UKA-20"
+      ],
+      "after_group_refs": [
+        "R99-UKA-G-FY23-CDRL",
+        "R99-UKA-G-FY23-CEDR",
+        "R99-UKA-G-FY23-PACT",
+        "R99-UKA-G-FY25-CEDR-SERVICE"
+      ],
+      "after_context_refs": [
+        "R99-UKA-C-FY23-COUNTS",
+        "R99-UKA-C-FY23-AWARDS",
+        "R99-UKA-C-CONTRACTS",
+        "R99-UKA-C-FLOW",
+        "R99-UKA-C-SERVICE-COMPLAINTS",
+        "R99-UKA-C-WORKFORCE",
+        "R99-UKA-C-TECHNOLOGY",
+        "R99-UKA-C-SERVICE-QA",
+        "R99-UKA-C-SATISFACTION",
+        "R99-UKA-C-AGGREGATION",
+        "R99-UKA-C-PRESENT",
+        "R99-UKA-C-REMAINING"
+      ],
+      "applicability": "Applicable; missing or held evidence remains open.",
+      "remaining_action": "Independent source, binding and model review; see linked exact contexts and R93 carry-forward. Current scope/actual operating and finance population not complete.",
+      "target_native_view": "Landscape / evidence / Forces",
+      "presentation": "Conditional role-flow, source/period/basis evidence drilldown; suppress unsupported aggregation, comparative rankings and conflicting time series.",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    },
+    "dated_strategy_mechanism_outcomes": {
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-93-aviation-certification-requirements-and-field-gap-matrix.json",
+        "blob": "f7845f61dd65f7e319308062583abfe19decc57b",
+        "ref": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+        "json_pointer": "$.industry_before_after_fields.dated_strategy_mechanism_outcomes"
+      },
+      "before": "After 2025 POC qualified trial evidence, preventive feedback mechanism, distinct notification/starts/reports and safety actions; action count held, no score or causality. Independent stages open.",
+      "requirements": [
+        "UKA-10",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "after_group_refs": [
+        "R99-UKA-G-FY23-CDRL",
+        "R99-UKA-G-FY23-CEDR",
+        "R99-UKA-G-FY23-PACT",
+        "R99-UKA-G-FY25-CEDR-SERVICE"
+      ],
+      "after_context_refs": [
+        "R99-UKA-C-DATE",
+        "R99-UKA-C-FY23-COUNTS",
+        "R99-UKA-C-FY23-AWARDS",
+        "R99-UKA-C-FY23-STOCK-HOLD",
+        "R99-UKA-C-FY24-25-REVALIDATION",
+        "R99-UKA-C-REVIEW-ID",
+        "R99-UKA-C-CONTRACTS",
+        "R99-UKA-C-FLOW",
+        "R99-UKA-C-REVIEW-VOLUME-HOLD",
+        "R99-UKA-C-TIMELINESS",
+        "R99-UKA-C-SERVICE-COMPLAINTS",
+        "R99-UKA-C-WORKFORCE",
+        "R99-UKA-C-TECHNOLOGY",
+        "R99-UKA-C-SERVICE-QA",
+        "R99-UKA-C-SATISFACTION",
+        "R99-UKA-C-RECOMMENDATIONS",
+        "R99-UKA-C-AGGREGATION",
+        "R99-UKA-C-PRESENT",
+        "R99-UKA-C-REMAINING"
+      ],
+      "applicability": "Applicable; missing or held evidence remains open.",
+      "remaining_action": "Independent source, binding and model review; see linked exact contexts and R93 carry-forward. Current scope/actual operating and finance population not complete.",
+      "target_native_view": "Landscape / evidence / Forces",
+      "presentation": "Conditional role-flow, source/period/basis evidence drilldown; suppress unsupported aggregation, comparative rankings and conflicting time series.",
+      "independent_stages": {
+        "research_authoring": "candidate shape check only",
+        "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+        "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+        "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+        "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+        "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+        "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+      }
+    }
+  },
+  "counts": {
+    "requirements": 24,
+    "field_domains": 7,
+    "candidate_groups": 4,
+    "new_candidate_groups": 4,
+    "typed_metric_positions": 7,
+    "contexts": 19,
+    "context_kinds": {
+      "fact_requiring_other_route": 12,
+      "exception": 3,
+      "context": 1,
+      "recommendation": 1,
+      "industry_aggregation": 1,
+      "presentation": 1
+    },
+    "verified_eligible_retained_reuse": 0
+  },
+  "independent_stages": {
+    "research_authoring": "candidate shape check only",
+    "independent_original_review": "open claim scope, basis, revision, actual novelty/currentness, conflicts",
+    "source_admission": "open exact owner source operation, rights, audience, purpose, lifecycle",
+    "canonical_binding": "open exact legal/role/entity and overlapping activity populations",
+    "model_acceptance": "open reconcile measurement populations, comparable cohorts and confidence; contextual interpretations not accepted models",
+    "served_coverage": "unchanged/unverified; independent evidence/drilldown and HUS",
+    "certification_review": "independent proof/model/design/experience open; no seal or denominator"
+  },
+  "limitations": "R27 data and controls preserved; 3 FY23 scope-specific workload groups plus 1 FY25 CEDR service-complaint specific group; no same-period FY24/25 duplicate data. Source revalidation/context only."
+}

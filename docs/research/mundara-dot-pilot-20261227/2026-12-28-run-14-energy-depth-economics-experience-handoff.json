@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-28",
+  "run_index": 14,
+  "scope": "Research-only candidate handoff to P6.1 and P6.2 independent teams; no source admission, taxonomy change, integration or rendering.",
+  "authority_main": "00fc830375dddd464a96946c6c344573afe9323d",
+  "prior_exact_statistical_reconciliation": {
+    "file": "2026-12-27-wave-04-energy-economic-reconciliation.json",
+    "sha": "198f4116ce59b0dad835c1bcf683caa3633f3228",
+    "basis": "2024 UK GDP output CVM parts per thousand, not current-price GVA or direct sector revenue",
+    "D": {
+      "parent": 18.5,
+      "D35.1": 14.2,
+      "D35.2_3": 4.3
+    },
+    "E": {
+      "parent": 11.6,
+      "E36": 3.6,
+      "E37": 3.6,
+      "E38": 4.2,
+      "E39": 0.2
+    },
+    "derived_selected_sum": 30.1,
+    "reconciliation": [
+      "14.2+4.3=18.5",
+      "3.6+3.6+4.2+0.2=11.6",
+      "18.5+11.6=30.1"
+    ],
+    "status": "Prior exact HTML pins and scoped references only, not fetched again; held ONS query-bearing workbook unopened. No change to economic mosaic. Country pin 1001 vs sum 1002 contradiction retained from current main P7.4, separate owner review."
+  },
+  "partition_and_overlap_candidates": [
+    {
+      "role": "Electricity generation / nuclear new-build and supply",
+      "scope": "EDF legal vs UK activity vs global; new projects Hinkley C and Sizewell C distinct from Hinkley B retired assets.",
+      "official_context": "Energy generation/activity D35.1 context; institutional classification and legal company identity separate. No exact entity SIC/GVA assignment.",
+      "rules": [
+        "Generation TWh vs installed MW, contracted capacity and future planned output distinct; group investment and sales not UK GVA.",
+        "Do not combine JV project turnover, supplier costs and upstream/downstream entities as direct contribution."
+      ]
+    },
+    {
+      "role": "Nuclear legacy, decommissioning, funded radioactive material treatment",
+      "scope": "NDA, NRS, Sellafield, NTS, NLF vs EDF; D14-EXT-EDF01–08.",
+      "official_context": "E39 remediation, E38 disposal/material recovery, M engineering and public sector K/O institutional roles are candidate activity/operating contexts, not SIC assignments. Nuclear waste special treatment not presumed identical to general municipal waste.",
+      "rules": [
+        "Past generation and subsequent decommissioning recorded as role change not two generating enterprises.",
+        "NLF ring-fenced assets and accounting provision, P50 undiscounted liabilities, payments, grant/net income and future budget are different economics. Funded qualifying liability is not a current output or GVA.",
+        "NDA draft FY27/28 £4.362bn = grant 3.576bn + net commercial income .618bn + .168bn NLF AGR; £168m included in NRS plan. Not approved spend or EDF result."
+      ]
+    },
+    {
+      "role": "Water supply and sewerage",
+      "scope": "United Utilities Group, UU Water legal licence, regulated service and price-control perimeters.",
+      "official_context": "E36 water collection/treatment/supply and E37 sewerage, candidate direct activity context.",
+      "rules": [
+        "Revenue/bills, wholesale charges, costs, RCV, financing and statutory vs regulatory returns distinct. No sum across wholesale-retail or Group/legal.",
+        "Ml/day flow, per-area and per-property measures, incidents per sewer length and total incidents distinct. Regulatory comparison periods and revised definitions must match."
+      ]
+    },
+    {
+      "role": "Bioresources, waste logistics, treatment and energy recovery",
+      "scope": "UU sludge→digestion→biogas/biosolids; named SME 4Recycling, historical tankering frameworks, Cambi/Kier/J Murphy and exploratory materials partners; no new canonical profile.",
+      "official_context": "E37/E38 resource flow and D35 biogas generation; equipment C, construction F, hauling H, agricultural usage A and support M/N overlap; classify by evidenced activity and statistical unit, not supplier labels.",
+      "rules": [
+        "Historic DRY sludge tonne vs wet alternate treatment need vs biosolids unspecified basis; no mass balance.",
+        "D14-EXT-UU04 two lot awards, not actual volumes. D14-EXT-UU05 projected 20% biogas and 35% biosolids volume net, not achieved and not enterprise-wide. No commercial opportunity."
+      ]
+    },
+    {
+      "role": "General waste generation and treatment / materials recovery",
+      "scope": "Defra England total/household/local authority vs UK household recycling; D14-EXT-CTX01–05.",
+      "official_context": "E38/E39 and upstream sources across other SIC/NACE; physical waste flows separate from GDP output weight.",
+      "rules": [
+        "England 2024 provisional waste generation 178.1m tonnes origin (includes exports, excludes imports); final treatment 178.0m tonnes (includes imports, excludes exports), both rounded; no mass-balance net or Sankey.",
+        "2024 C&I 32.0m as-received excluding sewage sludge vs 30.8m dry conversion inclusive; not additive and difference not sludge.",
+        "England local authority 25.2m tonnes FY24/25 distinct subgroup, final treatment R1 accredited incineration differs from LA incineration. UK household recycling metric separate.",
+        "Do not apply England tonnage to UK economic value; no buyer/market demand inference."
+      ]
+    },
+    {
+      "role": "Sizewell C government institutional classification and RAB transactions",
+      "scope": "ONS decision 22 Dec 2026, https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/articles/developmentofpublicsectorfinancestatistics/november2026 (see regulator claim IDs and source manifest).",
+      "official_context": "Sizewell C Holding/PledgeCo/operating company institutional central-government subsector; asset under construction governmental balance sheet; supplier levy other taxes on production; effective dates and actual statistical implementation separately reviewed. No automatic shift of D35.1 output or EDF entire UK operations to government sector.",
+      "rules": [
+        "Separate institutional ownership/control classification from UK SIC activity and from contractual/financial reporting entity.",
+        "Levy, LCCC RAB payments, actual electricity sales and construction asset accounting are not generation revenue, corporate GVA or equivalent cash flows; avoid double-counting.",
+        "Do not change economic weights, taxonomies or Source lifecycle. Decision may not yet be implemented in published statistics; exact source review first."
+      ]
+    }
+  ],
+  "P62_experience": "Propose scoped Landscape financial comparisons and signed reconciliations; Inside role/service flow and typed relationship evidence; Forces event timeline and measured outcomes vs actual/target/planned. Exact disclosure drill-down; suppress conflicting held fields, no cross-scope charts; no automatic promotion.",
+  "remaining_actions": [
+    "Independent Financial and Source owners verify exact published output/GVA and institutional classification vintages; note prior exact D/E weights and current country pin discrepancy, workbook hold unchanged.",
+    "For EDF retain exact entity/jurisdiction, statutory and project financial scope, NLF contractual/underlying provision and funding reconciliation, licence/activity after transfer.",
+    "For UU final Ofwat originals and revisions, group/legal/regulatory economics, wastewater/sludge wet/dry contract and environmental metrics comparability; actual technology and supplier status.",
+    "No published or certified enterprise GVA produced. No new routes or new pilot profile. Next gap close across UK Technology and Government, then residual Banking/Aviation against benchmarks and material Energy/Telecom gaps."
+  ]
+}

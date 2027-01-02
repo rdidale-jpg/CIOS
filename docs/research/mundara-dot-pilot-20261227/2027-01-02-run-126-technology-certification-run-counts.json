@@ -1,0 +1,205 @@
+{
+  "run_index": 126,
+  "wave": 7,
+  "slot_local": "2027-01-02T10:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "allocated_sector": "Technology",
+  "supplemental_critical_path_sector": "Commercial Aviation",
+  "research_start_main": "89006dcf2a2e302f10b9ba4165230b0d1343e1bb",
+  "main": "89006dcf2a2e302f10b9ba4165230b0d1343e1bb",
+  "exact_expected_parent": "07cebcb25eb4aedcdb11aa0791b015e5427f2d1e",
+  "proposed_calibration_only": "32403dca7c0d6ba609fe9e8a954b52ca1c0bd197",
+  "late_calibration_planning_only": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only; no Source, canonical/model, served, certification, production, schedule, merge or deploy mutation. Temporary owner split: wave 1 allocated industry, wave 2 easyJet and UK Commercial Aviation critical path until both trusted current certifications; no additional scheduled opportunity or writer.",
+  "factual_groups": 15,
+  "new_candidate_groups": 15,
+  "revalidation_candidate_groups": 0,
+  "metric_positions": 54,
+  "context_items": 55,
+  "reported_fact_context_items": 27,
+  "held_exception_items": 15,
+  "source_aliases": 20,
+  "exact_source_revisions": 20,
+  "source_aliases_no_exact_prior_url_or_sha_hit": 18,
+  "same_axis_historical_matches": 0,
+  "retained_duplicate_positions_suppressed_or_navigation_only": {
+    "UKT_R46_HMRC_duplicate_positions": 2,
+    "UKT_repeated_total_comparison_cells": 6,
+    "prior_R21_FY24_pointers_reconciled_not_reauthored": 25,
+    "R123_groups_retained_not_reauthored": 10
+  },
+  "typed_axis_duplicates_in_current_run": 0,
+  "capture_attempt_metadata_positions_overlapping": 33,
+  "held_source_attempts_reported_by_strands": {
+    "UKT": 5,
+    "EZJ": 19,
+    "UKA": "three separately described context and scope exceptions, no invented source-attempt count"
+  },
+  "source_capture_hold_total_known_attempts_UKT_EZJ": 24,
+  "historical_typed_metric_positions_screened": 6539,
+  "historical_exact_files_screened": 154,
+  "eligible_retained_claim_reuse": 0,
+  "retained_FY26_atoms_navigated": 73,
+  "retained_comparative_axes_navigated": 84,
+  "retained_nonfinancial_navigated": 12,
+  "retained_R21_pointer_links_now_reconciled": 25,
+  "retained_R21_cost_scope_holds": 3,
+  "certification_accepted_requirement_closures_verified": 0,
+  "independent_current_certification_assessment": "unavailable for both targets",
+  "existing_partial_enterprise_profiles_strengthened": 1,
+  "existing_industry_research_routes_strengthened": 2,
+  "new_unique_profiles": 0,
+  "role_only_new_profiles": 0,
+  "counts_by_mission": {
+    "UKT": {
+      "enterprise": "UK Technology",
+      "factual_groups": 7,
+      "new_candidate_groups": 7,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 40,
+      "context_items": 22,
+      "reported_fact_context_items": 8,
+      "exception_items": 8,
+      "exact_sources": 2,
+      "requirements": 24,
+      "files": [
+        "2027-01-02-run-126-technology-certification-industry-atomic-index-source-manifest.json",
+        "2027-01-02-run-126-technology-certification-industry-context.json",
+        "2027-01-02-run-126-technology-certification-industry-handover.md",
+        "2027-01-02-run-126-technology-certification-industry-lint.json",
+        "2027-01-02-run-126-technology-certification-industry-mission.json",
+        "2027-01-02-run-126-technology-certification-industry-observations.json",
+        "2027-01-02-run-126-technology-certification-industry-requirements-and-field-gap-matrix.json",
+        "2027-01-02-run-126-technology-certification-industry-source-manifest.json",
+        "2027-01-02-run-126-technology-certification-industry-source-selector-author-qa.json",
+        "2027-01-02-run-126-technology-certification-industry-summary.json"
+      ]
+    },
+    "EZJ": {
+      "enterprise": "easyJet plc",
+      "factual_groups": 3,
+      "new_candidate_groups": 3,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 3,
+      "context_items": 18,
+      "reported_fact_context_items": 11,
+      "exception_items": 3,
+      "exact_sources": 12,
+      "requirements": 58,
+      "files": [
+        "2027-01-02-run-126-aviation-certification-easyjet-atomic-index-source-manifest.json",
+        "2027-01-02-run-126-aviation-certification-easyjet-context.json",
+        "2027-01-02-run-126-aviation-certification-easyjet-handover.md",
+        "2027-01-02-run-126-aviation-certification-easyjet-lint.json",
+        "2027-01-02-run-126-aviation-certification-easyjet-mission.json",
+        "2027-01-02-run-126-aviation-certification-easyjet-observations.json",
+        "2027-01-02-run-126-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+        "2027-01-02-run-126-aviation-certification-easyjet-source-manifest.json",
+        "2027-01-02-run-126-aviation-certification-easyjet-summary.json"
+      ]
+    },
+    "UKA": {
+      "enterprise": "UK Commercial Aviation",
+      "factual_groups": 5,
+      "new_candidate_groups": 5,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 11,
+      "context_items": 15,
+      "reported_fact_context_items": 8,
+      "exception_items": 4,
+      "exact_sources": 6,
+      "requirements": 24,
+      "files": [
+        "2027-01-02-run-126-aviation-certification-industry-atomic-index-source-manifest.json",
+        "2027-01-02-run-126-aviation-certification-industry-context.json",
+        "2027-01-02-run-126-aviation-certification-industry-handover.md",
+        "2027-01-02-run-126-aviation-certification-industry-lint.json",
+        "2027-01-02-run-126-aviation-certification-industry-mission.json",
+        "2027-01-02-run-126-aviation-certification-industry-observations.json",
+        "2027-01-02-run-126-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+        "2027-01-02-run-126-aviation-certification-industry-source-manifest.json",
+        "2027-01-02-run-126-aviation-certification-industry-summary.json"
+      ]
+    }
+  },
+  "registered_atomic_delivery_activity_R87_through_R126": {
+    "basis": "R125 rollup plus R126 actual delivery by sector, Technology planned opportunity and supplementary Aviation research identified separately; no additional hourly planned/run count for Aviation; candidate positions not unique or accepted.",
+    "by_sector": {
+      "Banking/wider Financial Services": {
+        "runs_counted": 6,
+        "new_candidate_groups": 99,
+        "revalidation_candidate_groups": 12,
+        "factual_groups": 111,
+        "metric_positions": 386,
+        "context_items": 269,
+        "context_only_runs": 1
+      },
+      "Commercial Aviation": {
+        "runs_counted": 7,
+        "new_candidate_groups": 102,
+        "revalidation_candidate_groups": 7,
+        "factual_groups": 109,
+        "metric_positions": 387,
+        "context_items": 406,
+        "context_only_runs": 1,
+        "supplemental_critical_path_wave_runs_counted": 1
+      },
+      "Central Government": {
+        "runs_counted": 7,
+        "new_candidate_groups": 248,
+        "revalidation_candidate_groups": 93,
+        "factual_groups": 341,
+        "metric_positions": 1738,
+        "context_items": 393,
+        "context_only_runs": 0
+      },
+      "Energy & Utilities": {
+        "runs_counted": 7,
+        "new_candidate_groups": 232,
+        "revalidation_candidate_groups": 21,
+        "factual_groups": 253,
+        "metric_positions": 842,
+        "context_items": 386,
+        "context_only_runs": 0
+      },
+      "Technology": {
+        "runs_counted": 7,
+        "new_candidate_groups": 86,
+        "revalidation_candidate_groups": 10,
+        "factual_groups": 96,
+        "metric_positions": 212,
+        "context_items": 402,
+        "context_only_runs": 0
+      },
+      "Telecommunications": {
+        "runs_counted": 6,
+        "new_candidate_groups": 30,
+        "revalidation_candidate_groups": 0,
+        "factual_groups": 30,
+        "metric_positions": 39,
+        "context_items": 359,
+        "context_only_runs": 2
+      }
+    }
+  },
+  "throughput": {
+    "measurement_at_authoring_utc": "2027-01-02T10:27:34.952208+00:00",
+    "elapsed_seconds_to_local_assembly": 1395.9,
+    "qualification": "excludes exact lease/readback; final scheduler completion observed next run",
+    "owner_baseline_R123": {
+      "factual_groups": 10,
+      "metric_positions": 16,
+      "context_items": 41,
+      "elapsed_seconds": 758
+    },
+    "ambition": [
+      16,
+      24
+    ],
+    "actual_groups_multiple": 1.5,
+    "actual_typed_position_multiple": 3.375,
+    "actual_context_multiple": 1.3414634146341464,
+    "target_disposition": "evidence-limited; substantive retained gap closure preferred to numerical target"
+  }
+}

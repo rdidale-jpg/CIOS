@@ -1,0 +1,217 @@
+{
+  "run_index": 123,
+  "wave": 7,
+  "slot_local": "2027-01-02T07:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "research_start_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "publication_main_verified": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "ca1c379619a4bc1da27e745e8540579ff689f5e6",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "P6_1": {
+    "host": "UK SIC H51/H52 and adjacent transport/support roles distinct from ecosystem role perimeter. Industry reported statistical scopes, legal operator/airport and supporting roles are separate and cannot be added to UK SIC GVA or allocated to specific firms without evidence. See exact industry matrix and contextual synthesis for R123; prior evidence remains immutable.",
+    "linked_industry_matrix": "2027-01-02-run-123-aviation-certification-industry-requirements-and-field-gap-matrix.json",
+    "enterprise_scope": {
+      "EZJ": "Existing easyJet reference profile, distinct Group, legal airline, Holidays and finance entities, and business roles. No new profile.",
+      "BA": "Existing British Airways profile (not consolidated IAG), separate legal/operating and subsidiary/third-party roles. No new profile.",
+      "UKA": "UK Commercial Aviation ecosystem including airline, aerodrome, air navigation, meteorology, MRO and specialist enabling providers; official SIC H51/H52 and adjacent roles distinct."
+    },
+    "held_ONS": "No change."
+  },
+  "P6_2": {
+    "existing_subjects": {
+      "EZJ": "easyJet plc",
+      "BA": "British Airways Plc",
+      "UKA": "UK Commercial Aviation"
+    },
+    "native_explanation_candidates": [
+      {
+        "strand": "EZJ",
+        "id": "R123-EZY-C-13",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Proposed Landscape chart: three reported French direct domestic market share data points (24.4%, 23.7%, 22%) with grouped-carrier label, exact year, direct filter and p-table dropdown; separate 2024 low-cost 32.1% card labelled different denominator. Inside: France brand/operator passenger-count table, distinct overlapping rows and no aggregate stacked double count; Italy legal mechanism diagram: conditional clearance → approved short-haul remedy taker → signed agreements → implementation evidence unknown. Forces: show 2024 dated regulatory legal state, not a prediction or achieved route/frequency guarantee. Unserved pending independent QA.",
+        "record": {
+          "artifact": "2027-01-02-run-123-aviation-certification-easyjet-context.json",
+          "json_pointer": "$.context_items[12]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R123-EZY-S-COMP24",
+            "location": "Physical/printed p16, Tableau 11 Indice de concentration C4 Compagnie par faisceau en 2024, Métropole, row 2 EASYJET UK, Parts de marché 22%; denominator Trafic total 20,0 M Passagers. Annex III.2 physical/printed p27 grouped economic carriers."
+          },
+          {
+            "source_id": "R123-EZY-S-LOW24",
+            "location": "Physical/printed p9 Tableau 3 Trafic annuel des TBC par opérateur, row Groupe EasyJet, Part 2024 = 32,1%; p1 total TBC traffic 77,4 M passengers; p6 Annex grouped operators and source DGAC."
+          },
+          {
+            "source_id": "R123-EZY-S-FR25",
+            "location": "Physical p27, printed 22/24, §3.2 Activité [en France] des transporteurs étrangers, EASYJET (m.c.) rows; original Pax integer units; physical p4 methodological note; p5 definitions. 2023 use Pax column, not adjacent dont réguliers or dont internat. columns."
+          },
+          {
+            "source_id": "R123-EZY-S-ECDEC",
+            "location": "Paras 3, 24–25; conclusion"
+          }
+        ],
+        "requirement_ids": [
+          "R75-EZJ-F01",
+          "R75-EZJ-F02",
+          "R75-EZJ-F03",
+          "R75-EZJ-F04",
+          "R75-EZJ-F05",
+          "R75-EZJ-F06",
+          "R75-EZJ-F07",
+          "R75-EZJ-F08",
+          "R75-EZJ-F09",
+          "R75-EZJ-F13",
+          "R75-EZJ-F18",
+          "R75-EZJ-F19",
+          "R75-EZJ-F20",
+          "R75-EZJ-F21",
+          "R75-EZJ-F22",
+          "R75-EZJ-F23",
+          "R75-EZJ-F24",
+          "R75-EZJ-F25",
+          "R75-EZJ-F29",
+          "R75-EZJ-F30",
+          "R75-EZJ-P01",
+          "R75-EZJ-P02",
+          "R75-EZJ-P04",
+          "R75-EZJ-P05",
+          "R75-EZJ-P06",
+          "R75-EZJ-P07",
+          "R75-EZJ-M02",
+          "R75-EZJ-M03",
+          "R75-EZJ-M04",
+          "R75-EZJ-M05",
+          "R75-EZJ-M06",
+          "R75-EZJ-M08",
+          "R75-EZJ-M09",
+          "R75-EZJ-M13",
+          "R75-EZJ-M16",
+          "R75-EZJ-M19",
+          "R75-EZJ-M20"
+        ],
+        "group_ids": [
+          "R123-EZY-G-FR-METRO-DIRECT-2022",
+          "R123-EZY-G-FR-METRO-DIRECT-2023",
+          "R123-EZY-G-FR-METRO-DIRECT-2024",
+          "R123-EZY-G-FR-LOWCOST-2024"
+        ]
+      },
+      {
+        "strand": "BA",
+        "id": "R123-BA-C13",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Propose Inside service dependency lane: 25 April→16 May 2024 Riyadh plan/reported travel; 9 April→18 May 2026 Los Angeles plan/reported arrival; independent legal/commercial gaps shown. Forces tab may plot original calendar-year allowance entitlements, separately label the 2026 scheme phase-out, not draw actual emissions/cost or append a synthetic BA zero; drill through to exact source selectors and OGL attribution. No allocation values from drifted portal; no current publication or served claim.",
+        "record": {
+          "artifact": "2027-01-02-run-123-aviation-certification-british-airways-context.json",
+          "json_pointer": "$.context_items[12]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R123-BA-S01",
+            "location": "Plan charter paragraph"
+          },
+          {
+            "source_id": "R123-BA-S02",
+            "location": "Observed charter report"
+          },
+          {
+            "source_id": "R123-BA-S03",
+            "location": "Plan charter paragraph"
+          },
+          {
+            "source_id": "R123-BA-S04",
+            "location": "Observed charter report"
+          },
+          {
+            "source_id": "R123-BA-S06",
+            "location": "BA allowance year columns"
+          },
+          {
+            "source_id": "R123-BA-S08",
+            "location": "2026 phase-out guidance"
+          }
+        ],
+        "requirement_ids": [
+          "R75-BA-F03",
+          "R75-BA-F08",
+          "R75-BA-F10",
+          "R75-BA-F12",
+          "R75-BA-F19",
+          "R75-BA-F20",
+          "R75-BA-F21",
+          "R75-BA-F24",
+          "R75-BA-F29",
+          "R75-BA-F30",
+          "R75-BA-M02",
+          "R75-BA-M13",
+          "R75-BA-M19",
+          "R75-BA-P04",
+          "R75-BA-P06",
+          "R75-BA-P07"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "UKA",
+        "id": "R123-UKA-C-VISUAL",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Conditional Landscape: compact two-series comparison of two statutory scheme totals for FY24/25 and FY25/26, source labels and GBP, no UK industry-wide label. Adjacent but separate cost panel for FY23/24 and FY24/25 EIR claims, admin and recoveries with negative recovery and printed total; show exact accounting basis. Never concatenate datasets, duplicate component plus total into stacked bar, or insert FY22/23 or prior unlabelled statutory values unless independent holds cleared. Inside: public funder -> distinct programme -> reported payee roles; do not imply customer/supplier links or final beneficiaries. Forces: public policy connectivity dependency with dated Source drilldown; not inferred efficiency or actual passenger demand.",
+        "record": {
+          "artifact": "2027-01-02-run-123-aviation-certification-industry-context.json",
+          "json_pointer": "$.context_items[10]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R123-UKA-S-section2526",
+            "location": "PDF p. 3, scheme tables"
+          },
+          {
+            "source_id": "R123-UKA-S-section2425",
+            "location": "PDF p. 3, scheme tables"
+          },
+          {
+            "source_id": "R123-UKA-S-ads2325",
+            "location": "HTML Response, 2023-24 and 2024-25 tables"
+          }
+        ],
+        "requirement_ids": [
+          "UKA-01",
+          "UKA-03",
+          "UKA-04",
+          "UKA-05",
+          "UKA-06",
+          "UKA-07",
+          "UKA-08",
+          "UKA-09",
+          "UKA-11",
+          "UKA-12",
+          "UKA-13",
+          "UKA-15",
+          "UKA-16",
+          "UKA-19",
+          "UKA-20",
+          "UKA-22",
+          "UKA-23"
+        ],
+        "group_ids": [
+          "R123-UKA-G-ADS-202425",
+          "R123-UKA-G-PSO-202425",
+          "R123-UKA-G-ADS-202526",
+          "R123-UKA-G-PSO-202526",
+          "R123-UKA-G-EIR-COST-202324",
+          "R123-UKA-G-EIR-COST-202425"
+        ]
+      }
+    ],
+    "field_matrix": "2027-01-02-run-123-aviation-certification-requirements-and-field-gap-matrix.json",
+    "qualification": "Candidate wording/graphics only; HUS, exact drilldown, scope and period; no unsupported scores, rankings, commercial intent or cross-denominator comparisons."
+  },
+  "handoff_only": true
+}

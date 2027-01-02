@@ -1,0 +1,1861 @@
+{
+  "run_index": 122,
+  "wave": 7,
+  "scheduled_slot_local": "2027-01-02T06:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research candidate only; independent source, original verification, binding, model, served and certification gates open. No live mutation.",
+  "qualification": "Six clean official HMRC exact revisions acquired twice with byte-identical SHA-256; ODS original authored from actual displayed rounded £bn values only; total and prior precision-compatible levy/surcharge context only. No raw originals published, no admission/accepted model or canonical novelty claimed. Same-period publisher revisions route to revalidation.",
+  "source_screen": {
+    "screened_positions": {
+      "pairs": 983,
+      "cross": 33857,
+      "holds": 37279
+    },
+    "typed_historical_metric_axes": 4628,
+    "semantic_hits_distinct": [
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-32-banking-certification-industry-observations.json",
+        "blob": "712adb53eaa830c0f81afb66a1255328b651577d",
+        "pointer": "$.records[2]",
+        "group_id": "R32-UKB-03",
+        "enterprise": null,
+        "metric": "corporation tax",
+        "scope": "UK credit union annual returns, CY; FY ends predominantly 30 September, other year ends included when valid returns received",
+        "period": "FY2023",
+        "basis": "annual expense",
+        "unit": "GBP thousands",
+        "value": 9942.15821,
+        "metric_pointer": "$.records[2].metrics[24]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-32-banking-certification-industry-observations.json",
+        "blob": "712adb53eaa830c0f81afb66a1255328b651577d",
+        "pointer": "$.records[2]",
+        "group_id": "R32-UKB-03",
+        "enterprise": null,
+        "metric": "corporation tax",
+        "scope": "UK credit union annual returns, CY; FY ends predominantly 30 September, other year ends included when valid returns received",
+        "period": "FY2024",
+        "basis": "annual expense",
+        "unit": "GBP thousands",
+        "value": 17097.62194,
+        "metric_pointer": "$.records[2].metrics[25]"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-32-banking-certification-industry-observations.json",
+        "blob": "712adb53eaa830c0f81afb66a1255328b651577d",
+        "pointer": "$.records[2]",
+        "group_id": "R32-UKB-03",
+        "enterprise": null,
+        "metric": "corporation tax",
+        "scope": "UK credit union annual returns, CY; FY ends predominantly 30 September, other year ends included when valid returns received",
+        "period": "FY2025",
+        "basis": "annual expense",
+        "unit": "GBP thousands",
+        "value": 17979.5758,
+        "metric_pointer": "$.records[2].metrics[26]"
+      }
+    ],
+    "exact_source_matches": {
+      "ods26": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "ods25": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "landing": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "landing25": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "guide": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "bulletin": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      }
+    },
+    "prior_tax_candidate_pointers": [
+      {
+        "group_id": "R110-UKB-FY2021-BANK-TAX",
+        "subject": "UK Banking and wider Financial Services",
+        "metric_positions": [
+          {
+            "metric": "bank_levy_receipts",
+            "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "period": "2020-04-01/2021-03-31",
+            "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "unit": "GBP million",
+            "value": "2343"
+          },
+          {
+            "metric": "bank_surcharge_receipts",
+            "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "period": "2020-04-01/2021-03-31",
+            "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "unit": "GBP million",
+            "value": "1409"
+          }
+        ],
+        "exact_pointer": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+          "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+          "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+          "json_pointer": "$.records[0]"
+        }
+      },
+      {
+        "group_id": "R110-UKB-FY2022-BANK-TAX",
+        "subject": "UK Banking and wider Financial Services",
+        "metric_positions": [
+          {
+            "metric": "bank_levy_receipts",
+            "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "period": "2021-04-01/2022-03-31",
+            "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "unit": "GBP million",
+            "value": "1469"
+          },
+          {
+            "metric": "bank_surcharge_receipts",
+            "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "period": "2021-04-01/2022-03-31",
+            "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "unit": "GBP million",
+            "value": "2335"
+          }
+        ],
+        "exact_pointer": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+          "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+          "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+          "json_pointer": "$.records[1]"
+        }
+      },
+      {
+        "group_id": "R110-UKB-FY2023-BANK-TAX",
+        "subject": "UK Banking and wider Financial Services",
+        "metric_positions": [
+          {
+            "metric": "bank_levy_receipts",
+            "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "period": "2022-04-01/2023-03-31",
+            "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "unit": "GBP million",
+            "value": "1332"
+          },
+          {
+            "metric": "bank_surcharge_receipts",
+            "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "period": "2022-04-01/2023-03-31",
+            "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "unit": "GBP million",
+            "value": "2580"
+          }
+        ],
+        "exact_pointer": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+          "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+          "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+          "json_pointer": "$.records[2]"
+        }
+      },
+      {
+        "group_id": "R110-UKB-FY2024-BANK-TAX",
+        "subject": "UK Banking and wider Financial Services",
+        "metric_positions": [
+          {
+            "metric": "bank_levy_receipts",
+            "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "period": "2023-04-01/2024-03-31",
+            "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "unit": "GBP million",
+            "value": "1428"
+          },
+          {
+            "metric": "bank_surcharge_receipts",
+            "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "period": "2023-04-01/2024-03-31",
+            "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "unit": "GBP million",
+            "value": "1446"
+          }
+        ],
+        "exact_pointer": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+          "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+          "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+          "json_pointer": "$.records[3]"
+        }
+      },
+      {
+        "group_id": "R110-UKB-FY2025-BANK-TAX",
+        "subject": "UK Banking and wider Financial Services",
+        "metric_positions": [
+          {
+            "metric": "bank_levy_receipts",
+            "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "period": "2024-04-01/2025-03-31",
+            "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "unit": "GBP million",
+            "value": "1320"
+          },
+          {
+            "metric": "bank_surcharge_receipts",
+            "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "period": "2024-04-01/2025-03-31",
+            "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "unit": "GBP million",
+            "value": "974"
+          }
+        ],
+        "exact_pointer": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+          "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+          "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+          "json_pointer": "$.records[4]"
+        }
+      },
+      {
+        "group_id": "R110-UKB-FY2026-BANK-TAX",
+        "subject": "UK Banking and wider Financial Services",
+        "metric_positions": [
+          {
+            "metric": "bank_levy_receipts",
+            "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "period": "2025-04-01/2026-03-31",
+            "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "unit": "GBP million",
+            "value": "1442"
+          },
+          {
+            "metric": "bank_surcharge_receipts",
+            "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "period": "2025-04-01/2026-03-31",
+            "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "unit": "GBP million",
+            "value": "1170"
+          }
+        ],
+        "exact_pointer": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+          "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+          "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+          "json_pointer": "$.records[5]"
+        }
+      },
+      {
+        "group_id": "R113-UKB-NATIVE-FY2024-BANK-TAX",
+        "subject": "UK Banking",
+        "metric_positions": [
+          {
+            "metric": "bank_levy_receipts",
+            "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "period": "2023-04-01/2024-03-31",
+            "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "unit": "GBP million",
+            "value": "1428"
+          },
+          {
+            "metric": "bank_surcharge_receipts",
+            "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "period": "2023-04-01/2024-03-31",
+            "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "unit": "GBP million",
+            "value": "1446"
+          }
+        ],
+        "exact_pointer": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-113-banking-native-identity-calibration-observations.json",
+          "blob": "6cfe7dadf06cb98b01f52851984a27689d6060a9",
+          "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+          "json_pointer": "$.records[0]"
+        }
+      },
+      {
+        "group_id": "R113-UKB-NATIVE-FY2025-BANK-TAX",
+        "subject": "UK Banking",
+        "metric_positions": [
+          {
+            "metric": "bank_levy_receipts",
+            "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "period": "2024-04-01/2025-03-31",
+            "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "unit": "GBP million",
+            "value": "1320"
+          },
+          {
+            "metric": "bank_surcharge_receipts",
+            "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "period": "2024-04-01/2025-03-31",
+            "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "unit": "GBP million",
+            "value": "974"
+          }
+        ],
+        "exact_pointer": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-113-banking-native-identity-calibration-observations.json",
+          "blob": "6cfe7dadf06cb98b01f52851984a27689d6060a9",
+          "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+          "json_pointer": "$.records[1]"
+        }
+      },
+      {
+        "group_id": "R113-UKB-NATIVE-FY2026-BANK-TAX",
+        "subject": "UK Banking",
+        "metric_positions": [
+          {
+            "metric": "bank_levy_receipts",
+            "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "period": "2025-04-01/2026-03-31",
+            "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "unit": "GBP million",
+            "value": "1442"
+          },
+          {
+            "metric": "bank_surcharge_receipts",
+            "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "period": "2025-04-01/2026-03-31",
+            "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "unit": "GBP million",
+            "value": "1170"
+          }
+        ],
+        "exact_pointer": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-113-banking-native-identity-calibration-observations.json",
+          "blob": "6cfe7dadf06cb98b01f52851984a27689d6060a9",
+          "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+          "json_pointer": "$.records[2]"
+        }
+      },
+      {
+        "group_id": "R116-UKB-FY2020-BANK-TAX-LIAB",
+        "subject": "UK Banking",
+        "metric_positions": [
+          {
+            "metric": "bank_levy_liabilities",
+            "scope": "United Kingdom; aggregate liabilities of the Bank Levy and Bank Surcharge tax types",
+            "period": "2019-04-01/2020-03-31",
+            "basis": "HMRC corporate tax assessments/returns by tax type; financial year of accounting-period end; gross of company tax credits; revised historical figures displayed in whole £ million",
+            "unit": "GBP million",
+            "value": "2378"
+          },
+          {
+            "metric": "bank_surcharge_liabilities",
+            "scope": "United Kingdom; aggregate liabilities of the Bank Levy and Bank Surcharge tax types",
+            "period": "2019-04-01/2020-03-31",
+            "basis": "HMRC corporate tax assessments/returns by tax type; financial year of accounting-period end; gross of company tax credits; revised historical figures displayed in whole £ million",
+            "unit": "GBP million",
+            "value": "1290"
+          }
+        ],
+        "exact_pointer": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-116-banking-certification-industry-observations.json",
+          "blob": "3d9bd7284f0941668c586c38c252bbd7efc15fe8",
+          "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+          "json_pointer": "$.records[0]"
+        }
+      },
+      {
+        "group_id": "R116-UKB-FY2021-BANK-TAX-LIAB",
+        "subject": "UK Banking",
+        "metric_positions": [
+          {
+            "metric": "bank_levy_liabilities",
+            "scope": "United Kingdom; aggregate liabilities of the Bank Levy and Bank Surcharge tax types",
+            "period": "2020-04-01/2021-03-31",
+            "basis": "HMRC corporate tax assessments/returns by tax type; financial year of accounting-period end; gross of company tax credits; revised historical figures displayed in whole £ million",
+            "unit": "GBP million",
+            "value": "2167"
+          },
+          {
+            "metric": "bank_surcharge_liabilities",
+            "scope": "United Kingdom; aggregate liabilities of the Bank Levy and Bank Surcharge tax types",
+            "period": "2020-04-01/2021-03-31",
+            "basis": "HMRC corporate tax assessments/returns by tax type; financial year of accounting-period end; gross of company tax credits; revised historical figures displayed in whole £ million",
+            "unit": "GBP million",
+            "value": "1164"
+          }
+        ],
+        "exact_pointer": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-116-banking-certification-industry-observations.json",
+          "blob": "3d9bd7284f0941668c586c38c252bbd7efc15fe8",
+          "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+          "json_pointer": "$.records[1]"
+        }
+      },
+      {
+        "group_id": "R116-UKB-FY2022-BANK-TAX-LIAB",
+        "subject": "UK Banking",
+        "metric_positions": [
+          {
+            "metric": "bank_levy_liabilities",
+            "scope": "United Kingdom; aggregate liabilities of the Bank Levy and Bank Surcharge tax types",
+            "period": "2021-04-01/2022-03-31",
+            "basis": "HMRC corporate tax assessments/returns by tax type; financial year of accounting-period end; gross of company tax credits; revised historical figures displayed in whole £ million",
+            "unit": "GBP million",
+            "value": "1127"
+          },
+          {
+            "metric": "bank_surcharge_liabilities",
+            "scope": "United Kingdom; aggregate liabilities of the Bank Levy and Bank Surcharge tax types",
+            "period": "2021-04-01/2022-03-31",
+            "basis": "HMRC corporate tax assessments/returns by tax type; financial year of accounting-period end; gross of company tax credits; revised historical figures displayed in whole £ million",
+            "unit": "GBP million",
+            "value": "1915"
+          }
+        ],
+        "exact_pointer": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-116-banking-certification-industry-observations.json",
+          "blob": "3d9bd7284f0941668c586c38c252bbd7efc15fe8",
+          "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+          "json_pointer": "$.records[2]"
+        }
+      },
+      {
+        "group_id": "R116-UKB-FY2023-BANK-TAX-LIAB",
+        "subject": "UK Banking",
+        "metric_positions": [
+          {
+            "metric": "bank_levy_liabilities",
+            "scope": "United Kingdom; aggregate liabilities of the Bank Levy and Bank Surcharge tax types",
+            "period": "2022-04-01/2023-03-31",
+            "basis": "HMRC corporate tax assessments/returns by tax type; financial year of accounting-period end; gross of company tax credits; revised historical figures displayed in whole £ million",
+            "unit": "GBP million",
+            "value": "1343"
+          },
+          {
+            "metric": "bank_surcharge_liabilities",
+            "scope": "United Kingdom; aggregate liabilities of the Bank Levy and Bank Surcharge tax types",
+            "period": "2022-04-01/2023-03-31",
+            "basis": "HMRC corporate tax assessments/returns by tax type; financial year of accounting-period end; gross of company tax credits; revised historical figures displayed in whole £ million",
+            "unit": "GBP million",
+            "value": "2532"
+          }
+        ],
+        "exact_pointer": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-116-banking-certification-industry-observations.json",
+          "blob": "3d9bd7284f0941668c586c38c252bbd7efc15fe8",
+          "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+          "json_pointer": "$.records[3]"
+        }
+      },
+      {
+        "group_id": "R116-UKB-FY2024-BANK-TAX-LIAB",
+        "subject": "UK Banking",
+        "metric_positions": [
+          {
+            "metric": "bank_levy_liabilities",
+            "scope": "United Kingdom; aggregate liabilities of the Bank Levy and Bank Surcharge tax types",
+            "period": "2023-04-01/2024-03-31",
+            "basis": "HMRC corporate tax assessments/returns by tax type; financial year of accounting-period end; gross of company tax credits; revised historical figures displayed in whole £ million",
+            "unit": "GBP million",
+            "value": "1320"
+          },
+          {
+            "metric": "bank_surcharge_liabilities",
+            "scope": "United Kingdom; aggregate liabilities of the Bank Levy and Bank Surcharge tax types",
+            "period": "2023-04-01/2024-03-31",
+            "basis": "HMRC corporate tax assessments/returns by tax type; financial year of accounting-period end; gross of company tax credits; revised historical figures displayed in whole £ million",
+            "unit": "GBP million",
+            "value": "1661"
+          }
+        ],
+        "exact_pointer": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-116-banking-certification-industry-observations.json",
+          "blob": "3d9bd7284f0941668c586c38c252bbd7efc15fe8",
+          "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+          "json_pointer": "$.records[4]"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+      "url": "https://assets.publishing.service.gov.uk/media/6ab134d12f29b388848187ab/PAYE__Corporation_Tax__Bank_Payroll_Tax__Bank_Levy_and_Bank_Surcharge_receipts_2026.ods",
+      "sha256": "0ce23c3bc6a8562591e03da61e0b8f8030e570dff7d10ba731d02ed0189ca8ee",
+      "publisher": "HM Revenue & Customs (Crown copyright)",
+      "document_title": "PAYE, Corporation Tax, Bank Payroll Tax, Bank Levy and Bank Surcharge receipts (2026)",
+      "document_date": "2026-10-01",
+      "retrieval_date": "2027-01-02",
+      "retrieved_at": "2027-01-02T06:00:48.080796+00:00",
+      "reporting_period": "2020-04-01/2026-03-31 exact six annual cohorts from a 2005-06–2025-26 published series",
+      "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+      "exact_locator": "Table_1 A1 A4 A5 A6:G6 A22:G27; displayed £ billions, independent rounding, revision; B and D closed positions, E/F/G context only",
+      "format": "ODS",
+      "media_type": "application/vnd.oasis.opendocument.spreadsheet",
+      "source_status": "candidate_not_admitted",
+      "operation": "Original public source capture, bounded researcher factual extraction or context comparison only; no live Source permission or grant from research.",
+      "rights": {
+        "licence": "Open Government Licence v3.0 except where otherwise stated",
+        "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "publisher_notice_url": "https://www.gov.uk/government/statistics/paye-and-corporate-tax-receipts-from-the-banking-sector-2026",
+        "notice_locator": "GOV.UK publication footer Open Government Licence v3.0; HMRC companion 2026 methodology/bulletin opening Crown copyright and OGL/third-party notice; exact direct attachment listed by same publisher",
+        "exceptions": "No third-party rights flagged for selected publisher tax-table facts in captured notices; OGL exclusions and attribution required; operation/audience/lifecycle independently verified before admission."
+      },
+      "lifecycle": "Exact two HTTP 200 captures stable; no prior URL/hash match in screened register; 2025 vintage comparator only, no current-version substitution; independent original, currentness, operation/purpose/audience, attribution and withdrawal acceptance open; no expiry invented.",
+      "limitations": "HMRC banking population; PAYE NA accrual proxy and CT cash; preserve distinct bases",
+      "double_capture_stable": true,
+      "raw_capture_bytes": 6353,
+      "http_status": [
+        200,
+        200
+      ],
+      "double_capture_retrieved_at": [
+        "2027-01-02T06:00:48.080796+00:00",
+        "2027-01-02T06:00:48.080404+00:00"
+      ],
+      "double_capture_sha256": [
+        "0ce23c3bc6a8562591e03da61e0b8f8030e570dff7d10ba731d02ed0189ca8ee",
+        "0ce23c3bc6a8562591e03da61e0b8f8030e570dff7d10ba731d02ed0189ca8ee"
+      ],
+      "content_disposition": "inline; filename=\"PAYE__Corporation_Tax__Bank_Payroll_Tax__Bank_Levy_and_Bank_Surcharge_receipts_2026.ods\"",
+      "last_modified_transport_only": "Mon, 21 Sep 2026 13:44:49 GMT",
+      "prior_screen_matches": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "selectors": [
+        {
+          "group_id": "R122-UKB-F-PAYE-FY2021",
+          "metric": "banking_sector_paye_receipts",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "rounding_note_cell": "A5",
+          "rounding_note": "Figures may not appear to sum to total shown due to independent rounding to nearest £0.1 billion",
+          "revision_note_cell": "A4",
+          "revision_note": "PAYE and Corporation Tax figures for financial years 2023-24 and 2024-25 have been revised since the last publication following improvements to the identification and matching of banking entities used in these statistics",
+          "period_header_cell": "A6",
+          "period_label_cell": "A22",
+          "period_label": "2020-21",
+          "period": "2020-04-01/2021-03-31",
+          "column_header_cell": "B6",
+          "column_header": "PAYE",
+          "exact_cell": "B22",
+          "original_displayed_decimal": "20.8",
+          "underlying_ods_numeric_lexeme": "20.8",
+          "normalized_candidate_unit": "GBP million",
+          "normalized_candidate_value": "20800",
+          "conversion": "Multiply exact displayed decimal by 1000 using decimal arithmetic. Display precision equivalent to nearest GBP 100 million, not actual precision of 1 million. Underlying binary floating artifacts are not extra source precision.",
+          "basis": "HMRC outturn PAYE Income Tax and NIC (employee earnings/pensions deductions and employer NIC); National Accounts financial-year accruals approximated by cash received 1 May to following 30 April; independently rounded to nearest £0.1 billion",
+          "novelty_disposition": "new_candidate"
+        },
+        {
+          "group_id": "R122-UKB-F-CT-FY2021",
+          "metric": "banking_sector_corporation_tax_receipts",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "rounding_note_cell": "A5",
+          "rounding_note": "Figures may not appear to sum to total shown due to independent rounding to nearest £0.1 billion",
+          "revision_note_cell": "A4",
+          "revision_note": "PAYE and Corporation Tax figures for financial years 2023-24 and 2024-25 have been revised since the last publication following improvements to the identification and matching of banking entities used in these statistics",
+          "period_header_cell": "A6",
+          "period_label_cell": "A22",
+          "period_label": "2020-21",
+          "period": "2020-04-01/2021-03-31",
+          "column_header_cell": "D6",
+          "column_header": "Corporation Tax",
+          "exact_cell": "D22",
+          "original_displayed_decimal": "4.1",
+          "underlying_ods_numeric_lexeme": "4.0999999999999996",
+          "normalized_candidate_unit": "GBP million",
+          "normalized_candidate_value": "4100",
+          "conversion": "Multiply exact displayed decimal by 1000 using decimal arithmetic. Display precision equivalent to nearest GBP 100 million, not actual precision of 1 million. Underlying binary floating artifacts are not extra source precision.",
+          "basis": "Official HMRC outturn Corporation Tax cash receipts 1 April to following 31 March from COTAX administrative postings, gross of company tax credits, excluding separately reported Bank Levy, Bank Surcharge and Bank Payroll Tax; published independently rounded to nearest £0.1 billion",
+          "novelty_disposition": "new_candidate"
+        },
+        {
+          "group_id": "R122-UKB-F-PAYE-FY2022",
+          "metric": "banking_sector_paye_receipts",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "rounding_note_cell": "A5",
+          "rounding_note": "Figures may not appear to sum to total shown due to independent rounding to nearest £0.1 billion",
+          "revision_note_cell": "A4",
+          "revision_note": "PAYE and Corporation Tax figures for financial years 2023-24 and 2024-25 have been revised since the last publication following improvements to the identification and matching of banking entities used in these statistics",
+          "period_header_cell": "A6",
+          "period_label_cell": "A23",
+          "period_label": "2021-22",
+          "period": "2021-04-01/2022-03-31",
+          "column_header_cell": "B6",
+          "column_header": "PAYE",
+          "exact_cell": "B23",
+          "original_displayed_decimal": "21.9",
+          "underlying_ods_numeric_lexeme": "21.9",
+          "normalized_candidate_unit": "GBP million",
+          "normalized_candidate_value": "21900",
+          "conversion": "Multiply exact displayed decimal by 1000 using decimal arithmetic. Display precision equivalent to nearest GBP 100 million, not actual precision of 1 million. Underlying binary floating artifacts are not extra source precision.",
+          "basis": "HMRC outturn PAYE Income Tax and NIC (employee earnings/pensions deductions and employer NIC); National Accounts financial-year accruals approximated by cash received 1 May to following 30 April; independently rounded to nearest £0.1 billion",
+          "novelty_disposition": "new_candidate"
+        },
+        {
+          "group_id": "R122-UKB-F-CT-FY2022",
+          "metric": "banking_sector_corporation_tax_receipts",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "rounding_note_cell": "A5",
+          "rounding_note": "Figures may not appear to sum to total shown due to independent rounding to nearest £0.1 billion",
+          "revision_note_cell": "A4",
+          "revision_note": "PAYE and Corporation Tax figures for financial years 2023-24 and 2024-25 have been revised since the last publication following improvements to the identification and matching of banking entities used in these statistics",
+          "period_header_cell": "A6",
+          "period_label_cell": "A23",
+          "period_label": "2021-22",
+          "period": "2021-04-01/2022-03-31",
+          "column_header_cell": "D6",
+          "column_header": "Corporation Tax",
+          "exact_cell": "D23",
+          "original_displayed_decimal": "5.5",
+          "underlying_ods_numeric_lexeme": "5.5",
+          "normalized_candidate_unit": "GBP million",
+          "normalized_candidate_value": "5500",
+          "conversion": "Multiply exact displayed decimal by 1000 using decimal arithmetic. Display precision equivalent to nearest GBP 100 million, not actual precision of 1 million. Underlying binary floating artifacts are not extra source precision.",
+          "basis": "Official HMRC outturn Corporation Tax cash receipts 1 April to following 31 March from COTAX administrative postings, gross of company tax credits, excluding separately reported Bank Levy, Bank Surcharge and Bank Payroll Tax; published independently rounded to nearest £0.1 billion",
+          "novelty_disposition": "new_candidate"
+        },
+        {
+          "group_id": "R122-UKB-F-PAYE-FY2023",
+          "metric": "banking_sector_paye_receipts",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "rounding_note_cell": "A5",
+          "rounding_note": "Figures may not appear to sum to total shown due to independent rounding to nearest £0.1 billion",
+          "revision_note_cell": "A4",
+          "revision_note": "PAYE and Corporation Tax figures for financial years 2023-24 and 2024-25 have been revised since the last publication following improvements to the identification and matching of banking entities used in these statistics",
+          "period_header_cell": "A6",
+          "period_label_cell": "A24",
+          "period_label": "2022-23",
+          "period": "2022-04-01/2023-03-31",
+          "column_header_cell": "B6",
+          "column_header": "PAYE",
+          "exact_cell": "B24",
+          "original_displayed_decimal": "22.9",
+          "underlying_ods_numeric_lexeme": "22.9",
+          "normalized_candidate_unit": "GBP million",
+          "normalized_candidate_value": "22900",
+          "conversion": "Multiply exact displayed decimal by 1000 using decimal arithmetic. Display precision equivalent to nearest GBP 100 million, not actual precision of 1 million. Underlying binary floating artifacts are not extra source precision.",
+          "basis": "HMRC outturn PAYE Income Tax and NIC (employee earnings/pensions deductions and employer NIC); National Accounts financial-year accruals approximated by cash received 1 May to following 30 April; independently rounded to nearest £0.1 billion",
+          "novelty_disposition": "new_candidate"
+        },
+        {
+          "group_id": "R122-UKB-F-CT-FY2023",
+          "metric": "banking_sector_corporation_tax_receipts",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "rounding_note_cell": "A5",
+          "rounding_note": "Figures may not appear to sum to total shown due to independent rounding to nearest £0.1 billion",
+          "revision_note_cell": "A4",
+          "revision_note": "PAYE and Corporation Tax figures for financial years 2023-24 and 2024-25 have been revised since the last publication following improvements to the identification and matching of banking entities used in these statistics",
+          "period_header_cell": "A6",
+          "period_label_cell": "A24",
+          "period_label": "2022-23",
+          "period": "2022-04-01/2023-03-31",
+          "column_header_cell": "D6",
+          "column_header": "Corporation Tax",
+          "exact_cell": "D24",
+          "original_displayed_decimal": "7.0",
+          "underlying_ods_numeric_lexeme": "7",
+          "normalized_candidate_unit": "GBP million",
+          "normalized_candidate_value": "7000",
+          "conversion": "Multiply exact displayed decimal by 1000 using decimal arithmetic. Display precision equivalent to nearest GBP 100 million, not actual precision of 1 million. Underlying binary floating artifacts are not extra source precision.",
+          "basis": "Official HMRC outturn Corporation Tax cash receipts 1 April to following 31 March from COTAX administrative postings, gross of company tax credits, excluding separately reported Bank Levy, Bank Surcharge and Bank Payroll Tax; published independently rounded to nearest £0.1 billion",
+          "novelty_disposition": "new_candidate"
+        },
+        {
+          "group_id": "R122-UKB-F-PAYE-FY2024",
+          "metric": "banking_sector_paye_receipts",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "rounding_note_cell": "A5",
+          "rounding_note": "Figures may not appear to sum to total shown due to independent rounding to nearest £0.1 billion",
+          "revision_note_cell": "A4",
+          "revision_note": "PAYE and Corporation Tax figures for financial years 2023-24 and 2024-25 have been revised since the last publication following improvements to the identification and matching of banking entities used in these statistics",
+          "period_header_cell": "A6",
+          "period_label_cell": "A25",
+          "period_label": "2023-24",
+          "period": "2023-04-01/2024-03-31",
+          "column_header_cell": "B6",
+          "column_header": "PAYE",
+          "exact_cell": "B25",
+          "original_displayed_decimal": "25.3",
+          "underlying_ods_numeric_lexeme": "25.3",
+          "normalized_candidate_unit": "GBP million",
+          "normalized_candidate_value": "25300",
+          "conversion": "Multiply exact displayed decimal by 1000 using decimal arithmetic. Display precision equivalent to nearest GBP 100 million, not actual precision of 1 million. Underlying binary floating artifacts are not extra source precision.",
+          "basis": "HMRC outturn PAYE Income Tax and NIC (employee earnings/pensions deductions and employer NIC); National Accounts financial-year accruals approximated by cash received 1 May to following 30 April; independently rounded to nearest £0.1 billion",
+          "novelty_disposition": "revalidation_candidate"
+        },
+        {
+          "group_id": "R122-UKB-F-CT-FY2024",
+          "metric": "banking_sector_corporation_tax_receipts",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "rounding_note_cell": "A5",
+          "rounding_note": "Figures may not appear to sum to total shown due to independent rounding to nearest £0.1 billion",
+          "revision_note_cell": "A4",
+          "revision_note": "PAYE and Corporation Tax figures for financial years 2023-24 and 2024-25 have been revised since the last publication following improvements to the identification and matching of banking entities used in these statistics",
+          "period_header_cell": "A6",
+          "period_label_cell": "A25",
+          "period_label": "2023-24",
+          "period": "2023-04-01/2024-03-31",
+          "column_header_cell": "D6",
+          "column_header": "Corporation Tax",
+          "exact_cell": "D25",
+          "original_displayed_decimal": "9.9",
+          "underlying_ods_numeric_lexeme": "9.9",
+          "normalized_candidate_unit": "GBP million",
+          "normalized_candidate_value": "9900",
+          "conversion": "Multiply exact displayed decimal by 1000 using decimal arithmetic. Display precision equivalent to nearest GBP 100 million, not actual precision of 1 million. Underlying binary floating artifacts are not extra source precision.",
+          "basis": "Official HMRC outturn Corporation Tax cash receipts 1 April to following 31 March from COTAX administrative postings, gross of company tax credits, excluding separately reported Bank Levy, Bank Surcharge and Bank Payroll Tax; published independently rounded to nearest £0.1 billion",
+          "novelty_disposition": "revalidation_candidate"
+        },
+        {
+          "group_id": "R122-UKB-F-PAYE-FY2025",
+          "metric": "banking_sector_paye_receipts",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "rounding_note_cell": "A5",
+          "rounding_note": "Figures may not appear to sum to total shown due to independent rounding to nearest £0.1 billion",
+          "revision_note_cell": "A4",
+          "revision_note": "PAYE and Corporation Tax figures for financial years 2023-24 and 2024-25 have been revised since the last publication following improvements to the identification and matching of banking entities used in these statistics",
+          "period_header_cell": "A6",
+          "period_label_cell": "A26",
+          "period_label": "2024-25",
+          "period": "2024-04-01/2025-03-31",
+          "column_header_cell": "B6",
+          "column_header": "PAYE",
+          "exact_cell": "B26",
+          "original_displayed_decimal": "24.4",
+          "underlying_ods_numeric_lexeme": "24.4",
+          "normalized_candidate_unit": "GBP million",
+          "normalized_candidate_value": "24400",
+          "conversion": "Multiply exact displayed decimal by 1000 using decimal arithmetic. Display precision equivalent to nearest GBP 100 million, not actual precision of 1 million. Underlying binary floating artifacts are not extra source precision.",
+          "basis": "HMRC outturn PAYE Income Tax and NIC (employee earnings/pensions deductions and employer NIC); National Accounts financial-year accruals approximated by cash received 1 May to following 30 April; independently rounded to nearest £0.1 billion",
+          "novelty_disposition": "revalidation_candidate"
+        },
+        {
+          "group_id": "R122-UKB-F-CT-FY2025",
+          "metric": "banking_sector_corporation_tax_receipts",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "rounding_note_cell": "A5",
+          "rounding_note": "Figures may not appear to sum to total shown due to independent rounding to nearest £0.1 billion",
+          "revision_note_cell": "A4",
+          "revision_note": "PAYE and Corporation Tax figures for financial years 2023-24 and 2024-25 have been revised since the last publication following improvements to the identification and matching of banking entities used in these statistics",
+          "period_header_cell": "A6",
+          "period_label_cell": "A26",
+          "period_label": "2024-25",
+          "period": "2024-04-01/2025-03-31",
+          "column_header_cell": "D6",
+          "column_header": "Corporation Tax",
+          "exact_cell": "D26",
+          "original_displayed_decimal": "9.4",
+          "underlying_ods_numeric_lexeme": "9.4",
+          "normalized_candidate_unit": "GBP million",
+          "normalized_candidate_value": "9400",
+          "conversion": "Multiply exact displayed decimal by 1000 using decimal arithmetic. Display precision equivalent to nearest GBP 100 million, not actual precision of 1 million. Underlying binary floating artifacts are not extra source precision.",
+          "basis": "Official HMRC outturn Corporation Tax cash receipts 1 April to following 31 March from COTAX administrative postings, gross of company tax credits, excluding separately reported Bank Levy, Bank Surcharge and Bank Payroll Tax; published independently rounded to nearest £0.1 billion",
+          "novelty_disposition": "revalidation_candidate"
+        },
+        {
+          "group_id": "R122-UKB-F-PAYE-FY2026",
+          "metric": "banking_sector_paye_receipts",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "rounding_note_cell": "A5",
+          "rounding_note": "Figures may not appear to sum to total shown due to independent rounding to nearest £0.1 billion",
+          "revision_note_cell": "A4",
+          "revision_note": "PAYE and Corporation Tax figures for financial years 2023-24 and 2024-25 have been revised since the last publication following improvements to the identification and matching of banking entities used in these statistics",
+          "period_header_cell": "A6",
+          "period_label_cell": "A27",
+          "period_label": "2025-26",
+          "period": "2025-04-01/2026-03-31",
+          "column_header_cell": "B6",
+          "column_header": "PAYE",
+          "exact_cell": "B27",
+          "original_displayed_decimal": "26.8",
+          "underlying_ods_numeric_lexeme": "26.8",
+          "normalized_candidate_unit": "GBP million",
+          "normalized_candidate_value": "26800",
+          "conversion": "Multiply exact displayed decimal by 1000 using decimal arithmetic. Display precision equivalent to nearest GBP 100 million, not actual precision of 1 million. Underlying binary floating artifacts are not extra source precision.",
+          "basis": "HMRC outturn PAYE Income Tax and NIC (employee earnings/pensions deductions and employer NIC); National Accounts financial-year accruals approximated by cash received 1 May to following 30 April; independently rounded to nearest £0.1 billion",
+          "novelty_disposition": "new_candidate"
+        },
+        {
+          "group_id": "R122-UKB-F-CT-FY2026",
+          "metric": "banking_sector_corporation_tax_receipts",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "rounding_note_cell": "A5",
+          "rounding_note": "Figures may not appear to sum to total shown due to independent rounding to nearest £0.1 billion",
+          "revision_note_cell": "A4",
+          "revision_note": "PAYE and Corporation Tax figures for financial years 2023-24 and 2024-25 have been revised since the last publication following improvements to the identification and matching of banking entities used in these statistics",
+          "period_header_cell": "A6",
+          "period_label_cell": "A27",
+          "period_label": "2025-26",
+          "period": "2025-04-01/2026-03-31",
+          "column_header_cell": "D6",
+          "column_header": "Corporation Tax",
+          "exact_cell": "D27",
+          "original_displayed_decimal": "9.7",
+          "underlying_ods_numeric_lexeme": "9.6999999999999993",
+          "normalized_candidate_unit": "GBP million",
+          "normalized_candidate_value": "9700",
+          "conversion": "Multiply exact displayed decimal by 1000 using decimal arithmetic. Display precision equivalent to nearest GBP 100 million, not actual precision of 1 million. Underlying binary floating artifacts are not extra source precision.",
+          "basis": "Official HMRC outturn Corporation Tax cash receipts 1 April to following 31 March from COTAX administrative postings, gross of company tax credits, excluding separately reported Bank Levy, Bank Surcharge and Bank Payroll Tax; published independently rounded to nearest £0.1 billion",
+          "novelty_disposition": "new_candidate"
+        },
+        {
+          "context_id": "R122-UKB-C-PRECISE-REUSE",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "period_label_cell": "A22",
+          "period_label": "2020-21",
+          "period": "2020-04-01/2021-03-31",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "column_header_cell": "E6",
+          "column_header": "Bank Levy",
+          "exact_cell": "E22",
+          "original_displayed_decimal": "2.3",
+          "underlying_ods_numeric_lexeme": "2.2999999999999998",
+          "disposition": "Context only, no typed candidate. Total combines dissimilar bases, rounded independently; Bank Levy and Surcharge overlap exact earlier £m observations.",
+          "retained_precise_candidate_comparators": [
+            {
+              "group_id": "R110-UKB-FY2021-BANK-TAX",
+              "subject": "UK Banking and wider Financial Services",
+              "period": "2020-04-01/2021-03-31",
+              "value": "2343",
+              "unit": "GBP million",
+              "exact_pointer": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+                "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+                "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+                "json_pointer": "$.records[0]"
+              }
+            }
+          ]
+        },
+        {
+          "context_id": "R122-UKB-C-PRECISE-REUSE",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "period_label_cell": "A22",
+          "period_label": "2020-21",
+          "period": "2020-04-01/2021-03-31",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "column_header_cell": "F6",
+          "column_header": "Bank Surcharge",
+          "exact_cell": "F22",
+          "original_displayed_decimal": "1.4",
+          "underlying_ods_numeric_lexeme": "1.4",
+          "disposition": "Context only, no typed candidate. Total combines dissimilar bases, rounded independently; Bank Levy and Surcharge overlap exact earlier £m observations.",
+          "retained_precise_candidate_comparators": [
+            {
+              "group_id": "R110-UKB-FY2021-BANK-TAX",
+              "subject": "UK Banking and wider Financial Services",
+              "period": "2020-04-01/2021-03-31",
+              "value": "1409",
+              "unit": "GBP million",
+              "exact_pointer": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+                "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+                "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+                "json_pointer": "$.records[0]"
+              }
+            }
+          ]
+        },
+        {
+          "context_id": "R122-UKB-C-MIXED-TOTAL",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "period_label_cell": "A22",
+          "period_label": "2020-21",
+          "period": "2020-04-01/2021-03-31",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "column_header_cell": "G6",
+          "column_header": "Total",
+          "exact_cell": "G22",
+          "original_displayed_decimal": "28.6",
+          "underlying_ods_numeric_lexeme": "28.6",
+          "disposition": "Context only, no typed candidate. Total combines dissimilar bases, rounded independently; Bank Levy and Surcharge overlap exact earlier £m observations."
+        },
+        {
+          "context_id": "R122-UKB-C-PRECISE-REUSE",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "period_label_cell": "A23",
+          "period_label": "2021-22",
+          "period": "2021-04-01/2022-03-31",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "column_header_cell": "E6",
+          "column_header": "Bank Levy",
+          "exact_cell": "E23",
+          "original_displayed_decimal": "1.5",
+          "underlying_ods_numeric_lexeme": "1.5",
+          "disposition": "Context only, no typed candidate. Total combines dissimilar bases, rounded independently; Bank Levy and Surcharge overlap exact earlier £m observations.",
+          "retained_precise_candidate_comparators": [
+            {
+              "group_id": "R110-UKB-FY2022-BANK-TAX",
+              "subject": "UK Banking and wider Financial Services",
+              "period": "2021-04-01/2022-03-31",
+              "value": "1469",
+              "unit": "GBP million",
+              "exact_pointer": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+                "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+                "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+                "json_pointer": "$.records[1]"
+              }
+            }
+          ]
+        },
+        {
+          "context_id": "R122-UKB-C-PRECISE-REUSE",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "period_label_cell": "A23",
+          "period_label": "2021-22",
+          "period": "2021-04-01/2022-03-31",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "column_header_cell": "F6",
+          "column_header": "Bank Surcharge",
+          "exact_cell": "F23",
+          "original_displayed_decimal": "2.3",
+          "underlying_ods_numeric_lexeme": "2.2999999999999998",
+          "disposition": "Context only, no typed candidate. Total combines dissimilar bases, rounded independently; Bank Levy and Surcharge overlap exact earlier £m observations.",
+          "retained_precise_candidate_comparators": [
+            {
+              "group_id": "R110-UKB-FY2022-BANK-TAX",
+              "subject": "UK Banking and wider Financial Services",
+              "period": "2021-04-01/2022-03-31",
+              "value": "2335",
+              "unit": "GBP million",
+              "exact_pointer": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+                "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+                "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+                "json_pointer": "$.records[1]"
+              }
+            }
+          ]
+        },
+        {
+          "context_id": "R122-UKB-C-MIXED-TOTAL",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "period_label_cell": "A23",
+          "period_label": "2021-22",
+          "period": "2021-04-01/2022-03-31",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "column_header_cell": "G6",
+          "column_header": "Total",
+          "exact_cell": "G23",
+          "original_displayed_decimal": "31.2",
+          "underlying_ods_numeric_lexeme": "31.2",
+          "disposition": "Context only, no typed candidate. Total combines dissimilar bases, rounded independently; Bank Levy and Surcharge overlap exact earlier £m observations."
+        },
+        {
+          "context_id": "R122-UKB-C-PRECISE-REUSE",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "period_label_cell": "A24",
+          "period_label": "2022-23",
+          "period": "2022-04-01/2023-03-31",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "column_header_cell": "E6",
+          "column_header": "Bank Levy",
+          "exact_cell": "E24",
+          "original_displayed_decimal": "1.3",
+          "underlying_ods_numeric_lexeme": "1.3",
+          "disposition": "Context only, no typed candidate. Total combines dissimilar bases, rounded independently; Bank Levy and Surcharge overlap exact earlier £m observations.",
+          "retained_precise_candidate_comparators": [
+            {
+              "group_id": "R110-UKB-FY2023-BANK-TAX",
+              "subject": "UK Banking and wider Financial Services",
+              "period": "2022-04-01/2023-03-31",
+              "value": "1332",
+              "unit": "GBP million",
+              "exact_pointer": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+                "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+                "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+                "json_pointer": "$.records[2]"
+              }
+            }
+          ]
+        },
+        {
+          "context_id": "R122-UKB-C-PRECISE-REUSE",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "period_label_cell": "A24",
+          "period_label": "2022-23",
+          "period": "2022-04-01/2023-03-31",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "column_header_cell": "F6",
+          "column_header": "Bank Surcharge",
+          "exact_cell": "F24",
+          "original_displayed_decimal": "2.6",
+          "underlying_ods_numeric_lexeme": "2.6",
+          "disposition": "Context only, no typed candidate. Total combines dissimilar bases, rounded independently; Bank Levy and Surcharge overlap exact earlier £m observations.",
+          "retained_precise_candidate_comparators": [
+            {
+              "group_id": "R110-UKB-FY2023-BANK-TAX",
+              "subject": "UK Banking and wider Financial Services",
+              "period": "2022-04-01/2023-03-31",
+              "value": "2580",
+              "unit": "GBP million",
+              "exact_pointer": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+                "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+                "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+                "json_pointer": "$.records[2]"
+              }
+            }
+          ]
+        },
+        {
+          "context_id": "R122-UKB-C-MIXED-TOTAL",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "period_label_cell": "A24",
+          "period_label": "2022-23",
+          "period": "2022-04-01/2023-03-31",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "column_header_cell": "G6",
+          "column_header": "Total",
+          "exact_cell": "G24",
+          "original_displayed_decimal": "33.8",
+          "underlying_ods_numeric_lexeme": "33.799999999999997",
+          "disposition": "Context only, no typed candidate. Total combines dissimilar bases, rounded independently; Bank Levy and Surcharge overlap exact earlier £m observations."
+        },
+        {
+          "context_id": "R122-UKB-C-PRECISE-REUSE",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "period_label_cell": "A25",
+          "period_label": "2023-24",
+          "period": "2023-04-01/2024-03-31",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "column_header_cell": "E6",
+          "column_header": "Bank Levy",
+          "exact_cell": "E25",
+          "original_displayed_decimal": "1.4",
+          "underlying_ods_numeric_lexeme": "1.4",
+          "disposition": "Context only, no typed candidate. Total combines dissimilar bases, rounded independently; Bank Levy and Surcharge overlap exact earlier £m observations.",
+          "retained_precise_candidate_comparators": [
+            {
+              "group_id": "R110-UKB-FY2024-BANK-TAX",
+              "subject": "UK Banking and wider Financial Services",
+              "period": "2023-04-01/2024-03-31",
+              "value": "1428",
+              "unit": "GBP million",
+              "exact_pointer": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+                "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+                "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+                "json_pointer": "$.records[3]"
+              }
+            },
+            {
+              "group_id": "R113-UKB-NATIVE-FY2024-BANK-TAX",
+              "subject": "UK Banking",
+              "period": "2023-04-01/2024-03-31",
+              "value": "1428",
+              "unit": "GBP million",
+              "exact_pointer": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-113-banking-native-identity-calibration-observations.json",
+                "blob": "6cfe7dadf06cb98b01f52851984a27689d6060a9",
+                "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+                "json_pointer": "$.records[0]"
+              }
+            }
+          ]
+        },
+        {
+          "context_id": "R122-UKB-C-PRECISE-REUSE",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "period_label_cell": "A25",
+          "period_label": "2023-24",
+          "period": "2023-04-01/2024-03-31",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "column_header_cell": "F6",
+          "column_header": "Bank Surcharge",
+          "exact_cell": "F25",
+          "original_displayed_decimal": "1.4",
+          "underlying_ods_numeric_lexeme": "1.4",
+          "disposition": "Context only, no typed candidate. Total combines dissimilar bases, rounded independently; Bank Levy and Surcharge overlap exact earlier £m observations.",
+          "retained_precise_candidate_comparators": [
+            {
+              "group_id": "R110-UKB-FY2024-BANK-TAX",
+              "subject": "UK Banking and wider Financial Services",
+              "period": "2023-04-01/2024-03-31",
+              "value": "1446",
+              "unit": "GBP million",
+              "exact_pointer": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+                "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+                "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+                "json_pointer": "$.records[3]"
+              }
+            },
+            {
+              "group_id": "R113-UKB-NATIVE-FY2024-BANK-TAX",
+              "subject": "UK Banking",
+              "period": "2023-04-01/2024-03-31",
+              "value": "1446",
+              "unit": "GBP million",
+              "exact_pointer": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-113-banking-native-identity-calibration-observations.json",
+                "blob": "6cfe7dadf06cb98b01f52851984a27689d6060a9",
+                "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+                "json_pointer": "$.records[0]"
+              }
+            }
+          ]
+        },
+        {
+          "context_id": "R122-UKB-C-MIXED-TOTAL",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "period_label_cell": "A25",
+          "period_label": "2023-24",
+          "period": "2023-04-01/2024-03-31",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "column_header_cell": "G6",
+          "column_header": "Total",
+          "exact_cell": "G25",
+          "original_displayed_decimal": "38.1",
+          "underlying_ods_numeric_lexeme": "38.1",
+          "disposition": "Context only, no typed candidate. Total combines dissimilar bases, rounded independently; Bank Levy and Surcharge overlap exact earlier £m observations."
+        },
+        {
+          "context_id": "R122-UKB-C-PRECISE-REUSE",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "period_label_cell": "A26",
+          "period_label": "2024-25",
+          "period": "2024-04-01/2025-03-31",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "column_header_cell": "E6",
+          "column_header": "Bank Levy",
+          "exact_cell": "E26",
+          "original_displayed_decimal": "1.3",
+          "underlying_ods_numeric_lexeme": "1.3",
+          "disposition": "Context only, no typed candidate. Total combines dissimilar bases, rounded independently; Bank Levy and Surcharge overlap exact earlier £m observations.",
+          "retained_precise_candidate_comparators": [
+            {
+              "group_id": "R110-UKB-FY2025-BANK-TAX",
+              "subject": "UK Banking and wider Financial Services",
+              "period": "2024-04-01/2025-03-31",
+              "value": "1320",
+              "unit": "GBP million",
+              "exact_pointer": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+                "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+                "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+                "json_pointer": "$.records[4]"
+              }
+            },
+            {
+              "group_id": "R113-UKB-NATIVE-FY2025-BANK-TAX",
+              "subject": "UK Banking",
+              "period": "2024-04-01/2025-03-31",
+              "value": "1320",
+              "unit": "GBP million",
+              "exact_pointer": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-113-banking-native-identity-calibration-observations.json",
+                "blob": "6cfe7dadf06cb98b01f52851984a27689d6060a9",
+                "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+                "json_pointer": "$.records[1]"
+              }
+            }
+          ]
+        },
+        {
+          "context_id": "R122-UKB-C-PRECISE-REUSE",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "period_label_cell": "A26",
+          "period_label": "2024-25",
+          "period": "2024-04-01/2025-03-31",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "column_header_cell": "F6",
+          "column_header": "Bank Surcharge",
+          "exact_cell": "F26",
+          "original_displayed_decimal": "1.0",
+          "underlying_ods_numeric_lexeme": "1",
+          "disposition": "Context only, no typed candidate. Total combines dissimilar bases, rounded independently; Bank Levy and Surcharge overlap exact earlier £m observations.",
+          "retained_precise_candidate_comparators": [
+            {
+              "group_id": "R110-UKB-FY2025-BANK-TAX",
+              "subject": "UK Banking and wider Financial Services",
+              "period": "2024-04-01/2025-03-31",
+              "value": "974",
+              "unit": "GBP million",
+              "exact_pointer": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+                "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+                "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+                "json_pointer": "$.records[4]"
+              }
+            },
+            {
+              "group_id": "R113-UKB-NATIVE-FY2025-BANK-TAX",
+              "subject": "UK Banking",
+              "period": "2024-04-01/2025-03-31",
+              "value": "974",
+              "unit": "GBP million",
+              "exact_pointer": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-113-banking-native-identity-calibration-observations.json",
+                "blob": "6cfe7dadf06cb98b01f52851984a27689d6060a9",
+                "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+                "json_pointer": "$.records[1]"
+              }
+            }
+          ]
+        },
+        {
+          "context_id": "R122-UKB-C-MIXED-TOTAL",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "period_label_cell": "A26",
+          "period_label": "2024-25",
+          "period": "2024-04-01/2025-03-31",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "column_header_cell": "G6",
+          "column_header": "Total",
+          "exact_cell": "G26",
+          "original_displayed_decimal": "36.1",
+          "underlying_ods_numeric_lexeme": "36.1",
+          "disposition": "Context only, no typed candidate. Total combines dissimilar bases, rounded independently; Bank Levy and Surcharge overlap exact earlier £m observations."
+        },
+        {
+          "context_id": "R122-UKB-C-PRECISE-REUSE",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "period_label_cell": "A27",
+          "period_label": "2025-26",
+          "period": "2025-04-01/2026-03-31",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "column_header_cell": "E6",
+          "column_header": "Bank Levy",
+          "exact_cell": "E27",
+          "original_displayed_decimal": "1.4",
+          "underlying_ods_numeric_lexeme": "1.4",
+          "disposition": "Context only, no typed candidate. Total combines dissimilar bases, rounded independently; Bank Levy and Surcharge overlap exact earlier £m observations.",
+          "retained_precise_candidate_comparators": [
+            {
+              "group_id": "R110-UKB-FY2026-BANK-TAX",
+              "subject": "UK Banking and wider Financial Services",
+              "period": "2025-04-01/2026-03-31",
+              "value": "1442",
+              "unit": "GBP million",
+              "exact_pointer": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+                "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+                "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+                "json_pointer": "$.records[5]"
+              }
+            },
+            {
+              "group_id": "R113-UKB-NATIVE-FY2026-BANK-TAX",
+              "subject": "UK Banking",
+              "period": "2025-04-01/2026-03-31",
+              "value": "1442",
+              "unit": "GBP million",
+              "exact_pointer": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-113-banking-native-identity-calibration-observations.json",
+                "blob": "6cfe7dadf06cb98b01f52851984a27689d6060a9",
+                "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+                "json_pointer": "$.records[2]"
+              }
+            }
+          ]
+        },
+        {
+          "context_id": "R122-UKB-C-PRECISE-REUSE",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "period_label_cell": "A27",
+          "period_label": "2025-26",
+          "period": "2025-04-01/2026-03-31",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "column_header_cell": "F6",
+          "column_header": "Bank Surcharge",
+          "exact_cell": "F27",
+          "original_displayed_decimal": "1.2",
+          "underlying_ods_numeric_lexeme": "1.2",
+          "disposition": "Context only, no typed candidate. Total combines dissimilar bases, rounded independently; Bank Levy and Surcharge overlap exact earlier £m observations.",
+          "retained_precise_candidate_comparators": [
+            {
+              "group_id": "R110-UKB-FY2026-BANK-TAX",
+              "subject": "UK Banking and wider Financial Services",
+              "period": "2025-04-01/2026-03-31",
+              "value": "1170",
+              "unit": "GBP million",
+              "exact_pointer": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+                "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+                "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+                "json_pointer": "$.records[5]"
+              }
+            },
+            {
+              "group_id": "R113-UKB-NATIVE-FY2026-BANK-TAX",
+              "subject": "UK Banking",
+              "period": "2025-04-01/2026-03-31",
+              "value": "1170",
+              "unit": "GBP million",
+              "exact_pointer": {
+                "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-113-banking-native-identity-calibration-observations.json",
+                "blob": "6cfe7dadf06cb98b01f52851984a27689d6060a9",
+                "ref": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+                "json_pointer": "$.records[2]"
+              }
+            }
+          ]
+        },
+        {
+          "context_id": "R122-UKB-C-MIXED-TOTAL",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "period_label_cell": "A27",
+          "period_label": "2025-26",
+          "period": "2025-04-01/2026-03-31",
+          "unit_cell": "A1",
+          "original_display_unit": "£ billions",
+          "column_header_cell": "G6",
+          "column_header": "Total",
+          "exact_cell": "G27",
+          "original_displayed_decimal": "39.1",
+          "underlying_ods_numeric_lexeme": "39.1",
+          "disposition": "Context only, no typed candidate. Total combines dissimilar bases, rounded independently; Bank Levy and Surcharge overlap exact earlier £m observations."
+        }
+      ]
+    },
+    {
+      "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS25",
+      "url": "https://assets.publishing.service.gov.uk/media/68cada082fe4b313286ca00b/PAYE__Corporation_Tax__Bank_Payroll_Tax__Bank_Levy_and_Bank_Surcharge_receipts__2025_.ods",
+      "sha256": "1f2afb7c2290e68fed075e88da4f31c32852d9870e2cf4c130aa2c4413c8a886",
+      "publisher": "HM Revenue & Customs (Crown copyright)",
+      "document_title": "PAYE, Corporation Tax, Bank Payroll Tax, Bank Levy and Bank Surcharge receipts (2025)",
+      "document_date": "2025-09-25",
+      "retrieval_date": "2027-01-02",
+      "retrieved_at": "2027-01-02T06:00:48.107255+00:00",
+      "reporting_period": "2020-04-01/2025-03-31 prior-vintage comparator within 2005-06–2024-25 table",
+      "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+      "exact_locator": "Table_1 A1:A3, A4:G4; A20:G24, columns B,D; matched original vintage cells only",
+      "format": "ODS",
+      "media_type": "application/vnd.oasis.opendocument.spreadsheet",
+      "source_status": "candidate_not_admitted",
+      "operation": "Original public source capture, bounded researcher factual extraction or context comparison only; no live Source permission or grant from research.",
+      "rights": {
+        "licence": "Open Government Licence v3.0 except where otherwise stated",
+        "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "publisher_notice_url": "https://www.gov.uk/government/statistics/paye-and-corporate-tax-receipts-from-the-banking-sector-2025",
+        "notice_locator": "GOV.UK publication footer Open Government Licence v3.0; HMRC companion 2026 methodology/bulletin opening Crown copyright and OGL/third-party notice; exact direct attachment listed by same publisher",
+        "exceptions": "No third-party rights flagged for selected publisher tax-table facts in captured notices; OGL exclusions and attribution required; operation/audience/lifecycle independently verified before admission."
+      },
+      "lifecycle": "Exact two HTTP 200 captures stable; no prior URL/hash match in screened register; 2025 vintage comparator only, no current-version substitution; independent original, currentness, operation/purpose/audience, attribution and withdrawal acceptance open; no expiry invented.",
+      "limitations": "Prior historical release, superseded revisions noted for FY2023-24 and 2024-25; context only",
+      "double_capture_stable": true,
+      "raw_capture_bytes": 6041,
+      "http_status": [
+        200,
+        200
+      ],
+      "double_capture_retrieved_at": [
+        "2027-01-02T06:00:48.107255+00:00",
+        "2027-01-02T06:00:48.148905+00:00"
+      ],
+      "double_capture_sha256": [
+        "1f2afb7c2290e68fed075e88da4f31c32852d9870e2cf4c130aa2c4413c8a886",
+        "1f2afb7c2290e68fed075e88da4f31c32852d9870e2cf4c130aa2c4413c8a886"
+      ],
+      "content_disposition": "inline; filename=\"PAYE__Corporation_Tax__Bank_Payroll_Tax__Bank_Levy_and_Bank_Surcharge_receipts__2025_.ods\"",
+      "last_modified_transport_only": "Wed, 17 Sep 2025 15:55:52 GMT",
+      "prior_screen_matches": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "selectors": [
+        {
+          "context_id": "R122-UKB-C-VINTAGE",
+          "current_group_id": "R122-UKB-F-PAYE-FY2021",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "original_display_unit": "£ billions",
+          "year_cell": "A20",
+          "period_label": "2020-21",
+          "period": "2020-04-01/2021-03-31",
+          "column_header_cell": "B4",
+          "column_header": "PAYE",
+          "exact_cell": "B20",
+          "original_displayed_decimal_2025_vintage": "20.8",
+          "underlying_ods_numeric_lexeme": "20.8",
+          "current_2026_displayed_decimal": "20.8",
+          "current_2026_cell": "B22",
+          "disposition": "Historical publisher comparator only; no separate re-authored fact."
+        },
+        {
+          "context_id": "R122-UKB-C-VINTAGE",
+          "current_group_id": "R122-UKB-F-CT-FY2021",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "original_display_unit": "£ billions",
+          "year_cell": "A20",
+          "period_label": "2020-21",
+          "period": "2020-04-01/2021-03-31",
+          "column_header_cell": "D4",
+          "column_header": "Corporation Tax",
+          "exact_cell": "D20",
+          "original_displayed_decimal_2025_vintage": "4.1",
+          "underlying_ods_numeric_lexeme": "4.0999999999999996",
+          "current_2026_displayed_decimal": "4.1",
+          "current_2026_cell": "D22",
+          "disposition": "Historical publisher comparator only; no separate re-authored fact."
+        },
+        {
+          "context_id": "R122-UKB-C-VINTAGE",
+          "current_group_id": "R122-UKB-F-PAYE-FY2022",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "original_display_unit": "£ billions",
+          "year_cell": "A21",
+          "period_label": "2021-22",
+          "period": "2021-04-01/2022-03-31",
+          "column_header_cell": "B4",
+          "column_header": "PAYE",
+          "exact_cell": "B21",
+          "original_displayed_decimal_2025_vintage": "21.9",
+          "underlying_ods_numeric_lexeme": "21.9",
+          "current_2026_displayed_decimal": "21.9",
+          "current_2026_cell": "B23",
+          "disposition": "Historical publisher comparator only; no separate re-authored fact."
+        },
+        {
+          "context_id": "R122-UKB-C-VINTAGE",
+          "current_group_id": "R122-UKB-F-CT-FY2022",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "original_display_unit": "£ billions",
+          "year_cell": "A21",
+          "period_label": "2021-22",
+          "period": "2021-04-01/2022-03-31",
+          "column_header_cell": "D4",
+          "column_header": "Corporation Tax",
+          "exact_cell": "D21",
+          "original_displayed_decimal_2025_vintage": "5.5",
+          "underlying_ods_numeric_lexeme": "5.5",
+          "current_2026_displayed_decimal": "5.5",
+          "current_2026_cell": "D23",
+          "disposition": "Historical publisher comparator only; no separate re-authored fact."
+        },
+        {
+          "context_id": "R122-UKB-C-VINTAGE",
+          "current_group_id": "R122-UKB-F-PAYE-FY2023",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "original_display_unit": "£ billions",
+          "year_cell": "A22",
+          "period_label": "2022-23",
+          "period": "2022-04-01/2023-03-31",
+          "column_header_cell": "B4",
+          "column_header": "PAYE",
+          "exact_cell": "B22",
+          "original_displayed_decimal_2025_vintage": "22.9",
+          "underlying_ods_numeric_lexeme": "22.9",
+          "current_2026_displayed_decimal": "22.9",
+          "current_2026_cell": "B24",
+          "disposition": "Historical publisher comparator only; no separate re-authored fact."
+        },
+        {
+          "context_id": "R122-UKB-C-VINTAGE",
+          "current_group_id": "R122-UKB-F-CT-FY2023",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "original_display_unit": "£ billions",
+          "year_cell": "A22",
+          "period_label": "2022-23",
+          "period": "2022-04-01/2023-03-31",
+          "column_header_cell": "D4",
+          "column_header": "Corporation Tax",
+          "exact_cell": "D22",
+          "original_displayed_decimal_2025_vintage": "7.0",
+          "underlying_ods_numeric_lexeme": "7",
+          "current_2026_displayed_decimal": "7.0",
+          "current_2026_cell": "D24",
+          "disposition": "Historical publisher comparator only; no separate re-authored fact."
+        },
+        {
+          "context_id": "R122-UKB-C-VINTAGE",
+          "current_group_id": "R122-UKB-F-PAYE-FY2024",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "original_display_unit": "£ billions",
+          "year_cell": "A23",
+          "period_label": "2023-24",
+          "period": "2023-04-01/2024-03-31",
+          "column_header_cell": "B4",
+          "column_header": "PAYE",
+          "exact_cell": "B23",
+          "original_displayed_decimal_2025_vintage": "24.9",
+          "underlying_ods_numeric_lexeme": "24.9",
+          "current_2026_displayed_decimal": "25.3",
+          "current_2026_cell": "B25",
+          "disposition": "Historical publisher comparator only; no separate re-authored fact."
+        },
+        {
+          "context_id": "R122-UKB-C-VINTAGE",
+          "current_group_id": "R122-UKB-F-CT-FY2024",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "original_display_unit": "£ billions",
+          "year_cell": "A23",
+          "period_label": "2023-24",
+          "period": "2023-04-01/2024-03-31",
+          "column_header_cell": "D4",
+          "column_header": "Corporation Tax",
+          "exact_cell": "D23",
+          "original_displayed_decimal_2025_vintage": "9.4",
+          "underlying_ods_numeric_lexeme": "9.4",
+          "current_2026_displayed_decimal": "9.9",
+          "current_2026_cell": "D25",
+          "disposition": "Historical publisher comparator only; no separate re-authored fact."
+        },
+        {
+          "context_id": "R122-UKB-C-VINTAGE",
+          "current_group_id": "R122-UKB-F-PAYE-FY2025",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "original_display_unit": "£ billions",
+          "year_cell": "A24",
+          "period_label": "2024-25",
+          "period": "2024-04-01/2025-03-31",
+          "column_header_cell": "B4",
+          "column_header": "PAYE",
+          "exact_cell": "B24",
+          "original_displayed_decimal_2025_vintage": "24.1",
+          "underlying_ods_numeric_lexeme": "24.1",
+          "current_2026_displayed_decimal": "24.4",
+          "current_2026_cell": "B26",
+          "disposition": "Historical publisher comparator only; no separate re-authored fact."
+        },
+        {
+          "context_id": "R122-UKB-C-VINTAGE",
+          "current_group_id": "R122-UKB-F-CT-FY2025",
+          "sheet": "Table_1",
+          "table_title_cell": "A1",
+          "table_title": "Table 1: Tax Receipts from the Banking Sector (Amounts in £ billions)",
+          "original_display_unit": "£ billions",
+          "year_cell": "A24",
+          "period_label": "2024-25",
+          "period": "2024-04-01/2025-03-31",
+          "column_header_cell": "D4",
+          "column_header": "Corporation Tax",
+          "exact_cell": "D24",
+          "original_displayed_decimal_2025_vintage": "8.8",
+          "underlying_ods_numeric_lexeme": "8.8000000000000007",
+          "current_2026_displayed_decimal": "9.4",
+          "current_2026_cell": "D26",
+          "disposition": "Historical publisher comparator only; no separate re-authored fact."
+        }
+      ]
+    },
+    {
+      "source_id": "R122-UKB-S-HMRC-PAYE-CT-LAND26",
+      "url": "https://www.gov.uk/government/statistics/paye-and-corporate-tax-receipts-from-the-banking-sector-2026",
+      "sha256": "02dc88bc65ccd1f48e2f751a170fb43d897ed8141f7c8d6a1ba513cd43cd124c",
+      "publisher": "HM Revenue & Customs (Crown copyright)",
+      "document_title": "PAYE and corporate tax receipts from the banking sector: 2026",
+      "document_date": "2026-10-01",
+      "retrieval_date": "2027-01-02",
+      "retrieved_at": "2027-01-02T06:00:36.117205+00:00",
+      "reporting_period": "2005-06–2025-26",
+      "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+      "exact_locator": "Documents ODS attachment; Details outturn coverage, From HMRC, Published; footer Open Government Licence v3.0",
+      "format": "HTML",
+      "media_type": "text/html; charset=utf-8",
+      "source_status": "candidate_not_admitted",
+      "operation": "Original public source capture, bounded researcher factual extraction or context comparison only; no live Source permission or grant from research.",
+      "rights": {
+        "licence": "Open Government Licence v3.0 except where otherwise stated",
+        "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "publisher_notice_url": "https://www.gov.uk/government/statistics/paye-and-corporate-tax-receipts-from-the-banking-sector-2026",
+        "notice_locator": "GOV.UK publication footer Open Government Licence v3.0; HMRC companion 2026 methodology/bulletin opening Crown copyright and OGL/third-party notice; exact direct attachment listed by same publisher",
+        "exceptions": "No third-party rights flagged for selected publisher tax-table facts in captured notices; OGL exclusions and attribution required; operation/audience/lifecycle independently verified before admission."
+      },
+      "lifecycle": "Exact two HTTP 200 captures stable; no prior URL/hash match in screened register; 2025 vintage comparator only, no current-version substitution; independent original, currentness, operation/purpose/audience, attribution and withdrawal acceptance open; no expiry invented.",
+      "limitations": "Publication/rights and exact link; not closed factual group",
+      "double_capture_stable": true,
+      "raw_capture_bytes": 73029,
+      "http_status": [
+        200,
+        200
+      ],
+      "double_capture_retrieved_at": [
+        "2027-01-02T06:00:36.117205+00:00",
+        "2027-01-02T06:00:36.116983+00:00"
+      ],
+      "double_capture_sha256": [
+        "02dc88bc65ccd1f48e2f751a170fb43d897ed8141f7c8d6a1ba513cd43cd124c",
+        "02dc88bc65ccd1f48e2f751a170fb43d897ed8141f7c8d6a1ba513cd43cd124c"
+      ],
+      "content_disposition": null,
+      "last_modified_transport_only": null,
+      "prior_screen_matches": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "selectors": []
+    },
+    {
+      "source_id": "R122-UKB-S-HMRC-PAYE-CT-LAND25",
+      "url": "https://www.gov.uk/government/statistics/paye-and-corporate-tax-receipts-from-the-banking-sector-2025",
+      "sha256": "3dffaca76cbfc23155128ebeb9964a268d7bb8d6c10c8ff7a844cc31ec6a1450",
+      "publisher": "HM Revenue & Customs (Crown copyright)",
+      "document_title": "PAYE and corporate tax receipts from the banking sector: 2025",
+      "document_date": "2025-09-25",
+      "retrieval_date": "2027-01-02",
+      "retrieved_at": "2027-01-02T06:00:39.908712+00:00",
+      "reporting_period": "2005-06–2024-25",
+      "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+      "exact_locator": "Documents ODS attachment; Details outturn coverage, From HMRC, Published; footer Open Government Licence v3.0",
+      "format": "HTML",
+      "media_type": "text/html; charset=utf-8",
+      "source_status": "candidate_not_admitted",
+      "operation": "Original public source capture, bounded researcher factual extraction or context comparison only; no live Source permission or grant from research.",
+      "rights": {
+        "licence": "Open Government Licence v3.0 except where otherwise stated",
+        "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "publisher_notice_url": "https://www.gov.uk/government/statistics/paye-and-corporate-tax-receipts-from-the-banking-sector-2025",
+        "notice_locator": "GOV.UK publication footer Open Government Licence v3.0; HMRC companion 2026 methodology/bulletin opening Crown copyright and OGL/third-party notice; exact direct attachment listed by same publisher",
+        "exceptions": "No third-party rights flagged for selected publisher tax-table facts in captured notices; OGL exclusions and attribution required; operation/audience/lifecycle independently verified before admission."
+      },
+      "lifecycle": "Exact two HTTP 200 captures stable; no prior URL/hash match in screened register; 2025 vintage comparator only, no current-version substitution; independent original, currentness, operation/purpose/audience, attribution and withdrawal acceptance open; no expiry invented.",
+      "limitations": "Prior historical publication/rights and link; no closed factual group",
+      "double_capture_stable": true,
+      "raw_capture_bytes": 74404,
+      "http_status": [
+        200,
+        200
+      ],
+      "double_capture_retrieved_at": [
+        "2027-01-02T06:00:39.908712+00:00",
+        "2027-01-02T06:00:39.905452+00:00"
+      ],
+      "double_capture_sha256": [
+        "3dffaca76cbfc23155128ebeb9964a268d7bb8d6c10c8ff7a844cc31ec6a1450",
+        "3dffaca76cbfc23155128ebeb9964a268d7bb8d6c10c8ff7a844cc31ec6a1450"
+      ],
+      "content_disposition": null,
+      "last_modified_transport_only": null,
+      "prior_screen_matches": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "selectors": []
+    },
+    {
+      "source_id": "R122-UKB-S-HMRC-PAYE-CT-METHOD26",
+      "url": "https://www.gov.uk/government/statistics/paye-and-corporate-tax-receipts-from-the-banking-sector-2026/background-information-for-paye-and-corporate-tax-receipts-from-the-banking-sector-2026",
+      "sha256": "c2b8243fa3527da3313cd18c3ca235354017cd1dd2f1d09f7e42799529636d08",
+      "publisher": "HM Revenue & Customs (Crown copyright)",
+      "document_title": "Background information for PAYE and corporate tax receipts from the banking sector (2026)",
+      "document_date": "2026-10-01",
+      "retrieval_date": "2027-01-02",
+      "retrieved_at": "2027-01-02T06:00:36.161272+00:00",
+      "reporting_period": "Annual release, scope/coverage and historical method dates",
+      "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+      "exact_locator": "Opening copyright/coverage, §§1.1–1.4, 1.8–1.10, 2.1–2.2; Appendix B tax rates as context",
+      "format": "HTML",
+      "media_type": "text/html; charset=utf-8",
+      "source_status": "candidate_not_admitted",
+      "operation": "Original public source capture, bounded researcher factual extraction or context comparison only; no live Source permission or grant from research.",
+      "rights": {
+        "licence": "Open Government Licence v3.0 except where otherwise stated",
+        "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "publisher_notice_url": "https://www.gov.uk/government/statistics/paye-and-corporate-tax-receipts-from-the-banking-sector-2026",
+        "notice_locator": "GOV.UK publication footer Open Government Licence v3.0; HMRC companion 2026 methodology/bulletin opening Crown copyright and OGL/third-party notice; exact direct attachment listed by same publisher",
+        "exceptions": "No third-party rights flagged for selected publisher tax-table facts in captured notices; OGL exclusions and attribution required; operation/audience/lifecycle independently verified before admission."
+      },
+      "lifecycle": "Exact two HTTP 200 captures stable; no prior URL/hash match in screened register; 2025 vintage comparator only, no current-version substitution; independent original, currentness, operation/purpose/audience, attribution and withdrawal acceptance open; no expiry invented.",
+      "limitations": "Definition; basis, rounding and gaps; no new statutory or causal model conclusion",
+      "double_capture_stable": true,
+      "raw_capture_bytes": 173491,
+      "http_status": [
+        200,
+        200
+      ],
+      "double_capture_retrieved_at": [
+        "2027-01-02T06:00:36.161272+00:00",
+        "2027-01-02T06:00:36.113368+00:00"
+      ],
+      "double_capture_sha256": [
+        "c2b8243fa3527da3313cd18c3ca235354017cd1dd2f1d09f7e42799529636d08",
+        "c2b8243fa3527da3313cd18c3ca235354017cd1dd2f1d09f7e42799529636d08"
+      ],
+      "content_disposition": null,
+      "last_modified_transport_only": null,
+      "prior_screen_matches": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "selectors": []
+    },
+    {
+      "source_id": "R122-UKB-S-HMRC-PAYE-CT-BULLETIN26",
+      "url": "https://www.gov.uk/government/statistics/paye-and-corporate-tax-receipts-from-the-banking-sector-2026/paye-corporation-tax-bank-payroll-tax-bank-levy-and-bank-surcharge-receipts-2026",
+      "sha256": "35c2b60804f9cb40fa3c89d19930d9dd1001cbebe2c0cd2c03b5f2cb1347a60a",
+      "publisher": "HM Revenue & Customs (Crown copyright)",
+      "document_title": "PAYE, Corporation Tax, Bank Payroll Tax, Bank Levy and Bank Surcharge receipts (2026)",
+      "document_date": "2026-10-01",
+      "retrieval_date": "2027-01-02",
+      "retrieved_at": "2027-01-02T06:00:36.737301+00:00",
+      "reporting_period": "2005-06–2025-26, latest year commentary",
+      "scope": "UK; HMRC Bank Surcharge-eligible potential population; banking groups incl inseparable non-banking activities, banking-only companies in predominantly non-banking groups, standalone banking companies otherwise",
+      "exact_locator": "Opening copyright/coverage, §§1–4, especially §4 receipts commentary and §§4.1–4.4",
+      "format": "HTML",
+      "media_type": "text/html; charset=utf-8",
+      "source_status": "candidate_not_admitted",
+      "operation": "Original public source capture, bounded researcher factual extraction or context comparison only; no live Source permission or grant from research.",
+      "rights": {
+        "licence": "Open Government Licence v3.0 except where otherwise stated",
+        "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "publisher_notice_url": "https://www.gov.uk/government/statistics/paye-and-corporate-tax-receipts-from-the-banking-sector-2026",
+        "notice_locator": "GOV.UK publication footer Open Government Licence v3.0; HMRC companion 2026 methodology/bulletin opening Crown copyright and OGL/third-party notice; exact direct attachment listed by same publisher",
+        "exceptions": "No third-party rights flagged for selected publisher tax-table facts in captured notices; OGL exclusions and attribution required; operation/audience/lifecycle independently verified before admission."
+      },
+      "lifecycle": "Exact two HTTP 200 captures stable; no prior URL/hash match in screened register; 2025 vintage comparator only, no current-version substitution; independent original, currentness, operation/purpose/audience, attribution and withdrawal acceptance open; no expiry invented.",
+      "limitations": "Reported official interpretation and caveats; not exact ODS cell source of closed rows",
+      "double_capture_stable": true,
+      "raw_capture_bytes": 101058,
+      "http_status": [
+        200,
+        200
+      ],
+      "double_capture_retrieved_at": [
+        "2027-01-02T06:00:36.737301+00:00",
+        "2027-01-02T06:00:36.745356+00:00"
+      ],
+      "double_capture_sha256": [
+        "35c2b60804f9cb40fa3c89d19930d9dd1001cbebe2c0cd2c03b5f2cb1347a60a",
+        "35c2b60804f9cb40fa3c89d19930d9dd1001cbebe2c0cd2c03b5f2cb1347a60a"
+      ],
+      "content_disposition": null,
+      "last_modified_transport_only": null,
+      "prior_screen_matches": {
+        "pairs": 0,
+        "cross": 0,
+        "holds": 0
+      },
+      "selectors": []
+    }
+  ],
+  "capture_attempts": []
+}

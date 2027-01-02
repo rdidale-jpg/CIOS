@@ -1,0 +1,762 @@
+{
+  "run_index": 124,
+  "status": "author QA; not independent semantic plan or proof",
+  "per_strand": {
+    "industry": {
+      "metric_positions": 67,
+      "selector_coverage": 67,
+      "raw_repeat_revision_source_count": 3,
+      "checks": "Researcher exact locator/value and arithmetic verification; not reviewer semantic acceptance."
+    },
+    "hmrc": {
+      "metric_positions": 12,
+      "selector_coverage": 12,
+      "raw_repeat_revision_source_count": 4,
+      "checks": "Researcher exact locator/value and arithmetic verification; not reviewer semantic acceptance."
+    },
+    "defra": {
+      "metric_positions": 13,
+      "selector_coverage": 13,
+      "raw_repeat_revision_source_count": 21,
+      "checks": "Researcher exact locator/value and arithmetic verification; not reviewer semantic acceptance."
+    }
+  },
+  "checks": [
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMO-ACCRUAL",
+      "predicate": "staff_costs",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMO-ACCRUAL",
+      "predicate": "purchase_of_goods_and_services",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMO-ACCRUAL",
+      "predicate": "issuance_and_transaction_costs",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMO-ACCRUAL",
+      "predicate": "depreciation_and_impairment_charges",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMO-ACCRUAL",
+      "predicate": "provision_movement",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMO-ACCRUAL",
+      "predicate": "total_operating_expenditure",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMO-ACCRUAL",
+      "predicate": "operating_income",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMO-ACCRUAL",
+      "predicate": "net_operating_expenditure",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMO-ACCRUAL",
+      "predicate": "finance_expense",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMO-ACCRUAL",
+      "predicate": "net_expenditure",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMO-CASH",
+      "predicate": "net_cash_from_operating_activities",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMO-CASH",
+      "predicate": "purchase_of_property_plant_and_equipment",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMO-CASH",
+      "predicate": "purchase_of_intangibles",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMO-CASH",
+      "predicate": "net_cash_from_investing_activities",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMO-CASH",
+      "predicate": "cash_flow_from_leases",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMO-CASH",
+      "predicate": "funding_from_hm_treasury",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMO-CASH",
+      "predicate": "net_financing_cash_flows",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMO-FTE",
+      "predicate": "workforce_fte",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMA-ACCRUAL",
+      "predicate": "interest_income",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMA-ACCRUAL",
+      "predicate": "interest_expense",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMA-ACCRUAL",
+      "predicate": "net_interest_income",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMA-ACCRUAL",
+      "predicate": "other_gains_and_losses",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2024-DMA-ACCRUAL",
+      "predicate": "surplus_for_the_year",
+      "source_id": "R124-UKG-S-dmo24",
+      "source_original_sha256": "ae11ecd8a35196a8f1278e43874a38a027c1db3737a2ef01ca8c9ca322046bfa",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMO-ACCRUAL",
+      "predicate": "staff_costs",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMO-ACCRUAL",
+      "predicate": "purchase_of_goods_and_services",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMO-ACCRUAL",
+      "predicate": "issuance_and_transaction_costs",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMO-ACCRUAL",
+      "predicate": "depreciation_and_impairment_charges",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMO-ACCRUAL",
+      "predicate": "provision_movement",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMO-ACCRUAL",
+      "predicate": "total_operating_expenditure",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMO-ACCRUAL",
+      "predicate": "operating_income",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMO-ACCRUAL",
+      "predicate": "net_operating_expenditure",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMO-ACCRUAL",
+      "predicate": "finance_expense",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMO-ACCRUAL",
+      "predicate": "net_expenditure",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMO-CASH",
+      "predicate": "net_cash_from_operating_activities",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMO-CASH",
+      "predicate": "purchase_of_intangibles",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMO-CASH",
+      "predicate": "net_cash_from_investing_activities",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMO-CASH",
+      "predicate": "cash_flow_from_leases",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMO-CASH",
+      "predicate": "funding_from_hm_treasury",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMO-CASH",
+      "predicate": "net_financing_cash_flows",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMO-FTE",
+      "predicate": "workforce_fte",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMA-ACCRUAL",
+      "predicate": "interest_income",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMA-ACCRUAL",
+      "predicate": "interest_expense",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMA-ACCRUAL",
+      "predicate": "net_interest_income",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2025-DMA-ACCRUAL",
+      "predicate": "surplus_for_the_year",
+      "source_id": "R124-UKG-S-dmo25",
+      "source_original_sha256": "d86f2e6f24bf4ac05066a19dcd633f4361cb3361168a3718005593e41245e6ab",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMO-ACCRUAL",
+      "predicate": "staff_costs",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMO-ACCRUAL",
+      "predicate": "purchase_of_goods_and_services",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMO-ACCRUAL",
+      "predicate": "issuance_and_transaction_costs",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMO-ACCRUAL",
+      "predicate": "depreciation_and_amortisation_charges",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMO-ACCRUAL",
+      "predicate": "provision_movement",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMO-ACCRUAL",
+      "predicate": "total_operating_expenditure",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMO-ACCRUAL",
+      "predicate": "operating_income",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMO-ACCRUAL",
+      "predicate": "net_operating_expenditure",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMO-ACCRUAL",
+      "predicate": "finance_expense",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMO-ACCRUAL",
+      "predicate": "net_expenditure",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMO-CASH",
+      "predicate": "net_cash_from_operating_activities",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMO-CASH",
+      "predicate": "purchase_of_property_plant_and_equipment",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMO-CASH",
+      "predicate": "purchase_of_intangibles",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMO-CASH",
+      "predicate": "net_cash_from_investing_activities",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMO-CASH",
+      "predicate": "cash_flow_from_leases",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMO-CASH",
+      "predicate": "funding_from_hm_treasury",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMO-CASH",
+      "predicate": "net_financing_cash_flows",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMO-FTE",
+      "predicate": "workforce_fte",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMA-ACCRUAL",
+      "predicate": "interest_income",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMA-ACCRUAL",
+      "predicate": "interest_expense",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMA-ACCRUAL",
+      "predicate": "net_interest_income",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMA-ACCRUAL",
+      "predicate": "other_gains_and_losses",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "industry",
+      "group_id": "R124-UKG-G-FY2026-DMA-ACCRUAL",
+      "predicate": "surplus_for_the_year",
+      "source_id": "R124-UKG-S-dmo26",
+      "source_original_sha256": "1be3da306f8146e2adc0dd0bbc7049c7d52692817e9034959c7c4ff33e13ed6c",
+      "author_check": "PDF current-year column and original printed label/amount verified; signed integer source unit conversion rechecked."
+    },
+    {
+      "mission": "hmrc",
+      "group_id": "R124-HMRC-ECS-FEE-2020",
+      "predicate": "supervision_fee_income",
+      "source_id": "R124-HMRC-S-ECS",
+      "source_original_sha256": "35ff902ac6fa03e385e2bd06bedbc91373130caff1a04961750c24b73edc50ab",
+      "author_check": "HTML heading and exact original table row/column verified; integer value and reported unit scale arithmetic."
+    },
+    {
+      "mission": "hmrc",
+      "group_id": "R124-HMRC-ECS-FTE-2020",
+      "predicate": "workforce_fte",
+      "source_id": "R124-HMRC-S-ECS",
+      "source_original_sha256": "35ff902ac6fa03e385e2bd06bedbc91373130caff1a04961750c24b73edc50ab",
+      "author_check": "HTML heading and exact original table row/column verified; integer value and reported unit scale arithmetic."
+    },
+    {
+      "mission": "hmrc",
+      "group_id": "R124-HMRC-ECS-FEE-2021",
+      "predicate": "supervision_fee_income",
+      "source_id": "R124-HMRC-S-ECS",
+      "source_original_sha256": "35ff902ac6fa03e385e2bd06bedbc91373130caff1a04961750c24b73edc50ab",
+      "author_check": "HTML heading and exact original table row/column verified; integer value and reported unit scale arithmetic."
+    },
+    {
+      "mission": "hmrc",
+      "group_id": "R124-HMRC-ECS-FTE-2021",
+      "predicate": "workforce_fte",
+      "source_id": "R124-HMRC-S-ECS",
+      "source_original_sha256": "35ff902ac6fa03e385e2bd06bedbc91373130caff1a04961750c24b73edc50ab",
+      "author_check": "HTML heading and exact original table row/column verified; integer value and reported unit scale arithmetic."
+    },
+    {
+      "mission": "hmrc",
+      "group_id": "R124-HMRC-ECS-FEE-2022",
+      "predicate": "supervision_fee_income",
+      "source_id": "R124-HMRC-S-ECS",
+      "source_original_sha256": "35ff902ac6fa03e385e2bd06bedbc91373130caff1a04961750c24b73edc50ab",
+      "author_check": "HTML heading and exact original table row/column verified; integer value and reported unit scale arithmetic."
+    },
+    {
+      "mission": "hmrc",
+      "group_id": "R124-HMRC-ECS-FTE-2022",
+      "predicate": "workforce_fte",
+      "source_id": "R124-HMRC-S-ECS",
+      "source_original_sha256": "35ff902ac6fa03e385e2bd06bedbc91373130caff1a04961750c24b73edc50ab",
+      "author_check": "HTML heading and exact original table row/column verified; integer value and reported unit scale arithmetic."
+    },
+    {
+      "mission": "hmrc",
+      "group_id": "R124-HMRC-ECS-FEE-2023",
+      "predicate": "supervision_fee_income",
+      "source_id": "R124-HMRC-S-ECS",
+      "source_original_sha256": "35ff902ac6fa03e385e2bd06bedbc91373130caff1a04961750c24b73edc50ab",
+      "author_check": "HTML heading and exact original table row/column verified; integer value and reported unit scale arithmetic."
+    },
+    {
+      "mission": "hmrc",
+      "group_id": "R124-HMRC-ECS-FTE-2023",
+      "predicate": "workforce_fte",
+      "source_id": "R124-HMRC-S-ECS",
+      "source_original_sha256": "35ff902ac6fa03e385e2bd06bedbc91373130caff1a04961750c24b73edc50ab",
+      "author_check": "HTML heading and exact original table row/column verified; integer value and reported unit scale arithmetic."
+    },
+    {
+      "mission": "hmrc",
+      "group_id": "R124-HMRC-ECS-FEE-2024",
+      "predicate": "supervision_fee_income",
+      "source_id": "R124-HMRC-S-ECS",
+      "source_original_sha256": "35ff902ac6fa03e385e2bd06bedbc91373130caff1a04961750c24b73edc50ab",
+      "author_check": "HTML heading and exact original table row/column verified; integer value and reported unit scale arithmetic."
+    },
+    {
+      "mission": "hmrc",
+      "group_id": "R124-HMRC-ECS-FTE-2024",
+      "predicate": "workforce_fte",
+      "source_id": "R124-HMRC-S-ECS",
+      "source_original_sha256": "35ff902ac6fa03e385e2bd06bedbc91373130caff1a04961750c24b73edc50ab",
+      "author_check": "HTML heading and exact original table row/column verified; integer value and reported unit scale arithmetic."
+    },
+    {
+      "mission": "hmrc",
+      "group_id": "R124-HMRC-ECS-PEN-2022",
+      "predicate": "penalties_issued_value",
+      "source_id": "R124-HMRC-S-ECS",
+      "source_original_sha256": "35ff902ac6fa03e385e2bd06bedbc91373130caff1a04961750c24b73edc50ab",
+      "author_check": "HTML heading and exact original table row/column verified; integer value and reported unit scale arithmetic."
+    },
+    {
+      "mission": "hmrc",
+      "group_id": "R124-HMRC-ECS-PEN-2023",
+      "predicate": "penalties_issued_value",
+      "source_id": "R124-HMRC-S-ECS",
+      "source_original_sha256": "35ff902ac6fa03e385e2bd06bedbc91373130caff1a04961750c24b73edc50ab",
+      "author_check": "HTML heading and exact original table row/column verified; integer value and reported unit scale arithmetic."
+    },
+    {
+      "mission": "defra",
+      "group_id": "R124-D-CY24-FOI",
+      "predicate": "service_timeliness_rate",
+      "source_id": "R124-D-S-FOIT25",
+      "source_original_sha256": "3fee709bf5a68796e43778b92f8e9e8ba9148a89235d92aec263f7e3984d081a",
+      "author_check": "Exact ODS sheet/cell, original displayed literal and numeric underlying agree; original source unit, subject row and canonical decimal rechecked."
+    },
+    {
+      "mission": "defra",
+      "group_id": "R124-D-CY25-FOI",
+      "predicate": "service_timeliness_rate",
+      "source_id": "R124-D-S-FOIT25",
+      "source_original_sha256": "3fee709bf5a68796e43778b92f8e9e8ba9148a89235d92aec263f7e3984d081a",
+      "author_check": "Exact ODS sheet/cell, original displayed literal and numeric underlying agree; original source unit, subject row and canonical decimal rechecked."
+    },
+    {
+      "mission": "defra",
+      "group_id": "R124-D-CY26Q1-FOI",
+      "predicate": "service_timeliness_rate",
+      "source_id": "R124-D-S-FOIT26Q3",
+      "source_original_sha256": "4f2ff1b16c233f893734da230eb95267f3034db728f9dcd01b4ad8ff203d8d02",
+      "author_check": "Exact ODS sheet/cell, original displayed literal and numeric underlying agree; original source unit, subject row and canonical decimal rechecked."
+    },
+    {
+      "mission": "defra",
+      "group_id": "R124-D-CY26Q2-FOI",
+      "predicate": "service_timeliness_rate",
+      "source_id": "R124-D-S-FOIT26Q3",
+      "source_original_sha256": "4f2ff1b16c233f893734da230eb95267f3034db728f9dcd01b4ad8ff203d8d02",
+      "author_check": "Exact ODS sheet/cell, original displayed literal and numeric underlying agree; original source unit, subject row and canonical decimal rechecked."
+    },
+    {
+      "mission": "defra",
+      "group_id": "R124-D-CY26Q3-FOI",
+      "predicate": "service_timeliness_rate",
+      "source_id": "R124-D-S-FOIT26Q3",
+      "source_original_sha256": "4f2ff1b16c233f893734da230eb95267f3034db728f9dcd01b4ad8ff203d8d02",
+      "author_check": "Exact ODS sheet/cell, original displayed literal and numeric underlying agree; original source unit, subject row and canonical decimal rechecked."
+    },
+    {
+      "mission": "defra",
+      "group_id": "R124-D-CY23-MPCOR",
+      "predicate": "service_timeliness_rate",
+      "source_id": "R124-D-S-CORB23",
+      "source_original_sha256": "fb19a579e8810d309507a700eaf57ae819c9a21f4689f14df16d8ac6ae81a66f",
+      "author_check": "HTML exact main table row, year/quarter subject anchor, column value and denominator displayed count independently reread by researcher; use displayed percentage without reconstructed numerator."
+    },
+    {
+      "mission": "defra",
+      "group_id": "R124-D-CY24-MPCOR",
+      "predicate": "service_timeliness_rate",
+      "source_id": "R124-D-S-CORB24",
+      "source_original_sha256": "acf111b75bde0f1d65a6eaac1f43e20f6c353945a75926d3c5bbc9d3799f213d",
+      "author_check": "HTML exact main table row, year/quarter subject anchor, column value and denominator displayed count independently reread by researcher; use displayed percentage without reconstructed numerator."
+    },
+    {
+      "mission": "defra",
+      "group_id": "R124-D-CY25-MPCOR",
+      "predicate": "service_timeliness_rate",
+      "source_id": "R124-D-S-CORB25",
+      "source_original_sha256": "ba5f41fa415f52ea869da26f28853d095cc94334cae58b07f138677188320469",
+      "author_check": "HTML exact main table row, year/quarter subject anchor, column value and denominator displayed count independently reread by researcher; use displayed percentage without reconstructed numerator."
+    },
+    {
+      "mission": "defra",
+      "group_id": "R124-D-CY25Q1-MPCOR",
+      "predicate": "service_timeliness_rate",
+      "source_id": "R124-D-S-CORB25",
+      "source_original_sha256": "ba5f41fa415f52ea869da26f28853d095cc94334cae58b07f138677188320469",
+      "author_check": "HTML exact main table row, year/quarter subject anchor, column value and denominator displayed count independently reread by researcher; use displayed percentage without reconstructed numerator."
+    },
+    {
+      "mission": "defra",
+      "group_id": "R124-D-CY25Q2-MPCOR",
+      "predicate": "service_timeliness_rate",
+      "source_id": "R124-D-S-CORB25",
+      "source_original_sha256": "ba5f41fa415f52ea869da26f28853d095cc94334cae58b07f138677188320469",
+      "author_check": "HTML exact main table row, year/quarter subject anchor, column value and denominator displayed count independently reread by researcher; use displayed percentage without reconstructed numerator."
+    },
+    {
+      "mission": "defra",
+      "group_id": "R124-D-CY25Q3-MPCOR",
+      "predicate": "service_timeliness_rate",
+      "source_id": "R124-D-S-CORB25",
+      "source_original_sha256": "ba5f41fa415f52ea869da26f28853d095cc94334cae58b07f138677188320469",
+      "author_check": "HTML exact main table row, year/quarter subject anchor, column value and denominator displayed count independently reread by researcher; use displayed percentage without reconstructed numerator."
+    },
+    {
+      "mission": "defra",
+      "group_id": "R124-D-CY25Q4-MPCOR",
+      "predicate": "service_timeliness_rate",
+      "source_id": "R124-D-S-CORB25",
+      "source_original_sha256": "ba5f41fa415f52ea869da26f28853d095cc94334cae58b07f138677188320469",
+      "author_check": "HTML exact main table row, year/quarter subject anchor, column value and denominator displayed count independently reread by researcher; use displayed percentage without reconstructed numerator."
+    },
+    {
+      "mission": "defra",
+      "group_id": "R124-D-FY26-SICK-AWDL",
+      "predicate": "working_days_lost",
+      "source_id": "R124-D-S-SICKT26",
+      "source_original_sha256": "cc679963254019dee6a5be9f68eddeea5256dc6fb6a142039453d0a5fcd00bab",
+      "author_check": "Exact ODS sheet/cell, original displayed literal and numeric underlying agree; original source unit, subject row and canonical decimal rechecked."
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "verified_main": "c8d4d65f2eb019dcda2a61a0d98295c695c4c923",
+  "official_J_weight": {
+    "basis": "2024 UK CVM GDP output weights per thousand, exact P6.1 HTML series",
+    "parent": 65.8,
+    "children": {
+      "J58": 5.2,
+      "J59–60": 9.0,
+      "J61": 13.7,
+      "J62": 31.6,
+      "J63": 6.3
+    },
+    "sum": 65.8,
+    "telecom_J61": 13.7,
+    "not_GVA": true,
+    "hold": "Original query-bearing ONS workbook remains held."
+  },
+  "regional_Digital_Sector": {
+    "basis": "2024 provisional current price regional Digital Sector GVA GBP millions; separate statistical series",
+    "source_id": "TI5S-regionalods",
+    "uk_total": 175101,
+    "subsectors": [
+      {
+        "name": "Manufacture electronics/computers",
+        "GBP_m": 6349,
+        "derived_share_pct": 3.6259
+      },
+      {
+        "name": "Wholesale computers/electronics",
+        "GBP_m": 6580,
+        "derived_share_pct": 3.7578
+      },
+      {
+        "name": "Publishing excluding translation",
+        "GBP_m": 10594,
+        "derived_share_pct": 6.0502
+      },
+      {
+        "name": "Software publishing",
+        "GBP_m": 3121,
+        "derived_share_pct": 1.7824
+      },
+      {
+        "name": "Film, TV, video, radio and music",
+        "GBP_m": 24033,
+        "derived_share_pct": 13.7252
+      },
+      {
+        "name": "Telecommunications",
+        "GBP_m": 34017,
+        "derived_share_pct": 19.4271
+      },
+      {
+        "name": "Computer programming, consultancy and related",
+        "GBP_m": 74878,
+        "derived_share_pct": 42.7627
+      },
+      {
+        "name": "Information services",
+        "GBP_m": 13323,
+        "derived_share_pct": 7.6088
+      },
+      {
+        "name": "Repair of equipment",
+        "GBP_m": 2206,
+        "derived_share_pct": 1.2598
+      }
+    ],
+    "uk_subsectors_sum": 175101,
+    "regions": [
+      {
+        "name": "North East",
+        "GBP_m": 3239,
+        "derived_share_pct": 1.8498
+      },
+      {
+        "name": "North West",
+        "GBP_m": 12429,
+        "derived_share_pct": 7.0982
+      },
+      {
+        "name": "Yorkshire and the Humber",
+        "GBP_m": 7010,
+        "derived_share_pct": 4.0034
+      },
+      {
+        "name": "East Midlands",
+        "GBP_m": 5770,
+        "derived_share_pct": 3.2952
+      },
+      {
+        "name": "West Midlands",
+        "GBP_m": 8455,
+        "derived_share_pct": 4.8286
+      },
+      {
+        "name": "East of England",
+        "GBP_m": 10836,
+        "derived_share_pct": 6.1884
+      },
+      {
+        "name": "London",
+        "GBP_m": 72224,
+        "derived_share_pct": 41.2471
+      },
+      {
+        "name": "South East",
+        "GBP_m": 32613,
+        "derived_share_pct": 18.6253
+      },
+      {
+        "name": "South West",
+        "GBP_m": 8885,
+        "derived_share_pct": 5.0742
+      },
+      {
+        "name": "Wales",
+        "GBP_m": 3323,
+        "derived_share_pct": 1.8978
+      },
+      {
+        "name": "Scotland",
+        "GBP_m": 7801,
+        "derived_share_pct": 4.4551
+      },
+      {
+        "name": "Northern Ireland",
+        "GBP_m": 2516,
+        "derived_share_pct": 1.4369
+      }
+    ],
+    "uk_regions_sum": 175101,
+    "status": "candidate/not admitted; reproduce original ODS Table 2a & 3a, not the held workbook"
+  },
+  "other_scopes": {
+    "DSIT company-list D&T": {
+      "GVA_GBP_bn": 158,
+      "frontier_pct": 44.6,
+      "basis": "2024 deduped company list"
+    },
+    "AI": {
+      "GVA_GBP_bn": 18.6,
+      "basis": "2025 identified activity"
+    },
+    "cyber": {
+      "GVA_GBP_bn": 9.131,
+      "basis": "2025 study"
+    },
+    "semiconductors": {
+      "GVA_GBP_bn": 7.5,
+      "basis": "2024/25 wider sample; growth inconsistency held"
+    }
+  },
+  "separation": "No addition across these studies; enterprise revenue, market share, build investment, fundraising, headcount/FTE or ecosystem role memberships are not UK GVA weights. Digital Sector includes telecom, so do not add it to J61. Current main P6.1 left unchanged."
+}

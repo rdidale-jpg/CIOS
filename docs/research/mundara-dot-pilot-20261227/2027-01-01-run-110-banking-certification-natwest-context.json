@@ -1,0 +1,417 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R110-NWG-gap-closure",
+  "group_links": [
+    {
+      "group_id": "R110-NWG-G2022",
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-P01"
+      ]
+    },
+    {
+      "group_id": "R110-NWG-G2023",
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-P01"
+      ]
+    },
+    {
+      "group_id": "R110-NWG-G2024",
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-P01"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R110-NWG-C01",
+      "kind": "analysis",
+      "group_ids": [
+        "R110-NWG-G2022",
+        "R110-NWG-G2023",
+        "R110-NWG-G2024"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F06",
+        "R74-NWG-F07",
+        "R74-NWG-F21",
+        "R74-NWG-F24",
+        "R74-NWG-F29",
+        "R74-NWG-P01",
+        "R74-NWG-P02",
+        "R74-NWG-M01",
+        "R74-NWG-M05",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-NWG-S-HMT23",
+          "location": "Note 11 Equity investments, Current year, Group shareholdings; Note 25 Related party transactions; OGL copyright paragraph"
+        },
+        {
+          "source_id": "R110-NWG-S-HMT24",
+          "location": "Note 11 Equity investments, Current year, Group shareholdings; Note 26 Related party transactions; OGL copyright paragraph"
+        },
+        {
+          "source_id": "R110-NWG-S-HMT25",
+          "location": "Note 11 Equity investments, Group; Note 24 Related party transactions; Note 28 Events after reporting period, NatWest Group; OGL copyright paragraph"
+        }
+      ],
+      "text": "Three historically dated independent shareholder-reported ownership-stake candidate atoms. Basis HMT holding divided by NatWest Group plc ordinary share capital, reported percent to one decimal; not all share classes or economic ownership/value. Each qualifying original uses the explicitly stated prior-year comparative: 2022 annual holding 48.0%, 2023 41.5%, 2024 29.3%. Previous-year original narratives had labelled current 2023/2024 measures approximately. Use the exact later comparative, do not infer additional precision or treat this reconciled display as independent canonical novelty. Prior full-exit milestone already on accepted current Twin. The actual legal/entity, source and canonical binding assessment remains open."
+    },
+    {
+      "id": "R110-NWG-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F06",
+        "R74-NWG-F21",
+        "R74-NWG-F24",
+        "R74-NWG-F29",
+        "R74-NWG-P01",
+        "R74-NWG-P02",
+        "R74-NWG-M01",
+        "R74-NWG-M05",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-NWG-S-HMT25",
+          "location": "Note 11 Equity investments, Group; Note 28 Events after the reporting period, NatWest Group"
+        },
+        {
+          "source_id": "R110-NWG-S-EXIT25",
+          "location": "First substantive body paragraph; publication date"
+        }
+      ],
+      "text": "At 31 March 2025 HMT reports 291 million ordinary shares and approximately 3.6% of NatWest Group ordinary share capital. The percentage carries explicit approximation, so no closed actual row. HMT identifies disposal of final shareholding on 30 May 2025, reporting a further GBP 1,400 million from April–May trading plan sales. Corroborates existing return-to-private-ownership milestone only; do not repeat as new canonical candidate. Dates are HMT investor perimeter, not NatWest fiscal performance."
+    },
+    {
+      "id": "R110-NWG-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-P01",
+        "R74-NWG-P02",
+        "R74-NWG-P03",
+        "R74-NWG-M05",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-NWG-S-HMT23",
+          "location": "Note 11 > Group shareholdings table, NatWest ordinary shares row; table headings and note after table; XPath table[110] / tbody / tr[2]"
+        },
+        {
+          "source_id": "R110-NWG-S-HMT24",
+          "location": "Note 11 > Group shareholdings table, NatWest ordinary shares row; table headings and note after table; XPath table[90] / tbody / tr[2]"
+        }
+      ],
+      "text": "HMT FY2022/23 FReM Group shareholdings table reports NatWest investee total net assets GBP 36,496m and entity profit/(loss) GBP 3,595m; comparator GBP 41,803m and GBP 3,312m respectively. The post-table note explicitly says investee period ends in December; this means 2022 and 2021, not the HMT 31 March period. FY2023/24 HMT report gives corresponding 2023 investee values GBP 37,188m and GBP 4,632m and reprints the 2022 values unchanged. Exact investee profit accounting scope and pre/post-tax definition not explicit; balance stock vs annual flow differ. Point-in-time monetary stock incompatible with pinned closed monetary period syntax; hold rather than misstate. These are government investee disclosures for independent reconciliation, not fresh full annual issuer accounts or UK GVA."
+    },
+    {
+      "id": "R110-NWG-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-P01",
+        "R74-NWG-P02",
+        "R74-NWG-P03",
+        "R74-NWG-M05",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-NWG-S-UKGI26",
+          "location": "PDF p.3 copyright (cover July 2026); printed p.26/PDF p.27 Strategic Report, NatWest case study"
+        }
+      ],
+      "text": "Governance and shareholder economics: UKGI retrospective FY2025/26 report identifies HMT mandate and three disposal mechanisms (accelerated bookbuild, directed buyback, trading plan); government received GBP 24,800m share-sale proceeds and GBP 35,000m aggregate when dividends/other fees included. Government recapitalisation approx GBP 45,500m and historic peak 84.4% previously known in current main. These are rounded programme-level shareholder flows, not a single NatWest fiscal period or NatWest dividend totals. Do not net, calculate ROI, classify a P&L gain/loss or assert taxpayer value-for-money conclusion from these totals."
+    },
+    {
+      "id": "R110-NWG-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F11",
+        "R74-NWG-F19",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-P04",
+        "R74-NWG-P05",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-NWG-S-HMT23",
+          "location": "Note 25 Related party transactions, NatWest scheme and Reclaim Fund paragraphs"
+        },
+        {
+          "source_id": "R110-NWG-S-HMT24",
+          "location": "Note 26 Related party transactions, NatWest scheme and Reclaim Fund paragraphs"
+        },
+        {
+          "source_id": "R110-NWG-S-HMT25",
+          "location": "Note 24 Related party transactions, NatWest scheme and Reclaim Fund paragraph"
+        }
+      ],
+      "text": "HMT FY2022/23 related-party statement identifies NatWest as arm’s-length participant in Help to Buy mortgage guarantee, mortgage guarantee and Help to Buy ISA schemes, with guarantee fees credited by HMT. Separately it says NatWest transferred dormant account funds to Reclaim Fund Ltd under Dormant Assets Scheme. FY2023/24 and FY2024/25 reports separately confirm ISA fees and dormant account transfers. Distinguish HMT shareholder exit from these service/financial relationships, not evidence of equity control, exact legal contracting bank, fee levels, transaction dates, service throughput or continued guarantee scheme participation after FY2022/23."
+    },
+    {
+      "id": "R110-NWG-C06",
+      "kind": "analysis",
+      "group_ids": [
+        "R110-NWG-G2022",
+        "R110-NWG-G2023",
+        "R110-NWG-G2024"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F21",
+        "R74-NWG-F24",
+        "R74-NWG-F29",
+        "R74-NWG-P01",
+        "R74-NWG-P02",
+        "R74-NWG-P05",
+        "R74-NWG-M01",
+        "R74-NWG-M05",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-NWG-S-HMT25",
+          "location": "Note 11 Equity investments, Group; Note 24 Related party transactions; Note 28 Events after reporting period, NatWest Group; OGL copyright paragraph"
+        },
+        {
+          "source_id": "R110-NWG-S-UKGI26",
+          "location": "PDF p.3 copyright (cover July 2026); printed p.26/PDF p.27 Strategic Report, NatWest case study"
+        }
+      ],
+      "text": "Maintain separate entities, roles and dates: shareholder HM Treasury; investment manager UKGI; issuer NatWest Group plc; appointed broker unnamed; Reclaim Fund as separate fund recipient; arms-length government support arrangements. Neither ordinary share stake nor state disposal proceeds reveals ring-fenced bank assets, customer financial flows, procurement or buyer intent. HMT FY2024/25 Note 24 also mentions a GBP 400m National Wealth Fund guarantee supporting social housing retrofit loans, but this is an existing held/retained role strand: no repeated new atom or guarantee inference."
+    },
+    {
+      "id": "R110-NWG-C07",
+      "kind": "presentation",
+      "group_ids": [
+        "R110-NWG-G2022",
+        "R110-NWG-G2023",
+        "R110-NWG-G2024"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F06",
+        "R74-NWG-F07",
+        "R74-NWG-F21",
+        "R74-NWG-F24",
+        "R74-NWG-F29",
+        "R74-NWG-P01",
+        "R74-NWG-P02",
+        "R74-NWG-M01",
+        "R74-NWG-M05",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-NWG-S-HMT23",
+          "location": "Note 11 Equity investments, Current year, Group shareholdings; Note 25 Related party transactions; OGL copyright paragraph"
+        },
+        {
+          "source_id": "R110-NWG-S-HMT24",
+          "location": "Note 11 Equity investments, Current year, Group shareholdings; Note 26 Related party transactions; OGL copyright paragraph"
+        },
+        {
+          "source_id": "R110-NWG-S-HMT25",
+          "location": "Note 11 Equity investments, Group; Note 24 Related party transactions; Note 28 Events after reporting period, NatWest Group; OGL copyright paragraph"
+        },
+        {
+          "source_id": "R110-NWG-S-EXIT25",
+          "location": "Published page, first substantive body paragraph; GOV.UK footer OGL"
+        },
+        {
+          "source_id": "R110-NWG-S-UKGI26",
+          "location": "PDF p.3 copyright (cover July 2026); printed p.26/PDF p.27 Strategic Report, NatWest case study"
+        }
+      ],
+      "text": "Conditional Landscape ownership-history chart with 2022-03-31, 2023-03-31 and 2024-03-31 independently reviewed stated comparator points, later 2025-03-31 approximate marker separately styled and 2025-05-30 final exit historical event. Show exact percent denominator, original paragraph/hash drill-down and shareholder perimeter, do not smooth/interpolate. Separate conditional Inside diagram NatWest group brand → government scheme fee flows / Reclaim Fund dormant-account transfer with unknown volume and legal entity. No chart implying NatWest financial performance or causal trust recovery."
+    },
+    {
+      "id": "R110-NWG-C08",
+      "kind": "recommendation",
+      "group_ids": [
+        "R110-NWG-G2022",
+        "R110-NWG-G2023",
+        "R110-NWG-G2024"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F13",
+        "R74-NWG-F14",
+        "R74-NWG-F15",
+        "R74-NWG-F16",
+        "R74-NWG-F17",
+        "R74-NWG-F18",
+        "R74-NWG-F19",
+        "R74-NWG-F21",
+        "R74-NWG-F22",
+        "R74-NWG-F24",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-F31",
+        "R74-NWG-P01",
+        "R74-NWG-P02",
+        "R74-NWG-P03",
+        "R74-NWG-P04",
+        "R74-NWG-P05",
+        "R74-NWG-P06",
+        "R74-NWG-P07",
+        "R74-NWG-M03",
+        "R74-NWG-M04",
+        "R74-NWG-M05",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-NWG-S-HMT23",
+          "location": "Note 11 Equity investments, Current year, Group shareholdings; Note 25 Related party transactions; OGL copyright paragraph"
+        },
+        {
+          "source_id": "R110-NWG-S-HMT24",
+          "location": "Note 11 Equity investments, Current year, Group shareholdings; Note 26 Related party transactions; OGL copyright paragraph"
+        },
+        {
+          "source_id": "R110-NWG-S-HMT25",
+          "location": "Note 11 Equity investments, Group; Note 24 Related party transactions; Note 28 Events after reporting period, NatWest Group; OGL copyright paragraph"
+        },
+        {
+          "source_id": "R110-NWG-S-UKGI26",
+          "location": "PDF p.3 copyright (cover July 2026); printed p.26/PDF p.27 Strategic Report, NatWest case study"
+        }
+      ],
+      "text": "Independent review should attest exact original clean revision, OGL scope/standing owner policy applicability, actual permitted operations and legal holder/issuer binding; reconcile current and prior reported comparatives without erasing approximations. Carry 2025 3.6% and 0% milestone context only. Obtain underlying publisher-authorised actual annual statements and latest applicable interim for the group and material legal banks; compare profit basis, balance-stock measurement, reporting breaks, contractual/legal identities, fees, timelines, tech and accountability. Verify named Reclaim Fund and government scheme records independently; prior NWTDS and group mandate gaps remain unchanged."
+    },
+    {
+      "id": "R110-NWG-C09",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F29",
+        "R74-NWG-P01",
+        "R74-NWG-P02",
+        "R74-NWG-P05",
+        "R74-NWG-M02",
+        "R74-NWG-M05",
+        "R74-NWG-M08",
+        "R74-NWG-M09"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-NWG-S-HMT23",
+          "location": "Note 11 Equity investments, Current year, Group shareholdings; Note 25 Related party transactions; OGL copyright paragraph"
+        },
+        {
+          "source_id": "R110-NWG-S-HMT24",
+          "location": "Note 11 Equity investments, Current year, Group shareholdings; Note 26 Related party transactions; OGL copyright paragraph"
+        },
+        {
+          "source_id": "R110-NWG-S-HMT25",
+          "location": "Note 11 Equity investments, Group; Note 24 Related party transactions; Note 28 Events after reporting period, NatWest Group; OGL copyright paragraph"
+        },
+        {
+          "source_id": "R110-NWG-S-UKGI26",
+          "location": "PDF p.3 copyright (cover July 2026); printed p.26/PDF p.27 Strategic Report, NatWest case study"
+        }
+      ],
+      "text": "P6.1 boundary guidance: shareholder divestment is transfer of financial ownership, not banking output. State receipts, shares, dividends, guarantee exposure and dormant asset transfers are distinct categories, not UK GVA and not a bank contribution partition. Government arms-length fee/scheme and Reclaim Fund roles are enabling relationships; do not count the holdings or statutory functions as enterprise revenue or new SIC role census."
+    },
+    {
+      "id": "R110-NWG-C10",
+      "kind": "exception",
+      "group_ids": [
+        "R110-NWG-G2022",
+        "R110-NWG-G2023",
+        "R110-NWG-G2024"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F21",
+        "R74-NWG-F24",
+        "R74-NWG-F29",
+        "R74-NWG-P01",
+        "R74-NWG-P02",
+        "R74-NWG-P03",
+        "R74-NWG-M05",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-NWG-S-HMT23",
+          "location": "Note 11 Equity investments, Current year, Group shareholdings; Note 25 Related party transactions; OGL copyright paragraph"
+        },
+        {
+          "source_id": "R110-NWG-S-HMT24",
+          "location": "Note 11 Equity investments, Current year, Group shareholdings; Note 26 Related party transactions; OGL copyright paragraph"
+        },
+        {
+          "source_id": "R110-NWG-S-HMT25",
+          "location": "Note 11 Equity investments, Group; Note 24 Related party transactions; Note 28 Events after reporting period, NatWest Group; OGL copyright paragraph"
+        },
+        {
+          "source_id": "R110-NWG-S-EXIT25",
+          "location": "Published page, first substantive body paragraph; GOV.UK footer OGL"
+        },
+        {
+          "source_id": "R110-NWG-S-UKGI26",
+          "location": "PDF p.3 copyright (cover July 2026); printed p.26/PDF p.27 Strategic Report, NatWest case study"
+        }
+      ],
+      "text": "Held/limited: 2025-03-31 percentage explicitly approximate; no invented exact digit. Actual investee table profit and stock basis/perimeter incomplete and monetary point schema unsupported; do not relabel. May 2025 zero ownership and historic recapitalisation already described in current main, contextual corroboration only. Government financial receipts do not establish bank economics or relevant current independent assessment. Strict no-repeat and ONS workbook hold retained. Current source governance approval and certification readback unavailable; no Source eligibility or canonical novelty established."
+    }
+  ]
+}

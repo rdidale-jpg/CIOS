@@ -1,0 +1,895 @@
+{
+  "run_index": 102,
+  "wave": 7,
+  "slot_local": "2027-01-01T10:00:00+00:00",
+  "main": "8c9a3f16ef30ab97ad5614e8558b3efd7676edf8",
+  "exact_expected_parent": "d2363c44a6beeea4acc898fd149be49842d763d3",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "retrieval_date": "2027-01-01",
+  "authority": "Research-only candidate. No source admission, role/canonical binding, served coverage, certificate, release or integration. #829 calibration only.",
+  "sources": [
+    {
+      "source_id": "R102-MS-S-SEC25Q3",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025061046/msft-20250331.htm",
+      "sha256": "d5b76ec29b932cc41153dc48ba8f86967970290a045b6c8087c8bacbc4d37ade",
+      "bytes": 6995549,
+      "publisher": "Microsoft Corporation, filed SEC EDGAR",
+      "title": "Form 10-Q fiscal Q3 2025",
+      "document_date": "2025-04-30",
+      "reporting_period": "Three and nine months ended March 31, 2025 and 2024",
+      "retrieval_date": "2027-01-01",
+      "scope": "Worldwide consolidated Microsoft offering revenue, USD millions",
+      "exact_locator": "Part I Item 1 Note 17, classified product/service revenue; Item 2 More Personal Computing",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Unaudited interim, comparative overlap, worldwide not UK, TAC exclusion growth not net amounts",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R102-MS-S-SEC26Q3",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm",
+      "sha256": "16d9c371560b094a664120677ccdddb70cf8bef73e055e19a3f06a71f91f4c19",
+      "bytes": 7732055,
+      "publisher": "Microsoft Corporation, filed SEC EDGAR",
+      "title": "Form 10-Q fiscal Q3 2026",
+      "document_date": "2026-04-29",
+      "reporting_period": "Three and nine months ended March 31, 2026 and 2025",
+      "retrieval_date": "2027-01-01",
+      "scope": "Worldwide consolidated Microsoft offering revenue, USD millions",
+      "exact_locator": "Part I Item 1 Note 16, classified product/service revenue; Item 2 More Personal Computing",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Unaudited, changed row label, FY25 comparatives duplicate prior values; no UK or net level",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R102-MS-S-CMA_CASE",
+      "url": "https://www.gov.uk/cma-cases/googles-general-search-and-search-advertising-services",
+      "sha256": "e9770223d2f065440dc57feb76959657f798af419bbfa5923a072db260f29616",
+      "bytes": 148453,
+      "publisher": "Competition and Markets Authority",
+      "title": "Google’s general search and search advertising services",
+      "document_date": "2025-01-14; updated 2026-11-05",
+      "reporting_period": "Case history incl 10 October 2025 decision",
+      "retrieval_date": "2027-01-01",
+      "scope": "Google SMS case, UK",
+      "exact_locator": "Case outcome and updates to this page",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Dynamic index revision at retrieval; later conduct requirements separate Google-specific processes; no Microsoft designation",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R102-MS-S-CMA",
+      "url": "https://assets.publishing.service.gov.uk/media/68e8b643cf65bd04bad76724/Final_decision_-_strategic_market_status_investigation_into_Google_s_general_search_services.pdf",
+      "sha256": "e85d15f86de982abb939b29fbc26141715f2b87356b306764fbff02736fc8b50",
+      "bytes": 2777431,
+      "publisher": "Competition and Markets Authority",
+      "title": "Final decision: Strategic Market Status investigation into Google’s general search services",
+      "document_date": "2025-10-10",
+      "reporting_period": "2015–2024 UK market revenue evidence; decision 10 October 2025",
+      "retrieval_date": "2027-01-01",
+      "scope": "UK providers of general search, search advertising; Google SMS, Bing comparator",
+      "exact_locator": "pp97–101 para 5.116, 5.123–5.127, fig5.5; p147 para5.252",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Real revenue 2024 GBP; redaction bands; figure excludes syndicated revenue; no current exact Bing or MS UK revenue; not general ad market or GVA",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R102-MS-S-MAY25",
+      "url": "https://www.about.ads.microsoft.com/en/blog/post/may-2025/empowering-businesses-for-a-future-that-is-conversational-personal-and-agentic",
+      "sha256": "452c387e1b9a7da3d8177eec58f5c0d7af90d212eeb384f6f408da013b5418ec",
+      "bytes": 127753,
+      "publisher": "Microsoft Advertising / Kya Sainsbury-Carter",
+      "title": "Empowering businesses for a future that is conversational, personal, and agentic",
+      "document_date": "2025-05-14",
+      "reporting_period": "Announcement; proposed 2026-02-28 support cessation",
+      "retrieval_date": "2027-01-01",
+      "scope": "Global platform/DSP business strategy",
+      "exact_locator": "Article body: buy-side investment, cessation and publisher platforms; author biography",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Issuer announcement not actual execution, current leadership, migration or contract assurance",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R102-MS-S-OCT25",
+      "url": "https://about.ads.microsoft.com/en/blog/post/october-2025/unlocking-more-opportunities-for-partners-and-customers-through-collaboration-with-amazon",
+      "sha256": "e8e9de543d1017a3fb68661fa2036bd32c9fe550c685747647e0335981ed669d",
+      "bytes": 126942,
+      "publisher": "Microsoft Advertising / Lynne Kjolso",
+      "title": "Unlocking more opportunities for partners and customers through collaboration with Amazon",
+      "document_date": "2025-10-07",
+      "reporting_period": "October 2025 announcement; February 2026 planned transition",
+      "retrieval_date": "2027-01-01",
+      "scope": "Microsoft Invest transition, Amazon DSP, Monetize SSP route",
+      "exact_locator": "Supporting our customers; Our expanded partnership; Monetize to join Amazon Ads Certified Supply Exchange program; author biography",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Preferred not exclusive; contractual/current state and realized metrics absent",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R102-MS-S-CURATE",
+      "url": "https://www.about.ads.microsoft.com/en/blog/post/september-2026/from-proprietary-assets-to-profitable-media-business-the-power-of-curation",
+      "sha256": "a5220c6d64b153038eea3930b6db18a438ac6382e304eb320809b03e7cc160d1",
+      "bytes": 158594,
+      "publisher": "Microsoft Advertising / Nick Bolt",
+      "title": "From Proprietary Assets to Profitable Media Business: The Power of Curation",
+      "document_date": "2026-09-10",
+      "reporting_period": "Product description September 2026",
+      "retrieval_date": "2027-01-01",
+      "scope": "Curate product functions, data/inventory, buyers/supply",
+      "exact_locator": "A smarter approach to curation; Proven performance; Simplifying marketplace operations",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Vendor description; unsupported market stats/unnamed case metrics not admitted; controls and service deployment unverified",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R102-MS-S-YEAREND",
+      "url": "https://about.ads.microsoft.com/en/blog/post/december-2026/monetize-and-curate-2026-year-end-highlights",
+      "sha256": "1c7c7a8fffd95f40bc89401d2f31998544ba108ba317de0ae2b5d0448300ff27",
+      "bytes": 150265,
+      "publisher": "Microsoft Advertising / Nick Bolt",
+      "title": "Monetize and Curate 2026 Year-End Highlights",
+      "document_date": "2026-12-10",
+      "reporting_period": "Release highlights through 10 December 2026",
+      "retrieval_date": "2027-01-01",
+      "scope": "Monetize and Curate technology lifecycle and dependencies",
+      "exact_locator": "Monetize: 2026 at a glance; Curate: 2026 at a glance; AI, demand, deal and data features",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Issuer availability claims, alpha differentiated; no particular customer migration proof or exact supplier count",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R102-MS-S-PCM",
+      "url": "https://about.ads.microsoft.com/en/blog/post/february-2026/building-toward-a-sustainable-content-economy-for-the-agentic-web",
+      "sha256": "089ebce002fe49cb2a13b7ba49956cfd9e5b906c76023b480a21c48de7eba02b",
+      "bytes": 128626,
+      "publisher": "Microsoft Advertising / Tim Frank",
+      "title": "Building Toward a Sustainable Content Economy for the Agentic Web",
+      "document_date": "2026-02-03",
+      "reporting_period": "Pilot phase February 2026",
+      "retrieval_date": "2027-01-01",
+      "scope": "US publisher co-design and Copilot licensing experiments; demand partner onboarding",
+      "exact_locator": "Body: PCM design, co-design, pilot and onboarding; author biography",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Issuer-stated pilot not UK current contract, fees or licensing state",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R102-MS-S-JD",
+      "url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/jd-sports-customer-success-story",
+      "sha256": "801780670e537dc25fa38cce8e4930e03e182ff0b51ed5427c9826217ff0bf09",
+      "bytes": 137832,
+      "publisher": "Microsoft Advertising",
+      "title": "JD Sports enters its next growth phase with an AI-ready strategy after clicks jump 747%",
+      "document_date": "2026-05-12",
+      "reporting_period": "2025 Q4 peak shopping season; specific dates not disclosed",
+      "retrieval_date": "2027-01-01",
+      "scope": "Selected named retailer campaign; geography/billing perimeter not established",
+      "exact_locator": "Opening metric summary; The goal, The solution, The results",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Campaign spend rose; baseline and attribution not verified; no company or UK aggregate outcomes",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R102-MS-S-MS",
+      "url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/marks-spencer",
+      "sha256": "9a17f05db26242e3bbc0da10b83652eb239b05fd68acdbbd3b24e0056bd21f94",
+      "bytes": 116130,
+      "publisher": "Microsoft Advertising",
+      "title": "Marks & Spencer",
+      "document_date": "2024-12-12",
+      "reporting_period": "Lingerie beta trial; precise observation dates not disclosed",
+      "retrieval_date": "2027-01-01",
+      "scope": "Named retail PPC campaign",
+      "exact_locator": "The goal, The solution, The results",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Selected case; 30% scope ambiguous, absolute amounts and legal perimeter absent",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R102-MS-S-CFS",
+      "url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/cfs-success-story",
+      "sha256": "550dae85398af6f270d710abed2cebe6d30ab53ef9bb363f077e0143e41acfa4",
+      "bytes": 116536,
+      "publisher": "Microsoft Advertising",
+      "title": "Choice Furniture Superstore delivers a 14x return on ad spend",
+      "document_date": "2024-05-27",
+      "reporting_period": "Jan–Jun 2023 vs Jul–Dec 2022",
+      "retrieval_date": "2027-01-01",
+      "scope": "Leicester retailer campaign, InMobi operation role",
+      "exact_locator": "The goal, The solution, The results",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Vendor case; seasonal comparison, no exact spend, independent data, contract or other period assurance",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R102-MS-S-ICE",
+      "url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/ice-travel-customer-success-story",
+      "sha256": "6662128a2eb5e664a343faf3c2bcca37bb07e9b73bc6e450ce45d4ccdf526071",
+      "bytes": 136367,
+      "publisher": "Microsoft Advertising",
+      "title": "Ice Travel Group creates campaigns that move travelers and metrics",
+      "document_date": "2026-02-10",
+      "reporting_period": "Campaign trial, exact dates unspecified",
+      "retrieval_date": "2027-01-01",
+      "scope": "Travel comparison company campaign",
+      "exact_locator": "Opening summary; goal, solution, results",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Relative measures and share of search investment, not company metrics; no terms or causal validation",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R102-MS-S-VA",
+      "url": "https://learninglab.about.ads.microsoft.com/en/resources/discover/case-studies/virgin-atlantic-customer-success-story",
+      "sha256": "26dc72adf1e4c464b1fbd466bef6d90f3669a4d0f0d8186d0c51def6ffa4abd5",
+      "bytes": 136005,
+      "publisher": "Microsoft Advertising",
+      "title": "Virgin Atlantic lands 9.2x ROAS with Performance Max",
+      "document_date": "2026-06-30",
+      "reporting_period": "UK account test; exact dates not disclosed",
+      "retrieval_date": "2027-01-01",
+      "scope": "Named airline and agency Assembly Global campaign",
+      "exact_locator": "Opening metric summary; The solution: A cross-platform campaign test; The results: PMax takes off with stronger engagement and efficiency",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Agency analysis as described by Microsoft; full method, account spend, attribution and contract not verified; subsequent rollout reported",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R102-MS-S-LF",
+      "url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/lookfantastic-success-story",
+      "sha256": "b8be5fb6d5c47d076e6fdc3b748f6ff471f8a87457c148ec48fb2c92ae3eee8e",
+      "bytes": 136354,
+      "publisher": "Microsoft Advertising",
+      "title": "LOOKFANTASTIC turns beauty trends into cart conversions",
+      "document_date": "2026-04-24",
+      "reporting_period": "Cyber Monday peak season; exact dates not disclosed",
+      "retrieval_date": "2027-01-01",
+      "scope": "Selected beauty retailer campaign",
+      "exact_locator": "Opening metric summary; The goal, The solution, The results",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Vendor case; no independent control, legal entity, spend or exact observation dates",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    },
+    {
+      "source_id": "R102-MS-S-ASSETS23",
+      "url": "https://www.about.ads.microsoft.com/en/blog/post/june-2023/putting-our-assets-to-work-for-publishers-and-advertisers",
+      "sha256": "6d0fd63771b8b70ec1fd85dd8a78c38ac4cf124f6d02dde1396d521a2be61081",
+      "bytes": 133628,
+      "publisher": "Microsoft Advertising / Jennifer Creegan",
+      "title": "Putting our assets to work for publishers and advertisers",
+      "document_date": "2023-06-18",
+      "reporting_period": "Historical acquisitions 2019, 2022; announcement June 2023",
+      "retrieval_date": "2027-01-01",
+      "scope": "Global product/brand lineage",
+      "exact_locator": "Article text, Unifying our offer under the Microsoft brand",
+      "source_status": "candidate_not_admitted",
+      "operation": "Public original read for bounded candidate factual extraction and paraphrased research only; no raw redistribution or eligible use granted",
+      "rights_lifecycle": "Current public access observed; CIOS Source identity, operation, permitted audience/purpose, restrictions/withdrawal and approval unverified; HOLD pending independent source owner",
+      "limitations": "Historic issuer disclosure; broader $18bn milestone period and scope not exact; no live contracts",
+      "capture_status": "HTTP 200 exact clean locator; raw bytes SHA-256 retained temporarily for local validation only"
+    }
+  ],
+  "capture_attempts": [
+    {
+      "id": "sec25q3",
+      "requested_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025061046/msft-20250331.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025061046/msft-20250331.htm",
+      "status": "captured",
+      "sha256": "d5b76ec29b932cc41153dc48ba8f86967970290a045b6c8087c8bacbc4d37ade",
+      "bytes": 6995549,
+      "attempts": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025061046/msft-20250331.htm",
+          "status": "200",
+          "bytes": "6995549"
+        }
+      ]
+    },
+    {
+      "id": "sec26q3",
+      "requested_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm",
+      "status": "captured",
+      "sha256": "16d9c371560b094a664120677ccdddb70cf8bef73e055e19a3f06a71f91f4c19",
+      "bytes": 7732055,
+      "attempts": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm",
+          "status": "200",
+          "bytes": "7732055"
+        }
+      ]
+    },
+    {
+      "id": "cma_case",
+      "requested_url": "https://www.gov.uk/cma-cases/googles-general-search-and-search-advertising-services",
+      "url": "https://www.gov.uk/cma-cases/googles-general-search-and-search-advertising-services",
+      "status": "captured",
+      "sha256": "e9770223d2f065440dc57feb76959657f798af419bbfa5923a072db260f29616",
+      "bytes": 148453,
+      "attempts": [
+        {
+          "url": "https://www.gov.uk/cma-cases/googles-general-search-and-search-advertising-services",
+          "status": "200",
+          "bytes": "148453"
+        }
+      ]
+    },
+    {
+      "id": "cma",
+      "requested_url": "https://assets.publishing.service.gov.uk/media/68e8b643cf65bd04bad76724/Final_decision_-_strategic_market_status_investigation_into_Google_s_general_search_services.pdf",
+      "url": "https://assets.publishing.service.gov.uk/media/68e8b643cf65bd04bad76724/Final_decision_-_strategic_market_status_investigation_into_Google_s_general_search_services.pdf",
+      "status": "captured",
+      "sha256": "e85d15f86de982abb939b29fbc26141715f2b87356b306764fbff02736fc8b50",
+      "bytes": 2777431,
+      "attempts": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/68e8b643cf65bd04bad76724/Final_decision_-_strategic_market_status_investigation_into_Google_s_general_search_services.pdf",
+          "status": "200",
+          "bytes": "2777431"
+        }
+      ]
+    },
+    {
+      "id": "may25",
+      "requested_url": "https://www.about.ads.microsoft.com/en/blog/post/may-2025/empowering-businesses-for-a-future-that-is-conversational-personal-and-agentic",
+      "url": "https://www.about.ads.microsoft.com/en/blog/post/may-2025/empowering-businesses-for-a-future-that-is-conversational-personal-and-agentic",
+      "status": "captured",
+      "sha256": "452c387e1b9a7da3d8177eec58f5c0d7af90d212eeb384f6f408da013b5418ec",
+      "bytes": 127753,
+      "attempts": [
+        {
+          "url": "https://www.about.ads.microsoft.com/en/blog/post/may-2025/empowering-businesses-for-a-future-that-is-conversational-personal-and-agentic",
+          "status": "200",
+          "bytes": "127753"
+        }
+      ]
+    },
+    {
+      "id": "oct25",
+      "requested_url": "https://about.ads.microsoft.com/en/blog/post/october-2025/unlocking-more-opportunities-for-partners-and-customers-through-collaboration-with-amazon",
+      "url": "https://about.ads.microsoft.com/en/blog/post/october-2025/unlocking-more-opportunities-for-partners-and-customers-through-collaboration-with-amazon",
+      "status": "captured",
+      "sha256": "e8e9de543d1017a3fb68661fa2036bd32c9fe550c685747647e0335981ed669d",
+      "bytes": 126942,
+      "attempts": [
+        {
+          "url": "https://about.ads.microsoft.com/en/blog/post/october-2025/unlocking-more-opportunities-for-partners-and-customers-through-collaboration-with-amazon",
+          "status": "200",
+          "bytes": "126942"
+        }
+      ]
+    },
+    {
+      "id": "curate",
+      "requested_url": "https://www.about.ads.microsoft.com/en/blog/post/september-2026/from-proprietary-assets-to-profitable-media-business-the-power-of-curation",
+      "url": "https://www.about.ads.microsoft.com/en/blog/post/september-2026/from-proprietary-assets-to-profitable-media-business-the-power-of-curation",
+      "status": "captured",
+      "sha256": "a5220c6d64b153038eea3930b6db18a438ac6382e304eb320809b03e7cc160d1",
+      "bytes": 158594,
+      "attempts": [
+        {
+          "url": "https://www.about.ads.microsoft.com/en/blog/post/september-2026/from-proprietary-assets-to-profitable-media-business-the-power-of-curation",
+          "status": "200",
+          "bytes": "158594"
+        }
+      ]
+    },
+    {
+      "id": "yearend",
+      "requested_url": "https://about.ads.microsoft.com/en/blog/post/december-2026/monetize-and-curate-2026-year-end-highlights",
+      "url": "https://about.ads.microsoft.com/en/blog/post/december-2026/monetize-and-curate-2026-year-end-highlights",
+      "status": "captured",
+      "sha256": "1c7c7a8fffd95f40bc89401d2f31998544ba108ba317de0ae2b5d0448300ff27",
+      "bytes": 150265,
+      "attempts": [
+        {
+          "url": "https://about.ads.microsoft.com/en/blog/post/december-2026/monetize-and-curate-2026-year-end-highlights",
+          "status": "200",
+          "bytes": "150265"
+        }
+      ]
+    },
+    {
+      "id": "pcm",
+      "requested_url": "https://about.ads.microsoft.com/en/blog/post/february-2026/building-toward-a-sustainable-content-economy-for-the-agentic-web",
+      "url": "https://about.ads.microsoft.com/en/blog/post/february-2026/building-toward-a-sustainable-content-economy-for-the-agentic-web",
+      "status": "captured",
+      "sha256": "089ebce002fe49cb2a13b7ba49956cfd9e5b906c76023b480a21c48de7eba02b",
+      "bytes": 128626,
+      "attempts": [
+        {
+          "url": "https://about.ads.microsoft.com/en/blog/post/february-2026/building-toward-a-sustainable-content-economy-for-the-agentic-web",
+          "status": "200",
+          "bytes": "128626"
+        }
+      ]
+    },
+    {
+      "id": "jd",
+      "requested_url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/jd-sports-customer-success-story",
+      "url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/jd-sports-customer-success-story",
+      "status": "captured",
+      "sha256": "801780670e537dc25fa38cce8e4930e03e182ff0b51ed5427c9826217ff0bf09",
+      "bytes": 137832,
+      "attempts": [
+        {
+          "url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/jd-sports-customer-success-story",
+          "status": "200",
+          "bytes": "137832"
+        }
+      ]
+    },
+    {
+      "id": "ms",
+      "requested_url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/marks-spencer",
+      "url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/marks-spencer",
+      "status": "captured",
+      "sha256": "9a17f05db26242e3bbc0da10b83652eb239b05fd68acdbbd3b24e0056bd21f94",
+      "bytes": 116130,
+      "attempts": [
+        {
+          "url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/marks-spencer",
+          "status": "200",
+          "bytes": "116130"
+        }
+      ]
+    },
+    {
+      "id": "cfs",
+      "requested_url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/cfs-success-story",
+      "url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/cfs-success-story",
+      "status": "captured",
+      "sha256": "550dae85398af6f270d710abed2cebe6d30ab53ef9bb363f077e0143e41acfa4",
+      "bytes": 116536,
+      "attempts": [
+        {
+          "url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/cfs-success-story",
+          "status": "200",
+          "bytes": "116536"
+        }
+      ]
+    },
+    {
+      "id": "ice",
+      "requested_url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/ice-travel-customer-success-story",
+      "url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/ice-travel-customer-success-story",
+      "status": "captured",
+      "sha256": "6662128a2eb5e664a343faf3c2bcca37bb07e9b73bc6e450ce45d4ccdf526071",
+      "bytes": 136367,
+      "attempts": [
+        {
+          "url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/ice-travel-customer-success-story",
+          "status": "200",
+          "bytes": "136367"
+        }
+      ]
+    },
+    {
+      "id": "va",
+      "requested_url": "https://learninglab.about.ads.microsoft.com/en/resources/discover/case-studies/virgin-atlantic-customer-success-story",
+      "url": "https://learninglab.about.ads.microsoft.com/en/resources/discover/case-studies/virgin-atlantic-customer-success-story",
+      "status": "captured",
+      "sha256": "26dc72adf1e4c464b1fbd466bef6d90f3669a4d0f0d8186d0c51def6ffa4abd5",
+      "bytes": 136005,
+      "attempts": [
+        {
+          "url": "https://learninglab.about.ads.microsoft.com/en/resources/discover/case-studies/virgin-atlantic-customer-success-story",
+          "status": "200",
+          "bytes": "136005"
+        }
+      ]
+    },
+    {
+      "id": "lf",
+      "requested_url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/lookfantastic-success-story",
+      "url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/lookfantastic-success-story",
+      "status": "captured",
+      "sha256": "b8be5fb6d5c47d076e6fdc3b748f6ff471f8a87457c148ec48fb2c92ae3eee8e",
+      "bytes": 136354,
+      "attempts": [
+        {
+          "url": "https://about.ads.microsoft.com/en/resources/discover/case-studies/lookfantastic-success-story",
+          "status": "200",
+          "bytes": "136354"
+        }
+      ]
+    },
+    {
+      "id": "assets23",
+      "requested_url": "https://www.about.ads.microsoft.com/en/blog/post/june-2023/putting-our-assets-to-work-for-publishers-and-advertisers",
+      "url": "https://www.about.ads.microsoft.com/en/blog/post/june-2023/putting-our-assets-to-work-for-publishers-and-advertisers",
+      "status": "captured",
+      "sha256": "6d0fd63771b8b70ec1fd85dd8a78c38ac4cf124f6d02dde1396d521a2be61081",
+      "bytes": 133628,
+      "attempts": [
+        {
+          "url": "https://www.about.ads.microsoft.com/en/blog/post/june-2023/putting-our-assets-to-work-for-publishers-and-advertisers",
+          "status": "200",
+          "bytes": "133628"
+        }
+      ]
+    }
+  ],
+  "retained_semantic_reconciliation": {
+    "prior_R96": "Exact R96 integrated and Microsoft-specific artifacts reread; no same Q3 or 9m search offering actuals found. Exact R15 D15-MS-08 already contains retained annual Search advertising FY24 12306, FY25 13878, FY26 15176 USDm, alias D15-MS-S-ar26canonical, original retained URL https://www.microsoft.com/investor/reports/ar26/, SHA 513b5a3161adde8c8b2e7d0edc6723d34e9c652cc47d4ab43e6eeb84a84370d0, candidate/not admitted. No annual rows repeated. Historical FY corporate and FY27 Q1 recast not replayed, continuing UK account and release hold.",
+    "prior_direct_research_read_ledger": [
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-15-technology-depth-microsoft-observations.json",
+        "blob": "95cfb8c490a2a94c81cb3b74782db1d562b0da7b",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 220394,
+        "records": 40,
+        "hit_summary": [
+          [
+            "/search.{0,12}advertis/gi",
+            4
+          ]
+        ],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-24-technology-certification-microsoft-observations.json",
+        "blob": "b35714bd58c967982b8dbd2e80c4d8ceab2b7fae",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 556174,
+        "records": 24,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-30-technology-certification-microsoft-observations.json",
+        "blob": "c8f0dca95d6c2132bedac0691a2c40b6c148c200",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 619436,
+        "records": 20,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-36-technology-certification-microsoft-observations.json",
+        "blob": "368646ca8c3c2663b1767e973264dd6f43c767cd",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 632464,
+        "records": 17,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-42-technology-certification-microsoft-observations.json",
+        "blob": "2f982ca098d074ebb849a8d7dbc32c591fe9eb7b",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 658870,
+        "records": 13,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-48-technology-certification-microsoft-observations.json",
+        "blob": "57a901e1bdce6c1df6c80990e6e39d92f71b8e2c",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 761629,
+        "records": 14,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-54-technology-certification-microsoft-observations.json",
+        "blob": "98168282f1af85566215254e0f61bf6495e053d9",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 1018840,
+        "records": 18,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-60-technology-certification-microsoft-observations.json",
+        "blob": "1634346fea2c9c099af76ab1359ccd9392d49f88",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 330892,
+        "records": 0,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-66-technology-certification-microsoft-observations.json",
+        "blob": "32a4f656d42ea735a530d9e966d4d43d8626ba7b",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 581728,
+        "records": 0,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-72-technology-certification-microsoft-observations.json",
+        "blob": "32408f9add8184a4871812a923ef64c10d627b24",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 1776467,
+        "records": 0,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-78-technology-certification-microsoft-observations.json",
+        "blob": "ab526d903f3bd254cca3132b0ff57060de546133",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 706194,
+        "records": 0,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-84-technology-certification-microsoft-observations.json",
+        "blob": "d6b61bb1fd89f595cf621231af9b4dc40a892ec5",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 180712,
+        "records": 0,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-90-technology-certification-microsoft-observations.json",
+        "blob": "e4e5c26a8aa881be63cf1d3fb83965ae091c5b38",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 732,
+        "records": 1,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-96-technology-certification-microsoft-observations.json",
+        "blob": "76fcf7ae020afb8fa3c28b4107ffc0d114d90f68",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 3200,
+        "records": 4,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2026-12-27-wave-05-technology-observations.json",
+        "blob": "affa230bbb207dc8ae9383be10724967e9cd0de4",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 208168,
+        "records": null,
+        "hit_summary": [
+          [
+            "/search.{0,12}advertis/gi",
+            1
+          ]
+        ],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2026-12-27-wave-05-technology-handover.md",
+        "blob": "af3ac8001cf2e5423fa0c1d014a2bcd62b63a51c",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 5865,
+        "records": null,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2026-12-28-run-15-technology-depth-handover.md",
+        "blob": "3478a0ce831e47b32110f4d8376621bcf25dced7",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 16706,
+        "records": null,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2026-12-29-run-24-technology-certification-handover.md",
+        "blob": "a33e887d52c0d27ff6754394096dabf3878dfec8",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 44415,
+        "records": null,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2026-12-29-run-30-technology-certification-handover.md",
+        "blob": "d0610000bf84d8b16c89f4040fd3c4a8e900e61e",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 40037,
+        "records": null,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2026-12-29-run-36-technology-certification-handover.md",
+        "blob": "a13dc456c6448d24f708d74a1bb9ec65d45dc132",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 31631,
+        "records": null,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2026-12-29-run-42-technology-certification-handover.md",
+        "blob": "88f83f1fbd38eb36b89e7449b3d6247d516dc9b5",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 38530,
+        "records": null,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2026-12-30-run-48-technology-certification-handover.md",
+        "blob": "a7d42a5834687172951a3cce959ff532d9e67a86",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 36481,
+        "records": null,
+        "hit_summary": [
+          [
+            "/JD Sports|Choice Furniture|Ice Travel|lookfantastic|Virgin Atlantic|Publisher Content Marketplace|Xandr|Bing/gi",
+            1
+          ]
+        ],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2026-12-30-run-54-technology-certification-handover.md",
+        "blob": "63b28a8e51c79e1f47d55ad3f2c93d31a14f0c90",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 46490,
+        "records": null,
+        "hit_summary": [
+          [
+            "/Microsoft (Invest|Monetize|Curate)/gi",
+            1
+          ]
+        ],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2026-12-30-run-60-technology-certification-handover.md",
+        "blob": "03518247b227435d94e49d2f6f3b2211e3aaf238",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 35020,
+        "records": null,
+        "hit_summary": [
+          [
+            "/JD Sports|Choice Furniture|Ice Travel|lookfantastic|Virgin Atlantic|Publisher Content Marketplace|Xandr|Bing/gi",
+            1
+          ]
+        ],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2026-12-30-run-66-technology-certification-handover.md",
+        "blob": "f17ffa0c2353ff1c30d6fe1ac7f46f48a6029f60",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 37008,
+        "records": null,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2026-12-31-run-72-technology-certification-handover.md",
+        "blob": "7102ce0792b0acc99426ebf09f197093a19357e3",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 56169,
+        "records": null,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2026-12-31-run-78-technology-certification-handover.md",
+        "blob": "1b018ecafbca767b19274952eeb2358ac5652844",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 48120,
+        "records": null,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2026-12-31-run-84-technology-certification-handover.md",
+        "blob": "210d096661af95134307881bb6c2818a92ad6337",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 27486,
+        "records": null,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2026-12-31-run-90-technology-certification-microsoft-observations.json",
+        "blob": "e4e5c26a8aa881be63cf1d3fb83965ae091c5b38",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 732,
+        "records": null,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2026-12-31-run-90-technology-certification-microsoft-context.json",
+        "blob": "ddcf420cdcddbd05b8cdd036a50af552a9d59d4a",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 25643,
+        "records": null,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2027-01-01-run-96-technology-certification-microsoft-observations.json",
+        "blob": "76fcf7ae020afb8fa3c28b4107ffc0d114d90f68",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 3200,
+        "records": null,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "blob": "8c776fd78234c90f278f7a4a8ab05b598d339c35",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 32273,
+        "records": null,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "2027-01-01-run-96-technology-certification-microsoft-handover.md",
+        "blob": "3d3e280432652c7c44fa0f8e0b1585201a7193b7",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "chars": 10617,
+        "records": null,
+        "hit_summary": [],
+        "scope": "Retained candidate semantic keyword and numeric comparator screen; no Source eligibility or originals read"
+      },
+      {
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-15-technology-depth-source-manifest.json",
+        "blob": "9c5ec333236ae7343f26d3af3769917da879b29d",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "scope": "Exact retained annual comparator source alias D15-MS-S-ar26canonical, DOT15-S-5f3ee26b7f3948c05e43, https://www.microsoft.com/investor/reports/ar26/, SHA 513b5a3161adde8c8b2e7d0edc6723d34e9c652cc47d4ab43e6eeb84a84370d0; candidate/not admitted, not reopened."
+      }
+    ],
+    "novelty": "Candidate tentative, not independent novelty review; prior groups/contexts and exact pointer inventory preserved and no eligibility inferred."
+  },
+  "screen": {
+    "files": [
+      "r102-screen/pairs.jsonl",
+      "r102-screen/cross.jsonl",
+      "r102-screen/holds.jsonl"
+    ],
+    "technology_exact_pairs": 1167,
+    "cross_sector_comparator_positions": 20506,
+    "overlapping_hold_positions": 34180,
+    "direct_new_source_exact_URL_or_SHA_matches": 0,
+    "qualification": "Prior locator comparison including normalized URL. Not semantic proof or approval. No held original requested."
+  },
+  "holds": [
+    "UK audited original company 04825183 query-bearing source links not opened",
+    "Retained FY27 Q1 issuer/SEC hold preserved; no latest interim reopening",
+    "Exact current UK ads/TAC, terms, migration, UK legal/billing and control gaps",
+    "Query-bearing ONS workbook held; untouched"
+  ]
+}

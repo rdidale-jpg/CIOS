@@ -1,0 +1,207 @@
+{
+  "run_index": 113,
+  "wave": 7,
+  "slot_local": "2027-01-01T21:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "55ce534a6ba446610ec5ae4e75a9c810c67a6c96",
+  "research_start_main": "55ce534a6ba446610ec5ae4e75a9c810c67a6c96",
+  "publication_main_verified": "55ce534a6ba446610ec5ae4e75a9c810c67a6c96",
+  "exact_expected_parent": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "P6_1": {
+    "host": "Energy and Utilities D/E roles distinct from adjacent B/C/F/J/M and public roles; GB ECO supplier programme vs contractor/installation and customer cohorts; estimated delivery/administration costs, grant funding and reported volumes not additive with supplier accounts or UK GVA. US regulated legal entity economics not UK GVA or Group consolidated. SSE Foyers historical enforcement and operating dependency not UK output/value-added.",
+    "linked_industry_matrix": "2027-01-01-run-113-energy-certification-industry-requirements-and-field-gap-matrix.json",
+    "enterprise_scope": {
+      "NG": "National Grid existing group route; Boston Gas Company Massachusetts regulated gas legal entity, separate reporting perimeter from MA electric subsidiaries, UK networks and Group; regulator annual statutory returns and rate case.",
+      "SSE": "SSE existing group route; SSE Generation Limited and Foyers pumped storage operational/regulatory role, Foyers historical conduct case, Sloy water licensing route distinct; no inference of current breach or group consolidation.",
+      "UKE": "GB home energy efficiency scheme cohorts, including England-only grants; distinct D supply/obligation, retrofit and equipment, data and administrative oversight; not UK GVA or a new profile."
+    },
+    "held_ONS": "No change."
+  },
+  "P6_2": {
+    "existing_subjects": {
+      "NG": "National Grid",
+      "SSE": "SSE",
+      "UKE": "UK Energy & Utilities"
+    },
+    "native_explanation_candidates": [
+      {
+        "strand": "NG",
+        "id": "R113-NG-C-VIEW",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "P6.2 candidate native Landscape separate CY23/24/25 USD regulatory income and assets, labelled end-year basis; Inside gas commodity/pipeline transport/customer delivery versus affiliate services and billing workflow; Forces timeline May24 CSS migration, Nov24/Jan25 company-reported service failures, Jun25 final complex-account resolution claim, Nov26 rate order and GSEP audit directive with future Kraken dates distinctly conditional. Drill down exact original source+locator and reported vs decision vs candidate caveats; do not graph unresolved gas-service count, customer averages, or implied cause. Independent Source, model and native QA first.",
+        "record": {
+          "artifact": "2027-01-01-run-113-energy-certification-national-grid-context.json",
+          "json_pointer": "$.context_items[24]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R113-NG-S-BGC23",
+            "location": "PDF pp3–4,39–47"
+          },
+          {
+            "source_id": "R113-NG-S-BGC24",
+            "location": "PDF pp3–4,39–47"
+          },
+          {
+            "source_id": "R113-NG-S-BGC25",
+            "location": "PDF pp2–3,38–46"
+          },
+          {
+            "source_id": "R113-NG-S-DPU2650",
+            "location": "PDF pp281,441–443,553–557,640–642"
+          }
+        ],
+        "requirement_ids": [
+          "R77-NG-F02",
+          "R77-NG-F05",
+          "R77-NG-F06",
+          "R77-NG-F08",
+          "R77-NG-F11",
+          "R77-NG-F12",
+          "R77-NG-F14",
+          "R77-NG-F18",
+          "R77-NG-F20",
+          "R77-NG-F21",
+          "R77-NG-F24",
+          "R77-NG-M02",
+          "R77-NG-M03",
+          "R77-NG-M04",
+          "R77-NG-M05",
+          "R77-NG-M13",
+          "R77-NG-M19",
+          "R77-NG-M20",
+          "R77-NG-P02",
+          "R77-NG-P03",
+          "R77-NG-P04",
+          "R77-NG-P05",
+          "R77-NG-P06"
+        ],
+        "group_ids": [
+          "R113-NG-G-2023-INCOME",
+          "R113-NG-G-2023-BALANCE",
+          "R113-NG-G-2024-INCOME",
+          "R113-NG-G-2024-BALANCE",
+          "R113-NG-G-2025-INCOME",
+          "R113-NG-G-2025-BALANCE",
+          "R113-NG-G-2023-WAGES",
+          "R113-NG-G-2023-WORKFORCE",
+          "R113-NG-G-2024-WAGES",
+          "R113-NG-G-2024-WORKFORCE",
+          "R113-NG-G-2025-WAGES",
+          "R113-NG-G-2025-WORKFORCE",
+          "R113-NG-G-2023-BILLED-CUSTOMERS",
+          "R113-NG-G-2024-BILLED-CUSTOMERS",
+          "R113-NG-G-2025-BILLED-CUSTOMERS",
+          "R113-NG-G-2023-GAS-COST",
+          "R113-NG-G-2023-PIPELINE-1",
+          "R113-NG-G-2023-PIPELINE-2",
+          "R113-NG-G-2023-PIPELINE-3",
+          "R113-NG-G-2024-GAS-COST",
+          "R113-NG-G-2024-PIPELINE-1",
+          "R113-NG-G-2024-PIPELINE-2",
+          "R113-NG-G-2024-PIPELINE-3",
+          "R113-NG-G-2025-GAS-COST",
+          "R113-NG-G-2025-PIPELINE-1",
+          "R113-NG-G-2025-PIPELINE-2",
+          "R113-NG-G-2025-PIPELINE-3",
+          "R113-NG-G-2023-CORPORATE-SERVICES",
+          "R113-NG-G-2024-CORPORATE-SERVICES",
+          "R113-NG-G-2025-CORPORATE-SERVICES"
+        ]
+      },
+      {
+        "strand": "SSE",
+        "id": "R113-SSE-C-NATIVE",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Landscape evidence cards: FY23/24 £1 penalty and £9,779,999 agreed redress in one scoped decision; a footnote distinguishes Ofgem estimated detriment and later rounded reported transfer. Separate historical installed MW evidence panel with dates and labels for 2018 vs R59 2025 issuer evidence. Inside: physical pumped storage/grid/water/regulator role flow, label previous ESO and legal licensee, no fictitious volume arrows. Forces: dated 2020 pricing, 2021 investigation, 2023 final redress, 2024 reported payment, 2026 regulatory grant and future effective 2027 milestone in separate Sloy lane; uncertainty/held icons and source links. No chart of forecast or estimated output, no chart stacking payment and its components. Native served review and actual accepted evidence required.",
+        "record": {
+          "artifact": "2027-01-01-run-113-energy-certification-sse-context.json",
+          "json_pointer": "$.context_items[13]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R113-SSE-S-ARA24",
+            "location": "PDF p124 source row"
+          },
+          {
+            "source_id": "R113-SSE-S-FINAL23",
+            "location": "PDF §§1.1–1.8, 2.10, 3.17, 4.22–4.24"
+          },
+          {
+            "source_id": "R113-SSE-S-VAR01",
+            "location": "PDF Table 1, Table 3.2"
+          }
+        ],
+        "requirement_ids": [
+          "R77-SSE-F01",
+          "R77-SSE-F03",
+          "R77-SSE-F05",
+          "R77-SSE-F06",
+          "R77-SSE-F08",
+          "R77-SSE-F10",
+          "R77-SSE-F20",
+          "R77-SSE-F21",
+          "R77-SSE-F22",
+          "R77-SSE-F24",
+          "R77-SSE-F30",
+          "R77-SSE-M03",
+          "R77-SSE-M05",
+          "R77-SSE-M13",
+          "R77-SSE-M19",
+          "R77-SSE-M20",
+          "R77-SSE-P01",
+          "R77-SSE-P04",
+          "R77-SSE-P07"
+        ],
+        "group_ids": [
+          "R113-SSE-G-Foyers-FY24-ENFORCEMENT",
+          "R113-SSE-G-FOYERS-2018",
+          "R113-SSE-G-SLOY-2018"
+        ]
+      },
+      {
+        "strand": "UKE",
+        "id": "R113-UKE-C23",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Landscape: two small separate chart panels for 2023–25 reported measures and first-time households with revision/provisional annotations; no dual-axis misleading scale or sum across populations. Inside: dated DESNZ→Ofgem→obligated suppliers→installers/householders and separate local/social housing grant roles, exact role evidence drill-down. Forces: policy date, cost estimates as estimates, quality remediation uncertainty and source revision; no unsupported scores or predictions.",
+        "record": {
+          "artifact": "2027-01-01-run-113-energy-certification-industry-context.json",
+          "json_pointer": "$.context_items[22]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R113-UKE-S-annual-ods",
+            "location": "T1_1, T1_2, T5_1"
+          },
+          {
+            "source_id": "R113-UKE-S-annual-report",
+            "location": "p24 source roles"
+          },
+          {
+            "source_id": "R113-UKE-S-extension",
+            "location": "Government response"
+          }
+        ],
+        "requirement_ids": [
+          "UKE-11",
+          "UKE-15",
+          "UKE-16",
+          "UKE-18",
+          "UKE-19",
+          "UKE-22",
+          "UKE-23"
+        ],
+        "group_ids": []
+      }
+    ],
+    "field_matrix": "2027-01-01-run-113-energy-certification-requirements-and-field-gap-matrix.json",
+    "qualification": "Candidate wording/graphics only; HUS, exact drilldown, scope and period; no unsupported scores, rankings, commercial intent or cross-denominator comparisons."
+  },
+  "handoff_only": true
+}

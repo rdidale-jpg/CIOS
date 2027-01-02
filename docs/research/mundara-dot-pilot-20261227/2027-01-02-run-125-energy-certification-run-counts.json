@@ -1,0 +1,493 @@
+{
+  "run_index": 125,
+  "wave": 7,
+  "slot_local": "2027-01-02T09:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "research_start_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "publication_main_verified": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "92a91119d316fed04311a9a38d24ab60ac3ec621",
+  "proposed_calibration_only": "d52ced3f70777a937d03c16baa87ff671b6cc74e",
+  "publication_calibration_verified_planning_only": "9bc46e6cd7090a24189bfb08e023fc7b36a541c2",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "research_waves": [
+    "Enterprise depth: complementary National Grid and SSE scoped source worklists",
+    "Industry depth: UK Energy & Utilities enabling-role economics and perimeter"
+  ],
+  "acceleration_commission": "Owner 2 Jan 2027: double bounded work per run, 16–24 whole groups target when supported, no filler, single hourly slot and one lease",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "factual_groups": 32,
+  "new_candidate_groups": 27,
+  "revalidation_candidate_groups": 5,
+  "metric_positions": 118,
+  "context_items": 57,
+  "reported_fact_context_items": 27,
+  "held_exception_items": 16,
+  "all_capture_metadata_positions": 19,
+  "held_capture_metadata_positions": 8,
+  "distinct_held_source_urls": 9,
+  "distinct_explicit_duplicate_discovery_urls": 8,
+  "duplicate_capture_dispositions": [
+    {
+      "strand": "SSE",
+      "kind": "capture_attempts",
+      "capture": {
+        "lead": "direction",
+        "url": "https://www.ofgem.gov.uk/sites/default/files/2026-07/Final-Direction-on-SHEPD-contribution-to-Shetland-Transmission-Link.pdf",
+        "sha256": "abaef2b71bb3fa04a43bb47b761cfc0c84d6c2b1ace1bd65cfe9f91e33f3986e",
+        "double_capture_verified": true,
+        "status": "excluded_prior_exact_duplicate",
+        "reason": "R83 exact retained candidate/previous research, excluded as duplicate; no claim extracted; appendix unit context also insufficient for isolated annual values.",
+        "retained_comparison": {
+          "pairs": {
+            "positions": 1213,
+            "exact_url_or_sha_matches": 1,
+            "refs": [
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[26]"
+            ]
+          },
+          "cross": {
+            "positions": 34052,
+            "exact_url_or_sha_matches": 8,
+            "refs": [
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[26]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[26]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[26]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[26]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[26]"
+            ]
+          },
+          "holds": {
+            "positions": 37383,
+            "exact_url_or_sha_matches": 5,
+            "refs": [
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.capture_attempts[81]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.capture_attempts[81]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.capture_attempts[81]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[26]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.capture_attempts[81]"
+            ]
+          }
+        },
+        "no_source_index_or_candidate": true
+      }
+    },
+    {
+      "strand": "SSE",
+      "kind": "capture_attempts",
+      "capture": {
+        "lead": "landing",
+        "url": "https://www.ofgem.gov.uk/decision/shepd-contribution-shetland-transmission-link-proposed-direction",
+        "sha256": "659c78fce25071a02017515aa530e29091c73249628b32e31c52941588c6e7c8",
+        "double_capture_verified": true,
+        "status": "excluded_prior_exact_duplicate",
+        "reason": "R83 exact retained candidate; exclude duplicate landing.",
+        "retained_comparison": {
+          "pairs": {
+            "positions": 1213,
+            "exact_url_or_sha_matches": 1,
+            "refs": [
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[22]"
+            ]
+          },
+          "cross": {
+            "positions": 34052,
+            "exact_url_or_sha_matches": 8,
+            "refs": [
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[22]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[22]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[22]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[22]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[22]"
+            ]
+          },
+          "holds": {
+            "positions": 37383,
+            "exact_url_or_sha_matches": 5,
+            "refs": [
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.capture_attempts[76]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.capture_attempts[76]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.capture_attempts[76]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[22]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.capture_attempts[76]"
+            ]
+          }
+        },
+        "no_source_index_or_candidate": true
+      }
+    },
+    {
+      "strand": "SSE",
+      "kind": "capture_attempts",
+      "capture": {
+        "lead": "rights",
+        "url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+        "sha256": "816e0ae8ee97d319f459c61b1e6770c6b6e90cf25676685eef7e5e42d6c60ad3",
+        "double_capture_verified": true,
+        "status": "excluded_prior_exact_duplicate",
+        "reason": "Previously retained Ofgem rights comparator R119; not reused for any new group.",
+        "retained_comparison": {
+          "pairs": {
+            "positions": 1213,
+            "exact_url_or_sha_matches": 1,
+            "refs": [
+              "2027-01-01-run-113-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[11]"
+            ]
+          },
+          "cross": {
+            "positions": 34052,
+            "exact_url_or_sha_matches": 7,
+            "refs": [
+              "2027-01-01-run-113-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[11]",
+              "2027-01-01-run-113-energy-certification-source-manifest.json#$.sources[11]",
+              "2027-01-02-run-119-energy-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[11]",
+              "2027-01-02-run-119-energy-certification-source-manifest.json#$.sources[11]",
+              "2027-01-02-run-119-energy-certification-source-manifest.json#$.sources[11].prior_comparison[0]"
+            ]
+          },
+          "holds": {
+            "positions": 37383,
+            "exact_url_or_sha_matches": 0,
+            "refs": []
+          }
+        },
+        "no_source_index_or_candidate": true
+      }
+    },
+    {
+      "strand": "SSE",
+      "kind": "capture_attempts",
+      "capture": {
+        "lead": "enduring",
+        "url": "https://www.ofgem.gov.uk/sites/default/files/2025-02/Shetland%20Enduring%20Solution%20determination%20REVISED.pdf",
+        "sha256": "bef51b642fa090f443046ae0779d3936bee233a20a65e96d07d75760649e0b20",
+        "double_capture_verified": true,
+        "status": "excluded_prior_exact_duplicate",
+        "reason": "Previous R83 exact prior original; not repeated or permission inferred.",
+        "retained_comparison": {
+          "pairs": {
+            "positions": 1213,
+            "exact_url_or_sha_matches": 0,
+            "refs": []
+          },
+          "cross": {
+            "positions": 34052,
+            "exact_url_or_sha_matches": 0,
+            "refs": []
+          },
+          "holds": {
+            "positions": 37383,
+            "exact_url_or_sha_matches": 4,
+            "refs": [
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.capture_attempts[73]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.capture_attempts[73]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.capture_attempts[73]",
+              "2026-12-31-run-83-energy-certification-source-manifest.json#$.capture_attempts[73]"
+            ]
+          }
+        },
+        "no_source_index_or_candidate": true
+      }
+    },
+    {
+      "strand": "SSE",
+      "kind": "capture_attempts",
+      "capture": {
+        "lead": "Q2 2026 prior retained coordinate",
+        "url": "https://www.uregni.gov.uk/files/uregni/documents/2026-11/Q2%202026%20QREMM%20report.pdf",
+        "sha256": "3486e76b496b723283ae0c86015319bf4f6203525f16ff30be58f67672f9814a",
+        "status": "excluded_prior_retained_candidate",
+        "reason": "Exact R53/R101 retained candidate. Not fetched or repeated; latest Q3 distinct report instead. Eligibility not established.",
+        "retained_comparison": {
+          "pairs": {
+            "positions": 1213,
+            "exact_url_or_sha_matches": 1,
+            "refs": [
+              "2026-12-30-run-53-energy-certification-retained-exact-revision-pairs-04.json#$.records[53]"
+            ]
+          },
+          "cross": {
+            "positions": 34052,
+            "exact_url_or_sha_matches": 3,
+            "refs": [
+              "2026-12-30-run-53-energy-certification-retained-exact-revision-pairs-04.json#$.records[53]",
+              "2026-12-30-run-53-energy-certification-retained-exact-revision-pairs-04.json#$.records[53]",
+              "2027-01-01-run-101-energy-certification-retained-inventory.json#$.source_pairs[611]"
+            ]
+          },
+          "holds": {
+            "positions": 37383,
+            "exact_url_or_sha_matches": 1,
+            "refs": [
+              "2026-12-30-run-53-energy-certification-retained-exact-revision-pairs-04.json#$.records[53]"
+            ]
+          }
+        },
+        "no_source_index_or_candidate": true
+      }
+    },
+    {
+      "strand": "UKE",
+      "kind": "capture_attempts",
+      "capture": {
+        "subject": "Consumer Council for Water",
+        "status": "HOLD duplicate known retained cross-sector original candidate evidence, screen only; no new original capture or retry",
+        "retained_pointers": [
+          {
+            "file": "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-02.json",
+            "blob": "504b3ea6060cdd62df59db586cfd4b0758b71c4b",
+            "pointer": "$.records[408]",
+            "ref": "2026-12-30-run-52-government-certification-source-manifest.json#$.exact_revision_pairs[5]",
+            "url": "https://assets.publishing.service.gov.uk/media/6a0dab07faac4bc0b0e90677/Annual_Report_Accounts_2023-2024_Consumer_Council_for_Water.pdf",
+            "sha256": "dc6396d49d75e1e0906583a2263d1b706a0b19e7bf94b9ab29c42dda0eb61916",
+            "status": "retained_candidate_not_admitted_or_live_verified"
+          },
+          {
+            "file": "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-02.json",
+            "blob": "504b3ea6060cdd62df59db586cfd4b0758b71c4b",
+            "pointer": "$.records[409]",
+            "ref": "2026-12-30-run-52-government-certification-source-manifest.json#$.exact_revision_pairs[6]",
+            "url": "https://assets.publishing.service.gov.uk/media/6a0daa2d4ea6d8f759662ddc/Annual_Report_Accounts_2024-2025_Consumer_Council_for_Water.pdf",
+            "sha256": "42a10e06c542b61dd461c5c134e95234dcaf3f29f3f302fa6f92feadaf60add0",
+            "status": "retained_candidate_not_admitted_or_live_verified"
+          },
+          {
+            "file": "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-02.json",
+            "blob": "504b3ea6060cdd62df59db586cfd4b0758b71c4b",
+            "pointer": "$.records[410]",
+            "ref": "2026-12-30-run-52-government-certification-source-manifest.json#$.exact_revision_pairs[7]",
+            "url": "https://assets.publishing.service.gov.uk/media/6b2524c71be320b21c2910f5/Consumer_Council_for_Water_Annual_Report_and_Accounts_2025-2026.pdf",
+            "sha256": "3526c3f1bd5d131b4d789fb54445e304901bbe2e48dc5be9693b5fb7fd5d1ea7",
+            "status": "retained_candidate_not_admitted_or_live_verified"
+          },
+          {
+            "file": "2027-01-01-run-92-banking-certification-retained-cross-sector-pointers-01.json",
+            "blob": "99384c459f5435271548abbe577a4bf2e534ec08",
+            "pointer": "$.records[82]",
+            "ref": "2026-12-30-run-52-government-certification-source-manifest.json#$.exact_revision_pairs[5]",
+            "url": "https://assets.publishing.service.gov.uk/media/6a0dab07faac4bc0b0e90677/Annual_Report_Accounts_2023-2024_Consumer_Council_for_Water.pdf",
+            "sha256": "dc6396d49d75e1e0906583a2263d1b706a0b19e7bf94b9ab29c42dda0eb61916",
+            "status": "cross-sector candidate revision; no eligibility transfer"
+          },
+          {
+            "file": "2027-01-01-run-92-banking-certification-retained-cross-sector-pointers-01.json",
+            "blob": "99384c459f5435271548abbe577a4bf2e534ec08",
+            "pointer": "$.records[83]",
+            "ref": "2026-12-30-run-52-government-certification-source-manifest.json#$.exact_revision_pairs[6]",
+            "url": "https://assets.publishing.service.gov.uk/media/6a0daa2d4ea6d8f759662ddc/Annual_Report_Accounts_2024-2025_Consumer_Council_for_Water.pdf",
+            "sha256": "42a10e06c542b61dd461c5c134e95234dcaf3f29f3f302fa6f92feadaf60add0",
+            "status": "cross-sector candidate revision; no eligibility transfer"
+          },
+          {
+            "file": "2027-01-01-run-92-banking-certification-retained-cross-sector-pointers-01.json",
+            "blob": "99384c459f5435271548abbe577a4bf2e534ec08",
+            "pointer": "$.records[84]",
+            "ref": "2026-12-30-run-52-government-certification-source-manifest.json#$.exact_revision_pairs[7]",
+            "url": "https://assets.publishing.service.gov.uk/media/6b2524c71be320b21c2910f5/Consumer_Council_for_Water_Annual_Report_and_Accounts_2025-2026.pdf",
+            "sha256": "3526c3f1bd5d131b4d789fb54445e304901bbe2e48dc5be9693b5fb7fd5d1ea7",
+            "status": "cross-sector candidate revision; no eligibility transfer"
+          }
+        ]
+      }
+    }
+  ],
+  "duplicate_historical_quantitative_groups_suppressed_by_national_grid_strand": 2,
+  "new_source_revision_drift_holds": 0,
+  "context_kinds": {
+    "fact_requiring_other_route": 27,
+    "context": 5,
+    "exception": 16,
+    "industry_aggregation": 3,
+    "presentation": 3,
+    "analysis": 2,
+    "recommendation": 1
+  },
+  "exact_source_revisions": 21,
+  "distinct_source_urls": 21,
+  "cross_capture_revision_stability_holds": 0,
+  "source_aliases": 21,
+  "source_no_exact_url_or_digest_match": 19,
+  "source_prior_url_or_digest_matches": 2,
+  "retained_source_pairs_screened": 1213,
+  "retained_source_pointer_positions_overlapping": {
+    "pairs": 1213,
+    "cross": 34052,
+    "holds": 37383
+  },
+  "retained_historical_artifacts": {
+    "context_files": 18,
+    "context_positions": 329,
+    "observation_files": 63,
+    "observation_positions": 1181
+  },
+  "retained_historical_typed_axes": 5020,
+  "eligible_retained_claim_reuse": 0,
+  "existing_partial_profiles_strengthened": 2,
+  "additional_industry_role_enrichments": 1,
+  "new_unique_profiles": 0,
+  "role_only_new_profiles": 0,
+  "requirement_anchors": 140,
+  "assurance_positions": 18,
+  "enterprise_field_domains": 14,
+  "industry_field_domains": 7,
+  "counts_by_mission": {
+    "NG": {
+      "enterprise": "National Grid",
+      "factual_groups": 11,
+      "new_candidate_groups": 6,
+      "revalidation_candidate_groups": 5,
+      "metric_positions": 14,
+      "context_items": 20,
+      "reported_fact_context_items": 9,
+      "exception_items": 5,
+      "exact_sources": 11,
+      "files": [
+        "2027-01-02-run-125-energy-certification-national-grid-atomic-index-source-manifest.json",
+        "2027-01-02-run-125-energy-certification-national-grid-context.json",
+        "2027-01-02-run-125-energy-certification-national-grid-handover.md",
+        "2027-01-02-run-125-energy-certification-national-grid-lint.json",
+        "2027-01-02-run-125-energy-certification-national-grid-mission.json",
+        "2027-01-02-run-125-energy-certification-national-grid-observations.json",
+        "2027-01-02-run-125-energy-certification-national-grid-requirements-and-field-gap-matrix.json",
+        "2027-01-02-run-125-energy-certification-national-grid-source-manifest.json",
+        "2027-01-02-run-125-energy-certification-national-grid-summary.json"
+      ]
+    },
+    "SSE": {
+      "enterprise": "SSE",
+      "factual_groups": 12,
+      "new_candidate_groups": 12,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 20,
+      "context_items": 20,
+      "reported_fact_context_items": 11,
+      "exception_items": 5,
+      "exact_sources": 7,
+      "files": [
+        "2027-01-02-run-125-energy-certification-sse-atomic-index-source-manifest.json",
+        "2027-01-02-run-125-energy-certification-sse-context.json",
+        "2027-01-02-run-125-energy-certification-sse-handover.md",
+        "2027-01-02-run-125-energy-certification-sse-lint.json",
+        "2027-01-02-run-125-energy-certification-sse-mission.json",
+        "2027-01-02-run-125-energy-certification-sse-observations.json",
+        "2027-01-02-run-125-energy-certification-sse-requirements-and-field-gap-matrix.json",
+        "2027-01-02-run-125-energy-certification-sse-source-manifest.json",
+        "2027-01-02-run-125-energy-certification-sse-summary.json"
+      ]
+    },
+    "UKE": {
+      "enterprise": "UK Energy & Utilities",
+      "factual_groups": 9,
+      "new_candidate_groups": 9,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 84,
+      "context_items": 17,
+      "reported_fact_context_items": 7,
+      "exception_items": 6,
+      "exact_sources": 3,
+      "files": [
+        "2027-01-02-run-125-energy-certification-industry-atomic-index-source-manifest.json",
+        "2027-01-02-run-125-energy-certification-industry-context.json",
+        "2027-01-02-run-125-energy-certification-industry-handover.md",
+        "2027-01-02-run-125-energy-certification-industry-lint.json",
+        "2027-01-02-run-125-energy-certification-industry-mission.json",
+        "2027-01-02-run-125-energy-certification-industry-observations.json",
+        "2027-01-02-run-125-energy-certification-industry-requirements-and-field-gap-matrix.json",
+        "2027-01-02-run-125-energy-certification-industry-source-manifest.json",
+        "2027-01-02-run-125-energy-certification-industry-summary.json"
+      ]
+    }
+  },
+  "registered_atomic_delivery_activity_R87_through_R125": {
+    "basis": "Exact R124 cumulative rollup plus R125 actual prospective atomic handoff counts from R87 inclusive, no extrapolation to older legacy records or unmatched status. Counts are delivery positions, not distinct or accepted claims; revalidation remains separate. R113 supplemental identity-calibration files separately retained, no double count added.",
+    "by_sector": {
+      "Banking/wider Financial Services": {
+        "runs_counted": 6,
+        "new_candidate_groups": 99,
+        "revalidation_candidate_groups": 12,
+        "factual_groups": 111,
+        "metric_positions": 386,
+        "context_items": 269,
+        "context_only_runs": 1
+      },
+      "Commercial Aviation": {
+        "runs_counted": 7,
+        "new_candidate_groups": 94,
+        "revalidation_candidate_groups": 7,
+        "factual_groups": 101,
+        "metric_positions": 373,
+        "context_items": 373,
+        "context_only_runs": 1
+      },
+      "Central Government": {
+        "runs_counted": 7,
+        "new_candidate_groups": 248,
+        "revalidation_candidate_groups": 93,
+        "factual_groups": 341,
+        "metric_positions": 1738,
+        "context_items": 393,
+        "context_only_runs": 0
+      },
+      "Energy & Utilities": {
+        "runs_counted": 7,
+        "new_candidate_groups": 232,
+        "revalidation_candidate_groups": 21,
+        "factual_groups": 253,
+        "metric_positions": 842,
+        "context_items": 386,
+        "context_only_runs": 0
+      },
+      "Technology": {
+        "runs_counted": 6,
+        "new_candidate_groups": 79,
+        "revalidation_candidate_groups": 10,
+        "factual_groups": 89,
+        "metric_positions": 172,
+        "context_items": 380,
+        "context_only_runs": 0
+      },
+      "Telecommunications": {
+        "runs_counted": 6,
+        "new_candidate_groups": 30,
+        "revalidation_candidate_groups": 0,
+        "factual_groups": 30,
+        "metric_positions": 39,
+        "context_items": 359,
+        "context_only_runs": 2
+      }
+    }
+  },
+  "throughput": {
+    "measurement_at_authoring_utc": "2027-01-02T09:22:11.957878+00:00",
+    "elapsed_seconds_to_run_assembly": 1230.8,
+    "elapsed_qualification": "Measured to local authoring assembly, excludes later exact lease/readback; scheduler completion separately recorded on next run.",
+    "owner_baseline_R123": {
+      "groups": 10,
+      "metric_positions": 16,
+      "context_items": 41,
+      "owner_reported_elapsed_seconds": 758
+    },
+    "groups_target_when_supported": [
+      16,
+      24
+    ],
+    "group_multiple_of_baseline": 3.2,
+    "typed_position_multiple_of_baseline": 7.38,
+    "context_multiple_of_baseline": 1.39,
+    "actual_target_disposition": "evidence-supported delivery above ambition; no filler or target cap",
+    "duplicate_group_axes_detected_current": 0,
+    "historical_exact_axis_matches": 0,
+    "new_original_source_completeness": {
+      "exact_detailed_and_index_alias_agreement": 21,
+      "raw_rehashed": 21,
+      "candidate_groups_with_source_refs": 32
+    },
+    "backlog_reviewer_navigation": {
+      "artifact": "2027-01-02-run-125-energy-certification-retained-review-navigation.json",
+      "previous_groups_only": 9,
+      "previous_typed_positions_only": 123,
+      "previous_exact_originals_reacquired_twice": 3,
+      "no_new_counts_or_proof": true
+    }
+  }
+}

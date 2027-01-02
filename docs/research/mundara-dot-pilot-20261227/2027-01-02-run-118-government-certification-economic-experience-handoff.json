@@ -1,0 +1,208 @@
+{
+  "run_index": 118,
+  "wave": 7,
+  "slot_local": "2027-01-02T02:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "research_start_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "publication_main_verified": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "77bd865064ec64b48c7fd71f91c755c458da7b50",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "P6_1": {
+    "host": "Government institutional roles and spending/administration measures are not official SIC classifications or GVA. Separate funding/transfers/expense, tax receipts and departmental operations from delivery-provider revenues, and respect UK/England/department/ALB and government-wide boundaries. Preserve prior Defra grant, HMRC customs procurement and UKGI ownership-role holds. See exact separate strand scope and industry matrix.",
+    "linked_industry_matrix": "2027-01-02-run-118-government-certification-industry-requirements-and-field-gap-matrix.json",
+    "enterprise_scope": {
+      "DEF": "Department for Environment, Food and Rural Affairs; bounded strand; whole prior requirement scope retained",
+      "HMRC": "HM Revenue & Customs; bounded strand; whole prior requirement scope retained",
+      "UKG": "UK Central Government; bounded strand; whole prior requirement scope retained"
+    },
+    "held_ONS": "No change."
+  },
+  "P6_2": {
+    "existing_subjects": {
+      "DEF": "Department for Environment, Food and Rural Affairs",
+      "HMRC": "HM Revenue & Customs",
+      "UKG": "UK Central Government"
+    },
+    "native_explanation_candidates": [
+      {
+        "strand": "DEF",
+        "id": "R118-D-C-NATIVE-DESIGN",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Landscape: show Defra as one ODA provider, sponsor, multilateral delivery institution and beneficiary roles, distinct from department accounting and domestic agricultural spending. Inside: three aligned annual provider totals and adjacent channel bars with 2023/24 revalidation marks, latest revision/date/rounding footnote; not an exact stacked chart or UK economic contribution. Show outcome report separately using indicator-specific periods, coverage and estimates/revision labels; no performance uplift graphic for incomparable estimates, procurement/individual leadership/network map without proof. Forces: dated cross-government funding mechanism and reporting changes, actual spend/commitment distinction, uncertainty and open questions. Drill-down every mark to exact URL/SHA, ODS sheet, row/header/cell, displayed unit/value, scope, period, correction and independent review.",
+        "record": {
+          "artifact": "2027-01-02-run-118-government-certification-defra-context.json",
+          "json_pointer": "$.context_items[14]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R118-D-S-ADD25",
+            "location": "Table_A2 and A3 Defra row and year/currency headings; correction/rounding notes"
+          },
+          {
+            "source_id": "R118-D-S-KPI26",
+            "location": "pp5–6 results/context; pp21–28 quality, portfolio, reporting framework and Annex"
+          }
+        ],
+        "requirement_ids": [
+          "R76-DEF-F01",
+          "R76-DEF-F02",
+          "R76-DEF-F03",
+          "R76-DEF-F04",
+          "R76-DEF-F05",
+          "R76-DEF-F06",
+          "R76-DEF-F08",
+          "R76-DEF-F10",
+          "R76-DEF-F12",
+          "R76-DEF-F13",
+          "R76-DEF-F14",
+          "R76-DEF-F16",
+          "R76-DEF-F18",
+          "R76-DEF-F19",
+          "R76-DEF-F20",
+          "R76-DEF-F21",
+          "R76-DEF-F22",
+          "R76-DEF-F23",
+          "R76-DEF-F24",
+          "R76-DEF-F29",
+          "R76-DEF-F30",
+          "R76-DEF-M01",
+          "R76-DEF-M02",
+          "R76-DEF-M03",
+          "R76-DEF-M04",
+          "R76-DEF-M05",
+          "R76-DEF-M09",
+          "R76-DEF-M19",
+          "R76-DEF-M20",
+          "R76-DEF-P01",
+          "R76-DEF-P02",
+          "R76-DEF-P03",
+          "R76-DEF-P04",
+          "R76-DEF-P05",
+          "R76-DEF-P06",
+          "R76-DEF-P07"
+        ],
+        "group_ids": [
+          "R118-D-CY23-ODA-TOTAL",
+          "R118-D-CY24-ODA-TOTAL",
+          "R118-D-CY25-ODA-TOTAL",
+          "R118-D-CY23-ODA-CHANNELS",
+          "R118-D-CY24-ODA-CHANNELS",
+          "R118-D-CY25-ODA-CHANNELS"
+        ]
+      },
+      {
+        "strand": "HMRC",
+        "id": "R118-HMRC-C018",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Propose a three-year native Inside ADR closure bar chart (three bars labeled FY end and exact integer cases, source note for previous-year applications); adjacent contextual outcome rates only if separately accepted with explicit denominator and broad positive-progress interpretation. Place statutory review and external appeal counts in separate small panels, not a single Sankey or funnel (overlap/cohort unknown). Landscape role map: unweighted edges from customer/adviser to caseworker, mediator and independent reviewer/tribunal. Forces: dated reform proposals and counterevidence with no realised outcome claim. Each drill-down opens exact source revision/table/row, scope/basis/period, rights status and reviewer decision. No view changed by researcher.",
+        "record": {
+          "artifact": "2027-01-02-run-118-government-certification-hmrc-context.json",
+          "json_pointer": "$.context_items[17]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R118-HMRC-S-A24",
+            "location": "HTML XPath //*[@id='table-14-alternative-dispute-referrals']/following::table[1]/tbody/tr[8]/td[2], Cases closed row, 2023-24 column: 367 (note 1), unit case count; below-table note: prior-tax-year applications."
+          },
+          {
+            "source_id": "R118-HMRC-S-A25",
+            "location": "HTML XPath //*[@id='table-9-alternative-dispute-referrals']/following::table[1]/tbody/tr[8]/td[2], Cases closed row, 2024-25 column: 521 (note), unit case count; below-table note: prior-tax-year applications."
+          },
+          {
+            "source_id": "R118-HMRC-S-P26",
+            "location": "PDF physical p123 (printed p121), Table 10 Alternative dispute referrals, Cases closed row, 2025-26 column: 533 superscript 1, unit case count; footnote 1 includes applications from a previous tax year."
+          },
+          {
+            "source_id": "R118-HMRC-S-Q2",
+            "location": "h3#dispute-resolution; h3#litigation"
+          }
+        ],
+        "requirement_ids": [
+          "R76-HMRC-F04",
+          "R76-HMRC-F10",
+          "R76-HMRC-F12",
+          "R76-HMRC-F21",
+          "R76-HMRC-F29",
+          "R76-HMRC-M03",
+          "R76-HMRC-M09",
+          "R76-HMRC-M20",
+          "R76-HMRC-P03"
+        ],
+        "group_ids": [
+          "R118-HMRC-F001",
+          "R118-HMRC-F002",
+          "R118-HMRC-F003"
+        ]
+      },
+      {
+        "strand": "UKG",
+        "id": "R118-UKG-C-PRESENTATION",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Landscape: directed role map four legislatures, UKSA oversight, ONS production and separate OSR regulation, GSS professional network not owned/consolidated. Inside: three same-basis year expense-to-net bridge, separate cash Supply and FTE chart, selected cost notes nonadditive; evidence drill into exact page/row/date/unit original. Forces: dated governance and data-asset change, with held currentness and no performance inference. No P6.1 mosaic area or SIC allocation without accepted actual UK contribution; suppress held and conflicting rows.",
+        "record": {
+          "artifact": "2027-01-02-run-118-government-certification-industry-context.json",
+          "json_pointer": "$.context_items[14]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R118-UKG-S-uksa24",
+            "location": "pp124–126/PDF129–131 accounts; p140/FTE; p141 programme costs"
+          },
+          {
+            "source_id": "R118-UKG-S-uksa25",
+            "location": "pp127–129/PDF132–134 accounts; p143/FTE; p144 programme costs"
+          },
+          {
+            "source_id": "R118-UKG-S-uksa26",
+            "location": "pp16–19 remit; pp153–155 accounts; pp168–173 segmentation/data/other notes"
+          }
+        ],
+        "requirement_ids": [
+          "UKG-I-01",
+          "UKG-I-02",
+          "UKG-I-03",
+          "UKG-I-04",
+          "UKG-I-05",
+          "UKG-I-06",
+          "UKG-I-07",
+          "UKG-I-08",
+          "UKG-I-09",
+          "UKG-I-11",
+          "UKG-I-12",
+          "UKG-I-13",
+          "UKG-I-14",
+          "UKG-I-15",
+          "UKG-I-16",
+          "UKG-I-17",
+          "UKG-I-19",
+          "UKG-I-20",
+          "UKG-I-22",
+          "UKG-I-23"
+        ],
+        "group_ids": [
+          "R118-UKG-G-FY2024-ACCRUAL",
+          "R118-UKG-G-FY2025-ACCRUAL",
+          "R118-UKG-G-FY2026-ACCRUAL",
+          "R118-UKG-G-FY2024-CASH",
+          "R118-UKG-G-FY2025-CASH",
+          "R118-UKG-G-FY2026-CASH",
+          "R118-UKG-G-FY2024-FTE",
+          "R118-UKG-G-FY2025-FTE",
+          "R118-UKG-G-FY2026-FTE",
+          "R118-UKG-G-FY2024-PROGRAMME",
+          "R118-UKG-G-FY2025-PROGRAMME",
+          "R118-UKG-G-FY2026-PROGRAMME"
+        ]
+      }
+    ],
+    "field_matrix": "2027-01-02-run-118-government-certification-requirements-and-field-gap-matrix.json",
+    "qualification": "Candidate wording/graphics only; HUS, exact drilldown, scope and period; no unsupported scores, rankings, commercial intent or cross-denominator comparisons."
+  },
+  "handoff_only": true
+}
