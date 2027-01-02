@@ -275,6 +275,208 @@ REVERSE_EDITS={'.github/workflows/groe-li7-dispatch.yml': [(69,
 PREVIOUS_HASHES['cios/applications/flora/integration_inventory_receipt.py']='e794db6a3cbe3eabd61a9d0892b760d49286d8ad058e6ce5c720029b10de38e1'
 REVERSE_EDITS['cios/applications/flora/integration_inventory_receipt.py']=[(38, 39, [b"REVIEWER='00e6231dabba3e5092c90dc44f67c1f645bd6a73'\n"])]
 
+# Independent successor-lane recovery, exact bare and immutable reviewer.
+LANE_BASE='d2020ec7555f55a96ffe81861b2c459faafb3988'
+LANE_BARE='c46bce063ba7adb308a3059c5832d9bb876c6b0a'
+LANE_BARE_TREE='e670bc77690878a0f89b242d632757e2c48272f3'
+LANE_REVIEWER='65fdc8a173e428d4cc7817e6c80eeb436ab6b7b7'
+LANE_REVIEWER_TREE='5aff3a2c9465b93316b0a916d98295caec1bcb1f'
+LANE_ENVELOPE_SHA='e9ac6da0a577a5ced32c1369bf419b7a8859c5260f433aa52f45502dcefae218'
+LANE_CHANGES={'.github/workflows/groe-li7-dispatch.yml': '6e2e8ea047812ed2fd789c835683a731d5edcde466281c47ab1071513e1fe1d0',
+ 'cios/applications/flora/integration_attestation.py': '5194b4a49be4aadacc247166102a22cddc397b919dc564efd08a041e8e2eadcc',
+ 'cios/applications/flora/integration_inventory_receipt.py': 'e746d53c9a5c1d345015b2a74a26e32ed127b190873b6dc8a04ab109bda2d074',
+ 'cios/applications/flora/integration_operator_commission.py': 'ff66b0b35af5d793085d7732fe2278478622e04d619b4e611767fa7d1172e3ee',
+ 'cios/applications/flora/integration_portfolio_successor.py': '7d9aa11edfe428ca7c1e356e042faf5d01f0a61c3a907e4afe2e74204764cce5',
+ 'cios/applications/flora/integration_workload_handshake.py': '263c2dda1ca770a345f6cef528ab9443c9364a46416b1886b2be4ae9f5971b31',
+ 'docs/flora-runtime/groe-certification-factory/independent-lanes-recovery.md': '0c7ef4b64f8df7445b8c1d3f43313bdef735e6acbc32d3952bbdcc0419305475',
+ 'tests/test_groe_independent_lanes.py': 'c132fc087889c1d12e3ce893c3e6099d0d07bcf972546e88440dd7100b0fb841',
+ 'tests/test_groe_live_workload_handshake.py': '6c82832c26399ef087d28cedda18aa04fb8c3ac931b38eff9793495ba742dc8c',
+ 'tools/research/groe_factory_reviewer.py': 'f473605feafcefb23cb6fdbff6d953cd65f560a46c126b12b655374e1eded367',
+ 'tools/research/groe_public_review_catalogue.json': 'd843f9b3281bac0f8fe920e5898f46c003d77168bc8599ca14a682243b1e5809'}
+LANE_PREVIOUS_HASHES={'.github/workflows/groe-li7-dispatch.yml': '0dcb32a7f7412cc4a5c67c2f43af1629a45177bb9a600416a2537d64f6043bb1',
+ 'cios/applications/flora/integration_attestation.py': '6b064b6d54f4118d983fb7a7cc73e14aa6052548cf05d28f68c581da99323dea',
+ 'cios/applications/flora/integration_inventory_receipt.py': '1c557e6737e9ac76486b8d2c56b5b697f85e147adb1052fadf8cc4de4f1e3772',
+ 'cios/applications/flora/integration_operator_commission.py': '315ffe06dd405e9a952cb19b4475c6dc9701a74c0c88f0abab39f87c86fa9d1c',
+ 'cios/applications/flora/integration_portfolio_successor.py': '0a5d79dd2a5b4ad500504ed17274f826de890d9dbbc15f6571825376f52719f0',
+ 'cios/applications/flora/integration_workload_handshake.py': 'fbd8bcd0e24c82841211b004c9bdaae19af809b27e7fcb7fa6a18f3bfa415836',
+ 'tests/test_groe_live_workload_handshake.py': '1c29bcbbe96dd5ef9cbf226f074f11688e9ac74974b8923fdee397ddbb7cf234',
+ 'tools/research/groe_factory_reviewer.py': '010ff359ca078bdb394b8396b22925ba6ed8371af26e6f0c386536ef4d52ef01',
+ 'tools/research/groe_public_review_catalogue.json': 'c2140f8d44e7a664fb1a7669de32253e964a0a2c9527b4600cb5d90db17b71d9'}
+LANE_REVERSE_EDITS={'.github/workflows/groe-li7-dispatch.yml': [(69,
+                                              70,
+                                              [b'    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@24a'
+                                               b'bf87cda1e6664c318ccd114d84a17528791f9\n']),
+                                             (83,
+                                              84,
+                                              [b'    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@24a'
+                                               b'bf87cda1e6664c318ccd114d84a17528791f9\n'])],
+ 'cios/applications/flora/integration_attestation.py': [(31,
+                                                         32,
+                                                         [b"ON_DEMAND_REVIEWER = '24abf87cda1e6664c318ccd114d84a1752"
+                                                          b"8791f9'\n"]),
+                                                        (71, 72, [b'def scheduled_mode():\n']),
+                                                        (77, 78, [b'        return commission.effective_mode(mode)\n']),
+                                                        (189, 190, []),
+                                                        (194,
+                                                         195,
+                                                         [b'            require(managed_event(self.event) and schedu'
+                                                          b'led_mode()==self.scheduled_authority and self.scheduled_'
+                                                          b"authority!='disabled'\n"]),
+                                                        (224, 225, []),
+                                                        (235, 240, [b'        scheduled=scheduled_mode()\n']),
+                                                        (280,
+                                                         281,
+                                                         [b'    return Verified(trust,exp,digest(review),digest(queu'
+                                                          b'e),digest(offer) if offer is not None else None,event,sc'
+                                                          b"heduled,catalogue=catalogue,main_sha=claims['sha'])\n"])],
+ 'cios/applications/flora/integration_inventory_receipt.py': [(38,
+                                                               39,
+                                                               [b"REVIEWER='24abf87cda1e6664c318ccd114d84a17528791f9'\n"])],
+ 'cios/applications/flora/integration_operator_commission.py': [(226, 227, [b'def effective_mode(base):\n']),
+                                                                (230, 235, [b"        return _current()['mode']\n"]),
+                                                                (272,
+                                                                 273,
+                                                                 [b"        return 'successor','proposal' if 'propos"
+                                                                  b"al' in modes.values() else 'deliver'\n"]),
+                                                                (277, 278, [b"        return 'aviation',phase\n"]),
+                                                                (279,
+                                                                 280,
+                                                                 [b"    return 'portfolio','proposal' if 'proposal' "
+                                                                  b"in others else 'deliver'\n"]),
+                                                                (288,
+                                                                 290,
+                                                                 [b'            phase,mode=_phase(db,state)\n',
+                                                                  b'        state.update(phase=phase,mode=mode)\n']),
+                                                                (300,
+                                                                 301,
+                                                                 [b"        if state['mode']=='proposal':\n",
+                                                                  b"            require(pid not in state['receipt']["
+                                                                  b"'continued'])\n"]),
+                                                                (308, 332, []),
+                                                                (337,
+                                                                 337,
+                                                                 [b"    require(state['mode'] in ('proposal','delive"
+                                                                  b"r') and att.managed_event(verified.event)\n",
+                                                                  b"            and verified.main_sha==state['plan']"
+                                                                  b"['commit']\n",
+                                                                  b'            and verified.scheduled_authority==st'
+                                                                  b"ate['mode']\n",
+                                                                  b'            and verified.catalogue==att.catalogu'
+                                                                  b'e_pin())\n']),
+                                                                (338, 343, []),
+                                                                (347, 348, [b'        _receipt(db,state)\n']),
+                                                                (364, 365, []),
+                                                                (367,
+                                                                 368,
+                                                                 [b"            and verified.scheduled_authority=='p"
+                                                                  b"roposal' and state['mode']=='proposal'\n"]),
+                                                                (369,
+                                                                 370,
+                                                                 [b"    marker=b['public_binding']['marker']; pid,sp"
+                                                                  b'ec=_spec(state,marker)\n']),
+                                                                (372, 373, [b'        _receipt(db,state)\n']),
+                                                                (407,
+                                                                 409,
+                                                                 [b"    require(state['mode']=='deliver' and rec['op"
+                                                                  b"erator_commission']==state['pin']\n"]),
+                                                                (413,
+                                                                 414,
+                                                                 [b"    pid,spec=_spec(state,b['public_binding']['ma"
+                                                                  b"rker'])\n"]),
+                                                                (416, 417, [b'        _receipt(db,state)\n'])],
+ 'cios/applications/flora/integration_portfolio_successor.py': [(58,
+                                                                 66,
+                                                                 [b"        d._keys(lane,('previous_policy_sha256','"
+                                                                  b"source_category_ids'))\n"]),
+                                                                (82, 83, [b'def _preserve(old, new):\n']),
+                                                                (87, 93, []),
+                                                                (114,
+                                                                 147,
+                                                                 [b"    prior_sha=old.get('successor_sha256')\n",
+                                                                  b'    require(att.hex_value(prior_sha,64))\n',
+                                                                  b'    history=op._stored(db,HISTORY+prior_sha)\n',
+                                                                  b'    require(history is not None and att.digest(h'
+                                                                  b"istory)==old['history_sha256']\n",
+                                                                  b"            and history['successor_sha256']==pri"
+                                                                  b'or_sha\n',
+                                                                  b"            and sorted(history['records'])==old["
+                                                                  b"'continued']\n",
+                                                                  b"            and pid not in old['continued'] and "
+                                                                  b"pid not in history['predecessor']['specs']\n",
+                                                                  b'            and op._stored(db,op.PREFIX+history['
+                                                                  b"'predecessor']['manifest_sha256'])==history['pre"
+                                                                  b"decessor']\n",
+                                                                  b"            and current['binding']['policy']==ro"
+                                                                  b"w['binding']['policy']\n",
+                                                                  b"            and s['previous_catalogue']==att.cat"
+                                                                  b'alogue_binding(att.catalogue_pin())\n',
+                                                                  b"            and control.operator._tables(db)=='c"
+                                                                  b"urrent'\n"]),
+                                                                (185,
+                                                                 185,
+                                                                 [b"        _preserve(current['binding']['policy'],p"
+                                                                  b')\n']),
+                                                                (186, 189, [])],
+ 'cios/applications/flora/integration_workload_handshake.py': [(47,
+                                                                50,
+                                                                [b'    return {"status":"workload_identity_verified","p'
+                                                                 b'urpose":"portfolio_configuration",\n']),
+                                                               (54, 57, [])],
+ 'tests/test_groe_live_workload_handshake.py': [(110,
+                                                 111,
+                                                 [b'        assert sha256(inventory.predecessor(p,on_demand.predeces'
+                                                  b'sor(p,Path(p).read_bytes()))).hexdigest()==operator.PINS[p]\n'])],
+ 'tools/research/groe_factory_reviewer.py': [(408,
+                                              410,
+                                              [b'    check(mode in ("dry","proposal","deliver") and type(budget) is i'
+                                               b'nt and 1<=budget<=10\n']),
+                                             (414, 417, []),
+                                             (420, 423, []),
+                                             (464, 497, []),
+                                             (628,
+                                              630,
+                                              [b'    keys(receipt,("status","purpose","reviewer_sha","deployment_sha"'
+                                               b',"run_id","run_attempt","mode","catalogue","production_authority","c'
+                                               b'anonical_mutations"))\n']),
+                                             (634,
+                                              635,
+                                              [b'          and receipt["canonical_mutations"]==0 and receipt["mode"] '
+                                               b'in ("proposal","deliver"))\n']),
+                                             (643, 648, [b'    public_catalogue(config)\n']),
+                                             (750,
+                                              754,
+                                              [b'        if mode!="dry" and (result["outcomes"].get("uncertain_delive'
+                                               b'ry") or\n',
+                                               b'            not (result["outcomes"].get("promoted") or (rotation is '
+                                               b'not None and result["outcomes"].get("replayed"))\n',
+                                               b'                 if mode=="deliver" else result["outcomes"].get("awa'
+                                               b'iting_owner_activation"))):\n'])],
+ 'tools/research/groe_public_review_catalogue.json': [(5207, 5546, []),
+                                                      (5755,
+                                                       5756,
+                                                       [b'      "proposal_group": "22b493a6c17427bd82723267829881894ef'
+                                                        b'006d3aeba091ed329187a66cc2c00",\n']),
+                                                      (5785, 5806, [])]}
+PERFORMANCE_PINS=PINS
+PINS={**PERFORMANCE_PINS,**LANE_CHANGES}
+
+def lane_predecessor(path,raw):
+    if path not in LANE_PREVIOUS_HASHES or sha256(raw).hexdigest()!=LANE_CHANGES[path]:
+        return raw
+    lines=raw.splitlines(keepends=True)
+    for a,b,old in reversed(LANE_REVERSE_EDITS[path]):lines[a:b]=old
+    prior=b''.join(lines)
+    assert sha256(prior).hexdigest()==LANE_PREVIOUS_HASHES[path]
+    return prior
+
+def active_pins(root):
+    root=Path(root)
+    markers=set(LANE_CHANGES)-set(LANE_PREVIOUS_HASHES)
+    if any((root/p).exists() or (root/p).is_symlink() for p in markers) or any(
+          (root/p).is_file() and sha256((root/p).read_bytes()).hexdigest()==h for p,h in LANE_CHANGES.items()):
+        return PINS
+    return PERFORMANCE_PINS
+
 def present(root):
     root=Path(root)
     return any((root/p).exists() or (root/p).is_symlink() for p in
@@ -283,6 +485,7 @@ def present(root):
         (root/p).is_file() and sha256((root/p).read_bytes()).hexdigest()==h for p,h in CHANGES.items())
 
 def performance_predecessor(path,raw):
+    raw=lane_predecessor(path,raw)
     if path not in PERFORMANCE_CHANGES or sha256(raw).hexdigest()!=PERFORMANCE_CHANGES[path]:
         return raw
     lines=raw.splitlines(keepends=True)
@@ -303,6 +506,6 @@ def predecessor(path,raw):
 
 def assert_exact_successor(root):
     from . import groe_managed_activation_owner_evolution as managed
-    managed._assert_pins(root,PINS)
+    managed._assert_pins(root,active_pins(root))
     for path,h in previous.PINS.items():
         assert sha256(predecessor(path,(Path(root)/path).read_bytes())).hexdigest()==h
