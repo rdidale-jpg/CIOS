@@ -24,7 +24,6 @@ def test_exact_runtime_head_and_predecessor():
         if path in sx.PINS:
             assert tc.predecessor(path,data)==git('show',tc.BASE+':'+path)
             assert sha256(tc.predecessor(path,data)).hexdigest()==sx.PINS[path]
-    from tools.research import groe_certification_factory_evolution as certification
     assert li8.active_pins(ROOT)==certification.PINS
     li8.assert_exact_successor(ROOT)
 
