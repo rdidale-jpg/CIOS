@@ -1,0 +1,723 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R122-UKB-tax-receipts-paye-ct-gap",
+  "group_links": [
+    {
+      "group_id": "R122-UKB-F-PAYE-FY2021",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R122-UKB-F-CT-FY2021",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R122-UKB-F-PAYE-FY2022",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R122-UKB-F-CT-FY2022",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R122-UKB-F-PAYE-FY2023",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R122-UKB-F-CT-FY2023",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R122-UKB-F-PAYE-FY2024",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R122-UKB-F-CT-FY2024",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R122-UKB-F-PAYE-FY2025",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R122-UKB-F-CT-FY2025",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R122-UKB-F-PAYE-FY2026",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R122-UKB-F-CT-FY2026",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R122-UKB-C-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R122-UKB-F-PAYE-FY2021",
+        "R122-UKB-F-CT-FY2021",
+        "R122-UKB-F-PAYE-FY2022",
+        "R122-UKB-F-CT-FY2022",
+        "R122-UKB-F-PAYE-FY2023",
+        "R122-UKB-F-CT-FY2023",
+        "R122-UKB-F-PAYE-FY2024",
+        "R122-UKB-F-CT-FY2024",
+        "R122-UKB-F-PAYE-FY2025",
+        "R122-UKB-F-CT-FY2025",
+        "R122-UKB-F-PAYE-FY2026",
+        "R122-UKB-F-CT-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-03",
+        "UKB-05",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-15"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-METHOD26",
+          "location": "§§1.1–1.2 banking sector definition and level of analysis; §§1.3–1.4 taxes; §§1.9–1.10 presentation and rounding; §§2.1–2.2 data sources"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-LAND26",
+          "location": "Documents direct ODS attachment and companion guidance; Details on outturn coverage; From HMRC, Published 1 October 2026; licence footer"
+        }
+      ],
+      "text": "Current exact native research subject UK Banking (BK-IND-002; R113 identity route), but data has its own HMRC-defined population: businesses potentially eligible for Bank Surcharge, including deposit takers and retail/investment banks. Group-level when parent and subsidiaries; singleton-company otherwise. Predominantly banking groups include non-banking activities such as insurance which are inseparable in PAYE or CT data; only banking companies within chiefly non-banking groups are included. This is neither full SIC Section K, nor solely core bank establishments, nor an exact authorised-institution census."
+    },
+    {
+      "id": "R122-UKB-C-PAYE-BASIS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R122-UKB-F-PAYE-FY2021",
+        "R122-UKB-F-PAYE-FY2022",
+        "R122-UKB-F-PAYE-FY2023",
+        "R122-UKB-F-PAYE-FY2024",
+        "R122-UKB-F-PAYE-FY2025",
+        "R122-UKB-F-PAYE-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-METHOD26",
+          "location": "§§1.1–1.2 banking sector definition and level of analysis; §§1.3–1.4 taxes; §§1.9–1.10 presentation and rounding; §§2.1–2.2 data sources"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-BULLETIN26",
+          "location": "§§1–3 official statistics, coverage and exclusions; §4 receipts commentary, vintage changes and definitions; §§4.1–4.4 by tax"
+        }
+      ],
+      "text": "PAYE comprises income tax and employee National Insurance deducted from wages and occupational pensions and remitted to HMRC, plus employer NIC. It is reported as a National Accounts accrual proxy for the financial year, using May–April cash receipt months, whereas HMRC general PAYE statistics use April–March cash basis. The fiscal-year amount is not a bank tax expense alone, a wage bill, employee earnings, productivity, headcount, or UK GVA. Source notes current-sector data drawn from ETMP linked to RTI since tax year 2013/14."
+    },
+    {
+      "id": "R122-UKB-C-CT-BASIS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R122-UKB-F-CT-FY2021",
+        "R122-UKB-F-CT-FY2022",
+        "R122-UKB-F-CT-FY2023",
+        "R122-UKB-F-CT-FY2024",
+        "R122-UKB-F-CT-FY2025",
+        "R122-UKB-F-CT-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-12",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-METHOD26",
+          "location": "§§1.1–1.2 banking sector definition and level of analysis; §§1.3–1.4 taxes; §§1.9–1.10 presentation and rounding; §§2.1–2.2 data sources"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-BULLETIN26",
+          "location": "§§1–3 official statistics, coverage and exclusions; §4 receipts commentary, vintage changes and definitions; §§4.1–4.4 by tax"
+        }
+      ],
+      "text": "Corporation Tax receipts are gross of company tax credits and recorded as COTAX cash postings from April through March. Bank Levy, Bank Surcharge and temporary Bank Payroll Tax are reported separately in this publication. Do not treat CT receipts as a company tax charge for an accounting year, profit, liability from Table 2A, or entity-specific actual. Distinguish reporting period of cash collections from tax assessment accounting-period end."
+    },
+    {
+      "id": "R122-UKB-C-VINTAGE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R122-UKB-F-PAYE-FY2024",
+        "R122-UKB-F-CT-FY2024",
+        "R122-UKB-F-PAYE-FY2025",
+        "R122-UKB-F-CT-FY2025"
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-19",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+          "location": "Table_1 A1:A5; A6:G6; A22:G27, FY2020-21–2025-26"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS25",
+          "location": "Table_1 A1:A3, A4:G4; A20:G24, FY2020-21–2024-25"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-BULLETIN26",
+          "location": "§§1–3 official statistics, coverage and exclusions; §4 receipts commentary, vintage changes and definitions; §§4.1–4.4 by tax"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-LAND25",
+          "location": "Documents direct historical ODS attachment; From HMRC, Published 25 September 2025; licence footer"
+        }
+      ],
+      "text": "2026 workbook explicitly revises FY2023-24 and FY2024-25 owing to improved identification and matching of banking entities. 2025-vintage PAYE/CT (£bn, original displayed): 2023-24 24.9/9.4 versus 2026-vintage 25.3/9.9; 2024-25 24.1/8.8 versus 24.4/9.4. 2020-21–2022-23 displayed PAYE/CT agree across these releases. Revised-period groups are revalidation_candidates, not append candidates, although no corresponding prior canonical binding or prior research position was found. Earlier vintage preserved only as comparison; no separate rows or canonical revalidation proof."
+    },
+    {
+      "id": "R122-UKB-C-SERIES-PERIOD-BREAKS",
+      "kind": "context",
+      "group_ids": [
+        "R122-UKB-F-PAYE-FY2021",
+        "R122-UKB-F-CT-FY2021",
+        "R122-UKB-F-PAYE-FY2022",
+        "R122-UKB-F-CT-FY2022",
+        "R122-UKB-F-PAYE-FY2023",
+        "R122-UKB-F-CT-FY2023",
+        "R122-UKB-F-PAYE-FY2024",
+        "R122-UKB-F-CT-FY2024",
+        "R122-UKB-F-PAYE-FY2025",
+        "R122-UKB-F-CT-FY2025",
+        "R122-UKB-F-PAYE-FY2026",
+        "R122-UKB-F-CT-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-05",
+        "UKB-06",
+        "UKB-19",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-METHOD26",
+          "location": "§§1.1–1.2 banking sector definition and level of analysis; §§1.3–1.4 taxes; §§1.9–1.10 presentation and rounding; §§2.1–2.2 data sources"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-BULLETIN26",
+          "location": "§§1–3 official statistics, coverage and exclusions; §4 receipts commentary, vintage changes and definitions; §§4.1–4.4 by tax"
+        }
+      ],
+      "text": "The potentially-surcharge-eligible population starts FY2015-16; earlier release years used HMRC Code of Practice on Taxation for Banks. Since FY2011-12 the population changes yearly as banks enter/exit. PAYE matching improvements also create a source-noted comparability break around FY2017-18. 2023-24 onward further improved identification. Do not read the six annual observations as an unchanging business census or extend pre-break trends silently."
+    },
+    {
+      "id": "R122-UKB-C-MIXED-TOTAL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R122-UKB-F-PAYE-FY2021",
+        "R122-UKB-F-CT-FY2021",
+        "R122-UKB-F-PAYE-FY2022",
+        "R122-UKB-F-CT-FY2022",
+        "R122-UKB-F-PAYE-FY2023",
+        "R122-UKB-F-CT-FY2023",
+        "R122-UKB-F-PAYE-FY2024",
+        "R122-UKB-F-CT-FY2024",
+        "R122-UKB-F-PAYE-FY2025",
+        "R122-UKB-F-CT-FY2025",
+        "R122-UKB-F-PAYE-FY2026",
+        "R122-UKB-F-CT-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+          "location": "Table_1 A1:A5; A6:G6; A22:G27, FY2020-21–2025-26"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-METHOD26",
+          "location": "§§1.1–1.2 banking sector definition and level of analysis; §§1.3–1.4 taxes; §§1.9–1.10 presentation and rounding; §§2.1–2.2 data sources"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-BULLETIN26",
+          "location": "§§1–3 official statistics, coverage and exclusions; §4 receipts commentary, vintage changes and definitions; §§4.1–4.4 by tax"
+        }
+      ],
+      "text": "Headline reported total across PAYE, Bank Payroll Tax when applicable, Corporation Tax, Bank Levy and Bank Surcharge is mixed-basis and not all taxes: FY2020-21 through FY2025-26 published total (£bn) 28.6, 31.2, 33.8, 38.1, 36.1, 39.1. The source rounds independently to nearest £0.1bn, so displayed components need not sum. Retain as contextual official headline only; it includes overlapping previously captured precise levy/surcharge and PAYE accrual proxy plus cash receipts; not a new independent tax stream or additional additive fact. No full tax footprint, net cost, GVA, turnover or enterprise attribution."
+    },
+    {
+      "id": "R122-UKB-C-PRECISE-REUSE",
+      "kind": "context",
+      "group_ids": [
+        "R122-UKB-F-PAYE-FY2021",
+        "R122-UKB-F-CT-FY2021",
+        "R122-UKB-F-PAYE-FY2022",
+        "R122-UKB-F-CT-FY2022",
+        "R122-UKB-F-PAYE-FY2023",
+        "R122-UKB-F-CT-FY2023",
+        "R122-UKB-F-PAYE-FY2024",
+        "R122-UKB-F-CT-FY2024",
+        "R122-UKB-F-PAYE-FY2025",
+        "R122-UKB-F-CT-FY2025",
+        "R122-UKB-F-PAYE-FY2026",
+        "R122-UKB-F-CT-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+          "location": "Table_1 A1:A5; A6:G6; A22:G27, FY2020-21–2025-26"
+        }
+      ],
+      "text": "R110 legacy wider Financial Services six fiscal-year Table 1A bank levy/surcharge groups and R113 native UK Banking three groups already contain exact whole £m values. Current Table_1 levy/surcharge decimals, all rounding-consistent with prior original displayed values in provenance selectors, therefore contextual comparisons only. No prior groups edited, copied or split; R116 distinct Table 2A liability groups remain separate. Prior candidates not admitted or verified eligible retained use. Do not add coarse rounded figures to precise prior amounts."
+    },
+    {
+      "id": "R122-UKB-C-ROUNDING",
+      "kind": "context",
+      "group_ids": [
+        "R122-UKB-F-PAYE-FY2021",
+        "R122-UKB-F-CT-FY2021",
+        "R122-UKB-F-PAYE-FY2022",
+        "R122-UKB-F-CT-FY2022",
+        "R122-UKB-F-PAYE-FY2023",
+        "R122-UKB-F-CT-FY2023",
+        "R122-UKB-F-PAYE-FY2024",
+        "R122-UKB-F-CT-FY2024",
+        "R122-UKB-F-PAYE-FY2025",
+        "R122-UKB-F-CT-FY2025",
+        "R122-UKB-F-PAYE-FY2026",
+        "R122-UKB-F-CT-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+          "location": "Table_1 A1:A5; A6:G6; A22:G27, FY2020-21–2025-26"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-METHOD26",
+          "location": "§§1.1–1.2 banking sector definition and level of analysis; §§1.3–1.4 taxes; §§1.9–1.10 presentation and rounding; §§2.1–2.2 data sources"
+        }
+      ],
+      "text": "The workbook explicitly reports one decimal place in £ billions; normalized GBP million is exact conversion of the displayed rounded amount, not an exact underlying whole-million amount. For example 9.7 → 9700 GBP million at £100m precision; ODS binary floating representation 9.6999999999999993 is not additional accuracy. Distinct accounting bases are separate factual groups. Do not derive exact component changes/rates from rounded data."
+    },
+    {
+      "id": "R122-UKB-C-FORCES",
+      "kind": "analysis",
+      "group_ids": [
+        "R122-UKB-F-PAYE-FY2021",
+        "R122-UKB-F-CT-FY2021",
+        "R122-UKB-F-PAYE-FY2022",
+        "R122-UKB-F-CT-FY2022",
+        "R122-UKB-F-PAYE-FY2023",
+        "R122-UKB-F-CT-FY2023",
+        "R122-UKB-F-PAYE-FY2024",
+        "R122-UKB-F-CT-FY2024",
+        "R122-UKB-F-PAYE-FY2025",
+        "R122-UKB-F-CT-FY2025",
+        "R122-UKB-F-PAYE-FY2026",
+        "R122-UKB-F-CT-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-15",
+        "UKB-16",
+        "UKB-18",
+        "UKB-19",
+        "UKB-21",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-BULLETIN26",
+          "location": "§§1–3 official statistics, coverage and exclusions; §4 receipts commentary, vintage changes and definitions; §§4.1–4.4 by tax"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-METHOD26",
+          "location": "§§1.1–1.2 banking sector definition and level of analysis; §§1.3–1.4 taxes; §§1.9–1.10 presentation and rounding; §§2.1–2.2 data sources"
+        }
+      ],
+      "text": "HMRC attributes FY2025-26 increase in PAYE partly to employer NIC policy changes from April 2025 and rising liabilities, and the CT increase to higher bank sector profits. These are publisher commentary, not this researcher’s causal model, a firm-specific cost or independently established driver decomposition. Candidate Forces timeline could connect payroll remittance obligations and policy changes to measured aggregate fiscal receipts with a caveat that population matching and cash timing affect interpretation."
+    },
+    {
+      "id": "R122-UKB-C-VAT-IPT-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-02",
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-16",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-METHOD26",
+          "location": "§§1.1–1.2 banking sector definition and level of analysis; §§1.3–1.4 taxes; §§1.9–1.10 presentation and rounding; §§2.1–2.2 data sources"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-BULLETIN26",
+          "location": "§§1–3 official statistics, coverage and exclusions; §4 receipts commentary, vintage changes and definitions; §§4.1–4.4 by tax"
+        }
+      ],
+      "text": "Irrecoverable VAT and Insurance Premium Tax are not included in the outturn table, and sectoral administrative breakdowns are unavailable. Guide mentions historical estimates based on SIC64 survey and a different IPT population; no compatible actual amount, no extrapolation, no total fiscal cost or new ordinary observation. Other taxes including business rates are outside the release."
+    },
+    {
+      "id": "R122-UKB-C-CENSUS-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-10",
+        "UKB-11",
+        "UKB-13",
+        "UKB-14",
+        "UKB-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-BULLETIN26",
+          "location": "§§1–3 official statistics, coverage and exclusions; §4 receipts commentary, vintage changes and definitions; §§4.1–4.4 by tax"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-METHOD26",
+          "location": "§§1.1–1.2 banking sector definition and level of analysis; §§1.3–1.4 taxes; §§1.9–1.10 presentation and rounding; §§2.1–2.2 data sources"
+        }
+      ],
+      "text": "HMRC aggregates to protect taxpayer information. It does not identify individual bank payment amounts, legal-entity payer lists, exact enterprise customer/supplier contracts, duties by person or operating-establishment geography. The material separate role census, incumbent/enabling/oversight identity reconciliation, service flows and technology/customer/supplier obligations remain open in prior UK Banking research. Do not reallocate aggregate receipts to a bank or use group companies to infer specific fiscal contribution."
+    },
+    {
+      "id": "R122-UKB-C-CURRENT-HISTORY-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-LAND26",
+          "location": "Documents direct ODS attachment and companion guidance; Details on outturn coverage; From HMRC, Published 1 October 2026; licence footer"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-METHOD26",
+          "location": "§§1.1–1.2 banking sector definition and level of analysis; §§1.3–1.4 taxes; §§1.9–1.10 presentation and rounding; §§2.1–2.2 data sources"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-BULLETIN26",
+          "location": "§§1–3 official statistics, coverage and exclusions; §4 receipts commentary, vintage changes and definitions; §§4.1–4.4 by tax"
+        }
+      ],
+      "text": "Latest actual available annual outturn ends 2026-03-31. Publication is annual, next scheduled release Autumn 2027; no actual 2026/27 interim or updated full-year result for this tax population in these originals. Previous R116 latest-year liability first estimate remains held independently. Three-year comparable financial-operating and current interim obligations beyond fiscal receipts remain open."
+    },
+    {
+      "id": "R122-UKB-C-FISCAL-MOSAIC",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R122-UKB-F-PAYE-FY2021",
+        "R122-UKB-F-CT-FY2021",
+        "R122-UKB-F-PAYE-FY2022",
+        "R122-UKB-F-CT-FY2022",
+        "R122-UKB-F-PAYE-FY2023",
+        "R122-UKB-F-CT-FY2023",
+        "R122-UKB-F-PAYE-FY2024",
+        "R122-UKB-F-CT-FY2024",
+        "R122-UKB-F-PAYE-FY2025",
+        "R122-UKB-F-CT-FY2025",
+        "R122-UKB-F-PAYE-FY2026",
+        "R122-UKB-F-CT-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+          "location": "Table_1 A1:A5; A6:G6; A22:G27, FY2020-21–2025-26"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-METHOD26",
+          "location": "§§1.1–1.2 banking sector definition and level of analysis; §§1.3–1.4 taxes; §§1.9–1.10 presentation and rounding; §§2.1–2.2 data sources"
+        }
+      ],
+      "text": "Potential P6.1/P6.2 industry context: separate bank population and statutory tax receipt lanes, preserving official UK Banking core and adjacent activities versus official classification. PAYE mixes employee and employer payments; CT cash timing, R116 CT-type liability, R110/R113 precise receipt measures and source-specific coverage distinct. No GVA inference, additive chart across overlapping fiscal totals, market share, customer-level payment, or effect on national sector contribution without independent crosswalk."
+    },
+    {
+      "id": "R122-UKB-C-NATIVE-EXPLANATION",
+      "kind": "presentation",
+      "group_ids": [
+        "R122-UKB-F-PAYE-FY2021",
+        "R122-UKB-F-CT-FY2021",
+        "R122-UKB-F-PAYE-FY2022",
+        "R122-UKB-F-CT-FY2022",
+        "R122-UKB-F-PAYE-FY2023",
+        "R122-UKB-F-CT-FY2023",
+        "R122-UKB-F-PAYE-FY2024",
+        "R122-UKB-F-CT-FY2024",
+        "R122-UKB-F-PAYE-FY2025",
+        "R122-UKB-F-CT-FY2025",
+        "R122-UKB-F-PAYE-FY2026",
+        "R122-UKB-F-CT-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+          "location": "Table_1 A1:A5; A6:G6; A22:G27, FY2020-21–2025-26"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-METHOD26",
+          "location": "§§1.1–1.2 banking sector definition and level of analysis; §§1.3–1.4 taxes; §§1.9–1.10 presentation and rounding; §§2.1–2.2 data sources"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-BULLETIN26",
+          "location": "§§1–3 official statistics, coverage and exclusions; §4 receipts commentary, vintage changes and definitions; §§4.1–4.4 by tax"
+        }
+      ],
+      "text": "Proposed Landscape fiscal evidence view: two aligned small-multiple annual series, PAYE accrual proxy and CT cash receipts, title “HMRC banking-population tax receipts (£bn, rounded)”. Mark 2023/24 and 2024/25 historical revision; drilldown exact source revision, group/period, original displayed cell and methodology, revision comparator and prior tax liability relationships. Separate Forces panel for dated policy mechanism with uncertainty. Do not stack with precise prior Bank Levy/Surcharge or show mixed total as enterprise economic performance."
+    },
+    {
+      "id": "R122-UKB-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [
+        "R122-UKB-F-PAYE-FY2021",
+        "R122-UKB-F-CT-FY2021",
+        "R122-UKB-F-PAYE-FY2022",
+        "R122-UKB-F-CT-FY2022",
+        "R122-UKB-F-PAYE-FY2023",
+        "R122-UKB-F-CT-FY2023",
+        "R122-UKB-F-PAYE-FY2024",
+        "R122-UKB-F-CT-FY2024",
+        "R122-UKB-F-PAYE-FY2025",
+        "R122-UKB-F-CT-FY2025",
+        "R122-UKB-F-PAYE-FY2026",
+        "R122-UKB-F-CT-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-02",
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-07",
+        "UKB-09",
+        "UKB-10",
+        "UKB-15",
+        "UKB-19",
+        "UKB-20",
+        "UKB-22",
+        "UKB-23",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-LAND26",
+          "location": "Documents direct ODS attachment and companion guidance; Details on outturn coverage; From HMRC, Published 1 October 2026; licence footer"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-METHOD26",
+          "location": "§§1.1–1.2 banking sector definition and level of analysis; §§1.3–1.4 taxes; §§1.9–1.10 presentation and rounding; §§2.1–2.2 data sources"
+        }
+      ],
+      "text": "Seek direct compatible official regulatory bank reporting series distinguishing consolidated bank groups, domestic operations and adjacent financial activities. Await annual HMRC release for revised data and independently reconcile precise levy/surcharge and assessment-liability scope, no repeat harvesting of unchanged tables. Independent reviewer to assess period-specific novelty, rights, identity, applicable obligations, model and native QA."
+    },
+    {
+      "id": "R122-UKB-C-SOURCE-HOLD",
+      "kind": "exception",
+      "group_ids": [
+        "R122-UKB-F-PAYE-FY2021",
+        "R122-UKB-F-CT-FY2021",
+        "R122-UKB-F-PAYE-FY2022",
+        "R122-UKB-F-CT-FY2022",
+        "R122-UKB-F-PAYE-FY2023",
+        "R122-UKB-F-CT-FY2023",
+        "R122-UKB-F-PAYE-FY2024",
+        "R122-UKB-F-CT-FY2024",
+        "R122-UKB-F-PAYE-FY2025",
+        "R122-UKB-F-CT-FY2025",
+        "R122-UKB-F-PAYE-FY2026",
+        "R122-UKB-F-CT-FY2026"
+      ],
+      "requirement_ids": [
+        "UKB-22",
+        "UKB-23",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-LAND26",
+          "location": "Documents direct ODS attachment and companion guidance; Details on outturn coverage; From HMRC, Published 1 October 2026; licence footer"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-LAND25",
+          "location": "Documents direct historical ODS attachment; From HMRC, Published 25 September 2025; licence footer"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-METHOD26",
+          "location": "§§1.1–1.2 banking sector definition and level of analysis; §§1.3–1.4 taxes; §§1.9–1.10 presentation and rounding; §§2.1–2.2 data sources"
+        },
+        {
+          "source_id": "R122-UKB-S-HMRC-PAYE-CT-BULLETIN26",
+          "location": "§§1–3 official statistics, coverage and exclusions; §4 receipts commentary, vintage changes and definitions; §§4.1–4.4 by tax"
+        }
+      ],
+      "text": "All six clean original revisions double-captured and SHA-verified. Crown copyright OGL v3.0 subject to exceptions stated by HMRC; no applicable third-party exception in selected publisher cells noticed. Standing policy is owner context, not researcher-created Source authority, admission, commercial-use or certification decision. Independent Source operation/purpose/audience and lifecycle including exact revision, withdrawal, purpose and attribution remain open; trusted current assessment readback unavailable. No ONS query workbook, restricted issuer or unsupported format used."
+    }
+  ]
+}

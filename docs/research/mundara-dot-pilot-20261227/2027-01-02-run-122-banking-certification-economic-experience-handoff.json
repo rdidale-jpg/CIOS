@@ -1,0 +1,189 @@
+{
+  "run_index": 122,
+  "wave": 7,
+  "slot_local": "2027-01-02T06:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "research_start_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "publication_main_verified": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "9389c65e6ab7b4a90744e8b190566283881b6e18",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "P6_1": {
+    "host": "UK SIC Section K statistical perimeter distinct from banking and wider financial-service roles. HMRC defined banking-population PAYE and CT receipts, on different temporal bases, not UK GVA or sector turnover. Levy/surcharge and mixed-basis total preserved as context, not additive to prior cash/ liability rows. Lender-specific scheme-share and RFL legal-participant receipt/reclaim amounts are bounded operational measures; do not aggregate to group income or assets, industry GVA or all finance/insurance. Government counterparty/tax recipient is a cross-sector role, not a second additive contribution.",
+    "linked_industry_matrix": "2027-01-02-run-122-banking-certification-industry-requirements-and-field-gap-matrix.json",
+    "enterprise_scope": {
+      "LBG": "Existing BK-ENT-001 Lloyds Banking Group reference route. Group, bank legal entities and separately incorporated insurance subsidiaries, brands, distribution and reinsurance roles; subsidiary accounts must not be attributed to consolidated group, bank or UK GVA.",
+      "NWG": "Existing BK-ENT-002 NatWest Group route. Group, regulated entities, legal subsidiaries and distinct financial service, technology, investment and contractual counterparty roles. Preserve legal and reporting layers.",
+      "UKB": "Existing UK Banking native bounded industry route, linked to historical UK Banking and wider Financial Services research coverage. HMRC defined banking-population PAYE and corporation tax receipts, preserving distinct accrual-approximated PAYE and cash fiscal-year CT bases; bank levy, surcharge and mixed-basis total retained as contextual comparators to prior precise data, distinct from SIC Section K. No new subject or scope, no allocation to individual bank, no UK GVA."
+    },
+    "held_ONS": "No change."
+  },
+  "P6_2": {
+    "existing_subjects": {
+      "LBG": "Lloyds Banking Group",
+      "NWG": "NatWest Group",
+      "UKB": "UK Banking"
+    },
+    "native_explanation_candidates": [
+      {
+        "strand": "LBG",
+        "id": "R122-LBG-C18",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Propose native Landscape small multiples with two separate legal lender lines of BBLS-only cumulative draw-value shares at four snapshot dates. Show original two-decimal displayed percentages, source cell drill-down, labels and as-of dates. Inside service-flow diagram shows HMG guarantee, scheme portal/monitoring, separate legal lender facilities, business borrower and lifecycle states; clearly distinguish balances/final amounts, actual/reporting flags and holds. Do not show total LBG market share or imply that all customers/operating outcomes are covered.",
+        "record": {
+          "artifact": "2027-01-02-run-122-banking-certification-lloyds-context.json",
+          "json_pointer": "$.context_items[17]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R122-LBG-S-D23-ODS",
+            "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+          },
+          {
+            "source_id": "R122-LBG-S-D24-ODS",
+            "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+          },
+          {
+            "source_id": "R122-LBG-S-D25-ODS",
+            "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+          },
+          {
+            "source_id": "R122-LBG-S-S26-ODS",
+            "location": "Contents!A1:A2; Table_3 selected named lender rows; Contents General Notes and Abbreviations"
+          }
+        ],
+        "requirement_ids": [
+          "R74-LBG-F02",
+          "R74-LBG-F04",
+          "R74-LBG-F07",
+          "R74-LBG-F08",
+          "R74-LBG-F10",
+          "R74-LBG-F21",
+          "R74-LBG-F25",
+          "R74-LBG-M02",
+          "R74-LBG-M08",
+          "R74-LBG-M09",
+          "R74-LBG-P03",
+          "R74-LBG-P04",
+          "R74-LBG-P05",
+          "R74-LBG-P07"
+        ],
+        "group_ids": [
+          "R122-LBG-LB-BBLS-D23",
+          "R122-LBG-BOS-BBLS-D23",
+          "R122-LBG-LB-BBLS-D24",
+          "R122-LBG-BOS-BBLS-D24",
+          "R122-LBG-LB-BBLS-D25",
+          "R122-LBG-BOS-BBLS-D25",
+          "R122-LBG-LB-BBLS-S26",
+          "R122-LBG-BOS-BBLS-S26"
+        ]
+      },
+      {
+        "strand": "NWG",
+        "id": "R122-NWG-C10",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Propose the Inside view with separate small multiples of annual RFL receipts and reclaim payments for each named legal participant, exact fiscal-year and GBP-million labels and independent drilldown to original integer £’000; no causal arrows or ratio. Landscape role map shows RFL as separate named statutory counterparty, HMT/FCA roles, legal participant children and dated leadership. Inside process diagram can explain customer reunification, eligibility, transfer and reclaim, conditional on independent source and model acceptance.",
+        "record": {
+          "artifact": "2027-01-02-run-122-banking-certification-natwest-context.json",
+          "json_pointer": "$.context_items[9]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R122-NWG-RFL-2024",
+            "location": "PDF p85 (printed p81), Participating financial institutions, NatWest Group participant rows; PDF p37 (printed p33), Board of Directors, Donal Quaid biography"
+          },
+          {
+            "source_id": "R122-NWG-RFL-2025",
+            "location": "PDF p93 (printed p88), Participating financial institutions, NatWest Group participant rows; PDF p44 (printed p39), Board of Directors, Donal Quaid biography"
+          },
+          {
+            "source_id": "R122-NWG-RFL-2026",
+            "location": "PDF p95 (printed p90), Participating financial institutions, NatWest Group participant rows; PDF p17 (printed p12), scheme transfer/reclaim agency workflow; PDF p44 (printed p39), Donal Quaid bio; PDF p42 (printed p37), Investment Committee chair"
+          }
+        ],
+        "requirement_ids": [
+          "R74-NWG-F02",
+          "R74-NWG-F06",
+          "R74-NWG-F08",
+          "R74-NWG-F10",
+          "R74-NWG-F12",
+          "R74-NWG-F21",
+          "R74-NWG-F22",
+          "R74-NWG-M02",
+          "R74-NWG-M03",
+          "R74-NWG-M20",
+          "R74-NWG-P01",
+          "R74-NWG-P04",
+          "R74-NWG-P05"
+        ],
+        "group_ids": [
+          "R122-NWG-NWB-DormantAssets-FY2024",
+          "R122-NWG-RBS-DormantAssets-FY2024",
+          "R122-NWG-UBL-DormantAssets-FY2024",
+          "R122-NWG-NWB-DormantAssets-FY2025",
+          "R122-NWG-RBS-DormantAssets-FY2025",
+          "R122-NWG-UBL-DormantAssets-FY2025",
+          "R122-NWG-NWB-DormantAssets-FY2026",
+          "R122-NWG-RBS-DormantAssets-FY2026",
+          "R122-NWG-UBL-DormantAssets-FY2026"
+        ]
+      },
+      {
+        "strand": "UKB",
+        "id": "R122-UKB-C-NATIVE-EXPLANATION",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Proposed Landscape fiscal evidence view: two aligned small-multiple annual series, PAYE accrual proxy and CT cash receipts, title “HMRC banking-population tax receipts (£bn, rounded)”. Mark 2023/24 and 2024/25 historical revision; drilldown exact source revision, group/period, original displayed cell and methodology, revision comparator and prior tax liability relationships. Separate Forces panel for dated policy mechanism with uncertainty. Do not stack with precise prior Bank Levy/Surcharge or show mixed total as enterprise economic performance.",
+        "record": {
+          "artifact": "2027-01-02-run-122-banking-certification-industry-context.json",
+          "json_pointer": "$.context_items[13]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R122-UKB-S-HMRC-PAYE-CT-ODS26",
+            "location": "Table_1 A1:A5; A6:G6; A22:G27, FY2020-21–2025-26"
+          },
+          {
+            "source_id": "R122-UKB-S-HMRC-PAYE-CT-METHOD26",
+            "location": "§§1.1–1.2 banking sector definition and level of analysis; §§1.3–1.4 taxes; §§1.9–1.10 presentation and rounding; §§2.1–2.2 data sources"
+          },
+          {
+            "source_id": "R122-UKB-S-HMRC-PAYE-CT-BULLETIN26",
+            "location": "§§1–3 official statistics, coverage and exclusions; §4 receipts commentary, vintage changes and definitions; §§4.1–4.4 by tax"
+          }
+        ],
+        "requirement_ids": [
+          "UKB-03",
+          "UKB-05",
+          "UKB-06",
+          "UKB-15",
+          "UKB-16",
+          "UKB-22",
+          "UKB-23"
+        ],
+        "group_ids": [
+          "R122-UKB-F-PAYE-FY2021",
+          "R122-UKB-F-CT-FY2021",
+          "R122-UKB-F-PAYE-FY2022",
+          "R122-UKB-F-CT-FY2022",
+          "R122-UKB-F-PAYE-FY2023",
+          "R122-UKB-F-CT-FY2023",
+          "R122-UKB-F-PAYE-FY2024",
+          "R122-UKB-F-CT-FY2024",
+          "R122-UKB-F-PAYE-FY2025",
+          "R122-UKB-F-CT-FY2025",
+          "R122-UKB-F-PAYE-FY2026",
+          "R122-UKB-F-CT-FY2026"
+        ]
+      }
+    ],
+    "field_matrix": "2027-01-02-run-122-banking-certification-requirements-and-field-gap-matrix.json",
+    "qualification": "Candidate wording/graphics only; Human Understanding Standard, precise original drilldown, scope and period distinction; no unsupported scores, ranking, commercial intent or firm allocation."
+  },
+  "handoff_only": true
+}
