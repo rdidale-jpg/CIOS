@@ -1,0 +1,306 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R130-UKA-gap",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R130-UKA-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-07",
+        "UKA-11",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKA-S01",
+          "location": "Cover_sheet!A2:A6,A10; Notes!B3:B8; Arr_01!A1:A3; Arr_02!A1:A3"
+        }
+      ],
+      "text": "The current arrivals ODS counts BITD border interactions at UK ports, excludes the Common Travel Area, uses a method distinct from earlier admissions data, rounds to 1,000 and may count a traveller more than once despite deduplication. This is enabling-role throughput context, not airline customers, aviation employment, UK air transport GVA or total journeys. Publication 26 November 2026; cover gives next update 25 February 2027."
+    },
+    {
+      "id": "R130-UKA-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-07",
+        "UKA-11",
+        "UKA-13",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKA-S01",
+          "location": "Arr_01!A1:U3,A16:U16; Notes!B5:B8"
+        }
+      ],
+      "text": "Grand Total rows, original displayed whole counts by mode (air, rail, sea, all): 2022-01-01/2022-12-31: B16 89,297,000, C16 7,857,000, D16 4,958,000, E16 102,112,000; 2023-01-01/2023-12-31: F16 107,803,000, G16 9,083,000, H16 6,207,000, I16 123,094,000; 2024-01-01/2024-12-31: J16 116,711,000, K16 9,083,000, L16 6,474,000, M16 132,267,000; 2025-01-01/2025-12-31: N16 120,608,000, O16 9,567,000, P16 6,378,000, Q16 136,553,000; 2026-01-01/2026-09-30: R16 93,840,000, S16 7,423,000, T16 4,993,000, U16 106,256,000. 2026 is Jan–Sep only. These are indicative interactions, not unique passengers. Keep display; no derivative full-year estimate or sum of components to correct rounding. Current-vintage 2022/2023 all-mode figures (102,112,000/123,094,000) differ from R129's earlier-vintage rounded 109m/132m; 2024/25 current 132,267,000/136,553,000 reconcile to R129 rounded displays (132.3m/136.6m). Preserve vintages and re-fetch historical original before attributing or correcting differences. January–September 2026 is a distinct period from R129 rolling YE Sep 2026, not a revised annual total. Current-vintage revalidation of 2022–2025 and exact new YTD axes relative to the cited R129 context, not claimed new canonical groups."
+    },
+    {
+      "id": "R130-UKA-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-07",
+        "UKA-11",
+        "UKA-13",
+        "UKA-14",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKA-S01",
+          "location": "Arr_02!A1:P3,A16:P16; Notes!B5:B8"
+        }
+      ],
+      "text": "Grand Total rows by nationality across all transport modes (GBR, other, all): 2022-01-01/2022-12-31: B16 58,206,000, C16 43,906,000, D16 102,112,000; 2023-01-01/2023-12-31: E16 67,300,000, F16 55,794,000, G16 123,094,000; 2024-01-01/2024-12-31: H16 73,328,000, I16 58,939,000, J16 132,267,000; 2025-01-01/2025-12-31: K16 77,505,000, L16 59,048,000, M16 136,553,000; 2026-01-01/2026-09-30: N16 62,120,000, O16 44,136,000, P16 106,256,000. 2026 Jan–Sep only; not aviation-only customer segmentation. Repeated all-mode totals in Arr_01 and Arr_02 reconcile rather than add to market volume. Held-facts register preserves exact cell selectors. Nationality breakdown is a separate newly captured contextual axis, not an aviation customer segmentation; the all-mode total repeats the mode table."
+    },
+    {
+      "id": "R130-UKA-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-04",
+        "UKA-07",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKA-S02",
+          "location": "BF_01!A1:D4,A59:D59,A63:D63,A67:D71; Notes!B16:B28"
+        }
+      ],
+      "text": "BF_01 exact sampled-measurement series (number sampled, number meeting standard, percentage displayed): 2023-07-01/2023-09-30: B59 127,844, C59 117,125, D59 91.6%; 2024-07-01/2024-09-30: B63 157,121, C63 151,283, D63 96.3%; 2025-07-01/2025-09-30: B67 314,341, C67 307,633, D67 97.9%; 2025-10-01/2025-12-31: B68 282,541, C68 279,987, D68 99.1%; 2026-01-01/2026-03-31: B69 272,576, C69 270,380, D69 99.2%; 2026-04-01/2026-06-30: B70 285,057, C70 281,083, D70 98.6%; 2026-07-01/2026-09-30: B71 295,578, C71 289,192, D71 97.8%. Cross-mode samples, not population or airline throughput. Q4 2025 verifies R129's 99.1% chart and rounded 99% prose, not a new result. Q1 2026 is explicitly retrospectively revised; refresh/revalidation only. Changing sampling frames qualify comparability and cannot establish improvement, deterioration or causality for aviation."
+    },
+    {
+      "id": "R130-UKA-C05",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKA-S02",
+          "location": "Notes!B16:B28; BF_01!A67:D71"
+        }
+      ],
+      "text": "BF_01 distinguishes sampled observations from contractual performance; there is no explicit published SLA. Coverage changed with eGate measurements and data quality revisions. Q1 2026 retrospective change is documented in Notes!B28, but the superseded numerical quarter was not acquired; do not invent the earlier number. Further comparative analysis requires sampling comparability and independent review."
+    },
+    {
+      "id": "R130-UKA-C06",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-11",
+        "UKA-12",
+        "UKA-16",
+        "UKA-19",
+        "UKA-20",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKA-S01",
+          "location": "Arr_01!A3:U3,A16:U16; Arr_02!A3:P3,A16:P16"
+        },
+        {
+          "source_id": "R130-UKA-S02",
+          "location": "BF_01!A4:D4,B59:D59,B63:D63,B67:D71"
+        }
+      ],
+      "text": "Finite service_timeliness_rate could describe BF_01 percentages only if independently exact scope, basis and unit are approved. Current main tools/research/groe_factory_ods.py at 5158034663d0ef9092a6ffdacb1ab373453022b3 accepts text, display_integer and text_fragment; percentage cells are office:value-type=percentage, not integer or string. Preserve displayed percentages and actual counts; no stored-fraction cast, invented selector, rounding to integer percent or partial group. No exact finite predicate for raw sampled counts or arrivals interactions. Semantic and Source HOLD."
+    },
+    {
+      "id": "R130-UKA-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-12",
+        "UKA-19",
+        "UKA-20",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKA-S02",
+          "location": "BF_07!A1:D5,A16:D18; Notes!B108:B111"
+        }
+      ],
+      "text": "BF_07 (tab title BF_07A) estimated full-cost allocation, provisional all-mode border journey denominator and reported cost/passenger: 2022-04-01/2023-03-31: B16 £532,392,448, C16 111,262,738, D16 £4.80; 2023-04-01/2024-03-31: B17 £476,560,535, C17 125,477,144, D17 £3.80; 2024-04-01/2025-03-31: B18 £492,261,775, C18 117,571,260, D18 £4.19. Notes 7.03/7.04 say nearest-1,000 rounding while displayed amounts/counts have finer precision; retain both literal displays and explicit mismatch. Method under review; other immigration stats may use different snapshots. No exact actual financial measure, aviation cost allocation, customer/airline economics or UK GVA may be inferred; no division or money-million rows."
+    },
+    {
+      "id": "R130-UKA-C08",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-19",
+        "UKA-20",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKA-S02",
+          "location": "BF_07!A16:D18; Notes!B108:B111"
+        }
+      ],
+      "text": "FY2022/23–FY2024/25 estimated costs and provisional denominator are not accepted actual monetary or customer population basis. Precision discrepancy and method review need independent clarification. Hold three complete contextual bundles, not an aviation contribution."
+    },
+    {
+      "id": "R130-UKA-C09",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKA-S01",
+          "location": "Arr_01!A1:U3,A16:U16; Notes!B6:B8"
+        },
+        {
+          "source_id": "R130-UKA-S02",
+          "location": "BF_01!A1:D4; BF_07!A1:D5; Notes!B16:B28,B108:B111"
+        }
+      ],
+      "text": "Interpretation: border facilitation is an enabling public role in the aviation value chain; these cross-mode sources evidence a distinct measurement boundary, not population-complete census or commercial dependency/contract. Core airline/airport economic partition stays separate. No new named supplier, contract, transformation outcome or opportunity established."
+    },
+    {
+      "id": "R130-UKA-C10",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-07",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-20",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKA-S01",
+          "location": "Arr_01!A3:U3,A16:U16; Notes!B5:B8"
+        },
+        {
+          "source_id": "R130-UKA-S02",
+          "location": "BF_01!A4:D4,A59:D59,A63:D63,A67:D71; Notes!B16:B28"
+        }
+      ],
+      "text": "After Source, scope, model and served review, Landscape can show mode counts by complete year 2022–2025 plus separate YTD 2026 card and tooltip for CTA exclusion/non-unique interactions. Inside public service handoff and sampled performance chart with denominator, revisions and non-SLA caveat. Forces may link documented methodology changes as context only. No causal trend, commercial score or actual monetary chart; no graphic rendered/published."
+    },
+    {
+      "id": "R130-UKA-C11",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKA-S01",
+          "location": "Cover_sheet!A2:A10; Notes!B5:B8; Arr_01!A16:U16"
+        },
+        {
+          "source_id": "R130-UKA-S02",
+          "location": "Cover_Sheet!B13:B14; BF_01!A67:D71; BF_07!A16:D18"
+        }
+      ],
+      "text": "Two R129 original source-byte discovery gaps resolved. Independent reviewer must decide use/operation/audience/rights/lifecycle, exact subject/scope, selector/semantic route, and same-period prior accepted facts before append. Reconcile old arrival method via historical original if appropriate. Certification scope/denominator, actual canonical model, served access/withdrawal checks, assessment and signature remain unobserved; context is not certification evidence receipt."
+    }
+  ]
+}

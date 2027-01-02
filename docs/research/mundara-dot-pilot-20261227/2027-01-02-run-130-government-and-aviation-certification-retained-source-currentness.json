@@ -1,0 +1,1325 @@
+{
+  "schema": "R130_retained_original_candidate_currentness_and_display_review",
+  "qualification": "Read-only local SHA256 and displayed fact comparison against exact historical groups. Not authoring new facts, independent reviewer catalogue, authoritative Source permission, current canonical/model or served/readback. Current source-use/lifecycle and semantic gates remain separate. Source bytes not copied to Git. Original exact historic candidate groups remain immutable.",
+  "retained_originals_attempted": 8,
+  "byte_matches": 7,
+  "drifted_originals": 1,
+  "historic_display_values_match": 21,
+  "held_drift_groups": 2,
+  "newly_authored_groups": 0,
+  "sources": [
+    {
+      "original_url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+      "retained_sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8",
+      "retrieved_at": "2027-01-02T14:09:38.751287+00:00",
+      "group_ids": [
+        "R87-UKA-F01",
+        "R87-UKA-F02",
+        "R87-UKA-F03",
+        "R87-UKA-F04",
+        "R87-UKA-F05",
+        "R87-UKA-F06",
+        "R87-UKA-F07",
+        "R87-UKA-F08",
+        "R87-UKA-F09",
+        "R87-UKA-F10",
+        "R87-UKA-F11",
+        "R87-UKA-F12",
+        "R87-UKA-F13"
+      ],
+      "retained_locations": [
+        "Table_1_(Nov_2009_onwards), row 24, column U; row 4 units; row 9 or 45 headings; 2023 to 2024 [revised]",
+        "Table_1_(Nov_2009_onwards), row 24, column T; row 4 units; row 9 or 45 headings; 2023 to 2024 [revised]",
+        "Table_1_(Nov_2009_onwards), row 25, column U; row 4 units; row 9 or 45 headings; 2024 to 2025",
+        "Table_1_(Nov_2009_onwards), row 25, column T; row 4 units; row 9 or 45 headings; 2024 to 2025",
+        "Table_1_(Nov_2009_onwards), row 26, column U; row 4 units; row 9 or 45 headings; 2025 to 2026 [provisional]",
+        "Table_1_(Nov_2009_onwards), row 26, column T; row 4 units; row 9 or 45 headings; 2025 to 2026 [provisional]",
+        "Table_1_(Nov_2009_onwards), row 243, column U; row 4 units; row 9 or 45 headings; April 2026 [provisional]",
+        "Table_1_(Nov_2009_onwards), row 243, column T; row 4 units; row 9 or 45 headings; April 2026 [provisional]",
+        "Table_1_(Nov_2009_onwards), row 244, column U; row 4 units; row 9 or 45 headings; May 2026 [provisional]",
+        "Table_1_(Nov_2009_onwards), row 244, column T; row 4 units; row 9 or 45 headings; May 2026 [provisional]",
+        "Table_1_(Nov_2009_onwards), row 245, column U; row 4 units; row 9 or 45 headings; June 2026 [provisional]",
+        "Table_1_(Nov_2009_onwards), row 245, column T; row 4 units; row 9 or 45 headings; June 2026 [provisional]",
+        "Table_1_(Nov_2009_onwards), row 246, column U; row 4 units; row 9 or 45 headings; July 2026 [provisional]"
+      ],
+      "returncode": 0,
+      "http_status": "200",
+      "effective_url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+      "content_type": "application/vnd.oasis.opendocument.spreadsheet",
+      "reported_download_bytes": "81174",
+      "received_bytes": 81174,
+      "received_sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8",
+      "exact_byte_match": true,
+      "checks": [
+        {
+          "group_id": "R87-UKA-F01",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+            "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+            "pointer": "$.records[0]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+            "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+          },
+          "prior_route": "source_bound_axis_review",
+          "source_ref": {
+            "source_id": "R87-UKA-S-apd-table",
+            "location": "Table_1_(Nov_2009_onwards), row 24, column U; row 4 units; row 9 or 45 headings; 2023 to 2024 [revised]"
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I06",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "displayed_original": "3,845",
+          "unit_original": "£ millions",
+          "selector": [
+            "display_integer",
+            "Table_1_(Nov_2009_onwards)",
+            24,
+            21
+          ],
+          "scope_period_basis_unit": {
+            "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "period": "2023-04-01/2024-03-31",
+            "basis": "cash received into HMRC bank accounts; published revised; rounded to nearest million",
+            "unit": "GBP million"
+          },
+          "source_period_label": "2023 to 2024 [revised]",
+          "source_metric_heading": "Total Receipts",
+          "source_units_cell": "row 4 col 1",
+          "source_table_heading": "Table 1a: APD passengers and receipts post November 2009 by financial year",
+          "normalized_candidate_value": "3845",
+          "retained_value": "3845",
+          "value_matches_retained": true
+        },
+        {
+          "group_id": "R87-UKA-F02",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+            "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+            "pointer": "$.records[1]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+            "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+          },
+          "prior_route": "source_bound_axis_review",
+          "source_ref": {
+            "source_id": "R87-UKA-S-apd-table",
+            "location": "Table_1_(Nov_2009_onwards), row 24, column T; row 4 units; row 9 or 45 headings; 2023 to 2024 [revised]"
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I06",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "displayed_original": "3,897",
+          "unit_original": "£ millions",
+          "selector": [
+            "display_integer",
+            "Table_1_(Nov_2009_onwards)",
+            24,
+            20
+          ],
+          "scope_period_basis_unit": {
+            "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "period": "2023-04-01/2024-03-31",
+            "basis": "liabilities declared on APD trader returns; published revised; rounded to nearest million",
+            "unit": "GBP million"
+          },
+          "source_period_label": "2023 to 2024 [revised]",
+          "source_metric_heading": "Liabilities Declared",
+          "source_units_cell": "row 4 col 1",
+          "source_table_heading": "Table 1a: APD passengers and receipts post November 2009 by financial year",
+          "normalized_candidate_value": "3897",
+          "retained_value": "3897",
+          "value_matches_retained": true
+        },
+        {
+          "group_id": "R87-UKA-F03",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+            "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+            "pointer": "$.records[2]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+            "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+          },
+          "prior_route": "literal_binding_and_policy",
+          "source_ref": {
+            "source_id": "R87-UKA-S-apd-table",
+            "location": "Table_1_(Nov_2009_onwards), row 25, column U; row 4 units; row 9 or 45 headings; 2024 to 2025"
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I06",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "displayed_original": "4,125",
+          "unit_original": "£ millions",
+          "selector": [
+            "display_integer",
+            "Table_1_(Nov_2009_onwards)",
+            25,
+            21
+          ],
+          "scope_period_basis_unit": {
+            "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "period": "2024-04-01/2025-03-31",
+            "basis": "cash received into HMRC bank accounts; published; rounded to nearest million",
+            "unit": "GBP million"
+          },
+          "source_period_label": "2024 to 2025",
+          "source_metric_heading": "Total Receipts",
+          "source_units_cell": "row 4 col 1",
+          "source_table_heading": "Table 1a: APD passengers and receipts post November 2009 by financial year",
+          "normalized_candidate_value": "4125",
+          "retained_value": "4125",
+          "value_matches_retained": true
+        },
+        {
+          "group_id": "R87-UKA-F04",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+            "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+            "pointer": "$.records[3]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+            "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+          },
+          "prior_route": "literal_binding_and_policy",
+          "source_ref": {
+            "source_id": "R87-UKA-S-apd-table",
+            "location": "Table_1_(Nov_2009_onwards), row 25, column T; row 4 units; row 9 or 45 headings; 2024 to 2025"
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I06",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "displayed_original": "4,193",
+          "unit_original": "£ millions",
+          "selector": [
+            "display_integer",
+            "Table_1_(Nov_2009_onwards)",
+            25,
+            20
+          ],
+          "scope_period_basis_unit": {
+            "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "period": "2024-04-01/2025-03-31",
+            "basis": "liabilities declared on APD trader returns; published; rounded to nearest million",
+            "unit": "GBP million"
+          },
+          "source_period_label": "2024 to 2025",
+          "source_metric_heading": "Liabilities Declared",
+          "source_units_cell": "row 4 col 1",
+          "source_table_heading": "Table 1a: APD passengers and receipts post November 2009 by financial year",
+          "normalized_candidate_value": "4193",
+          "retained_value": "4193",
+          "value_matches_retained": true
+        },
+        {
+          "group_id": "R87-UKA-F05",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+            "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+            "pointer": "$.records[4]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+            "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+          },
+          "prior_route": "literal_binding_and_policy",
+          "source_ref": {
+            "source_id": "R87-UKA-S-apd-table",
+            "location": "Table_1_(Nov_2009_onwards), row 26, column U; row 4 units; row 9 or 45 headings; 2025 to 2026 [provisional]"
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I06",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "displayed_original": "4,618",
+          "unit_original": "£ millions",
+          "selector": [
+            "display_integer",
+            "Table_1_(Nov_2009_onwards)",
+            26,
+            21
+          ],
+          "scope_period_basis_unit": {
+            "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "period": "2025-04-01/2026-03-31",
+            "basis": "cash received into HMRC bank accounts; published provisional; rounded to nearest million",
+            "unit": "GBP million"
+          },
+          "source_period_label": "2025 to 2026 [provisional]",
+          "source_metric_heading": "Total Receipts",
+          "source_units_cell": "row 4 col 1",
+          "source_table_heading": "Table 1a: APD passengers and receipts post November 2009 by financial year",
+          "normalized_candidate_value": "4618",
+          "retained_value": "4618",
+          "value_matches_retained": true
+        },
+        {
+          "group_id": "R87-UKA-F06",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+            "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+            "pointer": "$.records[5]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+            "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+          },
+          "prior_route": "literal_binding_and_policy",
+          "source_ref": {
+            "source_id": "R87-UKA-S-apd-table",
+            "location": "Table_1_(Nov_2009_onwards), row 26, column T; row 4 units; row 9 or 45 headings; 2025 to 2026 [provisional]"
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I06",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "displayed_original": "4,531",
+          "unit_original": "£ millions",
+          "selector": [
+            "display_integer",
+            "Table_1_(Nov_2009_onwards)",
+            26,
+            20
+          ],
+          "scope_period_basis_unit": {
+            "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "period": "2025-04-01/2026-03-31",
+            "basis": "liabilities declared on APD trader returns; published provisional; rounded to nearest million",
+            "unit": "GBP million"
+          },
+          "source_period_label": "2025 to 2026 [provisional]",
+          "source_metric_heading": "Liabilities Declared",
+          "source_units_cell": "row 4 col 1",
+          "source_table_heading": "Table 1a: APD passengers and receipts post November 2009 by financial year",
+          "normalized_candidate_value": "4531",
+          "retained_value": "4531",
+          "value_matches_retained": true
+        },
+        {
+          "group_id": "R87-UKA-F07",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+            "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+            "pointer": "$.records[6]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+            "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+          },
+          "prior_route": "literal_binding_and_policy",
+          "source_ref": {
+            "source_id": "R87-UKA-S-apd-table",
+            "location": "Table_1_(Nov_2009_onwards), row 243, column U; row 4 units; row 9 or 45 headings; April 2026 [provisional]"
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I06",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "displayed_original": "334",
+          "unit_original": "£ millions",
+          "selector": [
+            "display_integer",
+            "Table_1_(Nov_2009_onwards)",
+            243,
+            21
+          ],
+          "scope_period_basis_unit": {
+            "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "period": "2026-04-01/2026-04-30",
+            "basis": "cash received into HMRC bank accounts; published provisional; rounded to nearest million",
+            "unit": "GBP million"
+          },
+          "source_period_label": "April 2026 [provisional]",
+          "source_metric_heading": "Total Receipts",
+          "source_units_cell": "row 4 col 1",
+          "source_table_heading": "Table 1c: APD passengers and receipts post November 2009 by month",
+          "normalized_candidate_value": "334",
+          "retained_value": "334",
+          "value_matches_retained": true
+        },
+        {
+          "group_id": "R87-UKA-F08",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+            "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+            "pointer": "$.records[7]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+            "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+          },
+          "prior_route": "literal_binding_and_policy",
+          "source_ref": {
+            "source_id": "R87-UKA-S-apd-table",
+            "location": "Table_1_(Nov_2009_onwards), row 243, column T; row 4 units; row 9 or 45 headings; April 2026 [provisional]"
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I06",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "displayed_original": "363",
+          "unit_original": "£ millions",
+          "selector": [
+            "display_integer",
+            "Table_1_(Nov_2009_onwards)",
+            243,
+            20
+          ],
+          "scope_period_basis_unit": {
+            "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "period": "2026-04-01/2026-04-30",
+            "basis": "liabilities declared on APD trader returns; published provisional; rounded to nearest million",
+            "unit": "GBP million"
+          },
+          "source_period_label": "April 2026 [provisional]",
+          "source_metric_heading": "Liabilities Declared",
+          "source_units_cell": "row 4 col 1",
+          "source_table_heading": "Table 1c: APD passengers and receipts post November 2009 by month",
+          "normalized_candidate_value": "363",
+          "retained_value": "363",
+          "value_matches_retained": true
+        },
+        {
+          "group_id": "R87-UKA-F09",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+            "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+            "pointer": "$.records[8]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+            "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+          },
+          "prior_route": "literal_binding_and_policy",
+          "source_ref": {
+            "source_id": "R87-UKA-S-apd-table",
+            "location": "Table_1_(Nov_2009_onwards), row 244, column U; row 4 units; row 9 or 45 headings; May 2026 [provisional]"
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I06",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "displayed_original": "362",
+          "unit_original": "£ millions",
+          "selector": [
+            "display_integer",
+            "Table_1_(Nov_2009_onwards)",
+            244,
+            21
+          ],
+          "scope_period_basis_unit": {
+            "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "period": "2026-05-01/2026-05-31",
+            "basis": "cash received into HMRC bank accounts; published provisional; rounded to nearest million",
+            "unit": "GBP million"
+          },
+          "source_period_label": "May 2026 [provisional]",
+          "source_metric_heading": "Total Receipts",
+          "source_units_cell": "row 4 col 1",
+          "source_table_heading": "Table 1c: APD passengers and receipts post November 2009 by month",
+          "normalized_candidate_value": "362",
+          "retained_value": "362",
+          "value_matches_retained": true
+        },
+        {
+          "group_id": "R87-UKA-F10",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+            "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+            "pointer": "$.records[9]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+            "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+          },
+          "prior_route": "literal_binding_and_policy",
+          "source_ref": {
+            "source_id": "R87-UKA-S-apd-table",
+            "location": "Table_1_(Nov_2009_onwards), row 244, column T; row 4 units; row 9 or 45 headings; May 2026 [provisional]"
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I06",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "displayed_original": "420",
+          "unit_original": "£ millions",
+          "selector": [
+            "display_integer",
+            "Table_1_(Nov_2009_onwards)",
+            244,
+            20
+          ],
+          "scope_period_basis_unit": {
+            "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "period": "2026-05-01/2026-05-31",
+            "basis": "liabilities declared on APD trader returns; published provisional; rounded to nearest million",
+            "unit": "GBP million"
+          },
+          "source_period_label": "May 2026 [provisional]",
+          "source_metric_heading": "Liabilities Declared",
+          "source_units_cell": "row 4 col 1",
+          "source_table_heading": "Table 1c: APD passengers and receipts post November 2009 by month",
+          "normalized_candidate_value": "420",
+          "retained_value": "420",
+          "value_matches_retained": true
+        },
+        {
+          "group_id": "R87-UKA-F11",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+            "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+            "pointer": "$.records[10]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+            "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+          },
+          "prior_route": "literal_binding_and_policy",
+          "source_ref": {
+            "source_id": "R87-UKA-S-apd-table",
+            "location": "Table_1_(Nov_2009_onwards), row 245, column U; row 4 units; row 9 or 45 headings; June 2026 [provisional]"
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I06",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "displayed_original": "414",
+          "unit_original": "£ millions",
+          "selector": [
+            "display_integer",
+            "Table_1_(Nov_2009_onwards)",
+            245,
+            21
+          ],
+          "scope_period_basis_unit": {
+            "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "period": "2026-06-01/2026-06-30",
+            "basis": "cash received into HMRC bank accounts; published provisional; rounded to nearest million",
+            "unit": "GBP million"
+          },
+          "source_period_label": "June 2026 [provisional]",
+          "source_metric_heading": "Total Receipts",
+          "source_units_cell": "row 4 col 1",
+          "source_table_heading": "Table 1c: APD passengers and receipts post November 2009 by month",
+          "normalized_candidate_value": "414",
+          "retained_value": "414",
+          "value_matches_retained": true
+        },
+        {
+          "group_id": "R87-UKA-F12",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+            "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+            "pointer": "$.records[11]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+            "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+          },
+          "prior_route": "literal_binding_and_policy",
+          "source_ref": {
+            "source_id": "R87-UKA-S-apd-table",
+            "location": "Table_1_(Nov_2009_onwards), row 245, column T; row 4 units; row 9 or 45 headings; June 2026 [provisional]"
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I06",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "displayed_original": "430",
+          "unit_original": "£ millions",
+          "selector": [
+            "display_integer",
+            "Table_1_(Nov_2009_onwards)",
+            245,
+            20
+          ],
+          "scope_period_basis_unit": {
+            "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "period": "2026-06-01/2026-06-30",
+            "basis": "liabilities declared on APD trader returns; published provisional; rounded to nearest million",
+            "unit": "GBP million"
+          },
+          "source_period_label": "June 2026 [provisional]",
+          "source_metric_heading": "Liabilities Declared",
+          "source_units_cell": "row 4 col 1",
+          "source_table_heading": "Table 1c: APD passengers and receipts post November 2009 by month",
+          "normalized_candidate_value": "430",
+          "retained_value": "430",
+          "value_matches_retained": true
+        },
+        {
+          "group_id": "R87-UKA-F13",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-observations.json",
+            "blob": "d9abbaa7d3f304a1dcf0cb0cc665b06a0e05dd5d",
+            "pointer": "$.records[12]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "5356f67c7c33262686d8833d0af068f76ed4d352"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+            "blob": "b761e21148e82ef229e17acd6b83fe7a164207af"
+          },
+          "prior_route": "literal_binding_and_policy",
+          "source_ref": {
+            "source_id": "R87-UKA-S-apd-table",
+            "location": "Table_1_(Nov_2009_onwards), row 246, column U; row 4 units; row 9 or 45 headings; July 2026 [provisional]"
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I06",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "displayed_original": "445",
+          "unit_original": "£ millions",
+          "selector": [
+            "display_integer",
+            "Table_1_(Nov_2009_onwards)",
+            246,
+            21
+          ],
+          "scope_period_basis_unit": {
+            "scope": "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "period": "2026-07-01/2026-07-31",
+            "basis": "cash received into HMRC bank accounts; published provisional; rounded to nearest million",
+            "unit": "GBP million"
+          },
+          "source_period_label": "July 2026 [provisional]",
+          "source_metric_heading": "Total Receipts",
+          "source_units_cell": "row 4 col 1",
+          "source_table_heading": "Table 1c: APD passengers and receipts post November 2009 by month",
+          "normalized_candidate_value": "445",
+          "retained_value": "445",
+          "value_matches_retained": true
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2022_V-11-25.pdf",
+      "retained_sha256": "23191f56c7d9186dd33039669aa56c2919dc465f6279668fdca900c4033d3bbc",
+      "retrieved_at": "2027-01-02T14:09:39.695329+00:00",
+      "group_ids": [
+        "R123-EZY-G-FR-METRO-DIRECT-2022"
+      ],
+      "retained_locations": [
+        "p20 Table 11 Métropole row 2 EASYJET; Parts de marché 24,4%; Trafic total 21,4 M Passagers; Annex III.2 p33: one grouped economic carrier (easyJet UK, easyJet Switzerland, easyJet Europe)."
+      ],
+      "returncode": 0,
+      "http_status": "200",
+      "effective_url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2022_V-11-25.pdf",
+      "content_type": "application/pdf",
+      "reported_download_bytes": "2428429",
+      "received_bytes": 2428429,
+      "received_sha256": "23191f56c7d9186dd33039669aa56c2919dc465f6279668fdca900c4033d3bbc",
+      "exact_byte_match": true,
+      "checks": [
+        {
+          "group_id": "R123-EZY-G-FR-METRO-DIRECT-2022",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-observations.json",
+            "blob": "226f42f43f99c8a82d9074b650fd192aa2141101",
+            "pointer": "$.records[0]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-atomic-index-source-manifest.json",
+            "blob": "78a62371b1e8b53aba69832b4bea07d98613480e"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-source-manifest.json",
+            "blob": "4b3fde03e5e102bc6d91898e457dcdb8b33c88c7"
+          },
+          "prior_route": "predicate_mapping_review",
+          "source_ref": {
+            "source_id": "R123-EZY-S-COMP22B",
+            "location": "p20 Table 11 Métropole row 2 EASYJET; Parts de marché 24,4%; Trafic total 21,4 M Passagers; Annex III.2 p33: one grouped economic carrier (easyJet UK, easyJet Switzerland, easyJet Europe)."
+          },
+          "proposed_families": [
+            "E01",
+            "E02",
+            "E03",
+            "E04",
+            "E07",
+            "E08",
+            "E09",
+            "E11"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "page": 20,
+          "original_displayed_percent": "24,4%",
+          "original_row_label": "EASYJET",
+          "annex_grouping_page": 33,
+          "retained_denominator_display_million": "21,4",
+          "normalized_candidate_value": "24.4",
+          "retained_value": "24.4",
+          "scope_period_basis_unit": {
+            "scope": "DGAC grouped easyJet UK, easyJet Switzerland and easyJet Europe economic carrier; direct passenger traffic within metropolitan France only",
+            "period": "2022-01-01/2022-12-31",
+            "basis": "Reported Table 11 market share; literal EASYJET, displayed 24,4%; grouping per Annex III.2, not UK legal entity alone; denominator: all filtered DGAC direct passenger traffic in Métropole, displayed 21,4 million passengers",
+            "unit": "percent"
+          },
+          "value_matches_retained": true,
+          "qualification": "Row and numeric display verified locally; retained annex scope metadata, not a new publisher-wide source-use or independent predicate review."
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2023_V-11-25.pdf",
+      "retained_sha256": "ac6873cddba02633a7aa1170f57403741cc4e739f905d7df875942cb429f9dc8",
+      "retrieved_at": "2027-01-02T14:09:39.623310+00:00",
+      "group_ids": [
+        "R123-EZY-G-FR-METRO-DIRECT-2023"
+      ],
+      "retained_locations": [
+        "p19 Table 11 Métropole row 2 EASYJET UK; Parts de marché 23,7%; Trafic total 21,1 M Passagers; Annex III.2 p31: one grouped economic carrier (easyJet UK, easyJet Switzerland, easyJet Europe)."
+      ],
+      "returncode": 0,
+      "http_status": "200",
+      "effective_url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2023_V-11-25.pdf",
+      "content_type": "application/pdf",
+      "reported_download_bytes": "2092807",
+      "received_bytes": 2092807,
+      "received_sha256": "ac6873cddba02633a7aa1170f57403741cc4e739f905d7df875942cb429f9dc8",
+      "exact_byte_match": true,
+      "checks": [
+        {
+          "group_id": "R123-EZY-G-FR-METRO-DIRECT-2023",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-observations.json",
+            "blob": "226f42f43f99c8a82d9074b650fd192aa2141101",
+            "pointer": "$.records[1]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-atomic-index-source-manifest.json",
+            "blob": "78a62371b1e8b53aba69832b4bea07d98613480e"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-source-manifest.json",
+            "blob": "4b3fde03e5e102bc6d91898e457dcdb8b33c88c7"
+          },
+          "prior_route": "predicate_mapping_review",
+          "source_ref": {
+            "source_id": "R123-EZY-S-COMP23B",
+            "location": "p19 Table 11 Métropole row 2 EASYJET UK; Parts de marché 23,7%; Trafic total 21,1 M Passagers; Annex III.2 p31: one grouped economic carrier (easyJet UK, easyJet Switzerland, easyJet Europe)."
+          },
+          "proposed_families": [
+            "E01",
+            "E02",
+            "E03",
+            "E04",
+            "E07",
+            "E08",
+            "E09",
+            "E11"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "page": 19,
+          "original_displayed_percent": "23,7%",
+          "original_row_label": "EASYJET UK",
+          "annex_grouping_page": 31,
+          "retained_denominator_display_million": "21,1",
+          "normalized_candidate_value": "23.7",
+          "retained_value": "23.7",
+          "scope_period_basis_unit": {
+            "scope": "DGAC grouped easyJet UK, easyJet Switzerland and easyJet Europe economic carrier; direct passenger traffic within metropolitan France only",
+            "period": "2023-01-01/2023-12-31",
+            "basis": "Reported Table 11 market share; literal EASYJET UK, displayed 23,7%; grouping per Annex III.2, not UK legal entity alone; denominator: all filtered DGAC direct passenger traffic in Métropole, displayed 21,1 million passengers",
+            "unit": "percent"
+          },
+          "value_matches_retained": true,
+          "qualification": "Row and numeric display verified locally; retained annex scope metadata, not a new publisher-wide source-use or independent predicate review."
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2024_0.pdf",
+      "retained_sha256": "4ef1b480b3aa4c0e1e98d6d511828b434dae3bae292cf9cb18c563a27a881258",
+      "retrieved_at": "2027-01-02T14:09:38.636327+00:00",
+      "group_ids": [
+        "R123-EZY-G-FR-METRO-DIRECT-2024"
+      ],
+      "retained_locations": [
+        "p16 Table 11 Métropole row 2 EASYJET UK; Parts de marché 22%; Trafic total 20,0 M Passagers; Annex III.2 p27: one grouped economic carrier (easyJet UK, easyJet Switzerland, easyJet Europe)."
+      ],
+      "returncode": 0,
+      "http_status": "200",
+      "effective_url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2024_0.pdf",
+      "content_type": "application/pdf",
+      "reported_download_bytes": "2623985",
+      "received_bytes": 2623985,
+      "received_sha256": "4ef1b480b3aa4c0e1e98d6d511828b434dae3bae292cf9cb18c563a27a881258",
+      "exact_byte_match": true,
+      "checks": [
+        {
+          "group_id": "R123-EZY-G-FR-METRO-DIRECT-2024",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-observations.json",
+            "blob": "226f42f43f99c8a82d9074b650fd192aa2141101",
+            "pointer": "$.records[2]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-atomic-index-source-manifest.json",
+            "blob": "78a62371b1e8b53aba69832b4bea07d98613480e"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-source-manifest.json",
+            "blob": "4b3fde03e5e102bc6d91898e457dcdb8b33c88c7"
+          },
+          "prior_route": "predicate_mapping_review",
+          "source_ref": {
+            "source_id": "R123-EZY-S-COMP24",
+            "location": "p16 Table 11 Métropole row 2 EASYJET UK; Parts de marché 22%; Trafic total 20,0 M Passagers; Annex III.2 p27: one grouped economic carrier (easyJet UK, easyJet Switzerland, easyJet Europe)."
+          },
+          "proposed_families": [
+            "E01",
+            "E02",
+            "E03",
+            "E04",
+            "E07",
+            "E08",
+            "E09",
+            "E11"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "page": 16,
+          "original_displayed_percent": "22%",
+          "original_row_label": "EASYJET UK",
+          "annex_grouping_page": 27,
+          "retained_denominator_display_million": "20,0",
+          "normalized_candidate_value": "22",
+          "retained_value": "22",
+          "scope_period_basis_unit": {
+            "scope": "DGAC grouped easyJet UK, easyJet Switzerland and easyJet Europe economic carrier; direct passenger traffic within metropolitan France only",
+            "period": "2024-01-01/2024-12-31",
+            "basis": "Reported Table 11 market share; literal EASYJET UK, displayed 22%; grouping per Annex III.2, not UK legal entity alone; denominator: all filtered DGAC direct passenger traffic in Métropole, displayed 20,0 million passengers",
+            "unit": "percent"
+          },
+          "value_matches_retained": true,
+          "qualification": "Row and numeric display verified locally; retained annex scope metadata, not a new publisher-wide source-use or independent predicate review."
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.ecologie.gouv.fr/sites/default/files/documents/eclairages_27_juillet_2025.pdf",
+      "retained_sha256": "bda5e8b5f44ec596c879b3c197de7bfe375efb04f633a2426cc190112a9eae94",
+      "retrieved_at": "2027-01-02T14:09:42.028651+00:00",
+      "group_ids": [
+        "R123-EZY-G-FR-LOWCOST-2024"
+      ],
+      "retained_locations": [
+        "p9 Table 3 row Groupe EasyJet / Part 2024 32,1%; p1 overall TBC traffic 77,4 M passengers; p6 Annex lists EasyJet UK, EasyJet Europe, EasyJet Suisse. Displayed % 32,1, decimal 32.1."
+      ],
+      "returncode": 0,
+      "http_status": "200",
+      "effective_url": "https://www.ecologie.gouv.fr/sites/default/files/documents/eclairages_27_juillet_2025.pdf",
+      "content_type": "application/pdf",
+      "reported_download_bytes": "2228235",
+      "received_bytes": 2228235,
+      "received_sha256": "bda5e8b5f44ec596c879b3c197de7bfe375efb04f633a2426cc190112a9eae94",
+      "exact_byte_match": true,
+      "checks": [
+        {
+          "group_id": "R123-EZY-G-FR-LOWCOST-2024",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-observations.json",
+            "blob": "226f42f43f99c8a82d9074b650fd192aa2141101",
+            "pointer": "$.records[3]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-atomic-index-source-manifest.json",
+            "blob": "78a62371b1e8b53aba69832b4bea07d98613480e"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-easyjet-source-manifest.json",
+            "blob": "4b3fde03e5e102bc6d91898e457dcdb8b33c88c7"
+          },
+          "prior_route": "predicate_mapping_review",
+          "source_ref": {
+            "source_id": "R123-EZY-S-LOW24",
+            "location": "p9 Table 3 row Groupe EasyJet / Part 2024 32,1%; p1 overall TBC traffic 77,4 M passengers; p6 Annex lists EasyJet UK, EasyJet Europe, EasyJet Suisse. Displayed % 32,1, decimal 32.1."
+          },
+          "proposed_families": [
+            "E01",
+            "E02",
+            "E03",
+            "E04",
+            "E07",
+            "E08",
+            "E09",
+            "E11"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "page": 9,
+          "original_displayed_percent": "32,1%",
+          "original_row_label": "Groupe EasyJet",
+          "annex_grouping_page": 6,
+          "retained_denominator_display_million": "77,4",
+          "normalized_candidate_value": "32.1",
+          "retained_value": "32.1",
+          "scope_period_basis_unit": {
+            "scope": "DGAC Groupe EasyJet (EasyJet UK, EasyJet Europe, EasyJet Suisse); low-cost carrier passenger traffic touching metropolitan France, domestic and international",
+            "period": "2024-01-01/2024-12-31",
+            "basis": "Reported Table 3 Part 2024 for Groupe EasyJet, original decimal percent 32,1%; not all carriers or UK operations; denominator: all TBC passenger traffic touching metropolitan France, 77.4 million displayed.",
+            "unit": "percent"
+          },
+          "value_matches_retained": true,
+          "qualification": "Row and numeric display verified locally; retained annex scope metadata, not a new publisher-wide source-use or independent predicate review."
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.transport.gov.scot/media/haknohqi/transport-scotland-section-70-return-2024-25.pdf",
+      "retained_sha256": "b32099da7373872924047ac3c87dce899fbb9e444093f504db5eb9fa585ec911",
+      "retrieved_at": "2027-01-02T14:09:43.385871+00:00",
+      "group_ids": [
+        "R123-UKA-G-ADS-202425",
+        "R123-UKA-G-PSO-202425"
+      ],
+      "retained_locations": [
+        "PDF p. 3, Air Services - Air Discount Scheme, Total 2024/25 column, printed scheme total 13,638,257.59; Unprefixed total; same p. 3 Accessibility £105,000.00 and Subsidised Air Services £8,917,706.00 totals denote £; source display GBP pounds to two decimal places.",
+        "PDF p. 3, Air Services - Subsidised Air Services, Total 2024/25 column, printed scheme total £8,917,706.00; Total printed with £; source display GBP pounds to two decimal places."
+      ],
+      "returncode": 0,
+      "http_status": "200",
+      "effective_url": "https://www.transport.gov.scot/media/haknohqi/transport-scotland-section-70-return-2024-25.pdf",
+      "content_type": "application/pdf",
+      "reported_download_bytes": "410301",
+      "received_bytes": 410301,
+      "received_sha256": "b32099da7373872924047ac3c87dce899fbb9e444093f504db5eb9fa585ec911",
+      "exact_byte_match": true,
+      "checks": [
+        {
+          "group_id": "R123-UKA-G-ADS-202425",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-observations.json",
+            "blob": "72d5ca0ef2cc7a21d3e7c7a2f3ce1324688af642",
+            "pointer": "$.records[0]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "cc38876e93759242e7d9f1b07bcbd38f101b9936"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-source-manifest.json",
+            "blob": "e540e8a7025943e2d2fe08292d4521798bf3d8c9"
+          },
+          "prior_route": "whole_policy_axis_missing_selector",
+          "source_ref": {
+            "source_id": "R123-UKA-S-section2425",
+            "location": "PDF p. 3, Air Services - Air Discount Scheme, Total 2024/25 column, printed scheme total 13,638,257.59; Unprefixed total; same p. 3 Accessibility £105,000.00 and Subsidised Air Services £8,917,706.00 totals denote £; source display GBP pounds to two decimal places."
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I06",
+            "I07",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "page": 3,
+          "original_row_label": "Air Services - Air Discount Scheme Total",
+          "original_displayed_total": "13,638,257.59",
+          "original_currency_display": "no prefix in this cell; held selector/currency context",
+          "normalized_candidate_value": "13.63825759",
+          "retained_value": "13.63825759",
+          "scope_period_basis_unit": {
+            "scope": "Transport Scotland statutory grant-reporting perimeter; Highlands and Islands regional connectivity; all listed recipients in Air Services - Air Discount Scheme scheme only",
+            "period": "2024-04-01/2025-03-31",
+            "basis": "Transport (Scotland) Act 2001 section 70(4) annual reported grant payments; printed scheme total, not enterprise income or all public aviation funding",
+            "unit": "GBP million"
+          },
+          "value_matches_retained": true
+        },
+        {
+          "group_id": "R123-UKA-G-PSO-202425",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-observations.json",
+            "blob": "72d5ca0ef2cc7a21d3e7c7a2f3ce1324688af642",
+            "pointer": "$.records[1]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "cc38876e93759242e7d9f1b07bcbd38f101b9936"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-source-manifest.json",
+            "blob": "e540e8a7025943e2d2fe08292d4521798bf3d8c9"
+          },
+          "prior_route": "literal_binding_and_policy",
+          "source_ref": {
+            "source_id": "R123-UKA-S-section2425",
+            "location": "PDF p. 3, Air Services - Subsidised Air Services, Total 2024/25 column, printed scheme total £8,917,706.00; Total printed with £; source display GBP pounds to two decimal places."
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I06",
+            "I07",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "page": 3,
+          "original_row_label": "Air Services - Subsidised Air Services Total",
+          "original_displayed_total": "£8,917,706.00",
+          "original_currency_display": "£",
+          "normalized_candidate_value": "8.917706",
+          "retained_value": "8.917706",
+          "scope_period_basis_unit": {
+            "scope": "Transport Scotland statutory grant-reporting perimeter; Highlands and Islands regional connectivity; all listed recipients in Air Services - Subsidised Air Services scheme only",
+            "period": "2024-04-01/2025-03-31",
+            "basis": "Transport (Scotland) Act 2001 section 70(4) annual reported grant payments; printed scheme total, not enterprise income or all public aviation funding",
+            "unit": "GBP million"
+          },
+          "value_matches_retained": true
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.transport.gov.scot/media/ayaergxo/transport-scotland-section-70-return-2025-26.pdf",
+      "retained_sha256": "f3d45bb5e51960eaf9367d114e45b5316989e28dfbad6535e510929514f07e93",
+      "retrieved_at": "2027-01-02T14:09:42.849808+00:00",
+      "group_ids": [
+        "R123-UKA-G-ADS-202526",
+        "R123-UKA-G-PSO-202526"
+      ],
+      "retained_locations": [
+        "PDF p. 3, Air Services - Air Discount Scheme, Total 2025/26 column, printed scheme total £14,205,256.64; Total printed with £; source display GBP pounds to two decimal places.",
+        "PDF p. 3, Air Services - Subsidised Air Services, Total 2025/26 column, printed scheme total £9,477,425.58; Total printed with £; source display GBP pounds to two decimal places."
+      ],
+      "returncode": 0,
+      "http_status": "200",
+      "effective_url": "https://www.transport.gov.scot/media/ayaergxo/transport-scotland-section-70-return-2025-26.pdf",
+      "content_type": "application/pdf",
+      "reported_download_bytes": "398405",
+      "received_bytes": 398405,
+      "received_sha256": "f3d45bb5e51960eaf9367d114e45b5316989e28dfbad6535e510929514f07e93",
+      "exact_byte_match": true,
+      "checks": [
+        {
+          "group_id": "R123-UKA-G-ADS-202526",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-observations.json",
+            "blob": "72d5ca0ef2cc7a21d3e7c7a2f3ce1324688af642",
+            "pointer": "$.records[2]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "cc38876e93759242e7d9f1b07bcbd38f101b9936"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-source-manifest.json",
+            "blob": "e540e8a7025943e2d2fe08292d4521798bf3d8c9"
+          },
+          "prior_route": "literal_binding_and_policy",
+          "source_ref": {
+            "source_id": "R123-UKA-S-section2526",
+            "location": "PDF p. 3, Air Services - Air Discount Scheme, Total 2025/26 column, printed scheme total £14,205,256.64; Total printed with £; source display GBP pounds to two decimal places."
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I06",
+            "I07",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "page": 3,
+          "original_row_label": "Air Services - Air Discount Scheme Total",
+          "original_displayed_total": "£14,205,256.64",
+          "original_currency_display": "£",
+          "normalized_candidate_value": "14.20525664",
+          "retained_value": "14.20525664",
+          "scope_period_basis_unit": {
+            "scope": "Transport Scotland statutory grant-reporting perimeter; Highlands and Islands regional connectivity; all listed recipients in Air Services - Air Discount Scheme scheme only",
+            "period": "2025-04-01/2026-03-31",
+            "basis": "Transport (Scotland) Act 2001 section 70(4) annual reported grant payments; printed scheme total, not enterprise income or all public aviation funding",
+            "unit": "GBP million"
+          },
+          "value_matches_retained": true
+        },
+        {
+          "group_id": "R123-UKA-G-PSO-202526",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-observations.json",
+            "blob": "72d5ca0ef2cc7a21d3e7c7a2f3ce1324688af642",
+            "pointer": "$.records[3]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "cc38876e93759242e7d9f1b07bcbd38f101b9936"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-source-manifest.json",
+            "blob": "e540e8a7025943e2d2fe08292d4521798bf3d8c9"
+          },
+          "prior_route": "literal_binding_and_policy",
+          "source_ref": {
+            "source_id": "R123-UKA-S-section2526",
+            "location": "PDF p. 3, Air Services - Subsidised Air Services, Total 2025/26 column, printed scheme total £9,477,425.58; Total printed with £; source display GBP pounds to two decimal places."
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I06",
+            "I07",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "page": 3,
+          "original_row_label": "Air Services - Subsidised Air Services Total",
+          "original_displayed_total": "£9,477,425.58",
+          "original_currency_display": "£",
+          "normalized_candidate_value": "9.47742558",
+          "retained_value": "9.47742558",
+          "scope_period_basis_unit": {
+            "scope": "Transport Scotland statutory grant-reporting perimeter; Highlands and Islands regional connectivity; all listed recipients in Air Services - Subsidised Air Services scheme only",
+            "period": "2025-04-01/2026-03-31",
+            "basis": "Transport (Scotland) Act 2001 section 70(4) annual reported grant payments; printed scheme total, not enterprise income or all public aviation funding",
+            "unit": "GBP million"
+          },
+          "value_matches_retained": true
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.gov.scot/publications/foi-202500475543/",
+      "retained_sha256": "9bf1a8960e37ffdabd98d07c4e0b3ff089cd66f66d328734a4889eb99bb45c61",
+      "retrieved_at": "2027-01-02T14:09:44.476849+00:00",
+      "group_ids": [
+        "R123-UKA-G-EIR-COST-202324",
+        "R123-UKA-G-EIR-COST-202425"
+      ],
+      "retained_locations": [
+        "HTML Response > 2023-24, Cost / Amount (£) table: Reimbursement to airlines: 12,293,643.38; Administration: 362,537.39; Sums reclaimed from misuse of scheme: -26,739.57; Total: 12,629,441.20; following basis paragraph; GBP pounds, recovery sign retained.",
+        "HTML Response > 2024-25, Cost / Amount (£) table: Reimbursement to airlines: 13,178,045.22; Administration: 325,515.83; Sums reclaimed from misuse of scheme: -27,100.52; Total: 13,476,460.53; following basis paragraph; GBP pounds, recovery sign retained."
+      ],
+      "returncode": 0,
+      "http_status": "200",
+      "effective_url": "https://www.gov.scot/publications/foi-202500475543/",
+      "content_type": "text/html;charset=UTF-8",
+      "reported_download_bytes": "33902",
+      "received_bytes": 33902,
+      "received_sha256": "9948064d08b8580180c09daf4b3e1c7a7a484fdaaab4e4fb7a0818cee24f147f",
+      "exact_byte_match": false,
+      "checks": [
+        {
+          "group_id": "R123-UKA-G-EIR-COST-202324",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-observations.json",
+            "blob": "72d5ca0ef2cc7a21d3e7c7a2f3ce1324688af642",
+            "pointer": "$.records[4]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "cc38876e93759242e7d9f1b07bcbd38f101b9936"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-source-manifest.json",
+            "blob": "e540e8a7025943e2d2fe08292d4521798bf3d8c9"
+          },
+          "prior_route": "outside_finite_category",
+          "source_ref": {
+            "source_id": "R123-UKA-S-ads2325",
+            "location": "HTML Response > 2023-24, Cost / Amount (£) table: Reimbursement to airlines: 12,293,643.38; Administration: 362,537.39; Sums reclaimed from misuse of scheme: -26,739.57; Total: 12,629,441.20; following basis paragraph; GBP pounds, recovery sign retained."
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I05",
+            "I06",
+            "I07",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "value_matches_retained": null,
+          "qualification": "Original URL returned different bytes; no comparison to prior revision, no replacement or promotion. Four retained positions per group stay held."
+        },
+        {
+          "group_id": "R123-UKA-G-EIR-COST-202425",
+          "prior_ref": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-observations.json",
+            "blob": "72d5ca0ef2cc7a21d3e7c7a2f3ce1324688af642",
+            "pointer": "$.records[5]",
+            "ref": "0b29cb82e7cff5db80c6d91dbd607371de98d275"
+          },
+          "source_index": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-atomic-index-source-manifest.json",
+            "blob": "cc38876e93759242e7d9f1b07bcbd38f101b9936"
+          },
+          "detailed_source_manifest": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-123-aviation-certification-industry-source-manifest.json",
+            "blob": "e540e8a7025943e2d2fe08292d4521798bf3d8c9"
+          },
+          "prior_route": "outside_finite_category",
+          "source_ref": {
+            "source_id": "R123-UKA-S-ads2325",
+            "location": "HTML Response > 2024-25, Cost / Amount (£) table: Reimbursement to airlines: 13,178,045.22; Administration: 325,515.83; Sums reclaimed from misuse of scheme: -27,100.52; Total: 13,476,460.53; following basis paragraph; GBP pounds, recovery sign retained."
+          },
+          "proposed_families": [
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I05",
+            "I06",
+            "I07",
+            "I08"
+          ],
+          "historical_group_reauthored": false,
+          "review_disposition": "candidate navigation only; no independent semantic/Source/canonical permission or receipt",
+          "value_matches_retained": null,
+          "qualification": "Original URL returned different bytes; no comparison to prior revision, no replacement or promotion. Four retained positions per group stay held."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2536 @@
+{
+  "mission_id": "R130-UKG-OBR",
+  "source_state": "candidate_not_admitted",
+  "main": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+  "exact_expected_parent": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "sources": [
+    {
+      "source_id": "R130-UKG-S-obr26",
+      "url": "https://assets.publishing.service.gov.uk/media/6aff26d12c7ef31e8b2078c0/E03598728_OBR_ARA_25-26_Accessible.pdf",
+      "sha256": "88a888bb24d75edc63d4485488414778e4a340e50b0f57e7aa877a1dd7ba9fa6",
+      "title": "Office for Budget Responsibility Annual report and accounts 2025-26",
+      "publisher": "Office for Budget Responsibility / UK Government official publication",
+      "document_date": "2026-06-25",
+      "accounts_signature_date": "2026-06-19",
+      "reporting_period": "2025-04-01/2026-03-31",
+      "document_number": "HC 261",
+      "landing_url": "https://www.gov.uk/government/publications/annual-report-and-accounts-2025-to-2026",
+      "bytes": 931643,
+      "rights_evidence": "PDF physical page 3, Crown copyright 2026; explicitly Open Government Licence v3.0 unless otherwise stated; third-party copyright exceptions. Factual data from specified OBR tables, not third-party materials or raw document reproduction.",
+      "lifecycle": "Current official GOV.UK landing linked this precise PDF at retrieval. PDF metadata modification 10 Nov 2026 is not itself a verified substantive revision or formal reissue; older search-indexed URL not used. Re-fetched exact direct URL twice, same bytes. Independent source lifecycle review still open.",
+      "retrieval_date": "2027-01-02",
+      "mime_type": "application/pdf",
+      "transport": "HTTP 200; direct clean HTTPS URL; two matching independent GET byte copies",
+      "licence": "Open Government Licence v3.0 (explicit original-document notice)",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "status": "new original candidate; not independently admitted",
+      "operation": "Research-side original discovery, factual extraction and proposed linkage only; no production Source or review policy grant; independent rights/operation/purpose/audience and semantic review required.",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "limitations": "Signed published standalone OBR statutory accounting data, not HM Treasury consolidated figures, not UK government total, market revenue, sector GVA, or general gross government spending. Use contemporaneous dates; do not presume validity beyond reporting period."
+    },
+    {
+      "source_id": "R130-UKG-S-obr25",
+      "url": "https://obr.uk/docs/dlm_uploads/E03341150_HC-954_OBR-ARA-24-25_Accessible.pdf",
+      "sha256": "1b27d3345a1d3480015080cfab8844d695c25a683ea84ac2bc33eeb2b249a7a5",
+      "title": "Office for Budget Responsibility Annual report and accounts 2024-25",
+      "publisher": "Office for Budget Responsibility",
+      "document_date": "2025-06-26",
+      "accounts_signature_date": "2025-06-19",
+      "reporting_period": "2024-04-01/2025-03-31",
+      "document_number": "HC 954",
+      "landing_url": "https://obr.uk/transparency/governance-and-reporting/",
+      "bytes": 571122,
+      "rights_evidence": "PDF physical page 3, Crown copyright 2025; explicitly Open Government Licence v3.0 unless otherwise stated; third-party copyright exceptions. Factual data from specified OBR tables, not third-party materials or raw document reproduction.",
+      "lifecycle": "Official OBR governance archive resolves to clean direct URL. Re-fetched direct URL twice, same bytes. Historical comparison revision, not proof of current status or admission.",
+      "retrieval_date": "2027-01-02",
+      "mime_type": "application/pdf",
+      "transport": "HTTP 200; direct clean HTTPS URL; two matching independent GET byte copies",
+      "licence": "Open Government Licence v3.0 (explicit original-document notice)",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "status": "new original candidate; not independently admitted",
+      "operation": "Research-side original discovery, factual extraction and proposed linkage only; no production Source or review policy grant; independent rights/operation/purpose/audience and semantic review required.",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "limitations": "Signed published standalone OBR statutory accounting data, not HM Treasury consolidated figures, not UK government total, market revenue, sector GVA, or general gross government spending. Use contemporaneous dates; do not presume validity beyond reporting period."
+    }
+  ],
+  "exact_metric_selectors": [
+    {
+      "group_id": "R130-UKG-G-FY2021-OBR-ACCRUAL",
+      "metric": "expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2020-04-01/2021-03-31",
+      "basis": "OBR annual expenditure and income, reported historical comparison; accrual outturn including finance expense, signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "3.973",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 39,
+        "pdf_printed_page": 35,
+        "section_or_table": "Table 2.9: Expenditure and income",
+        "row_label": "Expenditure",
+        "period_column": "2020-21",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "3,973",
+        "original_displayed_signed_integer": 3973,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          507.64,
+          358.38,
+          534.3,
+          369.96
+        ],
+        "pdf_value_extracted_token": "3,973",
+        "pdf_row_text_confirmed": "Expenditure 6,010 5,658 5,475 4,387 3,946 3,973"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2021-OBR-ACCRUAL",
+      "metric": "total_income",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2020-04-01/2021-03-31",
+      "basis": "OBR annual expenditure and income, reported historical comparison; accrual outturn including finance expense, signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.012",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 39,
+        "pdf_printed_page": 35,
+        "section_or_table": "Table 2.9: Expenditure and income",
+        "row_label": "Income",
+        "period_column": "2020-21",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(12)",
+        "original_displayed_signed_integer": -12,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          516.62,
+          371.71,
+          534.36,
+          383.28
+        ],
+        "pdf_value_extracted_token": "(12)",
+        "pdf_row_text_confirmed": "Income (20) (33) (33) (32) (18) (12)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2021-OBR-ACCRUAL",
+      "metric": "net_expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2020-04-01/2021-03-31",
+      "basis": "OBR annual expenditure and income, reported historical comparison; accrual outturn including finance expense, signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "3.961",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 39,
+        "pdf_printed_page": 35,
+        "section_or_table": "Table 2.9: Expenditure and income",
+        "row_label": "Net expenditure",
+        "period_column": "2020-21",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "3,961",
+        "original_displayed_signed_integer": 3961,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          507.64,
+          385.03,
+          534.44,
+          396.61
+        ],
+        "pdf_value_extracted_token": "3,961",
+        "pdf_row_text_confirmed": "Net expenditure 5,990 5,625 5,442 4,355 3,928 3,961"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2022-OBR-ACCRUAL",
+      "metric": "expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2021-04-01/2022-03-31",
+      "basis": "OBR annual expenditure and income, reported historical comparison; accrual outturn including finance expense, signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "3.946",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 39,
+        "pdf_printed_page": 35,
+        "section_or_table": "Table 2.9: Expenditure and income",
+        "row_label": "Expenditure",
+        "period_column": "2021-22",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "3,946",
+        "original_displayed_signed_integer": 3946,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          444.94,
+          358.38,
+          471.6,
+          369.96
+        ],
+        "pdf_value_extracted_token": "3,946",
+        "pdf_row_text_confirmed": "Expenditure 6,010 5,658 5,475 4,387 3,946 3,973"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2022-OBR-ACCRUAL",
+      "metric": "total_income",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2021-04-01/2022-03-31",
+      "basis": "OBR annual expenditure and income, reported historical comparison; accrual outturn including finance expense, signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.018",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 39,
+        "pdf_printed_page": 35,
+        "section_or_table": "Table 2.9: Expenditure and income",
+        "row_label": "Income",
+        "period_column": "2021-22",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(18)",
+        "original_displayed_signed_integer": -18,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          453.89,
+          371.71,
+          471.63,
+          383.28
+        ],
+        "pdf_value_extracted_token": "(18)",
+        "pdf_row_text_confirmed": "Income (20) (33) (33) (32) (18) (12)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2022-OBR-ACCRUAL",
+      "metric": "net_expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2021-04-01/2022-03-31",
+      "basis": "OBR annual expenditure and income, reported historical comparison; accrual outturn including finance expense, signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "3.928",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 39,
+        "pdf_printed_page": 35,
+        "section_or_table": "Table 2.9: Expenditure and income",
+        "row_label": "Net expenditure",
+        "period_column": "2021-22",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "3,928",
+        "original_displayed_signed_integer": 3928,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          444.94,
+          385.03,
+          471.74,
+          396.61
+        ],
+        "pdf_value_extracted_token": "3,928",
+        "pdf_row_text_confirmed": "Net expenditure 5,990 5,625 5,442 4,355 3,928 3,961"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2023-OBR-ACCRUAL",
+      "metric": "expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "OBR annual expenditure and income, reported historical comparison; accrual outturn including finance expense, signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "4.387",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 39,
+        "pdf_printed_page": 35,
+        "section_or_table": "Table 2.9: Expenditure and income",
+        "row_label": "Expenditure",
+        "period_column": "2022-23",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "4,387",
+        "original_displayed_signed_integer": 4387,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          382.23,
+          358.38,
+          408.88,
+          369.96
+        ],
+        "pdf_value_extracted_token": "4,387",
+        "pdf_row_text_confirmed": "Expenditure 6,010 5,658 5,475 4,387 3,946 3,973"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2023-OBR-ACCRUAL",
+      "metric": "total_income",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "OBR annual expenditure and income, reported historical comparison; accrual outturn including finance expense, signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.032",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 39,
+        "pdf_printed_page": 35,
+        "section_or_table": "Table 2.9: Expenditure and income",
+        "row_label": "Income",
+        "period_column": "2022-23",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(32)",
+        "original_displayed_signed_integer": -32,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          391.18,
+          371.71,
+          408.91,
+          383.28
+        ],
+        "pdf_value_extracted_token": "(32)",
+        "pdf_row_text_confirmed": "Income (20) (33) (33) (32) (18) (12)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2023-OBR-ACCRUAL",
+      "metric": "net_expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "OBR annual expenditure and income, reported historical comparison; accrual outturn including finance expense, signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "4.355",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 39,
+        "pdf_printed_page": 35,
+        "section_or_table": "Table 2.9: Expenditure and income",
+        "row_label": "Net expenditure",
+        "period_column": "2022-23",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "4,355",
+        "original_displayed_signed_integer": 4355,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          382.22,
+          385.03,
+          409.02,
+          396.61
+        ],
+        "pdf_value_extracted_token": "4,355",
+        "pdf_row_text_confirmed": "Net expenditure 5,990 5,625 5,442 4,355 3,928 3,961"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-ACCRUAL",
+      "metric": "expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR annual expenditure and income, reported historical comparison; accrual outturn including finance expense, signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "5.475",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 35,
+        "pdf_printed_page": 31,
+        "section_or_table": "Table 2.9: Expenditure and income",
+        "row_label": "Expenditure",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "5,475",
+        "original_displayed_signed_integer": 5475,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          283.68,
+          615.07,
+          310.33,
+          626.73
+        ],
+        "pdf_value_extracted_token": "5,475",
+        "pdf_row_text_confirmed": "Expenditure 5,658 5,475 4,387 3,946 3,973"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-ACCRUAL",
+      "metric": "staff_costs",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM accrual annual outturn; signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "4.369",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 43,
+        "pdf_printed_page": 39,
+        "section_or_table": "Statement of Comprehensive Net Expenditure",
+        "row_label": "Staff costs",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "4,369",
+        "original_displayed_signed_integer": 4369,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          501.0,
+          284.53,
+          527.64,
+          296.16
+        ],
+        "pdf_value_extracted_token": "4,369",
+        "pdf_row_text_confirmed": "Staff costs 2 4,706 4,369"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-ACCRUAL",
+      "metric": "other_expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM accrual annual outturn; signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "1.101",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 43,
+        "pdf_printed_page": 39,
+        "section_or_table": "Statement of Comprehensive Net Expenditure",
+        "row_label": "Other expenditure",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "1,101",
+        "original_displayed_signed_integer": 1101,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          501.0,
+          297.93,
+          527.64,
+          309.55
+        ],
+        "pdf_value_extracted_token": "1,101",
+        "pdf_row_text_confirmed": "Other expenditure 3 938 1,101"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-ACCRUAL",
+      "metric": "total_operating_expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM accrual annual outturn; signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "5.47",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 43,
+        "pdf_printed_page": 39,
+        "section_or_table": "Statement of Comprehensive Net Expenditure",
+        "row_label": "Total (under Expenditure)",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "5,470",
+        "original_displayed_signed_integer": 5470,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          501.0,
+          311.32,
+          527.64,
+          322.95
+        ],
+        "pdf_value_extracted_token": "5,470",
+        "pdf_row_text_confirmed": "Total 5,644 5,470"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-ACCRUAL",
+      "metric": "total_income",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR annual expenditure and income, reported historical comparison; accrual outturn including finance expense, signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.033",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 35,
+        "pdf_printed_page": 31,
+        "section_or_table": "Table 2.9: Expenditure and income",
+        "row_label": "Income",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(33)",
+        "original_displayed_signed_integer": -33,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          292.63,
+          628.48,
+          310.36,
+          640.13
+        ],
+        "pdf_value_extracted_token": "(33)",
+        "pdf_row_text_confirmed": "Income (33) (33) (32) (18) (12)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-ACCRUAL",
+      "metric": "net_operating_expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM accrual annual outturn; signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "5.437",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 43,
+        "pdf_printed_page": 39,
+        "section_or_table": "Statement of Comprehensive Net Expenditure",
+        "row_label": "Net expenditure (before Finance expense)",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "5,437",
+        "original_displayed_signed_integer": 5437,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          501.0,
+          351.51,
+          527.64,
+          363.14
+        ],
+        "pdf_value_extracted_token": "5,437",
+        "pdf_row_text_confirmed": "Net expenditure 5,611 5,437"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-ACCRUAL",
+      "metric": "finance_expense",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM accrual annual outturn; signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "0.005",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 43,
+        "pdf_printed_page": 39,
+        "section_or_table": "Statement of Comprehensive Net Expenditure",
+        "row_label": "Finance expense",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "5",
+        "original_displayed_signed_integer": 5,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          521.84,
+          364.91,
+          527.57,
+          376.53
+        ],
+        "pdf_value_extracted_token": "5",
+        "pdf_row_text_confirmed": "Finance expense 14 5"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-ACCRUAL",
+      "metric": "net_expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM accrual annual outturn; signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "5.442",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 43,
+        "pdf_printed_page": 39,
+        "section_or_table": "Statement of Comprehensive Net Expenditure",
+        "row_label": "Net expenditure for the year",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "5,442",
+        "original_displayed_signed_integer": 5442,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          501.0,
+          378.3,
+          527.77,
+          389.93
+        ],
+        "pdf_value_extracted_token": "5,442",
+        "pdf_row_text_confirmed": "Net expenditure for the year 5,625 5,442"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2025-OBR-ACCRUAL",
+      "metric": "expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "OBR annual expenditure and income, reported historical comparison; accrual outturn including finance expense, signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "5.658",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 39,
+        "pdf_printed_page": 35,
+        "section_or_table": "Table 2.9: Expenditure and income",
+        "row_label": "Expenditure",
+        "period_column": "2024-25",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "5,658",
+        "original_displayed_signed_integer": 5658,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          256.78,
+          358.38,
+          283.43,
+          369.96
+        ],
+        "pdf_value_extracted_token": "5,658",
+        "pdf_row_text_confirmed": "Expenditure 6,010 5,658 5,475 4,387 3,946 3,973"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2025-OBR-ACCRUAL",
+      "metric": "staff_costs",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "OBR standalone FReM accrual annual outturn; signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "4.706",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 47,
+        "pdf_printed_page": 43,
+        "section_or_table": "Statement of Comprehensive Net Expenditure",
+        "row_label": "Staff costs",
+        "period_column": "2024-25",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "4,706",
+        "original_displayed_signed_integer": 4706,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          501.52,
+          284.8,
+          528.15,
+          296.52
+        ],
+        "pdf_value_extracted_token": "4,706",
+        "pdf_row_text_confirmed": "Staff costs 2 4,983 4,706"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2025-OBR-ACCRUAL",
+      "metric": "other_expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "OBR standalone FReM accrual annual outturn; signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "0.938",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 47,
+        "pdf_printed_page": 43,
+        "section_or_table": "Statement of Comprehensive Net Expenditure",
+        "row_label": "Other expenditure",
+        "period_column": "2024-25",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "938",
+        "original_displayed_signed_integer": 938,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          510.48,
+          298.3,
+          528.16,
+          310.01
+        ],
+        "pdf_value_extracted_token": "938",
+        "pdf_row_text_confirmed": "Other expenditure 3 1,005 938"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2025-OBR-ACCRUAL",
+      "metric": "total_operating_expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "OBR standalone FReM accrual annual outturn; signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "5.644",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 47,
+        "pdf_printed_page": 43,
+        "section_or_table": "Statement of Comprehensive Net Expenditure",
+        "row_label": "Total (under Expenditure)",
+        "period_column": "2024-25",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "5,644",
+        "original_displayed_signed_integer": 5644,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          501.52,
+          311.76,
+          528.15,
+          323.48
+        ],
+        "pdf_value_extracted_token": "5,644",
+        "pdf_row_text_confirmed": "Total 5,988 5,644"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2025-OBR-ACCRUAL",
+      "metric": "total_income",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "OBR annual expenditure and income, reported historical comparison; accrual outturn including finance expense, signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.033",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 39,
+        "pdf_printed_page": 35,
+        "section_or_table": "Table 2.9: Expenditure and income",
+        "row_label": "Income",
+        "period_column": "2024-25",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(33)",
+        "original_displayed_signed_integer": -33,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          265.76,
+          371.71,
+          283.5,
+          383.28
+        ],
+        "pdf_value_extracted_token": "(33)",
+        "pdf_row_text_confirmed": "Income (20) (33) (33) (32) (18) (12)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2025-OBR-ACCRUAL",
+      "metric": "net_operating_expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "OBR standalone FReM accrual annual outturn; signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "5.611",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 47,
+        "pdf_printed_page": 43,
+        "section_or_table": "Statement of Comprehensive Net Expenditure",
+        "row_label": "Net expenditure (before Finance expense)",
+        "period_column": "2024-25",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "5,611",
+        "original_displayed_signed_integer": 5611,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          501.52,
+          352.21,
+          528.15,
+          363.93
+        ],
+        "pdf_value_extracted_token": "5,611",
+        "pdf_row_text_confirmed": "Net expenditure 5,968 5,611"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2025-OBR-ACCRUAL",
+      "metric": "finance_expense",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "OBR standalone FReM accrual annual outturn; signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "0.014",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 47,
+        "pdf_printed_page": 43,
+        "section_or_table": "Statement of Comprehensive Net Expenditure",
+        "row_label": "Finance expense",
+        "period_column": "2024-25",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "14",
+        "original_displayed_signed_integer": 14,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          516.53,
+          365.7,
+          528.26,
+          377.42
+        ],
+        "pdf_value_extracted_token": "14",
+        "pdf_row_text_confirmed": "Finance expense 22 14"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2025-OBR-ACCRUAL",
+      "metric": "net_expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "OBR standalone FReM accrual annual outturn; signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "5.625",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 47,
+        "pdf_printed_page": 43,
+        "section_or_table": "Statement of Comprehensive Net Expenditure",
+        "row_label": "Net expenditure for the year",
+        "period_column": "2024-25",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "5,625",
+        "original_displayed_signed_integer": 5625,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          501.52,
+          379.17,
+          528.29,
+          390.89
+        ],
+        "pdf_value_extracted_token": "5,625",
+        "pdf_row_text_confirmed": "Net expenditure for the year 5,990 5,625"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-ACCRUAL",
+      "metric": "expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR annual expenditure and income, reported historical comparison; accrual outturn including finance expense, signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "6.01",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 39,
+        "pdf_printed_page": 35,
+        "section_or_table": "Table 2.9: Expenditure and income",
+        "row_label": "Expenditure",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "6,010",
+        "original_displayed_signed_integer": 6010,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          194.09,
+          358.38,
+          220.75,
+          369.96
+        ],
+        "pdf_value_extracted_token": "6,010",
+        "pdf_row_text_confirmed": "Expenditure 6,010 5,658 5,475 4,387 3,946 3,973"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-ACCRUAL",
+      "metric": "staff_costs",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM accrual annual outturn; signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "4.983",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 47,
+        "pdf_printed_page": 43,
+        "section_or_table": "Statement of Comprehensive Net Expenditure",
+        "row_label": "Staff costs",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "4,983",
+        "original_displayed_signed_integer": 4983,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          351.97,
+          284.8,
+          378.6,
+          296.52
+        ],
+        "pdf_value_extracted_token": "4,983",
+        "pdf_row_text_confirmed": "Staff costs 2 4,983 4,706"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-ACCRUAL",
+      "metric": "other_expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM accrual annual outturn; signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "1.005",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 47,
+        "pdf_printed_page": 43,
+        "section_or_table": "Statement of Comprehensive Net Expenditure",
+        "row_label": "Other expenditure",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "1,005",
+        "original_displayed_signed_integer": 1005,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          351.97,
+          298.3,
+          378.6,
+          310.01
+        ],
+        "pdf_value_extracted_token": "1,005",
+        "pdf_row_text_confirmed": "Other expenditure 3 1,005 938"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-ACCRUAL",
+      "metric": "total_operating_expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM accrual annual outturn; signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "5.988",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 47,
+        "pdf_printed_page": 43,
+        "section_or_table": "Statement of Comprehensive Net Expenditure",
+        "row_label": "Total (under Expenditure)",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "5,988",
+        "original_displayed_signed_integer": 5988,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          351.97,
+          311.76,
+          378.6,
+          323.48
+        ],
+        "pdf_value_extracted_token": "5,988",
+        "pdf_row_text_confirmed": "Total 5,988 5,644"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-ACCRUAL",
+      "metric": "total_income",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR annual expenditure and income, reported historical comparison; accrual outturn including finance expense, signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.02",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 39,
+        "pdf_printed_page": 35,
+        "section_or_table": "Table 2.9: Expenditure and income",
+        "row_label": "Income",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(20)",
+        "original_displayed_signed_integer": -20,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          203.04,
+          371.71,
+          220.78,
+          383.28
+        ],
+        "pdf_value_extracted_token": "(20)",
+        "pdf_row_text_confirmed": "Income (20) (33) (33) (32) (18) (12)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-ACCRUAL",
+      "metric": "net_operating_expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM accrual annual outturn; signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "5.968",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 47,
+        "pdf_printed_page": 43,
+        "section_or_table": "Statement of Comprehensive Net Expenditure",
+        "row_label": "Net expenditure (before Finance expense)",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "5,968",
+        "original_displayed_signed_integer": 5968,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          351.97,
+          352.21,
+          378.6,
+          363.93
+        ],
+        "pdf_value_extracted_token": "5,968",
+        "pdf_row_text_confirmed": "Net expenditure 5,968 5,611"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-ACCRUAL",
+      "metric": "finance_expense",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM accrual annual outturn; signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "0.022",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 47,
+        "pdf_printed_page": 43,
+        "section_or_table": "Statement of Comprehensive Net Expenditure",
+        "row_label": "Finance expense",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "22",
+        "original_displayed_signed_integer": 22,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          366.98,
+          365.7,
+          378.71,
+          377.42
+        ],
+        "pdf_value_extracted_token": "22",
+        "pdf_row_text_confirmed": "Finance expense 22 14"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-ACCRUAL",
+      "metric": "net_expenditure",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM accrual annual outturn; signed income credit; stated GBP thousand exactly converted to GBP million",
+      "value": "5.99",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 47,
+        "pdf_printed_page": 43,
+        "section_or_table": "Statement of Comprehensive Net Expenditure",
+        "row_label": "Net expenditure for the year",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "5,990",
+        "original_displayed_signed_integer": 5990,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          351.97,
+          379.17,
+          378.73,
+          390.89
+        ],
+        "pdf_value_extracted_token": "5,990",
+        "pdf_row_text_confirmed": "Net expenditure for the year 5,990 5,625"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-CASH",
+      "metric": "net_cash_from_operating_activities",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM cash flow for fiscal year; financing including HM Treasury grant-in-aid, signed cash movements; stated GBP thousand exactly converted to GBP million",
+      "value": "-5.046",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 45,
+        "pdf_printed_page": 41,
+        "section_or_table": "Statement of Cash Flows",
+        "row_label": "Net cash outflow from operating activities",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(5,046)",
+        "original_displayed_signed_integer": -5046,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          501.68,
+          283.98,
+          534.47,
+          295.64
+        ],
+        "pdf_value_extracted_token": "(5,046)",
+        "pdf_row_text_confirmed": "Net cash outflow from operating activities (5,473) (5,046)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-CASH",
+      "metric": "grant_in_aid_from_sponsor",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM cash flow for fiscal year; financing including HM Treasury grant-in-aid, signed cash movements; stated GBP thousand exactly converted to GBP million",
+      "value": "5.366",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 45,
+        "pdf_printed_page": 41,
+        "section_or_table": "Statement of Cash Flows",
+        "row_label": "Grant-in-Aid from HM Treasury",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "5,366",
+        "original_displayed_signed_integer": 5366,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          507.7,
+          310.79,
+          534.33,
+          322.46
+        ],
+        "pdf_value_extracted_token": "5,366",
+        "pdf_row_text_confirmed": "Grant-in-Aid from HM Treasury 5,640 5,366"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-CASH",
+      "metric": "finance_lease_principal_repayments",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM cash flow for fiscal year; financing including HM Treasury grant-in-aid, signed cash movements; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.07",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 45,
+        "pdf_printed_page": 41,
+        "section_or_table": "Statement of Cash Flows",
+        "row_label": "Repayment of capital element of lease liability",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(70)",
+        "original_displayed_signed_integer": -70,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          516.62,
+          324.21,
+          534.34,
+          335.88
+        ],
+        "pdf_value_extracted_token": "(70)",
+        "pdf_row_text_confirmed": "Repayment of capital element of lease liability (209) (70)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-CASH",
+      "metric": "finance_lease_interest_paid",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM cash flow for fiscal year; financing including HM Treasury grant-in-aid, signed cash movements; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.005",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 45,
+        "pdf_printed_page": 41,
+        "section_or_table": "Statement of Cash Flows",
+        "row_label": "Repayment of interest element of lease liability",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(5)",
+        "original_displayed_signed_integer": -5,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          522.57,
+          337.61,
+          534.32,
+          349.27
+        ],
+        "pdf_value_extracted_token": "(5)",
+        "pdf_row_text_confirmed": "Repayment of interest element of lease liability (14) (5)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-CASH",
+      "metric": "net_cash_from_financing_activities",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM cash flow for fiscal year; financing including HM Treasury grant-in-aid, signed cash movements; stated GBP thousand exactly converted to GBP million",
+      "value": "5.291",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 45,
+        "pdf_printed_page": 41,
+        "section_or_table": "Statement of Cash Flows",
+        "row_label": "Net financing",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "5,291",
+        "original_displayed_signed_integer": 5291,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          507.69,
+          351.03,
+          534.46,
+          362.69
+        ],
+        "pdf_value_extracted_token": "5,291",
+        "pdf_row_text_confirmed": "Net financing 5,417 5,291"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-CASH",
+      "metric": "net_change_in_cash_and_cash_equivalents",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM cash flow for fiscal year; financing including HM Treasury grant-in-aid, signed cash movements; stated GBP thousand exactly converted to GBP million",
+      "value": "0.245",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 45,
+        "pdf_printed_page": 41,
+        "section_or_table": "Statement of Cash Flows",
+        "row_label": "Net increase/(decrease) in cash and cash equivalents in the period",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "245",
+        "original_displayed_signed_integer": 245,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          516.62,
+          364.45,
+          534.45,
+          376.11
+        ],
+        "pdf_value_extracted_token": "245",
+        "pdf_row_text_confirmed": "Net increase/(decrease) in cash and cash equivalents in the period (56) 245"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2025-OBR-CASH",
+      "metric": "net_cash_from_operating_activities",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "OBR standalone FReM cash flow for fiscal year; financing including HM Treasury grant-in-aid, signed cash movements; stated GBP thousand exactly converted to GBP million",
+      "value": "-5.473",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 49,
+        "pdf_printed_page": 45,
+        "section_or_table": "Statement of Cash Flows",
+        "row_label": "Net cash outflow from operating activities",
+        "period_column": "2024-25",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(5,473)",
+        "original_displayed_signed_integer": -5473,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          501.68,
+          283.98,
+          534.47,
+          295.64
+        ],
+        "pdf_value_extracted_token": "(5,473)",
+        "pdf_row_text_confirmed": "Net cash outflow from operating activities (5,804) (5,473)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2025-OBR-CASH",
+      "metric": "grant_in_aid_from_sponsor",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "OBR standalone FReM cash flow for fiscal year; financing including HM Treasury grant-in-aid, signed cash movements; stated GBP thousand exactly converted to GBP million",
+      "value": "5.64",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 49,
+        "pdf_printed_page": 45,
+        "section_or_table": "Statement of Cash Flows",
+        "row_label": "Grant-in-Aid from HM Treasury",
+        "period_column": "2024-25",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "5,640",
+        "original_displayed_signed_integer": 5640,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          507.7,
+          310.79,
+          534.33,
+          322.46
+        ],
+        "pdf_value_extracted_token": "5,640",
+        "pdf_row_text_confirmed": "Grant-in-Aid from HM Treasury 6,050 5,640"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2025-OBR-CASH",
+      "metric": "finance_lease_principal_repayments",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "OBR standalone FReM cash flow for fiscal year; financing including HM Treasury grant-in-aid, signed cash movements; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.209",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 49,
+        "pdf_printed_page": 45,
+        "section_or_table": "Statement of Cash Flows",
+        "row_label": "Repayment of capital element of lease liability",
+        "period_column": "2024-25",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(209)",
+        "original_displayed_signed_integer": -209,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          510.63,
+          324.21,
+          534.32,
+          335.88
+        ],
+        "pdf_value_extracted_token": "(209)",
+        "pdf_row_text_confirmed": "Repayment of capital element of lease liability (124) (209)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2025-OBR-CASH",
+      "metric": "finance_lease_interest_paid",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "OBR standalone FReM cash flow for fiscal year; financing including HM Treasury grant-in-aid, signed cash movements; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.014",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 49,
+        "pdf_printed_page": 45,
+        "section_or_table": "Statement of Cash Flows",
+        "row_label": "Repayment of interest element of lease liability",
+        "period_column": "2024-25",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(14)",
+        "original_displayed_signed_integer": -14,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          516.62,
+          337.61,
+          534.34,
+          349.27
+        ],
+        "pdf_value_extracted_token": "(14)",
+        "pdf_row_text_confirmed": "Repayment of interest element of lease liability (22) (14)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2025-OBR-CASH",
+      "metric": "net_cash_from_financing_activities",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "OBR standalone FReM cash flow for fiscal year; financing including HM Treasury grant-in-aid, signed cash movements; stated GBP thousand exactly converted to GBP million",
+      "value": "5.417",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 49,
+        "pdf_printed_page": 45,
+        "section_or_table": "Statement of Cash Flows",
+        "row_label": "Net financing",
+        "period_column": "2024-25",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "5,417",
+        "original_displayed_signed_integer": 5417,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          507.69,
+          351.03,
+          534.46,
+          362.69
+        ],
+        "pdf_value_extracted_token": "5,417",
+        "pdf_row_text_confirmed": "Net financing 5,904 5,417"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2025-OBR-CASH",
+      "metric": "net_change_in_cash_and_cash_equivalents",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "OBR standalone FReM cash flow for fiscal year; financing including HM Treasury grant-in-aid, signed cash movements; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.056",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 49,
+        "pdf_printed_page": 45,
+        "section_or_table": "Statement of Cash Flows",
+        "row_label": "Net increase/(decrease) in cash and cash equivalents in the period",
+        "period_column": "2024-25",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(56)",
+        "original_displayed_signed_integer": -56,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          516.62,
+          364.45,
+          534.48,
+          376.11
+        ],
+        "pdf_value_extracted_token": "(56)",
+        "pdf_row_text_confirmed": "Net increase/(decrease) in cash and cash equivalents in the period 100 (56)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-CASH",
+      "metric": "net_cash_from_operating_activities",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM cash flow for fiscal year; financing including HM Treasury grant-in-aid, signed cash movements; stated GBP thousand exactly converted to GBP million",
+      "value": "-5.804",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 49,
+        "pdf_printed_page": 45,
+        "section_or_table": "Statement of Cash Flows",
+        "row_label": "Net cash outflow from operating activities",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(5,804)",
+        "original_displayed_signed_integer": -5804,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          441.96,
+          283.98,
+          474.75,
+          295.64
+        ],
+        "pdf_value_extracted_token": "(5,804)",
+        "pdf_row_text_confirmed": "Net cash outflow from operating activities (5,804) (5,473)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-CASH",
+      "metric": "grant_in_aid_from_sponsor",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM cash flow for fiscal year; financing including HM Treasury grant-in-aid, signed cash movements; stated GBP thousand exactly converted to GBP million",
+      "value": "6.05",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 49,
+        "pdf_printed_page": 45,
+        "section_or_table": "Statement of Cash Flows",
+        "row_label": "Grant-in-Aid from HM Treasury",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "6,050",
+        "original_displayed_signed_integer": 6050,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          447.96,
+          310.79,
+          474.6,
+          322.46
+        ],
+        "pdf_value_extracted_token": "6,050",
+        "pdf_row_text_confirmed": "Grant-in-Aid from HM Treasury 6,050 5,640"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-CASH",
+      "metric": "finance_lease_principal_repayments",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM cash flow for fiscal year; financing including HM Treasury grant-in-aid, signed cash movements; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.124",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 49,
+        "pdf_printed_page": 45,
+        "section_or_table": "Statement of Cash Flows",
+        "row_label": "Repayment of capital element of lease liability",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(124)",
+        "original_displayed_signed_integer": -124,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          450.91,
+          324.21,
+          474.6,
+          335.88
+        ],
+        "pdf_value_extracted_token": "(124)",
+        "pdf_row_text_confirmed": "Repayment of capital element of lease liability (124) (209)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-CASH",
+      "metric": "finance_lease_interest_paid",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM cash flow for fiscal year; financing including HM Treasury grant-in-aid, signed cash movements; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.022",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 49,
+        "pdf_printed_page": 45,
+        "section_or_table": "Statement of Cash Flows",
+        "row_label": "Repayment of interest element of lease liability",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(22)",
+        "original_displayed_signed_integer": -22,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          456.88,
+          337.61,
+          474.6,
+          349.27
+        ],
+        "pdf_value_extracted_token": "(22)",
+        "pdf_row_text_confirmed": "Repayment of interest element of lease liability (22) (14)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-CASH",
+      "metric": "net_cash_from_financing_activities",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM cash flow for fiscal year; financing including HM Treasury grant-in-aid, signed cash movements; stated GBP thousand exactly converted to GBP million",
+      "value": "5.904",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 49,
+        "pdf_printed_page": 45,
+        "section_or_table": "Statement of Cash Flows",
+        "row_label": "Net financing",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "5,904",
+        "original_displayed_signed_integer": 5904,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          447.96,
+          351.03,
+          474.73,
+          362.69
+        ],
+        "pdf_value_extracted_token": "5,904",
+        "pdf_row_text_confirmed": "Net financing 5,904 5,417"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-CASH",
+      "metric": "net_change_in_cash_and_cash_equivalents",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM cash flow for fiscal year; financing including HM Treasury grant-in-aid, signed cash movements; stated GBP thousand exactly converted to GBP million",
+      "value": "0.1",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 49,
+        "pdf_printed_page": 45,
+        "section_or_table": "Statement of Cash Flows",
+        "row_label": "Net increase/(decrease) in cash and cash equivalents in the period",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "100",
+        "original_displayed_signed_integer": 100,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          456.88,
+          364.45,
+          474.71,
+          376.11
+        ],
+        "pdf_value_extracted_token": "100",
+        "pdf_row_text_confirmed": "Net increase/(decrease) in cash and cash equivalents in the period 100 (56)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-STOCK",
+      "metric": "right_of_use_assets",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM financial position at 31 March 2024; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+      "value": "0.408",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 44,
+        "pdf_printed_page": 40,
+        "section_or_table": "Statement of Financial Position",
+        "row_label": "Right of Use Assets",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "408",
+        "original_displayed_signed_integer": 408,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          509.9,
+          188.06,
+          527.59,
+          199.72
+        ],
+        "pdf_value_extracted_token": "408",
+        "pdf_row_text_confirmed": "Right of Use Assets 7.2 535 408"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-STOCK",
+      "metric": "total_non_current_assets",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM financial position at 31 March 2024; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+      "value": "0.408",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 44,
+        "pdf_printed_page": 40,
+        "section_or_table": "Statement of Financial Position",
+        "row_label": "Total non-current assets",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "408",
+        "original_displayed_signed_integer": 408,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          509.99,
+          201.48,
+          527.8,
+          213.14
+        ],
+        "pdf_value_extracted_token": "408",
+        "pdf_row_text_confirmed": "Total non-current assets 535 408"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-STOCK",
+      "metric": "trade_and_other_receivables",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM financial position at 31 March 2024; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+      "value": "0.096",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 44,
+        "pdf_printed_page": 40,
+        "section_or_table": "Statement of Financial Position",
+        "row_label": "Receivables due within one year",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "96",
+        "original_displayed_signed_integer": 96,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          515.98,
+          228.32,
+          527.68,
+          239.98
+        ],
+        "pdf_value_extracted_token": "96",
+        "pdf_row_text_confirmed": "Receivables due within one year 5 32 96"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-STOCK",
+      "metric": "cash_and_cash_equivalents",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM financial position at 31 March 2024; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+      "value": "0.277",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 44,
+        "pdf_printed_page": 40,
+        "section_or_table": "Statement of Financial Position",
+        "row_label": "Cash and cash equivalents",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "277",
+        "original_displayed_signed_integer": 277,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          510.0,
+          241.75,
+          527.67,
+          253.41
+        ],
+        "pdf_value_extracted_token": "277",
+        "pdf_row_text_confirmed": "Cash and cash equivalents 6 221 277"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-STOCK",
+      "metric": "total_current_assets",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM financial position at 31 March 2024; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+      "value": "0.373",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 44,
+        "pdf_printed_page": 40,
+        "section_or_table": "Statement of Financial Position",
+        "row_label": "Total current assets",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "373",
+        "original_displayed_signed_integer": 373,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          509.99,
+          255.18,
+          527.8,
+          266.84
+        ],
+        "pdf_value_extracted_token": "373",
+        "pdf_row_text_confirmed": "Total current assets 253 373"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-STOCK",
+      "metric": "total_assets",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM financial position at 31 March 2024; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+      "value": "0.781",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 44,
+        "pdf_printed_page": 40,
+        "section_or_table": "Statement of Financial Position",
+        "row_label": "Total assets",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "781",
+        "original_displayed_signed_integer": 781,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          509.99,
+          268.59,
+          527.8,
+          280.25
+        ],
+        "pdf_value_extracted_token": "781",
+        "pdf_row_text_confirmed": "Total assets 788 781"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-STOCK",
+      "metric": "total_current_liabilities",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM financial position at 31 March 2024; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.96",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 44,
+        "pdf_printed_page": 40,
+        "section_or_table": "Statement of Financial Position",
+        "row_label": "Total current liabilities",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(960)",
+        "original_displayed_signed_integer": -960,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          499.46,
+          322.3,
+          526.1,
+          333.96
+        ],
+        "pdf_value_extracted_token": "(960)",
+        "pdf_row_text_confirmed": "Total current liabilities (805) (960)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-STOCK",
+      "metric": "total_non_current_liabilities",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM financial position at 31 March 2024; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.278",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 44,
+        "pdf_printed_page": 40,
+        "section_or_table": "Statement of Financial Position",
+        "row_label": "Total non-current liabilities",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(278)",
+        "original_displayed_signed_integer": -278,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          503.92,
+          362.57,
+          527.76,
+          374.23
+        ],
+        "pdf_value_extracted_token": "(278)",
+        "pdf_row_text_confirmed": "Total non-current liabilities (425) (278)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-STOCK",
+      "metric": "total_taxpayers_equity",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "OBR standalone FReM financial position at 31 March 2024; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.457",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 44,
+        "pdf_printed_page": 40,
+        "section_or_table": "Statement of Financial Position",
+        "row_label": "Total taxpayers’ equity",
+        "period_column": "2023-24",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(457)",
+        "original_displayed_signed_integer": -457,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          503.92,
+          416.25,
+          527.76,
+          427.91
+        ],
+        "pdf_value_extracted_token": "(457)",
+        "pdf_row_text_confirmed": "Total taxpayers’ equity (442) (457)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-STOCK",
+      "metric": "right_of_use_assets",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM financial position at 31 March 2026; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+      "value": "0.375",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 48,
+        "pdf_printed_page": 44,
+        "section_or_table": "Statement of Financial Position",
+        "row_label": "Right of Use Assets",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "375",
+        "original_displayed_signed_integer": 375,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          413.34,
+          188.14,
+          431.02,
+          199.83
+        ],
+        "pdf_value_extracted_token": "375",
+        "pdf_row_text_confirmed": "Right of Use Assets 7.2 375 535"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-STOCK",
+      "metric": "total_non_current_assets",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM financial position at 31 March 2026; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+      "value": "0.375",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 48,
+        "pdf_printed_page": 44,
+        "section_or_table": "Statement of Financial Position",
+        "row_label": "Total non-current assets",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "375",
+        "original_displayed_signed_integer": 375,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          413.24,
+          201.61,
+          431.04,
+          213.3
+        ],
+        "pdf_value_extracted_token": "375",
+        "pdf_row_text_confirmed": "Total non-current assets 375 535"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-STOCK",
+      "metric": "trade_and_other_receivables",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM financial position at 31 March 2026; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+      "value": "0.05",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 48,
+        "pdf_printed_page": 44,
+        "section_or_table": "Statement of Financial Position",
+        "row_label": "Receivables due within one year",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "50",
+        "original_displayed_signed_integer": 50,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          419.2,
+          228.52,
+          430.9,
+          240.21
+        ],
+        "pdf_value_extracted_token": "50",
+        "pdf_row_text_confirmed": "Receivables due within one year 5 50 32"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-STOCK",
+      "metric": "cash_and_cash_equivalents",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM financial position at 31 March 2026; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+      "value": "0.321",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 48,
+        "pdf_printed_page": 44,
+        "section_or_table": "Statement of Financial Position",
+        "row_label": "Cash and cash equivalents",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "321",
+        "original_displayed_signed_integer": 321,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          413.23,
+          241.97,
+          430.89,
+          253.66
+        ],
+        "pdf_value_extracted_token": "321",
+        "pdf_row_text_confirmed": "Cash and cash equivalents 6 321 221"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-STOCK",
+      "metric": "total_current_assets",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM financial position at 31 March 2026; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+      "value": "0.371",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 48,
+        "pdf_printed_page": 44,
+        "section_or_table": "Statement of Financial Position",
+        "row_label": "Total current assets",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "371",
+        "original_displayed_signed_integer": 371,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          413.24,
+          255.42,
+          431.04,
+          267.11
+        ],
+        "pdf_value_extracted_token": "371",
+        "pdf_row_text_confirmed": "Total current assets 371 253"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-STOCK",
+      "metric": "total_assets",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM financial position at 31 March 2026; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+      "value": "0.746",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 48,
+        "pdf_printed_page": 44,
+        "section_or_table": "Statement of Financial Position",
+        "row_label": "Total assets",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "746",
+        "original_displayed_signed_integer": 746,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          413.24,
+          268.89,
+          431.04,
+          280.58
+        ],
+        "pdf_value_extracted_token": "746",
+        "pdf_row_text_confirmed": "Total assets 746 788"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-STOCK",
+      "metric": "total_current_liabilities",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM financial position at 31 March 2026; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.854",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 48,
+        "pdf_printed_page": 44,
+        "section_or_table": "Statement of Financial Position",
+        "row_label": "Total current liabilities",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(854)",
+        "original_displayed_signed_integer": -854,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          402.88,
+          322.73,
+          429.55,
+          334.42
+        ],
+        "pdf_value_extracted_token": "(854)",
+        "pdf_row_text_confirmed": "Total current liabilities (854) (805)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-STOCK",
+      "metric": "total_non_current_liabilities",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM financial position at 31 March 2026; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.274",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 48,
+        "pdf_printed_page": 44,
+        "section_or_table": "Statement of Financial Position",
+        "row_label": "Total non-current liabilities",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(274)",
+        "original_displayed_signed_integer": -274,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          407.36,
+          363.09,
+          431.18,
+          374.78
+        ],
+        "pdf_value_extracted_token": "(274)",
+        "pdf_row_text_confirmed": "Total non-current liabilities (274) (425)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-STOCK",
+      "metric": "total_taxpayers_equity",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "OBR standalone FReM financial position at 31 March 2026; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+      "value": "-0.382",
+      "unit": "GBP million",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 48,
+        "pdf_printed_page": 44,
+        "section_or_table": "Statement of Financial Position",
+        "row_label": "Total taxpayers’ equity",
+        "period_column": "2025-26",
+        "original_displayed_unit": "£ 000's",
+        "original_displayed_value": "(382)",
+        "original_displayed_signed_integer": -382,
+        "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+        "pdf_value_bbox_points_from_top_left": [
+          407.36,
+          416.9,
+          431.18,
+          428.59
+        ],
+        "pdf_value_extracted_token": "(382)",
+        "pdf_row_text_confirmed": "Total taxpayers’ equity (382) (442)"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-FTE",
+      "metric": "workforce_fte",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Audited annual average number of full-time equivalent persons employed; not headcount at period end",
+      "value": "51.2",
+      "unit": "FTE",
+      "source_id": "R130-UKG-S-obr25",
+      "original_selector": {
+        "pdf_physical_page": 34,
+        "pdf_printed_page": 30,
+        "section_or_table": "Average number of persons employed (audited)",
+        "row_label": "Average number of full-time equivalent persons employed during the year, para 2.78",
+        "period_column": "2023-24 parenthetical comparator",
+        "original_displayed_unit": "FTE",
+        "original_displayed_value": "51.2",
+        "original_displayed_signed_integer": null,
+        "conversion": "Exact displayed decimal, unchanged.",
+        "pdf_value_bbox_points_from_top_left": [
+          149.3,
+          619.06,
+          178.47,
+          632.34
+        ],
+        "pdf_value_extracted_token": "51.2).",
+        "pdf_row_text_confirmed": "(2023-24: 51.2). The decrease relates to a higher turnover rate relative to last year."
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2025-OBR-FTE",
+      "metric": "workforce_fte",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Audited annual average number of full-time equivalent persons employed; not headcount at period end",
+      "value": "48.2",
+      "unit": "FTE",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 38,
+        "pdf_printed_page": 34,
+        "section_or_table": "Average number of persons employed (audited)",
+        "row_label": "Average number of full-time equivalent persons employed during the year, para 2.82",
+        "period_column": "2024-25 parenthetical comparator",
+        "original_displayed_unit": "FTE",
+        "original_displayed_value": "48.2",
+        "original_displayed_signed_integer": null,
+        "conversion": "Exact displayed decimal, unchanged.",
+        "pdf_value_bbox_points_from_top_left": [
+          149.3,
+          327.58,
+          178.46,
+          340.86
+        ],
+        "pdf_value_extracted_token": "48.2).",
+        "pdf_row_text_confirmed": "(2024-25: 48.2). The increase relates to an overall increase in the number of staff posts"
+      }
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-FTE",
+      "metric": "workforce_fte",
+      "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Audited annual average number of full-time equivalent persons employed; not headcount at period end",
+      "value": "49.9",
+      "unit": "FTE",
+      "source_id": "R130-UKG-S-obr26",
+      "original_selector": {
+        "pdf_physical_page": 38,
+        "pdf_printed_page": 34,
+        "section_or_table": "Average number of persons employed (audited)",
+        "row_label": "Average number of full-time equivalent persons employed during the year, para 2.82",
+        "period_column": "2025-26 current annual period",
+        "original_displayed_unit": "FTE",
+        "original_displayed_value": "49.9",
+        "original_displayed_signed_integer": null,
+        "conversion": "Exact displayed decimal, unchanged.",
+        "pdf_value_bbox_points_from_top_left": [
+          495.7,
+          312.58,
+          518.43,
+          325.86
+        ],
+        "pdf_value_extracted_token": "49.9",
+        "pdf_row_text_confirmed": "2.82 The average number of full-time equivalent persons employed during the year was 49.9"
+      }
+    }
+  ],
+  "held_original_group": {
+    "disposition": "HOLD entire FY2024-25 STOCK group (revalidation candidate only, not an observation record) due to material cross-statement equity conflict",
+    "reported_original_row_capture": {
+      "id": "R130-UKG-G-FY2025-OBR-STOCK",
+      "enterprise": "UK Central Government",
+      "classification": "reported fact",
+      "novelty": "revalidation_candidate",
+      "metrics": [
+        {
+          "metric": "right_of_use_assets",
+          "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "OBR standalone FReM financial position at 31 March 2025; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+          "unit": "GBP million",
+          "value": "0.535"
+        },
+        {
+          "metric": "total_non_current_assets",
+          "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "OBR standalone FReM financial position at 31 March 2025; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+          "unit": "GBP million",
+          "value": "0.535"
+        },
+        {
+          "metric": "trade_and_other_receivables",
+          "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "OBR standalone FReM financial position at 31 March 2025; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+          "unit": "GBP million",
+          "value": "0.032"
+        },
+        {
+          "metric": "cash_and_cash_equivalents",
+          "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "OBR standalone FReM financial position at 31 March 2025; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+          "unit": "GBP million",
+          "value": "0.221"
+        },
+        {
+          "metric": "total_current_assets",
+          "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "OBR standalone FReM financial position at 31 March 2025; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+          "unit": "GBP million",
+          "value": "0.253"
+        },
+        {
+          "metric": "total_assets",
+          "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "OBR standalone FReM financial position at 31 March 2025; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+          "unit": "GBP million",
+          "value": "0.788"
+        },
+        {
+          "metric": "total_current_liabilities",
+          "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "OBR standalone FReM financial position at 31 March 2025; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+          "unit": "GBP million",
+          "value": "-0.805"
+        },
+        {
+          "metric": "total_non_current_liabilities",
+          "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "OBR standalone FReM financial position at 31 March 2025; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+          "unit": "GBP million",
+          "value": "-0.425"
+        },
+        {
+          "metric": "total_taxpayers_equity",
+          "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "OBR standalone FReM financial position at 31 March 2025; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+          "unit": "GBP million",
+          "value": "-0.442"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKG-S-obr26",
+          "location": "PDF p48 (printed p44), Statement of Financial Position; 2024-25 column, as at 31 March 2025; £000; see exact row selectors; conflicting equity whole-group held"
+        }
+      ]
+    },
+    "exact_held_original_selectors": [
+      {
+        "group_id": "R130-UKG-G-FY2025-OBR-STOCK",
+        "metric": "right_of_use_assets",
+        "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+        "period": "2024-04-01/2025-03-31",
+        "basis": "OBR standalone FReM financial position at 31 March 2025; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+        "value": "0.535",
+        "unit": "GBP million",
+        "source_id": "R130-UKG-S-obr26",
+        "original_selector": {
+          "pdf_physical_page": 48,
+          "pdf_printed_page": 44,
+          "section_or_table": "Statement of Financial Position",
+          "row_label": "Right of Use Assets",
+          "period_column": "2024-25",
+          "original_displayed_unit": "£ 000's",
+          "original_displayed_value": "535",
+          "original_displayed_signed_integer": 535,
+          "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+          "pdf_value_bbox_points_from_top_left": [
+            510.53,
+            188.14,
+            528.22,
+            199.83
+          ],
+          "pdf_value_extracted_token": "535",
+          "pdf_row_text_confirmed": "Right of Use Assets 7.2 375 535"
+        }
+      },
+      {
+        "group_id": "R130-UKG-G-FY2025-OBR-STOCK",
+        "metric": "total_non_current_assets",
+        "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+        "period": "2024-04-01/2025-03-31",
+        "basis": "OBR standalone FReM financial position at 31 March 2025; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+        "value": "0.535",
+        "unit": "GBP million",
+        "source_id": "R130-UKG-S-obr26",
+        "original_selector": {
+          "pdf_physical_page": 48,
+          "pdf_printed_page": 44,
+          "section_or_table": "Statement of Financial Position",
+          "row_label": "Total non-current assets",
+          "period_column": "2024-25",
+          "original_displayed_unit": "£ 000's",
+          "original_displayed_value": "535",
+          "original_displayed_signed_integer": 535,
+          "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+          "pdf_value_bbox_points_from_top_left": [
+            510.43,
+            201.61,
+            528.24,
+            213.3
+          ],
+          "pdf_value_extracted_token": "535",
+          "pdf_row_text_confirmed": "Total non-current assets 375 535"
+        }
+      },
+      {
+        "group_id": "R130-UKG-G-FY2025-OBR-STOCK",
+        "metric": "trade_and_other_receivables",
+        "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+        "period": "2024-04-01/2025-03-31",
+        "basis": "OBR standalone FReM financial position at 31 March 2025; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+        "value": "0.032",
+        "unit": "GBP million",
+        "source_id": "R130-UKG-S-obr26",
+        "original_selector": {
+          "pdf_physical_page": 48,
+          "pdf_printed_page": 44,
+          "section_or_table": "Statement of Financial Position",
+          "row_label": "Receivables due within one year",
+          "period_column": "2024-25",
+          "original_displayed_unit": "£ 000's",
+          "original_displayed_value": "32",
+          "original_displayed_signed_integer": 32,
+          "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+          "pdf_value_bbox_points_from_top_left": [
+            516.4,
+            228.52,
+            528.1,
+            240.21
+          ],
+          "pdf_value_extracted_token": "32",
+          "pdf_row_text_confirmed": "Receivables due within one year 5 50 32"
+        }
+      },
+      {
+        "group_id": "R130-UKG-G-FY2025-OBR-STOCK",
+        "metric": "cash_and_cash_equivalents",
+        "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+        "period": "2024-04-01/2025-03-31",
+        "basis": "OBR standalone FReM financial position at 31 March 2025; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+        "value": "0.221",
+        "unit": "GBP million",
+        "source_id": "R130-UKG-S-obr26",
+        "original_selector": {
+          "pdf_physical_page": 48,
+          "pdf_printed_page": 44,
+          "section_or_table": "Statement of Financial Position",
+          "row_label": "Cash and cash equivalents",
+          "period_column": "2024-25",
+          "original_displayed_unit": "£ 000's",
+          "original_displayed_value": "221",
+          "original_displayed_signed_integer": 221,
+          "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+          "pdf_value_bbox_points_from_top_left": [
+            510.42,
+            241.97,
+            528.09,
+            253.66
+          ],
+          "pdf_value_extracted_token": "221",
+          "pdf_row_text_confirmed": "Cash and cash equivalents 6 321 221"
+        }
+      },
+      {
+        "group_id": "R130-UKG-G-FY2025-OBR-STOCK",
+        "metric": "total_current_assets",
+        "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+        "period": "2024-04-01/2025-03-31",
+        "basis": "OBR standalone FReM financial position at 31 March 2025; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+        "value": "0.253",
+        "unit": "GBP million",
+        "source_id": "R130-UKG-S-obr26",
+        "original_selector": {
+          "pdf_physical_page": 48,
+          "pdf_printed_page": 44,
+          "section_or_table": "Statement of Financial Position",
+          "row_label": "Total current assets",
+          "period_column": "2024-25",
+          "original_displayed_unit": "£ 000's",
+          "original_displayed_value": "253",
+          "original_displayed_signed_integer": 253,
+          "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+          "pdf_value_bbox_points_from_top_left": [
+            510.43,
+            255.42,
+            528.24,
+            267.11
+          ],
+          "pdf_value_extracted_token": "253",
+          "pdf_row_text_confirmed": "Total current assets 371 253"
+        }
+      },
+      {
+        "group_id": "R130-UKG-G-FY2025-OBR-STOCK",
+        "metric": "total_assets",
+        "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+        "period": "2024-04-01/2025-03-31",
+        "basis": "OBR standalone FReM financial position at 31 March 2025; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+        "value": "0.788",
+        "unit": "GBP million",
+        "source_id": "R130-UKG-S-obr26",
+        "original_selector": {
+          "pdf_physical_page": 48,
+          "pdf_printed_page": 44,
+          "section_or_table": "Statement of Financial Position",
+          "row_label": "Total assets",
+          "period_column": "2024-25",
+          "original_displayed_unit": "£ 000's",
+          "original_displayed_value": "788",
+          "original_displayed_signed_integer": 788,
+          "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+          "pdf_value_bbox_points_from_top_left": [
+            510.43,
+            268.89,
+            528.24,
+            280.58
+          ],
+          "pdf_value_extracted_token": "788",
+          "pdf_row_text_confirmed": "Total assets 746 788"
+        }
+      },
+      {
+        "group_id": "R130-UKG-G-FY2025-OBR-STOCK",
+        "metric": "total_current_liabilities",
+        "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+        "period": "2024-04-01/2025-03-31",
+        "basis": "OBR standalone FReM financial position at 31 March 2025; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+        "value": "-0.805",
+        "unit": "GBP million",
+        "source_id": "R130-UKG-S-obr26",
+        "original_selector": {
+          "pdf_physical_page": 48,
+          "pdf_printed_page": 44,
+          "section_or_table": "Statement of Financial Position",
+          "row_label": "Total current liabilities",
+          "period_column": "2024-25",
+          "original_displayed_unit": "£ 000's",
+          "original_displayed_value": "(805)",
+          "original_displayed_signed_integer": -805,
+          "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+          "pdf_value_bbox_points_from_top_left": [
+            500.08,
+            322.73,
+            526.75,
+            334.42
+          ],
+          "pdf_value_extracted_token": "(805)",
+          "pdf_row_text_confirmed": "Total current liabilities (854) (805)"
+        }
+      },
+      {
+        "group_id": "R130-UKG-G-FY2025-OBR-STOCK",
+        "metric": "total_non_current_liabilities",
+        "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+        "period": "2024-04-01/2025-03-31",
+        "basis": "OBR standalone FReM financial position at 31 March 2025; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+        "value": "-0.425",
+        "unit": "GBP million",
+        "source_id": "R130-UKG-S-obr26",
+        "original_selector": {
+          "pdf_physical_page": 48,
+          "pdf_printed_page": 44,
+          "section_or_table": "Statement of Financial Position",
+          "row_label": "Total non-current liabilities",
+          "period_column": "2024-25",
+          "original_displayed_unit": "£ 000's",
+          "original_displayed_value": "(425)",
+          "original_displayed_signed_integer": -425,
+          "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+          "pdf_value_bbox_points_from_top_left": [
+            504.56,
+            363.09,
+            528.38,
+            374.78
+          ],
+          "pdf_value_extracted_token": "(425)",
+          "pdf_row_text_confirmed": "Total non-current liabilities (274) (425)"
+        }
+      },
+      {
+        "group_id": "R130-UKG-G-FY2025-OBR-STOCK",
+        "metric": "total_taxpayers_equity",
+        "scope": "Office for Budget Responsibility (OBR), UK statutory individual reporting entity (not a group)",
+        "period": "2024-04-01/2025-03-31",
+        "basis": "OBR standalone FReM financial position at 31 March 2025; signed liabilities and equity; stated GBP thousand exactly converted to GBP million",
+        "value": "-0.442",
+        "unit": "GBP million",
+        "source_id": "R130-UKG-S-obr26",
+        "original_selector": {
+          "pdf_physical_page": 48,
+          "pdf_printed_page": 44,
+          "section_or_table": "Statement of Financial Position",
+          "row_label": "Total taxpayers’ equity",
+          "period_column": "2024-25",
+          "original_displayed_unit": "£ 000's",
+          "original_displayed_value": "(442)",
+          "original_displayed_signed_integer": -442,
+          "conversion": "Signed displayed integer in GBP thousands divided by 1000 exactly; parenthetical credit/outflow/liability retains negative sign.",
+          "pdf_value_bbox_points_from_top_left": [
+            504.56,
+            416.9,
+            528.38,
+            428.59
+          ],
+          "pdf_value_extracted_token": "(442)",
+          "pdf_row_text_confirmed": "Total taxpayers’ equity (382) (442)"
+        }
+      }
+    ],
+    "conflict_additional_original_selector": {
+      "source_id": "R130-UKG-S-obr26",
+      "pdf_physical_page": 49,
+      "pdf_printed_page": 45,
+      "section": "Statement of Changes in Taxpayers’ Equity",
+      "row_label": "Balance at 31 March 2025",
+      "original_displayed_value": "(422)",
+      "original_displayed_signed_integer": -422,
+      "original_displayed_unit": "£ 000's",
+      "period": "2024-04-01/2025-03-31",
+      "pdf_value_bbox_points_from_top_left": [
+        513.81,
+        657.0,
+        536.69,
+        668.43
+      ],
+      "pdf_value_extracted_token": "(422)"
+    },
+    "context_ref": "R130-UKG-C-EQUITY-CONFLICT"
+  },
+  "conflicts": [
+    {
+      "axis": "FY2024-25 OBR total taxpayers equity / closing reserve",
+      "state": "held entire FY2024-25 financial-position group; no new/revalidation machine row; independent revalidation only",
+      "current_original": "R130-UKG-S-obr26",
+      "prior_original": "R130-UKG-S-obr25",
+      "context_ref": "R130-UKG-C-EQUITY-CONFLICT"
+    }
+  ],
+  "notes": "No protected raw documents in handoff. Exact original bytes SHA retained; values extracted from original displayed tables and exact sign/unit conversion. No claim canonical novelty or independent Source approval.",
+  "exact_locator_qa": "81 row/value positions (72 candidate + 9 held; separate conflicting reserve token too) cross-checked against original PDF extracted word locations by exact row-label match, annual column and raw token; PDF physical-page value bounding rectangles stored in points from top-left. Printed liability source token normalized from layout-spacing only to actual PDF extracted (854), (805), (960); signed integer unchanged. Narrative FTE values exact displayed decimal, current or specific comparator.",
+  "review_route": {
+    "status": "HOLD_FOR_INDEPENDENT_SEMANTIC_AND_SOURCE_DECISION",
+    "static_catalogue_ref": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+    "path": "tools/research/groe_public_review_catalogue.json",
+    "blob": "c28e14b7819be4fe68930761ee51360cd735bf5c",
+    "finding": "No literal OBR, Office for Budget Responsibility, exact current or prior OBR asset basename in current static catalogue reviewed. PDF originals and exact locators compatible at format level, not proof an independent whole-group semantic plan exists or live inventory accepted. No reviewer catalogue authoring by research writer."
+  }
+}

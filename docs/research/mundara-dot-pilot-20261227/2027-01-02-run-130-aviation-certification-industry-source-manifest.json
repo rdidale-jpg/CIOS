@@ -1,0 +1,114 @@
+{
+  "schema": "R130_research_only_detailed_source_manifest",
+  "mission_id": "R130-UKA-gap",
+  "subject": "UK Commercial Aviation",
+  "sources": [
+    {
+      "source_id": "R130-UKA-S01",
+      "url": "https://assets.publishing.service.gov.uk/media/6afd7ee62ee8ec8187b57012/passenger-arrivals-summary-sep-2026-tables.ods",
+      "sha256": "aef8eca0efb271a334658e07f0197e91a8296312732572a10272e75feb9e1458",
+      "retrieved": "2027-01-02",
+      "retrieval_method": "ordinary HTTPS GET exact clean original; HTTP 200; valid ZIP ODS content.xml; original response bytes SHA-256, not transformed export.",
+      "source_status": "candidate/not admitted under CIOS; published rights evidence, independent exact Source decision and lifecycle unobserved",
+      "rights": "Publisher OGL v3 notice and Crown copyright; factual public information reuse with attribution, non-endorsement and exclusions. Not CIOS permission, third-party rights or separate audience use. National Archives terms verified by web search; direct licence endpoint returned HTTP 403, not hashed as original.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "proposed_operation": "independent research review of bounded aggregate factual cells with attribution; no raw document publication, promotion, ACL or grant; exact CIOS admission/use/audience/withdrawal pending",
+      "lifecycle": "public links retrieved on date; no expiry/withdrawal invented; exact revision, licence, use, audience and supersession re-check before decision/use",
+      "original_byte_length": 40121,
+      "publisher": "Home Office",
+      "original_title": "Immigration System Statistics, year ending September 2026 — Passenger arrivals - Summary Tables",
+      "document_date": "2026-11-26",
+      "period": "2022-01-01/2026-09-30",
+      "scope": "UK border interactions by air, rail, sea; nationality across modes separately; excludes CTA; not unique persons or CAA passengers",
+      "original_format": "ODS",
+      "rights_evidence": [
+        {
+          "url": "https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables",
+          "sha256": "fc40b76358ac9b99aec65cd3b08253c500fdfa73c415910f1dc81f4651a6acd8",
+          "retrieved": "2027-01-02",
+          "locator": "Passenger arrivals section exact link and OGL v3 footer"
+        },
+        {
+          "url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-come-to-the-uk-each-year",
+          "sha256": "6ba2f368970d2e376576dc3e92e971803642e29a2c47904b45a749d15063baec",
+          "retrieved": "2027-01-02",
+          "locator": "Copyright/rights section express OGL v3 and third-party exception"
+        },
+        {
+          "original_locator": "Cover_sheet!A10",
+          "statement": "Crown copyright 2026"
+        }
+      ],
+      "attribution": "Home Office, Immigration System Statistics: Passenger arrivals — Summary Tables, 26 November 2026, Crown copyright 2026, OGL v3.0.",
+      "locators": [
+        "Cover_sheet!A2:A10",
+        "Notes!B3:B8",
+        "Arr_01!A1:U3,A16:U16",
+        "Arr_02!A1:P3,A16:P16"
+      ],
+      "limitations": "Method change vs admissions, indicative interactions, possible double counting, rounding, excludes CTA; 2026 partial-year; no exact finite structured predicate. Earlier historical comparator not re-fetched; no corrected canonical fact. Next release 2027-02-25, not assumed expiration."
+    },
+    {
+      "source_id": "R130-UKA-S02",
+      "url": "https://assets.publishing.service.gov.uk/media/6b05814abe632679d9c05048/border-force-transparency-data-jul-to-sep-2026.ods",
+      "sha256": "3adcae6eec8cd0d37a41894e2ec021829538deeb295a453ad8e0ec951717e90a",
+      "retrieved": "2027-01-02",
+      "retrieval_method": "ordinary HTTPS GET exact clean original; HTTP 200; valid ZIP ODS content.xml; original response bytes SHA-256, not transformed export.",
+      "source_status": "candidate/not admitted under CIOS; published rights evidence, independent exact Source decision and lifecycle unobserved",
+      "rights": "Publisher OGL v3 notice and Crown copyright; factual public information reuse with attribution, non-endorsement and exclusions. Not CIOS permission, third-party rights or separate audience use. National Archives terms verified by web search; direct licence endpoint returned HTTP 403, not hashed as original.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "proposed_operation": "independent research review of bounded aggregate factual cells with attribution; no raw document publication, promotion, ACL or grant; exact CIOS admission/use/audience/withdrawal pending",
+      "lifecycle": "public links retrieved on date; no expiry/withdrawal invented; exact revision, licence, use, audience and supersession re-check before decision/use",
+      "original_byte_length": 233830,
+      "publisher": "Home Office / Border Force",
+      "original_title": "Border Force Data - Quarter 3 2026 (migration transparency data)",
+      "document_date": "2026-11-26",
+      "period": "selected BF_01 quarters 2023-07-01/2026-09-30 and BF_07 fiscal 2022-04-01/2025-03-31",
+      "scope": "UK border cross-mode sampled clearance measurements; separately full-cost estimates/provisional journey totals; no aviation-only attribution",
+      "original_format": "ODS",
+      "rights_evidence": [
+        {
+          "url": "https://www.gov.uk/government/statistical-data-sets/migration-transparency-data",
+          "sha256": "7712eb102e7f3ab85f743305c5dbe9a4a5f01f2d38987d3f810b3246d93bc2e2",
+          "retrieved": "2027-01-02",
+          "locator": "Border Force July–September 2026 section exact original link and OGL v3 footer"
+        },
+        {
+          "original_locator": "Cover_Sheet!B14",
+          "statement": "Crown copyright 2026"
+        }
+      ],
+      "attribution": "Home Office/Border Force, Border Force Data — Quarter 3 2026, 26 November 2026, Crown copyright 2026, OGL v3.0.",
+      "locators": [
+        "Cover_Sheet!B13:B14",
+        "BF_01!A1:D4,A59:D59,A63:D63,A67:D71",
+        "Notes!B16:B28",
+        "BF_07!A1:D5,A16:D18",
+        "Notes!B108:B111"
+      ],
+      "limitations": "BF_01 sample coverage changes and Q1 2026 retrospectively revised; no explicit published SLA; not persons or aviation-only. Percentage cells not supported by current ODS selector; BF_07 estimated/provisional and precision conflict, not actual monetary basis; exact rights/use/lifecycle pending."
+    }
+  ],
+  "retrieval_hold_resolution": {
+    "prior_ref": "b6a8c45e7e4a8ddc4ea69aac3a2d1bb84ab6d3e9",
+    "accepted_originals": 0,
+    "original_source_bytes_acquired": 2,
+    "prior_discovery_holds_resolved": 2,
+    "retained_raw_documents": "No. Original bytes held transiently for verification; source links, SHA and bounded facts only.",
+    "prior_context_links": [
+      "R129-UKA-C03",
+      "R129-UKA-C04",
+      "R129-UKA-C05",
+      "R129-UKA-C06",
+      "R129-UKA-C07",
+      "R129-UKA-C11",
+      "R129-UKA-C12"
+    ],
+    "resolved_prior_discovery_ids": [
+      "R129-UKA-D12",
+      "R129-UKA-D13"
+    ],
+    "source_acquisition_only_not_requirement_completion": true
+  },
+  "held_cells_register": "2027-01-02-run-130-aviation-certification-industry-held-facts.json"
+}

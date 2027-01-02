@@ -1,0 +1,893 @@
+{
+  "schema": "R130_context_only_exact_cell_register_not_atomic_or_reviewer_offer",
+  "mission_id": "R130-UKA-gap",
+  "subject": "UK Commercial Aviation",
+  "qualification": "Coherent scope/period source facts retained in context only; not typed groups or acceptance. Repeated totals/cross-tab comparators not additive. No historical rewrites. Stored values for audit only, displayed values govern publication. Novelty and current relevance require independent review.",
+  "records": [
+    {
+      "held_capture_id": "R130-UKA-H-Arr_01-1",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S01",
+      "scope": "UK border port arrivals by air, rail and sea; excludes Common Travel Area; not unique persons or aviation market size",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Home Office BITD interactions; Grand Total of published period, not unique travellers; current methodology and indicative after deduplication; 2026 partial-year.",
+      "original_units": "arrival count rounded to nearest 1,000; displayed whole number",
+      "disposition": "current-vintage revalidation of R129 earlier-vintage contextual totals; new exact mode displays, no canonical correction",
+      "hold_reason": "No exact finite structured predicate for border-arrival interaction counts; do not coerce to customer count, passengers transported or business volume.",
+      "cells": [
+        {
+          "sheet": "Arr_01",
+          "cell": "B16",
+          "header_cell": "B3",
+          "original_header": "2022: Total air arrivals",
+          "displayed": "89,297,000",
+          "stored_value": "89297000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_01",
+          "cell": "C16",
+          "header_cell": "C3",
+          "original_header": "2022: Total rail arrivals",
+          "displayed": "7,857,000",
+          "stored_value": "7857000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_01",
+          "cell": "D16",
+          "header_cell": "D3",
+          "original_header": "2022: Total sea arrivals",
+          "displayed": "4,958,000",
+          "stored_value": "4958000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_01",
+          "cell": "E16",
+          "header_cell": "E3",
+          "original_header": "2022: Total arrivals",
+          "displayed": "102,112,000",
+          "stored_value": "102112000",
+          "office_value_type": "float"
+        }
+      ],
+      "context_id": "R130-UKA-C02"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-Arr_02-1",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S01",
+      "scope": "UK border port arrivals by nationality across all modes; excludes Common Travel Area; not persons or airline customers",
+      "period": "2022-01-01/2022-12-31",
+      "basis": "Home Office BITD interactions; Grand Total of published period, not unique travellers; current methodology and indicative after deduplication; 2026 partial-year.",
+      "original_units": "arrival count rounded to nearest 1,000; displayed whole number",
+      "disposition": "newly captured contextual nationality axis across all modes; repeated total retained only as consistency cross-check, not additional fact",
+      "hold_reason": "No exact finite structured predicate for border-arrival interaction counts; do not coerce to customer count, passengers transported or business volume.",
+      "cells": [
+        {
+          "sheet": "Arr_02",
+          "cell": "B16",
+          "header_cell": "B3",
+          "original_header": "2022: Total GBR arrivals",
+          "displayed": "58,206,000",
+          "stored_value": "58206000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_02",
+          "cell": "C16",
+          "header_cell": "C3",
+          "original_header": "2022: Total Other Nationality arrivals",
+          "displayed": "43,906,000",
+          "stored_value": "43906000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_02",
+          "cell": "D16",
+          "header_cell": "D3",
+          "original_header": "2022: Total arrivals",
+          "displayed": "102,112,000",
+          "stored_value": "102112000",
+          "office_value_type": "float"
+        }
+      ],
+      "context_id": "R130-UKA-C03"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-Arr_01-2",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S01",
+      "scope": "UK border port arrivals by air, rail and sea; excludes Common Travel Area; not unique persons or aviation market size",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Home Office BITD interactions; Grand Total of published period, not unique travellers; current methodology and indicative after deduplication; 2026 partial-year.",
+      "original_units": "arrival count rounded to nearest 1,000; displayed whole number",
+      "disposition": "current-vintage revalidation of R129 earlier-vintage contextual totals; new exact mode displays, no canonical correction",
+      "hold_reason": "No exact finite structured predicate for border-arrival interaction counts; do not coerce to customer count, passengers transported or business volume.",
+      "cells": [
+        {
+          "sheet": "Arr_01",
+          "cell": "F16",
+          "header_cell": "F3",
+          "original_header": "2023: Total air arrivals",
+          "displayed": "107,803,000",
+          "stored_value": "107803000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_01",
+          "cell": "G16",
+          "header_cell": "G3",
+          "original_header": "2023: Total rail arrivals",
+          "displayed": "9,083,000",
+          "stored_value": "9083000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_01",
+          "cell": "H16",
+          "header_cell": "H3",
+          "original_header": "2023: Total sea arrivals",
+          "displayed": "6,207,000",
+          "stored_value": "6207000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_01",
+          "cell": "I16",
+          "header_cell": "I3",
+          "original_header": "2023: Total arrivals",
+          "displayed": "123,094,000",
+          "stored_value": "123094000",
+          "office_value_type": "float"
+        }
+      ],
+      "context_id": "R130-UKA-C02"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-Arr_02-2",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S01",
+      "scope": "UK border port arrivals by nationality across all modes; excludes Common Travel Area; not persons or airline customers",
+      "period": "2023-01-01/2023-12-31",
+      "basis": "Home Office BITD interactions; Grand Total of published period, not unique travellers; current methodology and indicative after deduplication; 2026 partial-year.",
+      "original_units": "arrival count rounded to nearest 1,000; displayed whole number",
+      "disposition": "newly captured contextual nationality axis across all modes; repeated total retained only as consistency cross-check, not additional fact",
+      "hold_reason": "No exact finite structured predicate for border-arrival interaction counts; do not coerce to customer count, passengers transported or business volume.",
+      "cells": [
+        {
+          "sheet": "Arr_02",
+          "cell": "E16",
+          "header_cell": "E3",
+          "original_header": "2023: Total GBR arrivals",
+          "displayed": "67,300,000",
+          "stored_value": "67300000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_02",
+          "cell": "F16",
+          "header_cell": "F3",
+          "original_header": "2023: Total Other Nationality arrivals",
+          "displayed": "55,794,000",
+          "stored_value": "55794000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_02",
+          "cell": "G16",
+          "header_cell": "G3",
+          "original_header": "2023: Total arrivals",
+          "displayed": "123,094,000",
+          "stored_value": "123094000",
+          "office_value_type": "float"
+        }
+      ],
+      "context_id": "R130-UKA-C03"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-Arr_01-3",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S01",
+      "scope": "UK border port arrivals by air, rail and sea; excludes Common Travel Area; not unique persons or aviation market size",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Home Office BITD interactions; Grand Total of published period, not unique travellers; current methodology and indicative after deduplication; 2026 partial-year.",
+      "original_units": "arrival count rounded to nearest 1,000; displayed whole number",
+      "disposition": "current-vintage revalidation of R129 rounded all-mode total; exact modal display locators now acquired",
+      "hold_reason": "No exact finite structured predicate for border-arrival interaction counts; do not coerce to customer count, passengers transported or business volume.",
+      "cells": [
+        {
+          "sheet": "Arr_01",
+          "cell": "J16",
+          "header_cell": "J3",
+          "original_header": "2024: Total air arrivals",
+          "displayed": "116,711,000",
+          "stored_value": "116711000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_01",
+          "cell": "K16",
+          "header_cell": "K3",
+          "original_header": "2024: Total rail arrivals",
+          "displayed": "9,083,000",
+          "stored_value": "9083000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_01",
+          "cell": "L16",
+          "header_cell": "L3",
+          "original_header": "2024: Total sea arrivals",
+          "displayed": "6,474,000",
+          "stored_value": "6474000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_01",
+          "cell": "M16",
+          "header_cell": "M3",
+          "original_header": "2024: Total arrivals",
+          "displayed": "132,267,000",
+          "stored_value": "132267000",
+          "office_value_type": "float"
+        }
+      ],
+      "context_id": "R130-UKA-C02"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-Arr_02-3",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S01",
+      "scope": "UK border port arrivals by nationality across all modes; excludes Common Travel Area; not persons or airline customers",
+      "period": "2024-01-01/2024-12-31",
+      "basis": "Home Office BITD interactions; Grand Total of published period, not unique travellers; current methodology and indicative after deduplication; 2026 partial-year.",
+      "original_units": "arrival count rounded to nearest 1,000; displayed whole number",
+      "disposition": "newly captured contextual nationality axis across all modes; repeated total retained only as consistency cross-check, not additional fact",
+      "hold_reason": "No exact finite structured predicate for border-arrival interaction counts; do not coerce to customer count, passengers transported or business volume.",
+      "cells": [
+        {
+          "sheet": "Arr_02",
+          "cell": "H16",
+          "header_cell": "H3",
+          "original_header": "2024: Total GBR arrivals",
+          "displayed": "73,328,000",
+          "stored_value": "73328000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_02",
+          "cell": "I16",
+          "header_cell": "I3",
+          "original_header": "2024: Total Other Nationality arrivals",
+          "displayed": "58,939,000",
+          "stored_value": "58939000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_02",
+          "cell": "J16",
+          "header_cell": "J3",
+          "original_header": "2024: Total arrivals",
+          "displayed": "132,267,000",
+          "stored_value": "132267000",
+          "office_value_type": "float"
+        }
+      ],
+      "context_id": "R130-UKA-C03"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-Arr_01-4",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S01",
+      "scope": "UK border port arrivals by air, rail and sea; excludes Common Travel Area; not unique persons or aviation market size",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Home Office BITD interactions; Grand Total of published period, not unique travellers; current methodology and indicative after deduplication; 2026 partial-year.",
+      "original_units": "arrival count rounded to nearest 1,000; displayed whole number",
+      "disposition": "current-vintage revalidation of R129 rounded all-mode total; exact modal display locators now acquired",
+      "hold_reason": "No exact finite structured predicate for border-arrival interaction counts; do not coerce to customer count, passengers transported or business volume.",
+      "cells": [
+        {
+          "sheet": "Arr_01",
+          "cell": "N16",
+          "header_cell": "N3",
+          "original_header": "2025: Total air arrivals",
+          "displayed": "120,608,000",
+          "stored_value": "120608000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_01",
+          "cell": "O16",
+          "header_cell": "O3",
+          "original_header": "2025: Total rail arrivals",
+          "displayed": "9,567,000",
+          "stored_value": "9567000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_01",
+          "cell": "P16",
+          "header_cell": "P3",
+          "original_header": "2025: Total sea arrivals",
+          "displayed": "6,378,000",
+          "stored_value": "6378000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_01",
+          "cell": "Q16",
+          "header_cell": "Q3",
+          "original_header": "2025: Total arrivals",
+          "displayed": "136,553,000",
+          "stored_value": "136553000",
+          "office_value_type": "float"
+        }
+      ],
+      "context_id": "R130-UKA-C02"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-Arr_02-4",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S01",
+      "scope": "UK border port arrivals by nationality across all modes; excludes Common Travel Area; not persons or airline customers",
+      "period": "2025-01-01/2025-12-31",
+      "basis": "Home Office BITD interactions; Grand Total of published period, not unique travellers; current methodology and indicative after deduplication; 2026 partial-year.",
+      "original_units": "arrival count rounded to nearest 1,000; displayed whole number",
+      "disposition": "newly captured contextual nationality axis across all modes; repeated total retained only as consistency cross-check, not additional fact",
+      "hold_reason": "No exact finite structured predicate for border-arrival interaction counts; do not coerce to customer count, passengers transported or business volume.",
+      "cells": [
+        {
+          "sheet": "Arr_02",
+          "cell": "K16",
+          "header_cell": "K3",
+          "original_header": "2025: Total GBR arrivals",
+          "displayed": "77,505,000",
+          "stored_value": "77505000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_02",
+          "cell": "L16",
+          "header_cell": "L3",
+          "original_header": "2025: Total Other Nationality arrivals",
+          "displayed": "59,048,000",
+          "stored_value": "59048000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_02",
+          "cell": "M16",
+          "header_cell": "M3",
+          "original_header": "2025: Total arrivals",
+          "displayed": "136,553,000",
+          "stored_value": "136553000",
+          "office_value_type": "float"
+        }
+      ],
+      "context_id": "R130-UKA-C03"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-Arr_01-5",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S01",
+      "scope": "UK border port arrivals by air, rail and sea; excludes Common Travel Area; not unique persons or aviation market size",
+      "period": "2026-01-01/2026-09-30",
+      "basis": "Home Office BITD interactions; Grand Total of published period, not unique travellers; current methodology and indicative after deduplication; 2026 partial-year.",
+      "original_units": "arrival count rounded to nearest 1,000; displayed whole number",
+      "disposition": "new YTD contextual period relative to R129 rolling YE, not a revalidation of annual/rolling period",
+      "hold_reason": "No exact finite structured predicate for border-arrival interaction counts; do not coerce to customer count, passengers transported or business volume.",
+      "cells": [
+        {
+          "sheet": "Arr_01",
+          "cell": "R16",
+          "header_cell": "R3",
+          "original_header": "2026: Total air arrivals",
+          "displayed": "93,840,000",
+          "stored_value": "93840000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_01",
+          "cell": "S16",
+          "header_cell": "S3",
+          "original_header": "2026: Total rail arrivals",
+          "displayed": "7,423,000",
+          "stored_value": "7423000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_01",
+          "cell": "T16",
+          "header_cell": "T3",
+          "original_header": "2026: Total sea arrivals",
+          "displayed": "4,993,000",
+          "stored_value": "4993000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_01",
+          "cell": "U16",
+          "header_cell": "U3",
+          "original_header": "2026: Total arrivals",
+          "displayed": "106,256,000",
+          "stored_value": "106256000",
+          "office_value_type": "float"
+        }
+      ],
+      "context_id": "R130-UKA-C02"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-Arr_02-5",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S01",
+      "scope": "UK border port arrivals by nationality across all modes; excludes Common Travel Area; not persons or airline customers",
+      "period": "2026-01-01/2026-09-30",
+      "basis": "Home Office BITD interactions; Grand Total of published period, not unique travellers; current methodology and indicative after deduplication; 2026 partial-year.",
+      "original_units": "arrival count rounded to nearest 1,000; displayed whole number",
+      "disposition": "newly captured contextual nationality axis across all modes; repeated total retained only as consistency cross-check, not additional fact",
+      "hold_reason": "No exact finite structured predicate for border-arrival interaction counts; do not coerce to customer count, passengers transported or business volume.",
+      "cells": [
+        {
+          "sheet": "Arr_02",
+          "cell": "N16",
+          "header_cell": "N3",
+          "original_header": "2026: Total GBR arrivals",
+          "displayed": "62,120,000",
+          "stored_value": "62120000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_02",
+          "cell": "O16",
+          "header_cell": "O3",
+          "original_header": "2026: Total Other Nationality arrivals",
+          "displayed": "44,136,000",
+          "stored_value": "44136000",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "Arr_02",
+          "cell": "P16",
+          "header_cell": "P3",
+          "original_header": "2026: Total arrivals",
+          "displayed": "106,256,000",
+          "stored_value": "106256000",
+          "office_value_type": "float"
+        }
+      ],
+      "context_id": "R130-UKA-C03"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-BF01-59",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S02",
+      "scope": "sampled measurements at UK border ports, mixed modes/queues, not all passengers or aviation-only",
+      "period": "2023-07-01/2023-09-30",
+      "basis": "Proportion of sampled measurements meeting relevant service standard, with reported numerator and denominator; sampling programme changes; no explicit SLA; indicative coverage.",
+      "original_units": "number of sampled measurements; number within standard; percent displayed to one decimal",
+      "disposition": "newly captured contextual comparator/current quarter; no canonical novelty assertion",
+      "hold_reason": "service_timeliness_rate is plausible finite predicate but exact ODS review module supports strings/display_integer, not office:percentage cells. No exact predicate for raw sample counts. Retain whole contextual group; no converted fractions or invented denominator. Scope/policy/Source review pending.",
+      "cells": [
+        {
+          "sheet": "BF_01",
+          "cell": "B59",
+          "header_cell": "B4",
+          "original_header": "Number of measurements sampled",
+          "displayed": "127,844",
+          "stored_value": "127844",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "BF_01",
+          "cell": "C59",
+          "header_cell": "C4",
+          "original_header": "Number of sampled measurements cleared within service standards",
+          "displayed": "117,125",
+          "stored_value": "117125",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "BF_01",
+          "cell": "D59",
+          "header_cell": "D4",
+          "original_header": "% of sampled measurements cleared within service standards",
+          "displayed": "91.6%",
+          "stored_value": "0.91600000000000004",
+          "office_value_type": "percentage"
+        }
+      ],
+      "context_id": "R130-UKA-C04"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-BF01-63",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S02",
+      "scope": "sampled measurements at UK border ports, mixed modes/queues, not all passengers or aviation-only",
+      "period": "2024-07-01/2024-09-30",
+      "basis": "Proportion of sampled measurements meeting relevant service standard, with reported numerator and denominator; sampling programme changes; no explicit SLA; indicative coverage.",
+      "original_units": "number of sampled measurements; number within standard; percent displayed to one decimal",
+      "disposition": "newly captured contextual comparator/current quarter; no canonical novelty assertion",
+      "hold_reason": "service_timeliness_rate is plausible finite predicate but exact ODS review module supports strings/display_integer, not office:percentage cells. No exact predicate for raw sample counts. Retain whole contextual group; no converted fractions or invented denominator. Scope/policy/Source review pending.",
+      "cells": [
+        {
+          "sheet": "BF_01",
+          "cell": "B63",
+          "header_cell": "B4",
+          "original_header": "Number of measurements sampled",
+          "displayed": "157,121",
+          "stored_value": "157121",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "BF_01",
+          "cell": "C63",
+          "header_cell": "C4",
+          "original_header": "Number of sampled measurements cleared within service standards",
+          "displayed": "151,283",
+          "stored_value": "151283",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "BF_01",
+          "cell": "D63",
+          "header_cell": "D4",
+          "original_header": "% of sampled measurements cleared within service standards",
+          "displayed": "96.3%",
+          "stored_value": "0.96299999999999997",
+          "office_value_type": "percentage"
+        }
+      ],
+      "context_id": "R130-UKA-C04"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-BF01-67",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S02",
+      "scope": "sampled measurements at UK border ports, mixed modes/queues, not all passengers or aviation-only",
+      "period": "2025-07-01/2025-09-30",
+      "basis": "Proportion of sampled measurements meeting relevant service standard, with reported numerator and denominator; sampling programme changes; no explicit SLA; indicative coverage.",
+      "original_units": "number of sampled measurements; number within standard; percent displayed to one decimal",
+      "disposition": "newly captured contextual comparator/current quarter; no canonical novelty assertion",
+      "hold_reason": "service_timeliness_rate is plausible finite predicate but exact ODS review module supports strings/display_integer, not office:percentage cells. No exact predicate for raw sample counts. Retain whole contextual group; no converted fractions or invented denominator. Scope/policy/Source review pending.",
+      "cells": [
+        {
+          "sheet": "BF_01",
+          "cell": "B67",
+          "header_cell": "B4",
+          "original_header": "Number of measurements sampled",
+          "displayed": "314,341",
+          "stored_value": "314341",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "BF_01",
+          "cell": "C67",
+          "header_cell": "C4",
+          "original_header": "Number of sampled measurements cleared within service standards",
+          "displayed": "307,633",
+          "stored_value": "307633",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "BF_01",
+          "cell": "D67",
+          "header_cell": "D4",
+          "original_header": "% of sampled measurements cleared within service standards",
+          "displayed": "97.9%",
+          "stored_value": "0.97899999999999998",
+          "office_value_type": "percentage"
+        }
+      ],
+      "context_id": "R130-UKA-C04"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-BF01-68",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S02",
+      "scope": "sampled measurements at UK border ports, mixed modes/queues, not all passengers or aviation-only",
+      "period": "2025-10-01/2025-12-31",
+      "basis": "Proportion of sampled measurements meeting relevant service standard, with reported numerator and denominator; sampling programme changes; no explicit SLA; indicative coverage.",
+      "original_units": "number of sampled measurements; number within standard; percent displayed to one decimal",
+      "disposition": "R129 rounded/prose/chart revalidation context, same period; exact source now acquired",
+      "hold_reason": "service_timeliness_rate is plausible finite predicate but exact ODS review module supports strings/display_integer, not office:percentage cells. No exact predicate for raw sample counts. Retain whole contextual group; no converted fractions or invented denominator. Scope/policy/Source review pending.",
+      "cells": [
+        {
+          "sheet": "BF_01",
+          "cell": "B68",
+          "header_cell": "B4",
+          "original_header": "Number of measurements sampled",
+          "displayed": "282,541",
+          "stored_value": "282541",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "BF_01",
+          "cell": "C68",
+          "header_cell": "C4",
+          "original_header": "Number of sampled measurements cleared within service standards",
+          "displayed": "279,987",
+          "stored_value": "279987",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "BF_01",
+          "cell": "D68",
+          "header_cell": "D4",
+          "original_header": "% of sampled measurements cleared within service standards",
+          "displayed": "99.1%",
+          "stored_value": "0.99099999999999999",
+          "office_value_type": "percentage"
+        }
+      ],
+      "context_id": "R130-UKA-C04"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-BF01-69",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S02",
+      "scope": "sampled measurements at UK border ports, mixed modes/queues, not all passengers or aviation-only",
+      "period": "2026-01-01/2026-03-31",
+      "basis": "Proportion of sampled measurements meeting relevant service standard, with reported numerator and denominator; sampling programme changes; no explicit SLA; indicative coverage.",
+      "original_units": "number of sampled measurements; number within standard; percent displayed to one decimal",
+      "disposition": "documented retrospectively revised quarter; revalidation/refresh review only",
+      "hold_reason": "service_timeliness_rate is plausible finite predicate but exact ODS review module supports strings/display_integer, not office:percentage cells. No exact predicate for raw sample counts. Retain whole contextual group; no converted fractions or invented denominator. Scope/policy/Source review pending.",
+      "cells": [
+        {
+          "sheet": "BF_01",
+          "cell": "B69",
+          "header_cell": "B4",
+          "original_header": "Number of measurements sampled",
+          "displayed": "272,576",
+          "stored_value": "272576",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "BF_01",
+          "cell": "C69",
+          "header_cell": "C4",
+          "original_header": "Number of sampled measurements cleared within service standards",
+          "displayed": "270,380",
+          "stored_value": "270380",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "BF_01",
+          "cell": "D69",
+          "header_cell": "D4",
+          "original_header": "% of sampled measurements cleared within service standards",
+          "displayed": "99.2%",
+          "stored_value": "0.99199999999999999",
+          "office_value_type": "percentage"
+        }
+      ],
+      "context_id": "R130-UKA-C04"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-BF01-70",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S02",
+      "scope": "sampled measurements at UK border ports, mixed modes/queues, not all passengers or aviation-only",
+      "period": "2026-04-01/2026-06-30",
+      "basis": "Proportion of sampled measurements meeting relevant service standard, with reported numerator and denominator; sampling programme changes; no explicit SLA; indicative coverage.",
+      "original_units": "number of sampled measurements; number within standard; percent displayed to one decimal",
+      "disposition": "newly captured contextual comparator/current quarter; no canonical novelty assertion",
+      "hold_reason": "service_timeliness_rate is plausible finite predicate but exact ODS review module supports strings/display_integer, not office:percentage cells. No exact predicate for raw sample counts. Retain whole contextual group; no converted fractions or invented denominator. Scope/policy/Source review pending.",
+      "cells": [
+        {
+          "sheet": "BF_01",
+          "cell": "B70",
+          "header_cell": "B4",
+          "original_header": "Number of measurements sampled",
+          "displayed": "285,057",
+          "stored_value": "285057",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "BF_01",
+          "cell": "C70",
+          "header_cell": "C4",
+          "original_header": "Number of sampled measurements cleared within service standards",
+          "displayed": "281,083",
+          "stored_value": "281083",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "BF_01",
+          "cell": "D70",
+          "header_cell": "D4",
+          "original_header": "% of sampled measurements cleared within service standards",
+          "displayed": "98.6%",
+          "stored_value": "0.98599999999999999",
+          "office_value_type": "percentage"
+        }
+      ],
+      "context_id": "R130-UKA-C04"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-BF01-71",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S02",
+      "scope": "sampled measurements at UK border ports, mixed modes/queues, not all passengers or aviation-only",
+      "period": "2026-07-01/2026-09-30",
+      "basis": "Proportion of sampled measurements meeting relevant service standard, with reported numerator and denominator; sampling programme changes; no explicit SLA; indicative coverage.",
+      "original_units": "number of sampled measurements; number within standard; percent displayed to one decimal",
+      "disposition": "newly captured contextual comparator/current quarter; no canonical novelty assertion",
+      "hold_reason": "service_timeliness_rate is plausible finite predicate but exact ODS review module supports strings/display_integer, not office:percentage cells. No exact predicate for raw sample counts. Retain whole contextual group; no converted fractions or invented denominator. Scope/policy/Source review pending.",
+      "cells": [
+        {
+          "sheet": "BF_01",
+          "cell": "B71",
+          "header_cell": "B4",
+          "original_header": "Number of measurements sampled",
+          "displayed": "295,578",
+          "stored_value": "295578",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "BF_01",
+          "cell": "C71",
+          "header_cell": "C4",
+          "original_header": "Number of sampled measurements cleared within service standards",
+          "displayed": "289,192",
+          "stored_value": "289192",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "BF_01",
+          "cell": "D71",
+          "header_cell": "D4",
+          "original_header": "% of sampled measurements cleared within service standards",
+          "displayed": "97.8%",
+          "stored_value": "0.97799999999999998",
+          "office_value_type": "percentage"
+        }
+      ],
+      "context_id": "R130-UKA-C04"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-BF07-16",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S02",
+      "scope": "Border Force UK cross-mode border processing; full-cost model and all-person journeys, not aviation-specific spend/GVA",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "Estimated full-cost allocation; provisional journey denominator; methodology under review; Notes 7.03/7.04 say nearest 1,000 while sheet shows finer pounds/counts.",
+      "original_units": "GBP displayed to whole pounds; passenger journeys displayed whole count; GBP per passenger displayed two decimals",
+      "disposition": "context-retained estimated series; no independent novelty/actual basis",
+      "hold_reason": "Not actual monetary fact; no aviation apportionment, unit conversion or precision correction inferred. Currency cell types also not ODS display_integer selectors.",
+      "cells": [
+        {
+          "sheet": "BF_07",
+          "cell": "B16",
+          "header_cell": "B5",
+          "original_header": "Costs",
+          "displayed": "£532,392,448",
+          "stored_value": "532392447.76409417",
+          "office_value_type": "currency"
+        },
+        {
+          "sheet": "BF_07",
+          "cell": "C16",
+          "header_cell": "C5",
+          "original_header": "Number of Passengers",
+          "displayed": "111,262,738",
+          "stored_value": "111262738",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "BF_07",
+          "cell": "D16",
+          "header_cell": "D5",
+          "original_header": "Cost per Passenger",
+          "displayed": "£4.80",
+          "stored_value": "4.8000000000000007",
+          "office_value_type": "currency"
+        }
+      ],
+      "context_id": "R130-UKA-C07"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-BF07-17",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S02",
+      "scope": "Border Force UK cross-mode border processing; full-cost model and all-person journeys, not aviation-specific spend/GVA",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Estimated full-cost allocation; provisional journey denominator; methodology under review; Notes 7.03/7.04 say nearest 1,000 while sheet shows finer pounds/counts.",
+      "original_units": "GBP displayed to whole pounds; passenger journeys displayed whole count; GBP per passenger displayed two decimals",
+      "disposition": "context-retained estimated series; no independent novelty/actual basis",
+      "hold_reason": "Not actual monetary fact; no aviation apportionment, unit conversion or precision correction inferred. Currency cell types also not ODS display_integer selectors.",
+      "cells": [
+        {
+          "sheet": "BF_07",
+          "cell": "B17",
+          "header_cell": "B5",
+          "original_header": "Costs",
+          "displayed": "£476,560,535",
+          "stored_value": "476560534.83264858",
+          "office_value_type": "currency"
+        },
+        {
+          "sheet": "BF_07",
+          "cell": "C17",
+          "header_cell": "C5",
+          "original_header": "Number of Passengers",
+          "displayed": "125,477,144",
+          "stored_value": "125477144",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "BF_07",
+          "cell": "D17",
+          "header_cell": "D5",
+          "original_header": "Cost per Passenger",
+          "displayed": "£3.80",
+          "stored_value": "3.7979867858057763",
+          "office_value_type": "currency"
+        }
+      ],
+      "context_id": "R130-UKA-C07"
+    },
+    {
+      "held_capture_id": "R130-UKA-H-BF07-18",
+      "subject": "UK Commercial Aviation",
+      "classification": "reported source fact, other-route/exception only; not a typed observation",
+      "source_id": "R130-UKA-S02",
+      "scope": "Border Force UK cross-mode border processing; full-cost model and all-person journeys, not aviation-specific spend/GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Estimated full-cost allocation; provisional journey denominator; methodology under review; Notes 7.03/7.04 say nearest 1,000 while sheet shows finer pounds/counts.",
+      "original_units": "GBP displayed to whole pounds; passenger journeys displayed whole count; GBP per passenger displayed two decimals",
+      "disposition": "context-retained estimated series; no independent novelty/actual basis",
+      "hold_reason": "Not actual monetary fact; no aviation apportionment, unit conversion or precision correction inferred. Currency cell types also not ODS display_integer selectors.",
+      "cells": [
+        {
+          "sheet": "BF_07",
+          "cell": "B18",
+          "header_cell": "B5",
+          "original_header": "Costs",
+          "displayed": "£492,261,775",
+          "stored_value": "492261774.73321593",
+          "office_value_type": "currency"
+        },
+        {
+          "sheet": "BF_07",
+          "cell": "C18",
+          "header_cell": "C5",
+          "original_header": "Number of Passengers",
+          "displayed": "117,571,260",
+          "stored_value": "117571260",
+          "office_value_type": "float"
+        },
+        {
+          "sheet": "BF_07",
+          "cell": "D18",
+          "header_cell": "D5",
+          "original_header": "Cost per Passenger",
+          "displayed": "£4.19",
+          "stored_value": "4.1869226776443149",
+          "office_value_type": "currency"
+        }
+      ],
+      "context_id": "R130-UKA-C07"
+    }
+  ]
+}

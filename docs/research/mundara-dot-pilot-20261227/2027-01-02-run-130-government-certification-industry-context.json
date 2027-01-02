@@ -1,0 +1,582 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R130-UKG-OBR",
+  "group_links": [
+    {
+      "group_id": "R130-UKG-G-FY2021-OBR-ACCRUAL",
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R130-UKG-G-FY2022-OBR-ACCRUAL",
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R130-UKG-G-FY2023-OBR-ACCRUAL",
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-ACCRUAL",
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R130-UKG-G-FY2025-OBR-ACCRUAL",
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-ACCRUAL",
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-CASH",
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R130-UKG-G-FY2025-OBR-CASH",
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-CASH",
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-STOCK",
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-STOCK",
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R130-UKG-G-FY2024-OBR-FTE",
+      "requirement_ids": [
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-12",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R130-UKG-G-FY2025-OBR-FTE",
+      "requirement_ids": [
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-12",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R130-UKG-G-FY2026-OBR-FTE",
+      "requirement_ids": [
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-12",
+        "UKG-I-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R130-UKG-C-REMIT",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-13",
+        "UKG-I-15"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKG-S-obr26",
+          "location": "PDF pp5–6 (printed pp1–2), paragraphs 1.3–1.4; PDF p50 (printed p46), statement of accounting policies"
+        }
+      ],
+      "text": "The OBR reports establishment in 2010 to scrutinise UK public finance independently; its statutory duty derives from the Budget Responsibility and National Audit Act 2011. Its functions include fiscal forecasts, cost/savings assessment for measures, fiscal objective evaluation, comparison of ONS monthly outturn against profiles, long-horizon sustainability/risk analysis and evidence to parliamentary committees. This is the fiscal scrutiny and analytical-assurance enabling role, distinct from HM Treasury fiscal policy and DMO execution. It is not a new enterprise Twin or an accepted industry-wide role count."
+    },
+    {
+      "id": "R130-UKG-C-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R130-UKG-G-FY2021-OBR-ACCRUAL",
+        "R130-UKG-G-FY2022-OBR-ACCRUAL",
+        "R130-UKG-G-FY2023-OBR-ACCRUAL",
+        "R130-UKG-G-FY2024-OBR-ACCRUAL",
+        "R130-UKG-G-FY2025-OBR-ACCRUAL",
+        "R130-UKG-G-FY2026-OBR-ACCRUAL",
+        "R130-UKG-G-FY2024-OBR-CASH",
+        "R130-UKG-G-FY2025-OBR-CASH",
+        "R130-UKG-G-FY2026-OBR-CASH",
+        "R130-UKG-G-FY2024-OBR-STOCK",
+        "R130-UKG-G-FY2026-OBR-STOCK",
+        "R130-UKG-G-FY2024-OBR-FTE",
+        "R130-UKG-G-FY2025-OBR-FTE",
+        "R130-UKG-G-FY2026-OBR-FTE"
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKG-S-obr26",
+          "location": "PDF p50 (printed p46), statement of accounting policies; PDF pp57–58 (printed pp53–54), note 11"
+        }
+      ],
+      "text": "Financial statements explicitly relate to the individual statutory OBR, not a group. It is a non-departmental public body sponsored by HM Treasury. HMG is common accounting parent of OBR, HM Treasury and Government Property Agency. The OBR entity-level funding flows and expenditure are an analytical oversight role example, not government-wide consolidated spending, gross output or GVA; do not add the internal transfers to the sponsor total."
+    },
+    {
+      "id": "R130-UKG-C-OUTTURN",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R130-UKG-G-FY2021-OBR-ACCRUAL",
+        "R130-UKG-G-FY2022-OBR-ACCRUAL",
+        "R130-UKG-G-FY2023-OBR-ACCRUAL",
+        "R130-UKG-G-FY2024-OBR-ACCRUAL",
+        "R130-UKG-G-FY2025-OBR-ACCRUAL",
+        "R130-UKG-G-FY2026-OBR-ACCRUAL"
+      ],
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKG-S-obr26",
+          "location": "PDF pp39,47,50 (printed pp35,43,46), Table 2.9, Statement of Comprehensive Net Expenditure and accounting policies 1.1"
+        },
+        {
+          "source_id": "R130-UKG-S-obr25",
+          "location": "PDF pp35,43 (printed pp31,39), Table 2.9 and Statement of Comprehensive Net Expenditure"
+        }
+      ],
+      "text": "The six-year annual accrual outturn is directly reported in Table 2.9. The latest report also supplies annual statement details with actual finance expense, net operating expenditure and signed other income. For 2023-24 the prior original supplies the same three fiscal aggregate values plus detailed lines. Gross total expenditure includes finance expense; operating expenditure excludes it. Never sum totals with their components. Current original notes FReM changes for insurance, non-investment assets and social benefits have no retrospective impact here; other reconciliation and adoption across earlier years still needs reviewer confirmation."
+    },
+    {
+      "id": "R130-UKG-C-CASH",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R130-UKG-G-FY2024-OBR-CASH",
+        "R130-UKG-G-FY2025-OBR-CASH",
+        "R130-UKG-G-FY2026-OBR-CASH"
+      ],
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKG-S-obr26",
+          "location": "PDF p49 (printed p45), Statement of Cash Flows; p58 (printed p54), note 11"
+        },
+        {
+          "source_id": "R130-UKG-S-obr25",
+          "location": "PDF p45 (printed p41), Statement of Cash Flows"
+        }
+      ],
+      "text": "The cash statements report financing by HM Treasury grant-in-aid, offset by lease principal and interest payments, separately from operating cash outflows. Grants finance cash operations rather than independent commercial earnings. Preserve accounting signs and do not combine cash and accrual metrics or double-count Treasury financing in ecosystem totals."
+    },
+    {
+      "id": "R130-UKG-C-WORKFORCE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R130-UKG-G-FY2024-OBR-FTE",
+        "R130-UKG-G-FY2025-OBR-FTE",
+        "R130-UKG-G-FY2026-OBR-FTE"
+      ],
+      "requirement_ids": [
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-12"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKG-S-obr26",
+          "location": "PDF p38 (printed p34), paras 2.82–2.86"
+        },
+        {
+          "source_id": "R130-UKG-S-obr25",
+          "location": "PDF p34 (printed p30), paras 2.78–2.80"
+        }
+      ],
+      "text": "Audited average employed FTE was 51.2 (FY2023-24), 48.2 (FY2024-25), and 49.9 (FY2025-26). OBR attributes the FY2025-26 increase to more staff posts during the year. These are annual averages, not current headcount or externally supplied roles. The report discloses FY2025-26 average days lost to sickness of 2.9 per FTE against 3.6 in FY2024-25; retained here as context, not appended without reviewer-compatible predicate/semantic scope."
+    },
+    {
+      "id": "R130-UKG-C-CUSTOMER-DEPENDENCIES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKG-S-obr26",
+          "location": "PDF p6 (printed p2), paragraph 1.3; PDF p15 (printed p11), paragraphs 1.35–1.38; PDF pp57–58 (printed pp53–54), note 11"
+        }
+      ],
+      "text": "OBR analyses ONS monthly data and prepares parliamentary/public reporting rather than procuring ordinary market customers. Named evidenced service dependencies: HM Treasury supplies delegated funding and HR, IT and finance services; GPA supplies offices/accommodation services under a memorandum commencing 30 September 2022; MoJ service contracts for security and facilities are shared by the building tenant arrangement. These are government service links, not proof of external buyer intent or supplier-market contract opportunities."
+    },
+    {
+      "id": "R130-UKG-C-GPA-COMMITMENTS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-20",
+        "UKG-I-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKG-S-obr26",
+          "location": "PDF p57 (printed p53), note 8, Other financial commitments, 2025-26 and 2024-25 columns; £000"
+        }
+      ],
+      "text": "OBR discloses non-lease office service commitments with GPA, distinct from rental leases: FY2025-26 £222,000 total vs £335,000 FY2024-25, original table £000. Keep this as contextual supporting contract-role evidence; accounting commitments and government interflows are not proof of an external procurement pipeline."
+    },
+    {
+      "id": "R130-UKG-C-ACCOUNTABILITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-12",
+        "UKG-I-15",
+        "UKG-I-19",
+        "UKG-I-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKG-S-obr26",
+          "location": "PDF p5 (printed p1), paragraph 1.2; PDF p15 (printed p11), paragraph 1.37"
+        }
+      ],
+      "text": "As reported in June 2026, the Chair resigned on 1 December 2025 following the early-access publication incident; remaining Budget Responsibility Committee members led OBR for the remainder of FY2025-26, Tom Josephs was designated Interim Accounting Officer, and chair recruitment was ongoing at document publication. This is dated historical accountability, not a claim of current January 2027 leadership. Source states Treasury is responsible for BRC recruitment."
+    },
+    {
+      "id": "R130-UKG-C-SYSTEMS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-12",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-19",
+        "UKG-I-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKG-S-obr26",
+          "location": "PDF p6 (printed p2), paragraph 1.5"
+        }
+      ],
+      "text": "The annual report describes a November 2025 early-access digital publication incident and subsequent independent oversight investigation, with NCSC further review published in February 2026. This is a dated operational and assurance issue, not proof of present vulnerability or completed remediation and not a scored industry force. Full technology estate/dependency/control review is outstanding."
+    },
+    {
+      "id": "R130-UKG-C-EQUITY-CONFLICT",
+      "kind": "exception",
+      "group_ids": [
+        "R130-UKG-G-FY2024-OBR-STOCK",
+        "R130-UKG-G-FY2026-OBR-STOCK"
+      ],
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-22",
+        "UKG-I-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKG-S-obr26",
+          "location": "PDF p48 (printed p44), comparatives, and p49 (printed p45), Statement of Changes in Taxpayers’ Equity; FY2024-25 conflict"
+        },
+        {
+          "source_id": "R130-UKG-S-obr25",
+          "location": "PDF pp44–45 (printed pp40–41), FY2024-25 position and Statement of Changes in Taxpayers’ Equity"
+        }
+      ],
+      "text": "HOLD the entire FY2024-25 financial-position group because equity is material to whole balance-sheet reconciliation. The same-period equity axis is disputed. FY2025-26 original financial position FY2024-25 comparator shows total taxpayers’ equity (442) £000 and its 1 April 2025 opening reserve (442); its comparative statement of changes closes 31 March 2025 at (422) £000, despite prior FY2024-25 original financial position and closing reserve both (442) £000. The FY2025-26 report’s 31 March 2026 reserve is separately reported (382) £000. Do not repair, infer the corrected FY2025 value, append a conflicting fact, or present a trend through the disputed point. Reviewer/issuer must resolve exact same-period contradiction and lifecycle; The unappended FY2025 original financial-position values (£000, statement sign) are Right of Use Assets 535; Total non-current assets 535; Receivables due within one year 32; Cash and cash equivalents 221; Total current assets 253; Total assets 788; Total current liabilities (805); Total non-current liabilities (425); Total taxpayers’ equity (442) per financial position, with the separate contradictory reserve line (422). Retain all original capture selectors under held_original_group (source manifest), not machine rows. No partial stock group, corrected equity or net asset trend is proposed."
+    },
+    {
+      "id": "R130-UKG-C-SOURCE-LIFECYCLE-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKG-S-obr26",
+          "location": "PDF physical p3, copyright and OGL notice"
+        },
+        {
+          "source_id": "R130-UKG-S-obr25",
+          "location": "PDF physical p3, copyright and OGL notice"
+        }
+      ],
+      "text": "Original PDF rights notices explicitly identify OGL v3.0 and allow reuse subject to terms and third-party exceptions. Two matching GETs per original verified bytes, clean URLs and exact local extraction. This is discovery, not independently accepted Source operation, intended purpose/audience or semantic review. Current FY2026 landing links a specific direct revision; search surfaced a different older asset URL not used and its relationship was not verified. No hash-drifted historical source is used. Independently confirm latest official revision, Source decision and template compatibility. Static current-main review catalogue blob c28e14b7819be4fe68930761ee51360cd735bf5c at tools/research/groe_public_review_catalogue.json had no explicit OBR or either exact source basename; independent whole-group semantic plan/readback therefore unverified. Format-compatible PDF locator evidence is not semantic eligibility."
+    },
+    {
+      "id": "R130-UKG-C-CURRENTNESS-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-04",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-12",
+        "UKG-I-15",
+        "UKG-I-17",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKG-S-obr26",
+          "location": "PDF pp5,15,50 (printed pp1,11,46), reporting-date and scope boundaries"
+        }
+      ],
+      "text": "FY2025-26 is the most recent published annual report discovered at retrieval. No trusted current January 2027 role population, current leadership, actual interim equivalent, independent atomic denominator, canonical inventory, model readback, served user experience or assessment receipt was available to this research wave. No certification progress is asserted, and no gap is non-applicable merely for missing evidence."
+    },
+    {
+      "id": "R130-UKG-C-ANALYSIS",
+      "kind": "analysis",
+      "group_ids": [
+        "R130-UKG-G-FY2021-OBR-ACCRUAL",
+        "R130-UKG-G-FY2022-OBR-ACCRUAL",
+        "R130-UKG-G-FY2023-OBR-ACCRUAL",
+        "R130-UKG-G-FY2024-OBR-ACCRUAL",
+        "R130-UKG-G-FY2025-OBR-ACCRUAL",
+        "R130-UKG-G-FY2026-OBR-ACCRUAL",
+        "R130-UKG-G-FY2024-OBR-CASH",
+        "R130-UKG-G-FY2025-OBR-CASH",
+        "R130-UKG-G-FY2026-OBR-CASH"
+      ],
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-16",
+        "UKG-I-18",
+        "UKG-I-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKG-S-obr26",
+          "location": "PDF pp5–6,15,57–58 (printed pp1–2,11,53–54), remit and services"
+        }
+      ],
+      "text": "The OBR is a fiscally material public-sector scrutiny function rather than a material expenditure share by itself. Funding dependence and separate policy/forecast/debt-execution roles motivate an explicitly non-additive role map of HMT, OBR, ONS and DMO. This is interpretation, not an observed causal force or forecast, and no portfolio score or commercial opportunity is proposed. An analytical reviewer should decide whether stronger role and dependency evidence changes user-facing explanation."
+    },
+    {
+      "id": "R130-UKG-C-PRESENTATION",
+      "kind": "presentation",
+      "group_ids": [
+        "R130-UKG-G-FY2021-OBR-ACCRUAL",
+        "R130-UKG-G-FY2022-OBR-ACCRUAL",
+        "R130-UKG-G-FY2023-OBR-ACCRUAL",
+        "R130-UKG-G-FY2024-OBR-ACCRUAL",
+        "R130-UKG-G-FY2025-OBR-ACCRUAL",
+        "R130-UKG-G-FY2026-OBR-ACCRUAL",
+        "R130-UKG-G-FY2024-OBR-FTE",
+        "R130-UKG-G-FY2025-OBR-FTE",
+        "R130-UKG-G-FY2026-OBR-FTE"
+      ],
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R130-UKG-S-obr26",
+          "location": "PDF pp5–6,39,47,57–58 (printed pp1–2,35,43,53–54), remit, annual outturn and dependencies"
+        }
+      ],
+      "text": "Proposed Landscape/Evidence drill-down: oversight-role flow map HMT sponsor → OBR fiscal scrutiny outputs → Parliament/public, with ONS data-input and GPA/Treasury service dependencies; label as fiscal-assurance role, not sector revenue. Show six-year panel of gross expenditure and net expenditure (GBP millions) with comparison provenance and separate three-year FTE panel. Do not stack totals/components, combine sponsor transfers or graph FY2025 disputed equity; click to exact original page/row and Source currentness. No user-facing rendering claimed."
+    },
+    {
+      "id": "R130-UKG-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [
+        "R130-UKG-G-FY2021-OBR-ACCRUAL",
+        "R130-UKG-G-FY2022-OBR-ACCRUAL",
+        "R130-UKG-G-FY2023-OBR-ACCRUAL",
+        "R130-UKG-G-FY2024-OBR-ACCRUAL",
+        "R130-UKG-G-FY2025-OBR-ACCRUAL",
+        "R130-UKG-G-FY2026-OBR-ACCRUAL",
+        "R130-UKG-G-FY2024-OBR-CASH",
+        "R130-UKG-G-FY2025-OBR-CASH",
+        "R130-UKG-G-FY2026-OBR-CASH",
+        "R130-UKG-G-FY2024-OBR-STOCK",
+        "R130-UKG-G-FY2026-OBR-STOCK",
+        "R130-UKG-G-FY2024-OBR-FTE",
+        "R130-UKG-G-FY2025-OBR-FTE",
+        "R130-UKG-G-FY2026-OBR-FTE"
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-12",
+        "UKG-I-15",
+        "UKG-I-17",
+        "UKG-I-18",
+        "UKG-I-19",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "source_refs": [],
+      "text": "Independent reviewer should adjudicate equity conflict, exact OBR role binding within existing UK Central Government and non-additive HMT/DMO/ONS relationships; retrieve current statutory role/leadership record and evidence on post-report systems and demand profile rather than append more minor finance facts. Reconcile prior role population, inventory and native industry schedule to independently authorised denominator; semantic plan, Source decision, canonical receipt, served coverage and independent assessment remain separate."
+    }
+  ]
+}
