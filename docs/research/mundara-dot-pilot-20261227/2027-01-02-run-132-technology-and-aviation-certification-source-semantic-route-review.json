@@ -1,0 +1,815 @@
+{
+  "run_index": 132,
+  "actual_source_transition": {
+    "prior_exact": "08de27f929fc74c0f1509cd3d9b009cd14d0a3513e5a7bf419fdef1aa836010b",
+    "new_exact_observed": "2d1da8f13bab2cc95ef17e449b9d2af1e8c7a4541dcf80df0a8d57c8f5d42ee9",
+    "scope_note": "Scope record #841 8310174927 and merged recovery doc state exact two ENAC original URL/revisions, 3 max atoms per revision, preserve 8 prior categories. Actual transition pin matches; payload category ID and per-revision Source receipt not observed, no inferred permissions."
+  },
+  "independent_review_receipts": [
+    {
+      "run": 53321463713,
+      "job": 165130967752,
+      "conclusion": "success",
+      "aggregates": [
+        {
+          "attempted": 10,
+          "authority": "independent review only; existing server decides",
+          "outcomes": {
+            "awaiting_owner_activation": 1,
+            "deferred_cycle_capacity": 20,
+            "held_or_revalidation": 2513,
+            "no_independent_semantic_plan": 3359,
+            "not_designated_proof": 6,
+            "promoted": 1,
+            "replayed": 8
+          },
+          "sectors": {
+            "aviation": {
+              "awaiting_owner_activation": 1,
+              "deferred_cycle_capacity": 7,
+              "held_or_revalidation": 368,
+              "no_independent_semantic_plan": 401,
+              "not_designated_proof": 6,
+              "replayed": 7
+            },
+            "banking": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 303,
+              "no_independent_semantic_plan": 460
+            },
+            "energy": {
+              "deferred_cycle_capacity": 6,
+              "held_or_revalidation": 489,
+              "no_independent_semantic_plan": 738
+            },
+            "government": {
+              "deferred_cycle_capacity": 1,
+              "held_or_revalidation": 478,
+              "no_independent_semantic_plan": 728
+            },
+            "technology": {
+              "deferred_cycle_capacity": 1,
+              "held_or_revalidation": 422,
+              "no_independent_semantic_plan": 533,
+              "promoted": 1,
+              "replayed": 1
+            },
+            "telecommunications": {
+              "deferred_cycle_capacity": 2,
+              "held_or_revalidation": 453,
+              "no_independent_semantic_plan": 499
+            }
+          }
+        }
+      ]
+    },
+    {
+      "run": 53321674151,
+      "job": 165131637026,
+      "conclusion": "success",
+      "aggregates": [
+        {
+          "attempted": 10,
+          "authority": "existing server decides; no source or scope grants",
+          "outcomes": {
+            "deferred_cycle_capacity": 26,
+            "held_or_revalidation": 2513,
+            "hold_or_denied": 5,
+            "no_independent_semantic_plan": 3359,
+            "promoted": 2,
+            "replayed": 3
+          },
+          "sectors": {
+            "aviation": {
+              "deferred_cycle_capacity": 18,
+              "held_or_revalidation": 368,
+              "hold_or_denied": 3,
+              "no_independent_semantic_plan": 401
+            },
+            "banking": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 303,
+              "no_independent_semantic_plan": 460
+            },
+            "energy": {
+              "deferred_cycle_capacity": 2,
+              "held_or_revalidation": 489,
+              "no_independent_semantic_plan": 738,
+              "promoted": 1,
+              "replayed": 3
+            },
+            "government": {
+              "deferred_cycle_capacity": 1,
+              "held_or_revalidation": 478,
+              "no_independent_semantic_plan": 728
+            },
+            "technology": {
+              "held_or_revalidation": 422,
+              "hold_or_denied": 2,
+              "no_independent_semantic_plan": 533,
+              "promoted": 1
+            },
+            "telecommunications": {
+              "deferred_cycle_capacity": 2,
+              "held_or_revalidation": 453,
+              "no_independent_semantic_plan": 499
+            }
+          }
+        }
+      ]
+    },
+    {
+      "run": 53321844136,
+      "job": 165132186255,
+      "conclusion": "success",
+      "aggregates": [
+        {
+          "attempted": 6,
+          "authority": "existing server decides; no source or scope grants",
+          "outcomes": {
+            "deferred_cycle_capacity": 30,
+            "held_or_revalidation": 2513,
+            "no_independent_semantic_plan": 3359,
+            "promoted": 3,
+            "replayed": 3
+          },
+          "sectors": {
+            "aviation": {
+              "deferred_cycle_capacity": 18,
+              "held_or_revalidation": 368,
+              "no_independent_semantic_plan": 401,
+              "promoted": 3
+            },
+            "banking": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 303,
+              "no_independent_semantic_plan": 460
+            },
+            "energy": {
+              "deferred_cycle_capacity": 4,
+              "held_or_revalidation": 489,
+              "no_independent_semantic_plan": 738,
+              "replayed": 2
+            },
+            "government": {
+              "held_or_revalidation": 478,
+              "no_independent_semantic_plan": 728,
+              "replayed": 1
+            },
+            "technology": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 422,
+              "no_independent_semantic_plan": 533
+            },
+            "telecommunications": {
+              "deferred_cycle_capacity": 2,
+              "held_or_revalidation": 453,
+              "no_independent_semantic_plan": 499
+            }
+          }
+        }
+      ]
+    },
+    {
+      "run": 53322027821,
+      "job": 165132760498,
+      "conclusion": "success",
+      "aggregates": [
+        {
+          "attempted": 6,
+          "authority": "existing server decides; no source or scope grants",
+          "outcomes": {
+            "deferred_cycle_capacity": 26,
+            "held_or_revalidation": 2513,
+            "hold_or_denied": 2,
+            "independent_review_hold": 4,
+            "no_independent_semantic_plan": 3359,
+            "promoted": 3,
+            "replayed": 1
+          },
+          "sectors": {
+            "aviation": {
+              "deferred_cycle_capacity": 14,
+              "held_or_revalidation": 368,
+              "hold_or_denied": 2,
+              "independent_review_hold": 4,
+              "no_independent_semantic_plan": 401,
+              "promoted": 1
+            },
+            "banking": {
+              "held_or_revalidation": 303,
+              "no_independent_semantic_plan": 460,
+              "promoted": 2,
+              "replayed": 1
+            },
+            "energy": {
+              "deferred_cycle_capacity": 6,
+              "held_or_revalidation": 489,
+              "no_independent_semantic_plan": 738
+            },
+            "government": {
+              "deferred_cycle_capacity": 1,
+              "held_or_revalidation": 478,
+              "no_independent_semantic_plan": 728
+            },
+            "technology": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 422,
+              "no_independent_semantic_plan": 533
+            },
+            "telecommunications": {
+              "deferred_cycle_capacity": 2,
+              "held_or_revalidation": 453,
+              "no_independent_semantic_plan": 499
+            }
+          }
+        }
+      ]
+    },
+    {
+      "run": 53322270875,
+      "job": 165133544221,
+      "conclusion": "success",
+      "aggregates": [
+        {
+          "attempted": 10,
+          "authority": "existing server decides; no source or scope grants",
+          "outcomes": {
+            "deferred_cycle_capacity": 26,
+            "held_or_revalidation": 2513,
+            "hold_or_denied": 8,
+            "no_independent_semantic_plan": 3359,
+            "promoted": 1,
+            "replayed": 1
+          },
+          "sectors": {
+            "aviation": {
+              "deferred_cycle_capacity": 13,
+              "held_or_revalidation": 368,
+              "hold_or_denied": 8,
+              "no_independent_semantic_plan": 401
+            },
+            "banking": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 303,
+              "no_independent_semantic_plan": 460
+            },
+            "energy": {
+              "deferred_cycle_capacity": 6,
+              "held_or_revalidation": 489,
+              "no_independent_semantic_plan": 738
+            },
+            "government": {
+              "deferred_cycle_capacity": 1,
+              "held_or_revalidation": 478,
+              "no_independent_semantic_plan": 728
+            },
+            "technology": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 422,
+              "no_independent_semantic_plan": 533
+            },
+            "telecommunications": {
+              "held_or_revalidation": 453,
+              "no_independent_semantic_plan": 499,
+              "promoted": 1,
+              "replayed": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "run": 53322475078,
+      "job": 165134203297,
+      "conclusion": "failure",
+      "aggregates": [
+        {
+          "attempted": 10,
+          "authority": "existing server decides; no source or scope grants",
+          "outcomes": {
+            "deferred_cycle_capacity": 26,
+            "held_or_revalidation": 2513,
+            "hold_or_denied": 10,
+            "no_independent_semantic_plan": 3359
+          },
+          "sectors": {
+            "aviation": {
+              "deferred_cycle_capacity": 18,
+              "held_or_revalidation": 368,
+              "hold_or_denied": 3,
+              "no_independent_semantic_plan": 401
+            },
+            "banking": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 303,
+              "no_independent_semantic_plan": 460
+            },
+            "energy": {
+              "deferred_cycle_capacity": 2,
+              "held_or_revalidation": 489,
+              "hold_or_denied": 4,
+              "no_independent_semantic_plan": 738
+            },
+            "government": {
+              "deferred_cycle_capacity": 1,
+              "held_or_revalidation": 478,
+              "no_independent_semantic_plan": 728
+            },
+            "technology": {
+              "held_or_revalidation": 422,
+              "hold_or_denied": 3,
+              "no_independent_semantic_plan": 533
+            },
+            "telecommunications": {
+              "deferred_cycle_capacity": 2,
+              "held_or_revalidation": 453,
+              "no_independent_semantic_plan": 499
+            }
+          }
+        }
+      ]
+    },
+    {
+      "run": 53322672598,
+      "job": 165134823140,
+      "conclusion": "failure",
+      "aggregates": [
+        {
+          "attempted": 6,
+          "authority": "existing server decides; no source or scope grants",
+          "outcomes": {
+            "deferred_cycle_capacity": 30,
+            "held_or_revalidation": 2513,
+            "hold_or_denied": 6,
+            "no_independent_semantic_plan": 3359
+          },
+          "sectors": {
+            "aviation": {
+              "deferred_cycle_capacity": 18,
+              "held_or_revalidation": 368,
+              "hold_or_denied": 3,
+              "no_independent_semantic_plan": 401
+            },
+            "banking": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 303,
+              "no_independent_semantic_plan": 460
+            },
+            "energy": {
+              "deferred_cycle_capacity": 4,
+              "held_or_revalidation": 489,
+              "hold_or_denied": 2,
+              "no_independent_semantic_plan": 738
+            },
+            "government": {
+              "held_or_revalidation": 478,
+              "hold_or_denied": 1,
+              "no_independent_semantic_plan": 728
+            },
+            "technology": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 422,
+              "no_independent_semantic_plan": 533
+            },
+            "telecommunications": {
+              "deferred_cycle_capacity": 2,
+              "held_or_revalidation": 453,
+              "no_independent_semantic_plan": 499
+            }
+          }
+        }
+      ]
+    },
+    {
+      "run": 53322825715,
+      "job": 165135304473,
+      "conclusion": "success",
+      "aggregates": [
+        {
+          "attempted": 6,
+          "authority": "existing server decides; no source or scope grants",
+          "outcomes": {
+            "deferred_cycle_capacity": 26,
+            "held_or_revalidation": 2513,
+            "hold_or_denied": 5,
+            "independent_review_hold": 4,
+            "no_independent_semantic_plan": 3359,
+            "replayed": 1
+          },
+          "sectors": {
+            "aviation": {
+              "deferred_cycle_capacity": 14,
+              "held_or_revalidation": 368,
+              "hold_or_denied": 2,
+              "independent_review_hold": 4,
+              "no_independent_semantic_plan": 401,
+              "replayed": 1
+            },
+            "banking": {
+              "held_or_revalidation": 303,
+              "hold_or_denied": 3,
+              "no_independent_semantic_plan": 460
+            },
+            "energy": {
+              "deferred_cycle_capacity": 6,
+              "held_or_revalidation": 489,
+              "no_independent_semantic_plan": 738
+            },
+            "government": {
+              "deferred_cycle_capacity": 1,
+              "held_or_revalidation": 478,
+              "no_independent_semantic_plan": 728
+            },
+            "technology": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 422,
+              "no_independent_semantic_plan": 533
+            },
+            "telecommunications": {
+              "deferred_cycle_capacity": 2,
+              "held_or_revalidation": 453,
+              "no_independent_semantic_plan": 499
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "prior_route_review": {
+    "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+    "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-energy-and-aviation-certification-source-semantic-route-review.json",
+    "blob": "a3b6838b4c4d6184440a019ede5f8c55e4d4757f"
+  },
+  "qualification": "No researcher generated Source/semantic authority. Literal prior finite category and current exact ENAC path scan, not proof of live source registration, access, canonical model or certification.",
+  "current_original_source_routes": [
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-UKT-ARIA-S-ARA26",
+      "url": "https://assets.publishing.service.gov.uk/media/6a50b4d8a4890e65cce64cab/ARIA_AR_2026_WEB_Interactivity_Fully_Certified_-_9_Jul_26.pdf",
+      "sha256": "5ebeb9ad45f12c0c8201387500674afc9620cba52f2851346add0ec3a0789599",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-UKT-ARIA-S-ARA25",
+      "url": "https://assets.publishing.service.gov.uk/media/686f6ebe2cfe301b5fb67987/27888_ARIA_AnnualReport_2024-25_WEB.pdf",
+      "sha256": "fb87a6f4d16fbd0ba12ca2d8261fd6da02b32b928ae064d81d306eec40e752bc",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-UKT-ARIA-S-ARA24",
+      "url": "https://assets.publishing.service.gov.uk/media/66a388fa0808eaf43b50d7eb/aria-annual-report-and-accounts-2023-24.pdf",
+      "sha256": "ca06e854926d8d660bc5972a65c5d39c4ca1bda613e0fb66e44d9954efa0697b",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S01",
+      "url": "https://www.gleif.org/en/meta/lei-data-terms-of-use",
+      "sha256": "db3d129a120c75057c29142c6b8e7e044c9d8752d402be98d1dd2c1ff26b9d2b",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S02",
+      "url": "https://api.gleif.org/api/v1/lei-records/2138001S47XKWIB7TH90",
+      "sha256": "a127eca198c3e74f8cf64adfb7181512ec3acb4364d4d5fb07992548b334f416",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S03",
+      "url": "https://api.gleif.org/api/v1/lei-records/213800QMTDYZ56UF6Y43",
+      "sha256": "01118b846d8a80952e10044ea90d4a0e8270964556cd0d09e1343ec3e06ff6bc",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S04",
+      "url": "https://api.gleif.org/api/v1/lei-records/2138001S47XKWIB7TH90/direct-parent-reporting-exception",
+      "sha256": "bd930ec2aa0a2ec98aff0269fcb60038c7b23f102287557807319e9edf36d2d4",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S05",
+      "url": "https://api.gleif.org/api/v1/lei-records/2138001S47XKWIB7TH90/ultimate-parent-reporting-exception",
+      "sha256": "bc7ad31f924b03d7754ad99a98ae0bfa1d9e02a948e1cb6de7cb27e4f2e8fc17",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S06",
+      "url": "https://api.gleif.org/api/v1/lei-records/213800QMTDYZ56UF6Y43/direct-parent-reporting-exception",
+      "sha256": "e0e6f5f99abe434736617add0b4c23728a2521675b38c44db79b77f4a35c8bf4",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S07",
+      "url": "https://api.gleif.org/api/v1/lei-records/213800QMTDYZ56UF6Y43/ultimate-parent-reporting-exception",
+      "sha256": "c3135823fb0685a2afcaba50de9990c182017482cb9cccd00a34685c3b9bdf22",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S08",
+      "url": "https://api.gleif.org/api/v1/lei-records/2138001S47XKWIB7TH90/direct-child-relationships",
+      "sha256": "e55edb2941ab190f4da8e9fdb72cd06652fb015a6859fb2d1bb8339695022989",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S09",
+      "url": "https://api.gleif.org/api/v1/lei-records/2138001S47XKWIB7TH90/ultimate-child-relationships",
+      "sha256": "9e643126c551ff138c01d64a94266ca1a9f85f27eb732fdd88bd6170802ed109",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S10",
+      "url": "https://api.gleif.org/api/v1/lei-records/2138001S47XKWIB7TH90/direct-children",
+      "sha256": "9f6cfc967efa08322a875c7049a7ef42673b030b15fef645bdbdfcba26d7d339",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S11",
+      "url": "https://api.gleif.org/api/v1/lei-records/213800QMTDYZ56UF6Y43/field-modifications",
+      "sha256": "dfcb778645238ed00b64e5f8513cbea14032817924086ad83d66e78d7110906e",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S12",
+      "url": "https://www.gov.uk/government/publications/business-payment-practices-and-performance-reporting-requirements/duty-to-report-guidance-to-reporting-on-payment-practices-and-performance",
+      "sha256": "25a6ecb996583cfdcc3fce0fe659cca4c3caeb1dfecb38e792ff44aa59c1be59",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S13",
+      "url": "https://check-payment-practices.service.gov.uk/report/117776/",
+      "sha256": "8867e9e06594a176bcf6eda1dd9336fcdb0e7bb4a03e1c1e0ed617240a53cf6c",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S14",
+      "url": "https://check-payment-practices.service.gov.uk/report/110870/",
+      "sha256": "fb7169f036bf25fefff41121286ca2ae77a8e7591af5aca3121e0eb8d3d63df6",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S15",
+      "url": "https://check-payment-practices.service.gov.uk/report/104202/",
+      "sha256": "c65d9ac5a00226b928f97bf42a51ab490504fe6f6042be18f97582bad1470319",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S16",
+      "url": "https://check-payment-practices.service.gov.uk/report/117778/",
+      "sha256": "1b049475ff2918c28cdbe967e9e398bf73dc44f1b96b531b8e74c7fa6507cd74",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S17",
+      "url": "https://check-payment-practices.service.gov.uk/report/110875/",
+      "sha256": "f44b01c9cd79422ef4546ba496d6dfd7bc28c9c86417c11b98e1163071490c0c",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S18",
+      "url": "https://check-payment-practices.service.gov.uk/report/104224/",
+      "sha256": "ae147f4cfe928a9c5a6aa9274c364f4cd45252fc67c839cfdf8ddaa3699368f3",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S19",
+      "url": "https://check-payment-practices.service.gov.uk/report/117525/",
+      "sha256": "62e13915384285cbb2f0af17170e8da63144e0a9b686f491bafb072712e9870e",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S20",
+      "url": "https://check-payment-practices.service.gov.uk/report/111064/",
+      "sha256": "155d2e6249f35e7a9c5c40b0db728c271f813563b6e98fedf59e23f594d96a51",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S21",
+      "url": "https://check-payment-practices.service.gov.uk/report/103764/",
+      "sha256": "d0953dd01cf97a565a181000d884b9f4707fe47bd7e54529b8999d80b595415f",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S22",
+      "url": "https://check-payment-practices.service.gov.uk/report/117526/",
+      "sha256": "abd5defee0d846bf655744644fb014de8ec55bb7368956a3dee86e51bf12d2c8",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S23",
+      "url": "https://check-payment-practices.service.gov.uk/report/111083/",
+      "sha256": "5751d24ea21dd7c73209082815b1e61607acd5ee2a99d5e779f46bff22b73c23",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-EZJ-S24",
+      "url": "https://check-payment-practices.service.gov.uk/report/104245/",
+      "sha256": "2483daf538881c8a2a588e0bfa81fb6345eae2b22e39969470c14801dd44b65a",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-UKA-S01",
+      "url": "https://www.transport.gov.scot/media/43126/transport-scotland-finance-year-end-2017-18-section-70-final-report.pdf",
+      "sha256": "859ff8cf1714bf304d837fc80243d87c27ce623eb97587527ef6a0e7cd285f75",
+      "literal_finite_source_category_prefixes": [
+        "groe-transport-scotland-section70"
+      ],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-UKA-S02",
+      "url": "https://www.transport.gov.scot/media/44992/transport-scotland-finance-year-end-2018-19-section-70-final-report.pdf",
+      "sha256": "cc43e05fbf207d2f1c8af5b24611b85677b6cb9238fa163b37aba39b71cf7f99",
+      "literal_finite_source_category_prefixes": [
+        "groe-transport-scotland-section70"
+      ],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-UKA-S03",
+      "url": "https://www.transport.gov.scot/media/48068/transport-scotland-finance-year-end-2019-20-section-70-final-report.pdf",
+      "sha256": "335557081d218e106e7568f599c434385d816ec5330f574890ce158e4ae8d8f2",
+      "literal_finite_source_category_prefixes": [
+        "groe-transport-scotland-section70"
+      ],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-UKA-S04",
+      "url": "https://www.transport.gov.scot/media/50384/transport-scotland-finance-year-end-2020-21-section-70-final-report.pdf",
+      "sha256": "ecb20a6c591cbc0d34292de30c0e53703bd3643f6f06c6c1c7bdd5a53ea89124",
+      "literal_finite_source_category_prefixes": [
+        "groe-transport-scotland-section70"
+      ],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-UKA-S05",
+      "url": "https://www.transport.gov.scot/media/51993/transport-scotland-finance-year-end-2021-22-section-70-report.pdf",
+      "sha256": "625a4d1861ee17890a283f5a7bd00d1bfe599cbb2cfd2fe07c4a3d2579d6eab4",
+      "literal_finite_source_category_prefixes": [
+        "groe-transport-scotland-section70"
+      ],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-UKA-S06",
+      "url": "https://www.gov.scot/policies/taxes/air-departure-tax/",
+      "sha256": "9fe23600d1c0d59018b79f11b78a8e6e23a43fed5cb36a5fe10f3a9625cc4e88",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-UKA-S07",
+      "url": "https://www.gov.scot/publications/scottish-budget-2027-to-2028/pages/2/",
+      "sha256": "8d075e8070de65d0e243ea5d41545ef1b3111a12c890c00a6811658c4ed718b4",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-UKA-S08",
+      "url": "https://www.gov.scot/publications/scottish-budget-2027-2028-scottish-tax-ready-reckoners/pages/6/",
+      "sha256": "98f4dddc7aa042a1bb4e9a9cc4c7e1998dc3672e09d9dea20a6c0b0427aa7fa6",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-UKA-S09",
+      "url": "https://www.gov.scot/publications/business-regulatory-impact-assessment-air-departure-tax-administration-regulations/",
+      "sha256": "fb1ab7557d6fa54b9f4649e892ab979df91dd3e91f23494dfc8e741c26d26e4d",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-UKA-S10",
+      "url": "https://www.gov.scot/publications/business-regulatory-impact-assessment-air-departure-tax-highlands-islands-exemption/",
+      "sha256": "4846671087ef7bde565b4bf64d7fb77ba6040c67c68df834bee834020de962fe",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-UKA-S11",
+      "url": "https://www.gov.scot/publications/business-regulatory-impact-assessment-air-departure-tax-administration-regulations/pages/7/",
+      "sha256": "852de6f494a6bd689019c6f6b0f4ee38dccdcf74aa73306e3293dacb3896a937",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    },
+    {
+      "exact_new_ENAC_release_paths_match": false,
+      "source_id": "R132-UKA-S12",
+      "url": "https://www.gov.scot/publications/business-regulatory-impact-assessment-air-departure-tax-highlands-islands-exemption/pages/7/",
+      "sha256": "05af8d5eacf3f5073f70e173f6ef3d0266c6b16d745f3115d46c30ac1006815c",
+      "literal_finite_source_category_prefixes": [],
+      "literal_current_catalogue_url_sha_binding_indices": [],
+      "status": "candidate; independent Source/semantic authority not inferred"
+    }
+  ],
+  "retained_ENAC_stage_transition": "2027-01-02-run-132-technology-and-aviation-certification-retained-ENAC-stage-transition.json",
+  "candidate_whole_group_route_counts": {
+    "TEC": 0,
+    "EZJ": 0,
+    "UKA": 0
+  },
+  "held_originals": "Original rights, lifecycle, exact subject, period, basis and independent reviewer selectors preserved; no bypass, no fabricated equivalence."
+}

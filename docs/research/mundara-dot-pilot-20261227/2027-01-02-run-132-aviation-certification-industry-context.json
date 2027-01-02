@@ -1,0 +1,473 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R132-UKA-gap",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R132-UKA-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKA-S01",
+          "location": "PDF p2, scheme total row and original column Total (£); cover fiscal year; source/rights details in manifest"
+        }
+      ],
+      "text": "New source discovery (not admitted): FY2017-18 statutory Scottish regional air-service grant scheme reporting, Air Services – Air Discount Scheme Total: 8,400,707.88; Air Services - Route Development Total: 60,000.00. Original column Total (£); scheme scope separated. Original p2 explicitly states accrued expenditure basis and £ header. Route Development amount distinct from fare support; same £60,000 each year not duplicate period, no assumption of contract continuity. Named rows include Loganair, Eastern Airways UK and for Route Development United Airlines; no current contract or all-company revenue. Exact amount and complete unit-token boxes checked against current local extractor; independent Source and monetary plan not observed."
+    },
+    {
+      "id": "R132-UKA-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKA-S02",
+          "location": "PDF p2, scheme total row and original column Total (£); cover fiscal year; source/rights details in manifest"
+        }
+      ],
+      "text": "New source discovery (not admitted): FY2018-19 statutory Scottish regional air-service grant scheme reporting, Air Services – Air Discount Scheme Total: 9,816,250.75; Air Services - Route Development Total: 60,000.00. Original column Total (£); scheme scope separated. Original p2 explicitly states accrued expenditure basis and £ header. Route Development amount distinct from fare support; same £60,000 each year not duplicate period, no assumption of contract continuity. Named rows include Loganair, Eastern Airways UK and for Route Development United Airlines; no current contract or all-company revenue. Exact amount and complete unit-token boxes checked against current local extractor; independent Source and monetary plan not observed."
+    },
+    {
+      "id": "R132-UKA-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKA-S03",
+          "location": "PDF p2, scheme total row and original column Total 2019/20; cover fiscal year; source/rights details in manifest"
+        }
+      ],
+      "text": "New source discovery (not admitted): FY2019-20 statutory Scottish regional air-service grant scheme reporting, Air Services – Air Discount Scheme Total: 11,345,850.70; Air Services - Subsidised Air Services Total: 4,799,942.25. Original column Total 2019/20; scheme scope separated. Neither currency symbol nor explicit accrual basis is shown in original; preserve literal values only, no comparable GBP million claim. Do not infer cessation/contract state from a missing row or numerical equality."
+    },
+    {
+      "id": "R132-UKA-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKA-S04",
+          "location": "PDF p2, scheme total row and original column Total 2020/21; cover fiscal year; source/rights details in manifest"
+        }
+      ],
+      "text": "New source discovery (not admitted): FY2020-21 statutory Scottish regional air-service grant scheme reporting, Air Services – Air Discount Scheme Total: 3,212,785.86; Air Services - Subsidised Air Services Total: 4,976,439.53; Air Services - Route Development Fund Total: 700,000.00. Original column Total 2020/21; scheme scope separated. Neither currency symbol nor explicit accrual basis is shown in original; preserve literal values only, no comparable GBP million claim. Do not infer cessation/contract state from a missing row or numerical equality."
+    },
+    {
+      "id": "R132-UKA-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKA-S05",
+          "location": "PDF p2, scheme total row and original column Total 2021/22; cover fiscal year; source/rights details in manifest"
+        }
+      ],
+      "text": "New source discovery (not admitted): FY2021-22 statutory Scottish regional air-service grant scheme reporting, Air Services – Air Discount Scheme Total: 6,463,596.91; Air Services - Subsidised Air Services Total: 5,947,494.91; Air Services - Route Development Fund Total: 1,000,000.00. Original column Total 2021/22; scheme scope separated. No original currency or accounting-basis indicator. Critical source contradiction: printed Subsidised Air Services total includes Dundee City Council 703,732.00 labeled Route Development Fund with Loganair 5,243,762.91; next VisitScotland 1,000,000.00 separately forms Route Development Fund printed subtotal. No silent reclassification, recomputed total, inferred currency or cross-year comparison asserted."
+    },
+    {
+      "id": "R132-UKA-C06",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-06",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKA-S01",
+          "location": "PDF p2 literal amount and complete unit header; exact original PDF download URL"
+        },
+        {
+          "source_id": "R132-UKA-S02",
+          "location": "PDF p2 literal amount and complete unit header; exact original PDF download URL"
+        },
+        {
+          "source_id": "R132-UKA-S03",
+          "location": "PDF p2 literal amount and complete unit header; exact original PDF download URL"
+        },
+        {
+          "source_id": "R132-UKA-S04",
+          "location": "PDF p2 literal amount and complete unit header; exact original PDF download URL"
+        },
+        {
+          "source_id": "R132-UKA-S05",
+          "location": "PDF p2 literal amount and complete unit header; exact original PDF download URL"
+        }
+      ],
+      "text": "Five historical originals match the same statutory reporting mechanism as R123/R127 retained more recent years but exact legacy filenames differ from currently observed governing Source route template (category groe-transport-scotland-section70 uses transport-scotland-section-70-return-{fy}.pdf). Prefix does not authorise a revision. FY17/18 and FY18/19 amount and header evidence is exact: source selector returns the entire \"(£)\" token, not a supported standalone £ alias. FY19/20–21/22 no currency marker; FY21/22 scope conflict. HOLD all historical bundles for independent Source/semantic use. 12 exact totals captured, 0 atomic claims offered; do not use as a substitute for current evidence. R123/R127 FY22–26 and R81 modern context remain by reference only."
+    },
+    {
+      "id": "R132-UKA-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKA-S06",
+          "location": "Air Departure Tax; ADT rates and bands; Legislation"
+        },
+        {
+          "source_id": "R132-UKA-S07",
+          "location": "Chapter 2, Air Departure Tax Policy and Rates"
+        }
+      ],
+      "text": "Material planned jurisdiction/perimeter change: Scottish Government as-of 3 Dec 2026 reports Scotland ADT will replace APD for Scottish airport departures from 1 Apr 2027, administered by Revenue Scotland, with airlines/other aircraft operators the taxpayers. Tax per eligible passenger depends on final destination (including connected journeys) and class/seat characteristics, not domicile or airline registered office. Future rate policies align standard/premium with UK APD in 2027/28 and 2028/29; special/private jet rates planned to increase sharply in 2028/29. Not a current ADT receipt or proof of effective law/operator readiness. Do not infer scope breaks already applied to current HMRC observations."
+    },
+    {
+      "id": "R132-UKA-C08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-11",
+        "UKA-13",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKA-S10",
+          "location": "Executive summary: proposed exemption and qualifying connected flights; Objective"
+        },
+        {
+          "source_id": "R132-UKA-S06",
+          "location": "Highlands and Islands exemption"
+        }
+      ],
+      "text": "September impact assessment proposed standard-class, non-special aircraft exemptions: departures in Highlands and Islands with UK final destination, or departures from any Scottish airport ending in Highlands and Islands, including qualifying connections. December policy retains these routes. Distinguish proposed tax exemption, grant support/PSO/airport subsidy and passenger fare discount; no additive sum or realised benefit. Formal legal scope/effective-date exact original, individual itinerary applicability and actual outcomes remain HOLD."
+    },
+    {
+      "id": "R132-UKA-C09",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-02",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-17",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKA-S09",
+          "location": "Executive summary: Sectors affected, Anticipated impacts, Enforcement"
+        },
+        {
+          "source_id": "R132-UKA-S11",
+          "location": "6 Implementation plans; 6.1 Post implementation review"
+        }
+      ],
+      "text": "September assessment estimates approximately 50 registered commercial APD taxpayers in Scotland; no accurate occasional-returner count. This is not an operator census or independently complete role population. Revenue Scotland programme intended onboarding, systems, resources, guidance and monitoring. Tax return format may differ, authority expects relevant existing APD data to support returns; no actual onboarding or completed systems/operational capability assertion."
+    },
+    {
+      "id": "R132-UKA-C10",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-13",
+        "UKA-16",
+        "UKA-18",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKA-S08",
+          "location": "Areas of Uncertainty; Table 6; methodology"
+        },
+        {
+          "source_id": "R132-UKA-S07",
+          "location": "Table 2.09, BGA footnote"
+        }
+      ],
+      "text": "Critical observed evidence limitation from 3 Dec ready reckoners: Scottish Government says no available Scotland-specific outturn attributable to existing APD departures. Forecast uses assumptions on final destinations (2018 survey), UK-wide HMRC class proportions, less private-jet data, and omits behavioural response in ready-reckoner estimates. Explicitly hold independently verified Scottish APD comparator; never allocate all-UK receipts via guessed share or use future forecast as actual. Proposed ADT receipts/BGA/net forecast distinct from actual tax receipt and from airline turnover/GVA. Table 2.09 literal forecast positions retained separately."
+    },
+    {
+      "id": "R132-UKA-C11",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-13",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKA-S07",
+          "location": "Tables 2.07 and 2.08: per-passenger rate schedules by FY and band; Table 2.09 forecast"
+        }
+      ],
+      "text": "Future budget tax schedule and fiscal forecast only. E.g. 2027/28 domestic standard £8.26, Band B standard £105.33; 2028/29 private special rates are prospective. Exact 24 rate positions and 15 budget forecast/BGA/net positions in held-facts (dates, headings, signed display, units). They are announced future rates/forecasts, not actual accrued tax, service costs, assessed liabilities, certified evidence or atomic handoff. Do not add forecast net and gross positions."
+    },
+    {
+      "id": "R132-UKA-C12",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-06",
+        "UKA-07",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-15",
+        "UKA-16",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKA-S12",
+          "location": "6 Implementation plans; 6.1 Post implementation review"
+        }
+      ],
+      "text": "Explicit future evaluation planned: Scottish Government and Revenue Scotland intend to monitor service and passenger numbers to/from Highlands and Islands airports after exemption implementation, including 2027/28 and future years. This supplies a concrete review trigger and directional outcome metric, not an observed service result or causal relationship."
+    },
+    {
+      "id": "R132-UKA-C13",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-07",
+        "UKA-12",
+        "UKA-15",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKA-S09",
+          "location": "Executive summary: policy intended for secondary legislation"
+        },
+        {
+          "source_id": "R132-UKA-S06",
+          "location": "Legislation"
+        }
+      ],
+      "text": "Exact made legislative originals discovered but not acquired: SSI 2026/330 legislation.gov.uk/ssi/2026/330/pdfs/ssi_20260330_en.pdf, SSI 2026/333 legislation.gov.uk/ssi/2026/333/pdfs/ssi_20260333_en.pdf, SSI 2026/343 legislation.gov.uk/ssi/2026/343/made/data.htm all original GETs HTTP 503; Revenue Scotland ADT policy/rates pages HTTP 429. Source discovery only, no raw SHA invented. Independent legal state/Source and operational proof HOLD; government policy/assessment original statements above do not replace authoritative legal originals."
+    },
+    {
+      "id": "R132-UKA-C14",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKA-S08",
+          "location": "Areas of Uncertainty"
+        },
+        {
+          "source_id": "R132-UKA-S06",
+          "location": "Air Departure Tax and Highlands and Islands exemption"
+        },
+        {
+          "source_id": "R132-UKA-S05",
+          "location": "p2 scope anomaly in printed scheme total"
+        }
+      ],
+      "text": "A genuine future comparability break matters more than additional minor facts. Retained HMRC UK nationwide APD liabilities and cash receipts form historical UK measure; ADT is a distinct prospective Scottish authority and departure perimeter. Do not combine without independently validated aggregate/jurisdictional period reconciliation after first outturn. Likewise Scottish statutory scheme grants, HIAL operating subsidy/loans and ADS cash-cost disclosures are different payer/role/basis scopes. Do not sum them into aviation GVA or operator revenue. Exact 2021/22 source scope mismatch must be dispositioned separately from fiscal transition. No quantified forecast or causal pressure inferred."
+    },
+    {
+      "id": "R132-UKA-C15",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKA-S06",
+          "location": "Future effective transition and exemption sections"
+        },
+        {
+          "source_id": "R132-UKA-S08",
+          "location": "Areas of Uncertainty"
+        },
+        {
+          "source_id": "R132-UKA-S07",
+          "location": "Tables 2.07–2.09"
+        },
+        {
+          "source_id": "R132-UKA-S05",
+          "location": "p2 original reported scheme scope and labels"
+        }
+      ],
+      "text": "Post-independent review only: Landscape retain historical UK APD receipts/declared liabilities in distinct panels; add jurisdiction-transition marker 1 April 2027 (planned) and explicitly blank actual Scottish comparator until first verified outturn. No extrapolated ADT actual chart; optional scenario panel separately marked forecast after analytical approval. Inside distinguish Scottish Government policy, Revenue Scotland administration, airline operator tax reporting and recipient/service roles, and scheme payer/recipient grant handoff; do not imply signed contracts or complete population. Forces dated exemption and fiscal regime transition with actual vs intended states. Evidence drill-down source URL/digest/locator and scope-conflict annotations. No served graphic or mutation."
+    },
+    {
+      "id": "R132-UKA-C16",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "Prioritise independent accepted industry perimeter/materiality/atomic schedule and current live model plus served readback. Exact-source/semantic reviewers determine legal/source-operation eligibility for Scottish tax reports and old Section 70 originals, exact unit handling and FY2021/22 scope conflict. Recover official as-made legal instruments and implementation readback; verify actual canonical receipt/perimeter and later Scottish ADT outturn before comparative integration. Current R123/R127/131 retained evidence stays navigation only, no duplicate offer, no independent acceptance or certification assertion."
+    }
+  ]
+}

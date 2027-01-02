@@ -1,0 +1,899 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R132-UKT-ARIA",
+  "group_links": [
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2026-ACCRUAL",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2025-ACCRUAL",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2024-ACCRUAL",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2026-CASH",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-14",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2025-CASH",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-14",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2024-CASH",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-14",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2026-STOCK",
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-14",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2026-FTE-AVERAGE",
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-06",
+        "UKT-07",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2025-FTE-AVERAGE",
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-06",
+        "UKT-07",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2024-FTE-AVERAGE-FIRST-PERIOD",
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-06",
+        "UKT-07",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2024-FTE-AVERAGE-12M",
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-06",
+        "UKT-07",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2026-FTE-AT-DATE",
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-06",
+        "UKT-07",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2025-FTE-AT-DATE",
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-06",
+        "UKT-07",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2024-FTE-AT-DATE",
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-06",
+        "UKT-07",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2026-RD-PROGRAMMES",
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2025-RD-PROGRAMMES",
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2026-OTHER-OPERATING-NOTE",
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-14",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2025-OTHER-OPERATING-NOTE",
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-14",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    },
+    {
+      "group_id": "R132-UKT-ARIA-G-FY2024-OTHER-OPERATING-NOTE",
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-14",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R132-UKT-ARIA-C-IDENTITY-ROLE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-15",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA26",
+          "location": "PDF physical pp3,10,29,50,62,65 (printed pp8,27,48,60,63 where numbered): purpose, sponsor, governance, Act, notes 4 and 11"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA25",
+          "location": "PDF physical pp3,10,25,60: prior identity, role and sponsor"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA24",
+          "location": "PDF physical pp3,10,23,55: first public-body period and sponsor"
+        }
+      ],
+      "text": "ARIA is the Advanced Research and Invention Agency, an independent arm’s-length non-departmental public body sponsored by the Department for Science, Innovation and Technology (DSIT). Its legal reporting duty is identified in the documents under the Advanced Research and Invention Agency Act 2022. It funds/manages research, including scientific and technology-related programmes, rather than selling a product or being a private technology vendor. This is a proposed cross-industry innovation-funder role in the existing UK Technology Twin, not a new standalone enterprise Twin, current canonical entity ID, exclusive sector participant or legal interpretation beyond the reports. Funding activities span domains and non-UK research recipients."
+    },
+    {
+      "id": "R132-UKT-ARIA-C-ACCOUNTABILITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-05",
+        "UKT-07",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA26",
+          "location": "PDF physical pp10,13,31,33–36,50,53,56 (printed pp8,11,29,31–34,48,51,54): milestones, roles, Accounting Officer, audited financial position"
+        }
+      ],
+      "text": "As reported in the FY26 original: second cohort of Programme Directors joined in April 2025; first CTO Antony Rowstron joined in June 2025; transition to Chief AI Scientist is described in the Executive Team section. Kathleen Fisher became CEO and Accounting Officer on 2 February 2026; the financial position and C&AG certificate dated 8 July 2026 evidence reporting accountability. Pippy James moved to Deputy CEO with R&D portfolio remit; Clara Zabludowsky’s communications role starts April 2026, after FY26 close. The report describes recruiting CFO/COO and introducing translation/science/technology roles; these are not proven filled. Audit opinion on FY26 financial statements and regularity is unmodified, and C&AG had no observations to report. None of these statements establishes who holds roles on 2 January 2027 or independent CIOS assessment."
+    },
+    {
+      "id": "R132-UKT-ARIA-C-ROLE-ECOLOGY",
+      "kind": "analysis",
+      "group_ids": [
+        "R132-UKT-ARIA-G-FY2026-ACCRUAL",
+        "R132-UKT-ARIA-G-FY2025-ACCRUAL",
+        "R132-UKT-ARIA-G-FY2024-ACCRUAL",
+        "R132-UKT-ARIA-G-FY2026-CASH",
+        "R132-UKT-ARIA-G-FY2025-CASH",
+        "R132-UKT-ARIA-G-FY2024-CASH",
+        "R132-UKT-ARIA-G-FY2026-RD-PROGRAMMES",
+        "R132-UKT-ARIA-G-FY2025-RD-PROGRAMMES",
+        "R132-UKT-ARIA-G-FY2026-OTHER-OPERATING-NOTE",
+        "R132-UKT-ARIA-G-FY2025-OTHER-OPERATING-NOTE",
+        "R132-UKT-ARIA-G-FY2024-OTHER-OPERATING-NOTE"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-16",
+        "UKT-18",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA26",
+          "location": "PDF physical pp10,13,17,18,61,62,65: funding model, distribution, programme expenditure and dependencies"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA25",
+          "location": "PDF physical pp56–57,60: programme support and related parties"
+        }
+      ],
+      "text": "Proposed role chain: DSIT grant-in-aid → ARIA programme directors, corporate assurance and partner expertise → grants/contracts and directly attributable programme delivery → recipient research/translation → possible later commercialisation. Only the accounting, named relationship and reported milestone portions are factual; technical success, downstream market adoption, user/customer conversion and economic contribution require separate evidence. ARIA funding must not be added to HMRC R&D tax expenditure, recipient R&D expenditure or DSIT consolidated spending as if each were independent UK Technology GVA. Distinguish sponsor/payer, award administrator, recipient, supplier and ultimate user. Material scientific research may fall outside commercial technology classifications. No accepted role census or economic boundary inferred."
+    },
+    {
+      "id": "R132-UKT-ARIA-C-ANNUAL-ECONOMICS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R132-UKT-ARIA-G-FY2026-ACCRUAL",
+        "R132-UKT-ARIA-G-FY2025-ACCRUAL",
+        "R132-UKT-ARIA-G-FY2024-ACCRUAL",
+        "R132-UKT-ARIA-G-FY2026-CASH",
+        "R132-UKT-ARIA-G-FY2025-CASH",
+        "R132-UKT-ARIA-G-FY2024-CASH",
+        "R132-UKT-ARIA-G-FY2026-STOCK",
+        "R132-UKT-ARIA-G-FY2026-RD-PROGRAMMES",
+        "R132-UKT-ARIA-G-FY2025-RD-PROGRAMMES",
+        "R132-UKT-ARIA-G-FY2026-OTHER-OPERATING-NOTE",
+        "R132-UKT-ARIA-G-FY2025-OTHER-OPERATING-NOTE",
+        "R132-UKT-ARIA-G-FY2024-OTHER-OPERATING-NOTE"
+      ],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA26",
+          "location": "PDF physical pp17,18,55–58,59–62: actual expenditure, signed accounts, accounting policies, detailed R&D"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA25",
+          "location": "PDF physical pp50–53,56–57: annual accounts and programme notes"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA24",
+          "location": "PDF physical pp47–50,53: first reporting interval and notes"
+        }
+      ],
+      "text": "Exact whole statutory-body expenditure totals £152.260m from FY26 annual signed statements versus £30.725m FY25; prior first FY24 span is £8.576m over 25 January 2023–31 March 2024 (not a full-year comparator). Actual FY26 R&D expenditure is £128.471m versus £16.517m FY25. Grant-in-aid is financing cash flow (£137.532m FY26, £31.500m FY25, £9.375m first interval), not sales. FY26 cash and cash equivalents at year-end £13.059m. FY26 statement records total assets £22.395m, signed current liabilities £(35.549)m and total equity £(13.154)m. Going-concern note reports FY27 grant-in-aid approval; no guarantee of subsequent allocations and no inference of private firm solvency/valuation. Source values are published in £000 and normalized exactly as displayed; no unrounded pounds inferred. General cost and detailed cost totals reconcile and are not additive. Historical equity series held separately."
+    },
+    {
+      "id": "R132-UKT-ARIA-C-PROGRAMME-RD",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R132-UKT-ARIA-G-FY2026-RD-PROGRAMMES",
+        "R132-UKT-ARIA-G-FY2025-RD-PROGRAMMES"
+      ],
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA26",
+          "location": "PDF physical p62/printed p60, Note 4; pp10,13,17 and 18 context"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA25",
+          "location": "PDF physical p57/printed p55, Note 4"
+        }
+      ],
+      "text": "The Note 4 cost breakdown reports FY26 programme expenditure, including Mathematics for Safe AI £14.554m, Nature Computes Better £23.128m and Smarter Robot Bodies £16.894m, with separate broader research programmes across climate, biology, engineering, AI and robotics. The opportunity-space subtotal £109.251m and Activation Partners £17.669m plus AI Scientist £1.521m and Other £0.030m reconcile the reported £128.471m R&D total. FY25 original shows five programme values, Activation Partners, Other and total; climate/weather and programmable-plants displays are em dashes, not assumed zero. Programme spend is third-party awards plus directly attributable delivery costs, not solely grant cash, annual award value, deployment, product revenue, investment return or qualified opportunity. The full exact numeric table is in the typed whole groups and detailed selectors; the prior first period has no R&D row in original accrual statement."
+    },
+    {
+      "id": "R132-UKT-ARIA-C-WORKFORCE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R132-UKT-ARIA-G-FY2026-FTE-AVERAGE",
+        "R132-UKT-ARIA-G-FY2025-FTE-AVERAGE",
+        "R132-UKT-ARIA-G-FY2024-FTE-AVERAGE-FIRST-PERIOD",
+        "R132-UKT-ARIA-G-FY2024-FTE-AVERAGE-12M",
+        "R132-UKT-ARIA-G-FY2026-FTE-AT-DATE",
+        "R132-UKT-ARIA-G-FY2025-FTE-AT-DATE",
+        "R132-UKT-ARIA-G-FY2024-FTE-AT-DATE"
+      ],
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-06",
+        "UKT-07",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA26",
+          "location": "PDF physical pp46–47/printed pp44–45, Staff report audited FTE tables"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA25",
+          "location": "PDF physical p42/printed p40, Staff report audited FTE"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA24",
+          "location": "PDF physical p39/printed p34, Staff report audited FTE and headcount"
+        }
+      ],
+      "text": "Audited annual average FTE FY26 71.4, FY25 42.7, initial 25 January 2023–31 March 2024 period 22.3; distinct comparable 12-month average FY24 25.3. Exact point-in-time audited FTE separately 81.5 (31 March 2026), 50.3 (31 March 2025), 35.8 (31 March 2024). The four components (permanent, fixed-term, secondee and temporary/contractor FTE) exactly sum each displayed total; component original selectors retained context-only (pinned structured vocabulary supports total workforce_fte; no invented category predicates in typed lane). Staffing/headcount and FTE are not equivalent: non-audited FY26 headcount table reports 86; FY25 53 and FY24 37 in corresponding tables. Workforce expansion accompanies annual R&D portfolio ramp but does not prove productivity, UK sector workforce or current job quantities. First-period total and 12-month average must not be conflated."
+    },
+    {
+      "id": "R132-UKT-ARIA-C-RECIPIENT-SCOPE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-05",
+        "UKT-07",
+        "UKT-09",
+        "UKT-10",
+        "UKT-13",
+        "UKT-14",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA26",
+          "location": "PDF physical p18/printed p16, Where and who we funded by value; chart footnotes and period"
+        }
+      ],
+      "text": "FY26 funding awarded by value (1 April 2025–31 March 2026) is reported by recipient classes: companies 21.4%, individuals 0.3%, not-for-profit 28.5%, public sector organisations 11.5%, universities 38.3%; of company funding, 85.0% went to SMEs. Geographic allocation: East of England 27.6%, London 31.5%, Non-UK 14.6%, North East 0.7%, North West 8.9%, Scotland 1.9%, South East 8.5%, South West 2.2%, West Midlands 1.0%, Yorkshire and the Humber 3.1%. The display says awarded value (not number of awardees, spend, turnover, economic output or employment), with rounding; country lists and exact eligible recipient IDs not compiled. Non-UK allocation precludes treating all ARIA funding as UK industry contribution. Context only: no supported independent semantic axis or accepted region/recipient population, no invented absolute denominator. No ranking of sector participants inferred."
+    },
+    {
+      "id": "R132-UKT-ARIA-C-SERVICE-DEPENDENCIES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R132-UKT-ARIA-G-FY2026-OTHER-OPERATING-NOTE",
+        "R132-UKT-ARIA-G-FY2025-OTHER-OPERATING-NOTE",
+        "R132-UKT-ARIA-G-FY2024-OTHER-OPERATING-NOTE"
+      ],
+      "requirement_ids": [
+        "UKT-05",
+        "UKT-07",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-20",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA26",
+          "location": "PDF physical pp13,46,61–62,65/printed pp11,44,59–60,63: outsourced operating partners, pension administrator, other operating cost note, related party Note 11"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA25",
+          "location": "PDF physical pp56,60/printed pp54,58: outsourced partner and related party notes"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA24",
+          "location": "PDF physical pp53,55/printed pp48,50: operating partners; related party note"
+        }
+      ],
+      "text": "ARIA reports materially used outsourced programme management and communications expertise supporting preparation/delivery of research funding awards, plus IT and legal/professional support costs. Note 3 FY26: IT £1.494m vs FY25 £0.974m, programme management £2.333m vs £1.465m; these are expense categories, not named supplier contract values. Named related-party grant transactions FY26 include Natural Environment Research Council and National Physical Laboratory within the report’s DSIT-group description; amounts not disclosed. FY25 related-party transactions including Innovate UK concern information technology and secondees. FY24 related-party transactions including Innovate UK and UK Space Agency supported launch via IT/secondments. FY26 staff report names Smart Pension as scheme manager; no price, expiry, exclusivity or ongoing current contract beyond reported period. Do not infer exclusive suppliers, exact bilateral counterparties for every named group entity, procurement demand or buyer intent. Exact identities and typed directional edges require separate evidence/independent binding."
+    },
+    {
+      "id": "R132-UKT-ARIA-C-MILESTONES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R132-UKT-ARIA-G-FY2026-RD-PROGRAMMES",
+        "R132-UKT-ARIA-G-FY2025-RD-PROGRAMMES"
+      ],
+      "requirement_ids": [
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA26",
+          "location": "PDF physical pp10,13,17,62/printed pp8,11,15,60: dated milestones, operating model and programme actuals"
+        }
+      ],
+      "text": "FY26 report dates the joining of the second Programme Director cohort in April 2025, launch of first Cohort 2 opportunity space and first seed-project completions in May 2025, and signed collaboration agreement with UK AI Safety Institute in July 2025; named inaugural Encode: AI for Science Fellows were announced in July. These are publisher-reported milestones, not independently verified contract text, measured AI safety outcomes, technology deployment or regulatory obligation. No signed terms, workload volumes or commercial renewal status supplied. Pinned requirements still need exact upstream Act/standards and original agreement/award documents where applicable."
+    },
+    {
+      "id": "R132-UKT-ARIA-C-CONTRACT-COMMITMENTS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-14",
+        "UKT-16",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA26",
+          "location": "PDF physical p65/printed p63, Note 9; p17/printed p15 active funding agreements"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA25",
+          "location": "PDF physical p60/printed p58, Note 9"
+        }
+      ],
+      "text": "FY26 active multi-year research and development funding agreements total £514.1m as of 31 March 2026, vs £295.0m/£295m FY25. Contracts permit termination of future payments with 60 days notice; FY26 remaining commitments shown £202.878m not later than one year, £167.529m later than one but not later than five years, dash later than five, total £370.407m. FY25 comparable amounts £111.263m, £166.884m, dash, total £278.148m; component sum differs by £0.001m, preserve original published rounded total, do not adjust. Both exclude R&D expenditure already incurred; FReM note explains not considered non-cancellable. These are actual disclosure of contractual future payment commitments—not actual spend, pipeline opportunity, contract-by-counterparty population or forecast delivery. The remaining contractual magnitudes/dash have exact original selectors in detailed context. Separately reported license-to-occupy obligations at 31 March 2026 £2.559m, vs FY25 £4.865m (license and event-space hire), not capital commitments, named landlord or demonstrated demand. Source/semantic future-commitment treatment must be independently reviewed; contextual only."
+    },
+    {
+      "id": "R132-UKT-ARIA-C-PERIOD-CONFLICT",
+      "kind": "exception",
+      "group_ids": [
+        "R132-UKT-ARIA-G-FY2026-ACCRUAL",
+        "R132-UKT-ARIA-G-FY2025-ACCRUAL",
+        "R132-UKT-ARIA-G-FY2024-ACCRUAL",
+        "R132-UKT-ARIA-G-FY2026-CASH",
+        "R132-UKT-ARIA-G-FY2025-CASH",
+        "R132-UKT-ARIA-G-FY2024-CASH",
+        "R132-UKT-ARIA-G-FY2026-STOCK",
+        "R132-UKT-ARIA-G-FY2026-FTE-AVERAGE",
+        "R132-UKT-ARIA-G-FY2025-FTE-AVERAGE",
+        "R132-UKT-ARIA-G-FY2024-FTE-AVERAGE-FIRST-PERIOD",
+        "R132-UKT-ARIA-G-FY2024-FTE-AVERAGE-12M",
+        "R132-UKT-ARIA-G-FY2026-FTE-AT-DATE",
+        "R132-UKT-ARIA-G-FY2025-FTE-AT-DATE",
+        "R132-UKT-ARIA-G-FY2024-FTE-AT-DATE",
+        "R132-UKT-ARIA-G-FY2026-OTHER-OPERATING-NOTE",
+        "R132-UKT-ARIA-G-FY2025-OTHER-OPERATING-NOTE",
+        "R132-UKT-ARIA-G-FY2024-OTHER-OPERATING-NOTE"
+      ],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-07",
+        "UKT-11",
+        "UKT-16",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA26",
+          "location": "PDF physical pp55–58,62/printed pp53–56,60; comparative signed position and equity changes"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA25",
+          "location": "PDF physical pp50–53,56–57/printed pp48–51,54–55; original FY25 and FY24 comparator"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA24",
+          "location": "PDF physical pp3,39,47–50,53/printed pp34,42–45,48; title, first period, original position and costs"
+        }
+      ],
+      "text": "Whole historical balance groups FY24 and FY25 HOLD. FY24 original financial position shows net assets £799k but equity as (£799k), and FY25 original shows FY25 net assets £1,574k but equity as (£1,574k), also FY24 comparator (£799k). FY26 comparative shows positive £1,574k for FY25 both net assets and equity, and its changes in taxpayers’ equity shows FY24 balance positive £799k; FY25 prior changes table presents those balances as negative, as does FY24 original. No explicit explanation in inspected source statements/notes established whether presentation correction or sign-convention change; exact original signed displays preserved, no silent correction or partial historical balance offer. FY25 statement of changes labels opening period balance 23 January 2023 while FY24 original title and statement use 25 January 2023; no start-date repair inferred. FY25 comparator also relabels FY24 £120k R&D advisory cost as programme development; typed original FY24 retains exact advisory label, not equivalence. FY24 first interval is not full annual comparator; FY25/26 actual annual and separate FY24 12-month workforce are appropriately dated."
+    },
+    {
+      "id": "R132-UKT-ARIA-C-CURRENTNESS-AND-RIGHTS",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-06",
+        "UKT-07",
+        "UKT-09",
+        "UKT-15",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA26",
+          "location": "PDF physical pp3–4,53; title, rights, audit signature"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA25",
+          "location": "PDF physical pp3–4,48; title, rights, audit signature"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA24",
+          "location": "PDF physical pp3–4,46 and 48; reporting period, rights, signature and position"
+        }
+      ],
+      "text": "All three GOV.UK direct original PDFs obtained twice, byte-identical within each source, explicit ARIA OGL 3.0 subject to third-party exceptions on physical p4. Current published annual original FY26, no observed FY27 interim or current independent lifecycle receipt. No literal ARIA, exact original asset URLs or digests match repository current static reviewer catalogue at exact main; Technology policy in catalogue relates to HMRC Patent Box axes only, and present finite route evidenced HMRC asset prefix. PDF original and numeric selectors are reviewer-compatible research format only; no Source approval, operation grant, independent semantic plan, current binding, lawful-use review for later production operation, accepted currentness, or independent novelty observed. Keep all groups candidacy/HOLD for promoter, do not establish reviewer authority."
+    },
+    {
+      "id": "R132-UKT-ARIA-C-HISTORICAL-DEDUP",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-06",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "source_refs": [],
+      "text": "At exact #809 head, 304/304 retained Technology and Government source manifests, observations and handover markdown files below 1 MB were fetched and screened for the full ARIA agency name and ARIA source-domain URLs. Two relevant hits: R42 Technology industry observations and source manifest contain earlier ARIA programme context (Scaling Inference Lab and futures insight), no earlier retained ARIA annual accounts in this bounded screen. Exact path/blob and URLs retained in detailed ledger. This is historical research screening, not exhaustive model/live dedup, current canonical novelty or independent approval. Avoid reoffering those R42 programme facts; the new packet concerns annual accounts, different scope and evidence."
+    },
+    {
+      "id": "R132-UKT-ARIA-C-REVIEW-STAGES",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "source_refs": [],
+      "text": "Independently accepted authoritative UK Technology industrial scope, material role population, exact current requirement-level denominator and live assessment/readback unavailable in this research lane. All E/I completeness gates remain independently owned. R126 exact industry matrix and previous R120 chain are input candidates; proposed v0.1 I01–I08 family links and #829 calibration are not accepted scope or atom inventory. Exact statutory-body candidate relation to existing UK Technology subject, current Source operation/purpose/audience, independent semantic catalogue, model binding/readback, native Landscape/Inside/Forces served coverage and independent certification assessment all remain OPEN or UNVERIFIED separately. No production receipt, verified new independent closure or certification status established by research. No Source/ACL/policy/runtime/production mutation."
+    },
+    {
+      "id": "R132-UKT-ARIA-C-NATIVE",
+      "kind": "presentation",
+      "group_ids": [
+        "R132-UKT-ARIA-G-FY2026-ACCRUAL",
+        "R132-UKT-ARIA-G-FY2025-ACCRUAL",
+        "R132-UKT-ARIA-G-FY2024-ACCRUAL",
+        "R132-UKT-ARIA-G-FY2026-CASH",
+        "R132-UKT-ARIA-G-FY2025-CASH",
+        "R132-UKT-ARIA-G-FY2024-CASH",
+        "R132-UKT-ARIA-G-FY2026-FTE-AVERAGE",
+        "R132-UKT-ARIA-G-FY2025-FTE-AVERAGE",
+        "R132-UKT-ARIA-G-FY2024-FTE-AVERAGE-FIRST-PERIOD",
+        "R132-UKT-ARIA-G-FY2024-FTE-AVERAGE-12M",
+        "R132-UKT-ARIA-G-FY2026-FTE-AT-DATE",
+        "R132-UKT-ARIA-G-FY2025-FTE-AT-DATE",
+        "R132-UKT-ARIA-G-FY2024-FTE-AT-DATE",
+        "R132-UKT-ARIA-G-FY2026-RD-PROGRAMMES",
+        "R132-UKT-ARIA-G-FY2025-RD-PROGRAMMES",
+        "R132-UKT-ARIA-G-FY2026-OTHER-OPERATING-NOTE",
+        "R132-UKT-ARIA-G-FY2025-OTHER-OPERATING-NOTE",
+        "R132-UKT-ARIA-G-FY2024-OTHER-OPERATING-NOTE"
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA26",
+          "location": "PDF physical pp10,17,18,46–47,55–58,61–62,65: scope, period, economics, workforce, programme detail, dependencies"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA25",
+          "location": "PDF physical pp42,50–52,56–57: earlier signed measures"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA24",
+          "location": "PDF physical pp39,47,49,53: first-period comparators"
+        }
+      ],
+      "text": "Landscape: proposed scoped “ARIA innovation funding role — whole public body, not sector totals” drill-down, with named sponsor, activity roles, latest annual actual grant-in-aid, R&D and costs, and links to signed exact pages/rights. Chart FY25/FY26 annual periods only for money trend; show first 25 Jan 2023–31 Mar 2024 as differently timed prior panel; separate average FTE and snapshot. R&D programme breakdown: stack opportunity-space costs only once; separately show Activation Partners/AI Scientist, avoid overlapping total and group shares. Inside: role map DSIT → ARIA → disclosed grants and separately IT/programme support, explicit named relationships and unknown bilateral values. Forces: dated programme and operating-leadership events, factual costs separate from outcome hypotheses and no speculative opportunity score. Suppress FY24/FY25 balance chart until conflict independently resolved. Native UI not published or observed."
+    },
+    {
+      "id": "R132-UKT-ARIA-C-FOLLOW-UP",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA26",
+          "location": "PDF physical pp3,10,17–18,50,55–65: report, funding, audit, disaggregated actuals, commitments, related parties"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA25",
+          "location": "PDF physical pp51–53,56: conflicting historical presentation"
+        },
+        {
+          "source_id": "R132-UKT-ARIA-S-ARA24",
+          "location": "PDF physical pp47–50,53: first reporting interval"
+        }
+      ],
+      "text": "Independent Source owner and semantic reviewer should inspect exact OGL originals, current operation/audience permissions, canonical role binding, original whole-group selectors, novelty and currentness before promoter can consider packets. Resolve historic signed equity and opening-date presentation with issuer/accounting authority. Then obtain source-specific award recipient/contract registers, independently governed statutory-role identity and actual programme delivery/outcome evidence; connect accepted directional relationships and material technology users, not more routine financial rows. Continue original R126 gaps for official UK economic perimeter/GVA, concentration, participant census and current original regulation. Check actual independent readbacks and user coverage; no hours-to-certification estimate or completion count from research."
+    }
+  ]
+}

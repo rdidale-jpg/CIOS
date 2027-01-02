@@ -1,0 +1,645 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R132-EZJ-gap",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R132-EZJ-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-01",
+        "EZJ-F-02",
+        "EZJ-F-03",
+        "EZJ-M-03",
+        "EZJ-X01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S02",
+          "location": "JSON $.meta.goldenCopy.publishDate; $.data.id; $.data.attributes.entity.{legalName.name,registeredAs,registeredAt.id,status,jurisdiction,legalForm.id}; $.data.attributes.registration.{status,validatedAs,corroborationLevel,lastUpdateDate,nextRenewalDate}"
+        },
+        {
+          "source_id": "R132-EZJ-S03",
+          "location": "JSON $.meta.goldenCopy.publishDate; $.data.id; $.data.attributes.entity.{legalName.name,registeredAs,registeredAt.id,status,jurisdiction,legalForm.id}; $.data.attributes.registration.{status,validatedAs,corroborationLevel,lastUpdateDate,nextRenewalDate}"
+        },
+        {
+          "source_id": "R132-EZJ-S01",
+          "location": "II, IV, V"
+        }
+      ],
+      "text": "2027-01-02 08:00Z GLEIF golden copy: EASYJET PLC LEI 2138001S47XKWIB7TH90, Companies House authority RA000585 registeredAs/validatedAs 03959649, GB, legal form B6ES, ACTIVE entity, ISSUED LEI, FULLY_CORROBORATED, last update 2026-05-05 10:46:16Z. EASYJET AIRLINE COMPANY LIMITED LEI 213800QMTDYZ56UF6Y43, RA000585/03034606, GB, H0PO, ACTIVE entity, ISSUED LEI, FULLY_CORROBORATED, last update 2026-11-02 09:31:39Z. Distinct entities; common address not a Group relationship. Source terms CC0, independent CIOS decision not observed. Existing parent identity revalidation held: JSON registration identifier lacks literal source unit company_number required by current exact structured verifier, original status ACTIVE mismatches pinned lowercase active and current verifier case-sensitive labels. No fabricated source unit or case transform; keep exact JSON selectors and original enums in context; no typed rows."
+    },
+    {
+      "id": "R132-EZJ-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-01",
+        "EZJ-F-02",
+        "EZJ-F-03",
+        "EZJ-M-03",
+        "EZJ-X01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S04",
+          "location": "$.data.attributes.{lei,category,reason,validFrom,validTo}"
+        },
+        {
+          "source_id": "R132-EZJ-S05",
+          "location": "$.data.attributes.{lei,category,reason,validFrom,validTo}"
+        },
+        {
+          "source_id": "R132-EZJ-S06",
+          "location": "$.data.attributes.{lei,category,reason,validFrom,validTo}"
+        },
+        {
+          "source_id": "R132-EZJ-S07",
+          "location": "$.data.attributes.{lei,category,reason,validFrom,validTo}"
+        }
+      ],
+      "text": "EASYJET PLC direct and ultimate accounting-consolidation parent exceptions show NO_KNOWN_PERSON; EASYJET AIRLINE COMPANY LIMITED both parent exceptions NON_CONSOLIDATING; null validFrom/validTo. These are reporting exception codes not proof of no corporate parent/control, no binding or complete denominator. Preserve existing corporate filings separately."
+    },
+    {
+      "id": "R132-EZJ-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-01",
+        "EZJ-F-02",
+        "EZJ-F-03",
+        "EZJ-M-03",
+        "EZJ-X01",
+        "EZJ-F-05",
+        "EZJ-M-05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S08",
+          "location": "$.data[0].attributes.{validFrom,relationship,registration}; $.meta.pagination.total"
+        },
+        {
+          "source_id": "R132-EZJ-S09",
+          "location": "$.data[0].attributes.{validFrom,relationship,registration}; $.meta.pagination.total"
+        },
+        {
+          "source_id": "R132-EZJ-S10",
+          "location": "$.data[0].attributes.entity.{legalName.name,registeredAt.id,registeredAs,status}"
+        }
+      ],
+      "text": "Direct and ultimate results each have pagination total 1, child 2138005GUMKABRAKJU30 EASYJET FINCO B.V., NL RA000463/80014224, ACTIVE entity, ISSUED LEI. Relationship IS_DIRECTLY_CONSOLIDATED_BY and IS_ULTIMATELY_CONSOLIDATED_BY start/end node FINCO/easyJet plc; ACTIVE/PUBLISHED, FULLY_CORROBORATED ACCOUNTS_FILING, FY25 accounting period 2024-10-01/2025-09-30, relationship starts 2020-08-21, revision validFrom 2026-09-08, no end. This does not establish equity percentage, complete legal population, operating roles or exact FY26 finance; one ultimate relation original captured but repeat HTTP503, preserve hold; FY25 issuer referenced by GLEIF requires separate rights."
+    },
+    {
+      "id": "R132-EZJ-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-01",
+        "EZJ-F-30",
+        "EZJ-M-18",
+        "EZJ-M-19",
+        "EZJ-X02"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S11",
+          "location": "$.data[3,5].attributes; $.data[0,1]"
+        },
+        {
+          "source_id": "R132-EZJ-S03",
+          "location": "$.data.attributes.registration"
+        }
+      ],
+      "text": "Airline Company LEI registration ISSUED to LAPSED on 2025-11-29 publication, LAPSED to ISSUED on 2025-12-04. Latest 2026-11-03 update next renewal 2027-12-03 and record lastUpdateDate 2026-11-02, current ISSUED legal-entity ACTIVE. LEI lifecycle is distinct from legal status and actual airline operations; registry renewal date not certification expiry."
+    },
+    {
+      "id": "R132-EZJ-C05",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-05",
+        "EZJ-F-08",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-M-05",
+        "EZJ-M-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S12",
+          "location": "HTML The reporting requirement; Qualifying contracts; average payment time; payment sum/count breakdowns; sum/proportion due-not-paid; Recording intercompany payments"
+        }
+      ],
+      "text": "Individual legal entity reporting, qualifying contracts may include intercompany payments; no cross-company sum. Payment count timing vs values settled in reporting period vs distinct due-not-paid cohort; late value not creditor stock nor paid amount equal expense. Count percentages rounded, <1% not exact zero; older regime lacks monetary cohorts; no missing-value imputation."
+    },
+    {
+      "id": "R132-EZJ-C06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-01",
+        "EZJ-F-05",
+        "EZJ-F-08",
+        "EZJ-F-13",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-M-03",
+        "EZJ-M-04",
+        "EZJ-M-05",
+        "EZJ-M-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S13",
+          "location": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information"
+        },
+        {
+          "source_id": "R132-EZJ-S12",
+          "location": "HTML The reporting requirement; Qualifying contracts; average payment time; payment sum/count breakdowns; sum/proportion due-not-paid; Recording intercompany payments"
+        }
+      ],
+      "text": "EASYJET AIRLINE COMPANY LIMITED company 03034606, 2026-04-01/2026-09-30, report 117776, filed 2026-10-26, published approver Jan De Raeymaeker (no appointment inferred). Average time taken to pay invoices 32 days; Total value paid: within 30 days: £3,236,303,507 (82%); Total value paid: in 31 to 60 days: £612,404,989 (16%); Total value paid: in 61 days or more: £75,608,507 (2%); Invoices paid: within 30 days: 68%; Invoices paid: in 31 to 60 days: 28%; Invoices paid: in 61 days or more: 4%; Late and disputed: total value of payments due in the reporting period which have not been paid within the agreed period: £241,838,556; Late and disputed: payments due in the reporting period which have not been paid within the agreed period: 8%; Late and disputed: not made in the reporting period due to a dispute: 0%; Shortest standard payment periods 7 days; Longest standard payment period 60 days; Maximum contractual payment period agreed 60 days. Payment values/dispute not displayed on older reports; leave absent. All individual scope, qualifying contracts. Exact first/repeat HTML hash drift is script nonce only; no typed group, independent Source/semantic and parent binding HOLD."
+    },
+    {
+      "id": "R132-EZJ-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-01",
+        "EZJ-F-05",
+        "EZJ-F-08",
+        "EZJ-F-13",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-M-03",
+        "EZJ-M-04",
+        "EZJ-M-05",
+        "EZJ-M-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S14",
+          "location": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information"
+        },
+        {
+          "source_id": "R132-EZJ-S12",
+          "location": "HTML The reporting requirement; Qualifying contracts; average payment time; payment sum/count breakdowns; sum/proportion due-not-paid; Recording intercompany payments"
+        }
+      ],
+      "text": "EASYJET AIRLINE COMPANY LIMITED company 03034606, 2025-10-01/2026-03-31, report 110870, filed 2026-04-27, published approver Jan De Raeymaeker (no appointment inferred). Average time taken to pay invoices 29 days; Total value paid: within 30 days: £2,088,617,922 (80%); Total value paid: in 31 to 60 days: £463,914,798 (18%); Total value paid: in 61 days or more: £45,631,686 (2%); Invoices paid: within 30 days: 72%; Invoices paid: in 31 to 60 days: 25%; Invoices paid: in 61 days or more: 3%; Late and disputed: total value of payments due in the reporting period which have not been paid within the agreed period: £187,158,649; Late and disputed: payments due in the reporting period which have not been paid within the agreed period: 9%; Late and disputed: not made in the reporting period due to a dispute: 0%; Shortest standard payment periods 7 days; Longest standard payment period 60 days; Maximum contractual payment period agreed 60 days. Payment values/dispute not displayed on older reports; leave absent. All individual scope, qualifying contracts. Exact first/repeat HTML hash drift is script nonce only; no typed group, independent Source/semantic and parent binding HOLD."
+    },
+    {
+      "id": "R132-EZJ-C08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-01",
+        "EZJ-F-05",
+        "EZJ-F-08",
+        "EZJ-F-13",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-M-03",
+        "EZJ-M-04",
+        "EZJ-M-05",
+        "EZJ-M-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S15",
+          "location": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information"
+        },
+        {
+          "source_id": "R132-EZJ-S12",
+          "location": "HTML The reporting requirement; Qualifying contracts; average payment time; payment sum/count breakdowns; sum/proportion due-not-paid; Recording intercompany payments"
+        }
+      ],
+      "text": "EASYJET AIRLINE COMPANY LIMITED company 03034606, 2025-04-01/2025-09-30, report 104202, filed 2025-10-29, published approver Jan De Raeymaeker (no appointment inferred). Average time taken to pay invoices 33 days; Invoices paid: within 30 days: 70%; Invoices paid: in 31 to 60 days: 26%; Invoices paid: in 61 days or more: 4%; Late and disputed: payments due in the reporting period which have not been paid within the agreed period: 9%; Shortest standard payment periods 7 days; Longest standard payment period 60 days; Maximum contractual payment period agreed 60 days. Payment values/dispute not displayed on older reports; leave absent. All individual scope, qualifying contracts. Exact first/repeat HTML hash drift is script nonce only; no typed group, independent Source/semantic and parent binding HOLD."
+    },
+    {
+      "id": "R132-EZJ-C09",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-01",
+        "EZJ-F-05",
+        "EZJ-F-08",
+        "EZJ-F-13",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-M-03",
+        "EZJ-M-04",
+        "EZJ-M-05",
+        "EZJ-M-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S16",
+          "location": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information"
+        },
+        {
+          "source_id": "R132-EZJ-S12",
+          "location": "HTML The reporting requirement; Qualifying contracts; average payment time; payment sum/count breakdowns; sum/proportion due-not-paid; Recording intercompany payments"
+        }
+      ],
+      "text": "EASYJET UK LIMITED company 10886978, 2026-04-01/2026-09-30, report 117778, filed 2026-10-26, published approver Jan De Raeymaeker (no appointment inferred). Average time taken to pay invoices 30 days; Total value paid: within 30 days: £190,014,029 (100%); Total value paid: in 31 to 60 days: £425,301 (< 1%); Total value paid: in 61 days or more: £127,204 (< 1%); Invoices paid: within 30 days: 71%; Invoices paid: in 31 to 60 days: 25%; Invoices paid: in 61 days or more: 4%; Late and disputed: total value of payments due in the reporting period which have not been paid within the agreed period: £4,251,547; Late and disputed: payments due in the reporting period which have not been paid within the agreed period: 9%; Late and disputed: not made in the reporting period due to a dispute: 0%; Shortest standard payment periods 7 days; Longest standard payment period 60 days; Maximum contractual payment period agreed 60 days. Payment values/dispute not displayed on older reports; leave absent. All individual scope, qualifying contracts. Exact first/repeat HTML hash drift is script nonce only; no typed group, independent Source/semantic and parent binding HOLD."
+    },
+    {
+      "id": "R132-EZJ-C10",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-01",
+        "EZJ-F-05",
+        "EZJ-F-08",
+        "EZJ-F-13",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-M-03",
+        "EZJ-M-04",
+        "EZJ-M-05",
+        "EZJ-M-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S17",
+          "location": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information"
+        },
+        {
+          "source_id": "R132-EZJ-S12",
+          "location": "HTML The reporting requirement; Qualifying contracts; average payment time; payment sum/count breakdowns; sum/proportion due-not-paid; Recording intercompany payments"
+        }
+      ],
+      "text": "EASYJET UK LIMITED company 10886978, 2025-10-01/2026-03-31, report 110875, filed 2026-04-27, published approver Jan De Raeymaeker (no appointment inferred). Average time taken to pay invoices 34 days; Total value paid: within 30 days: £177,944,281 (100%); Total value paid: in 31 to 60 days: £384,696 (< 1%); Total value paid: in 61 days or more: £22,431 (< 1%); Invoices paid: within 30 days: 77%; Invoices paid: in 31 to 60 days: 20%; Invoices paid: in 61 days or more: 3%; Late and disputed: total value of payments due in the reporting period which have not been paid within the agreed period: £1,816,952; Late and disputed: payments due in the reporting period which have not been paid within the agreed period: 10%; Late and disputed: not made in the reporting period due to a dispute: 0%; Shortest standard payment periods 7 days; Longest standard payment period 60 days; Maximum contractual payment period agreed 60 days. Payment values/dispute not displayed on older reports; leave absent. All individual scope, qualifying contracts. Exact first/repeat HTML hash drift is script nonce only; no typed group, independent Source/semantic and parent binding HOLD."
+    },
+    {
+      "id": "R132-EZJ-C11",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-01",
+        "EZJ-F-05",
+        "EZJ-F-08",
+        "EZJ-F-13",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-M-03",
+        "EZJ-M-04",
+        "EZJ-M-05",
+        "EZJ-M-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S18",
+          "location": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information"
+        },
+        {
+          "source_id": "R132-EZJ-S12",
+          "location": "HTML The reporting requirement; Qualifying contracts; average payment time; payment sum/count breakdowns; sum/proportion due-not-paid; Recording intercompany payments"
+        }
+      ],
+      "text": "EASYJET UK LIMITED company 10886978, 2025-04-01/2025-09-30, report 104224, filed 2025-10-29, published approver Jan De Raeymaeker (no appointment inferred). Average time taken to pay invoices 41 days; Invoices paid: within 30 days: 60%; Invoices paid: in 31 to 60 days: 34%; Invoices paid: in 61 days or more: 6%; Late and disputed: payments due in the reporting period which have not been paid within the agreed period: 4%; Shortest standard payment periods 7 days; Longest standard payment period 60 days; Maximum contractual payment period agreed 60 days. Payment values/dispute not displayed on older reports; leave absent. All individual scope, qualifying contracts. Exact first/repeat HTML hash drift is script nonce only; no typed group, independent Source/semantic and parent binding HOLD."
+    },
+    {
+      "id": "R132-EZJ-C12",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-01",
+        "EZJ-F-05",
+        "EZJ-F-08",
+        "EZJ-F-13",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-M-03",
+        "EZJ-M-04",
+        "EZJ-M-05",
+        "EZJ-M-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S19",
+          "location": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information"
+        },
+        {
+          "source_id": "R132-EZJ-S12",
+          "location": "HTML The reporting requirement; Qualifying contracts; average payment time; payment sum/count breakdowns; sum/proportion due-not-paid; Recording intercompany payments"
+        }
+      ],
+      "text": "EASYJET HOLIDAYS LIMITED company 11927917, 2026-04-01/2026-09-30, report 117525, filed 2026-10-20, published approver Michelle Heywood (no appointment inferred). Average time taken to pay invoices 24 days; Total value paid: within 30 days: £937,514,666 (81%); Total value paid: in 31 to 60 days: £219,195,625 (19%); Total value paid: in 61 days or more: £7,333,582 (< 1%); Invoices paid: within 30 days: 78%; Invoices paid: in 31 to 60 days: 21%; Invoices paid: in 61 days or more: 1%; Late and disputed: total value of payments due in the reporting period which have not been paid within the agreed period: £108,447,148; Late and disputed: payments due in the reporting period which have not been paid within the agreed period: 5%; Late and disputed: not made in the reporting period due to a dispute: 0%; Shortest standard payment periods 30 days; Longest standard payment period 60 days; Maximum contractual payment period agreed 60 days. Payment values/dispute not displayed on older reports; leave absent. All individual scope, qualifying contracts. Exact first/repeat HTML hash drift is script nonce only; no typed group, independent Source/semantic and parent binding HOLD."
+    },
+    {
+      "id": "R132-EZJ-C13",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-01",
+        "EZJ-F-05",
+        "EZJ-F-08",
+        "EZJ-F-13",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-M-03",
+        "EZJ-M-04",
+        "EZJ-M-05",
+        "EZJ-M-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S20",
+          "location": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information"
+        },
+        {
+          "source_id": "R132-EZJ-S12",
+          "location": "HTML The reporting requirement; Qualifying contracts; average payment time; payment sum/count breakdowns; sum/proportion due-not-paid; Recording intercompany payments"
+        }
+      ],
+      "text": "EASYJET HOLIDAYS LIMITED company 11927917, 2025-10-01/2026-03-31, report 111064, filed 2026-04-28, published approver Michelle Heywood (no appointment inferred). Average time taken to pay invoices 21 days; Total value paid: within 30 days: £839,065,871 (89%); Total value paid: in 31 to 60 days: £81,443,637 (9%); Total value paid: in 61 days or more: £21,417,691 (2%); Invoices paid: within 30 days: 93%; Invoices paid: in 31 to 60 days: 5%; Invoices paid: in 61 days or more: 2%; Late and disputed: total value of payments due in the reporting period which have not been paid within the agreed period: £57,899,033; Late and disputed: payments due in the reporting period which have not been paid within the agreed period: 6%; Late and disputed: not made in the reporting period due to a dispute: 0%; Shortest standard payment periods 30 days; Longest standard payment period 60 days; Maximum contractual payment period agreed 60 days. Payment values/dispute not displayed on older reports; leave absent. All individual scope, qualifying contracts. Exact first/repeat HTML hash drift is script nonce only; no typed group, independent Source/semantic and parent binding HOLD."
+    },
+    {
+      "id": "R132-EZJ-C14",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-01",
+        "EZJ-F-05",
+        "EZJ-F-08",
+        "EZJ-F-13",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-M-03",
+        "EZJ-M-04",
+        "EZJ-M-05",
+        "EZJ-M-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S21",
+          "location": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information"
+        },
+        {
+          "source_id": "R132-EZJ-S12",
+          "location": "HTML The reporting requirement; Qualifying contracts; average payment time; payment sum/count breakdowns; sum/proportion due-not-paid; Recording intercompany payments"
+        }
+      ],
+      "text": "EASYJET HOLIDAYS LIMITED company 11927917, 2025-04-01/2025-09-30, report 103764, filed 2025-10-22, published approver Michelle Heywood (no appointment inferred). Average time taken to pay invoices 21 days; Invoices paid: within 30 days: 94%; Invoices paid: in 31 to 60 days: 4%; Invoices paid: in 61 days or more: 2%; Late and disputed: payments due in the reporting period which have not been paid within the agreed period: 6%; Shortest standard payment periods 30 days; Longest standard payment period 60 days; Maximum contractual payment period agreed 60 days. Payment values/dispute not displayed on older reports; leave absent. All individual scope, qualifying contracts. Exact first/repeat HTML hash drift is script nonce only; no typed group, independent Source/semantic and parent binding HOLD."
+    },
+    {
+      "id": "R132-EZJ-C15",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-01",
+        "EZJ-F-05",
+        "EZJ-F-08",
+        "EZJ-F-13",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-M-03",
+        "EZJ-M-04",
+        "EZJ-M-05",
+        "EZJ-M-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S22",
+          "location": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information"
+        },
+        {
+          "source_id": "R132-EZJ-S12",
+          "location": "HTML The reporting requirement; Qualifying contracts; average payment time; payment sum/count breakdowns; sum/proportion due-not-paid; Recording intercompany payments"
+        }
+      ],
+      "text": "EASYJET HOLIDAYS TRANSPORT LIMITED company 11931011, 2026-04-01/2026-09-30, report 117526, filed 2026-10-20, published approver Michelle Heywood (no appointment inferred). Average time taken to pay invoices 30 days; Total value paid: within 30 days: £239,947,765 (66%); Total value paid: in 31 to 60 days: £124,434,450 (34%); Total value paid: in 61 days or more: £142,833 (< 1%); Invoices paid: within 30 days: 63%; Invoices paid: in 31 to 60 days: 37%; Invoices paid: in 61 days or more: 0%; Late and disputed: total value of payments due in the reporting period which have not been paid within the agreed period: £274,049; Late and disputed: payments due in the reporting period which have not been paid within the agreed period: 0%; Late and disputed: not made in the reporting period due to a dispute: 0%; Shortest standard payment periods 30 days; Longest standard payment period 60 days; Maximum contractual payment period agreed 60 days. Payment values/dispute not displayed on older reports; leave absent. All individual scope, qualifying contracts. Exact first/repeat HTML hash drift is script nonce only; no typed group, independent Source/semantic and parent binding HOLD."
+    },
+    {
+      "id": "R132-EZJ-C16",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-01",
+        "EZJ-F-05",
+        "EZJ-F-08",
+        "EZJ-F-13",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-M-03",
+        "EZJ-M-04",
+        "EZJ-M-05",
+        "EZJ-M-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S23",
+          "location": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information"
+        },
+        {
+          "source_id": "R132-EZJ-S12",
+          "location": "HTML The reporting requirement; Qualifying contracts; average payment time; payment sum/count breakdowns; sum/proportion due-not-paid; Recording intercompany payments"
+        }
+      ],
+      "text": "EASYJET HOLIDAYS TRANSPORT LIMITED company 11931011, 2025-10-01/2026-03-31, report 111083, filed 2026-04-28, published approver Michelle Heywood (no appointment inferred). Average time taken to pay invoices 19 days; Total value paid: within 30 days: £350,144,940 (100%); Total value paid: in 31 to 60 days: £0 (0%); Total value paid: in 61 days or more: £830 (< 1%); Invoices paid: within 30 days: 100%; Invoices paid: in 31 to 60 days: 0%; Invoices paid: in 61 days or more: 0%; Late and disputed: total value of payments due in the reporting period which have not been paid within the agreed period: £830; Late and disputed: payments due in the reporting period which have not been paid within the agreed period: 0%; Late and disputed: not made in the reporting period due to a dispute: 0%; Shortest standard payment periods 30 days; Longest standard payment period 60 days; Maximum contractual payment period agreed 60 days. Payment values/dispute not displayed on older reports; leave absent. All individual scope, qualifying contracts. Exact first/repeat HTML hash drift is script nonce only; no typed group, independent Source/semantic and parent binding HOLD."
+    },
+    {
+      "id": "R132-EZJ-C17",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-01",
+        "EZJ-F-05",
+        "EZJ-F-08",
+        "EZJ-F-13",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-M-03",
+        "EZJ-M-04",
+        "EZJ-M-05",
+        "EZJ-M-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S24",
+          "location": "HTML //main//h1; company number, reporting period, filed and approved fields; Payment statistics, Payment terms, Other payment information"
+        },
+        {
+          "source_id": "R132-EZJ-S12",
+          "location": "HTML The reporting requirement; Qualifying contracts; average payment time; payment sum/count breakdowns; sum/proportion due-not-paid; Recording intercompany payments"
+        }
+      ],
+      "text": "EASYJET HOLIDAYS TRANSPORT LIMITED company 11931011, 2025-04-01/2025-09-30, report 104245, filed 2025-10-29, published approver Michelle Heywood (no appointment inferred). Average time taken to pay invoices 20 days; Invoices paid: within 30 days: 100%; Invoices paid: in 31 to 60 days: 0%; Invoices paid: in 61 days or more: 0%; Late and disputed: payments due in the reporting period which have not been paid within the agreed period: 0%; Shortest standard payment periods 30 days; Longest standard payment period 60 days; Maximum contractual payment period agreed 60 days. Payment values/dispute not displayed on older reports; leave absent. All individual scope, qualifying contracts. Exact first/repeat HTML hash drift is script nonce only; no typed group, independent Source/semantic and parent binding HOLD."
+    },
+    {
+      "id": "R132-EZJ-C18",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-08",
+        "EZJ-F-13",
+        "EZJ-F-14",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-M-04",
+        "EZJ-M-12",
+        "EZJ-M-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S13",
+          "location": "Payment terms; Dispute resolution process; Other payment information: e-invoicing, finance, code"
+        },
+        {
+          "source_id": "R132-EZJ-S16",
+          "location": "Payment terms; Dispute resolution process; Other payment information: e-invoicing, finance, code"
+        },
+        {
+          "source_id": "R132-EZJ-S19",
+          "location": "Payment terms; Dispute resolution process; Other payment information: e-invoicing, finance, code"
+        },
+        {
+          "source_id": "R132-EZJ-S22",
+          "location": "Payment terms; Dispute resolution process; Other payment information: e-invoicing, finance, code"
+        }
+      ],
+      "text": "Latest half-year four reported company scopes: 60-day default after compliant receipt and delivery, negotiated exceptions, 30 days for suppliers whose group turnover below £1m, weekly payment run. Holidays two returns report intercompany invoices due end following month. Supplier relations/dispute framework reported. E-invoicing yes for Airline Company, UK, Holidays; no for Holidays Transport. All four report no supplier finance or code membership. No named vendor, technology platform, signed contract, Group policy or buying intent verified."
+    },
+    {
+      "id": "R132-EZJ-C19",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-05",
+        "EZJ-F-08",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-F-30",
+        "EZJ-M-05",
+        "EZJ-M-18"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S13",
+          "location": "Payment statistics"
+        },
+        {
+          "source_id": "R132-EZJ-S14",
+          "location": "Payment statistics"
+        },
+        {
+          "source_id": "R132-EZJ-S15",
+          "location": "Payment statistics"
+        },
+        {
+          "source_id": "R132-EZJ-S16",
+          "location": "Payment statistics"
+        },
+        {
+          "source_id": "R132-EZJ-S17",
+          "location": "Payment statistics"
+        },
+        {
+          "source_id": "R132-EZJ-S18",
+          "location": "Payment statistics"
+        },
+        {
+          "source_id": "R132-EZJ-S19",
+          "location": "Payment statistics"
+        },
+        {
+          "source_id": "R132-EZJ-S20",
+          "location": "Payment statistics"
+        },
+        {
+          "source_id": "R132-EZJ-S21",
+          "location": "Payment statistics"
+        },
+        {
+          "source_id": "R132-EZJ-S22",
+          "location": "Payment statistics"
+        },
+        {
+          "source_id": "R132-EZJ-S23",
+          "location": "Payment statistics"
+        },
+        {
+          "source_id": "R132-EZJ-S24",
+          "location": "Payment statistics"
+        }
+      ],
+      "text": "Comparable H2 FY25 to H2 FY26 average days: Airline Company 33→32, UK Limited 41→30, Holidays Limited 21→24, Holidays Transport 20→30. Descriptive only; no causal explanation, group weighted average, aggregate spend or external supplier denominator. Value reporting only FY26 halves; older missing is not zero."
+    },
+    {
+      "id": "R132-EZJ-C20",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-F-03",
+        "EZJ-F-04",
+        "EZJ-F-07",
+        "EZJ-M-07",
+        "EZJ-M-08"
+      ],
+      "source_refs": [],
+      "text": "Polish ULC scheduled international market data and reuse guidance discovered but HTTP 200 responses contained access-challenge HTML, not PDFs or policy. No verified original or factual values, no bypass; preserve original discovery URL holds and operator/group scope."
+    },
+    {
+      "id": "R132-EZJ-C21",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-X01",
+        "EZJ-X02",
+        "EZJ-X03",
+        "EZJ-X04",
+        "EZJ-X05",
+        "EZJ-M-03",
+        "EZJ-M-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R132-EZJ-S02",
+          "location": "JSON $.meta.goldenCopy.publishDate; $.data.id; $.data.attributes.entity.{legalName.name,registeredAs,registeredAt.id,status,jurisdiction,legalForm.id}; $.data.attributes.registration.{status,validatedAs,corroborationLevel,lastUpdateDate,nextRenewalDate}"
+        },
+        {
+          "source_id": "R132-EZJ-S10",
+          "location": "Declared child record"
+        },
+        {
+          "source_id": "R132-EZJ-S12",
+          "location": "HTML The reporting requirement; Qualifying contracts; average payment time; payment sum/count breakdowns; sum/proportion due-not-paid; Recording intercompany payments"
+        },
+        {
+          "source_id": "R132-EZJ-S13",
+          "location": "Payment statistics and terms"
+        },
+        {
+          "source_id": "R132-EZJ-S16",
+          "location": "Payment statistics and terms"
+        },
+        {
+          "source_id": "R132-EZJ-S19",
+          "location": "Payment statistics and terms"
+        },
+        {
+          "source_id": "R132-EZJ-S22",
+          "location": "Payment statistics and terms"
+        }
+      ],
+      "text": "Landscape identity drilldown with exact listed LEI, declared FINCO consolidation relation vs incomplete coverage/exception. Inside supplier payment selection by legal entity and half-year; separate count/time, value and overdue cohort, show unknown older values and bounded <1%. No Group aggregate, buyer intent or model-bound/served chart until independent legal Source, semantics, canonical readback and audience/withdrawal QA."
+    },
+    {
+      "id": "R132-EZJ-C22",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "EZJ-X01",
+        "EZJ-X02",
+        "EZJ-X03",
+        "EZJ-X04",
+        "EZJ-X05"
+      ],
+      "source_refs": [],
+      "text": "No authoritative scope, accepted denominator, current requirement-bound independent assertions/model/served readback or assessment. Parent independently reports #866 actual receipts separately. No certificate or hours-to-certification."
+    }
+  ]
+}

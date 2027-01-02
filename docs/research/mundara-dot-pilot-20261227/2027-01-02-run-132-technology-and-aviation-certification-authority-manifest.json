@@ -1,0 +1,975 @@
+{
+  "refs": {
+    "main": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+    "pr809": {
+      "head": "codex/mundara-dot-pilot-20261227",
+      "head_sha": "a5a333a590203325f110d6c7c39330a73e5d0725",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "base_sha": "e89114b9fd070b0e9c2da1db265705203b56ea67",
+      "changed": 2785
+    },
+    "pr829": {
+      "head": "codex/groe-p8-tc-calibration-inventories",
+      "head_sha": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "state": "open",
+      "draft": true
+    },
+    "exact_branch_head": "a5a333a590203325f110d6c7c39330a73e5d0725",
+    "scheduler": [
+      {
+        "id": "a7295377-44d0-8332-876b-14119ee5b7b1",
+        "recorded_status": "in_progress",
+        "scheduled_for": "2027-01-02T16:00:00Z",
+        "started_at": "2027-01-02T15:56:57.769615Z",
+        "completed_at": null
+      },
+      {
+        "id": "6edfe734-25e0-8332-9747-8632b25e926a",
+        "recorded_status": "completed",
+        "scheduled_for": "2027-01-02T15:00:00Z",
+        "started_at": "2027-01-02T15:02:54.535871Z",
+        "completed_at": "2027-01-02T15:28:15.261544Z"
+      },
+      {
+        "id": "e9cb2919-f9b4-8332-a679-b35861115433",
+        "recorded_status": "completed",
+        "scheduled_for": "2027-01-02T14:00:00Z",
+        "started_at": "2027-01-02T14:03:17.364679Z",
+        "completed_at": "2027-01-02T14:31:09.731708Z"
+      },
+      {
+        "id": "569cfda8-11b8-8332-948e-59567399788b",
+        "recorded_status": "completed",
+        "scheduled_for": "2027-01-02T13:00:00Z",
+        "started_at": "2027-01-02T12:55:25.431743Z",
+        "completed_at": "2027-01-02T13:21:35.213350Z"
+      },
+      {
+        "id": "3968e206-28ac-8332-9b96-b6a5fad2669a",
+        "recorded_status": "completed",
+        "scheduled_for": "2027-01-02T12:00:00Z",
+        "started_at": "2027-01-02T12:00:39.628424Z",
+        "completed_at": "2027-01-02T12:28:05.016950Z"
+      }
+    ],
+    "active": true,
+    "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Europe/London:20261229T000000\nRRULE:FREQ=HOURLY\nEND:VEVENT",
+    "at": {
+      "current_time": "2027-01-02 15:57:52 UTC"
+    }
+  },
+  "preflight_changed_path_scope": {
+    "pr_changed_files": 2785,
+    "changed_outside_research_scope": 0,
+    "deleted": 0,
+    "expected_parent": "a5a333a590203325f110d6c7c39330a73e5d0725"
+  },
+  "prev_completion_readback": "R131 completed 2027-01-02T15:28:15.261544Z",
+  "release": {
+    "pr": 866,
+    "commit": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+    "exact_candidate": "2360cd994b79e56783aa2dbd7c1a013d2e58395e",
+    "tree": "850c71a07e8a1d8756447d2b3d7679eb6ea7246e",
+    "reviewer_ref": "65fdc8a173e428d4cc7817e6c80eeb436ab6b7b7",
+    "bare_catalogue_commit": "c46bce063ba7adb308a3059c5832d9bb876c6b0a",
+    "bare_catalogue_sha256": "d843f9b3281bac0f8fe920e5898f46c003d77168bc8599ca14a682243b1e5809",
+    "release_scope_comment": 8310174927,
+    "independent_proof_document": "docs/flora-runtime/groe-certification-factory/independent-lanes-recovery.md",
+    "qualification": "Independent release activity, no research mutation. Current exact accepted certification scope/atomic denominator or actual requirement-level accepted inventory unavailable."
+  },
+  "deployment": {
+    "id": "dep-dcshtdrl550s73dmk03g",
+    "commit": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+    "status": "live",
+    "finishedAt": "2027-01-02T16:00:24.714930Z"
+  },
+  "production_events": [
+    {
+      "id": "4bc9ceba-e152-4b7b-a357-c727d0887d06",
+      "timestamp": "2027-01-02T16:00:23.687255714Z",
+      "event": "groe_standing_source_transition",
+      "keys": [
+        "after_sha256",
+        "approval",
+        "before_sha256",
+        "commit",
+        "event",
+        "policy_sha256",
+        "previous_policy_sha256",
+        "registration_authority_pointers_carried",
+        "source_revision_writes",
+        "state"
+      ],
+      "after_sha256": "d469c3cf816066e7b06ccf48205ad660aa251d635d2d4db2ded4a8c621a1187b",
+      "before_sha256": "22b5d425828c5cd7632110cb69c190367dee63bfd2ce3e4d175e9bcc06d7148c",
+      "commit": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+      "policy_sha256": "2d1da8f13bab2cc95ef17e449b9d2af1e8c7a4541dcf80df0a8d57c8f5d42ee9",
+      "previous_policy_sha256": "08de27f929fc74c0f1509cd3d9b009cd14d0a3513e5a7bf419fdef1aa836010b",
+      "registration_authority_pointers_carried": 6,
+      "source_revision_writes": 0,
+      "state": "transitioned"
+    },
+    {
+      "id": "a8cf0dbc-9df9-4d5d-9eea-9989e58be6a6",
+      "timestamp": "2027-01-02T16:00:23.893356802Z",
+      "event": "groe_release_operator_commission",
+      "keys": [
+        "bindings",
+        "canonical_mutations",
+        "event",
+        "state"
+      ],
+      "bindings": 7,
+      "canonical_mutations": 0,
+      "state": "armed"
+    },
+    {
+      "id": "525efb1e-2260-4a35-8cb4-2da22d45d5b8",
+      "timestamp": "2027-01-02T16:01:36.633388795Z",
+      "event": "groe_native_twin_commission",
+      "keys": [
+        "adopted",
+        "canonical_fact_writes",
+        "created",
+        "event",
+        "manifest_sha256",
+        "routing_ready"
+      ],
+      "adopted": 7,
+      "canonical_fact_writes": 0,
+      "created": 0,
+      "manifest_sha256": "bf79c242eb8a722b2553907ea36d4b287d69532ef55ead1af36964379ad11eba",
+      "routing_ready": true
+    }
+  ],
+  "independent_review_receipts": [
+    {
+      "run": 53321463713,
+      "job": 165130967752,
+      "conclusion": "success",
+      "aggregates": [
+        {
+          "attempted": 10,
+          "authority": "independent review only; existing server decides",
+          "outcomes": {
+            "awaiting_owner_activation": 1,
+            "deferred_cycle_capacity": 20,
+            "held_or_revalidation": 2513,
+            "no_independent_semantic_plan": 3359,
+            "not_designated_proof": 6,
+            "promoted": 1,
+            "replayed": 8
+          },
+          "sectors": {
+            "aviation": {
+              "awaiting_owner_activation": 1,
+              "deferred_cycle_capacity": 7,
+              "held_or_revalidation": 368,
+              "no_independent_semantic_plan": 401,
+              "not_designated_proof": 6,
+              "replayed": 7
+            },
+            "banking": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 303,
+              "no_independent_semantic_plan": 460
+            },
+            "energy": {
+              "deferred_cycle_capacity": 6,
+              "held_or_revalidation": 489,
+              "no_independent_semantic_plan": 738
+            },
+            "government": {
+              "deferred_cycle_capacity": 1,
+              "held_or_revalidation": 478,
+              "no_independent_semantic_plan": 728
+            },
+            "technology": {
+              "deferred_cycle_capacity": 1,
+              "held_or_revalidation": 422,
+              "no_independent_semantic_plan": 533,
+              "promoted": 1,
+              "replayed": 1
+            },
+            "telecommunications": {
+              "deferred_cycle_capacity": 2,
+              "held_or_revalidation": 453,
+              "no_independent_semantic_plan": 499
+            }
+          }
+        }
+      ]
+    },
+    {
+      "run": 53321674151,
+      "job": 165131637026,
+      "conclusion": "success",
+      "aggregates": [
+        {
+          "attempted": 10,
+          "authority": "existing server decides; no source or scope grants",
+          "outcomes": {
+            "deferred_cycle_capacity": 26,
+            "held_or_revalidation": 2513,
+            "hold_or_denied": 5,
+            "no_independent_semantic_plan": 3359,
+            "promoted": 2,
+            "replayed": 3
+          },
+          "sectors": {
+            "aviation": {
+              "deferred_cycle_capacity": 18,
+              "held_or_revalidation": 368,
+              "hold_or_denied": 3,
+              "no_independent_semantic_plan": 401
+            },
+            "banking": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 303,
+              "no_independent_semantic_plan": 460
+            },
+            "energy": {
+              "deferred_cycle_capacity": 2,
+              "held_or_revalidation": 489,
+              "no_independent_semantic_plan": 738,
+              "promoted": 1,
+              "replayed": 3
+            },
+            "government": {
+              "deferred_cycle_capacity": 1,
+              "held_or_revalidation": 478,
+              "no_independent_semantic_plan": 728
+            },
+            "technology": {
+              "held_or_revalidation": 422,
+              "hold_or_denied": 2,
+              "no_independent_semantic_plan": 533,
+              "promoted": 1
+            },
+            "telecommunications": {
+              "deferred_cycle_capacity": 2,
+              "held_or_revalidation": 453,
+              "no_independent_semantic_plan": 499
+            }
+          }
+        }
+      ]
+    },
+    {
+      "run": 53321844136,
+      "job": 165132186255,
+      "conclusion": "success",
+      "aggregates": [
+        {
+          "attempted": 6,
+          "authority": "existing server decides; no source or scope grants",
+          "outcomes": {
+            "deferred_cycle_capacity": 30,
+            "held_or_revalidation": 2513,
+            "no_independent_semantic_plan": 3359,
+            "promoted": 3,
+            "replayed": 3
+          },
+          "sectors": {
+            "aviation": {
+              "deferred_cycle_capacity": 18,
+              "held_or_revalidation": 368,
+              "no_independent_semantic_plan": 401,
+              "promoted": 3
+            },
+            "banking": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 303,
+              "no_independent_semantic_plan": 460
+            },
+            "energy": {
+              "deferred_cycle_capacity": 4,
+              "held_or_revalidation": 489,
+              "no_independent_semantic_plan": 738,
+              "replayed": 2
+            },
+            "government": {
+              "held_or_revalidation": 478,
+              "no_independent_semantic_plan": 728,
+              "replayed": 1
+            },
+            "technology": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 422,
+              "no_independent_semantic_plan": 533
+            },
+            "telecommunications": {
+              "deferred_cycle_capacity": 2,
+              "held_or_revalidation": 453,
+              "no_independent_semantic_plan": 499
+            }
+          }
+        }
+      ]
+    },
+    {
+      "run": 53322027821,
+      "job": 165132760498,
+      "conclusion": "success",
+      "aggregates": [
+        {
+          "attempted": 6,
+          "authority": "existing server decides; no source or scope grants",
+          "outcomes": {
+            "deferred_cycle_capacity": 26,
+            "held_or_revalidation": 2513,
+            "hold_or_denied": 2,
+            "independent_review_hold": 4,
+            "no_independent_semantic_plan": 3359,
+            "promoted": 3,
+            "replayed": 1
+          },
+          "sectors": {
+            "aviation": {
+              "deferred_cycle_capacity": 14,
+              "held_or_revalidation": 368,
+              "hold_or_denied": 2,
+              "independent_review_hold": 4,
+              "no_independent_semantic_plan": 401,
+              "promoted": 1
+            },
+            "banking": {
+              "held_or_revalidation": 303,
+              "no_independent_semantic_plan": 460,
+              "promoted": 2,
+              "replayed": 1
+            },
+            "energy": {
+              "deferred_cycle_capacity": 6,
+              "held_or_revalidation": 489,
+              "no_independent_semantic_plan": 738
+            },
+            "government": {
+              "deferred_cycle_capacity": 1,
+              "held_or_revalidation": 478,
+              "no_independent_semantic_plan": 728
+            },
+            "technology": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 422,
+              "no_independent_semantic_plan": 533
+            },
+            "telecommunications": {
+              "deferred_cycle_capacity": 2,
+              "held_or_revalidation": 453,
+              "no_independent_semantic_plan": 499
+            }
+          }
+        }
+      ]
+    },
+    {
+      "run": 53322270875,
+      "job": 165133544221,
+      "conclusion": "success",
+      "aggregates": [
+        {
+          "attempted": 10,
+          "authority": "existing server decides; no source or scope grants",
+          "outcomes": {
+            "deferred_cycle_capacity": 26,
+            "held_or_revalidation": 2513,
+            "hold_or_denied": 8,
+            "no_independent_semantic_plan": 3359,
+            "promoted": 1,
+            "replayed": 1
+          },
+          "sectors": {
+            "aviation": {
+              "deferred_cycle_capacity": 13,
+              "held_or_revalidation": 368,
+              "hold_or_denied": 8,
+              "no_independent_semantic_plan": 401
+            },
+            "banking": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 303,
+              "no_independent_semantic_plan": 460
+            },
+            "energy": {
+              "deferred_cycle_capacity": 6,
+              "held_or_revalidation": 489,
+              "no_independent_semantic_plan": 738
+            },
+            "government": {
+              "deferred_cycle_capacity": 1,
+              "held_or_revalidation": 478,
+              "no_independent_semantic_plan": 728
+            },
+            "technology": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 422,
+              "no_independent_semantic_plan": 533
+            },
+            "telecommunications": {
+              "held_or_revalidation": 453,
+              "no_independent_semantic_plan": 499,
+              "promoted": 1,
+              "replayed": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "run": 53322475078,
+      "job": 165134203297,
+      "conclusion": "failure",
+      "aggregates": [
+        {
+          "attempted": 10,
+          "authority": "existing server decides; no source or scope grants",
+          "outcomes": {
+            "deferred_cycle_capacity": 26,
+            "held_or_revalidation": 2513,
+            "hold_or_denied": 10,
+            "no_independent_semantic_plan": 3359
+          },
+          "sectors": {
+            "aviation": {
+              "deferred_cycle_capacity": 18,
+              "held_or_revalidation": 368,
+              "hold_or_denied": 3,
+              "no_independent_semantic_plan": 401
+            },
+            "banking": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 303,
+              "no_independent_semantic_plan": 460
+            },
+            "energy": {
+              "deferred_cycle_capacity": 2,
+              "held_or_revalidation": 489,
+              "hold_or_denied": 4,
+              "no_independent_semantic_plan": 738
+            },
+            "government": {
+              "deferred_cycle_capacity": 1,
+              "held_or_revalidation": 478,
+              "no_independent_semantic_plan": 728
+            },
+            "technology": {
+              "held_or_revalidation": 422,
+              "hold_or_denied": 3,
+              "no_independent_semantic_plan": 533
+            },
+            "telecommunications": {
+              "deferred_cycle_capacity": 2,
+              "held_or_revalidation": 453,
+              "no_independent_semantic_plan": 499
+            }
+          }
+        }
+      ]
+    },
+    {
+      "run": 53322672598,
+      "job": 165134823140,
+      "conclusion": "failure",
+      "aggregates": [
+        {
+          "attempted": 6,
+          "authority": "existing server decides; no source or scope grants",
+          "outcomes": {
+            "deferred_cycle_capacity": 30,
+            "held_or_revalidation": 2513,
+            "hold_or_denied": 6,
+            "no_independent_semantic_plan": 3359
+          },
+          "sectors": {
+            "aviation": {
+              "deferred_cycle_capacity": 18,
+              "held_or_revalidation": 368,
+              "hold_or_denied": 3,
+              "no_independent_semantic_plan": 401
+            },
+            "banking": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 303,
+              "no_independent_semantic_plan": 460
+            },
+            "energy": {
+              "deferred_cycle_capacity": 4,
+              "held_or_revalidation": 489,
+              "hold_or_denied": 2,
+              "no_independent_semantic_plan": 738
+            },
+            "government": {
+              "held_or_revalidation": 478,
+              "hold_or_denied": 1,
+              "no_independent_semantic_plan": 728
+            },
+            "technology": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 422,
+              "no_independent_semantic_plan": 533
+            },
+            "telecommunications": {
+              "deferred_cycle_capacity": 2,
+              "held_or_revalidation": 453,
+              "no_independent_semantic_plan": 499
+            }
+          }
+        }
+      ]
+    },
+    {
+      "run": 53322825715,
+      "job": 165135304473,
+      "conclusion": "success",
+      "aggregates": [
+        {
+          "attempted": 6,
+          "authority": "existing server decides; no source or scope grants",
+          "outcomes": {
+            "deferred_cycle_capacity": 26,
+            "held_or_revalidation": 2513,
+            "hold_or_denied": 5,
+            "independent_review_hold": 4,
+            "no_independent_semantic_plan": 3359,
+            "replayed": 1
+          },
+          "sectors": {
+            "aviation": {
+              "deferred_cycle_capacity": 14,
+              "held_or_revalidation": 368,
+              "hold_or_denied": 2,
+              "independent_review_hold": 4,
+              "no_independent_semantic_plan": 401,
+              "replayed": 1
+            },
+            "banking": {
+              "held_or_revalidation": 303,
+              "hold_or_denied": 3,
+              "no_independent_semantic_plan": 460
+            },
+            "energy": {
+              "deferred_cycle_capacity": 6,
+              "held_or_revalidation": 489,
+              "no_independent_semantic_plan": 738
+            },
+            "government": {
+              "deferred_cycle_capacity": 1,
+              "held_or_revalidation": 478,
+              "no_independent_semantic_plan": 728
+            },
+            "technology": {
+              "deferred_cycle_capacity": 3,
+              "held_or_revalidation": 422,
+              "no_independent_semantic_plan": 533
+            },
+            "telecommunications": {
+              "deferred_cycle_capacity": 2,
+              "held_or_revalidation": 453,
+              "no_independent_semantic_plan": 499
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "diagnostic": {
+    "pr": 865,
+    "state": "closed",
+    "merged": false,
+    "run": 53315669989,
+    "job": 165112557409,
+    "exact_hosted_success_logs": [
+      "2027-01-02T15:12:25.5920829Z {\"candidate\": \"ENAC24\", \"status\": \"exact\", \"sha256\": \"1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6\", \"bytes\": 23167387, \"seconds\": 4.56}",
+      "2027-01-02T15:12:25.5922028Z {\"candidate\": \"ENAC25\", \"status\": \"exact\", \"sha256\": \"f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729\", \"bytes\": 20195613, \"seconds\": 4.27}"
+    ],
+    "qualification": "Read-only diagnostic. No prod mutation or admission; #866 independently bounded three group review."
+  },
+  "source_pin": {
+    "prior_exact": "08de27f929fc74c0f1509cd3d9b009cd14d0a3513e5a7bf419fdef1aa836010b",
+    "new_exact_observed": "2d1da8f13bab2cc95ef17e449b9d2af1e8c7a4541dcf80df0a8d57c8f5d42ee9",
+    "scope_note": "Scope record #841 8310174927 and merged recovery doc state exact two ENAC original URL/revisions, 3 max atoms per revision, preserve 8 prior categories. Actual transition pin matches; payload category ID and per-revision Source receipt not observed, no inferred permissions."
+  },
+  "assessment_scope": "The accepted Enterprise production contract and proposed #829 v0.1 calibration schedule read exactly; no independent accepted target atomic denominator, exact per-target record/model/served coverage or current signed assessment in accessible readback.",
+  "at": {
+    "current_time": "2027-01-02 16:08:56 UTC"
+  },
+  "skipped_readback": {
+    "run": 53323094390,
+    "conclusion": "skipped",
+    "jobs": [
+      165136170636,
+      165136171059,
+      165136210430,
+      165136228361,
+      165136228843
+    ],
+    "qualification": "no executed aggregate; not a delivered review"
+  },
+  "receipt_comment_readback": [
+    {
+      "id": 8310807506,
+      "at": "2027-01-02T16:01:17Z",
+      "qualification": "operator-request message; not itself a per-target receipt"
+    },
+    {
+      "id": 8310842206,
+      "at": "2027-01-02T16:03:02Z",
+      "qualification": "operator-request message; not itself a per-target receipt"
+    },
+    {
+      "id": 8310870606,
+      "at": "2027-01-02T16:04:27Z",
+      "qualification": "operator-request message; not itself a per-target receipt"
+    },
+    {
+      "id": 8310900466,
+      "at": "2027-01-02T16:05:57Z",
+      "qualification": "operator-request message; not itself a per-target receipt"
+    },
+    {
+      "id": 8310940429,
+      "at": "2027-01-02T16:07:58Z",
+      "qualification": "operator-request message; not itself a per-target receipt"
+    },
+    {
+      "id": 8310973702,
+      "at": "2027-01-02T16:09:41Z",
+      "qualification": "operator-request message; not itself a per-target receipt"
+    },
+    {
+      "id": 8311004262,
+      "at": "2027-01-02T16:11:13Z",
+      "qualification": "operator-request message; not itself a per-target receipt"
+    },
+    {
+      "id": 8311028749,
+      "at": "2027-01-02T16:12:28Z",
+      "qualification": "operator-request message; not itself a per-target receipt"
+    }
+  ],
+  "receipts_as_of": "2027-01-02 16:17:24 UTC",
+  "public_readback": {
+    "artifact": "2027-01-02-run-132-technology-and-aviation-certification-bounded-public-readback.json",
+    "healthy_http_200": true,
+    "production_exact_deployment_sha": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+    "public_routes_http_200": 6,
+    "exact_ENAC_visible_term_matches": 0,
+    "certification_attributes_detected": 0,
+    "qualification": "Unauthenticated public HTML response, not browser rendering, authenticated inventory, paid audience, full requirement coverage, current signed independent assessment or proof of absence of a certificate."
+  },
+  "authority_files_verified_locally": [
+    {
+      "path": "README.md",
+      "ref": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+      "sha": "dc41335353a9f91a6e254e4c26eb0a39bccdce2b",
+      "size": 3778,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "ref": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+      "sha": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "size": 1610,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/authority-and-factual-use.md",
+      "ref": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+      "sha": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "size": 13678,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/enterprise-intelligence-standard-v2.md",
+      "ref": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+      "sha": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "size": 15255,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/README.md",
+      "ref": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+      "sha": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "size": 6019,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+      "ref": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+      "sha": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "size": 19182,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/industry-schedules.md",
+      "ref": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+      "sha": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "size": 7950,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/presentation-and-quality.md",
+      "ref": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+      "sha": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "size": 7823,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/analytical-models.md",
+      "ref": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+      "sha": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "size": 18993,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc/Certification-Standard-v0.1.md",
+      "ref": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+      "sha": "f73012364b3defb5e0601e9e7e5f6cde841408e8",
+      "size": 13871,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "cios/applications/flora/mundara_twin_certification.py",
+      "ref": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+      "sha": "779ba1b5752eddcf86ec971afd9f10b059c1b287",
+      "size": 6288,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Calibration-inventories-v0.1.md",
+      "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "sha": "4fac140545e0b883d15a9239c8286a2179c67cdc",
+      "size": 34456,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "tools/research/groe_public_review_catalogue.json",
+      "ref": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+      "sha": "3b683394802edf0f98e1917ef60c43873ca89d33",
+      "size": 166357,
+      "ok": true,
+      "reused_exact_local": false
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Certification-Factory-execution-20270102.md",
+      "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "sha": "49a0993738aff0048c72da3a83338fb9ea8e8fd2",
+      "size": 8142,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/groe-862-operational-inputs.json",
+      "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "sha": "b02a7088fae903b9c2ffdec845ccd66ae7047ce0",
+      "size": 31251,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/easyjet-fy26-review-worklist-20261228.json",
+      "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "sha": "a3f754700a332af0c31c10f77bfe67319dc0f37d",
+      "size": 74698,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.json",
+      "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "sha": "ec831035c311a3db7f8ccd13fea89269d16a34c8",
+      "size": 102114,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "tools/research/groe_atomic_research_handoff.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "sha": "32993b98efaa2b8c5d9d06e428a1fc39f330761a",
+      "size": 12818,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/atomic-research-handoff/README.md",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "sha": "e72195259ec0c11afa9e084a1986fa1f3951baa2",
+      "size": 11902,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Industry-population-calibration-20261228.md",
+      "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "sha": "4a658c8b7d2ce16babe0f961783b08e40bdf1d6f",
+      "size": 12381,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.json",
+      "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "sha": "29769ac8e3551c6da0d54595cfda8b744e8f9273",
+      "size": 32364,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "tools/research/groe_factory_inventory.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "sha": "92199c39956067d21ee090a6894f64ca5467631b",
+      "size": 11606,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "cios/applications/flora/memory/structured_facts.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "sha": "e04a3b4e65f1db309441a35b096820d543b3a29f",
+      "size": 12802,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/groe-863-operational-inputs.json",
+      "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "sha": "5996de6abe7f97f3834e93a3d09d28452886294c",
+      "size": 31462,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/groe-863-render-plan.py",
+      "ref": "3a3bef0a2d5100e04f84274d96fabe94466736b8",
+      "sha": "709b7b3a64c68bbb1b242629acbd3f821cb68ea6",
+      "size": 4193,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/flora-runtime/groe-certification-factory/independent-lanes-recovery.md",
+      "ref": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+      "sha": "b20d4e03c75baa2a0b2470eedc0ac57eaa8e76b3",
+      "size": 5406,
+      "ok": true,
+      "reused_exact_local": false
+    },
+    {
+      "path": "tools/research/groe_factory_reviewer.py",
+      "ref": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+      "sha": "2202656d29a66abd75d8806abca8d7b6d6c4de2f",
+      "size": 42847,
+      "ok": true,
+      "reused_exact_local": false
+    },
+    {
+      "path": "tools/research/groe_factory_verify.py",
+      "ref": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+      "sha": "ab3fcdb7a5bac1eb7940360c8fee56f0842899e1",
+      "size": 20921,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "tools/research/groe_factory_source_policy.py",
+      "ref": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+      "sha": "d4757cb99c89837ea85294f6960efecdb4f6f74f",
+      "size": 6694,
+      "ok": true,
+      "reused_exact_local": false
+    },
+    {
+      "path": "tools/research/groe_certification_factory_evolution.py",
+      "ref": "0e144fb6aefa45caa3778898e426c4c43982ef5b",
+      "sha": "2d1b6c4d3294f869a8b4fc6c0ee5771b47da93ce",
+      "size": 43214,
+      "ok": true,
+      "reused_exact_local": false
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/README.md",
+      "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+      "sha": "44c329a1a04c1a8333216c5bce2a335be543de4e",
+      "size": 287609,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/wave-register.json",
+      "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+      "sha": "46a9c5212c717f2e72f25843fc7d9bd7e3e601fa",
+      "size": 1694244,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-energy-and-aviation-certification-run-counts.json",
+      "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+      "sha": "3079289591427d585ecadbc2e5686eda10d90f0c",
+      "size": 12873,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-energy-and-aviation-certification-critical-path-worklist.json",
+      "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+      "sha": "679d47b41160db4e8b44c7a17909cfa45eca198a",
+      "size": 108111,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-energy-and-aviation-certification-source-semantic-route-review.json",
+      "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+      "sha": "a3b6838b4c4d6184440a019ede5f8c55e4d4757f",
+      "size": 13982,
+      "ok": true,
+      "reused_exact_local": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-131-energy-and-aviation-certification-retained-alternative-original-review.json",
+      "ref": "a5a333a590203325f110d6c7c39330a73e5d0725",
+      "sha": "04c4f1ecc31df8c3aa2d9cc08038202246be6731",
+      "size": 67272,
+      "ok": true,
+      "reused_exact_local": true
+    }
+  ],
+  "current_static_public_commission_scopes": {
+    "UK Commercial Aviation": {
+      "public_subject_id": "groe-industry-gb-aviation",
+      "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+      "name": "UK Commercial Aviation",
+      "status": "Exact retained proposed #829 operational mapping, not authoritative accepted requirement scope. Actual aggregate adopted seven; individual inventory unavailable."
+    },
+    "UK Technology": {
+      "public_subject_id": "groe-industry-gb-technology",
+      "scope": "Eight overlapping role groups; SIC J is incomplete (hardware/manufacturing and professionalservices crossboundaries). Global issuer results never become UK market totals.",
+      "name": "UK Technology",
+      "status": "Exact retained proposed #829 operational mapping, not authoritative accepted requirement scope. Actual aggregate adopted seven; individual inventory unavailable."
+    },
+    "easyJet plc": {
+      "public_subject_id": "groe-enterprise-gb-easyjet-plc",
+      "scope": "Consolidated listed easyJet plc group; separately scoped airline and holidays operating roles, UK-facing and international operations; geographic and reporting perimeters remain explicit.",
+      "name": "easyJet plc",
+      "status": "Exact retained proposed #829 operational mapping, not authoritative accepted requirement scope. Actual aggregate adopted seven; individual inventory unavailable."
+    }
+  },
+  "source_prefix_screen_qualification": "Eight prior category prefixes verified on exact #829 input, operator scope record says unchanged. #866 two exact ENAC URLs/revisions separately checked. Actual live pin matches transition; complete new policy payload and individual Source registration/operation decision not accessed. No current category ID invented.",
+  "independently_reviewed_candidate_operations": "No research writer review, promotion or Source decisions. Observed external release and independently operated workflow receipts separated below."
+}
