@@ -6,6 +6,14 @@ BASE='fe4b7ee61b23e83d042ff60632f2ee2885990fbb'
 BASE_TREE='ab58f5b279e4c6cd35af0260047f2230ff379570'
 REVIEWER='821fda68cc8a3a610802ad90f2a259593480d05c'
 REVIEWER_TREE='4db9fe986712356a5351f4a4ea58a22c647ec9a5'
+# The live catalogue remains the independently reviewed bare data object.
+# This later reviewer-only Git cut wraps exactly that catalogue for bootstrap.
+PACKAGE_BASE='89006dcf2a2e302f10b9ba4165230b0d1343e1bb'
+PACKAGE_BASE_TREE='bb64a7c9c735d3e48257457c24ae6b73b154d19f'
+PACKAGE_REVIEWER='3c91d4f3dee4870cf620feb786c4b1ee2cb72f0e'
+PACKAGE_TREE='0e3af127750c443bff0d51d01a5e4171e7023e75'
+PACKAGE_ENVELOPE_SHA='05b58799da9587a9b7f1f547b4f6b5fd6b31915591bd81e3284e1aac2d44a566'
+PACKAGE_BASE_PIN_HASHES={'.github/workflows/groe-li7-dispatch.yml': '73f60a216e960c0c6035145148b03ce88044b9eb9f99864451dcd303a0486858', 'cios/applications/flora/integration_attestation.py': '32593f343544febd3b9f2a3b85dd5035d70724138877f28293a641092020d63c', 'cios/applications/flora/integration_inventory_receipt.py': '037df710a2b29a01ff62531b297a92471bec56805afd4ca9af2b3192a92fe3ab'}
 RUNTIME_PATHS=('cios/applications/flora/integration_control.py',
  'cios/applications/flora/integration_operator_commission.py',
  'cios/applications/flora/integration_subject_commission.py',
@@ -26,8 +34,8 @@ RUNTIME_PATHS=('cios/applications/flora/integration_control.py',
  'tests/test_groe_portfolio_successor.py',
  'tests/test_groe_certification_readback.py')
 NEW_MARKER='cios/applications/flora/integration_portfolio_successor.py'
-CHANGES={'.github/workflows/groe-li7-dispatch.yml': '73f60a216e960c0c6035145148b03ce88044b9eb9f99864451dcd303a0486858',
- 'cios/applications/flora/integration_attestation.py': '32593f343544febd3b9f2a3b85dd5035d70724138877f28293a641092020d63c',
+CHANGES={'.github/workflows/groe-li7-dispatch.yml': 'd319843b70673ca70535dbcd4ec495348eedc8b832b99c7d7f35f41a69831fb7',
+ 'cios/applications/flora/integration_attestation.py': '58ecd3620e4b8dc029f9fd2c58295a4798da5abf95e5eda89726ee58a102890d',
  'cios/applications/flora/integration_certification.py': '1e0dbab04233f422103736f6976fe0dde5ebfe9b162013d50a6420afc6b1e4bd',
  'cios/applications/flora/integration_control.py': 'bfff21ce2f8a51dc4086d840590bb0a98e0d8bbfb3ffd5fe19a1912b15039541',
  'cios/applications/flora/integration_operator_commission.py': '315ffe06dd405e9a952cb19b4475c6dc9701a74c0c88f0abab39f87c86fa9d1c',
@@ -47,7 +55,7 @@ CHANGES={'.github/workflows/groe-li7-dispatch.yml': '73f60a216e960c0c6035145148b
  'tools/research/groe_factory_reviewer.py': '010ff359ca078bdb394b8396b22925ba6ed8371af26e6f0c386536ef4d52ef01',
  'tools/research/groe_factory_verify.py': 'f1b04f7235d0e215a7f116a9532ac0bc3322404bda8586f76ec42c17ca7548ba',
  'tools/research/groe_public_review_catalogue.json': 'c2140f8d44e7a664fb1a7669de32253e964a0a2c9527b4600cb5d90db17b71d9'}
-CHANGES['cios/applications/flora/integration_inventory_receipt.py']='037df710a2b29a01ff62531b297a92471bec56805afd4ca9af2b3192a92fe3ab'
+CHANGES['cios/applications/flora/integration_inventory_receipt.py']='30104b01e1c4759edf274c5e98ab75471fd1897841cf83e8a92284afce866e6b'
 PINS={**previous.PINS,**CHANGES}
 PREVIOUS_HASHES={'.github/workflows/groe-li7-dispatch.yml': 'eedd09412b709f1dfecd4811f4e0cbc20eff76bc3e0e1b45a89a3e0180ef69da',
  'cios/applications/flora/integration_attestation.py': '5f952657189acd92bd5318885465a140a696f3a51cfd4fbd5a39e6312dd11450',
@@ -189,7 +197,7 @@ def present(root):
         (root/p).is_file() and sha256((root/p).read_bytes()).hexdigest()==h for p,h in CHANGES.items())
 
 def predecessor(path,raw):
-    if path not in REVERSE_EDITS or sha256(raw).hexdigest()!=CHANGES[path]:return raw
+    if path not in REVERSE_EDITS or sha256(raw).hexdigest() not in (CHANGES[path],PACKAGE_BASE_PIN_HASHES.get(path)):return raw
     lines=raw.splitlines(keepends=True)
     for a,b,old in reversed(REVERSE_EDITS[path]):lines[a:b]=old
     prior=b''.join(lines)

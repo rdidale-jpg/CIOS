@@ -36,7 +36,7 @@ from .storage import data_root
 ARM='FLORA_GROE_INVENTORY_RECEIPT'
 PIN='FLORA_GROE_INVENTORY_RECEIPT_SHA256'
 SCHEMA='groe-six-industry-inventory-receipt-v1'
-REVIEWER='821fda68cc8a3a610802ad90f2a259593480d05c'
+REVIEWER='3c91d4f3dee4870cf620feb786c4b1ee2cb72f0e'
 SUBJECT='repo:rdidale-jpg/CIOS:ref:refs/heads/main'
 # Exact public research and product labels only. Alternate labels are not
 # aliases for routing: the actual accepted name is retained and still has
