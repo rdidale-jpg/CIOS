@@ -1,0 +1,587 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R121-UKTEL-industry-gap",
+  "group_links": [
+    {
+      "group_id": "R121-UKTEL-F-S400-2023",
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-15",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ]
+    },
+    {
+      "group_id": "R121-UKTEL-F-S400-2024",
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-15",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ]
+    },
+    {
+      "group_id": "R121-UKTEL-F-S400-2025",
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-15",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R121-UKTEL-C-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-22",
+        "UKTEL-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-PINK26",
+          "location": "p43 Table 3.7, footnotes, separate Telecommunication services rows"
+        },
+        {
+          "source_id": "R121-UKTEL-S-TRADE-QMI",
+          "location": "Overview; EBOPS service account categories; trade in services scope"
+        }
+      ],
+      "text": "The Pink Book separately reports cross-border telecommunication service product flows between UK and rest of world; the heading also contains distinct computer and information services. Do not use the combined three-category total or add separate components to it; these are not telecom SIC61 enterprise revenue, equipment imports, subscriber spend, trade by owner nationality, consolidated operator performance, UK GDP/GVA or industry economic contribution. Reported historical BOP statistical values concern completed reporting periods, not targets or financial statements; 2025 is provisional and benchmark revision applies. Scope must remain alongside source cells in native views."
+    },
+    {
+      "id": "R121-UKTEL-C-TRADE-COMPARABLE",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-PINK26",
+          "location": "p43, rows FJAS/FJAT/FJAQ, 2023 through 2025"
+        },
+        {
+          "source_id": "R121-UKTEL-S-FJ-EXP-HTML",
+          "location": "FJAS annual exact table rows and series title CPNSA"
+        },
+        {
+          "source_id": "R121-UKTEL-S-FJ-IMP-HTML",
+          "location": "FJAT annual exact table rows and series title CPNSA"
+        },
+        {
+          "source_id": "R121-UKTEL-S-FJ-BAL-HTML",
+          "location": "FJAQ annual exact table rows and series title CPNSA"
+        }
+      ],
+      "text": "Cross-sector deduplication: exact retained R36-UKT-01 (legacy industry observation, Technology R36), docs/research/mundara-dot-pilot-20261227/2026-12-29-run-36-technology-certification-industry-observations.json, blob 2dcc7f8c6a45945d4891e4ad882ca2904c325ad1, $.records[0], already contains all nine exact current Pink Book 2026 telecom product trade values with identical reporting scope and source. Same-vintage CPNSA series confirm existing figures; link and independently review legacy observation, do not split, recapture, rewrite or re-author it. No new or revalidation rows for these facts."
+    },
+    {
+      "id": "R121-UKTEL-C-PRIOR-REVISION",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-06",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-PINK25-DIRECT",
+          "location": "p43 Table 3.7, CY2023/24 same row/column; footnote 1"
+        },
+        {
+          "source_id": "R121-UKTEL-S-PINK25-LANDING",
+          "location": "Release date, PDF link and 2025 publication context"
+        },
+        {
+          "source_id": "R121-UKTEL-S-PINK26",
+          "location": "p43 Table 3.7, CY2023/24 same row/column"
+        }
+      ],
+      "text": "Earlier 2025 Pink Book edition historical 2023/2024 trade figures differ from current edition; original older exact PDF captured with prior vintage selectors in manifest. Current values already captured intact at R36-UKT-01 exact pointer, so source-vintage disagreement is a contextual review issue only; no new revalidation groups, duplicate current numeric transcription, or change to legacy record. Cause of service-specific revisions not established. Independent review should reconcile provenance and currentness without altering historical artifacts."
+    },
+    {
+      "id": "R121-UKTEL-C-TURNOVER-ANNUAL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-08",
+        "UKTEL-11",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-TURNOVER-HTML",
+          "location": "JQ3E annual rows 2023/24/25; title GBServTO; original £m values"
+        },
+        {
+          "source_id": "R121-UKTEL-S-MBS-QMI",
+          "location": "Overview; Executive summary; coverage and statistical estimates"
+        }
+      ],
+      "text": "ONS JQ3E (11 December 2026) reports Great Britain telecommunications services SIC61 current-price unadjusted turnover GBP million estimates, displayed to one decimal: CY2023 65710.9, CY2024 65837.1, CY2025 73642.8. Great Britain service survey (excludes NI); not UK total, same-perimeter ONS GVA, unique enterprise revenue or domestic-only sales. The estimates are historical published survey estimates rather than complete reported population financial actuals; preserve other-route exact displayed values, no closed atomic fact and no false precision."
+    },
+    {
+      "id": "R121-UKTEL-C-TURNOVER-QUARTERS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-TURNOVER-HTML",
+          "location": "JQ3E table, quarters 2023–2026 Q3; exact displayed £m values"
+        },
+        {
+          "source_id": "R121-UKTEL-S-MBS-QMI",
+          "location": "Executive summary; estimation and current-price unadjusted basis"
+        }
+      ],
+      "text": "2023 Q1–Q4: 16694.7, 16266.6, 16059.0, 16690.6; 2024 Q1–Q4: 16440.2, 16290.5, 16090.4, 17016.0; 2025 Q1–Q4: 18521.6, 18204.0, 18299.9, 18617.3; 2026 Q1–Q3: 17714.3, 17630.1, 17926.1. Published GB SIC61 turnover survey estimates GBP million. Quarter/annual rows overlap; use separate frequency series, no adding quarters to annual, no annualisation, no quarter-over-quarter causal assertion."
+    },
+    {
+      "id": "R121-UKTEL-C-TURNOVER-MONTH",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-06",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-TURNOVER-HTML",
+          "location": "JQ3E rows 2025 OCT / 2026 OCT; latest period available October 2026; next release 15 January 2027"
+        }
+      ],
+      "text": "Latest source month October 2026 6012.4 GBP million; same month 2025 6080.2. One month is not Q4 or annual results. Display month comparison only if period labels, current-price unadjusted and GB survey-estimate scope are adjacent."
+    },
+    {
+      "id": "R121-UKTEL-C-CURRENT-NEXT-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-06",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-QUARTERLY-ROUTE",
+          "location": "Current edition XLSX link and 23 October 2026 release metadata"
+        },
+        {
+          "source_id": "R121-UKTEL-S-TRADE-QMI",
+          "location": "Quarterly detailed service-type partner dataset vs top-level combined data"
+        },
+        {
+          "source_id": "R121-UKTEL-S-FJ-EXP-HTML",
+          "location": "Annual-only FJAS table"
+        }
+      ],
+      "text": "Same-scope clean compatible interim telecom-only cross-border product series not obtained. The ONS October 2026 quarterly detailed partner/service landing points to XLSX filename servicetypebycountry2026q2.xlsx using a query-bearing download; not fetched, parsed or used. Public all-services and combined telecom/computer/information quarterly totals cannot substitute for telecom-only product. Do not stitch GB turnover quarter to UK trade flows. The existing held ONS workbook remains untouched."
+    },
+    {
+      "id": "R121-UKTEL-C-RIGHTS-DRIFT-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-06",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-PINK26",
+          "location": "Exact unchanged retained PDF original; p43 ONS attribution"
+        },
+        {
+          "source_id": "R121-UKTEL-S-ONS-TERMS",
+          "location": "Terms, copyright and OGL exemptions"
+        },
+        {
+          "source_id": "R121-UKTEL-S-FJ-EXP-HTML",
+          "location": "Same-vintage official FJAS OGL footer"
+        }
+      ],
+      "text": "Current Pink Book 2026 landing HTML raw SHA-256 differs from previous R54 Technology capture; the prior 2026 PDF exact raw SHA matches retained R54 candidate and both fresh downloads. Preserve landing current/previous metadata separately as HOLD, no claims/rights taken from changed HTML. ONS terms and same-vintage official series footers independently support OGL candidate review for ONS-owned statistical values only; no Source grant, no permission to copy third-party content or protected source originals, no reviewer identity/operation/lifecycle assertion."
+    },
+    {
+      "id": "R121-UKTEL-C-MBS-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-08",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-TURNOVER-HTML",
+          "location": "JQ3E £m annual and interim series"
+        },
+        {
+          "source_id": "R121-UKTEL-S-MBS-QMI",
+          "location": "Sample-based estimates; GB service coverage; UK uplift separate; comparison with ABS"
+        }
+      ],
+      "text": "Reported historical MBS industry estimates are not complete-population actuals. Authoring contract routes estimated values to context; no atomic turnover metric authored. Current MBS sample/weighting or 2026 revisions not individually independently reconciled; old QMI identifies sampling, geography and adjustment basis, but not all current methodology. Do not relabel GB as UK or estimate GVA by subtracting trade flows, licensing fees or invoices. No direct same-date operator revenue reconciliation established."
+    },
+    {
+      "id": "R121-UKTEL-C-ROLE-FLOWS",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-05",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-18",
+        "UKTEL-20",
+        "UKTEL-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-PINK26",
+          "location": "Table 3.7 separate telecom service product rows and adjacent computer/information categories"
+        },
+        {
+          "source_id": "R121-UKTEL-S-TRADE-QMI",
+          "location": "Account type and trade dimensionality"
+        },
+        {
+          "source_id": "R121-UKTEL-S-MBS-QMI",
+          "location": "SIC survey coverage and ABS differences"
+        }
+      ],
+      "text": "P6.1 economic partition proposal only: use 1) GB primary-industry SIC61 turnover as a non-additive activity indicator (context), 2) UK cross-border telecom product trade streams as separate demand/supply interface, 3) regulated network/wholesale infrastructure, equipment/software and national/foreign service buyer/supplier as role categories requiring separate identity/contract evidence. Cross-border services may be produced/consumed by entities outside SIC61, and domestic SIC61 entities can sell other products; no direct product/SIC bridge or sum, no recognised net GVA, no supplier shares or inferred interconnect settlement terms."
+    },
+    {
+      "id": "R121-UKTEL-C-MECHANISM",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-PINK26",
+          "location": "Same-vintage three-period telecom product flows"
+        },
+        {
+          "source_id": "R121-UKTEL-S-TURNOVER-HTML",
+          "location": "GB industry annual and quarterly observations, other route"
+        }
+      ],
+      "text": "Separate demand and supply mechanism hypothesis: a cross-border telecom service product flow may depend on international connectivity/service procurement, domestic infrastructure and counterparties across other economic activities. Trade balance movement alone does not identify which mechanism (price, volume, FX, classification changes, buyer mix, interconnection or others) changed; do not assign it to an operator, migration or regulated price change. Test with service-type and partner/price-volume evidence and exact legal scopes before an analytical model."
+    },
+    {
+      "id": "R121-UKTEL-C-PRESENTATION",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-PINK26",
+          "location": "p43 annual reported flows, footnotes"
+        },
+        {
+          "source_id": "R121-UKTEL-S-TURNOVER-HTML",
+          "location": "JQ3E GB survey, annual and interim separate"
+        },
+        {
+          "source_id": "R121-UKTEL-S-MBS-QMI",
+          "location": "Scope and method"
+        }
+      ],
+      "text": "Landscape proposal: show three separate economic scope panels, never sum: statutory spectrum cash receipts FY23–25 (components in bars and subtotal only as label); link existing R36 legacy cross-border UK telecom service product series without recapturing it; context-only GB SIC61 survey turnover separately by frequency. Mark latest exact clean spectrum period FY25, FY26 HOLD, earlier trade provisional/revision and GB scope/estimate. Inside a non-additive statutory fee collection role diagram and separate buyer/provider interface, with no inferred contract or allocation. Forces distinguish regulatory mechanisms from hypotheses. Evidence drilldown exact document revision, row, column, unit, date, rights. No served implementation."
+    },
+    {
+      "id": "R121-UKTEL-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-21",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "source_refs": [],
+      "text": "Independent review: verify spectrum source, exact existing industry identity and regulatory cash scope; reconcile candidate novelty and R79 geographic-number-only links, review rights, operation, purpose, audience and lifecycle. Resolve FY26 clean redirect and seek current clean compatible interim if applicable. Link R36 legacy trade without duplicating or rewriting, reconcile historical vintage differences. Retain GB SIC61 estimates in context and held XLSX. Seek UK-equivalent domestic output/GVA and complete role populations, actual contracts, service quality and accountability, R109/R115 gaps; independent models and served assurance remain open; missing assessment readback means no certification status."
+    },
+    {
+      "id": "R121-UKTEL-C-S400-BOUNDARY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R121-UKTEL-F-S400-2023",
+        "R121-UKTEL-F-S400-2024",
+        "R121-UKTEL-F-S400-2025"
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-15",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-S400-2023",
+          "location": "PDF p12 (printed p11), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2023 column, unit £’000; Payments under the Wireless Telegraphy Act: 967,969; Fees received from Government Departments: 138,981; Interest Received: 113; Total Spectrum Fee Payments received: 1,107,063"
+        },
+        {
+          "source_id": "R121-UKTEL-S-S400-2024",
+          "location": "PDF p12 (printed p9), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2024 column, unit £,000; Payments under the Wireless Telegraphy Act: 370,229; Fees received from Government Departments: 138,981; Interest Received: 412; Total Spectrum Fee Payments received: 509,622"
+        },
+        {
+          "source_id": "R121-UKTEL-S-S400-2025",
+          "location": "PDF p16 (printed p14), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2025 column, unit £'000; Payments under the Wireless Telegraphy Act: 440,247; Fees received from Government Departments: 138,616; Interest Received: 434; Total Spectrum Fee Payments received: 579,297"
+        }
+      ],
+      "text": "Ofcom statutory Section 400 receipt/payments accounts report collected spectrum fees, separately from geographic numbering and other receipts. These are collection on behalf of Parliament rather than Ofcom operating income, operator expense/income, industry turnover, value added or a commercial contract. FY23–25 current-period rows in each exact original; R79-UKTEL-12 treated geographic numbering only, R79-UKTEL-13 rounded later numbering snapshot. No repeat of those claims."
+    },
+    {
+      "id": "R121-UKTEL-C-S400-RECONCILIATION",
+      "kind": "analysis",
+      "group_ids": [
+        "R121-UKTEL-F-S400-2023",
+        "R121-UKTEL-F-S400-2024",
+        "R121-UKTEL-F-S400-2025"
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-15",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-S400-2023",
+          "location": "PDF p12, printed p11, Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2023; PDF p14 note 2(a) one-off Three licence terms alignment"
+        },
+        {
+          "source_id": "R121-UKTEL-S-S400-2024",
+          "location": "PDF p12 (printed p9), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2024 column, unit £,000; Payments under the Wireless Telegraphy Act: 370,229; Fees received from Government Departments: 138,981; Interest Received: 412; Total Spectrum Fee Payments received: 509,622"
+        },
+        {
+          "source_id": "R121-UKTEL-S-S400-2025",
+          "location": "PDF p16 (printed p14), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2025 column, unit £'000; Payments under the Wireless Telegraphy Act: 440,247; Fees received from Government Departments: 138,616; Interest Received: 434; Total Spectrum Fee Payments received: 579,297"
+        }
+      ],
+      "text": "For all three current financial years, the three non-auction numeric components exactly reconcile to printed spectrum receipt subtotal in original £000. Subtotal is not additive to components. Auction receipt dashes remain source dashes, not inferred numeric zero. FY23 note 2(a) documents one-off Three licence term alignment in the 3.4–3.8 GHz band; do not infer industry revenue or ongoing company fee obligations from the timing. Compare cash collection years, not accrual or market-growth rates. Wider all-receipt FY23 comparator discrepancy is outside the selected scope; no wide receipt totals captured. Wider all-receipt FY23 is displayed 1,163,191 (£000) in FY23 current account, 1,163,192 in FY24 prior comparator; that difference is explicitly held, outside selected spectrum subtotal; no correction asserted."
+    },
+    {
+      "id": "R121-UKTEL-C-S400-2026-HOLD",
+      "kind": "exception",
+      "group_ids": [
+        "R121-UKTEL-F-S400-2023",
+        "R121-UKTEL-F-S400-2024",
+        "R121-UKTEL-F-S400-2025"
+      ],
+      "requirement_ids": [
+        "UKTEL-06",
+        "UKTEL-15",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-S400-2023",
+          "location": "PDF p12 (printed p11), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2023 column, unit £’000; Payments under the Wireless Telegraphy Act: 967,969; Fees received from Government Departments: 138,981; Interest Received: 113; Total Spectrum Fee Payments received: 1,107,063"
+        },
+        {
+          "source_id": "R121-UKTEL-S-S400-2024",
+          "location": "PDF p12 (printed p9), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2024 column, unit £,000; Payments under the Wireless Telegraphy Act: 370,229; Fees received from Government Departments: 138,981; Interest Received: 412; Total Spectrum Fee Payments received: 509,622"
+        },
+        {
+          "source_id": "R121-UKTEL-S-S400-2025",
+          "location": "PDF p16 (printed p14), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2025 column, unit £'000; Payments under the Wireless Telegraphy Act: 440,247; Fees received from Government Departments: 138,616; Interest Received: 434; Total Spectrum Fee Payments received: 579,297"
+        }
+      ],
+      "text": "Exact clean Ofcom 2025/26 PDF route responded HTTP 301 to query-bearing ?v=422333 in both attempts; query was not requested and no source bytes or values used. Prior R79 query hold preserved. Latest clean compatible cash-account revision remains FY25; no interpolation or rounded substitute, no claim that latest reporting cycle is covered. Check clean official government asset original in independent follow-up."
+    },
+    {
+      "id": "R121-UKTEL-C-S400-ROLE",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R121-UKTEL-F-S400-2023",
+        "R121-UKTEL-F-S400-2024",
+        "R121-UKTEL-F-S400-2025"
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-15",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-S400-2023",
+          "location": "PDF p12 (printed p11), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2023 column, unit £’000; Payments under the Wireless Telegraphy Act: 967,969; Fees received from Government Departments: 138,981; Interest Received: 113; Total Spectrum Fee Payments received: 1,107,063"
+        },
+        {
+          "source_id": "R121-UKTEL-S-S400-2024",
+          "location": "PDF p12 (printed p9), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2024 column, unit £,000; Payments under the Wireless Telegraphy Act: 370,229; Fees received from Government Departments: 138,981; Interest Received: 412; Total Spectrum Fee Payments received: 509,622"
+        },
+        {
+          "source_id": "R121-UKTEL-S-S400-2025",
+          "location": "PDF p16 (printed p14), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2025 column, unit £'000; Payments under the Wireless Telegraphy Act: 440,247; Fees received from Government Departments: 138,616; Interest Received: 434; Total Spectrum Fee Payments received: 579,297"
+        }
+      ],
+      "text": "Proposed separate regulatory cash interface in industry value chain: spectrum licensees and government departments pay statutory fees to Ofcom as collector for Parliament. Interest is distinct; total recorded collection not retained income. This flow is not a P6.1 economic contribution partition and cannot be added to turnover, trade or GVA. Entity-specific obligations, payer population, fees accruing by operator, and policy outcome attribution remain unresolved."
+    }
+  ]
+}

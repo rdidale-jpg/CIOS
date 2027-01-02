@@ -1,0 +1,2312 @@
+{
+  "run_index": 121,
+  "mission_id": "R121-V3",
+  "retrieval_date": "2027-01-02",
+  "authority": "research only; candidate not admitted",
+  "sources": [
+    {
+      "source_id": "R121-V3-S-ORG",
+      "url": "https://gtr.ukri.org/api/v3/organisations/0de75baf-131a-44a8-aa0e-784cb051d8df",
+      "sha256": "b499f78ee3d8c4fb266af0dd71c7ee9446975165f36100b7fce3f8c81aef39fa",
+      "publisher": "UK Research and Innovation (UKRI), Gateway to Research (GTR)",
+      "title": "GTR v3 organisation detail: Vodafone UK Limited",
+      "document_date": "2026-08-13T09:53:57Z",
+      "reporting_period": "Latest published metadata; last data refresh 2026-12-02",
+      "scope": "GTR organisation identifier; UK company category, South East region, not Companies House identity",
+      "retrieval_date": "2027-01-02",
+      "locators": "$.organisationListItem.id/name/region; $.country; $.postcode; $.type; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate",
+      "exact_locator": "$.organisationListItem.id/name/region; $.country; $.postcode; $.type; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate",
+      "selectors": [
+        {
+          "json_pointer": "$.organisationListItem",
+          "id": "0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "name": "Vodafone UK Limited",
+          "region": "South East"
+        },
+        {
+          "json_pointer": "$",
+          "country": "United Kingdom",
+          "postcode": "RG14 2FN",
+          "type": "Company",
+          "lastPublishedUpdateDate": "2026-08-13T09:53:57Z",
+          "lastDataRefreshDate": "2026-12-02"
+        }
+      ],
+      "source_status": "candidate_not_admitted",
+      "rights": "UKRI research outcomes collection Principles of Use, p3, explicitly permits use of GTR data under OGL except where otherwise stated. Current GTR terms page visible main text likewise states OGL v3.0 for metadata, with exclusions and attribution, but its raw HTML capture drifted and remains a revision hold. Do not reuse source documents, graphics, external content, logos or intellectual property; preserve UKRI attribution, no personal data reused. Candidate source rights review, no admission or production-operation authorisation.",
+      "operation": "Read public original exact revision in bounded API research, retain candidate facts and contextual interpretation only; no raw distribution, no live Source/owner, publication, deployment or canonical authority.",
+      "lifecycle": "Observed public exact original response twice; no independent admission/withdrawal/current lifecycle readback. Recheck source hash, rights and version at independent review.",
+      "limitations": "Funder metadata only, not underlying research evidence, proof of work, payments, current contractual/legal entity or project outcome. Independent source, scope, lifecycle, semantics and novelty review open.",
+      "capture": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/organisations/0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 528,
+          "sha256": "b499f78ee3d8c4fb266af0dd71c7ee9446975165f36100b7fce3f8c81aef39fa",
+          "accept": "application/json",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/organisations/0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 528,
+          "sha256": "b499f78ee3d8c4fb266af0dd71c7ee9446975165f36100b7fce3f8c81aef39fa",
+          "accept": "application/json",
+          "error": ""
+        }
+      ],
+      "raw_original_filename": "org.json",
+      "exact_pair_screen_hits": [],
+      "retained_prior_capture_ref": []
+    },
+    {
+      "source_id": "R121-V3-S-RIGHTS",
+      "url": "https://www.ukri.org/wp-content/uploads/2020/12/UKRI-120424-Research-Outcomes-Collection-Principles-of-Use.pdf",
+      "sha256": "bc1e0e724c86fbfa3ccb793c0dce921de587913c8a82dd96cdfbfbe22f92dcd9",
+      "publisher": "UK Research and Innovation (UKRI)",
+      "title": "UKRI research outcomes collection Principles of Use",
+      "document_date": "2024-04-12 (PDF metadata creation/modified; printed issue date not stated)",
+      "reporting_period": "Policy guidance as retrieved",
+      "scope": "UKRI research outcome data collection and GTR publication rights; project partner and total award definition",
+      "retrieval_date": "2027-01-02",
+      "locators": "PDF physical pp 2–3, §3, numbered list of public data, OGL statement and publication/correctness caveats",
+      "exact_locator": "PDF physical pp 2–3, §3, numbered list of public data, OGL statement and publication/correctness caveats",
+      "selectors": [
+        {
+          "pdf_page": 2,
+          "section": "3",
+          "items": "2 and 3",
+          "basis": "Project partners are collaborators contributing resources; title and summary from funding application."
+        },
+        {
+          "pdf_page": 3,
+          "items": "4,5; following paragraph",
+          "basis": "Total value and duration on GTR; Open Government Licence except where stated; outcome provenance caveats."
+        }
+      ],
+      "source_status": "candidate_not_admitted",
+      "rights": "UKRI research outcomes collection Principles of Use, p3, explicitly permits use of GTR data under OGL except where otherwise stated. Current GTR terms page visible main text likewise states OGL v3.0 for metadata, with exclusions and attribution, but its raw HTML capture drifted and remains a revision hold. Do not reuse source documents, graphics, external content, logos or intellectual property; preserve UKRI attribution, no personal data reused. Candidate source rights review, no admission or production-operation authorisation.",
+      "operation": "Read public original exact revision in bounded API research, retain candidate facts and contextual interpretation only; no raw distribution, no live Source/owner, publication, deployment or canonical authority.",
+      "lifecycle": "Observed public exact original response twice; no independent admission/withdrawal/current lifecycle readback. Recheck source hash, rights and version at independent review.",
+      "limitations": "Funder metadata only, not underlying research evidence, proof of work, payments, current contractual/legal entity or project outcome. Independent source, scope, lifecycle, semantics and novelty review open.",
+      "capture": [
+        {
+          "status": "200",
+          "url_effective": "https://www.ukri.org/wp-content/uploads/2020/12/UKRI-120424-Research-Outcomes-Collection-Principles-of-Use.pdf",
+          "content_type": "application/pdf",
+          "error": "",
+          "bytes": 168335,
+          "sha256": "bc1e0e724c86fbfa3ccb793c0dce921de587913c8a82dd96cdfbfbe22f92dcd9"
+        },
+        {
+          "status": "200",
+          "url_effective": "https://www.ukri.org/wp-content/uploads/2020/12/UKRI-120424-Research-Outcomes-Collection-Principles-of-Use.pdf",
+          "content_type": "application/pdf",
+          "error": "",
+          "bytes": 168335,
+          "sha256": "bc1e0e724c86fbfa3ccb793c0dce921de587913c8a82dd96cdfbfbe22f92dcd9"
+        }
+      ],
+      "raw_original_filename": "ukri-rights.pdf",
+      "exact_pair_screen_hits": [],
+      "retained_prior_capture_ref": []
+    },
+    {
+      "source_id": "R121-V3-S-SCHEMA",
+      "url": "https://gtr.ukri.org/openapi.yaml",
+      "sha256": "dc050571b1cac1647b6c5b8e6ee5709d6326756321004ff1525f4aa4f5c5f78f",
+      "publisher": "UK Research and Innovation (UKRI), Gateway to Research (GTR)",
+      "title": "Gateway to Research API v3 OpenAPI schema",
+      "document_date": "Not stated; exact schema as retrieved (matches retained R114 original SHA-256)",
+      "reporting_period": "API v3 schema as retrieved",
+      "scope": "Award detail: field-level meaning, not project facts",
+      "retrieval_date": "2027-01-02",
+      "locators": "components.schemas participantValues (lines 1192–1222); awardListItem totalGrantValue/startDate/endDate/projectStatus/grantRefNumber/financeAwardId (lines 2007–2036); award detail links (1174–1191)",
+      "exact_locator": "components.schemas participantValues (lines 1192–1222); awardListItem totalGrantValue/startDate/endDate/projectStatus/grantRefNumber/financeAwardId (lines 2007–2036); award detail links (1174–1191)",
+      "selectors": [
+        {
+          "field": "participantValues",
+          "loc": "components.schemas.participantValues",
+          "meaning": "grantOffer offered to participant; projectCost project cost; organisationId identifies participant."
+        },
+        {
+          "field": "totalGrantValue",
+          "loc": "components.schemas.awardListItem.properties.totalGrantValue",
+          "meaning": "Total grant/award value, number field; no currency property alongside this field."
+        }
+      ],
+      "source_status": "candidate_not_admitted",
+      "rights": "UKRI research outcomes collection Principles of Use, p3, explicitly permits use of GTR data under OGL except where otherwise stated. Current GTR terms page visible main text likewise states OGL v3.0 for metadata, with exclusions and attribution, but its raw HTML capture drifted and remains a revision hold. Do not reuse source documents, graphics, external content, logos or intellectual property; preserve UKRI attribution, no personal data reused. Candidate source rights review, no admission or production-operation authorisation.",
+      "operation": "Read public original exact revision in bounded API research, retain candidate facts and contextual interpretation only; no raw distribution, no live Source/owner, publication, deployment or canonical authority.",
+      "lifecycle": "Observed public exact original response twice; no independent admission/withdrawal/current lifecycle readback. Recheck source hash, rights and version at independent review.",
+      "limitations": "Funder metadata only, not underlying research evidence, proof of work, payments, current contractual/legal entity or project outcome. Independent source, scope, lifecycle, semantics and novelty review open.",
+      "capture": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/openapi.yaml",
+          "content_type": "application/yaml; charset=utf-8",
+          "error": "",
+          "bytes": 71577,
+          "sha256": "dc050571b1cac1647b6c5b8e6ee5709d6326756321004ff1525f4aa4f5c5f78f"
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/openapi.yaml",
+          "content_type": "application/yaml; charset=utf-8",
+          "error": "",
+          "bytes": 71577,
+          "sha256": "dc050571b1cac1647b6c5b8e6ee5709d6326756321004ff1525f4aa4f5c5f78f"
+        }
+      ],
+      "raw_original_filename": "openapi.yaml",
+      "exact_pair_screen_hits": [
+        {
+          "comparator": "cross",
+          "file": "2027-01-01-run-114-technology-certification-source-manifest.json",
+          "blob": "c1badf04addf7df6bebb0f1ef9dba658a858d4f8",
+          "pointer": "$.deduplicated_exact_revision_pairs[4]",
+          "ref": "2027-01-01-run-114-technology-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[4]",
+          "status": "candidate_not_admitted",
+          "url_match": true,
+          "sha_match": true
+        },
+        {
+          "comparator": "cross",
+          "file": "2027-01-01-run-114-technology-certification-source-manifest.json",
+          "blob": "c1badf04addf7df6bebb0f1ef9dba658a858d4f8",
+          "pointer": "$.sources[4]",
+          "ref": "2027-01-01-run-114-technology-certification-source-manifest.json#$.sources[4]",
+          "status": "candidate_not_admitted",
+          "url_match": true,
+          "sha_match": true
+        },
+        {
+          "comparator": "holds",
+          "file": "2027-01-01-run-114-technology-certification-source-manifest.json",
+          "blob": "c1badf04addf7df6bebb0f1ef9dba658a858d4f8",
+          "pointer": "$.capture_attempts[8].capture",
+          "ref": "2027-01-01-run-114-technology-certification-source-manifest.json#$.capture_attempts[8].capture",
+          "status": "source captured twice identical",
+          "url_match": true,
+          "sha_match": false
+        },
+        {
+          "comparator": "holds",
+          "file": "2027-01-01-run-114-technology-certification-source-manifest.json",
+          "blob": "c1badf04addf7df6bebb0f1ef9dba658a858d4f8",
+          "pointer": "$.capture_attempts[8].capture.attempts[0]",
+          "ref": "2027-01-01-run-114-technology-certification-source-manifest.json#$.capture_attempts[8].capture.attempts[0]",
+          "status": null,
+          "url_match": false,
+          "sha_match": true
+        },
+        {
+          "comparator": "holds",
+          "file": "2027-01-01-run-114-technology-certification-source-manifest.json",
+          "blob": "c1badf04addf7df6bebb0f1ef9dba658a858d4f8",
+          "pointer": "$.capture_attempts[8].capture.attempts[1]",
+          "ref": "2027-01-01-run-114-technology-certification-source-manifest.json#$.capture_attempts[8].capture.attempts[1]",
+          "status": null,
+          "url_match": false,
+          "sha_match": true
+        }
+      ],
+      "retained_prior_capture_ref": [
+        {
+          "comparator": "cross",
+          "file": "2027-01-01-run-114-technology-certification-source-manifest.json",
+          "blob": "c1badf04addf7df6bebb0f1ef9dba658a858d4f8",
+          "pointer": "$.deduplicated_exact_revision_pairs[4]",
+          "ref": "2027-01-01-run-114-technology-certification-source-manifest.json#$.deduplicated_exact_revision_pairs[4]",
+          "status": "candidate_not_admitted",
+          "url_match": true,
+          "sha_match": true
+        },
+        {
+          "comparator": "cross",
+          "file": "2027-01-01-run-114-technology-certification-source-manifest.json",
+          "blob": "c1badf04addf7df6bebb0f1ef9dba658a858d4f8",
+          "pointer": "$.sources[4]",
+          "ref": "2027-01-01-run-114-technology-certification-source-manifest.json#$.sources[4]",
+          "status": "candidate_not_admitted",
+          "url_match": true,
+          "sha_match": true
+        }
+      ]
+    },
+    {
+      "source_id": "R121-V3-S-P28C58240",
+      "url": "https://gtr.ukri.org/api/v3/awards/28c58240-cb37-4b38-8a94-2a5228aaae35",
+      "sha256": "98139140c7102ca45aae5f28edd7d7c7264da0f1a297ad0df99236bb4d1854cf",
+      "publisher": "UK Research and Innovation (UKRI), Gateway to Research (GTR)",
+      "title": "Securing Convergent Ultra-large Scale Infrastructures — GTR API v3 award detail",
+      "document_date": "2026-12-01T11:36:22Z",
+      "reporting_period": "2024-09-01/2029-08-31",
+      "scope": "GTR whole award metadata including Vodafone UK Limited listed project partner; lead University of Bristol; Active",
+      "retrieval_date": "2027-01-02",
+      "locators": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "exact_locator": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "selectors": [
+        {
+          "award_id": "28c58240-cb37-4b38-8a94-2a5228aaae35",
+          "grant_reference": "UKRI13724",
+          "financeAwardId": "EP/Z531315/1",
+          "project_title": "Securing Convergent Ultra-large Scale Infrastructures",
+          "funding_org_display": "EPSRC",
+          "lead_org_id": "4d418650-8de0-43bf-a9c0-817e2d062c95",
+          "lead_org_display": "University of Bristol",
+          "role_display": "Project partner",
+          "role_field": "PROJECT_PARTNER",
+          "role_json_pointer": "$.links[1].entityLink.rel",
+          "partner_org_pointer": "$.links[1].organisationListItem",
+          "partner_org_id": "0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "partner_org_display": "Vodafone UK Limited",
+          "status_display": "Active",
+          "startDate_raw": "2024-09-01T00:00:00Z",
+          "endDate_raw": "2029-08-31T00:00:00Z",
+          "totalGrantValue_json_lexical": "6780954.038",
+          "totalGrantValue_present": true,
+          "totalGrantValue_basis": "UKRI whole award amount, not company amount; raw API number without currency field or unit; no inferred monetary conversion.",
+          "participantValues": "[]",
+          "participantValues_json_pointer": "$.participantValues",
+          "lastPublishedUpdateDate": "2026-12-01T11:36:22Z",
+          "lastDataRefreshDate": "2026-12-02",
+          "peers_project_partner_roles": [
+            {
+              "json_pointer": "$.links[2]",
+              "organisation_id": "4f77669b-25b1-41b9-8cf7-a68c32903755",
+              "name": "RISE Research Institutes of Sweden"
+            },
+            {
+              "json_pointer": "$.links[3]",
+              "organisation_id": "10309f1d-c59f-468d-8942-a3be4767f4cd",
+              "name": "BAE"
+            },
+            {
+              "json_pointer": "$.links[4]",
+              "organisation_id": "29dcd6df-73a3-45e1-8307-29e02a2ee17a",
+              "name": "Academia Sinica"
+            },
+            {
+              "json_pointer": "$.links[5]",
+              "organisation_id": "dd719e40-dbfb-46bd-9cce-21a72d48ee0a",
+              "name": "DUKE"
+            },
+            {
+              "json_pointer": "$.links[6]",
+              "organisation_id": "f2a865ab-0131-4966-8086-b0a2eb10b152",
+              "name": "Singapore University of Tech & Design"
+            },
+            {
+              "json_pointer": "$.links[7]",
+              "organisation_id": "6a8f1063-0ca9-4e20-a63f-25fafa64f50a",
+              "name": "Engine Shed"
+            },
+            {
+              "json_pointer": "$.links[8]",
+              "organisation_id": "28b4bc02-d20d-4de7-8ca5-8002b7d0b0b9",
+              "name": "CMU"
+            },
+            {
+              "json_pointer": "$.links[9]",
+              "organisation_id": "c6a7c444-111c-4b76-8a03-39b6042186c3",
+              "name": "SETsquared Partnership"
+            },
+            {
+              "json_pointer": "$.links[10]",
+              "organisation_id": "77126ad5-2c9c-4967-923f-7dcee6ce3f11",
+              "name": "National Cyber Security Centre"
+            },
+            {
+              "json_pointer": "$.links[11]",
+              "organisation_id": "1896924e-726b-4f00-a1f6-cd1df5452966",
+              "name": "Hewlett-Packard (United Kingdom)"
+            },
+            {
+              "json_pointer": "$.links[12]",
+              "organisation_id": "4ba29be9-9b6a-494e-b7ce-7fd76f3dc138",
+              "name": "Airbus Group Limited (UK)"
+            },
+            {
+              "json_pointer": "$.links[13]",
+              "organisation_id": "8a330361-f18c-45a1-a5c3-d2bc1abeae2c",
+              "name": "British Telecommunications Plc"
+            }
+          ],
+          "award_selector": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate",
+          "note": "No supplier/customer relationship, distribution of grant, expenditure, cash receipt, resource allocation or project outcome inferred."
+        }
+      ],
+      "source_status": "candidate_not_admitted",
+      "rights": "UKRI research outcomes collection Principles of Use, p3, explicitly permits use of GTR data under OGL except where otherwise stated. Current GTR terms page visible main text likewise states OGL v3.0 for metadata, with exclusions and attribution, but its raw HTML capture drifted and remains a revision hold. Do not reuse source documents, graphics, external content, logos or intellectual property; preserve UKRI attribution, no personal data reused. Candidate source rights review, no admission or production-operation authorisation.",
+      "operation": "Read public original exact revision in bounded API research, retain candidate facts and contextual interpretation only; no raw distribution, no live Source/owner, publication, deployment or canonical authority.",
+      "lifecycle": "Observed public exact original response twice; no independent admission/withdrawal/current lifecycle readback. Recheck source hash, rights and version at independent review.",
+      "limitations": "Funder metadata only, not underlying research evidence, proof of work, payments, current contractual/legal entity or project outcome. Independent source, scope, lifecycle, semantics and novelty review open.",
+      "capture": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/28c58240-cb37-4b38-8a94-2a5228aaae35",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 19052,
+          "sha256": "98139140c7102ca45aae5f28edd7d7c7264da0f1a297ad0df99236bb4d1854cf",
+          "accept": "application/json",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/28c58240-cb37-4b38-8a94-2a5228aaae35",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 19052,
+          "sha256": "98139140c7102ca45aae5f28edd7d7c7264da0f1a297ad0df99236bb4d1854cf",
+          "accept": "application/json",
+          "error": ""
+        }
+      ],
+      "raw_original_filename": "28c58240-cb37-4b38-8a94-2a5228aaae35.json",
+      "exact_pair_screen_hits": [],
+      "retained_prior_capture_ref": []
+    },
+    {
+      "source_id": "R121-V3-S-PD78F4D8F",
+      "url": "https://gtr.ukri.org/api/v3/awards/d78f4d8f-206a-48be-afb4-5a5d91c101f0",
+      "sha256": "3f9f32b31329c3bf571adbc025e73dddcc2451cd8f55f1afce60420134694d59",
+      "publisher": "UK Research and Innovation (UKRI), Gateway to Research (GTR)",
+      "title": "EPSRC Centre for Doctoral Training in Cyber Secure Everywhere: Resilience in a World of Disappearing System Boundaries — GTR API v3 award detail",
+      "document_date": "2026-08-13T09:59:44Z",
+      "reporting_period": "2024-04-01/2032-09-30",
+      "scope": "GTR whole award metadata including Vodafone UK Limited listed project partner; lead University of Bristol; Active",
+      "retrieval_date": "2027-01-02",
+      "locators": "$.awardListItem; $.links[6]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "exact_locator": "$.awardListItem; $.links[6]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "selectors": [
+        {
+          "award_id": "d78f4d8f-206a-48be-afb4-5a5d91c101f0",
+          "grant_reference": "EP/Y035313/1",
+          "financeAwardId": "EP/Y035313/1",
+          "project_title": "EPSRC Centre for Doctoral Training in Cyber Secure Everywhere: Resilience in a World of Disappearing System Boundaries",
+          "funding_org_display": "EPSRC",
+          "lead_org_id": "4d418650-8de0-43bf-a9c0-817e2d062c95",
+          "lead_org_display": "University of Bristol",
+          "role_display": "Project partner",
+          "role_field": "PROJECT_PARTNER",
+          "role_json_pointer": "$.links[6].entityLink.rel",
+          "partner_org_pointer": "$.links[6].organisationListItem",
+          "partner_org_id": "0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "partner_org_display": "Vodafone UK Limited",
+          "status_display": "Active",
+          "startDate_raw": "2024-04-01T00:00:00Z",
+          "endDate_raw": "2032-09-30T00:00:00Z",
+          "totalGrantValue_json_lexical": "9055232.51",
+          "totalGrantValue_present": true,
+          "totalGrantValue_basis": "UKRI whole award amount, not company amount; raw API number without currency field or unit; no inferred monetary conversion.",
+          "participantValues": "[]",
+          "participantValues_json_pointer": "$.participantValues",
+          "lastPublishedUpdateDate": "2026-08-13T09:59:44Z",
+          "lastDataRefreshDate": "2026-12-02",
+          "peers_project_partner_roles": [
+            {
+              "json_pointer": "$.links[1]",
+              "organisation_id": "4b7330c5-b446-4ba0-9c0b-a3c9155766b6",
+              "name": "Cybsafe Limited"
+            },
+            {
+              "json_pointer": "$.links[2]",
+              "organisation_id": "23e79376-3a70-4ac1-ace7-c9bf637f6afa",
+              "name": "Royal United Services Institute"
+            },
+            {
+              "json_pointer": "$.links[3]",
+              "organisation_id": "19e8d1c6-632c-4bb8-8b55-c177d10c39f1",
+              "name": "QinetiQ (Malvern)"
+            },
+            {
+              "json_pointer": "$.links[4]",
+              "organisation_id": "cfceed2a-ef0b-4b10-968a-db153c1ab66d",
+              "name": "ARM Limited"
+            },
+            {
+              "json_pointer": "$.links[5]",
+              "organisation_id": "edd0bc54-2229-4bcb-8668-3ab7f2f96f28",
+              "name": "Airbus Group Limited(Airbus Group Ltd)"
+            },
+            {
+              "json_pointer": "$.links[7]",
+              "organisation_id": "0f3c73f8-a581-4b40-a436-dd6fe3c5a50e",
+              "name": "University of Adelaide"
+            },
+            {
+              "json_pointer": "$.links[8]",
+              "organisation_id": "bdcb0076-0659-4dcf-8803-a449d49b317c",
+              "name": "Siemens"
+            },
+            {
+              "json_pointer": "$.links[9]",
+              "organisation_id": "0c90303f-b6dc-4b44-a7cc-98c259e3e921",
+              "name": "Ofcom"
+            },
+            {
+              "json_pointer": "$.links[10]",
+              "organisation_id": "bfa9fcb6-3734-4712-a406-8e132e99064c",
+              "name": "NCC Group"
+            },
+            {
+              "json_pointer": "$.links[11]",
+              "organisation_id": "0dec978d-6bea-400b-85d6-a5002ba93e65",
+              "name": "University of Leuven"
+            },
+            {
+              "json_pointer": "$.links[12]",
+              "organisation_id": "dbc69efb-c207-4f9e-8f4b-5029fe63f977",
+              "name": "Amazon Web Services EMEA SARL"
+            },
+            {
+              "json_pointer": "$.links[13]",
+              "organisation_id": "ae51fb90-add7-46bc-9ff9-5a46b0ad9fa0",
+              "name": "Thales UK Limited"
+            },
+            {
+              "json_pointer": "$.links[14]",
+              "organisation_id": "fdaad87b-00ca-4820-84a9-f18f05d281e0",
+              "name": "HP Labs"
+            },
+            {
+              "json_pointer": "$.links[15]",
+              "organisation_id": "82ec3e4a-49b1-4b73-87ac-6f726f40398c",
+              "name": "Carnegie Mellon University"
+            },
+            {
+              "json_pointer": "$.links[16]",
+              "organisation_id": "c76fe9ed-608c-48c4-b2d7-a8cefccc1608",
+              "name": "Oracle for Research"
+            },
+            {
+              "json_pointer": "$.links[17]",
+              "organisation_id": "08f38cc0-a9d3-4b29-9940-5d4e794ea84c",
+              "name": "Science Card Ltd."
+            },
+            {
+              "json_pointer": "$.links[18]",
+              "organisation_id": "d75965ae-4851-4c2a-81d7-21f309dd247f",
+              "name": "Technical University of Darmstadt"
+            },
+            {
+              "json_pointer": "$.links[19]",
+              "organisation_id": "1b44f852-2306-4c3b-bed2-50e0686c4c60",
+              "name": "Think Cyber Security Ltd"
+            },
+            {
+              "json_pointer": "$.links[20]",
+              "organisation_id": "f64033e5-cc86-4d6b-a280-fb3feb936795",
+              "name": "Forescout"
+            },
+            {
+              "json_pointer": "$.links[21]",
+              "organisation_id": "52dc90e7-f790-4aab-ae06-8f9749f8e06a",
+              "name": "Arqit Quantum Inc."
+            },
+            {
+              "json_pointer": "$.links[22]",
+              "organisation_id": "10d5480e-93f8-47fd-aca7-000f472b5f3f",
+              "name": "Immersive Labs"
+            },
+            {
+              "json_pointer": "$.links[23]",
+              "organisation_id": "c8346043-c764-4fba-bb93-25807e388b8a",
+              "name": "LV= General Insurance"
+            },
+            {
+              "json_pointer": "$.links[24]",
+              "organisation_id": "b1bd8b95-9aa5-4e37-876f-f73c1882bb00",
+              "name": "Exalens"
+            },
+            {
+              "json_pointer": "$.links[25]",
+              "organisation_id": "8a330361-f18c-45a1-a5c3-d2bc1abeae2c",
+              "name": "British Telecommunications Plc"
+            }
+          ],
+          "award_selector": "$.awardListItem; $.links[6]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate",
+          "note": "No supplier/customer relationship, distribution of grant, expenditure, cash receipt, resource allocation or project outcome inferred."
+        }
+      ],
+      "source_status": "candidate_not_admitted",
+      "rights": "UKRI research outcomes collection Principles of Use, p3, explicitly permits use of GTR data under OGL except where otherwise stated. Current GTR terms page visible main text likewise states OGL v3.0 for metadata, with exclusions and attribution, but its raw HTML capture drifted and remains a revision hold. Do not reuse source documents, graphics, external content, logos or intellectual property; preserve UKRI attribution, no personal data reused. Candidate source rights review, no admission or production-operation authorisation.",
+      "operation": "Read public original exact revision in bounded API research, retain candidate facts and contextual interpretation only; no raw distribution, no live Source/owner, publication, deployment or canonical authority.",
+      "lifecycle": "Observed public exact original response twice; no independent admission/withdrawal/current lifecycle readback. Recheck source hash, rights and version at independent review.",
+      "limitations": "Funder metadata only, not underlying research evidence, proof of work, payments, current contractual/legal entity or project outcome. Independent source, scope, lifecycle, semantics and novelty review open.",
+      "capture": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/d78f4d8f-206a-48be-afb4-5a5d91c101f0",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 59557,
+          "sha256": "3f9f32b31329c3bf571adbc025e73dddcc2451cd8f55f1afce60420134694d59",
+          "accept": "application/json",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/d78f4d8f-206a-48be-afb4-5a5d91c101f0",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 59557,
+          "sha256": "3f9f32b31329c3bf571adbc025e73dddcc2451cd8f55f1afce60420134694d59",
+          "accept": "application/json",
+          "error": ""
+        }
+      ],
+      "raw_original_filename": "d78f4d8f-206a-48be-afb4-5a5d91c101f0.json",
+      "exact_pair_screen_hits": [],
+      "retained_prior_capture_ref": []
+    },
+    {
+      "source_id": "R121-V3-S-P8C605DE0",
+      "url": "https://gtr.ukri.org/api/v3/awards/8c605de0-dadc-463b-a47e-fd2c43492a92",
+      "sha256": "db892fecfc93ac965bb6d0dc0ae5aa457aae2342d047f7de7f919051d8092ff8",
+      "publisher": "UK Research and Innovation (UKRI), Gateway to Research (GTR)",
+      "title": "CoSTAR Live Lab — GTR API v3 award detail",
+      "document_date": "2026-12-01T11:36:22Z",
+      "reporting_period": "2023-10-01/2029-03-31",
+      "scope": "GTR whole award metadata including Vodafone UK Limited listed project partner; lead University of York; Active",
+      "retrieval_date": "2027-01-02",
+      "locators": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "exact_locator": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "selectors": [
+        {
+          "award_id": "8c605de0-dadc-463b-a47e-fd2c43492a92",
+          "grant_reference": "UKRI11913",
+          "financeAwardId": "AH/Y001079/1",
+          "project_title": "CoSTAR Live Lab",
+          "funding_org_display": "Infrastructure Fund",
+          "lead_org_id": "a07548ac-a45c-478e-8db6-7530908f593b",
+          "lead_org_display": "University of York",
+          "role_display": "Project partner",
+          "role_field": "PROJECT_PARTNER",
+          "role_json_pointer": "$.links[1].entityLink.rel",
+          "partner_org_pointer": "$.links[1].organisationListItem",
+          "partner_org_id": "0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "partner_org_display": "Vodafone UK Limited",
+          "status_display": "Active",
+          "startDate_raw": "2023-10-01T00:00:00Z",
+          "endDate_raw": "2029-03-31T00:00:00Z",
+          "totalGrantValue_json_lexical": "4856864.01",
+          "totalGrantValue_present": true,
+          "totalGrantValue_basis": "UKRI whole award amount, not company amount; raw API number without currency field or unit; no inferred monetary conversion.",
+          "participantValues": "[]",
+          "participantValues_json_pointer": "$.participantValues",
+          "lastPublishedUpdateDate": "2026-12-01T11:36:22Z",
+          "lastDataRefreshDate": "2026-12-02",
+          "peers_project_partner_roles": [
+            {
+              "json_pointer": "$.links[2]",
+              "organisation_id": "22d120c5-16e3-44cc-8a91-cf9f953c83b0",
+              "name": "Screen Yorkshire"
+            },
+            {
+              "json_pointer": "$.links[3]",
+              "organisation_id": "90145ba9-d1c1-4b0d-8a2f-93102f32e764",
+              "name": "Wakefield Council"
+            },
+            {
+              "json_pointer": "$.links[4]",
+              "organisation_id": "cb57af4e-4e22-4fb5-8e5e-8ec3842c893d",
+              "name": "Megaverse"
+            },
+            {
+              "json_pointer": "$.links[5]",
+              "organisation_id": "3e896388-8e3a-42e9-92f0-9067b297e767",
+              "name": "Opera North"
+            },
+            {
+              "json_pointer": "$.links[6]",
+              "organisation_id": "74abdf05-1c3c-4b51-b4f6-a1e1b0ed7033",
+              "name": "Sony Interactive Entertainment Europe Limited"
+            },
+            {
+              "json_pointer": "$.links[7]",
+              "organisation_id": "8a2d6e7d-ebad-49e7-bee0-af2835daca0b",
+              "name": "Production Park"
+            },
+            {
+              "json_pointer": "$.links[8]",
+              "organisation_id": "ad863a77-ecc2-4155-a12e-5fd726b85960",
+              "name": "York & North Yorkshire LEP"
+            },
+            {
+              "json_pointer": "$.links[9]",
+              "organisation_id": "30574231-661a-44e6-8d4d-434b2fc92be6",
+              "name": "Tileyard North"
+            },
+            {
+              "json_pointer": "$.links[10]",
+              "organisation_id": "da2c31b5-4b14-448c-a336-9b93035c18c0",
+              "name": "Tait Technologies UK Limited"
+            }
+          ],
+          "award_selector": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate",
+          "note": "No supplier/customer relationship, distribution of grant, expenditure, cash receipt, resource allocation or project outcome inferred."
+        }
+      ],
+      "source_status": "candidate_not_admitted",
+      "rights": "UKRI research outcomes collection Principles of Use, p3, explicitly permits use of GTR data under OGL except where otherwise stated. Current GTR terms page visible main text likewise states OGL v3.0 for metadata, with exclusions and attribution, but its raw HTML capture drifted and remains a revision hold. Do not reuse source documents, graphics, external content, logos or intellectual property; preserve UKRI attribution, no personal data reused. Candidate source rights review, no admission or production-operation authorisation.",
+      "operation": "Read public original exact revision in bounded API research, retain candidate facts and contextual interpretation only; no raw distribution, no live Source/owner, publication, deployment or canonical authority.",
+      "lifecycle": "Observed public exact original response twice; no independent admission/withdrawal/current lifecycle readback. Recheck source hash, rights and version at independent review.",
+      "limitations": "Funder metadata only, not underlying research evidence, proof of work, payments, current contractual/legal entity or project outcome. Independent source, scope, lifecycle, semantics and novelty review open.",
+      "capture": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/8c605de0-dadc-463b-a47e-fd2c43492a92",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 21569,
+          "sha256": "db892fecfc93ac965bb6d0dc0ae5aa457aae2342d047f7de7f919051d8092ff8",
+          "accept": "application/json",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/8c605de0-dadc-463b-a47e-fd2c43492a92",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 21569,
+          "sha256": "db892fecfc93ac965bb6d0dc0ae5aa457aae2342d047f7de7f919051d8092ff8",
+          "accept": "application/json",
+          "error": ""
+        }
+      ],
+      "raw_original_filename": "8c605de0-dadc-463b-a47e-fd2c43492a92.json",
+      "exact_pair_screen_hits": [],
+      "retained_prior_capture_ref": []
+    },
+    {
+      "source_id": "R121-V3-S-PA1F3ADE7",
+      "url": "https://gtr.ukri.org/api/v3/awards/a1f3ade7-30c7-4930-a8f9-2c82610d044b",
+      "sha256": "3a909c064d7ab7727d4fc4fdc6029e03ab24133a7cf81225c6e1cea9921c3cb9",
+      "publisher": "UK Research and Innovation (UKRI), Gateway to Research (GTR)",
+      "title": "EPSRC Centre for Doctoral Training in Cyber Security for the Everyday — GTR API v3 award detail",
+      "document_date": "2026-11-02T05:32:23Z",
+      "reporting_period": "2019-10-01/2028-03-31",
+      "scope": "GTR whole award metadata including Vodafone UK Limited listed project partner; lead Royal Holloway University of London; Active",
+      "retrieval_date": "2027-01-02",
+      "locators": "$.awardListItem; $.links[3]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "exact_locator": "$.awardListItem; $.links[3]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "selectors": [
+        {
+          "award_id": "a1f3ade7-30c7-4930-a8f9-2c82610d044b",
+          "grant_reference": "EP/S021817/1",
+          "financeAwardId": "EP/S021817/1",
+          "project_title": "EPSRC Centre for Doctoral Training in Cyber Security for the Everyday",
+          "funding_org_display": "EPSRC",
+          "lead_org_id": "6fec5314-7044-4418-b020-a166710ce6f2",
+          "lead_org_display": "Royal Holloway University of London",
+          "role_display": "Project partner",
+          "role_field": "PROJECT_PARTNER",
+          "role_json_pointer": "$.links[3].entityLink.rel",
+          "partner_org_pointer": "$.links[3].organisationListItem",
+          "partner_org_id": "0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "partner_org_display": "Vodafone UK Limited",
+          "status_display": "Active",
+          "startDate_raw": "2019-10-01T00:00:00Z",
+          "endDate_raw": "2028-03-31T00:00:00Z",
+          "totalGrantValue_json_lexical": "6326763.1",
+          "totalGrantValue_present": true,
+          "totalGrantValue_basis": "UKRI whole award amount, not company amount; raw API number without currency field or unit; no inferred monetary conversion.",
+          "participantValues": "[]",
+          "participantValues_json_pointer": "$.participantValues",
+          "lastPublishedUpdateDate": "2026-11-02T05:32:23Z",
+          "lastDataRefreshDate": "2026-12-02",
+          "peers_project_partner_roles": [
+            {
+              "json_pointer": "$.links[1]",
+              "organisation_id": "47fd47d2-112b-4841-a121-88fab2b8f1dd",
+              "name": "BAE Systems Advanced Technology Centre"
+            },
+            {
+              "json_pointer": "$.links[2]",
+              "organisation_id": "14f2c9c6-e1ad-4d9b-be7a-19da4c97de39",
+              "name": "IBM (United Kingdom)"
+            },
+            {
+              "json_pointer": "$.links[4]",
+              "organisation_id": "260790ef-0f51-4619-9b15-d9fbc155f332",
+              "name": "Microsoft Research Ltd"
+            },
+            {
+              "json_pointer": "$.links[5]",
+              "organisation_id": "67c5b106-58f0-4bce-9543-873f4f628058",
+              "name": "Mastercard"
+            },
+            {
+              "json_pointer": "$.links[6]",
+              "organisation_id": "3bb7115a-211c-4dc9-a895-dc30ad059621",
+              "name": "Cloudflare"
+            },
+            {
+              "json_pointer": "$.links[7]",
+              "organisation_id": "25ab140e-1274-408e-af58-4109c2bf7bb8",
+              "name": "HP Research Laboratories"
+            },
+            {
+              "json_pointer": "$.links[8]",
+              "organisation_id": "bfa9fcb6-3734-4712-a406-8e132e99064c",
+              "name": "NCC Group"
+            },
+            {
+              "json_pointer": "$.links[9]",
+              "organisation_id": "ae51fb90-add7-46bc-9ff9-5a46b0ad9fa0",
+              "name": "Thales UK Limited"
+            },
+            {
+              "json_pointer": "$.links[10]",
+              "organisation_id": "8f79969e-8329-4e62-8374-50f28e24976f",
+              "name": "Sciemus Ltd"
+            },
+            {
+              "json_pointer": "$.links[11]",
+              "organisation_id": "d296b92d-87b2-463a-856c-127cb7417f7f",
+              "name": "Price Waterhouse Coopers LLP"
+            },
+            {
+              "json_pointer": "$.links[12]",
+              "organisation_id": "60e13fdb-7621-4c58-ab83-45235201f3d3",
+              "name": "CryptoQuantique"
+            },
+            {
+              "json_pointer": "$.links[13]",
+              "organisation_id": "87229fe4-b989-4737-9490-a570ee10c0f4",
+              "name": "Information Security Forum"
+            },
+            {
+              "json_pointer": "$.links[14]",
+              "organisation_id": "e676d8c5-63d1-4764-ad90-b138159b6576",
+              "name": "NPSO Ltd"
+            },
+            {
+              "json_pointer": "$.links[15]",
+              "organisation_id": "28ce61e2-41b5-4633-89ba-3d29f3c580d3",
+              "name": "Ascertia"
+            },
+            {
+              "json_pointer": "$.links[16]",
+              "organisation_id": "235463fa-5923-4431-bf03-61bcd50cca19",
+              "name": "Security Matters"
+            },
+            {
+              "json_pointer": "$.links[17]",
+              "organisation_id": "b5d0007d-ef08-4258-812e-421fd3c72672",
+              "name": "Abatis (UK) Ltd"
+            },
+            {
+              "json_pointer": "$.links[18]",
+              "organisation_id": "fb967626-98cf-4910-817a-70045e7f4b8f",
+              "name": "Primary Key Associates Limited"
+            },
+            {
+              "json_pointer": "$.links[19]",
+              "organisation_id": "259de234-e881-416a-9754-1fa919ce34fd",
+              "name": "OneSpan"
+            },
+            {
+              "json_pointer": "$.links[20]",
+              "organisation_id": "19187656-2d61-4df2-8687-544d328a26c2",
+              "name": "Global Transatlantic Ltd"
+            },
+            {
+              "json_pointer": "$.links[21]",
+              "organisation_id": "14a0d5b3-d059-4fda-8a46-6b94dc6589ac",
+              "name": "ISARA Corporation"
+            },
+            {
+              "json_pointer": "$.links[22]",
+              "organisation_id": "5a75cc4f-8ac8-4d56-8ef8-393dfa56e1d0",
+              "name": "PQ Solutions Limited"
+            },
+            {
+              "json_pointer": "$.links[23]",
+              "organisation_id": "a6a1d09c-9bc3-48e1-b044-e468132f24fa",
+              "name": "ID Quantique"
+            },
+            {
+              "json_pointer": "$.links[24]",
+              "organisation_id": "ae9e2429-7c45-41a0-af2b-01c7979c21ef",
+              "name": "Huawei Technologies"
+            },
+            {
+              "json_pointer": "$.links[25]",
+              "organisation_id": "f688bb7d-b30e-4c7c-ad0a-dc209aa19477",
+              "name": "KPMG"
+            },
+            {
+              "json_pointer": "$.links[26]",
+              "organisation_id": "c5dddb58-6d1a-48f4-87f9-913e31e55066",
+              "name": "NXP Semiconductors"
+            },
+            {
+              "json_pointer": "$.links[27]",
+              "organisation_id": "4178449c-5af9-4100-abc3-56cd3493c613",
+              "name": "CREST"
+            },
+            {
+              "json_pointer": "$.links[28]",
+              "organisation_id": "865efbbe-6c4e-492c-a947-4851b00b02f5",
+              "name": "Roke Manor Research Limited"
+            },
+            {
+              "json_pointer": "$.links[29]",
+              "organisation_id": "77126ad5-2c9c-4967-923f-7dcee6ce3f11",
+              "name": "National Cyber Security Centre"
+            },
+            {
+              "json_pointer": "$.links[30]",
+              "organisation_id": "8a330361-f18c-45a1-a5c3-d2bc1abeae2c",
+              "name": "British Telecommunications Plc"
+            },
+            {
+              "json_pointer": "$.links[31]",
+              "organisation_id": "34e6d681-3c91-4077-b83d-d0e266f8dc4e",
+              "name": "Toshiba Europe Limited (UK)"
+            }
+          ],
+          "award_selector": "$.awardListItem; $.links[3]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate",
+          "note": "No supplier/customer relationship, distribution of grant, expenditure, cash receipt, resource allocation or project outcome inferred."
+        }
+      ],
+      "source_status": "candidate_not_admitted",
+      "rights": "UKRI research outcomes collection Principles of Use, p3, explicitly permits use of GTR data under OGL except where otherwise stated. Current GTR terms page visible main text likewise states OGL v3.0 for metadata, with exclusions and attribution, but its raw HTML capture drifted and remains a revision hold. Do not reuse source documents, graphics, external content, logos or intellectual property; preserve UKRI attribution, no personal data reused. Candidate source rights review, no admission or production-operation authorisation.",
+      "operation": "Read public original exact revision in bounded API research, retain candidate facts and contextual interpretation only; no raw distribution, no live Source/owner, publication, deployment or canonical authority.",
+      "lifecycle": "Observed public exact original response twice; no independent admission/withdrawal/current lifecycle readback. Recheck source hash, rights and version at independent review.",
+      "limitations": "Funder metadata only, not underlying research evidence, proof of work, payments, current contractual/legal entity or project outcome. Independent source, scope, lifecycle, semantics and novelty review open.",
+      "capture": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/a1f3ade7-30c7-4930-a8f9-2c82610d044b",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 91262,
+          "sha256": "3a909c064d7ab7727d4fc4fdc6029e03ab24133a7cf81225c6e1cea9921c3cb9",
+          "accept": "application/json",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/a1f3ade7-30c7-4930-a8f9-2c82610d044b",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 91262,
+          "sha256": "3a909c064d7ab7727d4fc4fdc6029e03ab24133a7cf81225c6e1cea9921c3cb9",
+          "accept": "application/json",
+          "error": ""
+        }
+      ],
+      "raw_original_filename": "a1f3ade7-30c7-4930-a8f9-2c82610d044b.json",
+      "exact_pair_screen_hits": [],
+      "retained_prior_capture_ref": []
+    },
+    {
+      "source_id": "R121-V3-S-PAAF0686F",
+      "url": "https://gtr.ukri.org/api/v3/awards/aaf0686f-b0e4-4fea-8dfb-806907a29849",
+      "sha256": "584296b3d7b130676e3d088c0bb3f142f42c6117dde7821d602481dce233545d",
+      "publisher": "UK Research and Innovation (UKRI), Gateway to Research (GTR)",
+      "title": "EPSRC Centre for Doctoral Training in Trust, Identity, Privacy and Security in Large-scale Infrastructures (TIPS-at-Scale) — GTR API v3 award detail",
+      "document_date": "2026-12-01T11:36:22Z",
+      "reporting_period": "2019-04-01/2027-09-30",
+      "scope": "GTR whole award metadata including Vodafone UK Limited listed project partner; lead University of Bristol; Active",
+      "retrieval_date": "2027-01-02",
+      "locators": "$.awardListItem; $.links[3]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "exact_locator": "$.awardListItem; $.links[3]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "selectors": [
+        {
+          "award_id": "aaf0686f-b0e4-4fea-8dfb-806907a29849",
+          "grant_reference": "UKRI13567",
+          "financeAwardId": "EP/S022465/1",
+          "project_title": "EPSRC Centre for Doctoral Training in Trust, Identity, Privacy and Security in Large-scale Infrastructures (TIPS-at-Scale)",
+          "funding_org_display": "EPSRC",
+          "lead_org_id": "4d418650-8de0-43bf-a9c0-817e2d062c95",
+          "lead_org_display": "University of Bristol",
+          "role_display": "Project partner",
+          "role_field": "PROJECT_PARTNER",
+          "role_json_pointer": "$.links[3].entityLink.rel",
+          "partner_org_pointer": "$.links[3].organisationListItem",
+          "partner_org_id": "0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "partner_org_display": "Vodafone UK Limited",
+          "status_display": "Active",
+          "startDate_raw": "2019-04-01T00:00:00Z",
+          "endDate_raw": "2027-09-30T00:00:00Z",
+          "totalGrantValue_json_lexical": "6589374.34",
+          "totalGrantValue_present": true,
+          "totalGrantValue_basis": "UKRI whole award amount, not company amount; raw API number without currency field or unit; no inferred monetary conversion.",
+          "participantValues": "[]",
+          "participantValues_json_pointer": "$.participantValues",
+          "lastPublishedUpdateDate": "2026-12-01T11:36:22Z",
+          "lastDataRefreshDate": "2026-12-02",
+          "peers_project_partner_roles": [
+            {
+              "json_pointer": "$.links[1]",
+              "organisation_id": "14f2c9c6-e1ad-4d9b-be7a-19da4c97de39",
+              "name": "IBM (United Kingdom)"
+            },
+            {
+              "json_pointer": "$.links[2]",
+              "organisation_id": "2083aeb9-a4cd-4cd4-8066-bf6e385046da",
+              "name": "Science and Technology Facilities Council"
+            },
+            {
+              "json_pointer": "$.links[4]",
+              "organisation_id": "25ab140e-1274-408e-af58-4109c2bf7bb8",
+              "name": "HP Research Laboratories"
+            },
+            {
+              "json_pointer": "$.links[5]",
+              "organisation_id": "9b0f1a18-4523-4b3e-bf4e-c101af468f25",
+              "name": "University of Florida"
+            },
+            {
+              "json_pointer": "$.links[6]",
+              "organisation_id": "bfa9fcb6-3734-4712-a406-8e132e99064c",
+              "name": "NCC Group"
+            },
+            {
+              "json_pointer": "$.links[7]",
+              "organisation_id": "bf364bd9-f14d-4d3f-a8f5-f6630cb97d9b",
+              "name": "Babcock International Group"
+            },
+            {
+              "json_pointer": "$.links[8]",
+              "organisation_id": "0dec978d-6bea-400b-85d6-a5002ba93e65",
+              "name": "University of Leuven"
+            },
+            {
+              "json_pointer": "$.links[9]",
+              "organisation_id": "ae51fb90-add7-46bc-9ff9-5a46b0ad9fa0",
+              "name": "Thales UK Limited"
+            },
+            {
+              "json_pointer": "$.links[10]",
+              "organisation_id": "53d02aff-d65e-4bed-a35f-e3beffb8991d",
+              "name": "Google"
+            },
+            {
+              "json_pointer": "$.links[11]",
+              "organisation_id": "70a003f6-a80d-4782-a22e-f071f00c69d7",
+              "name": "Altran UK Ltd"
+            },
+            {
+              "json_pointer": "$.links[12]",
+              "organisation_id": "cdff321f-61e0-4a7b-bd9e-3be3a35efba5",
+              "name": "Wessex Water Services Ltd"
+            },
+            {
+              "json_pointer": "$.links[13]",
+              "organisation_id": "d75965ae-4851-4c2a-81d7-21f309dd247f",
+              "name": "Technical University of Darmstadt"
+            },
+            {
+              "json_pointer": "$.links[14]",
+              "organisation_id": "d1ae1c5e-2b18-463a-a3cc-5aa498184585",
+              "name": "Cerberus Security Laboratories"
+            },
+            {
+              "json_pointer": "$.links[15]",
+              "organisation_id": "9ebd0bb0-0193-4282-8f39-c5360297db13",
+              "name": "Bristol is Open"
+            },
+            {
+              "json_pointer": "$.links[16]",
+              "organisation_id": "0479473d-95f5-4395-916f-8864201abd89",
+              "name": "Embecosm Ltd."
+            },
+            {
+              "json_pointer": "$.links[17]",
+              "organisation_id": "a3660619-8e15-47c4-bb82-f10e4403409b",
+              "name": "Symantec Corporation"
+            },
+            {
+              "json_pointer": "$.links[18]",
+              "organisation_id": "fe427cbe-e68b-4f16-af7b-3201269fe99c",
+              "name": "Cybernetica AS (Norway)"
+            },
+            {
+              "json_pointer": "$.links[19]",
+              "organisation_id": "dbbd89d4-a019-47e0-ba5b-dffa10f6b98a",
+              "name": "Metropolitan Police Service"
+            },
+            {
+              "json_pointer": "$.links[20]",
+              "organisation_id": "77126ad5-2c9c-4967-923f-7dcee6ce3f11",
+              "name": "National Cyber Security Centre"
+            },
+            {
+              "json_pointer": "$.links[21]",
+              "organisation_id": "470367f6-741f-4a28-a74c-6bf4b3ff392c",
+              "name": "Cornell University"
+            },
+            {
+              "json_pointer": "$.links[22]",
+              "organisation_id": "4ba29be9-9b6a-494e-b7ce-7fd76f3dc138",
+              "name": "Airbus Group Limited (UK)"
+            }
+          ],
+          "award_selector": "$.awardListItem; $.links[3]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate",
+          "note": "No supplier/customer relationship, distribution of grant, expenditure, cash receipt, resource allocation or project outcome inferred."
+        }
+      ],
+      "source_status": "candidate_not_admitted",
+      "rights": "UKRI research outcomes collection Principles of Use, p3, explicitly permits use of GTR data under OGL except where otherwise stated. Current GTR terms page visible main text likewise states OGL v3.0 for metadata, with exclusions and attribution, but its raw HTML capture drifted and remains a revision hold. Do not reuse source documents, graphics, external content, logos or intellectual property; preserve UKRI attribution, no personal data reused. Candidate source rights review, no admission or production-operation authorisation.",
+      "operation": "Read public original exact revision in bounded API research, retain candidate facts and contextual interpretation only; no raw distribution, no live Source/owner, publication, deployment or canonical authority.",
+      "lifecycle": "Observed public exact original response twice; no independent admission/withdrawal/current lifecycle readback. Recheck source hash, rights and version at independent review.",
+      "limitations": "Funder metadata only, not underlying research evidence, proof of work, payments, current contractual/legal entity or project outcome. Independent source, scope, lifecycle, semantics and novelty review open.",
+      "capture": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/aaf0686f-b0e4-4fea-8dfb-806907a29849",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 85734,
+          "sha256": "584296b3d7b130676e3d088c0bb3f142f42c6117dde7821d602481dce233545d",
+          "accept": "application/json",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/aaf0686f-b0e4-4fea-8dfb-806907a29849",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 85734,
+          "sha256": "584296b3d7b130676e3d088c0bb3f142f42c6117dde7821d602481dce233545d",
+          "accept": "application/json",
+          "error": ""
+        }
+      ],
+      "raw_original_filename": "aaf0686f-b0e4-4fea-8dfb-806907a29849.json",
+      "exact_pair_screen_hits": [],
+      "retained_prior_capture_ref": []
+    },
+    {
+      "source_id": "R121-V3-S-PDCD26799",
+      "url": "https://gtr.ukri.org/api/v3/awards/dcd26799-4d4e-4a41-a3e3-a82a3e4052ab",
+      "sha256": "a188c020419b471cc8dc6deea1ed270f53b001aca34ecfde1fd273bbac75752e",
+      "publisher": "UK Research and Innovation (UKRI), Gateway to Research (GTR)",
+      "title": "Novel radiopharmaceuticals for selective and efficient tumour cell killing — GTR API v3 award detail",
+      "document_date": "2026-12-02T10:45:05Z",
+      "reporting_period": "2018-04-08/2022-04-07",
+      "scope": "GTR whole award metadata including Vodafone UK Limited listed project partner; lead King's College London; Closed",
+      "retrieval_date": "2027-01-02",
+      "locators": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "exact_locator": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "selectors": [
+        {
+          "award_id": "dcd26799-4d4e-4a41-a3e3-a82a3e4052ab",
+          "grant_reference": "2133814",
+          "financeAwardId": null,
+          "project_title": "Novel radiopharmaceuticals for selective and efficient tumour cell killing",
+          "funding_org_display": "EPSRC",
+          "lead_org_id": "4e89dd16-7aa7-419b-98b9-f48f01957b6a",
+          "lead_org_display": "King's College London",
+          "role_display": "Project partner",
+          "role_field": "PROJECT_PARTNER",
+          "role_json_pointer": "$.links[1].entityLink.rel",
+          "partner_org_pointer": "$.links[1].organisationListItem",
+          "partner_org_id": "0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "partner_org_display": "Vodafone UK Limited",
+          "status_display": "Closed",
+          "startDate_raw": "2018-04-08T00:00:00Z",
+          "endDate_raw": "2022-04-07T00:00:00Z",
+          "totalGrantValue_json_lexical": null,
+          "totalGrantValue_present": false,
+          "totalGrantValue_basis": "UKRI whole award amount, not company amount; raw API number without currency field or unit; no inferred monetary conversion.",
+          "participantValues": "[]",
+          "participantValues_json_pointer": "$.participantValues",
+          "lastPublishedUpdateDate": "2026-12-02T10:45:05Z",
+          "lastDataRefreshDate": "2026-12-02",
+          "peers_project_partner_roles": [],
+          "award_selector": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate",
+          "note": "No supplier/customer relationship, distribution of grant, expenditure, cash receipt, resource allocation or project outcome inferred."
+        }
+      ],
+      "source_status": "candidate_not_admitted",
+      "rights": "UKRI research outcomes collection Principles of Use, p3, explicitly permits use of GTR data under OGL except where otherwise stated. Current GTR terms page visible main text likewise states OGL v3.0 for metadata, with exclusions and attribution, but its raw HTML capture drifted and remains a revision hold. Do not reuse source documents, graphics, external content, logos or intellectual property; preserve UKRI attribution, no personal data reused. Candidate source rights review, no admission or production-operation authorisation.",
+      "operation": "Read public original exact revision in bounded API research, retain candidate facts and contextual interpretation only; no raw distribution, no live Source/owner, publication, deployment or canonical authority.",
+      "lifecycle": "Observed public exact original response twice; no independent admission/withdrawal/current lifecycle readback. Recheck source hash, rights and version at independent review.",
+      "limitations": "Funder metadata only, not underlying research evidence, proof of work, payments, current contractual/legal entity or project outcome. Independent source, scope, lifecycle, semantics and novelty review open.",
+      "capture": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/dcd26799-4d4e-4a41-a3e3-a82a3e4052ab",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 4861,
+          "sha256": "a188c020419b471cc8dc6deea1ed270f53b001aca34ecfde1fd273bbac75752e",
+          "accept": "application/json",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/dcd26799-4d4e-4a41-a3e3-a82a3e4052ab",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 4861,
+          "sha256": "a188c020419b471cc8dc6deea1ed270f53b001aca34ecfde1fd273bbac75752e",
+          "accept": "application/json",
+          "error": ""
+        }
+      ],
+      "raw_original_filename": "dcd26799-4d4e-4a41-a3e3-a82a3e4052ab.json",
+      "exact_pair_screen_hits": [],
+      "retained_prior_capture_ref": []
+    },
+    {
+      "source_id": "R121-V3-S-P98D94F3B",
+      "url": "https://gtr.ukri.org/api/v3/awards/98d94f3b-6244-433b-845c-d8727fca79cd",
+      "sha256": "a67da638ac41426d66486238eabbb335a3d862a051dd8234e79478ccb002fb5e",
+      "publisher": "UK Research and Innovation (UKRI), Gateway to Research (GTR)",
+      "title": "Scalable Full Duplex Dense Wireless Networks (SENSE) — GTR API v3 award detail",
+      "document_date": "2026-11-02T05:32:18Z",
+      "reporting_period": "2017-01-23/2020-10-07",
+      "scope": "GTR whole award metadata including Vodafone UK Limited listed project partner; lead King's College London; Closed",
+      "retrieval_date": "2027-01-02",
+      "locators": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "exact_locator": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "selectors": [
+        {
+          "award_id": "98d94f3b-6244-433b-845c-d8727fca79cd",
+          "grant_reference": "EP/P003486/1",
+          "financeAwardId": "EP/P003486/1",
+          "project_title": "Scalable Full Duplex Dense Wireless Networks (SENSE)",
+          "funding_org_display": "EPSRC",
+          "lead_org_id": "4e89dd16-7aa7-419b-98b9-f48f01957b6a",
+          "lead_org_display": "King's College London",
+          "role_display": "Project partner",
+          "role_field": "PROJECT_PARTNER",
+          "role_json_pointer": "$.links[2].entityLink.rel",
+          "partner_org_pointer": "$.links[2].organisationListItem",
+          "partner_org_id": "0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "partner_org_display": "Vodafone UK Limited",
+          "status_display": "Closed",
+          "startDate_raw": "2017-01-23T00:00:00Z",
+          "endDate_raw": "2020-10-07T00:00:00Z",
+          "totalGrantValue_json_lexical": "557683.11",
+          "totalGrantValue_present": true,
+          "totalGrantValue_basis": "UKRI whole award amount, not company amount; raw API number without currency field or unit; no inferred monetary conversion.",
+          "participantValues": "[]",
+          "participantValues_json_pointer": "$.participantValues",
+          "lastPublishedUpdateDate": "2026-11-02T05:32:18Z",
+          "lastDataRefreshDate": "2026-12-02",
+          "peers_project_partner_roles": [
+            {
+              "json_pointer": "$.links[1]",
+              "organisation_id": "527881d3-9efe-452d-8359-c52c4f5a472d",
+              "name": "Intel Corporation (UK) Ltd"
+            },
+            {
+              "json_pointer": "$.links[3]",
+              "organisation_id": "dcb42046-67f4-4c90-86c7-867c940b086b",
+              "name": "U-blox UK Ltd."
+            },
+            {
+              "json_pointer": "$.links[4]",
+              "organisation_id": "ae51fb90-add7-46bc-9ff9-5a46b0ad9fa0",
+              "name": "Thales UK Limited"
+            },
+            {
+              "json_pointer": "$.links[5]",
+              "organisation_id": "71f3b47f-1270-4350-bfd2-bd72cdbbe681",
+              "name": "Rohde & Schwarz UK Limited"
+            },
+            {
+              "json_pointer": "$.links[6]",
+              "organisation_id": "34e6d681-3c91-4077-b83d-d0e266f8dc4e",
+              "name": "Toshiba Europe Limited (UK)"
+            }
+          ],
+          "award_selector": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate",
+          "note": "No supplier/customer relationship, distribution of grant, expenditure, cash receipt, resource allocation or project outcome inferred."
+        }
+      ],
+      "source_status": "candidate_not_admitted",
+      "rights": "UKRI research outcomes collection Principles of Use, p3, explicitly permits use of GTR data under OGL except where otherwise stated. Current GTR terms page visible main text likewise states OGL v3.0 for metadata, with exclusions and attribution, but its raw HTML capture drifted and remains a revision hold. Do not reuse source documents, graphics, external content, logos or intellectual property; preserve UKRI attribution, no personal data reused. Candidate source rights review, no admission or production-operation authorisation.",
+      "operation": "Read public original exact revision in bounded API research, retain candidate facts and contextual interpretation only; no raw distribution, no live Source/owner, publication, deployment or canonical authority.",
+      "lifecycle": "Observed public exact original response twice; no independent admission/withdrawal/current lifecycle readback. Recheck source hash, rights and version at independent review.",
+      "limitations": "Funder metadata only, not underlying research evidence, proof of work, payments, current contractual/legal entity or project outcome. Independent source, scope, lifecycle, semantics and novelty review open.",
+      "capture": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/98d94f3b-6244-433b-845c-d8727fca79cd",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 13443,
+          "sha256": "a67da638ac41426d66486238eabbb335a3d862a051dd8234e79478ccb002fb5e",
+          "accept": "application/json",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/98d94f3b-6244-433b-845c-d8727fca79cd",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 13443,
+          "sha256": "a67da638ac41426d66486238eabbb335a3d862a051dd8234e79478ccb002fb5e",
+          "accept": "application/json",
+          "error": ""
+        }
+      ],
+      "raw_original_filename": "98d94f3b-6244-433b-845c-d8727fca79cd.json",
+      "exact_pair_screen_hits": [],
+      "retained_prior_capture_ref": []
+    },
+    {
+      "source_id": "R121-V3-S-P88271B23",
+      "url": "https://gtr.ukri.org/api/v3/awards/88271b23-df63-4a44-87fe-f528b5d6c153",
+      "sha256": "48ac4a045c3e49930a3f2d1a8a2fec9944674b5767a5f1f4bfbf2e038839ad57",
+      "publisher": "UK Research and Innovation (UKRI), Gateway to Research (GTR)",
+      "title": "Equipment to Underpin Internationally Leading Research at the University of Bristol — GTR API v3 award detail",
+      "document_date": "2026-11-02T05:32:25Z",
+      "reporting_period": "2015-04-01/2016-03-31",
+      "scope": "GTR whole award metadata including Vodafone UK Limited listed project partner; lead University of Bristol; Closed",
+      "retrieval_date": "2027-01-02",
+      "locators": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "exact_locator": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "selectors": [
+        {
+          "award_id": "88271b23-df63-4a44-87fe-f528b5d6c153",
+          "grant_reference": "EP/M028216/1",
+          "financeAwardId": "EP/M028216/1",
+          "project_title": "Equipment to Underpin Internationally Leading Research at the University of Bristol",
+          "funding_org_display": "EPSRC",
+          "lead_org_id": "4d418650-8de0-43bf-a9c0-817e2d062c95",
+          "lead_org_display": "University of Bristol",
+          "role_display": "Project partner",
+          "role_field": "PROJECT_PARTNER",
+          "role_json_pointer": "$.links[1].entityLink.rel",
+          "partner_org_pointer": "$.links[1].organisationListItem",
+          "partner_org_id": "0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "partner_org_display": "Vodafone UK Limited",
+          "status_display": "Closed",
+          "startDate_raw": "2015-04-01T00:00:00Z",
+          "endDate_raw": "2016-03-31T00:00:00Z",
+          "totalGrantValue_json_lexical": "1104000",
+          "totalGrantValue_present": true,
+          "totalGrantValue_basis": "UKRI whole award amount, not company amount; raw API number without currency field or unit; no inferred monetary conversion.",
+          "participantValues": "[]",
+          "participantValues_json_pointer": "$.participantValues",
+          "lastPublishedUpdateDate": "2026-11-02T05:32:25Z",
+          "lastDataRefreshDate": "2026-12-02",
+          "peers_project_partner_roles": [
+            {
+              "json_pointer": "$.links[2]",
+              "organisation_id": "0e9c1f25-4e4c-4405-b59b-a77f94a46ae1",
+              "name": "NVIDIA"
+            },
+            {
+              "json_pointer": "$.links[3]",
+              "organisation_id": "1e96f273-f5fd-460e-a9c4-dfdedc6cbd2d",
+              "name": "GCHQ"
+            },
+            {
+              "json_pointer": "$.links[4]",
+              "organisation_id": "90b0dbf4-5ec8-4140-b680-690c620ba93f",
+              "name": "Safran Electrical & Power UK Ltd"
+            },
+            {
+              "json_pointer": "$.links[5]",
+              "organisation_id": "8a330361-f18c-45a1-a5c3-d2bc1abeae2c",
+              "name": "British Telecommunications Plc"
+            },
+            {
+              "json_pointer": "$.links[6]",
+              "organisation_id": "34e6d681-3c91-4077-b83d-d0e266f8dc4e",
+              "name": "Toshiba Europe Limited (UK)"
+            }
+          ],
+          "award_selector": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate",
+          "note": "No supplier/customer relationship, distribution of grant, expenditure, cash receipt, resource allocation or project outcome inferred."
+        }
+      ],
+      "source_status": "candidate_not_admitted",
+      "rights": "UKRI research outcomes collection Principles of Use, p3, explicitly permits use of GTR data under OGL except where otherwise stated. Current GTR terms page visible main text likewise states OGL v3.0 for metadata, with exclusions and attribution, but its raw HTML capture drifted and remains a revision hold. Do not reuse source documents, graphics, external content, logos or intellectual property; preserve UKRI attribution, no personal data reused. Candidate source rights review, no admission or production-operation authorisation.",
+      "operation": "Read public original exact revision in bounded API research, retain candidate facts and contextual interpretation only; no raw distribution, no live Source/owner, publication, deployment or canonical authority.",
+      "lifecycle": "Observed public exact original response twice; no independent admission/withdrawal/current lifecycle readback. Recheck source hash, rights and version at independent review.",
+      "limitations": "Funder metadata only, not underlying research evidence, proof of work, payments, current contractual/legal entity or project outcome. Independent source, scope, lifecycle, semantics and novelty review open.",
+      "capture": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/88271b23-df63-4a44-87fe-f528b5d6c153",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 17010,
+          "sha256": "48ac4a045c3e49930a3f2d1a8a2fec9944674b5767a5f1f4bfbf2e038839ad57",
+          "accept": "application/json",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/88271b23-df63-4a44-87fe-f528b5d6c153",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 17010,
+          "sha256": "48ac4a045c3e49930a3f2d1a8a2fec9944674b5767a5f1f4bfbf2e038839ad57",
+          "accept": "application/json",
+          "error": ""
+        }
+      ],
+      "raw_original_filename": "88271b23-df63-4a44-87fe-f528b5d6c153.json",
+      "exact_pair_screen_hits": [],
+      "retained_prior_capture_ref": []
+    },
+    {
+      "source_id": "R121-V3-S-PB6CA30E0",
+      "url": "https://gtr.ukri.org/api/v3/awards/b6ca30e0-2594-46d6-ae22-1379f95e9f50",
+      "sha256": "55bf4f4f65f1987d8b42cab40501b1409dac5a14a0ab12708c6fe55af993b479",
+      "publisher": "UK Research and Innovation (UKRI), Gateway to Research (GTR)",
+      "title": "Seamless and Adaptive Wireless Access for Efficient Future Networks (SERAN) — GTR API v3 award detail",
+      "document_date": "2026-11-02T05:33:00Z",
+      "reporting_period": "2015-01-01/2018-12-31",
+      "scope": "GTR whole award metadata including Vodafone UK Limited listed project partner; lead University of Edinburgh; Closed",
+      "retrieval_date": "2027-01-02",
+      "locators": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "exact_locator": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "selectors": [
+        {
+          "award_id": "b6ca30e0-2594-46d6-ae22-1379f95e9f50",
+          "grant_reference": "EP/L026147/1",
+          "financeAwardId": "EP/L026147/1",
+          "project_title": "Seamless and Adaptive Wireless Access for Efficient Future Networks (SERAN)",
+          "funding_org_display": "EPSRC",
+          "lead_org_id": "4d08d9f6-1102-4db6-b992-7c6f5880bc93",
+          "lead_org_display": "University of Edinburgh",
+          "role_display": "Project partner",
+          "role_field": "PROJECT_PARTNER",
+          "role_json_pointer": "$.links[1].entityLink.rel",
+          "partner_org_pointer": "$.links[1].organisationListItem",
+          "partner_org_id": "0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "partner_org_display": "Vodafone UK Limited",
+          "status_display": "Closed",
+          "startDate_raw": "2015-01-01T00:00:00Z",
+          "endDate_raw": "2018-12-31T00:00:00Z",
+          "totalGrantValue_json_lexical": "853379.088",
+          "totalGrantValue_present": true,
+          "totalGrantValue_basis": "UKRI whole award amount, not company amount; raw API number without currency field or unit; no inferred monetary conversion.",
+          "participantValues": "[]",
+          "participantValues_json_pointer": "$.participantValues",
+          "lastPublishedUpdateDate": "2026-11-02T05:33:00Z",
+          "lastDataRefreshDate": "2026-12-02",
+          "peers_project_partner_roles": [
+            {
+              "json_pointer": "$.links[2]",
+              "organisation_id": "ae51fb90-add7-46bc-9ff9-5a46b0ad9fa0",
+              "name": "Thales UK Limited"
+            },
+            {
+              "json_pointer": "$.links[3]",
+              "organisation_id": "f802d8fe-c4b1-483b-95a0-41af4da90406",
+              "name": "VCE Mobile & Personal Comm Ltd"
+            },
+            {
+              "json_pointer": "$.links[4]",
+              "organisation_id": "e55278a5-b65b-49b0-b3a9-99a599c251ed",
+              "name": "NEC Telecom MODUS Ltd"
+            },
+            {
+              "json_pointer": "$.links[5]",
+              "organisation_id": "865efbbe-6c4e-492c-a947-4851b00b02f5",
+              "name": "Roke Manor Research Limited"
+            },
+            {
+              "json_pointer": "$.links[6]",
+              "organisation_id": "be6e65d4-8d26-4805-bfe0-412092c56b4c",
+              "name": "Huawei Technologies (United Kingdom)"
+            },
+            {
+              "json_pointer": "$.links[7]",
+              "organisation_id": "34e6d681-3c91-4077-b83d-d0e266f8dc4e",
+              "name": "Toshiba Europe Limited (UK)"
+            }
+          ],
+          "award_selector": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate",
+          "note": "No supplier/customer relationship, distribution of grant, expenditure, cash receipt, resource allocation or project outcome inferred."
+        }
+      ],
+      "source_status": "candidate_not_admitted",
+      "rights": "UKRI research outcomes collection Principles of Use, p3, explicitly permits use of GTR data under OGL except where otherwise stated. Current GTR terms page visible main text likewise states OGL v3.0 for metadata, with exclusions and attribution, but its raw HTML capture drifted and remains a revision hold. Do not reuse source documents, graphics, external content, logos or intellectual property; preserve UKRI attribution, no personal data reused. Candidate source rights review, no admission or production-operation authorisation.",
+      "operation": "Read public original exact revision in bounded API research, retain candidate facts and contextual interpretation only; no raw distribution, no live Source/owner, publication, deployment or canonical authority.",
+      "lifecycle": "Observed public exact original response twice; no independent admission/withdrawal/current lifecycle readback. Recheck source hash, rights and version at independent review.",
+      "limitations": "Funder metadata only, not underlying research evidence, proof of work, payments, current contractual/legal entity or project outcome. Independent source, scope, lifecycle, semantics and novelty review open.",
+      "capture": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/b6ca30e0-2594-46d6-ae22-1379f95e9f50",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 19282,
+          "sha256": "55bf4f4f65f1987d8b42cab40501b1409dac5a14a0ab12708c6fe55af993b479",
+          "accept": "application/json",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/b6ca30e0-2594-46d6-ae22-1379f95e9f50",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 19282,
+          "sha256": "55bf4f4f65f1987d8b42cab40501b1409dac5a14a0ab12708c6fe55af993b479",
+          "accept": "application/json",
+          "error": ""
+        }
+      ],
+      "raw_original_filename": "b6ca30e0-2594-46d6-ae22-1379f95e9f50.json",
+      "exact_pair_screen_hits": [],
+      "retained_prior_capture_ref": []
+    },
+    {
+      "source_id": "R121-V3-S-P4C699370",
+      "url": "https://gtr.ukri.org/api/v3/awards/4c699370-a91c-4ded-ac69-21742c1ff8ea",
+      "sha256": "045a83eebb73796159585551fc732285c043e6183e18a43608acef80c35484b5",
+      "publisher": "UK Research and Innovation (UKRI), Gateway to Research (GTR)",
+      "title": "RF Energy Harvesting Communications — GTR API v3 award detail",
+      "document_date": "2026-11-02T05:32:21Z",
+      "reporting_period": "2014-12-22/2015-12-21",
+      "scope": "GTR whole award metadata including Vodafone UK Limited listed project partner; lead Imperial College London; Closed",
+      "retrieval_date": "2027-01-02",
+      "locators": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "exact_locator": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "selectors": [
+        {
+          "award_id": "4c699370-a91c-4ded-ac69-21742c1ff8ea",
+          "grant_reference": "EP/M008193/1",
+          "financeAwardId": "EP/M008193/1",
+          "project_title": "RF Energy Harvesting Communications",
+          "funding_org_display": "EPSRC",
+          "lead_org_id": "7f2cee8b-59cd-4811-8521-5d8e1393e022",
+          "lead_org_display": "Imperial College London",
+          "role_display": "Project partner",
+          "role_field": "PROJECT_PARTNER",
+          "role_json_pointer": "$.links[1].entityLink.rel",
+          "partner_org_pointer": "$.links[1].organisationListItem",
+          "partner_org_id": "0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "partner_org_display": "Vodafone UK Limited",
+          "status_display": "Closed",
+          "startDate_raw": "2014-12-22T00:00:00Z",
+          "endDate_raw": "2015-12-21T00:00:00Z",
+          "totalGrantValue_json_lexical": "98411.384",
+          "totalGrantValue_present": true,
+          "totalGrantValue_basis": "UKRI whole award amount, not company amount; raw API number without currency field or unit; no inferred monetary conversion.",
+          "participantValues": "[]",
+          "participantValues_json_pointer": "$.participantValues",
+          "lastPublishedUpdateDate": "2026-11-02T05:32:21Z",
+          "lastDataRefreshDate": "2026-12-02",
+          "peers_project_partner_roles": [
+            {
+              "json_pointer": "$.links[2]",
+              "organisation_id": "e94eea16-35ea-465d-98bb-67b16ce57129",
+              "name": "National Instruments Corp (UK) Ltd"
+            }
+          ],
+          "award_selector": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate",
+          "note": "No supplier/customer relationship, distribution of grant, expenditure, cash receipt, resource allocation or project outcome inferred."
+        }
+      ],
+      "source_status": "candidate_not_admitted",
+      "rights": "UKRI research outcomes collection Principles of Use, p3, explicitly permits use of GTR data under OGL except where otherwise stated. Current GTR terms page visible main text likewise states OGL v3.0 for metadata, with exclusions and attribution, but its raw HTML capture drifted and remains a revision hold. Do not reuse source documents, graphics, external content, logos or intellectual property; preserve UKRI attribution, no personal data reused. Candidate source rights review, no admission or production-operation authorisation.",
+      "operation": "Read public original exact revision in bounded API research, retain candidate facts and contextual interpretation only; no raw distribution, no live Source/owner, publication, deployment or canonical authority.",
+      "lifecycle": "Observed public exact original response twice; no independent admission/withdrawal/current lifecycle readback. Recheck source hash, rights and version at independent review.",
+      "limitations": "Funder metadata only, not underlying research evidence, proof of work, payments, current contractual/legal entity or project outcome. Independent source, scope, lifecycle, semantics and novelty review open.",
+      "capture": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/4c699370-a91c-4ded-ac69-21742c1ff8ea",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 10125,
+          "sha256": "045a83eebb73796159585551fc732285c043e6183e18a43608acef80c35484b5",
+          "accept": "application/json",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/4c699370-a91c-4ded-ac69-21742c1ff8ea",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 10125,
+          "sha256": "045a83eebb73796159585551fc732285c043e6183e18a43608acef80c35484b5",
+          "accept": "application/json",
+          "error": ""
+        }
+      ],
+      "raw_original_filename": "4c699370-a91c-4ded-ac69-21742c1ff8ea.json",
+      "exact_pair_screen_hits": [],
+      "retained_prior_capture_ref": []
+    },
+    {
+      "source_id": "R121-V3-S-PE4148AEE",
+      "url": "https://gtr.ukri.org/api/v3/awards/e4148aee-c0e0-4d14-a960-baa2ce3f30b7",
+      "sha256": "3d8d96b6561ac0acdf3de1adb628f3934e633cfc6ca1870eb18f25f9e6371505",
+      "publisher": "UK Research and Innovation (UKRI), Gateway to Research (GTR)",
+      "title": "Centre for Secure Information Technologies (CSIT) — GTR API v3 award detail",
+      "document_date": "2026-08-13T09:59:30Z",
+      "reporting_period": "2009-03-01/2015-03-31",
+      "scope": "GTR whole award metadata including Vodafone UK Limited listed project partner; lead Queen's University Belfast; Closed",
+      "retrieval_date": "2027-01-02",
+      "locators": "$.awardListItem; $.links[5]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "exact_locator": "$.awardListItem; $.links[5]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "selectors": [
+        {
+          "award_id": "e4148aee-c0e0-4d14-a960-baa2ce3f30b7",
+          "grant_reference": "EP/G034303/1",
+          "financeAwardId": "EP/G034303/1",
+          "project_title": "Centre for Secure Information Technologies (CSIT)",
+          "funding_org_display": "EPSRC",
+          "lead_org_id": "42daf925-7992-48d6-b9f9-acecb6f99cbc",
+          "lead_org_display": "Queen's University Belfast",
+          "role_display": "Project partner",
+          "role_field": "PROJECT_PARTNER",
+          "role_json_pointer": "$.links[5].entityLink.rel",
+          "partner_org_pointer": "$.links[5].organisationListItem",
+          "partner_org_id": "0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "partner_org_display": "Vodafone UK Limited",
+          "status_display": "Closed",
+          "startDate_raw": "2009-03-01T00:00:00Z",
+          "endDate_raw": "2015-03-31T00:00:00Z",
+          "totalGrantValue_json_lexical": "4569565.71",
+          "totalGrantValue_present": true,
+          "totalGrantValue_basis": "UKRI whole award amount, not company amount; raw API number without currency field or unit; no inferred monetary conversion.",
+          "participantValues": "[]",
+          "participantValues_json_pointer": "$.participantValues",
+          "lastPublishedUpdateDate": "2026-08-13T09:59:30Z",
+          "lastDataRefreshDate": "2026-12-02",
+          "peers_project_partner_roles": [
+            {
+              "json_pointer": "$.links[1]",
+              "organisation_id": "47fd47d2-112b-4841-a121-88fab2b8f1dd",
+              "name": "BAE Systems Advanced Technology Centre"
+            },
+            {
+              "json_pointer": "$.links[2]",
+              "organisation_id": "6fec5314-7044-4418-b020-a166710ce6f2",
+              "name": "Royal Holloway University of London"
+            },
+            {
+              "json_pointer": "$.links[3]",
+              "organisation_id": "19e8d1c6-632c-4bb8-8b55-c177d10c39f1",
+              "name": "QinetiQ (Malvern)"
+            },
+            {
+              "json_pointer": "$.links[4]",
+              "organisation_id": "a97b01fe-01bd-4cee-b94e-dcac1938227d",
+              "name": "Microsoft Limited"
+            },
+            {
+              "json_pointer": "$.links[6]",
+              "organisation_id": "89d1b834-4ce7-4c92-b998-dfe28947fb86",
+              "name": "Ministry of Defence"
+            },
+            {
+              "json_pointer": "$.links[7]",
+              "organisation_id": "dc04b381-1b6a-4079-86fa-9b0120e5c76a",
+              "name": "RWTH Aachen University"
+            },
+            {
+              "json_pointer": "$.links[8]",
+              "organisation_id": "ae51fb90-add7-46bc-9ff9-5a46b0ad9fa0",
+              "name": "Thales UK Limited"
+            },
+            {
+              "json_pointer": "$.links[9]",
+              "organisation_id": "fb772610-2862-4b82-a428-f11137464ac6",
+              "name": "National Taiwan University"
+            },
+            {
+              "json_pointer": "$.links[10]",
+              "organisation_id": "3d68b653-03e0-4a3e-af15-5d013f5cbf6d",
+              "name": "Orange Telecom (International)"
+            },
+            {
+              "json_pointer": "$.links[11]",
+              "organisation_id": "8220d912-4748-41cf-99e8-44b8e0a4ad62",
+              "name": "Agilent Technologies UK Ltd"
+            },
+            {
+              "json_pointer": "$.links[12]",
+              "organisation_id": "a4f7b130-9770-4d67-9192-e88e1e5f63b6",
+              "name": "BTEXACT"
+            },
+            {
+              "json_pointer": "$.links[13]",
+              "organisation_id": "70dbfa27-821b-40e5-b3f3-cb8199dd84ef",
+              "name": "ACIS"
+            },
+            {
+              "json_pointer": "$.links[14]",
+              "organisation_id": "4cff68ff-6c58-433c-9f10-777df74a296a",
+              "name": "European Centre for Connected Health"
+            },
+            {
+              "json_pointer": "$.links[15]",
+              "organisation_id": "4355ab79-b570-4071-9340-c11afef4949c",
+              "name": "Nortel"
+            },
+            {
+              "json_pointer": "$.links[16]",
+              "organisation_id": "731ae733-c1e8-4b64-94f8-6a104c0f308a",
+              "name": "NYSE Euronext"
+            },
+            {
+              "json_pointer": "$.links[17]",
+              "organisation_id": "268da929-489e-4353-8daf-63a88f018ef9",
+              "name": "Titan IC Systems"
+            },
+            {
+              "json_pointer": "$.links[18]",
+              "organisation_id": "94ce8521-0dea-4d95-a873-23b975b08a53",
+              "name": "University of California Berkeley"
+            },
+            {
+              "json_pointer": "$.links[19]",
+              "organisation_id": "91b4effe-ad8a-4703-9cdc-f3b515c472f4",
+              "name": "Altera"
+            },
+            {
+              "json_pointer": "$.links[20]",
+              "organisation_id": "6c43ff94-5755-421a-a41d-e6c1bbf64719",
+              "name": "Core Systems NI Limited"
+            },
+            {
+              "json_pointer": "$.links[21]",
+              "organisation_id": "3c4c7496-ae33-41b8-9091-6efcf17f5744",
+              "name": "American Dynamics"
+            },
+            {
+              "json_pointer": "$.links[22]",
+              "organisation_id": "f61572a1-2eb7-4b78-8d41-a2f6efa443ae",
+              "name": "CEM Systems"
+            },
+            {
+              "json_pointer": "$.links[23]",
+              "organisation_id": "e77d1c6d-56b8-4359-9cf1-d765f1bf9039",
+              "name": "Intel Ireland Innovation Centre"
+            },
+            {
+              "json_pointer": "$.links[24]",
+              "organisation_id": "66411607-3e4f-4eb2-831b-def55dea8b12",
+              "name": "Northern Ireland Science Park"
+            },
+            {
+              "json_pointer": "$.links[25]",
+              "organisation_id": "5b440bc3-3299-4c95-b513-1f7c5b056a41",
+              "name": "Cre8Ventures"
+            },
+            {
+              "json_pointer": "$.links[26]",
+              "organisation_id": "478d45a3-5e13-471c-bfc6-f01ee36272d3",
+              "name": "Intel Ireland Ltd"
+            },
+            {
+              "json_pointer": "$.links[27]",
+              "organisation_id": "fefb5069-007f-4302-a83f-e4716c18b773",
+              "name": "TDK Electronics Ireland Ltd"
+            },
+            {
+              "json_pointer": "$.links[28]",
+              "organisation_id": "679431de-17aa-4048-aaa4-5f02e8278161",
+              "name": "University of Cambridge"
+            },
+            {
+              "json_pointer": "$.links[29]",
+              "organisation_id": "94d9a577-f36c-45c1-be99-c60f60f2cd51",
+              "name": "University College London"
+            }
+          ],
+          "award_selector": "$.awardListItem; $.links[5]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate",
+          "note": "No supplier/customer relationship, distribution of grant, expenditure, cash receipt, resource allocation or project outcome inferred."
+        }
+      ],
+      "source_status": "candidate_not_admitted",
+      "rights": "UKRI research outcomes collection Principles of Use, p3, explicitly permits use of GTR data under OGL except where otherwise stated. Current GTR terms page visible main text likewise states OGL v3.0 for metadata, with exclusions and attribution, but its raw HTML capture drifted and remains a revision hold. Do not reuse source documents, graphics, external content, logos or intellectual property; preserve UKRI attribution, no personal data reused. Candidate source rights review, no admission or production-operation authorisation.",
+      "operation": "Read public original exact revision in bounded API research, retain candidate facts and contextual interpretation only; no raw distribution, no live Source/owner, publication, deployment or canonical authority.",
+      "lifecycle": "Observed public exact original response twice; no independent admission/withdrawal/current lifecycle readback. Recheck source hash, rights and version at independent review.",
+      "limitations": "Funder metadata only, not underlying research evidence, proof of work, payments, current contractual/legal entity or project outcome. Independent source, scope, lifecycle, semantics and novelty review open.",
+      "capture": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/e4148aee-c0e0-4d14-a960-baa2ce3f30b7",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 27924,
+          "sha256": "3d8d96b6561ac0acdf3de1adb628f3934e633cfc6ca1870eb18f25f9e6371505",
+          "accept": "application/json",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/e4148aee-c0e0-4d14-a960-baa2ce3f30b7",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 27924,
+          "sha256": "3d8d96b6561ac0acdf3de1adb628f3934e633cfc6ca1870eb18f25f9e6371505",
+          "accept": "application/json",
+          "error": ""
+        }
+      ],
+      "raw_original_filename": "e4148aee-c0e0-4d14-a960-baa2ce3f30b7.json",
+      "exact_pair_screen_hits": [],
+      "retained_prior_capture_ref": []
+    },
+    {
+      "source_id": "R121-V3-S-PBBE7BD8B",
+      "url": "https://gtr.ukri.org/api/v3/awards/bbe7bd8b-1d7f-4e6b-b3e3-c43461cff714",
+      "sha256": "81587a0f130bddf46ca01ac216fb35917eb054910238c0e4e6bde6d490364b41",
+      "publisher": "UK Research and Innovation (UKRI), Gateway to Research (GTR)",
+      "title": "Interactive Technologies for the End-user: Fulfilling the Vision of a Shared Digital Economy — GTR API v3 award detail",
+      "document_date": "2026-08-13T09:59:39Z",
+      "reporting_period": "2008-11-01/2010-10-31",
+      "scope": "GTR whole award metadata including Vodafone UK Limited listed project partner; lead University of Bristol; Closed",
+      "retrieval_date": "2027-01-02",
+      "locators": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "exact_locator": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "selectors": [
+        {
+          "award_id": "bbe7bd8b-1d7f-4e6b-b3e3-c43461cff714",
+          "grant_reference": "EP/G033730/1",
+          "financeAwardId": "EP/G033730/1",
+          "project_title": "Interactive Technologies for the End-user: Fulfilling the Vision of a Shared Digital Economy",
+          "funding_org_display": "EPSRC",
+          "lead_org_id": "4d418650-8de0-43bf-a9c0-817e2d062c95",
+          "lead_org_display": "University of Bristol",
+          "role_display": "Project partner",
+          "role_field": "PROJECT_PARTNER",
+          "role_json_pointer": "$.links[2].entityLink.rel",
+          "partner_org_pointer": "$.links[2].organisationListItem",
+          "partner_org_id": "0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "partner_org_display": "Vodafone UK Limited",
+          "status_display": "Closed",
+          "startDate_raw": "2008-11-01T00:00:00Z",
+          "endDate_raw": "2010-10-31T00:00:00Z",
+          "totalGrantValue_json_lexical": "119141.01",
+          "totalGrantValue_present": true,
+          "totalGrantValue_basis": "UKRI whole award amount, not company amount; raw API number without currency field or unit; no inferred monetary conversion.",
+          "participantValues": "[]",
+          "participantValues_json_pointer": "$.participantValues",
+          "lastPublishedUpdateDate": "2026-08-13T09:59:39Z",
+          "lastDataRefreshDate": "2026-12-02",
+          "peers_project_partner_roles": [
+            {
+              "json_pointer": "$.links[1]",
+              "organisation_id": "76bd243e-2960-405d-ad72-c9260028a6b7",
+              "name": "Hewlett-Packard Limited"
+            },
+            {
+              "json_pointer": "$.links[3]",
+              "organisation_id": "25ab140e-1274-408e-af58-4109c2bf7bb8",
+              "name": "HP Research Laboratories"
+            },
+            {
+              "json_pointer": "$.links[4]",
+              "organisation_id": "b7811c7e-f4d9-42c4-ad22-cb0eb6310604",
+              "name": "Human Factors International"
+            },
+            {
+              "json_pointer": "$.links[5]",
+              "organisation_id": "b95610dc-16f2-47b7-9cc3-a0497413b0eb",
+              "name": "Edinburgh Napier University"
+            }
+          ],
+          "award_selector": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate",
+          "note": "No supplier/customer relationship, distribution of grant, expenditure, cash receipt, resource allocation or project outcome inferred."
+        }
+      ],
+      "source_status": "candidate_not_admitted",
+      "rights": "UKRI research outcomes collection Principles of Use, p3, explicitly permits use of GTR data under OGL except where otherwise stated. Current GTR terms page visible main text likewise states OGL v3.0 for metadata, with exclusions and attribution, but its raw HTML capture drifted and remains a revision hold. Do not reuse source documents, graphics, external content, logos or intellectual property; preserve UKRI attribution, no personal data reused. Candidate source rights review, no admission or production-operation authorisation.",
+      "operation": "Read public original exact revision in bounded API research, retain candidate facts and contextual interpretation only; no raw distribution, no live Source/owner, publication, deployment or canonical authority.",
+      "lifecycle": "Observed public exact original response twice; no independent admission/withdrawal/current lifecycle readback. Recheck source hash, rights and version at independent review.",
+      "limitations": "Funder metadata only, not underlying research evidence, proof of work, payments, current contractual/legal entity or project outcome. Independent source, scope, lifecycle, semantics and novelty review open.",
+      "capture": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/bbe7bd8b-1d7f-4e6b-b3e3-c43461cff714",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 9030,
+          "sha256": "81587a0f130bddf46ca01ac216fb35917eb054910238c0e4e6bde6d490364b41",
+          "accept": "application/json",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/bbe7bd8b-1d7f-4e6b-b3e3-c43461cff714",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 9030,
+          "sha256": "81587a0f130bddf46ca01ac216fb35917eb054910238c0e4e6bde6d490364b41",
+          "accept": "application/json",
+          "error": ""
+        }
+      ],
+      "raw_original_filename": "bbe7bd8b-1d7f-4e6b-b3e3-c43461cff714.json",
+      "exact_pair_screen_hits": [],
+      "retained_prior_capture_ref": []
+    },
+    {
+      "source_id": "R121-V3-S-P152B9F25",
+      "url": "https://gtr.ukri.org/api/v3/awards/152b9f25-a3a1-4854-9d3f-3160f65d2c00",
+      "sha256": "f85e447041b15851d6a39fb2f0bd9cc05fce10ed1b088c5c7e26562a9ef51e83",
+      "publisher": "UK Research and Innovation (UKRI), Gateway to Research (GTR)",
+      "title": "Opportunites in the Internet Service Economy — GTR API v3 award detail",
+      "document_date": "2026-08-13T09:59:31Z",
+      "reporting_period": "2008-04-01/2009-03-31",
+      "scope": "GTR whole award metadata including Vodafone UK Limited listed project partner; lead Imperial College London; Closed",
+      "retrieval_date": "2027-01-02",
+      "locators": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "exact_locator": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "selectors": [
+        {
+          "award_id": "152b9f25-a3a1-4854-9d3f-3160f65d2c00",
+          "grant_reference": "EP/F067135/1",
+          "financeAwardId": "EP/F067135/1",
+          "project_title": "Opportunites in the Internet Service Economy",
+          "funding_org_display": "EPSRC",
+          "lead_org_id": "7f2cee8b-59cd-4811-8521-5d8e1393e022",
+          "lead_org_display": "Imperial College London",
+          "role_display": "Project partner",
+          "role_field": "PROJECT_PARTNER",
+          "role_json_pointer": "$.links[1].entityLink.rel",
+          "partner_org_pointer": "$.links[1].organisationListItem",
+          "partner_org_id": "0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "partner_org_display": "Vodafone UK Limited",
+          "status_display": "Closed",
+          "startDate_raw": "2008-04-01T00:00:00Z",
+          "endDate_raw": "2009-03-31T00:00:00Z",
+          "totalGrantValue_json_lexical": "123385.4",
+          "totalGrantValue_present": true,
+          "totalGrantValue_basis": "UKRI whole award amount, not company amount; raw API number without currency field or unit; no inferred monetary conversion.",
+          "participantValues": "[]",
+          "participantValues_json_pointer": "$.participantValues",
+          "lastPublishedUpdateDate": "2026-08-13T09:59:31Z",
+          "lastDataRefreshDate": "2026-12-02",
+          "peers_project_partner_roles": [
+            {
+              "json_pointer": "$.links[2]",
+              "organisation_id": "1b0bcf6d-5d27-49e0-82e1-0d5dc21ab7b8",
+              "name": "Oracle Corporation"
+            },
+            {
+              "json_pointer": "$.links[3]",
+              "organisation_id": "2ab8cc64-e011-4f54-8bf6-c3d88f7bc8fd",
+              "name": "The 451 Group"
+            }
+          ],
+          "award_selector": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate",
+          "note": "No supplier/customer relationship, distribution of grant, expenditure, cash receipt, resource allocation or project outcome inferred."
+        }
+      ],
+      "source_status": "candidate_not_admitted",
+      "rights": "UKRI research outcomes collection Principles of Use, p3, explicitly permits use of GTR data under OGL except where otherwise stated. Current GTR terms page visible main text likewise states OGL v3.0 for metadata, with exclusions and attribution, but its raw HTML capture drifted and remains a revision hold. Do not reuse source documents, graphics, external content, logos or intellectual property; preserve UKRI attribution, no personal data reused. Candidate source rights review, no admission or production-operation authorisation.",
+      "operation": "Read public original exact revision in bounded API research, retain candidate facts and contextual interpretation only; no raw distribution, no live Source/owner, publication, deployment or canonical authority.",
+      "lifecycle": "Observed public exact original response twice; no independent admission/withdrawal/current lifecycle readback. Recheck source hash, rights and version at independent review.",
+      "limitations": "Funder metadata only, not underlying research evidence, proof of work, payments, current contractual/legal entity or project outcome. Independent source, scope, lifecycle, semantics and novelty review open.",
+      "capture": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/152b9f25-a3a1-4854-9d3f-3160f65d2c00",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 11510,
+          "sha256": "f85e447041b15851d6a39fb2f0bd9cc05fce10ed1b088c5c7e26562a9ef51e83",
+          "accept": "application/json",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/152b9f25-a3a1-4854-9d3f-3160f65d2c00",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 11510,
+          "sha256": "f85e447041b15851d6a39fb2f0bd9cc05fce10ed1b088c5c7e26562a9ef51e83",
+          "accept": "application/json",
+          "error": ""
+        }
+      ],
+      "raw_original_filename": "152b9f25-a3a1-4854-9d3f-3160f65d2c00.json",
+      "exact_pair_screen_hits": [],
+      "retained_prior_capture_ref": []
+    },
+    {
+      "source_id": "R121-V3-S-PDFC11883",
+      "url": "https://gtr.ukri.org/api/v3/awards/dfc11883-00e3-4962-b0f0-4db6cedc0825",
+      "sha256": "75cee5d0bbf8c94f059c0a8ce407ce33127dc29f9b48c9e0b2a15729b148ad73",
+      "publisher": "UK Research and Innovation (UKRI), Gateway to Research (GTR)",
+      "title": "Opportunities and Challenges in the Digital Economy: an Agenda for the Next-generation Internet — GTR API v3 award detail",
+      "document_date": "2026-08-13T09:59:31Z",
+      "reporting_period": "2008-04-01/2009-06-30",
+      "scope": "GTR whole award metadata including Vodafone UK Limited listed project partner; lead Imperial College London; Closed",
+      "retrieval_date": "2027-01-02",
+      "locators": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "exact_locator": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "selectors": [
+        {
+          "award_id": "dfc11883-00e3-4962-b0f0-4db6cedc0825",
+          "grant_reference": "EP/G002002/1",
+          "financeAwardId": "EP/G002002/1",
+          "project_title": "Opportunities and Challenges in the Digital Economy: an Agenda for the Next-generation Internet",
+          "funding_org_display": "EPSRC",
+          "lead_org_id": "7f2cee8b-59cd-4811-8521-5d8e1393e022",
+          "lead_org_display": "Imperial College London",
+          "role_display": "Project partner",
+          "role_field": "PROJECT_PARTNER",
+          "role_json_pointer": "$.links[2].entityLink.rel",
+          "partner_org_pointer": "$.links[2].organisationListItem",
+          "partner_org_id": "0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "partner_org_display": "Vodafone UK Limited",
+          "status_display": "Closed",
+          "startDate_raw": "2008-04-01T00:00:00Z",
+          "endDate_raw": "2009-06-30T00:00:00Z",
+          "totalGrantValue_json_lexical": "271190.49",
+          "totalGrantValue_present": true,
+          "totalGrantValue_basis": "UKRI whole award amount, not company amount; raw API number without currency field or unit; no inferred monetary conversion.",
+          "participantValues": "[]",
+          "participantValues_json_pointer": "$.participantValues",
+          "lastPublishedUpdateDate": "2026-08-13T09:59:31Z",
+          "lastDataRefreshDate": "2026-12-02",
+          "peers_project_partner_roles": [
+            {
+              "json_pointer": "$.links[1]",
+              "organisation_id": "1d5bcccf-aa24-43b7-8b7c-0a2755cbd128",
+              "name": "Science Museum Group"
+            },
+            {
+              "json_pointer": "$.links[3]",
+              "organisation_id": "1b0bcf6d-5d27-49e0-82e1-0d5dc21ab7b8",
+              "name": "Oracle Corporation"
+            },
+            {
+              "json_pointer": "$.links[4]",
+              "organisation_id": "2ab8cc64-e011-4f54-8bf6-c3d88f7bc8fd",
+              "name": "The 451 Group"
+            },
+            {
+              "json_pointer": "$.links[5]",
+              "organisation_id": "e58dc634-d13f-4e1b-b8f5-bf691e8c570f",
+              "name": "Transport for London"
+            },
+            {
+              "json_pointer": "$.links[6]",
+              "organisation_id": "43da475d-8278-4e22-a2e8-98510b81f402",
+              "name": "Royal College of Art"
+            }
+          ],
+          "award_selector": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate",
+          "note": "No supplier/customer relationship, distribution of grant, expenditure, cash receipt, resource allocation or project outcome inferred."
+        }
+      ],
+      "source_status": "candidate_not_admitted",
+      "rights": "UKRI research outcomes collection Principles of Use, p3, explicitly permits use of GTR data under OGL except where otherwise stated. Current GTR terms page visible main text likewise states OGL v3.0 for metadata, with exclusions and attribution, but its raw HTML capture drifted and remains a revision hold. Do not reuse source documents, graphics, external content, logos or intellectual property; preserve UKRI attribution, no personal data reused. Candidate source rights review, no admission or production-operation authorisation.",
+      "operation": "Read public original exact revision in bounded API research, retain candidate facts and contextual interpretation only; no raw distribution, no live Source/owner, publication, deployment or canonical authority.",
+      "lifecycle": "Observed public exact original response twice; no independent admission/withdrawal/current lifecycle readback. Recheck source hash, rights and version at independent review.",
+      "limitations": "Funder metadata only, not underlying research evidence, proof of work, payments, current contractual/legal entity or project outcome. Independent source, scope, lifecycle, semantics and novelty review open.",
+      "capture": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/dfc11883-00e3-4962-b0f0-4db6cedc0825",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 10591,
+          "sha256": "75cee5d0bbf8c94f059c0a8ce407ce33127dc29f9b48c9e0b2a15729b148ad73",
+          "accept": "application/json",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/dfc11883-00e3-4962-b0f0-4db6cedc0825",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 10591,
+          "sha256": "75cee5d0bbf8c94f059c0a8ce407ce33127dc29f9b48c9e0b2a15729b148ad73",
+          "accept": "application/json",
+          "error": ""
+        }
+      ],
+      "raw_original_filename": "dfc11883-00e3-4962-b0f0-4db6cedc0825.json",
+      "exact_pair_screen_hits": [],
+      "retained_prior_capture_ref": []
+    },
+    {
+      "source_id": "R121-V3-S-PDFA73CB8",
+      "url": "https://gtr.ukri.org/api/v3/awards/dfa73cb8-6fce-458a-97d7-ea6e9faacd32",
+      "sha256": "51545e65cbad4f5f3727df55d92db8684d41b065eae464f1459d34f21062f45b",
+      "publisher": "UK Research and Innovation (UKRI), Gateway to Research (GTR)",
+      "title": "Cityware: urban design and pervasive systems — GTR API v3 award detail",
+      "document_date": "2026-12-02T10:43:56Z",
+      "reporting_period": "2006-01-01/2009-09-30",
+      "scope": "GTR whole award metadata including Vodafone UK Limited listed project partner; lead Imperial College London; Closed",
+      "retrieval_date": "2027-01-02",
+      "locators": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "exact_locator": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText (active purpose context only)",
+      "selectors": [
+        {
+          "award_id": "dfa73cb8-6fce-458a-97d7-ea6e9faacd32",
+          "grant_reference": "EP/C547705/1",
+          "financeAwardId": "EP/C547705/1",
+          "project_title": "Cityware: urban design and pervasive systems",
+          "funding_org_display": "EPSRC",
+          "lead_org_id": "7f2cee8b-59cd-4811-8521-5d8e1393e022",
+          "lead_org_display": "Imperial College London",
+          "role_display": "Project partner",
+          "role_field": "PROJECT_PARTNER",
+          "role_json_pointer": "$.links[2].entityLink.rel",
+          "partner_org_pointer": "$.links[2].organisationListItem",
+          "partner_org_id": "0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "partner_org_display": "Vodafone UK Limited",
+          "status_display": "Closed",
+          "startDate_raw": "2006-01-01T00:00:00Z",
+          "endDate_raw": "2009-09-30T00:00:00Z",
+          "totalGrantValue_json_lexical": "265595.38",
+          "totalGrantValue_present": true,
+          "totalGrantValue_basis": "UKRI whole award amount, not company amount; raw API number without currency field or unit; no inferred monetary conversion.",
+          "participantValues": "[]",
+          "participantValues_json_pointer": "$.participantValues",
+          "lastPublishedUpdateDate": "2026-12-02T10:43:56Z",
+          "lastDataRefreshDate": "2026-12-02",
+          "peers_project_partner_roles": [
+            {
+              "json_pointer": "$.links[1]",
+              "organisation_id": "14f2c9c6-e1ad-4d9b-be7a-19da4c97de39",
+              "name": "IBM (United Kingdom)"
+            },
+            {
+              "json_pointer": "$.links[3]",
+              "organisation_id": "25ab140e-1274-408e-af58-4109c2bf7bb8",
+              "name": "HP Research Laboratories"
+            },
+            {
+              "json_pointer": "$.links[4]",
+              "organisation_id": "eae83273-c037-49a4-9015-7c785f0d6094",
+              "name": "Bath and North East Somerset Council"
+            },
+            {
+              "json_pointer": "$.links[5]",
+              "organisation_id": "18f25394-fe29-44c4-921e-27fca92e354a",
+              "name": "Nokia Corporation"
+            },
+            {
+              "json_pointer": "$.links[6]",
+              "organisation_id": "b7e1f602-bf3b-4445-8ccc-01fc4d052ff5",
+              "name": "Node"
+            }
+          ],
+          "award_selector": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate",
+          "note": "No supplier/customer relationship, distribution of grant, expenditure, cash receipt, resource allocation or project outcome inferred."
+        }
+      ],
+      "source_status": "candidate_not_admitted",
+      "rights": "UKRI research outcomes collection Principles of Use, p3, explicitly permits use of GTR data under OGL except where otherwise stated. Current GTR terms page visible main text likewise states OGL v3.0 for metadata, with exclusions and attribution, but its raw HTML capture drifted and remains a revision hold. Do not reuse source documents, graphics, external content, logos or intellectual property; preserve UKRI attribution, no personal data reused. Candidate source rights review, no admission or production-operation authorisation.",
+      "operation": "Read public original exact revision in bounded API research, retain candidate facts and contextual interpretation only; no raw distribution, no live Source/owner, publication, deployment or canonical authority.",
+      "lifecycle": "Observed public exact original response twice; no independent admission/withdrawal/current lifecycle readback. Recheck source hash, rights and version at independent review.",
+      "limitations": "Funder metadata only, not underlying research evidence, proof of work, payments, current contractual/legal entity or project outcome. Independent source, scope, lifecycle, semantics and novelty review open.",
+      "capture": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/dfa73cb8-6fce-458a-97d7-ea6e9faacd32",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 8993,
+          "sha256": "51545e65cbad4f5f3727df55d92db8684d41b065eae464f1459d34f21062f45b",
+          "accept": "application/json",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/api/v3/awards/dfa73cb8-6fce-458a-97d7-ea6e9faacd32",
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 8993,
+          "sha256": "51545e65cbad4f5f3727df55d92db8684d41b065eae464f1459d34f21062f45b",
+          "accept": "application/json",
+          "error": ""
+        }
+      ],
+      "raw_original_filename": "dfa73cb8-6fce-458a-97d7-ea6e9faacd32.json",
+      "exact_pair_screen_hits": [],
+      "retained_prior_capture_ref": []
+    }
+  ],
+  "capture_attempts": [
+    {
+      "capture_key": "terms.html",
+      "url": "https://gtr.ukri.org/terms-of-use-for-gtr",
+      "status": "HOLD – access/unstable revision/drift",
+      "sha256": null,
+      "captures": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/terms-of-use-for-gtr",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 76026,
+          "sha256": "aecc2689ac66e7b181291c2ac22ac3d79fc6e2a108e8513d1de6480795957d36",
+          "accept": "text/html",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/terms-of-use-for-gtr",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 76026,
+          "sha256": "44c2f990d2ef27a3446b1aab647fc6eddc57f0bdb98365a753262ae315209fbe",
+          "accept": "text/html",
+          "error": ""
+        }
+      ],
+      "retrieval_date": "2027-01-02",
+      "visible_main_text_sha256_each": [
+        "70e28d43eb6097dcb743bec7aca9e3b1f391129ceef973efe2980aaee22c7c3f",
+        "70e28d43eb6097dcb743bec7aca9e3b1f391129ceef973efe2980aaee22c7c3f"
+      ],
+      "visible_main_equal": true,
+      "qualification": "Comparison only; not raw original hash equality.",
+      "source_status": "HOLD – no changed/dynamic HTML original indexed; metadata discovery and rights review only",
+      "prior_exact_screen_hits": [
+        {
+          "comparator": "holds",
+          "file": "2027-01-01-run-114-technology-certification-source-manifest.json",
+          "blob": "c1badf04addf7df6bebb0f1ef9dba658a858d4f8",
+          "pointer": "$.capture_attempts[4].capture",
+          "ref": "2027-01-01-run-114-technology-certification-source-manifest.json#$.capture_attempts[4].capture",
+          "status": "HOLD: unsuccessful response or drift; no original factual capture",
+          "url_match": true,
+          "sha_match": false
+        }
+      ]
+    },
+    {
+      "capture_key": "api-guide.html",
+      "url": "https://gtr.ukri.org/find-research-and-innovation/accessing-the-gtr-api",
+      "status": "HOLD – access/unstable revision/drift",
+      "sha256": null,
+      "captures": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/find-research-and-innovation/accessing-the-gtr-api",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 63928,
+          "sha256": "26a88fa4ace1a03674a846d70f1a85033671346d57e495e4eac63525f8a797d2",
+          "accept": "text/html",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/find-research-and-innovation/accessing-the-gtr-api",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 63928,
+          "sha256": "264339df206c4f82123843449148150cab4f3f972a8533d526f85eb8b33f82e2",
+          "accept": "text/html",
+          "error": ""
+        }
+      ],
+      "retrieval_date": "2027-01-02",
+      "visible_main_text_sha256_each": [
+        "d77800dd9d6f17882ab7cf34d9cc97f3d01e5c84f253c542dff8945a16942ddb",
+        "d77800dd9d6f17882ab7cf34d9cc97f3d01e5c84f253c542dff8945a16942ddb"
+      ],
+      "visible_main_equal": true,
+      "qualification": "Comparison only; not raw original hash equality.",
+      "source_status": "HOLD – no changed/dynamic HTML original indexed; metadata discovery and rights review only",
+      "prior_exact_screen_hits": [
+        {
+          "comparator": "holds",
+          "file": "2027-01-01-run-114-technology-certification-source-manifest.json",
+          "blob": "c1badf04addf7df6bebb0f1ef9dba658a858d4f8",
+          "pointer": "$.capture_attempts[5].capture",
+          "ref": "2027-01-01-run-114-technology-certification-source-manifest.json#$.capture_attempts[5].capture",
+          "status": "HOLD: unsuccessful response or drift; no original factual capture",
+          "url_match": true,
+          "sha_match": false
+        }
+      ]
+    },
+    {
+      "capture_key": "data-use.html",
+      "url": "https://gtr.ukri.org/find-research-and-innovation/using-data-from-gtr",
+      "status": "HOLD – access/unstable revision/drift",
+      "sha256": null,
+      "captures": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/find-research-and-innovation/using-data-from-gtr",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 67141,
+          "sha256": "c77f224b9e3b380cfdb0697d687a67424d3223a3858fd04dc895c8404ed26ef4",
+          "accept": "text/html",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/find-research-and-innovation/using-data-from-gtr",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 67141,
+          "sha256": "83f6b22de985a029f169f6174ef7c2980b04b54854e62a75e90926c0752eb180",
+          "accept": "text/html",
+          "error": ""
+        }
+      ],
+      "retrieval_date": "2027-01-02",
+      "visible_main_text_sha256_each": [
+        "79e770cd04401aafe7845cdd2bb14f87ca6ddd45516f0461c8e42f4e00c3ad20",
+        "79e770cd04401aafe7845cdd2bb14f87ca6ddd45516f0461c8e42f4e00c3ad20"
+      ],
+      "visible_main_equal": true,
+      "qualification": "Comparison only; not raw original hash equality.",
+      "source_status": "HOLD – no changed/dynamic HTML original indexed; metadata discovery and rights review only",
+      "prior_exact_screen_hits": []
+    },
+    {
+      "capture_key": "org-list.html",
+      "url": "https://gtr.ukri.org/find-research-and-innovation/organisation/0de75baf-131a-44a8-aa0e-784cb051d8df",
+      "status": "HOLD – access/unstable revision/drift",
+      "sha256": null,
+      "captures": [
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/find-research-and-innovation/organisation/0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 139100,
+          "sha256": "03dabb78abe40602145dafa582848559e8e67eeabf8119bbb9bcb6955399919e",
+          "accept": "text/html",
+          "error": ""
+        },
+        {
+          "status": "200",
+          "url_effective": "https://gtr.ukri.org/find-research-and-innovation/organisation/0de75baf-131a-44a8-aa0e-784cb051d8df",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 139100,
+          "sha256": "6a4c707142f66816a5607bdbb3d6a700c0b1ce528a1f547bf5a6b7ef8484da6f",
+          "accept": "text/html",
+          "error": ""
+        }
+      ],
+      "retrieval_date": "2027-01-02",
+      "visible_main_text_sha256_each": [
+        "07bd34ccbcc156621c7ef7c6e14e12e87dd4b417f97c7c6f734235a57626dbfb",
+        "07bd34ccbcc156621c7ef7c6e14e12e87dd4b417f97c7c6f734235a57626dbfb"
+      ],
+      "visible_main_equal": true,
+      "qualification": "Comparison only; not raw original hash equality.",
+      "source_status": "HOLD – no changed/dynamic HTML original indexed; metadata discovery and rights review only",
+      "prior_exact_screen_hits": []
+    },
+    {
+      "capture_key": "test1",
+      "url": "https://gtr.ukri.org/api/organisation/0de75baf-131a-44a8-aa0e-784cb051d8df",
+      "status": "HOLD – retired API or missing original",
+      "http_status": "410",
+      "sha256_error_response": "f759e62e2bc8ddcc8c8fc502a5aee22397939e9d8c1f3ef5e9826f9b06c31938",
+      "source_status": "not an original evidence source"
+    },
+    {
+      "capture_key": "test2",
+      "url": "https://gtr.ukri.org/gtr/api/organisations/0de75baf-131a-44a8-aa0e-784cb051d8df",
+      "status": "HOLD – retired API or missing original",
+      "http_status": "410",
+      "sha256_error_response": "f759e62e2bc8ddcc8c8fc502a5aee22397939e9d8c1f3ef5e9826f9b06c31938",
+      "source_status": "not an original evidence source"
+    },
+    {
+      "capture_key": "test5",
+      "url": "https://gtr.ukri.org/resources/GtR-2-API-v1.7.2.pdf",
+      "status": "HOLD – retired API or missing original",
+      "http_status": "404",
+      "sha256_error_response": "bd7008e2191f0043b2c24039c12fb5cbcb32bffac1c40dac78c9fb3f7b81a9af",
+      "source_status": "not an original evidence source"
+    }
+  ],
+  "raw_documents_persisted": false,
+  "retained_semantic_reconciliation": {
+    "historical_observation_context_files_screened": 70,
+    "historical_typed_axes_screened": 2518,
+    "unique_project_reference_strings_screened": 31,
+    "exact_text_matches": [],
+    "exact_typed_axis_text_hits": [],
+    "qualification": "Funder project UUID/grant-reference exact text screen in captured historical research; no closed metrics authored and no canonical novelty asserted. Exact legal/identity and other routes remain independent."
+  },
+  "comparison": {
+    "screen_counts": {
+      "pairs": 1186,
+      "cross": 33725,
+      "holds": 37245
+    },
+    "source_prior_url_or_digest_matches": 1,
+    "exact_source_revision_reuse_for_context_only": 1,
+    "eligible_retained_claim_binding": 0,
+    "qualification": "Previously captured OpenAPI metadata schema exact revision reused for field definitions; GTR data originals distinct subject-specific sources. No prior hold converted into eligible fact."
+  }
+}

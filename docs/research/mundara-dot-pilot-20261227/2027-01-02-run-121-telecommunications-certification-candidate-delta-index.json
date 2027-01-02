@@ -1,0 +1,2833 @@
+{
+  "run_index": 121,
+  "wave": 7,
+  "slot_local": "2027-01-02T05:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "research_start_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "publication_main_verified": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "131b9158871497c7ab56d6b697b61d6d60ad0775",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "group_records": [
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-F-S400-2023",
+      "enterprise": "UK Telecommunications",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-observations.json",
+        "json_pointer": "$.records[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-S400-2023",
+          "location": "PDF p12 (printed p11), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2023 column, unit £’000; Payments under the Wireless Telegraphy Act: 967,969; Fees received from Government Departments: 138,981; Interest Received: 113; Total Spectrum Fee Payments received: 1,107,063"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-15",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "metrics": 4
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-F-S400-2024",
+      "enterprise": "UK Telecommunications",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-observations.json",
+        "json_pointer": "$.records[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-S400-2024",
+          "location": "PDF p12 (printed p9), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2024 column, unit £,000; Payments under the Wireless Telegraphy Act: 370,229; Fees received from Government Departments: 138,981; Interest Received: 412; Total Spectrum Fee Payments received: 509,622"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-15",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "metrics": 4
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-F-S400-2025",
+      "enterprise": "UK Telecommunications",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-observations.json",
+        "json_pointer": "$.records[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-S400-2025",
+          "location": "PDF p16 (printed p14), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2025 column, unit £'000; Payments under the Wireless Telegraphy Act: 440,247; Fees received from Government Departments: 138,616; Interest Received: 434; Total Spectrum Fee Payments received: 579,297"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-15",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "metrics": 4
+    }
+  ],
+  "metric_pointers": [
+    {
+      "strand": "UKTEL",
+      "enterprise": "UK Telecommunications",
+      "group_id": "R121-UKTEL-F-S400-2023",
+      "metric_pointer": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-observations.json",
+        "json_pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "wireless_telegraphy_act_receipts",
+      "scope": "UK Office of Communications Section 400 statutory spectrum fee cash receipts; collection on behalf of Parliament, not corporate operating income or UK telecom industry turnover",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "Audited receipts and payments basis under Communications Act 2003 section 400(4), financial year; exact source GBP thousands converted to GBP million",
+      "unit": "GBP million",
+      "value": "967.969"
+    },
+    {
+      "strand": "UKTEL",
+      "enterprise": "UK Telecommunications",
+      "group_id": "R121-UKTEL-F-S400-2023",
+      "metric_pointer": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-observations.json",
+        "json_pointer": "$.records[0].metrics[1]"
+      },
+      "metric": "government_department_spectrum_fee_receipts",
+      "scope": "UK Office of Communications Section 400 statutory spectrum fee cash receipts; collection on behalf of Parliament, not corporate operating income or UK telecom industry turnover",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "Audited receipts and payments basis under Communications Act 2003 section 400(4), financial year; exact source GBP thousands converted to GBP million",
+      "unit": "GBP million",
+      "value": "138.981"
+    },
+    {
+      "strand": "UKTEL",
+      "enterprise": "UK Telecommunications",
+      "group_id": "R121-UKTEL-F-S400-2023",
+      "metric_pointer": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-observations.json",
+        "json_pointer": "$.records[0].metrics[2]"
+      },
+      "metric": "interest_received",
+      "scope": "UK Office of Communications Section 400 statutory spectrum fee cash receipts; collection on behalf of Parliament, not corporate operating income or UK telecom industry turnover",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "Audited receipts and payments basis under Communications Act 2003 section 400(4), financial year; exact source GBP thousands converted to GBP million",
+      "unit": "GBP million",
+      "value": "0.113"
+    },
+    {
+      "strand": "UKTEL",
+      "enterprise": "UK Telecommunications",
+      "group_id": "R121-UKTEL-F-S400-2023",
+      "metric_pointer": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-observations.json",
+        "json_pointer": "$.records[0].metrics[3]"
+      },
+      "metric": "total_spectrum_fee_receipts",
+      "scope": "UK Office of Communications Section 400 statutory spectrum fee cash receipts; collection on behalf of Parliament, not corporate operating income or UK telecom industry turnover",
+      "period": "2022-04-01/2023-03-31",
+      "basis": "Audited receipts and payments basis under Communications Act 2003 section 400(4), financial year; exact source GBP thousands converted to GBP million",
+      "unit": "GBP million",
+      "value": "1107.063"
+    },
+    {
+      "strand": "UKTEL",
+      "enterprise": "UK Telecommunications",
+      "group_id": "R121-UKTEL-F-S400-2024",
+      "metric_pointer": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-observations.json",
+        "json_pointer": "$.records[1].metrics[0]"
+      },
+      "metric": "wireless_telegraphy_act_receipts",
+      "scope": "UK Office of Communications Section 400 statutory spectrum fee cash receipts; collection on behalf of Parliament, not corporate operating income or UK telecom industry turnover",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Audited receipts and payments basis under Communications Act 2003 section 400(4), financial year; exact source GBP thousands converted to GBP million",
+      "unit": "GBP million",
+      "value": "370.229"
+    },
+    {
+      "strand": "UKTEL",
+      "enterprise": "UK Telecommunications",
+      "group_id": "R121-UKTEL-F-S400-2024",
+      "metric_pointer": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-observations.json",
+        "json_pointer": "$.records[1].metrics[1]"
+      },
+      "metric": "government_department_spectrum_fee_receipts",
+      "scope": "UK Office of Communications Section 400 statutory spectrum fee cash receipts; collection on behalf of Parliament, not corporate operating income or UK telecom industry turnover",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Audited receipts and payments basis under Communications Act 2003 section 400(4), financial year; exact source GBP thousands converted to GBP million",
+      "unit": "GBP million",
+      "value": "138.981"
+    },
+    {
+      "strand": "UKTEL",
+      "enterprise": "UK Telecommunications",
+      "group_id": "R121-UKTEL-F-S400-2024",
+      "metric_pointer": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-observations.json",
+        "json_pointer": "$.records[1].metrics[2]"
+      },
+      "metric": "interest_received",
+      "scope": "UK Office of Communications Section 400 statutory spectrum fee cash receipts; collection on behalf of Parliament, not corporate operating income or UK telecom industry turnover",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Audited receipts and payments basis under Communications Act 2003 section 400(4), financial year; exact source GBP thousands converted to GBP million",
+      "unit": "GBP million",
+      "value": "0.412"
+    },
+    {
+      "strand": "UKTEL",
+      "enterprise": "UK Telecommunications",
+      "group_id": "R121-UKTEL-F-S400-2024",
+      "metric_pointer": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-observations.json",
+        "json_pointer": "$.records[1].metrics[3]"
+      },
+      "metric": "total_spectrum_fee_receipts",
+      "scope": "UK Office of Communications Section 400 statutory spectrum fee cash receipts; collection on behalf of Parliament, not corporate operating income or UK telecom industry turnover",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Audited receipts and payments basis under Communications Act 2003 section 400(4), financial year; exact source GBP thousands converted to GBP million",
+      "unit": "GBP million",
+      "value": "509.622"
+    },
+    {
+      "strand": "UKTEL",
+      "enterprise": "UK Telecommunications",
+      "group_id": "R121-UKTEL-F-S400-2025",
+      "metric_pointer": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-observations.json",
+        "json_pointer": "$.records[2].metrics[0]"
+      },
+      "metric": "wireless_telegraphy_act_receipts",
+      "scope": "UK Office of Communications Section 400 statutory spectrum fee cash receipts; collection on behalf of Parliament, not corporate operating income or UK telecom industry turnover",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Audited receipts and payments basis under Communications Act 2003 section 400(4), financial year; exact source GBP thousands converted to GBP million",
+      "unit": "GBP million",
+      "value": "440.247"
+    },
+    {
+      "strand": "UKTEL",
+      "enterprise": "UK Telecommunications",
+      "group_id": "R121-UKTEL-F-S400-2025",
+      "metric_pointer": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-observations.json",
+        "json_pointer": "$.records[2].metrics[1]"
+      },
+      "metric": "government_department_spectrum_fee_receipts",
+      "scope": "UK Office of Communications Section 400 statutory spectrum fee cash receipts; collection on behalf of Parliament, not corporate operating income or UK telecom industry turnover",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Audited receipts and payments basis under Communications Act 2003 section 400(4), financial year; exact source GBP thousands converted to GBP million",
+      "unit": "GBP million",
+      "value": "138.616"
+    },
+    {
+      "strand": "UKTEL",
+      "enterprise": "UK Telecommunications",
+      "group_id": "R121-UKTEL-F-S400-2025",
+      "metric_pointer": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-observations.json",
+        "json_pointer": "$.records[2].metrics[2]"
+      },
+      "metric": "interest_received",
+      "scope": "UK Office of Communications Section 400 statutory spectrum fee cash receipts; collection on behalf of Parliament, not corporate operating income or UK telecom industry turnover",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Audited receipts and payments basis under Communications Act 2003 section 400(4), financial year; exact source GBP thousands converted to GBP million",
+      "unit": "GBP million",
+      "value": "0.434"
+    },
+    {
+      "strand": "UKTEL",
+      "enterprise": "UK Telecommunications",
+      "group_id": "R121-UKTEL-F-S400-2025",
+      "metric_pointer": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-observations.json",
+        "json_pointer": "$.records[2].metrics[3]"
+      },
+      "metric": "total_spectrum_fee_receipts",
+      "scope": "UK Office of Communications Section 400 statutory spectrum fee cash receipts; collection on behalf of Parliament, not corporate operating income or UK telecom industry turnover",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Audited receipts and payments basis under Communications Act 2003 section 400(4), financial year; exact source GBP thousands converted to GBP million",
+      "unit": "GBP million",
+      "value": "579.297"
+    }
+  ],
+  "context_records": [
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-IDENTITY",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Official GTR v3 organisation detail returns the name Vodafone UK Limited, organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df, country United Kingdom, South East region, postcode RG14 2FN and type Company, lastPublishedUpdateDate 2026-08-13T09:53:57Z and lastDataRefreshDate 2026-12-02. This is a public funder administration name and internal identifier, not a Companies House company number or exact proof of current Vodafone Limited 01471587 identity, VodafoneThree consolidated scope, registered address/ownership or legal contract assignment. Route new links to the existing VodafoneThree research subject for independent legal matching; no new enterprise identity.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-ORG",
+          "location": "$.organisationListItem; $.country; $.postcode; $.type; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F18",
+        "R73-V3-P01",
+        "R73-V3-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-P28C58240",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UKRI GTR award 28c58240-cb37-4b38-8a94-2a5228aaae35 (grant UKRI13724 / finance award EP/Z531315/1) reports Active; 2024-09-01/2029-08-31; funder EPSRC; lead University of Bristol; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[1]. The totalGrantValue raw JSON number is 6780954.038 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-12-01T11:36:22Z; GTR data refresh 2026-12-02. The application describes a research programme on secure composition and resilience of large interconnected infrastructure, including predictive assurance, ongoing assurance and incident response. It explicitly concerns research, not measured resilience of VodafoneThree or service deployment. The partner array also includes NCSC, RISE Research Institutes of Sweden and British Telecommunications Plc (exact linked funder names).",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-P28C58240",
+          "location": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-PD78F4D8F",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UKRI GTR award d78f4d8f-206a-48be-afb4-5a5d91c101f0 (grant EP/Y035313/1 / finance award EP/Y035313/1) reports Active; 2024-04-01/2032-09-30; funder EPSRC; lead University of Bristol; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[6]. The totalGrantValue raw JSON number is 9055232.51 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-08-13T09:59:44Z; GTR data refresh 2026-12-02. The funding application describes multidisciplinary doctoral training on resilience of interlinked and boundary-blurred infrastructures; the stated aim of at least 50 new doctoral-level graduates is a programme target, not measured completions or Vodafone workforce count. Named peer partners include ARM Limited, Ofcom, Siemens and Cybsafe Limited as listed; no supplier/customer relationship inferred.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PD78F4D8F",
+          "location": "$.awardListItem; $.links[6]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-P8C605DE0",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UKRI GTR award 8c605de0-dadc-463b-a47e-fd2c43492a92 (grant UKRI11913 / finance award AH/Y001079/1) reports Active; 2023-10-01/2029-03-31; funder Infrastructure Fund; lead University of York; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[1]. The totalGrantValue raw JSON number is 4856864.01 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-12-01T11:36:22Z; GTR data refresh 2026-12-02. Application metadata describes the University of York-led immersive/interactive live performance and virtual-production facility at Production Park (West Yorkshire), working with Screen Yorkshire, Wakefield Council and Vodafone; other listed partners include Sony Interactive Entertainment Europe Limited. This is a research/creative-industry collaboration mechanism, not a sold mobile-service or 5G deployment contract.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-P8C605DE0",
+          "location": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-PA1F3ADE7",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UKRI GTR award a1f3ade7-30c7-4930-a8f9-2c82610d044b (grant EP/S021817/1 / finance award EP/S021817/1) reports Active; 2019-10-01/2028-03-31; funder EPSRC; lead Royal Holloway University of London; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[3]. The totalGrantValue raw JSON number is 6326763.1 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-11-02T05:32:23Z; GTR data refresh 2026-12-02. Application metadata describes doctoral education combining technical security with user/social aspects in everyday digital systems. Named linked partners include IBM (United Kingdom), Microsoft Research Ltd, Mastercard and Cloudflare. These are co-listed participants, not counterparties in a contract with Vodafone.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PA1F3ADE7",
+          "location": "$.awardListItem; $.links[3]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-PAAF0686F",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UKRI GTR award aaf0686f-b0e4-4fea-8dfb-806907a29849 (grant UKRI13567 / finance award EP/S022465/1) reports Active; 2019-04-01/2027-09-30; funder EPSRC; lead University of Bristol; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[3]. The totalGrantValue raw JSON number is 6589374.34 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-12-01T11:36:22Z; GTR data refresh 2026-12-02. Application metadata describes doctoral training on trust, identity, privacy and security in large connected infrastructures. Co-listed organisations include Science and Technology Facilities Council, IBM (United Kingdom), Babcock International Group and Thales UK Limited; no actual student placements or project outputs attributable to Vodafone are established.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PAAF0686F",
+          "location": "$.awardListItem; $.links[3]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate; $.projectAdditionalData.abstractText"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-PDCD26799",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "UKRI GTR award dcd26799-4d4e-4a41-a3e3-a82a3e4052ab (grant 2133814) reports Closed; 2018-04-08/2022-04-07; funder EPSRC; lead King's College London; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[1]. The totalGrantValue field is absent; do not infer zero. The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-12-02T10:45:05Z; GTR data refresh 2026-12-02. The title concerns radiopharmaceuticals and selective tumour-cell killing and appears anomalous in a telecom operator research inventory; exact name match is not proof of relevance or a correct partner link. Hold this link entirely pending funder/legal validation, do not infer any healthcare capability or dependency.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PDCD26799",
+          "location": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F08",
+        "R73-V3-F11",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M04",
+        "R73-V3-P01",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-P98D94F3B",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UKRI GTR award 98d94f3b-6244-433b-845c-d8727fca79cd (grant EP/P003486/1 / finance award EP/P003486/1) reports Closed; 2017-01-23/2020-10-07; funder EPSRC; lead King's College London; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[2]. The totalGrantValue raw JSON number is 557683.11 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-11-02T05:32:18Z; GTR data refresh 2026-12-02. Closed project status describes funder metadata, not successful completion, ongoing dependence or realised technology benefit. The project topic and lead institution establish only this historic partner-list association. ",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-P98D94F3B",
+          "location": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-P88271B23",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UKRI GTR award 88271b23-df63-4a44-87fe-f528b5d6c153 (grant EP/M028216/1 / finance award EP/M028216/1) reports Closed; 2015-04-01/2016-03-31; funder EPSRC; lead University of Bristol; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[1]. The totalGrantValue raw JSON number is 1104000 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-11-02T05:32:25Z; GTR data refresh 2026-12-02. Closed project status describes funder metadata, not successful completion, ongoing dependence or realised technology benefit. The project topic and lead institution establish only this historic partner-list association. ",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-P88271B23",
+          "location": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-PB6CA30E0",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UKRI GTR award b6ca30e0-2594-46d6-ae22-1379f95e9f50 (grant EP/L026147/1 / finance award EP/L026147/1) reports Closed; 2015-01-01/2018-12-31; funder EPSRC; lead University of Edinburgh; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[1]. The totalGrantValue raw JSON number is 853379.088 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-11-02T05:33:00Z; GTR data refresh 2026-12-02. Closed project status describes funder metadata, not successful completion, ongoing dependence or realised technology benefit. The project topic and lead institution establish only this historic partner-list association. ",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PB6CA30E0",
+          "location": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-P4C699370",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UKRI GTR award 4c699370-a91c-4ded-ac69-21742c1ff8ea (grant EP/M008193/1 / finance award EP/M008193/1) reports Closed; 2014-12-22/2015-12-21; funder EPSRC; lead Imperial College London; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[1]. The totalGrantValue raw JSON number is 98411.384 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-11-02T05:32:21Z; GTR data refresh 2026-12-02. Closed project status describes funder metadata, not successful completion, ongoing dependence or realised technology benefit. The project topic and lead institution establish only this historic partner-list association. ",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-P4C699370",
+          "location": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-PE4148AEE",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UKRI GTR award e4148aee-c0e0-4d14-a960-baa2ce3f30b7 (grant EP/G034303/1 / finance award EP/G034303/1) reports Closed; 2009-03-01/2015-03-31; funder EPSRC; lead Queen's University Belfast; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[5]. The totalGrantValue raw JSON number is 4569565.71 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-08-13T09:59:30Z; GTR data refresh 2026-12-02. Closed project status describes funder metadata, not successful completion, ongoing dependence or realised technology benefit. The project topic and lead institution establish only this historic partner-list association. ",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PE4148AEE",
+          "location": "$.awardListItem; $.links[5]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-PBBE7BD8B",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UKRI GTR award bbe7bd8b-1d7f-4e6b-b3e3-c43461cff714 (grant EP/G033730/1 / finance award EP/G033730/1) reports Closed; 2008-11-01/2010-10-31; funder EPSRC; lead University of Bristol; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[2]. The totalGrantValue raw JSON number is 119141.01 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-08-13T09:59:39Z; GTR data refresh 2026-12-02. Closed project status describes funder metadata, not successful completion, ongoing dependence or realised technology benefit. The project topic and lead institution establish only this historic partner-list association. ",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PBBE7BD8B",
+          "location": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-P152B9F25",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UKRI GTR award 152b9f25-a3a1-4854-9d3f-3160f65d2c00 (grant EP/F067135/1 / finance award EP/F067135/1) reports Closed; 2008-04-01/2009-03-31; funder EPSRC; lead Imperial College London; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[1]. The totalGrantValue raw JSON number is 123385.4 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-08-13T09:59:31Z; GTR data refresh 2026-12-02. Closed project status describes funder metadata, not successful completion, ongoing dependence or realised technology benefit. The project topic and lead institution establish only this historic partner-list association. ",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-P152B9F25",
+          "location": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-PDFC11883",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UKRI GTR award dfc11883-00e3-4962-b0f0-4db6cedc0825 (grant EP/G002002/1 / finance award EP/G002002/1) reports Closed; 2008-04-01/2009-06-30; funder EPSRC; lead Imperial College London; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[2]. The totalGrantValue raw JSON number is 271190.49 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-08-13T09:59:31Z; GTR data refresh 2026-12-02. Closed project status describes funder metadata, not successful completion, ongoing dependence or realised technology benefit. The project topic and lead institution establish only this historic partner-list association. ",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PDFC11883",
+          "location": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-PDFA73CB8",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UKRI GTR award dfa73cb8-6fce-458a-97d7-ea6e9faacd32 (grant EP/C547705/1 / finance award EP/C547705/1) reports Closed; 2006-01-01/2009-09-30; funder EPSRC; lead Imperial College London; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[2]. The totalGrantValue raw JSON number is 265595.38 (whole award value, not company grant, no currency field; no inferred GBP measure). The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-12-02T10:43:56Z; GTR data refresh 2026-12-02. Closed project status describes funder metadata, not successful completion, ongoing dependence or realised technology benefit. The project topic and lead institution establish only this historic partner-list association. ",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PDFA73CB8",
+          "location": "$.awardListItem; $.links[2]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-RIGHTS",
+      "classification": "context",
+      "kind": "context",
+      "text": "UKRI principles of use p2–3 defines project partners as collaborating organisations contributing project resources; GTR may show whole award value and duration and funded-research metadata. It explicitly permits GTR data reuse under OGL except where otherwise stated. The December 2026 current terms page separately displays OGL v3.0 for information and metadata, with source acknowledgement, exception and restrictions on publication of documents/graphics and logos; both terms captures’ exact bytes differ, so the current terms HTML revision is held; the stable UKRI principles PDF supplies independent research-rights context only. No artefact/raw document redistribution, no Source grant and no original research output IP acquisition. Independent rights/operation/lifecycle review is compulsory.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-RIGHTS",
+          "location": "PDF physical pp 2–3, §3 project partners, award value and OGL paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F08",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-M04",
+        "R73-V3-P01"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-SCHEMA",
+      "classification": "context",
+      "kind": "context",
+      "text": "The exact GTR API v3 OpenAPI schema defines totalGrantValue as whole grant/award value and participantValues as a separate array that can include participant grantOffer and projectCost. All 15 selected award detail responses display empty participantValues; no Vodafone-specific grant amount or cost has been captured. Preserve raw numeric lexemes of totalGrantValue for context; schema does not specify currency alongside totalGrantValue and no valid period accounting basis for Vodafone exists. Do not convert to company GBP million, expenditure, revenue, funding drawn or an actual workforce metric. The schema SHA matches retained R114 metadata source exactly; only planning/research metadata reused, no admitted claim.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-SCHEMA",
+          "location": "components.schemas.participantValues; components.schemas.awardListItem.properties.totalGrantValue"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F13",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-M04",
+        "R73-V3-M05",
+        "R73-V3-P02",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-DISCOVERY_HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "The organisation project-list HTML discovered 15 award IDs, but successive exact raw HTML bytes differ. The list is used for discovery only and not indexed as a claim original; 15 individual clean, direct award detail JSON originals subsequently captured twice and verified with exact IDs and roles. Five Active and ten Closed are counts solely of this bounded captured set, not guaranteed exhaustive participation. Dynamic terms/API/data-use HTML captures are held even where visible main text agrees. Legacy API endpoints returned HTTP 410; no stale API or query-bearing original used. Current exact terms revision/admission remains independent.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[18]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F08",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-P01",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-SCOPE_HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "No source-admitted consolidated VodafoneThree statutory/interim group economics, legal match from GTR directory name, complete operating supplier/customer register, actual contribution level or outcomes, current signed award/partner resource obligations, employee numbers, programme owner in the company, technology implementation dates or regulatory assurance evidenced. Current independent assessment readback unavailable. Missing source/admission, canonical identity, factual novelty, model, served/native coverage and certification remain open; missing is not N/A.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[19]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F24",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M05",
+        "R73-V3-M13",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-GRANT_HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "All direct API participantValues arrays are empty and totalGrantValue describes full project grant metadata, not Vodafone financial information. Project dates for five active awards extend beyond retrieval; no reported actual period or cash basis is present. Neither project partner relationship nor award metadata can be coerced into supported ordinary closed facts/monetary predicates. All facts retained in context with original selectors, no qualifying closed groups. The anomalous radiopharmaceutical link is excluded from any capability inference.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[20]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F09",
+        "R73-V3-F13",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-M05",
+        "R73-V3-M13",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-MECHANISM",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "Candidate Inside/Forces mechanism: research collaboration and doctoral training could lower capability uncertainty in cyber resilience of interlinked infrastructures; the live-performance collaboration could explore uses of immersive networks across creative sectors. Research partner evidence demonstrates a named cooperation role at project metadata level only, not actual R&D, training uptake, internal capabilities, recognised income, risk mitigation or commercial opportunity. Test independent current company strategy and achieved technology/workforce outcomes before rendering or scoring.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[21]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F29",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-INDUSTRY",
+      "classification": "industry_aggregation",
+      "kind": "industry_aggregation",
+      "text": "P6.1: project partner, funder, lead university, research-sector enablement and telecom operation are distinct economic roles. Co-listed organisations are not suppliers or customers by inference. Project total grant is not telecom operator output, GVA, market share, organisation revenue or research spend, and must not be summed as Vodafone funding, sector contribution, or double-counted across partners. No new independent sector partition proposed.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[22]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-M04",
+        "R73-V3-M08",
+        "R73-V3-M09",
+        "R73-V3-P04",
+        "R73-V3-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-NATIVE",
+      "classification": "presentation proposal",
+      "kind": "presentation",
+      "text": "Inside proposal: university-led collaboration timeline with 5 active award metadata statuses separately from 9 relevant closed historic award records; place anomalous radiopharmaceutical record in exception drilldown, not capability plot. Label project roles and dates, and show source metadata update/refresh, exact UUID and scope in evidence view. No financial chart, no actual performance trend, no inferred supplier/customer edge. Landscape should distinguish lead institution from telecom partner; Forces may describe uncertainty/hypothesis only.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[23]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-NEXT",
+      "classification": "recommendation",
+      "kind": "recommendation",
+      "text": "Independent source and legal-scope review needed: Vodafone UK Limited GTR ID-to-Companies House mapping; actual partner agreements, resource commitments and company grant allocations, programme accountabilities, trained staff and adoption/operational outcomes, latest applicable interim plus 3 comparable annual scopes. Keep unchanged R115 DWP/MoJ expenditure and R109 industrial evidence and R103 regulated metering contract facts/holds. No inferred match among collaboration, vendor, public buyer and legal entity roles. Read trusted current certification separately before changing gap-led priorities.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[24]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M05",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R121-CF-C-BRACK-COMPLETE",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Bracknell Forest Council’s quarter-1 2025 economic strategy update describes a substantial full-fibre rollout by CityFibre as completed, and identifies continued council work with Berkshire Digital Infrastructure Group on inclusive digital connectivity. Local reported completion is more precise than an issuer rollout target, but no exact completion date, boundary, premises connected, take-up, customer count, actual economic benefit or attribution of Council partnership to CityFibre is established. Website OGL v3.0 candidate only; independent review needed.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-CF-S-BRACK-STAT-DECODED",
+          "location": "Additional commentary > Spotlight on people, work and wellbeing, paragraph on completed CityFibre rollout and next paragraph on Berkshire Digital Infrastructure Group."
+        },
+        {
+          "source_id": "R121-CF-S-BRACK-COPY-DECODED",
+          "location": "Copyright section; Open Government Licence v3.0, exceptions"
+        },
+        {
+          "source_id": "R121-CF-S-BRACK-ABOUT",
+          "location": "Reuse information published on this site"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F10",
+        "R55-CITY-F11",
+        "R55-CITY-F15",
+        "R55-CITY-F19",
+        "R55-CITY-F23",
+        "R55-CITY-F29",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M04",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-M09",
+        "R55-CITY-M19",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R121-CF-C-BRACK-SCOPE",
+      "classification": "context",
+      "kind": "context",
+      "text": "The same official local strategy lists borough-level full-fibre connectivity of 96% in June 2025 and 95.79% in March 2025 as originally displayed. These are geographic headline indicators, not CityFibre network coverage or market share; not typed as enterprise measures, no inferred day within either month, denominator/measurement method or proportional CityFibre attribution. Local borough geography and period must be independently bound before any relevant industry route; no GVA or economic-causal inference.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-CF-S-BRACK-STAT-DECODED",
+          "location": "Current position > Key measures > Full fibre connectivity; value 96% (June 2025); previous 95.79% (March 2025)"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F05",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F10",
+        "R55-CITY-F15",
+        "R55-CITY-F23",
+        "R55-CITY-F29",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M04",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-M09",
+        "R55-CITY-M19",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R121-CF-C-HULL-PLAN",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Hull Council’s 30 April 2026 account planned a road closure from 21 May, expected to last around ten weeks, to enable CityFibre network relocation/disconnection ahead of road widening and drainage work by the council’s own contractor CR Reynolds Ltd. Northern Powergrid planned maintenance in parallel. These are named roles and physical dependencies, not a CityFibre supplier/customer relationship, signed contract, costs, confirmed outage or actual completion. The council’s forecast duration is retained as contextual only; commercial operation rights held.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-CF-S-HULL-APR",
+          "location": "Date stamp 30 April 2026; article body paras 2–4: Ennerdale closure, planned utility diversion/disconnection and concurrent works"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F04",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F10",
+        "R55-CITY-F15",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F23",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M04",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-M09",
+        "R55-CITY-M19",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R121-CF-C-HULL-CHANGE",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Council’s 29 July 2026 update confirms May full closure and states that the unnamed CityFibre contractor had completed the initial work and was moving to replacement fibre installation and connection transfer. Council agreed a southbound-only continuation and permit extension; northbound reopening was scheduled for 31 July. Mid-September completion was an expected traffic schedule, not an actual cable or customer outcome. The contractor’s name, exact costs, contract and network acceptance remain unknown. Commercial reuse rights held.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-CF-S-HULL-JUL",
+          "location": "Date stamp 29 July 2026; article opening paras 1–4: May full closure, initial work completed, next replacement cable phase, extended permit"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F04",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F10",
+        "R55-CITY-F15",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F23",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M04",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-M09",
+        "R55-CITY-M19",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R121-CF-C-HULL-COMPLETE",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Hull Council’s 17 September 2026 update describes CityFibre replacement fibre installation and switch-on as completed before the planned southbound reopening on 18 September. The broader roundabout programme had been extended following multiple utility delays and requirements and was targeting end-March 2027; neither overall delay nor cost can be assigned entirely to CityFibre. Travel Hull repeats the same Council update, not an independent source or new outcome. No actual customer disruption, acceptance, precise completion time, asset ownership, financial cost or route details are established. Commercial rights held.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-CF-S-HULL-SEP",
+          "location": "Date stamp 17 September 2026; Traffic Management Update – Ennerdale, opening paragraph; earlier delay/evolving works paragraph"
+        },
+        {
+          "source_id": "R121-CF-S-HULL-TRAVEL",
+          "location": "Same publisher report: Traffic Management Update - Ennerdale, opening paragraph"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F04",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F10",
+        "R55-CITY-F15",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F23",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M04",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-M09",
+        "R55-CITY-M19",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R121-CF-C-HULL-RIGHTS",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Hull Council website general terms condition reproduction on written permission and prohibit misleading presentation; news policy limits gallery media reuse. No specific open data licence established for these press reports. Preserve factual paraphrase and original revision/locator as internal context; no raw copies, quotations, imagery, rights clearance or canonical promotion. Verify exact permission for CIOS purpose, audience, storage, transformation and commercial use independently; otherwise hold.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-CF-S-HULL-TERMS",
+          "location": "Hyperlinks > To us, reproduction and no misleading reuse or endorsement conditions"
+        },
+        {
+          "source_id": "R121-CF-S-HULL-NEWSRIGHTS",
+          "location": "Image use and embedded content restrictions"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F08",
+        "R55-CITY-F10",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M04",
+        "R55-CITY-M05",
+        "R55-CITY-M09",
+        "R55-CITY-M19",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R121-CF-C-JUD-NOTICE",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Official Judiciary hearing notice lists Cadent Gas Ltd as appellant/defendant and CityFibre Ltd as respondent/claimant for the hearing on 22 January 2026. It states that appeal notice was filed 21 May 2025 against the 16 April 2025 High Court decision, involving the forum for resolving statutory compensation: arbitration or county-court small claims proceedings. This is a genuine dated procedural/legal exposure candidate, not a judicial finding, financial liability, amount, claim success, contract, underlying legal instrument or advice. Judiciary notice rights separate from judgment content; Crown copyright attribution, exact CIOS operation and independent identity review required.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-CF-S-JUD-HEARING",
+          "location": "Heading and Thursday 22 January 2026 subheading; paragraphs 1–2 after date"
+        },
+        {
+          "source_id": "R121-CF-S-JUD-COPY",
+          "location": "Crown copyright conditions and original title attribution requirement"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F04",
+        "R55-CITY-F06",
+        "R55-CITY-F07",
+        "R55-CITY-F18",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F24",
+        "R55-CITY-F27",
+        "R55-CITY-F29",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M05",
+        "R55-CITY-M06",
+        "R55-CITY-M07",
+        "R55-CITY-M08",
+        "R55-CITY-M13",
+        "R55-CITY-M17",
+        "R55-CITY-M19",
+        "R55-CITY-M20",
+        "R55-CITY-P01",
+        "R55-CITY-P03",
+        "R55-CITY-P04",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R121-CF-C-JUD-OUTCOME-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Exact linked-result discovery for TNA Find Case Law [2026] EWCA Civ 46 original PDF https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/46/data.pdf: direct 200, two identical original SHA-256 b59c3db9c65535d51d47b6e1834b50c9c27c6022efdaaf1914f300b2cf6b34f5; response X-Robots-Tag noindex,nofollow,noai. Metadata-only hold; no parsing, indexing into source index, outcome, amount or judgment quotations. OJL v2 distinguishes ordinary reading and specified reuse from computational analysis; terms require obedience to directives. Independent source-specific legal review and explicit CIOS operation permission needed before any outcome/admission route; no result inferred from hearing.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-CF-S-OJL",
+          "location": "Using Information under OJL v2 and computational analysis/conditions"
+        },
+        {
+          "source_id": "R121-CF-S-OJL-PERMISSION",
+          "location": "Understanding computational analysis and standard uses; Do you need a licence?"
+        },
+        {
+          "source_id": "R121-CF-S-OJL-TERMS",
+          "location": "Crawling and indexing; instructions in robots and HTTP directives"
+        },
+        {
+          "source_id": "R121-CF-S-JUD-HEARING",
+          "location": "Hearing notice only, named parties and procedural issue"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F06",
+        "R55-CITY-F07",
+        "R55-CITY-F18",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F24",
+        "R55-CITY-F27",
+        "R55-CITY-F29",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M05",
+        "R55-CITY-M06",
+        "R55-CITY-M07",
+        "R55-CITY-M13",
+        "R55-CITY-M17",
+        "R55-CITY-M19",
+        "R55-CITY-M20",
+        "R55-CITY-P01",
+        "R55-CITY-P03",
+        "R55-CITY-P04",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R121-CF-C-SCOPE",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "Separate role populations: CityFibre local wholesale civil network delivery/switch, council highway coordinator and its named road contractor, concurrent electricity utility, unnamed CityFibre contractor and separately court party in statutory compensation proceeding. No basis to merge CityFibre Ltd/Holdco/control legal entities, assert Cadent Gas as commercial buyer/supplier, classify council road expenditure as seller revenue, assume a franchise-wide extent, or treat borough connectivity as enterprise share. Independent canonical identity and rights required.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-CF-S-BRACK-STAT-DECODED",
+          "location": "Current position key measures and Spotlight on people, work and wellbeing"
+        },
+        {
+          "source_id": "R121-CF-S-HULL-SEP",
+          "location": "Traffic Management Update and utility-delay context"
+        },
+        {
+          "source_id": "R121-CF-S-JUD-HEARING",
+          "location": "Heading and procedural dispute paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F10",
+        "R55-CITY-F15",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F23",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M04",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-M09",
+        "R55-CITY-M19",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R121-CF-C-ECON-HELD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "No genuine eligible corporate financial or numeric operational group: exact enterprise-only period, basis, unit, denominator and originally reported values unavailable. Retained signed/query originals, issuer rights and ONS query workbook stay held; do not access or convert. Latest applicable comparable interim and three annual periods, exact CityFibre Ltd and Holdco legal reporting, leadership, workforce, contract values, service/acceptance, resilience and supplier dependencies remain open. Prior buyer expenditure and projected contract data are not corporate accounts or proof of service delivery. Independent current assessment unavailable; continue gap-led work.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-CF-S-BRACK-STAT-DECODED",
+          "location": "Local economic strategy report, no CityFibre statutory financial series"
+        },
+        {
+          "source_id": "R121-CF-S-HULL-SEP",
+          "location": "Local scope, no enterprise cost/settlement dataset"
+        },
+        {
+          "source_id": "R121-CF-S-JUD-HEARING",
+          "location": "Procedural hearing description, no amount or outcome"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F02",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F10",
+        "R55-CITY-F13",
+        "R55-CITY-F14",
+        "R55-CITY-F16",
+        "R55-CITY-F17",
+        "R55-CITY-F18",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F24",
+        "R55-CITY-F25",
+        "R55-CITY-F27",
+        "R55-CITY-F28",
+        "R55-CITY-F29",
+        "R55-CITY-M05",
+        "R55-CITY-M09",
+        "R55-CITY-M13",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P04",
+        "R55-CITY-P05",
+        "R55-CITY-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R121-CF-C-DISPLAY",
+      "classification": "presentation proposal",
+      "kind": "presentation",
+      "text": "Proposed Inside/Forces evidence timeline only after rights and independent review: planned diversion 30 April → council-recorded initial work 29 July → council-recorded cable installation and switch by report 17 September. Distinguish anticipated road reopening and larger programme target visually as planned, separate named local utility roles and unidentified contractor. Drill to original dated locator and rights/measurement limitations. Bracknell completion is separate locality and aggregate connectivity indicator cannot be drawn as provider share. No map, route detail, asset exposure, outage, financial or regional GVA graphic.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-CF-S-HULL-APR",
+          "location": "Planned utility/road works"
+        },
+        {
+          "source_id": "R121-CF-S-HULL-JUL",
+          "location": "Initial works and planned cable switch"
+        },
+        {
+          "source_id": "R121-CF-S-HULL-SEP",
+          "location": "Reported completed cable switch and broader project schedule"
+        },
+        {
+          "source_id": "R121-CF-S-BRACK-STAT-DECODED",
+          "location": "Local municipal completion context and headline local connectivity"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F04",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F10",
+        "R55-CITY-F15",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M04",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-M09",
+        "R55-CITY-M19",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R121-CF-C-INDUSTRY",
+      "classification": "industry_aggregation",
+      "kind": "industry_aggregation",
+      "text": "Separate sector evidence dimensions: network delivery ecosystem and local access, roadway/civil utility coordination, and statutory compensation dispute process; not official SIC assignments, wholesale revenue or output/GVA, premises counts, capacity, customers, or causal effects. P6.1/P6.2 can review role edges and context with exact source limitations; no production aggregation, canonical mutation, model assertion or promotion.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-CF-S-BRACK-STAT-DECODED",
+          "location": "Local economic strategy, aggregate connectivity and local rollout context"
+        },
+        {
+          "source_id": "R121-CF-S-HULL-SEP",
+          "location": "Local utility coordination and road works"
+        },
+        {
+          "source_id": "R121-CF-S-JUD-HEARING",
+          "location": "Notice of procedural statutory compensation appeal"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F23",
+        "R55-CITY-F29",
+        "R55-CITY-F31",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-M09",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R121-CF-C-NEXT",
+      "classification": "recommendation",
+      "kind": "recommendation",
+      "text": "Independent owner/reviewer first confirm exact source operation, permitted purpose/audience and lifecycle (Hull hold; TNA judgment metadata-only hold), source/identity/readback for CityFibre Ltd versus Holdco, Bracknell geographic versus enterprise aggregate, and actual council programme legal/service acceptance and unaudited claims. Obtain exact corporate current interim and comparable annual originals and enterprise-level deployment/uptake reconciliation. No new sources, rights grant, independent proof, publication, certification or accepted requirement closure made by researcher.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-CF-S-BRACK-COPY-DECODED",
+          "location": "OGL v3.0 copyright and exceptions"
+        },
+        {
+          "source_id": "R121-CF-S-HULL-TERMS",
+          "location": "General conditions"
+        },
+        {
+          "source_id": "R121-CF-S-JUD-COPY",
+          "location": "Notice rights and attribution"
+        },
+        {
+          "source_id": "R121-CF-S-OJL-TERMS",
+          "location": "Find Case Law indexing and separate computational permission"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F10",
+        "R55-CITY-F18",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F24",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M04",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P04",
+        "R55-CITY-P05",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-PERIMETER",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The Pink Book separately reports cross-border telecommunication service product flows between UK and rest of world; the heading also contains distinct computer and information services. Do not use the combined three-category total or add separate components to it; these are not telecom SIC61 enterprise revenue, equipment imports, subscriber spend, trade by owner nationality, consolidated operator performance, UK GDP/GVA or industry economic contribution. Reported historical BOP statistical values concern completed reporting periods, not targets or financial statements; 2025 is provisional and benchmark revision applies. Scope must remain alongside source cells in native views.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-PINK26",
+          "location": "p43 Table 3.7, footnotes, separate Telecommunication services rows"
+        },
+        {
+          "source_id": "R121-UKTEL-S-TRADE-QMI",
+          "location": "Overview; EBOPS service account categories; trade in services scope"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-22",
+        "UKTEL-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-TRADE-COMPARABLE",
+      "classification": "context",
+      "kind": "context",
+      "text": "Cross-sector deduplication: exact retained R36-UKT-01 (legacy industry observation, Technology R36), docs/research/mundara-dot-pilot-20261227/2026-12-29-run-36-technology-certification-industry-observations.json, blob 2dcc7f8c6a45945d4891e4ad882ca2904c325ad1, $.records[0], already contains all nine exact current Pink Book 2026 telecom product trade values with identical reporting scope and source. Same-vintage CPNSA series confirm existing figures; link and independently review legacy observation, do not split, recapture, rewrite or re-author it. No new or revalidation rows for these facts.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-PINK26",
+          "location": "p43, rows FJAS/FJAT/FJAQ, 2023 through 2025"
+        },
+        {
+          "source_id": "R121-UKTEL-S-FJ-EXP-HTML",
+          "location": "FJAS annual exact table rows and series title CPNSA"
+        },
+        {
+          "source_id": "R121-UKTEL-S-FJ-IMP-HTML",
+          "location": "FJAT annual exact table rows and series title CPNSA"
+        },
+        {
+          "source_id": "R121-UKTEL-S-FJ-BAL-HTML",
+          "location": "FJAQ annual exact table rows and series title CPNSA"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-PRIOR-REVISION",
+      "classification": "context",
+      "kind": "context",
+      "text": "Earlier 2025 Pink Book edition historical 2023/2024 trade figures differ from current edition; original older exact PDF captured with prior vintage selectors in manifest. Current values already captured intact at R36-UKT-01 exact pointer, so source-vintage disagreement is a contextual review issue only; no new revalidation groups, duplicate current numeric transcription, or change to legacy record. Cause of service-specific revisions not established. Independent review should reconcile provenance and currentness without altering historical artifacts.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-PINK25-DIRECT",
+          "location": "p43 Table 3.7, CY2023/24 same row/column; footnote 1"
+        },
+        {
+          "source_id": "R121-UKTEL-S-PINK25-LANDING",
+          "location": "Release date, PDF link and 2025 publication context"
+        },
+        {
+          "source_id": "R121-UKTEL-S-PINK26",
+          "location": "p43 Table 3.7, CY2023/24 same row/column"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-06",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-TURNOVER-ANNUAL",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "ONS JQ3E (11 December 2026) reports Great Britain telecommunications services SIC61 current-price unadjusted turnover GBP million estimates, displayed to one decimal: CY2023 65710.9, CY2024 65837.1, CY2025 73642.8. Great Britain service survey (excludes NI); not UK total, same-perimeter ONS GVA, unique enterprise revenue or domestic-only sales. The estimates are historical published survey estimates rather than complete reported population financial actuals; preserve other-route exact displayed values, no closed atomic fact and no false precision.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-TURNOVER-HTML",
+          "location": "JQ3E annual rows 2023/24/25; title GBServTO; original £m values"
+        },
+        {
+          "source_id": "R121-UKTEL-S-MBS-QMI",
+          "location": "Overview; Executive summary; coverage and statistical estimates"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-08",
+        "UKTEL-11",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-TURNOVER-QUARTERS",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "2023 Q1–Q4: 16694.7, 16266.6, 16059.0, 16690.6; 2024 Q1–Q4: 16440.2, 16290.5, 16090.4, 17016.0; 2025 Q1–Q4: 18521.6, 18204.0, 18299.9, 18617.3; 2026 Q1–Q3: 17714.3, 17630.1, 17926.1. Published GB SIC61 turnover survey estimates GBP million. Quarter/annual rows overlap; use separate frequency series, no adding quarters to annual, no annualisation, no quarter-over-quarter causal assertion.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-TURNOVER-HTML",
+          "location": "JQ3E table, quarters 2023–2026 Q3; exact displayed £m values"
+        },
+        {
+          "source_id": "R121-UKTEL-S-MBS-QMI",
+          "location": "Executive summary; estimation and current-price unadjusted basis"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-TURNOVER-MONTH",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Latest source month October 2026 6012.4 GBP million; same month 2025 6080.2. One month is not Q4 or annual results. Display month comparison only if period labels, current-price unadjusted and GB survey-estimate scope are adjacent.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-TURNOVER-HTML",
+          "location": "JQ3E rows 2025 OCT / 2026 OCT; latest period available October 2026; next release 15 January 2027"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-06",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-CURRENT-NEXT-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Same-scope clean compatible interim telecom-only cross-border product series not obtained. The ONS October 2026 quarterly detailed partner/service landing points to XLSX filename servicetypebycountry2026q2.xlsx using a query-bearing download; not fetched, parsed or used. Public all-services and combined telecom/computer/information quarterly totals cannot substitute for telecom-only product. Do not stitch GB turnover quarter to UK trade flows. The existing held ONS workbook remains untouched.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-QUARTERLY-ROUTE",
+          "location": "Current edition XLSX link and 23 October 2026 release metadata"
+        },
+        {
+          "source_id": "R121-UKTEL-S-TRADE-QMI",
+          "location": "Quarterly detailed service-type partner dataset vs top-level combined data"
+        },
+        {
+          "source_id": "R121-UKTEL-S-FJ-EXP-HTML",
+          "location": "Annual-only FJAS table"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-06",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-RIGHTS-DRIFT-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Current Pink Book 2026 landing HTML raw SHA-256 differs from previous R54 Technology capture; the prior 2026 PDF exact raw SHA matches retained R54 candidate and both fresh downloads. Preserve landing current/previous metadata separately as HOLD, no claims/rights taken from changed HTML. ONS terms and same-vintage official series footers independently support OGL candidate review for ONS-owned statistical values only; no Source grant, no permission to copy third-party content or protected source originals, no reviewer identity/operation/lifecycle assertion.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-PINK26",
+          "location": "Exact unchanged retained PDF original; p43 ONS attribution"
+        },
+        {
+          "source_id": "R121-UKTEL-S-ONS-TERMS",
+          "location": "Terms, copyright and OGL exemptions"
+        },
+        {
+          "source_id": "R121-UKTEL-S-FJ-EXP-HTML",
+          "location": "Same-vintage official FJAS OGL footer"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-06",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-MBS-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Reported historical MBS industry estimates are not complete-population actuals. Authoring contract routes estimated values to context; no atomic turnover metric authored. Current MBS sample/weighting or 2026 revisions not individually independently reconciled; old QMI identifies sampling, geography and adjustment basis, but not all current methodology. Do not relabel GB as UK or estimate GVA by subtracting trade flows, licensing fees or invoices. No direct same-date operator revenue reconciliation established.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-TURNOVER-HTML",
+          "location": "JQ3E £m annual and interim series"
+        },
+        {
+          "source_id": "R121-UKTEL-S-MBS-QMI",
+          "location": "Sample-based estimates; GB service coverage; UK uplift separate; comparison with ABS"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-08",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-ROLE-FLOWS",
+      "classification": "industry_aggregation",
+      "kind": "industry_aggregation",
+      "text": "P6.1 economic partition proposal only: use 1) GB primary-industry SIC61 turnover as a non-additive activity indicator (context), 2) UK cross-border telecom product trade streams as separate demand/supply interface, 3) regulated network/wholesale infrastructure, equipment/software and national/foreign service buyer/supplier as role categories requiring separate identity/contract evidence. Cross-border services may be produced/consumed by entities outside SIC61, and domestic SIC61 entities can sell other products; no direct product/SIC bridge or sum, no recognised net GVA, no supplier shares or inferred interconnect settlement terms.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-PINK26",
+          "location": "Table 3.7 separate telecom service product rows and adjacent computer/information categories"
+        },
+        {
+          "source_id": "R121-UKTEL-S-TRADE-QMI",
+          "location": "Account type and trade dimensionality"
+        },
+        {
+          "source_id": "R121-UKTEL-S-MBS-QMI",
+          "location": "SIC survey coverage and ABS differences"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-05",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-18",
+        "UKTEL-20",
+        "UKTEL-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-MECHANISM",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "Separate demand and supply mechanism hypothesis: a cross-border telecom service product flow may depend on international connectivity/service procurement, domestic infrastructure and counterparties across other economic activities. Trade balance movement alone does not identify which mechanism (price, volume, FX, classification changes, buyer mix, interconnection or others) changed; do not assign it to an operator, migration or regulated price change. Test with service-type and partner/price-volume evidence and exact legal scopes before an analytical model.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-PINK26",
+          "location": "Same-vintage three-period telecom product flows"
+        },
+        {
+          "source_id": "R121-UKTEL-S-TURNOVER-HTML",
+          "location": "GB industry annual and quarterly observations, other route"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-21"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-PRESENTATION",
+      "classification": "presentation proposal",
+      "kind": "presentation",
+      "text": "Landscape proposal: show three separate economic scope panels, never sum: statutory spectrum cash receipts FY23–25 (components in bars and subtotal only as label); link existing R36 legacy cross-border UK telecom service product series without recapturing it; context-only GB SIC61 survey turnover separately by frequency. Mark latest exact clean spectrum period FY25, FY26 HOLD, earlier trade provisional/revision and GB scope/estimate. Inside a non-additive statutory fee collection role diagram and separate buyer/provider interface, with no inferred contract or allocation. Forces distinguish regulatory mechanisms from hypotheses. Evidence drilldown exact document revision, row, column, unit, date, rights. No served implementation.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-PINK26",
+          "location": "p43 annual reported flows, footnotes"
+        },
+        {
+          "source_id": "R121-UKTEL-S-TURNOVER-HTML",
+          "location": "JQ3E GB survey, annual and interim separate"
+        },
+        {
+          "source_id": "R121-UKTEL-S-MBS-QMI",
+          "location": "Scope and method"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-NEXT",
+      "classification": "recommendation",
+      "kind": "recommendation",
+      "text": "Independent review: verify spectrum source, exact existing industry identity and regulatory cash scope; reconcile candidate novelty and R79 geographic-number-only links, review rights, operation, purpose, audience and lifecycle. Resolve FY26 clean redirect and seek current clean compatible interim if applicable. Link R36 legacy trade without duplicating or rewriting, reconcile historical vintage differences. Retain GB SIC61 estimates in context and held XLSX. Seek UK-equivalent domestic output/GVA and complete role populations, actual contracts, service quality and accountability, R109/R115 gaps; independent models and served assurance remain open; missing assessment readback means no certification status.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-21",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-S400-BOUNDARY",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Ofcom statutory Section 400 receipt/payments accounts report collected spectrum fees, separately from geographic numbering and other receipts. These are collection on behalf of Parliament rather than Ofcom operating income, operator expense/income, industry turnover, value added or a commercial contract. FY23–25 current-period rows in each exact original; R79-UKTEL-12 treated geographic numbering only, R79-UKTEL-13 rounded later numbering snapshot. No repeat of those claims.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-S400-2023",
+          "location": "PDF p12 (printed p11), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2023 column, unit £’000; Payments under the Wireless Telegraphy Act: 967,969; Fees received from Government Departments: 138,981; Interest Received: 113; Total Spectrum Fee Payments received: 1,107,063"
+        },
+        {
+          "source_id": "R121-UKTEL-S-S400-2024",
+          "location": "PDF p12 (printed p9), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2024 column, unit £,000; Payments under the Wireless Telegraphy Act: 370,229; Fees received from Government Departments: 138,981; Interest Received: 412; Total Spectrum Fee Payments received: 509,622"
+        },
+        {
+          "source_id": "R121-UKTEL-S-S400-2025",
+          "location": "PDF p16 (printed p14), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2025 column, unit £'000; Payments under the Wireless Telegraphy Act: 440,247; Fees received from Government Departments: 138,616; Interest Received: 434; Total Spectrum Fee Payments received: 579,297"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-15",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": [
+        "R121-UKTEL-F-S400-2023",
+        "R121-UKTEL-F-S400-2024",
+        "R121-UKTEL-F-S400-2025"
+      ]
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-S400-RECONCILIATION",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "For all three current financial years, the three non-auction numeric components exactly reconcile to printed spectrum receipt subtotal in original £000. Subtotal is not additive to components. Auction receipt dashes remain source dashes, not inferred numeric zero. FY23 note 2(a) documents one-off Three licence term alignment in the 3.4–3.8 GHz band; do not infer industry revenue or ongoing company fee obligations from the timing. Compare cash collection years, not accrual or market-growth rates. Wider all-receipt FY23 comparator discrepancy is outside the selected scope; no wide receipt totals captured. Wider all-receipt FY23 is displayed 1,163,191 (£000) in FY23 current account, 1,163,192 in FY24 prior comparator; that difference is explicitly held, outside selected spectrum subtotal; no correction asserted.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-S400-2023",
+          "location": "PDF p12, printed p11, Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2023; PDF p14 note 2(a) one-off Three licence terms alignment"
+        },
+        {
+          "source_id": "R121-UKTEL-S-S400-2024",
+          "location": "PDF p12 (printed p9), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2024 column, unit £,000; Payments under the Wireless Telegraphy Act: 370,229; Fees received from Government Departments: 138,981; Interest Received: 412; Total Spectrum Fee Payments received: 509,622"
+        },
+        {
+          "source_id": "R121-UKTEL-S-S400-2025",
+          "location": "PDF p16 (printed p14), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2025 column, unit £'000; Payments under the Wireless Telegraphy Act: 440,247; Fees received from Government Departments: 138,616; Interest Received: 434; Total Spectrum Fee Payments received: 579,297"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-15",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": [
+        "R121-UKTEL-F-S400-2023",
+        "R121-UKTEL-F-S400-2024",
+        "R121-UKTEL-F-S400-2025"
+      ]
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-S400-2026-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Exact clean Ofcom 2025/26 PDF route responded HTTP 301 to query-bearing ?v=422333 in both attempts; query was not requested and no source bytes or values used. Prior R79 query hold preserved. Latest clean compatible cash-account revision remains FY25; no interpolation or rounded substitute, no claim that latest reporting cycle is covered. Check clean official government asset original in independent follow-up.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-S400-2023",
+          "location": "PDF p12 (printed p11), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2023 column, unit £’000; Payments under the Wireless Telegraphy Act: 967,969; Fees received from Government Departments: 138,981; Interest Received: 113; Total Spectrum Fee Payments received: 1,107,063"
+        },
+        {
+          "source_id": "R121-UKTEL-S-S400-2024",
+          "location": "PDF p12 (printed p9), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2024 column, unit £,000; Payments under the Wireless Telegraphy Act: 370,229; Fees received from Government Departments: 138,981; Interest Received: 412; Total Spectrum Fee Payments received: 509,622"
+        },
+        {
+          "source_id": "R121-UKTEL-S-S400-2025",
+          "location": "PDF p16 (printed p14), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2025 column, unit £'000; Payments under the Wireless Telegraphy Act: 440,247; Fees received from Government Departments: 138,616; Interest Received: 434; Total Spectrum Fee Payments received: 579,297"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-06",
+        "UKTEL-15",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": [
+        "R121-UKTEL-F-S400-2023",
+        "R121-UKTEL-F-S400-2024",
+        "R121-UKTEL-F-S400-2025"
+      ]
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-S400-ROLE",
+      "classification": "industry_aggregation",
+      "kind": "industry_aggregation",
+      "text": "Proposed separate regulatory cash interface in industry value chain: spectrum licensees and government departments pay statutory fees to Ofcom as collector for Parliament. Interest is distinct; total recorded collection not retained income. This flow is not a P6.1 economic contribution partition and cannot be added to turnover, trade or GVA. Entity-specific obligations, payer population, fees accruing by operator, and policy outcome attribution remain unresolved.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-S400-2023",
+          "location": "PDF p12 (printed p11), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2023 column, unit £’000; Payments under the Wireless Telegraphy Act: 967,969; Fees received from Government Departments: 138,981; Interest Received: 113; Total Spectrum Fee Payments received: 1,107,063"
+        },
+        {
+          "source_id": "R121-UKTEL-S-S400-2024",
+          "location": "PDF p12 (printed p9), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2024 column, unit £,000; Payments under the Wireless Telegraphy Act: 370,229; Fees received from Government Departments: 138,981; Interest Received: 412; Total Spectrum Fee Payments received: 509,622"
+        },
+        {
+          "source_id": "R121-UKTEL-S-S400-2025",
+          "location": "PDF p16 (printed p14), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2025 column, unit £'000; Payments under the Wireless Telegraphy Act: 440,247; Fees received from Government Departments: 138,616; Interest Received: 434; Total Spectrum Fee Payments received: 579,297"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-15",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": [
+        "R121-UKTEL-F-S400-2023",
+        "R121-UKTEL-F-S400-2024",
+        "R121-UKTEL-F-S400-2025"
+      ]
+    }
+  ],
+  "hold_exception_pointers": [
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-PDCD26799",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "UKRI GTR award dcd26799-4d4e-4a41-a3e3-a82a3e4052ab (grant 2133814) reports Closed; 2018-04-08/2022-04-07; funder EPSRC; lead King's College London; Vodafone UK Limited listed as Project partner under organisation ID 0de75baf-131a-44a8-aa0e-784cb051d8df at $.links[1]. The totalGrantValue field is absent; do not infer zero. The participantValues array is empty, so Vodafone-specific grant offer and project cost are not exposed; absence does not mean zero, no evidence of payments, actual cost or work delivered. Metadata updated 2026-12-02T10:45:05Z; GTR data refresh 2026-12-02. The title concerns radiopharmaceuticals and selective tumour-cell killing and appears anomalous in a telecom operator research inventory; exact name match is not proof of relevance or a correct partner link. Hold this link entirely pending funder/legal validation, do not infer any healthcare capability or dependency.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-V3-S-PDCD26799",
+          "location": "$.awardListItem; $.links[1]; $.participantValues; $.lastPublishedUpdateDate; $.common.lastDataRefreshDate"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F08",
+        "R73-V3-F11",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M04",
+        "R73-V3-P01",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-DISCOVERY_HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "The organisation project-list HTML discovered 15 award IDs, but successive exact raw HTML bytes differ. The list is used for discovery only and not indexed as a claim original; 15 individual clean, direct award detail JSON originals subsequently captured twice and verified with exact IDs and roles. Five Active and ten Closed are counts solely of this bounded captured set, not guaranteed exhaustive participation. Dynamic terms/API/data-use HTML captures are held even where visible main text agrees. Legacy API endpoints returned HTTP 410; no stale API or query-bearing original used. Current exact terms revision/admission remains independent.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[18]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F08",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-P01",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-SCOPE_HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "No source-admitted consolidated VodafoneThree statutory/interim group economics, legal match from GTR directory name, complete operating supplier/customer register, actual contribution level or outcomes, current signed award/partner resource obligations, employee numbers, programme owner in the company, technology implementation dates or regulatory assurance evidenced. Current independent assessment readback unavailable. Missing source/admission, canonical identity, factual novelty, model, served/native coverage and certification remain open; missing is not N/A.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[19]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F11",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F24",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M05",
+        "R73-V3-M13",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R121-V3-C-GRANT_HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "All direct API participantValues arrays are empty and totalGrantValue describes full project grant metadata, not Vodafone financial information. Project dates for five active awards extend beyond retrieval; no reported actual period or cash basis is present. Neither project partner relationship nor award metadata can be coerced into supported ordinary closed facts/monetary predicates. All facts retained in context with original selectors, no qualifying closed groups. The anomalous radiopharmaceutical link is excluded from any capability inference.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[20]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F09",
+        "R73-V3-F13",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-M05",
+        "R73-V3-M13",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R121-CF-C-HULL-RIGHTS",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Hull Council website general terms condition reproduction on written permission and prohibit misleading presentation; news policy limits gallery media reuse. No specific open data licence established for these press reports. Preserve factual paraphrase and original revision/locator as internal context; no raw copies, quotations, imagery, rights clearance or canonical promotion. Verify exact permission for CIOS purpose, audience, storage, transformation and commercial use independently; otherwise hold.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-CF-S-HULL-TERMS",
+          "location": "Hyperlinks > To us, reproduction and no misleading reuse or endorsement conditions"
+        },
+        {
+          "source_id": "R121-CF-S-HULL-NEWSRIGHTS",
+          "location": "Image use and embedded content restrictions"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F08",
+        "R55-CITY-F10",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M04",
+        "R55-CITY-M05",
+        "R55-CITY-M09",
+        "R55-CITY-M19",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R121-CF-C-JUD-OUTCOME-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Exact linked-result discovery for TNA Find Case Law [2026] EWCA Civ 46 original PDF https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/46/data.pdf: direct 200, two identical original SHA-256 b59c3db9c65535d51d47b6e1834b50c9c27c6022efdaaf1914f300b2cf6b34f5; response X-Robots-Tag noindex,nofollow,noai. Metadata-only hold; no parsing, indexing into source index, outcome, amount or judgment quotations. OJL v2 distinguishes ordinary reading and specified reuse from computational analysis; terms require obedience to directives. Independent source-specific legal review and explicit CIOS operation permission needed before any outcome/admission route; no result inferred from hearing.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-CF-S-OJL",
+          "location": "Using Information under OJL v2 and computational analysis/conditions"
+        },
+        {
+          "source_id": "R121-CF-S-OJL-PERMISSION",
+          "location": "Understanding computational analysis and standard uses; Do you need a licence?"
+        },
+        {
+          "source_id": "R121-CF-S-OJL-TERMS",
+          "location": "Crawling and indexing; instructions in robots and HTTP directives"
+        },
+        {
+          "source_id": "R121-CF-S-JUD-HEARING",
+          "location": "Hearing notice only, named parties and procedural issue"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F06",
+        "R55-CITY-F07",
+        "R55-CITY-F18",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F24",
+        "R55-CITY-F27",
+        "R55-CITY-F29",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M05",
+        "R55-CITY-M06",
+        "R55-CITY-M07",
+        "R55-CITY-M13",
+        "R55-CITY-M17",
+        "R55-CITY-M19",
+        "R55-CITY-M20",
+        "R55-CITY-P01",
+        "R55-CITY-P03",
+        "R55-CITY-P04",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R121-CF-C-ECON-HELD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "No genuine eligible corporate financial or numeric operational group: exact enterprise-only period, basis, unit, denominator and originally reported values unavailable. Retained signed/query originals, issuer rights and ONS query workbook stay held; do not access or convert. Latest applicable comparable interim and three annual periods, exact CityFibre Ltd and Holdco legal reporting, leadership, workforce, contract values, service/acceptance, resilience and supplier dependencies remain open. Prior buyer expenditure and projected contract data are not corporate accounts or proof of service delivery. Independent current assessment unavailable; continue gap-led work.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-CF-S-BRACK-STAT-DECODED",
+          "location": "Local economic strategy report, no CityFibre statutory financial series"
+        },
+        {
+          "source_id": "R121-CF-S-HULL-SEP",
+          "location": "Local scope, no enterprise cost/settlement dataset"
+        },
+        {
+          "source_id": "R121-CF-S-JUD-HEARING",
+          "location": "Procedural hearing description, no amount or outcome"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F02",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F10",
+        "R55-CITY-F13",
+        "R55-CITY-F14",
+        "R55-CITY-F16",
+        "R55-CITY-F17",
+        "R55-CITY-F18",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F24",
+        "R55-CITY-F25",
+        "R55-CITY-F27",
+        "R55-CITY-F28",
+        "R55-CITY-F29",
+        "R55-CITY-M05",
+        "R55-CITY-M09",
+        "R55-CITY-M13",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P04",
+        "R55-CITY-P05",
+        "R55-CITY-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-CURRENT-NEXT-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Same-scope clean compatible interim telecom-only cross-border product series not obtained. The ONS October 2026 quarterly detailed partner/service landing points to XLSX filename servicetypebycountry2026q2.xlsx using a query-bearing download; not fetched, parsed or used. Public all-services and combined telecom/computer/information quarterly totals cannot substitute for telecom-only product. Do not stitch GB turnover quarter to UK trade flows. The existing held ONS workbook remains untouched.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-QUARTERLY-ROUTE",
+          "location": "Current edition XLSX link and 23 October 2026 release metadata"
+        },
+        {
+          "source_id": "R121-UKTEL-S-TRADE-QMI",
+          "location": "Quarterly detailed service-type partner dataset vs top-level combined data"
+        },
+        {
+          "source_id": "R121-UKTEL-S-FJ-EXP-HTML",
+          "location": "Annual-only FJAS table"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-06",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-RIGHTS-DRIFT-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Current Pink Book 2026 landing HTML raw SHA-256 differs from previous R54 Technology capture; the prior 2026 PDF exact raw SHA matches retained R54 candidate and both fresh downloads. Preserve landing current/previous metadata separately as HOLD, no claims/rights taken from changed HTML. ONS terms and same-vintage official series footers independently support OGL candidate review for ONS-owned statistical values only; no Source grant, no permission to copy third-party content or protected source originals, no reviewer identity/operation/lifecycle assertion.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-PINK26",
+          "location": "Exact unchanged retained PDF original; p43 ONS attribution"
+        },
+        {
+          "source_id": "R121-UKTEL-S-ONS-TERMS",
+          "location": "Terms, copyright and OGL exemptions"
+        },
+        {
+          "source_id": "R121-UKTEL-S-FJ-EXP-HTML",
+          "location": "Same-vintage official FJAS OGL footer"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-06",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-MBS-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Reported historical MBS industry estimates are not complete-population actuals. Authoring contract routes estimated values to context; no atomic turnover metric authored. Current MBS sample/weighting or 2026 revisions not individually independently reconciled; old QMI identifies sampling, geography and adjustment basis, but not all current methodology. Do not relabel GB as UK or estimate GVA by subtracting trade flows, licensing fees or invoices. No direct same-date operator revenue reconciliation established.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-TURNOVER-HTML",
+          "location": "JQ3E £m annual and interim series"
+        },
+        {
+          "source_id": "R121-UKTEL-S-MBS-QMI",
+          "location": "Sample-based estimates; GB service coverage; UK uplift separate; comparison with ABS"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-08",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-13",
+        "UKTEL-16",
+        "UKTEL-22",
+        "UKTEL-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R121-UKTEL-C-S400-2026-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Exact clean Ofcom 2025/26 PDF route responded HTTP 301 to query-bearing ?v=422333 in both attempts; query was not requested and no source bytes or values used. Prior R79 query hold preserved. Latest clean compatible cash-account revision remains FY25; no interpolation or rounded substitute, no claim that latest reporting cycle is covered. Check clean official government asset original in independent follow-up.",
+      "record": {
+        "artifact": "2027-01-02-run-121-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R121-UKTEL-S-S400-2023",
+          "location": "PDF p12 (printed p11), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2023 column, unit £’000; Payments under the Wireless Telegraphy Act: 967,969; Fees received from Government Departments: 138,981; Interest Received: 113; Total Spectrum Fee Payments received: 1,107,063"
+        },
+        {
+          "source_id": "R121-UKTEL-S-S400-2024",
+          "location": "PDF p12 (printed p9), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2024 column, unit £,000; Payments under the Wireless Telegraphy Act: 370,229; Fees received from Government Departments: 138,981; Interest Received: 412; Total Spectrum Fee Payments received: 509,622"
+        },
+        {
+          "source_id": "R121-UKTEL-S-S400-2025",
+          "location": "PDF p16 (printed p14), Receipts and Payments Accounts, spectrum fee receipt rows, 31 March 2025 column, unit £'000; Payments under the Wireless Telegraphy Act: 440,247; Fees received from Government Departments: 138,616; Interest Received: 434; Total Spectrum Fee Payments received: 579,297"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-06",
+        "UKTEL-15",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": [
+        "R121-UKTEL-F-S400-2023",
+        "R121-UKTEL-F-S400-2024",
+        "R121-UKTEL-F-S400-2025"
+      ]
+    }
+  ],
+  "historical_exact_metric_axis_matches": [],
+  "deduplication": "Unique group, metric axes and source aliases across the run; original pair dedup with aliases preserved; historical typed exact axis matches require revalidation. Semantic novelty independent.",
+  "independent_stages": {
+    "source_admission": "open; verify independent Source owner identity, exact revision, permitted operation, purpose/audience, rights, lifecycle and withdrawal",
+    "canonical_binding": "open; independent verification against existing Twin/material scope/reporting object, not guessed IDs",
+    "independent_original_review": "open; exact original locator, values, units, period, reporting basis, conflicts, novelty and material caveats",
+    "model_acceptance": "open; independent factual and analytical reconciliation",
+    "served_coverage": "unchanged/unverified; independent native experience readback and QA",
+    "certification_review": "trusted accepted current assessment not exposed; independent certification authority, complete material requirements and proof required"
+  }
+}
