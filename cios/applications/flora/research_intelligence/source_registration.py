@@ -11,6 +11,7 @@ from datetime import datetime, timezone
 from urllib.parse import urlsplit, unquote
 import fcntl
 import os
+import re
 import stat
 from uuid import uuid4
 
@@ -53,13 +54,32 @@ def _locator(value, *, prefix=False):
     return value
 
 
+# Only these closed public path grammars are accepted. A template cannot
+# hide a hostname, query, percent-encoded path, traversal, regex or wildcard.
+TEMPLATE_TOKENS={"asset":r"[a-z0-9]{5,32}","year":r"20[0-9]{2}","fy":r"20[0-9]{2}-[0-9]{2}"}
+
+
+def _template(value):
+    require(isinstance(value,str) and len(value)<=500)
+    u=urlsplit(value)
+    require(not any(c in u.netloc for c in "{}") and not any(c in value for c in "*%\\")
+            and not u.query and not u.fragment)
+    tokens=re.findall(r"\{([a-z]+)\}",u.path)
+    require(set(tokens)<=set(TEMPLATE_TOKENS))
+    stripped=re.sub(r"\{[a-z]+\}","2025",value)
+    require(not any(c in stripped for c in "{}"))
+    _locator(stripped)
+    parts=re.split(r"(\{[a-z]+\})",value)
+    return re.compile("".join(TEMPLATE_TOKENS[p[1:-1]] if p.startswith("{") else re.escape(p) for p in parts))
+
+
 def _policy(document, *, now, trust=None):
     policy = document.get(POLICY)
     if policy is None:
         return None
     _keys(policy, ("schema", "decision_state", "authority_reference", "reviewer_sha",
                    "valid_from", "valid_until", "categories"))
-    require(policy["schema"] == "groe-standing-source-registration-v1"
+    require(policy["schema"] in ("groe-standing-source-registration-v1","groe-standing-source-registration-v2")
             and policy["decision_state"] == "approved"
             and _id(policy["authority_reference"]) and att.hex_value(policy["reviewer_sha"], 40)
             and _time(policy["valid_from"]) <= now < _time(policy["valid_until"])
@@ -73,7 +93,9 @@ def _policy(document, *, now, trust=None):
         _keys(c, ("category_id", "publisher", "document_category", "prefixes", "lanes",
                   "lawful_acquisition_reference", "cumulative_review_reference",
                   "purpose_approval", "terms_review_reference", "exceptions",
-                  "max_revisions", "max_atoms_per_revision"))
+                  "max_revisions", "max_atoms_per_revision")+
+                  (("url_templates",) if "url_templates" in c else ())+
+                  (("public_projection",) if "public_projection" in c else ()))
         require(_id(c["category_id"]) and c["category_id"] not in ids
                 and isinstance(c["publisher"], str) and 0 < len(c["publisher"]) <= 200
                 and c["document_category"] in CATEGORIES
@@ -90,13 +112,28 @@ def _policy(document, *, now, trust=None):
         ids.add(c["category_id"])
         for p in c["prefixes"]:
             _locator(p, prefix=True)
+        if "url_templates" in c:
+            require(policy["schema"]=="groe-standing-source-registration-v2"
+                    and type(c["url_templates"]) is list and 0<len(c["url_templates"])<=100
+                    and len(set(c["url_templates"]))==len(c["url_templates"]))
+            for t in c["url_templates"]:
+                _template(t)
+                require(any(t.startswith(p) for p in c["prefixes"]))
+        if "public_projection" in c:
+            require(policy["schema"]=="groe-standing-source-registration-v2")
+            pub=c["public_projection"]
+            _keys(pub,("decision_reference","terms_review_reference","audience","retained_form","exceptions"))
+            require(_id(pub["decision_reference"]) and _id(pub["terms_review_reference"])
+                    and pub["audience"]=="public" and pub["retained_form"]=="minimal_attributed_facts"
+                    and pub["exceptions"]==[])
     return policy
 
 
 def _category(policy, url, lane):
     _locator(url)
     matches = [c for c in policy["categories"] if lane in c["lanes"]
-               and any(url.startswith(prefix) for prefix in c["prefixes"])]
+               and any(url.startswith(prefix) for prefix in c["prefixes"])
+               and ("url_templates" not in c or any(_template(t).fullmatch(url) for t in c["url_templates"]))]
     require(len(matches) == 1)
     return matches[0]
 
@@ -337,3 +374,31 @@ def approved_categories(lane):
         for label,p in (('staging',d.STAGE_PURPOSE),('canonical',d.CANONICAL_PURPOSE)):
             result[label].append([category['category_id'],att.digest(ops[p])])
     return {k:sorted(v) for k,v in result.items()}
+
+
+
+def public_decision(url, revision, lane, *, document=None, now=None):
+    """Separate narrow public-use decision on an actual current registered source.
+
+    This is not inferred from private staging/retention. It grants no route
+    or subject mapping; the public projection owner must independently bind
+    the exact approved subject and typed fact. A later negative lifecycle or
+    Source-owner record always holds.
+    """
+    now=datetime.now(timezone.utc) if now is None else now
+    if document is None:
+        document,_,_=_read(source_lifecycle.lifecycle_path())
+    policy=_policy(document,now=now,trust=att.configured())
+    require(policy is not None)
+    matches=[r for r in document["revisions"] if r["url"]==url]
+    require(len(matches)==1 and matches[0]["sha256"]==revision
+            and matches[0]["lifecycle"]=="current" and current_registration(document,matches[0],now=now))
+    meta=matches[0].get(REGISTRATION)
+    category=_category(policy,url,lane)
+    require(isinstance(meta,dict) and lane in meta["lanes"] and meta["category_id"]==category["category_id"]
+            and "public_projection" in category)
+    from .integration_source_authority import owned_records
+    # Any explicit Source operation is governed separately. Do not silently
+    # treat its private/legacy disposition as this standing public decision.
+    require(not _owned(owned_records(True),url,lane))
+    return category

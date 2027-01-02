@@ -73,9 +73,9 @@ def _money(binding):
     if value is None:
         check("money_normalization" not in binding)
         return None
-    keys(value,("candidate_axes","source_axes","source_sign"))
+    keys(value,("candidate_axes","source_axes","source_sign")+ (("source_encoding",) if "source_encoding" in value else ()))
     check(type(value["candidate_axes"]) is list and type(value["source_axes"]) is list)
-    return ver.MoneyNormalization(tuple(value["candidate_axes"]),tuple(value["source_axes"]),value["source_sign"])
+    return ver.MoneyNormalization(tuple(value["candidate_axes"]),tuple(value["source_axes"]),value["source_sign"],value.get("source_encoding","scalar"))
 
 
 def _structured(binding):

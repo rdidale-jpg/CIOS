@@ -64,18 +64,17 @@ def completion_blockers(requirement_ids, results):
     return tuple(blockers)
 
 
-def directory_status():
-    """Blank until a current public certificate is available from its owner.
+def directory_status(path=None):
+    """Only the current separately accepted public certificate may mark a subject."""
+    from .integration_certification import certified
+    if not certified(path):
+        return ''
+    return ('<span class="twin-certification-current"><span class="twin-cert-mark" '
+            'aria-hidden="true"></span> Certified Twin</span>')
 
-    No assessment label or example mark on an uncertified profile. The future
-    positive badge must be fed by the owning authority, never a caller flag.
-    """
-    return ''
 
-
-def subject_status():
-    """Same fail-closed, positive-only policy for enterprise/industry titles."""
-    return ''
+def subject_status(path=None):
+    return directory_status(path)
 
 
 def mark_key():
@@ -85,10 +84,19 @@ def mark_key():
 
 def discovery():
     """Compact Atlas status by the coverage strip, not an invented count."""
+    from .integration_certification import armed, settings, certified, DENIED, SUPPRESS
+    total=0
+    if armed() and not SUPPRESS.get():
+        try:
+            plan,_,_=settings()
+            total=sum(certified(t['path']) for t in plan['targets'])
+        except DENIED:
+            pass
+    state=f'{total} Certified ' + ('Twin' if total==1 else 'Twins') if total else 'No certificates published yet'
     return ('<div id="twin-certification" class="atlas-certification">'
             f'<a href="{METHOD}">{mark_key()}'
             '<span class="atlas-certification-label">Certified Twins</span>'
-            '<span class="atlas-certification-state">No certificates published yet</span>'
+            f'<span class="atlas-certification-state">{state}</span>'
             '</a></div>')
 
 

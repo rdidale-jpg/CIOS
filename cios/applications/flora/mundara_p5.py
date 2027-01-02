@@ -376,7 +376,10 @@ def rail(path, view, topic, main, evidence='', *, read_only=False):
     from . import mundara_p8
     explain = mundara_p8.explain_link(path, view, topic)
     from .mundara_twin_certification import subject_status
-    certification = subject_status() if place.parent and (place.enterprise or place.parent == ROOT) else ''
+    certification = subject_status(path) if place.parent and (place.enterprise or place.parent == ROOT) else ''
+    if view=='landscape' and topic is None and place.parent:
+        from .integration_certification import projection
+        main += projection(path)
     layout = ' data-p5-layout="gallery"' if path == ROOT and view == 'landscape' and topic == 'industries' else ''
     return (f'<div class="p5-layout"{layout}><aside class="p5-rail" id="p5-context" aria-label="Context navigation"><nav class="p5-return"><a class="p5-back" href="{escape(parent,quote=True)}">Back a screen</a><a href="{ROOT}?topic=economy">UK home</a></nav>'
             f'{parents}<h2>{escape(place.title)}</h2>{certification}<nav class="p5-perspectives" aria-label="Perspectives">{perspectives}</nav>{explain}{ask}<nav class="p5-nav" aria-label="Context topics">{sub}</nav>{source}</aside>'

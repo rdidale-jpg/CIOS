@@ -15,6 +15,7 @@ import time
 from . import integration_attestation as att, integration_delivery as d
 from . import integration_subject_commission as subjects, integration_subject_binding as binding
 from . import integration_policy_operator as operator
+from . import integration_portfolio_successor as successor
 from . import mundara_owner_commissioning as owner, supabase_identity
 from .blueprint_import import automatic_promotion as auto
 from .protected_storage import ProtectedJournal
@@ -68,7 +69,12 @@ def _approval(commit):
     # Only one explicit industry-level Aviation proof lane is needed before
     # portfolio expansion; no vague coverage or missing first-group digest.
     aviation=[entry for entry in entries.values() if entry['policy']['sector']=='aviation']
-    require(len(aviation)==1 and aviation[0]['identity']['type']=='industry')
+    if successor.armed():
+        transition,_=successor.settings(plan,pin,entries)
+        require(plan['rollout']=='aviation_then_six' and transition['proof_anchor'] in entries
+                or plan['rollout']=='aviation' and sectors=={'aviation'})
+    else:
+        require(len(aviation)==1 and aviation[0]['identity']['type']=='industry')
     require(all(d._hex(e['policy']['proposal_group'])
                 and d._time(e['policy']['valid_until']).timestamp()<=plan['expires']
                 for e in entries.values()))
@@ -139,6 +145,8 @@ def _apply(store,plan,pin,entries):
             raise CommissionHold('exact_current_twin_inventory_unavailable')
         for row in rows:
             _validate_scope(db,row,entries[row['key']])
+        if successor.armed():
+            return successor.apply(db,store,plan,pin,entries,rows,anchor)
         specs={r['binding']['policy_id']:{'key':r['key'],'marker':binding.marker(r['binding']['policy']),
                 'binding_sha256':att.digest(r['binding']),'identity_sha256':r['identity_sha256'],
                 'row_sha256':att.digest(r)} for r in rows}
@@ -208,6 +216,11 @@ def _current():
     require(plan==_runtime['plan'] and pin==_runtime['pin']
             and os.getenv('RENDER_GIT_COMMIT')==plan['commit']
             and os.getenv('RENDER_SERVICE_ID')==plan['service'])
+    if _runtime['receipt'].get('successor_sha256'):
+        _,sha=successor.settings(plan,pin,subjects.settings()[0])
+        require(sha==_runtime['receipt']['successor_sha256'])
+    else:
+        require(not successor.armed())
     return _runtime
 
 
@@ -244,6 +257,16 @@ def _phase(db,state):
         require(policy['active']==1 and policy['expires']>time.time())
         proved=(rec['state']=='recurring' and rec['promoted']>=2 and rec['replayed']>=1 and rec['mutations']>=4)
         return 'deliver',proved
+    if receipt.get('successor_sha256'):
+        # Previous six lanes retain their proof. Only genuinely new lanes
+        # require a proposal; all current ACL/terms are re-read above.
+        history=_stored(db,successor.HISTORY+receipt['successor_sha256'])
+        require(history is not None and att.digest(history)==receipt['history_sha256'])
+        anchor=[(pid,spec) for pid,spec in specs.items() if spec['key']==receipt['proof_anchor']]
+        require(len(anchor)==1 and status(*anchor[0])[1])
+        modes={pid:status(pid,spec)[0] for pid,spec in specs.items()}
+        require(all(modes[pid]=='deliver' for pid in receipt['continued']))
+        return 'successor','proposal' if 'proposal' in modes.values() else 'deliver'
     aviation=[(pid,spec) for pid,spec in specs.items() if spec['marker']['sector']=='aviation']
     require(len(aviation)==1)
     phase,proved=status(*aviation[0])
@@ -270,7 +293,10 @@ def _spec(state,marker):
     require(len(found)==1)
     pid,spec=found[0]
     sector=marker['sector']
-    if state['phase']=='aviation':
+    if state['phase']=='successor':
+        if state['mode']=='proposal':
+            require(pid not in state['receipt']['continued'])
+    elif state['phase']=='aviation':
         require(sector=='aviation')
     elif state['mode']=='proposal':
         require(sector!='aviation')
@@ -330,6 +356,10 @@ def activate_offer(store,b):
         # terms. _provide_scoped still checks live Source, scope and conflicts.
         control._provide_scoped(db,store,rec,owner_id=owner.USER,workspace_id=owner.WORKSPACE,
             operator_id='groe-release-operator',approval_reference=state['plan']['approval'])
+        if state['receipt'].get('successor_sha256'):
+            allowed=category_bound(marker)
+            require(all(set(map(tuple,b['categories'][k]))<=set(map(tuple,allowed[k])) for k in allowed))
+            rec['portfolio_categories']=allowed
         rec.update(operator_commission=state['pin'],portfolio_approval=state['receipt']['audit'],
                    portfolio_cadence_hours=control.PORTFOLIO_CADENCE)
         # Unlike a broad portfolio grant, retain only the independently
@@ -358,3 +388,14 @@ def check_delivery(store,rec,b):
         row=_stored(db,spec['key'])
         require(row is not None and att.digest(row)==spec['row_sha256'])
         _validate_scope(db,row,subjects.settings()[0][spec['key']])
+
+
+def category_bound(marker):
+    """Current explicitly approved per-lane Source categories, not a grant."""
+    if not armed() or not successor.armed():
+        return None
+    state=_current()
+    _,spec=_spec(state,marker)
+    entries,_=subjects.settings()
+    plan,_=successor.settings(state['plan'],state['pin'],entries)
+    return successor.categories(entries[spec['key']],plan['lanes'][spec['key']])
