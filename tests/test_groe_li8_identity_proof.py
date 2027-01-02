@@ -170,6 +170,8 @@ def test_caller_push_only_identity_path_and_immutable_pin():
     from tools.research import groe_on_demand_owner_evolution as on_demand
     from tools.research import groe_on_demand_syntax_evolution as syntax
     from hashlib import sha256 as sha256_current
+    from tools.research import groe_certification_factory_evolution as certification
+    current=certification.predecessor(path,current.encode()).decode()
     assert sha256_current(current.encode()).hexdigest() == syntax.PINS[path]
     assert current.split("\n  identity-proof:\n")[1]==identity_job
     current=on_demand.predecessor(path,current.encode()).decode()

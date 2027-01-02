@@ -24,6 +24,8 @@ def present(root):
         (root/p).is_file() and sha256((root/p).read_bytes()).hexdigest()==h for p,h in CHANGES.items())
 
 def predecessor(path,raw):
+    from . import groe_certification_factory_evolution as certification
+    raw=certification.predecessor(path,raw)
     if path not in REVERSE_EDITS or sha256(raw).hexdigest()!=CHANGES[path]:return raw
     lines=raw.splitlines(keepends=True)
     for a,b,old in reversed(REVERSE_EDITS[path]):lines[a:b]=old

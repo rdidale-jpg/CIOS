@@ -23,7 +23,8 @@ def test_exact_syntax_repair_history():
         assert raw==git('show',sx.CANDIDATE+':'+path)
         assert sx.predecessor(path,raw)==git('show',sx.BASE+':'+path)
         assert sha256(sx.predecessor(path,raw)).hexdigest()==od.PINS[path]
-    assert li8.active_pins(ROOT)==tc.PINS
+    from tools.research import groe_certification_factory_evolution as certification
+    assert li8.active_pins(ROOT)==certification.PINS
     li8.assert_exact_successor(ROOT)
 
 @pytest.fixture

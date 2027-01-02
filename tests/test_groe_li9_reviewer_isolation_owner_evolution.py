@@ -48,7 +48,8 @@ def test_exact_reviewer_isolation_owner_and_current_cut():
             assert expected==managed.PINS[path]
     assert isolation.present(ROOT)
     from tools.research import groe_twin_commissioner_evolution as tc
-    assert li8.active_pins(ROOT)==tc.PINS
+    from tools.research import groe_certification_factory_evolution as certification
+    assert li8.active_pins(ROOT)==certification.PINS
     li8.assert_exact_successor(ROOT)
     assert not (ROOT/"tools/research/groe_public_review_catalogue.json").exists()
 

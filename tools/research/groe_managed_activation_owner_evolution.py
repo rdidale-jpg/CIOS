@@ -49,6 +49,8 @@ def active_pins(root):
     from . import groe_on_demand_owner_evolution as on_demand
     from . import groe_on_demand_syntax_evolution as syntax
     from . import groe_twin_commissioner_evolution as commissioner
+    from . import groe_certification_factory_evolution as certification
+    if certification.present(root):return certification.PINS
     if commissioner.present(root):return commissioner.PINS
     if syntax.present(root):return syntax.PINS
     if on_demand.present(root):return on_demand.PINS
@@ -66,6 +68,10 @@ def assert_exact_successor(root):
     from . import groe_on_demand_owner_evolution as on_demand
     from . import groe_on_demand_syntax_evolution as syntax
     from . import groe_twin_commissioner_evolution as commissioner
+    from . import groe_certification_factory_evolution as certification
+    if certification.present(root):
+        certification.assert_exact_successor(root)
+        return
     if commissioner.present(root):
         commissioner.assert_exact_successor(root)
         return
