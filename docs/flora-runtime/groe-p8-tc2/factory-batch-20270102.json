@@ -1,0 +1,913 @@
+{
+  "schema": "groe-certification-factory-candidate-review-batch-v1",
+  "as_of": "2027-01-02",
+  "status": "review_planning_only_not_an_approved_inventory_or_authority",
+  "current_live": {
+    "deployment": "dep-dcs2fvss728c73ec87r0",
+    "commit": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+    "health_http": 200,
+    "easyjet_route_http": 200,
+    "aviation_route_http": 200,
+    "catalogue_sha256": "a015590314929cdccadfc3fca1e2752703dc02003a4f6aeb951e2ccd9bc44c26",
+    "fixed_bindings": 34,
+    "series_rules": 0,
+    "source_policy_sha256": "7bf66615fb50e5a19df776e434878fe8aef7941c36003052eea00764756db307",
+    "source_expiry": "2027-01-08T23:59:59Z",
+    "source_category_limits": "six exact prefixes, each one original revision, all monetary lanes; no new authority"
+  },
+  "research_checkpoint": "77c0e99aa104b5785b58bab9fd279e54ab668bff",
+  "calibration_checkpoint": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "fresh_groups": [
+    {
+      "group_id": "R123-EZY-G-FR-METRO-DIRECT-2022",
+      "subject": "easyJet plc",
+      "metric_positions": 1,
+      "metrics": [
+        {
+          "metric": "market_share",
+          "scope": "DGAC grouped easyJet UK, easyJet Switzerland and easyJet Europe economic carrier; direct passenger traffic within metropolitan France only",
+          "period": "2022-01-01/2022-12-31",
+          "unit": "percent",
+          "basis": "Reported Table 11 market share; literal EASYJET, displayed 24,4%; grouping per Annex III.2, not UK legal entity alone; denominator: all filtered DGAC direct passenger traffic in Métropole, displayed 21,4 million passengers",
+          "value": "24.4"
+        }
+      ],
+      "source": {
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2022_V-11-25.pdf",
+        "expected_sha256": "23191f56c7d9186dd33039669aa56c2919dc465f6279668fdca900c4033d3bbc",
+        "observed_sha256": "23191f56c7d9186dd33039669aa56c2919dc465f6279668fdca900c4033d3bbc",
+        "observed_bytes": 2428429,
+        "locator": "p20 Table 11 Métropole row 2 EASYJET; Parts de marché 24,4%; Trafic total 21,4 M Passagers; Annex III.2 p33: one grouped economic carrier (easyJet UK, easyJet Switzerland, easyJet Europe)."
+      },
+      "original_review": "original_value_and_context_checked",
+      "source_authority": "outside_current_exact_approved_prefixes",
+      "semantic_plan": "no_current_binding_for_group",
+      "subject_mapping": "no_easyjet_enterprise_lane_in_current_six_subject_plan",
+      "canonical": "not_admitted_by_this_review",
+      "model": "unverified",
+      "served": "unverified",
+      "certification": "unassessed"
+    },
+    {
+      "group_id": "R123-EZY-G-FR-METRO-DIRECT-2023",
+      "subject": "easyJet plc",
+      "metric_positions": 1,
+      "metrics": [
+        {
+          "metric": "market_share",
+          "scope": "DGAC grouped easyJet UK, easyJet Switzerland and easyJet Europe economic carrier; direct passenger traffic within metropolitan France only",
+          "period": "2023-01-01/2023-12-31",
+          "unit": "percent",
+          "basis": "Reported Table 11 market share; literal EASYJET UK, displayed 23,7%; grouping per Annex III.2, not UK legal entity alone; denominator: all filtered DGAC direct passenger traffic in Métropole, displayed 21,1 million passengers",
+          "value": "23.7"
+        }
+      ],
+      "source": {
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2023_V-11-25.pdf",
+        "expected_sha256": "ac6873cddba02633a7aa1170f57403741cc4e739f905d7df875942cb429f9dc8",
+        "observed_sha256": "ac6873cddba02633a7aa1170f57403741cc4e739f905d7df875942cb429f9dc8",
+        "observed_bytes": 2092807,
+        "locator": "p19 Table 11 Métropole row 2 EASYJET UK; Parts de marché 23,7%; Trafic total 21,1 M Passagers; Annex III.2 p31: one grouped economic carrier (easyJet UK, easyJet Switzerland, easyJet Europe)."
+      },
+      "original_review": "original_value_and_context_checked",
+      "source_authority": "outside_current_exact_approved_prefixes",
+      "semantic_plan": "no_current_binding_for_group",
+      "subject_mapping": "no_easyjet_enterprise_lane_in_current_six_subject_plan",
+      "canonical": "not_admitted_by_this_review",
+      "model": "unverified",
+      "served": "unverified",
+      "certification": "unassessed"
+    },
+    {
+      "group_id": "R123-EZY-G-FR-METRO-DIRECT-2024",
+      "subject": "easyJet plc",
+      "metric_positions": 1,
+      "metrics": [
+        {
+          "metric": "market_share",
+          "scope": "DGAC grouped easyJet UK, easyJet Switzerland and easyJet Europe economic carrier; direct passenger traffic within metropolitan France only",
+          "period": "2024-01-01/2024-12-31",
+          "unit": "percent",
+          "basis": "Reported Table 11 market share; literal EASYJET UK, displayed 22%; grouping per Annex III.2, not UK legal entity alone; denominator: all filtered DGAC direct passenger traffic in Métropole, displayed 20,0 million passengers",
+          "value": "22"
+        }
+      ],
+      "source": {
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2024_0.pdf",
+        "expected_sha256": "4ef1b480b3aa4c0e1e98d6d511828b434dae3bae292cf9cb18c563a27a881258",
+        "observed_sha256": "4ef1b480b3aa4c0e1e98d6d511828b434dae3bae292cf9cb18c563a27a881258",
+        "observed_bytes": 2623985,
+        "locator": "p16 Table 11 Métropole row 2 EASYJET UK; Parts de marché 22%; Trafic total 20,0 M Passagers; Annex III.2 p27: one grouped economic carrier (easyJet UK, easyJet Switzerland, easyJet Europe)."
+      },
+      "original_review": "original_value_and_context_checked",
+      "source_authority": "outside_current_exact_approved_prefixes",
+      "semantic_plan": "no_current_binding_for_group",
+      "subject_mapping": "no_easyjet_enterprise_lane_in_current_six_subject_plan",
+      "canonical": "not_admitted_by_this_review",
+      "model": "unverified",
+      "served": "unverified",
+      "certification": "unassessed"
+    },
+    {
+      "group_id": "R123-EZY-G-FR-LOWCOST-2024",
+      "subject": "easyJet plc",
+      "metric_positions": 1,
+      "metrics": [
+        {
+          "metric": "market_share",
+          "scope": "DGAC Groupe EasyJet (EasyJet UK, EasyJet Europe, EasyJet Suisse); low-cost carrier passenger traffic touching metropolitan France, domestic and international",
+          "period": "2024-01-01/2024-12-31",
+          "unit": "percent",
+          "basis": "Reported Table 3 Part 2024 for Groupe EasyJet, original decimal percent 32,1%; not all carriers or UK operations; denominator: all TBC passenger traffic touching metropolitan France, 77.4 million displayed.",
+          "value": "32.1"
+        }
+      ],
+      "source": {
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/eclairages_27_juillet_2025.pdf",
+        "expected_sha256": "bda5e8b5f44ec596c879b3c197de7bfe375efb04f633a2426cc190112a9eae94",
+        "observed_sha256": "bda5e8b5f44ec596c879b3c197de7bfe375efb04f633a2426cc190112a9eae94",
+        "observed_bytes": 2228235,
+        "locator": "p9 Table 3 row Groupe EasyJet / Part 2024 32,1%; p1 overall TBC traffic 77,4 M passengers; p6 Annex lists EasyJet UK, EasyJet Europe, EasyJet Suisse. Displayed % 32,1, decimal 32.1."
+      },
+      "original_review": "original_value_and_context_checked",
+      "source_authority": "outside_current_exact_approved_prefixes",
+      "semantic_plan": "no_current_binding_for_group",
+      "subject_mapping": "no_easyjet_enterprise_lane_in_current_six_subject_plan",
+      "canonical": "not_admitted_by_this_review",
+      "model": "unverified",
+      "served": "unverified",
+      "certification": "unassessed"
+    },
+    {
+      "group_id": "R123-UKA-G-ADS-202425",
+      "subject": "UK Commercial Aviation",
+      "metric_positions": 1,
+      "metrics": [
+        {
+          "metric": "air_discount_scheme_grant_payments",
+          "scope": "Transport Scotland statutory grant-reporting perimeter; Highlands and Islands regional connectivity; all listed recipients in Air Services - Air Discount Scheme scheme only",
+          "period": "2024-04-01/2025-03-31",
+          "unit": "GBP million",
+          "basis": "Transport (Scotland) Act 2001 section 70(4) annual reported grant payments; printed scheme total, not enterprise income or all public aviation funding",
+          "value": "13.63825759"
+        }
+      ],
+      "source": {
+        "url": "https://www.transport.gov.scot/media/haknohqi/transport-scotland-section-70-return-2024-25.pdf",
+        "expected_sha256": "b32099da7373872924047ac3c87dce899fbb9e444093f504db5eb9fa585ec911",
+        "observed_sha256": "b32099da7373872924047ac3c87dce899fbb9e444093f504db5eb9fa585ec911",
+        "observed_bytes": 410301,
+        "locator": "PDF p. 3, Air Services - Air Discount Scheme, Total 2024/25 column, printed scheme total 13,638,257.59; Unprefixed total; same p. 3 Accessibility £105,000.00 and Subsidised Air Services £8,917,706.00 totals denote £; source display GBP pounds to two decimal places."
+      },
+      "original_review": "original_value_and_context_checked",
+      "source_authority": "outside_current_exact_approved_prefixes",
+      "semantic_plan": "no_current_binding_for_group",
+      "subject_mapping": "industry_lane_exists_requires_new_exact_axis",
+      "canonical": "not_admitted_by_this_review",
+      "model": "unverified",
+      "served": "unverified",
+      "certification": "unassessed"
+    },
+    {
+      "group_id": "R123-UKA-G-PSO-202425",
+      "subject": "UK Commercial Aviation",
+      "metric_positions": 1,
+      "metrics": [
+        {
+          "metric": "subsidised_air_services_grant_payments",
+          "scope": "Transport Scotland statutory grant-reporting perimeter; Highlands and Islands regional connectivity; all listed recipients in Air Services - Subsidised Air Services scheme only",
+          "period": "2024-04-01/2025-03-31",
+          "unit": "GBP million",
+          "basis": "Transport (Scotland) Act 2001 section 70(4) annual reported grant payments; printed scheme total, not enterprise income or all public aviation funding",
+          "value": "8.917706"
+        }
+      ],
+      "source": {
+        "url": "https://www.transport.gov.scot/media/haknohqi/transport-scotland-section-70-return-2024-25.pdf",
+        "expected_sha256": "b32099da7373872924047ac3c87dce899fbb9e444093f504db5eb9fa585ec911",
+        "observed_sha256": "b32099da7373872924047ac3c87dce899fbb9e444093f504db5eb9fa585ec911",
+        "observed_bytes": 410301,
+        "locator": "PDF p. 3, Air Services - Subsidised Air Services, Total 2024/25 column, printed scheme total £8,917,706.00; Total printed with £; source display GBP pounds to two decimal places."
+      },
+      "original_review": "original_value_and_context_checked",
+      "source_authority": "outside_current_exact_approved_prefixes",
+      "semantic_plan": "no_current_binding_for_group",
+      "subject_mapping": "industry_lane_exists_requires_new_exact_axis",
+      "canonical": "not_admitted_by_this_review",
+      "model": "unverified",
+      "served": "unverified",
+      "certification": "unassessed"
+    },
+    {
+      "group_id": "R123-UKA-G-ADS-202526",
+      "subject": "UK Commercial Aviation",
+      "metric_positions": 1,
+      "metrics": [
+        {
+          "metric": "air_discount_scheme_grant_payments",
+          "scope": "Transport Scotland statutory grant-reporting perimeter; Highlands and Islands regional connectivity; all listed recipients in Air Services - Air Discount Scheme scheme only",
+          "period": "2025-04-01/2026-03-31",
+          "unit": "GBP million",
+          "basis": "Transport (Scotland) Act 2001 section 70(4) annual reported grant payments; printed scheme total, not enterprise income or all public aviation funding",
+          "value": "14.20525664"
+        }
+      ],
+      "source": {
+        "url": "https://www.transport.gov.scot/media/ayaergxo/transport-scotland-section-70-return-2025-26.pdf",
+        "expected_sha256": "f3d45bb5e51960eaf9367d114e45b5316989e28dfbad6535e510929514f07e93",
+        "observed_sha256": "f3d45bb5e51960eaf9367d114e45b5316989e28dfbad6535e510929514f07e93",
+        "observed_bytes": 398405,
+        "locator": "PDF p. 3, Air Services - Air Discount Scheme, Total 2025/26 column, printed scheme total £14,205,256.64; Total printed with £; source display GBP pounds to two decimal places."
+      },
+      "original_review": "original_value_and_context_checked",
+      "source_authority": "outside_current_exact_approved_prefixes",
+      "semantic_plan": "no_current_binding_for_group",
+      "subject_mapping": "industry_lane_exists_requires_new_exact_axis",
+      "canonical": "not_admitted_by_this_review",
+      "model": "unverified",
+      "served": "unverified",
+      "certification": "unassessed"
+    },
+    {
+      "group_id": "R123-UKA-G-PSO-202526",
+      "subject": "UK Commercial Aviation",
+      "metric_positions": 1,
+      "metrics": [
+        {
+          "metric": "subsidised_air_services_grant_payments",
+          "scope": "Transport Scotland statutory grant-reporting perimeter; Highlands and Islands regional connectivity; all listed recipients in Air Services - Subsidised Air Services scheme only",
+          "period": "2025-04-01/2026-03-31",
+          "unit": "GBP million",
+          "basis": "Transport (Scotland) Act 2001 section 70(4) annual reported grant payments; printed scheme total, not enterprise income or all public aviation funding",
+          "value": "9.47742558"
+        }
+      ],
+      "source": {
+        "url": "https://www.transport.gov.scot/media/ayaergxo/transport-scotland-section-70-return-2025-26.pdf",
+        "expected_sha256": "f3d45bb5e51960eaf9367d114e45b5316989e28dfbad6535e510929514f07e93",
+        "observed_sha256": "f3d45bb5e51960eaf9367d114e45b5316989e28dfbad6535e510929514f07e93",
+        "observed_bytes": 398405,
+        "locator": "PDF p. 3, Air Services - Subsidised Air Services, Total 2025/26 column, printed scheme total £9,477,425.58; Total printed with £; source display GBP pounds to two decimal places."
+      },
+      "original_review": "original_value_and_context_checked",
+      "source_authority": "outside_current_exact_approved_prefixes",
+      "semantic_plan": "no_current_binding_for_group",
+      "subject_mapping": "industry_lane_exists_requires_new_exact_axis",
+      "canonical": "not_admitted_by_this_review",
+      "model": "unverified",
+      "served": "unverified",
+      "certification": "unassessed"
+    },
+    {
+      "group_id": "R123-UKA-G-EIR-COST-202324",
+      "subject": "UK Commercial Aviation",
+      "metric_positions": 4,
+      "metrics": [
+        {
+          "metric": "air_discount_scheme_airline_reimbursements",
+          "scope": "Transport Scotland / Scottish Government Air Discount Scheme overall; scheme cost reporting population, all claims and administrative costs in disclosed EIR; no island or airline allocation",
+          "period": "2023-04-01/2024-03-31",
+          "unit": "GBP million",
+          "basis": "Actual airline claims paid in financial year, tickets purchased rather than flights travelled; not accrual accounts",
+          "value": "12.29364338"
+        },
+        {
+          "metric": "air_discount_scheme_administration_cost",
+          "scope": "Transport Scotland / Scottish Government Air Discount Scheme overall; scheme cost reporting population, all claims and administrative costs in disclosed EIR; no island or airline allocation",
+          "period": "2023-04-01/2024-03-31",
+          "unit": "GBP million",
+          "basis": "Reported administration cost in EIR actual claims/admin cost breakdown, not formal accrual accounts",
+          "value": "0.36253739"
+        },
+        {
+          "metric": "air_discount_scheme_misuse_recoveries",
+          "scope": "Transport Scotland / Scottish Government Air Discount Scheme overall; scheme cost reporting population, all claims and administrative costs in disclosed EIR; no island or airline allocation",
+          "period": "2023-04-01/2024-03-31",
+          "unit": "GBP million",
+          "basis": "Reported negative recovery for scheme misuse in EIR actual cost breakdown; accounting sign retained",
+          "value": "-0.02673957"
+        },
+        {
+          "metric": "air_discount_scheme_reported_net_cost",
+          "scope": "Transport Scotland / Scottish Government Air Discount Scheme overall; scheme cost reporting population, all claims and administrative costs in disclosed EIR; no island or airline allocation",
+          "period": "2023-04-01/2024-03-31",
+          "unit": "GBP million",
+          "basis": "Reported Total row of actual scheme cost breakdown inclusive of misuse recovery; not formal accrual accounts",
+          "value": "12.6294412"
+        }
+      ],
+      "source": {
+        "url": "https://www.gov.scot/publications/foi-202500475543/",
+        "expected_sha256": "9bf1a8960e37ffdabd98d07c4e0b3ff089cd66f66d328734a4889eb99bb45c61",
+        "observed_sha256": "1d6a17ddb6739f71462694127738c4ab5bd1dacbee1768ce0f0a75ddb7214854",
+        "observed_bytes": 33902,
+        "locator": "HTML Response > 2023-24, Cost / Amount (£) table: Reimbursement to airlines: 12,293,643.38; Administration: 362,537.39; Sums reclaimed from misuse of scheme: -26,739.57; Total: 12,629,441.20; following basis paragraph; GBP pounds, recovery sign retained."
+      },
+      "original_review": "held_original_revision_mismatch",
+      "source_authority": "outside_current_exact_approved_prefixes",
+      "semantic_plan": "no_current_binding_for_group",
+      "subject_mapping": "industry_lane_exists_requires_new_exact_axis",
+      "canonical": "not_admitted_by_this_review",
+      "model": "unverified",
+      "served": "unverified",
+      "certification": "unassessed"
+    },
+    {
+      "group_id": "R123-UKA-G-EIR-COST-202425",
+      "subject": "UK Commercial Aviation",
+      "metric_positions": 4,
+      "metrics": [
+        {
+          "metric": "air_discount_scheme_airline_reimbursements",
+          "scope": "Transport Scotland / Scottish Government Air Discount Scheme overall; scheme cost reporting population, all claims and administrative costs in disclosed EIR; no island or airline allocation",
+          "period": "2024-04-01/2025-03-31",
+          "unit": "GBP million",
+          "basis": "Actual airline claims paid in financial year, tickets purchased rather than flights travelled; not accrual accounts",
+          "value": "13.17804522"
+        },
+        {
+          "metric": "air_discount_scheme_administration_cost",
+          "scope": "Transport Scotland / Scottish Government Air Discount Scheme overall; scheme cost reporting population, all claims and administrative costs in disclosed EIR; no island or airline allocation",
+          "period": "2024-04-01/2025-03-31",
+          "unit": "GBP million",
+          "basis": "Reported administration cost in EIR actual claims/admin cost breakdown, not formal accrual accounts",
+          "value": "0.32551583"
+        },
+        {
+          "metric": "air_discount_scheme_misuse_recoveries",
+          "scope": "Transport Scotland / Scottish Government Air Discount Scheme overall; scheme cost reporting population, all claims and administrative costs in disclosed EIR; no island or airline allocation",
+          "period": "2024-04-01/2025-03-31",
+          "unit": "GBP million",
+          "basis": "Reported negative recovery for scheme misuse in EIR actual cost breakdown; accounting sign retained",
+          "value": "-0.02710052"
+        },
+        {
+          "metric": "air_discount_scheme_reported_net_cost",
+          "scope": "Transport Scotland / Scottish Government Air Discount Scheme overall; scheme cost reporting population, all claims and administrative costs in disclosed EIR; no island or airline allocation",
+          "period": "2024-04-01/2025-03-31",
+          "unit": "GBP million",
+          "basis": "Reported Total row of actual scheme cost breakdown inclusive of misuse recovery; not formal accrual accounts",
+          "value": "13.47646053"
+        }
+      ],
+      "source": {
+        "url": "https://www.gov.scot/publications/foi-202500475543/",
+        "expected_sha256": "9bf1a8960e37ffdabd98d07c4e0b3ff089cd66f66d328734a4889eb99bb45c61",
+        "observed_sha256": "1d6a17ddb6739f71462694127738c4ab5bd1dacbee1768ce0f0a75ddb7214854",
+        "observed_bytes": 33902,
+        "locator": "HTML Response > 2024-25, Cost / Amount (£) table: Reimbursement to airlines: 13,178,045.22; Administration: 325,515.83; Sums reclaimed from misuse of scheme: -27,100.52; Total: 13,476,460.53; following basis paragraph; GBP pounds, recovery sign retained."
+      },
+      "original_review": "held_original_revision_mismatch",
+      "source_authority": "outside_current_exact_approved_prefixes",
+      "semantic_plan": "no_current_binding_for_group",
+      "subject_mapping": "industry_lane_exists_requires_new_exact_axis",
+      "canonical": "not_admitted_by_this_review",
+      "model": "unverified",
+      "served": "unverified",
+      "certification": "unassessed"
+    }
+  ],
+  "first_enterprise": {
+    "subject": "easyJet plc",
+    "draft_seed_anchors": [
+      "EZJ-F-01",
+      "EZJ-F-02",
+      "EZJ-F-03",
+      "EZJ-F-04",
+      "EZJ-F-05",
+      "EZJ-F-06",
+      "EZJ-F-07",
+      "EZJ-F-08",
+      "EZJ-F-09",
+      "EZJ-F-10",
+      "EZJ-F-11",
+      "EZJ-F-12",
+      "EZJ-F-13",
+      "EZJ-F-14",
+      "EZJ-F-15",
+      "EZJ-F-16",
+      "EZJ-F-17",
+      "EZJ-F-18",
+      "EZJ-F-19",
+      "EZJ-F-20",
+      "EZJ-F-21",
+      "EZJ-F-22",
+      "EZJ-F-23",
+      "EZJ-F-24",
+      "EZJ-F-25",
+      "EZJ-F-26",
+      "EZJ-F-27",
+      "EZJ-F-28",
+      "EZJ-F-29",
+      "EZJ-F-30",
+      "EZJ-F-31",
+      "EZJ-M-01",
+      "EZJ-M-02",
+      "EZJ-M-03",
+      "EZJ-M-04",
+      "EZJ-M-05",
+      "EZJ-M-06",
+      "EZJ-M-07",
+      "EZJ-M-08",
+      "EZJ-M-09",
+      "EZJ-M-10",
+      "EZJ-M-11",
+      "EZJ-M-12",
+      "EZJ-M-13",
+      "EZJ-M-14",
+      "EZJ-M-15",
+      "EZJ-M-16",
+      "EZJ-M-17",
+      "EZJ-M-18",
+      "EZJ-M-19",
+      "EZJ-M-20",
+      "EZJ-X01",
+      "EZJ-X02",
+      "EZJ-X03",
+      "EZJ-X04",
+      "EZJ-X05"
+    ],
+    "denominator": null,
+    "approved_inventory": false,
+    "fy26": {
+      "original_url": "https://s203.q4cdn.com/522538739/files/content_files/FY26-RNS-FINAL.pdf",
+      "sha256": "2327f4937ddabdd21dfce2b3cce20a4075b93194d74b5e86b013ff7622d54b31",
+      "match": true,
+      "prior_worklist_review_ids": [
+        "EZJ26-01-passenger_revenue-FY-ended-2026-09-30",
+        "EZJ26-01-passenger_revenue-FY-ended-2025-09-30",
+        "EZJ26-01-ancillary_revenue-FY-ended-2026-09-30",
+        "EZJ26-01-ancillary_revenue-FY-ended-2025-09-30",
+        "EZJ26-01-airline_revenue-FY-ended-2026-09-30",
+        "EZJ26-01-airline_revenue-FY-ended-2025-09-30",
+        "EZJ26-01-holidays_revenue_net-FY-ended-2026-09-30",
+        "EZJ26-01-holidays_revenue_net-FY-ended-2025-09-30",
+        "EZJ26-01-group_revenue-FY-ended-2026-09-30",
+        "EZJ26-01-group_revenue-FY-ended-2025-09-30",
+        "EZJ26-02-airline_headline_pbt-FY-ended-2026-09-30",
+        "EZJ26-02-airline_headline_pbt-FY-ended-2025-09-30",
+        "EZJ26-02-holidays_headline_pbt-FY-ended-2026-09-30",
+        "EZJ26-02-holidays_headline_pbt-FY-ended-2025-09-30",
+        "EZJ26-02-group_headline_ebit-FY-ended-2026-09-30",
+        "EZJ26-02-group_headline_ebit-FY-ended-2025-09-30",
+        "EZJ26-02-group_non_headline_items-FY-ended-2026-09-30",
+        "EZJ26-02-group_non_headline_items-FY-ended-2025-09-30",
+        "EZJ26-02-group_statutory_pbt-FY-ended-2026-09-30",
+        "EZJ26-02-group_statutory_pbt-FY-ended-2025-09-30",
+        "EZJ26-03-flights-FY-ended-2026-09-30",
+        "EZJ26-03-flights-FY-ended-2025-09-30",
+        "EZJ26-03-passengers-FY-ended-2026-09-30",
+        "EZJ26-03-passengers-FY-ended-2025-09-30",
+        "EZJ26-03-seats-FY-ended-2026-09-30",
+        "EZJ26-03-seats-FY-ended-2025-09-30",
+        "EZJ26-03-load_factor-FY-ended-2026-09-30",
+        "EZJ26-03-load_factor-FY-ended-2025-09-30",
+        "EZJ26-03-rask-FY-ended-2026-09-30",
+        "EZJ26-03-rask-FY-ended-2025-09-30",
+        "EZJ26-03-headline_cask-FY-ended-2026-09-30",
+        "EZJ26-03-headline_cask-FY-ended-2025-09-30",
+        "EZJ26-03-revenue_per_seat-FY-ended-2026-09-30",
+        "EZJ26-03-revenue_per_seat-FY-ended-2025-09-30",
+        "EZJ26-03-headline_cost_per_seat-FY-ended-2026-09-30",
+        "EZJ26-03-headline_cost_per_seat-FY-ended-2025-09-30",
+        "EZJ26-04-airport_ground_cost-FY-ended-2026-09-30",
+        "EZJ26-04-airport_ground_cost-FY-ended-2025-09-30",
+        "EZJ26-04-crew_cost-FY-ended-2026-09-30",
+        "EZJ26-04-crew_cost-FY-ended-2025-09-30",
+        "EZJ26-04-navigation_cost-FY-ended-2026-09-30",
+        "EZJ26-04-navigation_cost-FY-ended-2025-09-30",
+        "EZJ26-04-maintenance_cost-FY-ended-2026-09-30",
+        "EZJ26-04-maintenance_cost-FY-ended-2025-09-30",
+        "EZJ26-04-selling_marketing_cost-FY-ended-2026-09-30",
+        "EZJ26-04-selling_marketing_cost-FY-ended-2025-09-30",
+        "EZJ26-04-other_cost-FY-ended-2026-09-30",
+        "EZJ26-04-other_cost-FY-ended-2025-09-30",
+        "EZJ26-04-other_income_offset-FY-ended-2026-09-30",
+        "EZJ26-04-other_income_offset-FY-ended-2025-09-30",
+        "EZJ26-04-ex_fuel_operating_cost_income-FY-ended-2026-09-30",
+        "EZJ26-04-ex_fuel_operating_cost_income-FY-ended-2025-09-30",
+        "EZJ26-04-fuel_cost-FY-ended-2026-09-30",
+        "EZJ26-04-fuel_cost-FY-ended-2025-09-30",
+        "EZJ26-05-airline_csat-FY-ended-2026-09-30",
+        "EZJ26-05-holidays_csat-FY-ended-2026-09-30",
+        "EZJ26-05-otp-FY-ended-2026-09-30",
+        "EZJ26-05-otp_change-FY-ended-2026-09-30",
+        "EZJ26-05-uk_atc_failures-September-2026",
+        "EZJ26-05-cancellations_attributed-September-2026",
+        "EZJ26-06-imt_acquisition-2026-08-04",
+        "EZJ26-06-adria_acquisition-2026-10-08",
+        "EZJ26-06-heavy_base_capability-As-stated-2026-11-25",
+        "EZJ26-06-expedia_hotel_inventory-As-stated-2026-11-25",
+        "EZJ26-06-flight_hotel_launch-Q4-FY26",
+        "EZJ26-06-starlink_installation-Spring-2027",
+        "EZJ26-07-a319_retirements_count-FY27-FY28",
+        "EZJ26-07-a319_remaining_retirement_deadline-By-FY29",
+        "EZJ26-07-target_annual_efficiency-FY27-FY28",
+        "EZJ26-07-adjusted_net_cash-2026-09-30",
+        "EZJ26-07-adjusted_net_cash-2025-09-30",
+        "EZJ26-07-liquidity-2026-09-30",
+        "EZJ26-07-acquisition_pending-As-stated-2026-11-25"
+      ],
+      "note": "This batch reverified only the exact original bytes; the earlier 73 atom original review is retained, not repeated or admitted."
+    },
+    "comparative_axes": [
+      {
+        "proposed_id": "EZJ-F-06/passenger_revenue/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/passenger_revenue/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/passenger_revenue/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/ancillary_revenue/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/ancillary_revenue/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/ancillary_revenue/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/airline_revenue/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/airline_revenue/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/airline_revenue/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/holidays_revenue_net/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/holidays_revenue_net/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/holidays_revenue_net/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/group_revenue/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/group_revenue/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/group_revenue/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/airline_headline_pbt/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/airline_headline_pbt/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/airline_headline_pbt/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/holidays_headline_pbt/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/holidays_headline_pbt/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/holidays_headline_pbt/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/group_headline_ebit/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/group_headline_ebit/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/group_headline_ebit/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/group_non_headline_items/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/group_non_headline_items/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/group_non_headline_items/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/group_statutory_pbt/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/group_statutory_pbt/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/group_statutory_pbt/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/flights/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/flights/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/flights/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/passengers/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/passengers/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/passengers/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/seats/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/seats/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/seats/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/load_factor/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/load_factor/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/load_factor/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/rask/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/rask/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/rask/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/headline_cask/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/headline_cask/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/headline_cask/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/revenue_per_seat/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/revenue_per_seat/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/revenue_per_seat/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/headline_cost_per_seat/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/headline_cost_per_seat/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/headline_cost_per_seat/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/airport_ground_cost/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/airport_ground_cost/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/airport_ground_cost/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/crew_cost/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/crew_cost/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/crew_cost/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/navigation_cost/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/navigation_cost/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/navigation_cost/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/maintenance_cost/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/maintenance_cost/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/maintenance_cost/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/selling_marketing_cost/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/selling_marketing_cost/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/selling_marketing_cost/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/other_cost/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/other_cost/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/other_cost/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/other_income_offset/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/other_income_offset/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/other_income_offset/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/ex_fuel_operating_cost_income/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/ex_fuel_operating_cost_income/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/ex_fuel_operating_cost_income/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/fuel_cost/2023-10-01_2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/fuel_cost/2024-10-01_2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/fuel_cost/2025-10-01_2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/adjusted_net_cash/2024-09-30",
+        "match_state": "no_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/adjusted_net_cash/2025-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      },
+      {
+        "proposed_id": "EZJ-F-06/adjusted_net_cash/2026-09-30",
+        "match_state": "exact_axis_pointer_in_reviewed_sample"
+      }
+    ],
+    "nonfinancial_review_ids": [
+      "EZJ-CAND-001",
+      "EZJ-CAND-002",
+      "EZJ-CAND-003",
+      "EZJ-CAND-004",
+      "EZJ-CAND-005",
+      "EZJ-CAND-006",
+      "EZJ-CAND-007",
+      "EZJ-CAND-008",
+      "EZJ-CAND-009",
+      "EZJ-CAND-010",
+      "EZJ-CAND-011",
+      "EZJ-CAND-012"
+    ],
+    "known_overlaps": "FY26 and comparative worklists overlap. Do not sum as unique facts or completeness numerator.",
+    "canonical_identity": "unverified",
+    "source_use": "independent actual current review required",
+    "assessment": "not_assessed"
+  },
+  "first_industry": {
+    "subject": "UK Commercial Aviation",
+    "draft_seed_anchors": [
+      "UKA-01",
+      "UKA-02",
+      "UKA-03",
+      "UKA-04",
+      "UKA-05",
+      "UKA-06",
+      "UKA-07",
+      "UKA-08",
+      "UKA-09",
+      "UKA-10",
+      "UKA-11",
+      "UKA-12",
+      "UKA-13",
+      "UKA-14",
+      "UKA-15",
+      "UKA-16",
+      "UKA-17",
+      "UKA-18",
+      "UKA-19",
+      "UKA-20",
+      "UKA-21",
+      "UKA-22",
+      "UKA-23",
+      "UKA-24"
+    ],
+    "denominator": null,
+    "approved_inventory": false,
+    "identity": "existing industry promotion lane, no private exact model inventory review yet",
+    "assessment": "not_assessed"
+  },
+  "release_requirements": [
+    "owner-scoped aggregate identity/requirement/canonical/model/served readback; no private export",
+    "review and freeze exact atomic scope, applicable inventory, industry population and non-applicability dispositions",
+    "independently accepted Source categories and scoped semantic plans, including existing exact reviewer, no bypass",
+    "successor transition retaining original live lane approvals, terms, scope and audit; no reset or implicit re-arm",
+    "real fresh whole-group append on exact production and replay readback",
+    "independently accepted certification receipt binding standard/inventory, real identity and scope, current evidence/model/projection revisions and validity, with revocation and positive-only publication"
+  ],
+  "production_mutations": 0,
+  "certificates_issued": 0
+}
