@@ -13057,7 +13057,202 @@
       "qualification": "Three prospective pinned authoring shape-validated candidate handoffs; independent review pending. No certified/accepted coverage inferred. Prior unique research/deep-partial counts retained without adding names.",
       "next": "2 January 00:00 Banking official open source priority; Telecom returns 05:00; ongoing hourly, no fixed end."
     },
-    "deep_partial_candidates_after_run_115": 68
+    "deep_partial_candidates_after_run_115": 68,
+    "wave7_run116": {
+      "run_index": 116,
+      "wave": 7,
+      "slot_local": "2027-01-02T00:00:00+00:00",
+      "retrieval_date": "2027-01-02",
+      "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "research_start_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "publication_main_verified": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "exact_expected_parent": "0f19974efd5cc1a457f3f4a021ad9929f06d3398",
+      "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+      "factual_groups": 23,
+      "new_candidate_groups": 23,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 34,
+      "context_items": 50,
+      "reported_fact_context_items": 23,
+      "held_exception_items": 9,
+      "held_capture_metadata_positions": 19,
+      "context_kinds": {
+        "fact_requiring_other_route": 23,
+        "analysis": 5,
+        "exception": 9,
+        "presentation": 3,
+        "industry_aggregation": 3,
+        "recommendation": 3,
+        "context": 3,
+        "hypothesis": 1
+      },
+      "exact_source_revisions": 18,
+      "distinct_source_urls": 18,
+      "cross_capture_revision_stability_holds": 0,
+      "source_aliases": 18,
+      "source_no_exact_url_or_digest_match": 16,
+      "source_prior_url_or_digest_matches": 2,
+      "retained_source_pairs_screened": 966,
+      "retained_source_pointer_positions_overlapping": {
+        "pairs": 966,
+        "cross": 33386,
+        "holds": 37180
+      },
+      "retained_historical_artifacts": {
+        "observation_files": 51,
+        "observation_positions": 708,
+        "context_files": 12,
+        "context_positions": 171
+      },
+      "retained_historical_typed_axes": 4594,
+      "eligible_retained_claim_reuse": 0,
+      "existing_partial_profiles_strengthened": 2,
+      "additional_industry_role_enrichments": 1,
+      "new_unique_profiles": 0,
+      "role_only_new_profiles": 0,
+      "requirement_anchors": 140,
+      "assurance_positions": 18,
+      "enterprise_field_domains": 14,
+      "industry_field_domains": 7,
+      "counts_by_mission": {
+        "LBG": {
+          "enterprise": "Lloyds Banking Group",
+          "factual_groups": 6,
+          "new_candidate_groups": 6,
+          "revalidation_candidate_groups": 0,
+          "metric_positions": 12,
+          "context_items": 11,
+          "reported_fact_context_items": 4,
+          "exception_items": 3,
+          "exact_sources": 3,
+          "files": [
+            "2027-01-02-run-116-banking-certification-lloyds-atomic-index-source-manifest.json",
+            "2027-01-02-run-116-banking-certification-lloyds-context.json",
+            "2027-01-02-run-116-banking-certification-lloyds-handover.md",
+            "2027-01-02-run-116-banking-certification-lloyds-lint.json",
+            "2027-01-02-run-116-banking-certification-lloyds-mission.json",
+            "2027-01-02-run-116-banking-certification-lloyds-observations.json",
+            "2027-01-02-run-116-banking-certification-lloyds-requirements-and-field-gap-matrix.json",
+            "2027-01-02-run-116-banking-certification-lloyds-source-manifest.json",
+            "2027-01-02-run-116-banking-certification-lloyds-summary.json"
+          ]
+        },
+        "NWG": {
+          "enterprise": "NatWest Group",
+          "factual_groups": 12,
+          "new_candidate_groups": 12,
+          "revalidation_candidate_groups": 0,
+          "metric_positions": 12,
+          "context_items": 23,
+          "reported_fact_context_items": 16,
+          "exception_items": 2,
+          "exact_sources": 12,
+          "files": [
+            "2027-01-02-run-116-banking-certification-natwest-atomic-index-source-manifest.json",
+            "2027-01-02-run-116-banking-certification-natwest-context.json",
+            "2027-01-02-run-116-banking-certification-natwest-handover.md",
+            "2027-01-02-run-116-banking-certification-natwest-lint.json",
+            "2027-01-02-run-116-banking-certification-natwest-mission.json",
+            "2027-01-02-run-116-banking-certification-natwest-observations.json",
+            "2027-01-02-run-116-banking-certification-natwest-requirements-and-field-gap-matrix.json",
+            "2027-01-02-run-116-banking-certification-natwest-source-manifest.json",
+            "2027-01-02-run-116-banking-certification-natwest-summary.json"
+          ]
+        },
+        "UKB": {
+          "enterprise": "UK Banking",
+          "factual_groups": 5,
+          "new_candidate_groups": 5,
+          "revalidation_candidate_groups": 0,
+          "metric_positions": 10,
+          "context_items": 16,
+          "reported_fact_context_items": 3,
+          "exception_items": 4,
+          "exact_sources": 3,
+          "files": [
+            "2027-01-02-run-116-banking-certification-industry-atomic-index-source-manifest.json",
+            "2027-01-02-run-116-banking-certification-industry-context.json",
+            "2027-01-02-run-116-banking-certification-industry-handover.md",
+            "2027-01-02-run-116-banking-certification-industry-lint.json",
+            "2027-01-02-run-116-banking-certification-industry-mission.json",
+            "2027-01-02-run-116-banking-certification-industry-observations.json",
+            "2027-01-02-run-116-banking-certification-industry-requirements-and-field-gap-matrix.json",
+            "2027-01-02-run-116-banking-certification-industry-source-manifest.json",
+            "2027-01-02-run-116-banking-certification-industry-summary.json"
+          ]
+        }
+      },
+      "registered_atomic_delivery_activity_R87_through_R116": {
+        "basis": "Actual run-register candidate handoff counts of prospective atomic authoring from R87 inclusive, no extrapolation to older legacy records or unmatched status. Counts are delivery positions, not distinct or accepted claims; revalidation remains separate. R113 supplemental identity-calibration files separately retained, no double count added.",
+        "by_sector": {
+          "Banking/wider Financial Services": {
+            "runs_counted": 5,
+            "new_candidate_groups": 74,
+            "revalidation_candidate_groups": 8,
+            "factual_groups": 82,
+            "metric_positions": 348,
+            "context_items": 221,
+            "context_only_runs": 1
+          },
+          "Commercial Aviation": {
+            "runs_counted": 5,
+            "new_candidate_groups": 83,
+            "revalidation_candidate_groups": 7,
+            "factual_groups": 90,
+            "metric_positions": 356,
+            "context_items": 282,
+            "context_only_runs": 1
+          },
+          "Central Government": {
+            "runs_counted": 5,
+            "new_candidate_groups": 194,
+            "revalidation_candidate_groups": 89,
+            "factual_groups": 283,
+            "metric_positions": 1550,
+            "context_items": 287,
+            "context_only_runs": 0
+          },
+          "Energy & Utilities": {
+            "runs_counted": 5,
+            "new_candidate_groups": 171,
+            "revalidation_candidate_groups": 16,
+            "factual_groups": 187,
+            "metric_positions": 519,
+            "context_items": 276,
+            "context_only_runs": 0
+          },
+          "Technology": {
+            "runs_counted": 5,
+            "new_candidate_groups": 60,
+            "revalidation_candidate_groups": 10,
+            "factual_groups": 70,
+            "metric_positions": 81,
+            "context_items": 307,
+            "context_only_runs": 0
+          },
+          "Telecommunications": {
+            "runs_counted": 5,
+            "new_candidate_groups": 27,
+            "revalidation_candidate_groups": 0,
+            "factual_groups": 27,
+            "metric_positions": 27,
+            "context_items": 304,
+            "context_only_runs": 2
+          }
+        }
+      },
+      "handover": "2027-01-02-run-116-banking-certification-handover.md",
+      "source_manifest": "2027-01-02-run-116-banking-certification-source-manifest.json",
+      "retained_inventory": "2027-01-02-run-116-banking-certification-retained-inventory.json",
+      "requirements_matrix": "2027-01-02-run-116-banking-certification-requirements-and-field-gap-matrix.json",
+      "candidate_delta": "2027-01-02-run-116-banking-certification-candidate-delta-index.json",
+      "authoring_qa": "2027-01-02-run-116-banking-certification-authoring-qa.json",
+      "qualification": "Three prospective pinned authoring shape-validated candidate handoffs; independent review pending. No certified/accepted coverage inferred. Prior unique research/deep-partial counts retained without adding names.",
+      "next": "2 January 01:00 Aviation; Banking returns 2 January 06:00; ongoing hourly, no fixed end."
+    },
+    "deep_partial_candidates_after_run_116": 68
   },
   "waves": [
     {
@@ -27985,13 +28180,13 @@
       ]
     }
   ],
-  "next_wave": "Wave 7 ongoing — 2 January 00:00 Banking/wider Financial Services (official Source priority); hourly rotation, no fixed end.",
+  "next_wave": "Wave 7 ongoing — 2 January 01:00 Commercial Aviation; hourly rotation, no fixed end.",
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 115,
+  "run_index": 116,
   "latest_verified_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
-  "branch_expected_parent": "6b3d16198a6da868aefe9294e7a31defcade6c82",
+  "branch_expected_parent": "0f19974efd5cc1a457f3f4a021ad9929f06d3398",
   "run_history": [
     {
       "run_index": 1,
@@ -29591,6 +29786,22 @@
       "prior_run_status": "22:00 completed 2027-01-01T22:19:46.463040Z; sole exposed current at preflight",
       "capture_ledger": "2027-01-01-run-115-telecommunications-certification-source-manifest.json",
       "allocation_index": 95,
+      "ongoing_owner_direction": "1 Jan ongoing hourly, no fixed end or total opportunity cap"
+    },
+    {
+      "run_index": 116,
+      "date": "2027-01-02",
+      "wave": 7,
+      "kind": "00:00 Banking/wider Financial Services certification-led depth Lloyds, NatWest and official HMRC industry liabilities",
+      "status": "candidate research delivered upon verified exact lease; 3 pinned shape validations; independent review pending",
+      "main_verified": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+      "expected_parent": "0f19974efd5cc1a457f3f4a021ad9929f06d3398",
+      "calibration_planning_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only",
+      "prior_run_status": "23:00 completed 2027-01-01T23:19:44.363787Z; sole exposed current at preflight",
+      "capture_ledger": "2027-01-02-run-116-banking-certification-source-manifest.json",
+      "allocation_index": 96,
       "ongoing_owner_direction": "1 Jan ongoing hourly, no fixed end or total opportunity cap"
     }
   ],
@@ -31414,13 +31625,90 @@
             ]
           }
         }
+      },
+      {
+        "scheduled_for": "2027-01-02T00:00:00+00:00",
+        "allocated_sector": "Banking/wider Financial Services",
+        "research_run_index": 116,
+        "research_delivery": "candidate research delivery upon verified exact lease; independent review pending; 3 pinned authoring shapes valid",
+        "scheduler_status_at_recording": "in_progress; current scheduler completion not assumed",
+        "collision": "none exposed at preflight; exact expected-head lease required",
+        "current_certification_assessment": "Trusted accepted independent current readback unavailable; gap-led; no certification inference",
+        "counts_by_mission": {
+          "LBG": {
+            "enterprise": "Lloyds Banking Group",
+            "factual_groups": 6,
+            "new_candidate_groups": 6,
+            "revalidation_candidate_groups": 0,
+            "metric_positions": 12,
+            "context_items": 11,
+            "reported_fact_context_items": 4,
+            "exception_items": 3,
+            "exact_sources": 3,
+            "files": [
+              "2027-01-02-run-116-banking-certification-lloyds-atomic-index-source-manifest.json",
+              "2027-01-02-run-116-banking-certification-lloyds-context.json",
+              "2027-01-02-run-116-banking-certification-lloyds-handover.md",
+              "2027-01-02-run-116-banking-certification-lloyds-lint.json",
+              "2027-01-02-run-116-banking-certification-lloyds-mission.json",
+              "2027-01-02-run-116-banking-certification-lloyds-observations.json",
+              "2027-01-02-run-116-banking-certification-lloyds-requirements-and-field-gap-matrix.json",
+              "2027-01-02-run-116-banking-certification-lloyds-source-manifest.json",
+              "2027-01-02-run-116-banking-certification-lloyds-summary.json"
+            ]
+          },
+          "NWG": {
+            "enterprise": "NatWest Group",
+            "factual_groups": 12,
+            "new_candidate_groups": 12,
+            "revalidation_candidate_groups": 0,
+            "metric_positions": 12,
+            "context_items": 23,
+            "reported_fact_context_items": 16,
+            "exception_items": 2,
+            "exact_sources": 12,
+            "files": [
+              "2027-01-02-run-116-banking-certification-natwest-atomic-index-source-manifest.json",
+              "2027-01-02-run-116-banking-certification-natwest-context.json",
+              "2027-01-02-run-116-banking-certification-natwest-handover.md",
+              "2027-01-02-run-116-banking-certification-natwest-lint.json",
+              "2027-01-02-run-116-banking-certification-natwest-mission.json",
+              "2027-01-02-run-116-banking-certification-natwest-observations.json",
+              "2027-01-02-run-116-banking-certification-natwest-requirements-and-field-gap-matrix.json",
+              "2027-01-02-run-116-banking-certification-natwest-source-manifest.json",
+              "2027-01-02-run-116-banking-certification-natwest-summary.json"
+            ]
+          },
+          "UKB": {
+            "enterprise": "UK Banking",
+            "factual_groups": 5,
+            "new_candidate_groups": 5,
+            "revalidation_candidate_groups": 0,
+            "metric_positions": 10,
+            "context_items": 16,
+            "reported_fact_context_items": 3,
+            "exception_items": 4,
+            "exact_sources": 3,
+            "files": [
+              "2027-01-02-run-116-banking-certification-industry-atomic-index-source-manifest.json",
+              "2027-01-02-run-116-banking-certification-industry-context.json",
+              "2027-01-02-run-116-banking-certification-industry-handover.md",
+              "2027-01-02-run-116-banking-certification-industry-lint.json",
+              "2027-01-02-run-116-banking-certification-industry-mission.json",
+              "2027-01-02-run-116-banking-certification-industry-observations.json",
+              "2027-01-02-run-116-banking-certification-industry-requirements-and-field-gap-matrix.json",
+              "2027-01-02-run-116-banking-certification-industry-source-manifest.json",
+              "2027-01-02-run-116-banking-certification-industry-summary.json"
+            ]
+          }
+        }
       }
     ],
     "table": [
       {
         "industry": "Banking/wider Financial Services",
-        "planned_due_as_of_current_slot": 16,
-        "candidate_delivered_in_slot": 16,
+        "planned_due_as_of_current_slot": 17,
+        "candidate_delivered_in_slot": 17,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0,
@@ -31539,6 +31827,12 @@
         "scheduled_for": "2027-01-01T22:00:00+00:00",
         "scheduler_status": "completed",
         "completed_at": "2027-01-01T22:19:46.463040Z"
+      },
+      {
+        "run_index": 115,
+        "scheduled_for": "2027-01-01T23:00:00+00:00",
+        "scheduler_status": "completed",
+        "completed_at": "2027-01-01T23:19:44.363787Z"
       }
     ]
   }

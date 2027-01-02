@@ -1,0 +1,3977 @@
+{
+  "run_index": 116,
+  "mission_id": "R116-NWG-gap-closure",
+  "slot_local": "2027-01-02T00:00:00+00:00",
+  "current_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "expected_parent": "0f19974efd5cc1a457f3f4a021ad9929f06d3398",
+  "authoring_contract": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "sources": [
+    {
+      "source_id": "R116-NWG-S-D23-LAND",
+      "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2023",
+      "sha256": "6038c73b862cbf7f7a3f27e6b9c1afb472786cf6dc5e285485f3d622ce29851a",
+      "bytes": 72972,
+      "publisher": "Department for Business and Trade",
+      "title": "COVID-19 loan guarantee schemes repayment data: December 2023",
+      "document_date": "2024-02-29",
+      "document_date_basis": "Official GOV.UK release published date, date of companion/landing last update separately if displayed; workbook title is scheme performance as at stated snapshot date.",
+      "companion_last_update": "2024-05-24",
+      "reporting_period": "2023-12-31",
+      "data_extraction_date": "2024-01-16",
+      "scope": "Official release metadata and original ODS attachment link",
+      "locators": "Documents > direct ODS attachment; From, Published, Last updated; GOV.UK footer OGL v3.0",
+      "retrieval_date": "2027-01-02",
+      "revision_basis": "Two direct HTTP 200 captures at exact clean URL with matching SHA-256; no redirect, query or fragment, not an externally trusted historical checksum. Exact bytes parsed locally.",
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Official public statistical original for independent review under #841 comment 8284644052; exact Source owner category, rights, purpose, audience, operation and lifecycle decision remains independent. No LINK, STORE, EXTRACT or publication asserted.",
+      "rights_assessment": "GOV.UK release landing footer and companion publication copyright statement explicitly Open Government Licence v3.0 except otherwise stated; this ODS is the published official aggregate lender-level scheme dataset linked directly by landing page and companion. Exclude identified third-party copyrighted material and protected issuer content; only official table facts and paraphrases, no raw source copies. Research candidate, independent exact Source policy/applicability and operations pending.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Exact candidate revision only; currentness, supersession, withdrawal and source-operation review open. No external prior hash match, no drift within retrieval. Earlier reporting snapshots are historical, not current route certification.",
+      "limitations": "Scheme portal data from accredited lenders, not real-time or continuously verified against lender books; corrections and removals can revise cumulative scheme exposures. BBLS on-schedule balance is projected from available amortisation information, CBILS/CLBILS actual remaining principal basis. Arrears differences not comparable across lenders. Suspected fraud flagged is not proven fraud. Scheme-specific lender rows do not report a unique customer count, bank income, balance sheet, UK-wide GVA or group/subgroup accounts.",
+      "transport": [
+        {
+          "transport": "200 https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2023 72972",
+          "returncode": 0,
+          "sha256": "6038c73b862cbf7f7a3f27e6b9c1afb472786cf6dc5e285485f3d622ce29851a",
+          "bytes": 72972
+        },
+        {
+          "transport": "200 https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2023 72972",
+          "returncode": 0,
+          "sha256": "6038c73b862cbf7f7a3f27e6b9c1afb472786cf6dc5e285485f3d622ce29851a",
+          "bytes": 72972
+        }
+      ],
+      "prior_screen": {
+        "literal_url_or_sha256_matches": 0,
+        "scanned": "r116-screen/pairs.jsonl, cross.jsonl, holds.jsonl; exact historic/source and hold positions. 63 Banking historical artefacts. Independent actual novelty/binding remains open."
+      }
+    },
+    {
+      "source_id": "R116-NWG-S-D23-DEF",
+      "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2023/covid-19-loan-guarantee-schemes-performance-data-as-at-31-december-2023",
+      "sha256": "16c77649899de9f5f3ef9fd05fb880a1dfc6ef64e3c924693541ef2cb8ef1031",
+      "bytes": 131937,
+      "publisher": "Department for Business and Trade",
+      "title": "COVID-19 loan guarantee schemes performance data as at 31 December 2023",
+      "document_date": "2024-02-29",
+      "document_date_basis": "Official GOV.UK release published date, date of companion/landing last update separately if displayed; workbook title is scheme performance as at stated snapshot date.",
+      "companion_last_update": "2024-05-24",
+      "reporting_period": "2023-12-31",
+      "data_extraction_date": "2024-01-16",
+      "scope": "Official data definitions, provenance and limitations; all lender schemes",
+      "locators": "Copyright/OGL paragraph; sections 2.1, 2.2 and 6; section 8 Definitions: % of drawn value, loan values, scheme portal, settlement, fully repaid; section 9 Limitations and further considerations",
+      "retrieval_date": "2027-01-02",
+      "revision_basis": "Two direct HTTP 200 captures at exact clean URL with matching SHA-256; no redirect, query or fragment, not an externally trusted historical checksum. Exact bytes parsed locally.",
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Official public statistical original for independent review under #841 comment 8284644052; exact Source owner category, rights, purpose, audience, operation and lifecycle decision remains independent. No LINK, STORE, EXTRACT or publication asserted.",
+      "rights_assessment": "GOV.UK release landing footer and companion publication copyright statement explicitly Open Government Licence v3.0 except otherwise stated; this ODS is the published official aggregate lender-level scheme dataset linked directly by landing page and companion. Exclude identified third-party copyrighted material and protected issuer content; only official table facts and paraphrases, no raw source copies. Research candidate, independent exact Source policy/applicability and operations pending.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Exact candidate revision only; currentness, supersession, withdrawal and source-operation review open. No external prior hash match, no drift within retrieval. Earlier reporting snapshots are historical, not current route certification.",
+      "limitations": "Scheme portal data from accredited lenders, not real-time or continuously verified against lender books; corrections and removals can revise cumulative scheme exposures. BBLS on-schedule balance is projected from available amortisation information, CBILS/CLBILS actual remaining principal basis. Arrears differences not comparable across lenders. Suspected fraud flagged is not proven fraud. Scheme-specific lender rows do not report a unique customer count, bank income, balance sheet, UK-wide GVA or group/subgroup accounts.",
+      "transport": [
+        {
+          "transport": "200 https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2023/covid-19-loan-guarantee-schemes-performance-data-as-at-31-december-2023 131937",
+          "returncode": 0,
+          "sha256": "16c77649899de9f5f3ef9fd05fb880a1dfc6ef64e3c924693541ef2cb8ef1031",
+          "bytes": 131937
+        },
+        {
+          "transport": "200 https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2023/covid-19-loan-guarantee-schemes-performance-data-as-at-31-december-2023 131937",
+          "returncode": 0,
+          "sha256": "16c77649899de9f5f3ef9fd05fb880a1dfc6ef64e3c924693541ef2cb8ef1031",
+          "bytes": 131937
+        }
+      ],
+      "prior_screen": {
+        "literal_url_or_sha256_matches": 0,
+        "scanned": "r116-screen/pairs.jsonl, cross.jsonl, holds.jsonl; exact historic/source and hold positions. 63 Banking historical artefacts. Independent actual novelty/binding remains open."
+      }
+    },
+    {
+      "source_id": "R116-NWG-S-D23-ODS",
+      "url": "https://assets.publishing.service.gov.uk/media/65cf6842e1bdec001132228a/COVID_Loans_Data_Dec_2023.ods",
+      "sha256": "d947973dd02d359bc00801e7fe14dfadf6fb4706c8b1436fa1e32796172ba9a0",
+      "bytes": 66517,
+      "publisher": "Department for Business and Trade",
+      "title": "COVID-19 loan guarantee schemes performance data as at 2023-12-31",
+      "document_date": "2024-02-29",
+      "document_date_basis": "Official GOV.UK release published date, date of companion/landing last update separately if displayed; workbook title is scheme performance as at stated snapshot date.",
+      "companion_last_update": "2024-05-24",
+      "reporting_period": "2023-12-31",
+      "data_extraction_date": "2024-01-16",
+      "scope": "UK COVID-19 guarantee scheme lender portfolio snapshots, reported lender identity NatWest Group plc, individual programmes only",
+      "locators": "Sheet Contents A1/A2; Tables 1–4 NatWest Group plc row 21; Tables 6–9 row 81; Tables 10–12 row 16. Selected exact percentage cells and row displays below.",
+      "retrieval_date": "2027-01-02",
+      "revision_basis": "Two direct HTTP 200 captures at exact clean URL with matching SHA-256; no redirect, query or fragment, not an externally trusted historical checksum. Exact bytes parsed locally.",
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Official public statistical original for independent review under #841 comment 8284644052; exact Source owner category, rights, purpose, audience, operation and lifecycle decision remains independent. No LINK, STORE, EXTRACT or publication asserted.",
+      "rights_assessment": "GOV.UK release landing footer and companion publication copyright statement explicitly Open Government Licence v3.0 except otherwise stated; this ODS is the published official aggregate lender-level scheme dataset linked directly by landing page and companion. Exclude identified third-party copyrighted material and protected issuer content; only official table facts and paraphrases, no raw source copies. Research candidate, independent exact Source policy/applicability and operations pending.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Exact candidate revision only; currentness, supersession, withdrawal and source-operation review open. No external prior hash match, no drift within retrieval. Earlier reporting snapshots are historical, not current route certification.",
+      "limitations": "Scheme portal data from accredited lenders, not real-time or continuously verified against lender books; corrections and removals can revise cumulative scheme exposures. BBLS on-schedule balance is projected from available amortisation information, CBILS/CLBILS actual remaining principal basis. Arrears differences not comparable across lenders. Suspected fraud flagged is not proven fraud. Scheme-specific lender rows do not report a unique customer count, bank income, balance sheet, UK-wide GVA or group/subgroup accounts.",
+      "transport": [
+        {
+          "transport": "200 https://assets.publishing.service.gov.uk/media/65cf6842e1bdec001132228a/COVID_Loans_Data_Dec_2023.ods 66517",
+          "returncode": 0,
+          "sha256": "d947973dd02d359bc00801e7fe14dfadf6fb4706c8b1436fa1e32796172ba9a0",
+          "bytes": 66517
+        },
+        {
+          "transport": "200 https://assets.publishing.service.gov.uk/media/65cf6842e1bdec001132228a/COVID_Loans_Data_Dec_2023.ods 66517",
+          "returncode": 0,
+          "sha256": "d947973dd02d359bc00801e7fe14dfadf6fb4706c8b1436fa1e32796172ba9a0",
+          "bytes": 66517
+        }
+      ],
+      "prior_screen": {
+        "literal_url_or_sha256_matches": 0,
+        "scanned": "r116-screen/pairs.jsonl, cross.jsonl, holds.jsonl; exact historic/source and hold positions. 63 Banking historical artefacts. Independent actual novelty/binding remains open."
+      },
+      "licence_support": {
+        "landing_source_id": "R116-NWG-S-D23-LAND",
+        "companion_source_id": "R116-NWG-S-D23-DEF",
+        "qualification": "Third party copyright exclusion confirmed, no specific separate third-party copyright statement identified for government-authored data table; independent check of source category/authority pending."
+      },
+      "qualifying_exact_original_selectors": [
+        {
+          "group_id": "R116-NWG-D23-BBLS",
+          "metric": "market_share",
+          "selector": "Table_3!D21",
+          "table_title_cell": "A1",
+          "table_title": "Table 3: Detailed loan status by lender – BBLS (including suspected fraud) as at 31st December 2023",
+          "row_label_cell": "A21",
+          "reported_row_label": "NatWest Group plc",
+          "column_header_cell": "D3",
+          "column_header": "Proportion of drawn BBLS value (%)",
+          "original_display_unit": "percent (%)",
+          "original_display_value": "19.14%",
+          "original_office_value": "0.19140705276579978",
+          "original_office_value_type": "percentage",
+          "original_style": "ce60",
+          "denominator": "All lenders total drawn value in named scheme; official definition in R116-NWG-S-D23-DEF",
+          "reporting_date": "2023-12-31",
+          "canonical_scope": "UK Bounce Back Loan Scheme (BBLS) lending portfolio; reported accredited lender NatWest Group plc",
+          "basis": "Scheme portal lender share of total drawn value, reported as-at snapshot at displayed precision; denominator: total drawn value of all lenders in BBLS"
+        },
+        {
+          "group_id": "R116-NWG-D23-CBILS",
+          "metric": "market_share",
+          "selector": "Table_8!D81",
+          "table_title_cell": "A1",
+          "table_title": "Table 8: Detailed loan status by lender – CBILS (including suspected fraud) as at 31st December 2023",
+          "row_label_cell": "A81",
+          "reported_row_label": "NatWest Group plc",
+          "column_header_cell": "D3",
+          "column_header": "Proportion of drawn CBILS value (%)",
+          "original_display_unit": "percent (%)",
+          "original_display_value": "17.44%",
+          "original_office_value": "0.17444575922544842",
+          "original_office_value_type": "percentage",
+          "original_style": "ce111",
+          "denominator": "All lenders total drawn value in named scheme; official definition in R116-NWG-S-D23-DEF",
+          "reporting_date": "2023-12-31",
+          "canonical_scope": "UK Coronavirus Business Interruption Loan Scheme (CBILS) lending portfolio; reported accredited lender NatWest Group plc",
+          "basis": "Scheme portal lender share of total drawn value, reported as-at snapshot at displayed precision; denominator: total drawn value of all lenders in CBILS"
+        },
+        {
+          "group_id": "R116-NWG-D23-CLBILS",
+          "metric": "market_share",
+          "selector": "Table_12!D16",
+          "table_title_cell": "A1",
+          "table_title": "Table 12: Detailed loan status by lender – CLBILS (including suspected fraud) as at 31st December 2023",
+          "row_label_cell": "A16",
+          "reported_row_label": "NatWest Group plc",
+          "column_header_cell": "D3",
+          "column_header": "Proportion of drawn CLBILS value (%)",
+          "original_display_unit": "percent (%)",
+          "original_display_value": "31.66%",
+          "original_office_value": "0.31664845714679296",
+          "original_office_value_type": "percentage",
+          "original_style": "ce60",
+          "denominator": "All lenders total drawn value in named scheme; official definition in R116-NWG-S-D23-DEF",
+          "reporting_date": "2023-12-31",
+          "canonical_scope": "UK Coronavirus Large Business Interruption Loan Scheme (CLBILS) lending portfolio; reported accredited lender NatWest Group plc",
+          "basis": "Scheme portal lender share of total drawn value, reported as-at snapshot at displayed precision; denominator: total drawn value of all lenders in CLBILS"
+        }
+      ],
+      "retained_context_exact_rows": [
+        {
+          "worksheet": "Table_1",
+          "table_title": "Table 1: Furthest life event values for BBLS lending as at 31st December 2023",
+          "reported_lender": "NatWest Group plc",
+          "row": 21,
+          "source_period": "2023-12-31",
+          "row_values": [
+            {
+              "cell": "A21",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce23"
+            },
+            {
+              "cell": "B21",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "3,418.04",
+              "original_office_value": "3418.0439895099998",
+              "original_office_value_type": "float",
+              "style": "ce24"
+            },
+            {
+              "cell": "C21",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "183.60",
+              "original_office_value": "183.59507460999998",
+              "original_office_value_type": "float",
+              "style": "ce25"
+            },
+            {
+              "cell": "D21",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "100.42",
+              "original_office_value": "100.41761072",
+              "original_office_value_type": "float",
+              "style": "ce25"
+            },
+            {
+              "cell": "E21",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "87.29",
+              "original_office_value": "87.29387718000001",
+              "original_office_value_type": "float",
+              "style": "ce26"
+            },
+            {
+              "cell": "F21",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "1,203.96",
+              "original_office_value": "1203.96240584",
+              "original_office_value_type": "float",
+              "style": "ce24"
+            },
+            {
+              "cell": "G21",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "1,224.38",
+              "original_office_value": "1224.3834529999999",
+              "original_office_value_type": "float",
+              "style": "ce25"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_2",
+          "table_title": "Table 2: Furthest life event volumes (number of facilities) for BBLS lending as at 31st December 2023",
+          "reported_lender": "NatWest Group plc",
+          "row": 21,
+          "source_period": "2023-12-31",
+          "row_values": [
+            {
+              "cell": "A21",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce23"
+            },
+            {
+              "cell": "B21",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding volume On Schedule",
+              "original_as_displayed": "194,860",
+              "original_office_value": "194860",
+              "original_office_value_type": "float",
+              "style": "ce43"
+            },
+            {
+              "cell": "C21",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding volume Arrears",
+              "original_as_displayed": "7,870",
+              "original_office_value": "7870",
+              "original_office_value_type": "float",
+              "style": "ce44"
+            },
+            {
+              "cell": "D21",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding volume Defaulted",
+              "original_as_displayed": "4,367",
+              "original_office_value": "4367",
+              "original_office_value_type": "float",
+              "style": "ce44"
+            },
+            {
+              "cell": "E21",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding volume Claimed",
+              "original_as_displayed": "3,523",
+              "original_office_value": "3523",
+              "original_office_value_type": "float",
+              "style": "ce45"
+            },
+            {
+              "cell": "F21",
+              "column_heading_cell": "F3",
+              "column_heading": "Final volume Settled",
+              "original_as_displayed": "43,420",
+              "original_office_value": "43420",
+              "original_office_value_type": "float",
+              "style": "ce43"
+            },
+            {
+              "cell": "G21",
+              "column_heading_cell": "G3",
+              "column_heading": "Final volume Fully Repaid",
+              "original_as_displayed": "37,850",
+              "original_office_value": "37850",
+              "original_office_value_type": "float",
+              "style": "ce44"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_3",
+          "table_title": "Table 3: Detailed loan status by lender – BBLS (including suspected fraud) as at 31st December 2023",
+          "reported_lender": "NatWest Group plc",
+          "row": 21,
+          "source_period": "2023-12-31",
+          "row_values": [
+            {
+              "cell": "A21",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce62"
+            },
+            {
+              "cell": "B21",
+              "column_heading_cell": "B3",
+              "column_heading": "Number of facilities",
+              "original_as_displayed": "291,890",
+              "original_office_value": "291890",
+              "original_office_value_type": "float",
+              "style": "ce63"
+            },
+            {
+              "cell": "C21",
+              "column_heading_cell": "C3",
+              "column_heading": "Drawn value (£m)",
+              "original_as_displayed": "8,918.14",
+              "original_office_value": "8918.1401430000005",
+              "original_office_value_type": "float",
+              "style": "ce64"
+            },
+            {
+              "cell": "D21",
+              "column_heading_cell": "D3",
+              "column_heading": "Proportion of drawn BBLS value (%)",
+              "original_as_displayed": "19.14%",
+              "original_office_value": "0.19140705276579978",
+              "original_office_value_type": "percentage",
+              "style": "ce60"
+            },
+            {
+              "cell": "E21",
+              "column_heading_cell": "E3",
+              "column_heading": "Suspected fraud value (£m) [Note 1]",
+              "original_as_displayed": "172.22",
+              "original_office_value": "172.21911",
+              "original_office_value_type": "float",
+              "style": "ce59"
+            },
+            {
+              "cell": "F21",
+              "column_heading_cell": "F3",
+              "column_heading": "Suspected fraud as proportion of drawn BBLS value (%) [Note 2]",
+              "original_as_displayed": "1.93%",
+              "original_office_value": "1.9311101556884334E-2",
+              "original_office_value_type": "percentage",
+              "style": "ce60"
+            },
+            {
+              "cell": "G21",
+              "column_heading_cell": "G3",
+              "column_heading": "Claimed value (reason “fraud”) (£m) [Note 1]",
+              "original_as_displayed": "103.12",
+              "original_office_value": "103.11677867999995",
+              "original_office_value_type": "float",
+              "style": "ce61"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_4",
+          "table_title": "Table 4: BBLS outstanding amount/final amount at furthest life event for facilities with suspected fraud flags [Note 3] as at 31st December 2023",
+          "reported_lender": "NatWest Group plc",
+          "row": 21,
+          "source_period": "2023-12-31",
+          "row_values": [
+            {
+              "cell": "A21",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce90"
+            },
+            {
+              "cell": "B21",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "3.50",
+              "original_office_value": "3.49751477",
+              "original_office_value_type": "float",
+              "style": "ce86"
+            },
+            {
+              "cell": "C21",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "8.21",
+              "original_office_value": "8.2103894699999991",
+              "original_office_value_type": "float",
+              "style": "ce87"
+            },
+            {
+              "cell": "D21",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "1.91",
+              "original_office_value": "1.9097711899999998",
+              "original_office_value_type": "float",
+              "style": "ce87"
+            },
+            {
+              "cell": "E21",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "5.49",
+              "original_office_value": "5.4896530700000001",
+              "original_office_value_type": "float",
+              "style": "ce88"
+            },
+            {
+              "cell": "F21",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "108.83",
+              "original_office_value": "108.83499284",
+              "original_office_value_type": "float",
+              "style": "ce86"
+            },
+            {
+              "cell": "G21",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "20.63",
+              "original_office_value": "20.630852999999998",
+              "original_office_value_type": "float",
+              "style": "ce89"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_6",
+          "table_title": "Table 6: Furthest life event values for CBILS lending as at 31st December 2023",
+          "reported_lender": "NatWest Group plc",
+          "row": 81,
+          "source_period": "2023-12-31",
+          "row_values": [
+            {
+              "cell": "A81",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce131"
+            },
+            {
+              "cell": "B81",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "1,325.68",
+              "original_office_value": "1325.68300159",
+              "original_office_value_type": "float",
+              "style": "ce86"
+            },
+            {
+              "cell": "C81",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "24.11",
+              "original_office_value": "24.105815389999997",
+              "original_office_value_type": "float",
+              "style": "ce87"
+            },
+            {
+              "cell": "D81",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "13.19",
+              "original_office_value": "13.189663080000001",
+              "original_office_value_type": "float",
+              "style": "ce87"
+            },
+            {
+              "cell": "E81",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "13.84",
+              "original_office_value": "13.8386561",
+              "original_office_value_type": "float",
+              "style": "ce88"
+            },
+            {
+              "cell": "F81",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "88.49",
+              "original_office_value": "88.485912859999999",
+              "original_office_value_type": "float",
+              "style": "ce132"
+            },
+            {
+              "cell": "G81",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "1,637.25",
+              "original_office_value": "1637.2477289999999",
+              "original_office_value_type": "float",
+              "style": "ce133"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_7",
+          "table_title": "Table 7: Furthest life event volumes (number of facilities) for CBILS lending as at 31st December 2023",
+          "reported_lender": "NatWest Group plc",
+          "row": 81,
+          "source_period": "2023-12-31",
+          "row_values": [
+            {
+              "cell": "A81",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce131"
+            },
+            {
+              "cell": "B81",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding volume On Schedule",
+              "original_as_displayed": "9,047",
+              "original_office_value": "9047",
+              "original_office_value_type": "float",
+              "style": "ce145"
+            },
+            {
+              "cell": "C81",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding volume Arrears",
+              "original_as_displayed": "178",
+              "original_office_value": "178",
+              "original_office_value_type": "float",
+              "style": "ce146"
+            },
+            {
+              "cell": "D81",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding volume Defaulted",
+              "original_as_displayed": "102",
+              "original_office_value": "102",
+              "original_office_value_type": "float",
+              "style": "ce146"
+            },
+            {
+              "cell": "E81",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding volume Claimed",
+              "original_as_displayed": "104",
+              "original_office_value": "104",
+              "original_office_value_type": "float",
+              "style": "ce147"
+            },
+            {
+              "cell": "F81",
+              "column_heading_cell": "F3",
+              "column_heading": "Final volume Settled",
+              "original_as_displayed": "659",
+              "original_office_value": "659",
+              "original_office_value_type": "float",
+              "style": "ce148"
+            },
+            {
+              "cell": "G81",
+              "column_heading_cell": "G3",
+              "column_heading": "Final volume Fully Repaid",
+              "original_as_displayed": "6,501",
+              "original_office_value": "6501",
+              "original_office_value_type": "float",
+              "style": "ce149"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_8",
+          "table_title": "Table 8: Detailed loan status by lender – CBILS (including suspected fraud) as at 31st December 2023",
+          "reported_lender": "NatWest Group plc",
+          "row": 81,
+          "source_period": "2023-12-31",
+          "row_values": [
+            {
+              "cell": "A81",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce163"
+            },
+            {
+              "cell": "B81",
+              "column_heading_cell": "B3",
+              "column_heading": "Number of facilities",
+              "original_as_displayed": "16,591",
+              "original_office_value": "16591",
+              "original_office_value_type": "float",
+              "style": "ce146"
+            },
+            {
+              "cell": "C81",
+              "column_heading_cell": "C3",
+              "column_heading": "Drawn value (£m)",
+              "original_as_displayed": "4,508.13",
+              "original_office_value": "4508.126037",
+              "original_office_value_type": "float",
+              "style": "ce87"
+            },
+            {
+              "cell": "D81",
+              "column_heading_cell": "D3",
+              "column_heading": "Proportion of drawn CBILS value (%)",
+              "original_as_displayed": "17.44%",
+              "original_office_value": "0.17444575922544842",
+              "original_office_value_type": "percentage",
+              "style": "ce111"
+            },
+            {
+              "cell": "E81",
+              "column_heading_cell": "E3",
+              "column_heading": "Suspected fraud value (£m) [Note 6]",
+              "original_as_displayed": "6.53",
+              "original_office_value": "6.5290010000000001",
+              "original_office_value_type": "float",
+              "style": "ce87"
+            },
+            {
+              "cell": "F81",
+              "column_heading_cell": "F3",
+              "column_heading": "Suspected fraud as proportion of drawn CBILS value (%) [Note 7]",
+              "original_as_displayed": "0.14%",
+              "original_office_value": "1.4482738384894007E-3",
+              "original_office_value_type": "percentage",
+              "style": "ce162"
+            },
+            {
+              "cell": "G81",
+              "column_heading_cell": "G3",
+              "column_heading": "Claimed value (reason “fraud”) (£m) [Note 6]",
+              "original_as_displayed": "2.23",
+              "original_office_value": "2.22602704",
+              "original_office_value_type": "float",
+              "style": "ce133"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_9",
+          "table_title": "Table 9: CBILS outstanding amount/final amount at furthest life event for facilities with suspected fraud flags [Note 8] as at 31st December 2023",
+          "reported_lender": "NatWest Group plc",
+          "row": 81,
+          "source_period": "2023-12-31",
+          "row_values": [
+            {
+              "cell": "A81",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce131"
+            },
+            {
+              "cell": "B81",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "0.74",
+              "original_office_value": "0.73671731000000007",
+              "original_office_value_type": "float",
+              "style": "ce86"
+            },
+            {
+              "cell": "C81",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "0.70",
+              "original_office_value": "0.70453015000000008",
+              "original_office_value_type": "float",
+              "style": "ce87"
+            },
+            {
+              "cell": "D81",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "0.54",
+              "original_office_value": "0.53670412000000001",
+              "original_office_value_type": "float",
+              "style": "ce87"
+            },
+            {
+              "cell": "E81",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "0.06",
+              "original_office_value": "6.4000000000000001E-2",
+              "original_office_value_type": "float",
+              "style": "ce88"
+            },
+            {
+              "cell": "F81",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "2.21",
+              "original_office_value": "2.2057552599999997",
+              "original_office_value_type": "float",
+              "style": "ce132"
+            },
+            {
+              "cell": "G81",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce133"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_10",
+          "table_title": "Table 10: Furthest life event values for CLBILS lending as at 31st December 2023",
+          "reported_lender": "NatWest Group plc",
+          "row": 16,
+          "source_period": "2023-12-31",
+          "row_values": [
+            {
+              "cell": "A16",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce170"
+            },
+            {
+              "cell": "B16",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "73.47",
+              "original_office_value": "73.470877540000004",
+              "original_office_value_type": "float",
+              "style": "ce24"
+            },
+            {
+              "cell": "C16",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce25"
+            },
+            {
+              "cell": "D16",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce25"
+            },
+            {
+              "cell": "E16",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "5.73",
+              "original_office_value": "5.7310721999999998",
+              "original_office_value_type": "float",
+              "style": "ce26"
+            },
+            {
+              "cell": "F16",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "0.23",
+              "original_office_value": "0.22657014",
+              "original_office_value_type": "float",
+              "style": "ce24"
+            },
+            {
+              "cell": "G16",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "1,341.08",
+              "original_office_value": "1341.0784356600002",
+              "original_office_value_type": "float",
+              "style": "ce25"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_11",
+          "table_title": "Table 11: Furthest life event volumes (number of facilities) for CLBILS lending as at 31st December 2023",
+          "reported_lender": "NatWest Group plc",
+          "row": 16,
+          "source_period": "2023-12-31",
+          "row_values": [
+            {
+              "cell": "A16",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce170"
+            },
+            {
+              "cell": "B16",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding volume On Schedule",
+              "original_as_displayed": "19",
+              "original_office_value": "19",
+              "original_office_value_type": "float",
+              "style": "ce43"
+            },
+            {
+              "cell": "C16",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding volume Arrears",
+              "original_as_displayed": "0",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce44"
+            },
+            {
+              "cell": "D16",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding volume Defaulted",
+              "original_as_displayed": "0",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce44"
+            },
+            {
+              "cell": "E16",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding volume Claimed",
+              "original_as_displayed": "1",
+              "original_office_value": "1",
+              "original_office_value_type": "float",
+              "style": "ce45"
+            },
+            {
+              "cell": "F16",
+              "column_heading_cell": "F3",
+              "column_heading": "Final volume Settled",
+              "original_as_displayed": "1",
+              "original_office_value": "1",
+              "original_office_value_type": "float",
+              "style": "ce43"
+            },
+            {
+              "cell": "G16",
+              "column_heading_cell": "G3",
+              "column_heading": "Final volume Fully Repaid",
+              "original_as_displayed": "223",
+              "original_office_value": "223",
+              "original_office_value_type": "float",
+              "style": "ce44"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_12",
+          "table_title": "Table 12: Detailed loan status by lender – CLBILS (including suspected fraud) as at 31st December 2023",
+          "reported_lender": "NatWest Group plc",
+          "row": 16,
+          "source_period": "2023-12-31",
+          "row_values": [
+            {
+              "cell": "A16",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce170"
+            },
+            {
+              "cell": "B16",
+              "column_heading_cell": "B3",
+              "column_heading": "Number of facilities",
+              "original_as_displayed": "244",
+              "original_office_value": "244",
+              "original_office_value_type": "float",
+              "style": "ce176"
+            },
+            {
+              "cell": "C16",
+              "column_heading_cell": "C3",
+              "column_heading": "Drawn value (£m)",
+              "original_as_displayed": "1,437.58",
+              "original_office_value": "1437.5784356600002",
+              "original_office_value_type": "float",
+              "style": "ce59"
+            },
+            {
+              "cell": "D16",
+              "column_heading_cell": "D3",
+              "column_heading": "Proportion of drawn CLBILS value (%)",
+              "original_as_displayed": "31.66%",
+              "original_office_value": "0.31664845714679296",
+              "original_office_value_type": "percentage",
+              "style": "ce60"
+            },
+            {
+              "cell": "E16",
+              "column_heading_cell": "E3",
+              "column_heading": "Suspected fraud value (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce59"
+            },
+            {
+              "cell": "F16",
+              "column_heading_cell": "F3",
+              "column_heading": "Suspected fraud as proportion of drawn CLBILS value (%)",
+              "original_as_displayed": "0.00%",
+              "original_office_value": "0",
+              "original_office_value_type": "percentage",
+              "style": "ce60"
+            },
+            {
+              "cell": "G16",
+              "column_heading_cell": "G3",
+              "column_heading": "Claimed value (reason “fraud”) (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce175"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "R116-NWG-S-D24-LAND",
+      "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2024",
+      "sha256": "1c97ac5b4b62fd31a1cf46ebeea65a6cfccf4193c09c9cad9da5ab229f8ceb4b",
+      "bytes": 74136,
+      "publisher": "Department for Business and Trade",
+      "title": "COVID-19 loan guarantee schemes repayment data: December 2024",
+      "document_date": "2025-02-28",
+      "document_date_basis": "Official GOV.UK release published date, date of companion/landing last update separately if displayed; workbook title is scheme performance as at stated snapshot date.",
+      "companion_last_update": "2025-05-20",
+      "reporting_period": "2024-12-31",
+      "data_extraction_date": "2025-01-16",
+      "scope": "Official release metadata and original ODS attachment link",
+      "locators": "Documents > direct ODS attachment; From, Published, Last updated; GOV.UK footer OGL v3.0",
+      "retrieval_date": "2027-01-02",
+      "revision_basis": "Two direct HTTP 200 captures at exact clean URL with matching SHA-256; no redirect, query or fragment, not an externally trusted historical checksum. Exact bytes parsed locally.",
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Official public statistical original for independent review under #841 comment 8284644052; exact Source owner category, rights, purpose, audience, operation and lifecycle decision remains independent. No LINK, STORE, EXTRACT or publication asserted.",
+      "rights_assessment": "GOV.UK release landing footer and companion publication copyright statement explicitly Open Government Licence v3.0 except otherwise stated; this ODS is the published official aggregate lender-level scheme dataset linked directly by landing page and companion. Exclude identified third-party copyrighted material and protected issuer content; only official table facts and paraphrases, no raw source copies. Research candidate, independent exact Source policy/applicability and operations pending.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Exact candidate revision only; currentness, supersession, withdrawal and source-operation review open. No external prior hash match, no drift within retrieval. Earlier reporting snapshots are historical, not current route certification.",
+      "limitations": "Scheme portal data from accredited lenders, not real-time or continuously verified against lender books; corrections and removals can revise cumulative scheme exposures. BBLS on-schedule balance is projected from available amortisation information, CBILS/CLBILS actual remaining principal basis. Arrears differences not comparable across lenders. Suspected fraud flagged is not proven fraud. Scheme-specific lender rows do not report a unique customer count, bank income, balance sheet, UK-wide GVA or group/subgroup accounts.",
+      "transport": [
+        {
+          "transport": "200 https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2024 74136",
+          "returncode": 0,
+          "sha256": "1c97ac5b4b62fd31a1cf46ebeea65a6cfccf4193c09c9cad9da5ab229f8ceb4b",
+          "bytes": 74136
+        },
+        {
+          "transport": "200 https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2024 74136",
+          "returncode": 0,
+          "sha256": "1c97ac5b4b62fd31a1cf46ebeea65a6cfccf4193c09c9cad9da5ab229f8ceb4b",
+          "bytes": 74136
+        }
+      ],
+      "prior_screen": {
+        "literal_url_or_sha256_matches": 0,
+        "scanned": "r116-screen/pairs.jsonl, cross.jsonl, holds.jsonl; exact historic/source and hold positions. 63 Banking historical artefacts. Independent actual novelty/binding remains open."
+      }
+    },
+    {
+      "source_id": "R116-NWG-S-D24-DEF",
+      "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2024/covid-19-loan-guarantee-schemes-performance-data-as-at-31-december-2024--2",
+      "sha256": "f140485e1a178366587557af55954111a162135945ce889e00f1c5b8bd9d4c49",
+      "bytes": 141502,
+      "publisher": "Department for Business and Trade",
+      "title": "COVID-19 loan guarantee schemes performance data as at 31 December 2024",
+      "document_date": "2025-02-28",
+      "document_date_basis": "Official GOV.UK release published date, date of companion/landing last update separately if displayed; workbook title is scheme performance as at stated snapshot date.",
+      "companion_last_update": "2025-05-20",
+      "reporting_period": "2024-12-31",
+      "data_extraction_date": "2025-01-16",
+      "scope": "Official data definitions, provenance and limitations; all lender schemes",
+      "locators": "Copyright/OGL paragraph; sections 2.1, 2.2 and 6; section 8 Definitions: % of drawn value, loan values, scheme portal, settlement, fully repaid; section 9 Limitations and further considerations",
+      "retrieval_date": "2027-01-02",
+      "revision_basis": "Two direct HTTP 200 captures at exact clean URL with matching SHA-256; no redirect, query or fragment, not an externally trusted historical checksum. Exact bytes parsed locally.",
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Official public statistical original for independent review under #841 comment 8284644052; exact Source owner category, rights, purpose, audience, operation and lifecycle decision remains independent. No LINK, STORE, EXTRACT or publication asserted.",
+      "rights_assessment": "GOV.UK release landing footer and companion publication copyright statement explicitly Open Government Licence v3.0 except otherwise stated; this ODS is the published official aggregate lender-level scheme dataset linked directly by landing page and companion. Exclude identified third-party copyrighted material and protected issuer content; only official table facts and paraphrases, no raw source copies. Research candidate, independent exact Source policy/applicability and operations pending.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Exact candidate revision only; currentness, supersession, withdrawal and source-operation review open. No external prior hash match, no drift within retrieval. Earlier reporting snapshots are historical, not current route certification.",
+      "limitations": "Scheme portal data from accredited lenders, not real-time or continuously verified against lender books; corrections and removals can revise cumulative scheme exposures. BBLS on-schedule balance is projected from available amortisation information, CBILS/CLBILS actual remaining principal basis. Arrears differences not comparable across lenders. Suspected fraud flagged is not proven fraud. Scheme-specific lender rows do not report a unique customer count, bank income, balance sheet, UK-wide GVA or group/subgroup accounts.",
+      "transport": [
+        {
+          "transport": "200 https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2024/covid-19-loan-guarantee-schemes-performance-data-as-at-31-december-2024--2 141502",
+          "returncode": 0,
+          "sha256": "f140485e1a178366587557af55954111a162135945ce889e00f1c5b8bd9d4c49",
+          "bytes": 141502
+        },
+        {
+          "transport": "200 https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2024/covid-19-loan-guarantee-schemes-performance-data-as-at-31-december-2024--2 141502",
+          "returncode": 0,
+          "sha256": "f140485e1a178366587557af55954111a162135945ce889e00f1c5b8bd9d4c49",
+          "bytes": 141502
+        }
+      ],
+      "prior_screen": {
+        "literal_url_or_sha256_matches": 0,
+        "scanned": "r116-screen/pairs.jsonl, cross.jsonl, holds.jsonl; exact historic/source and hold positions. 63 Banking historical artefacts. Independent actual novelty/binding remains open."
+      }
+    },
+    {
+      "source_id": "R116-NWG-S-D24-ODS",
+      "url": "https://assets.publishing.service.gov.uk/media/67a9f8e1699d77bee014847f/Covid_Loans_Data_Dec_2024.ods",
+      "sha256": "dafa04d7a61ba0c996b59357a873a280ff8c854769ee49a56478b524b38879cc",
+      "bytes": 66071,
+      "publisher": "Department for Business and Trade",
+      "title": "COVID-19 loan guarantee schemes performance data as at 2024-12-31",
+      "document_date": "2025-02-28",
+      "document_date_basis": "Official GOV.UK release published date, date of companion/landing last update separately if displayed; workbook title is scheme performance as at stated snapshot date.",
+      "companion_last_update": "2025-05-20",
+      "reporting_period": "2024-12-31",
+      "data_extraction_date": "2025-01-16",
+      "scope": "UK COVID-19 guarantee scheme lender portfolio snapshots, reported lender identity NatWest Group plc, individual programmes only",
+      "locators": "Sheet Contents A1/A2; Tables 1–4 NatWest Group plc row 21; Tables 6–9 row 81; Tables 10–12 row 16. Selected exact percentage cells and row displays below.",
+      "retrieval_date": "2027-01-02",
+      "revision_basis": "Two direct HTTP 200 captures at exact clean URL with matching SHA-256; no redirect, query or fragment, not an externally trusted historical checksum. Exact bytes parsed locally.",
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Official public statistical original for independent review under #841 comment 8284644052; exact Source owner category, rights, purpose, audience, operation and lifecycle decision remains independent. No LINK, STORE, EXTRACT or publication asserted.",
+      "rights_assessment": "GOV.UK release landing footer and companion publication copyright statement explicitly Open Government Licence v3.0 except otherwise stated; this ODS is the published official aggregate lender-level scheme dataset linked directly by landing page and companion. Exclude identified third-party copyrighted material and protected issuer content; only official table facts and paraphrases, no raw source copies. Research candidate, independent exact Source policy/applicability and operations pending.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Exact candidate revision only; currentness, supersession, withdrawal and source-operation review open. No external prior hash match, no drift within retrieval. Earlier reporting snapshots are historical, not current route certification.",
+      "limitations": "Scheme portal data from accredited lenders, not real-time or continuously verified against lender books; corrections and removals can revise cumulative scheme exposures. BBLS on-schedule balance is projected from available amortisation information, CBILS/CLBILS actual remaining principal basis. Arrears differences not comparable across lenders. Suspected fraud flagged is not proven fraud. Scheme-specific lender rows do not report a unique customer count, bank income, balance sheet, UK-wide GVA or group/subgroup accounts.",
+      "transport": [
+        {
+          "transport": "200 https://assets.publishing.service.gov.uk/media/67a9f8e1699d77bee014847f/Covid_Loans_Data_Dec_2024.ods 66071",
+          "returncode": 0,
+          "sha256": "dafa04d7a61ba0c996b59357a873a280ff8c854769ee49a56478b524b38879cc",
+          "bytes": 66071
+        },
+        {
+          "transport": "200 https://assets.publishing.service.gov.uk/media/67a9f8e1699d77bee014847f/Covid_Loans_Data_Dec_2024.ods 66071",
+          "returncode": 0,
+          "sha256": "dafa04d7a61ba0c996b59357a873a280ff8c854769ee49a56478b524b38879cc",
+          "bytes": 66071
+        }
+      ],
+      "prior_screen": {
+        "literal_url_or_sha256_matches": 0,
+        "scanned": "r116-screen/pairs.jsonl, cross.jsonl, holds.jsonl; exact historic/source and hold positions. 63 Banking historical artefacts. Independent actual novelty/binding remains open."
+      },
+      "licence_support": {
+        "landing_source_id": "R116-NWG-S-D24-LAND",
+        "companion_source_id": "R116-NWG-S-D24-DEF",
+        "qualification": "Third party copyright exclusion confirmed, no specific separate third-party copyright statement identified for government-authored data table; independent check of source category/authority pending."
+      },
+      "qualifying_exact_original_selectors": [
+        {
+          "group_id": "R116-NWG-D24-BBLS",
+          "metric": "market_share",
+          "selector": "Table_3!D21",
+          "table_title_cell": "A1",
+          "table_title": "Table 3: Detailed loan status by lender – BBLS (including suspected fraud) as at 31st December 2024",
+          "row_label_cell": "A21",
+          "reported_row_label": "NatWest Group plc",
+          "column_header_cell": "D3",
+          "column_header": "Proportion of drawn BBLS value (%)",
+          "original_display_unit": "percent (%)",
+          "original_display_value": "19.16%",
+          "original_office_value": "0.19158536617923899",
+          "original_office_value_type": "percentage",
+          "original_style": "ce126",
+          "denominator": "All lenders total drawn value in named scheme; official definition in R116-NWG-S-D24-DEF",
+          "reporting_date": "2024-12-31",
+          "canonical_scope": "UK Bounce Back Loan Scheme (BBLS) lending portfolio; reported accredited lender NatWest Group plc",
+          "basis": "Scheme portal lender share of total drawn value, reported as-at snapshot at displayed precision; denominator: total drawn value of all lenders in BBLS"
+        },
+        {
+          "group_id": "R116-NWG-D24-CBILS",
+          "metric": "market_share",
+          "selector": "Table_8!D81",
+          "table_title_cell": "A1",
+          "table_title": "Table 8: Detailed loan status by lender – CBILS (including suspected fraud) as at 31st December 2024",
+          "row_label_cell": "A81",
+          "reported_row_label": "NatWest Group plc",
+          "column_header_cell": "D3",
+          "column_header": "Proportion of drawn CBILS value (%)",
+          "original_display_unit": "percent (%)",
+          "original_display_value": "17.45%",
+          "original_office_value": "0.17449868363013291",
+          "original_office_value_type": "percentage",
+          "original_style": "ce132",
+          "denominator": "All lenders total drawn value in named scheme; official definition in R116-NWG-S-D24-DEF",
+          "reporting_date": "2024-12-31",
+          "canonical_scope": "UK Coronavirus Business Interruption Loan Scheme (CBILS) lending portfolio; reported accredited lender NatWest Group plc",
+          "basis": "Scheme portal lender share of total drawn value, reported as-at snapshot at displayed precision; denominator: total drawn value of all lenders in CBILS"
+        },
+        {
+          "group_id": "R116-NWG-D24-CLBILS",
+          "metric": "market_share",
+          "selector": "Table_12!D16",
+          "table_title_cell": "A1",
+          "table_title": "Table 12: Detailed loan status by lender – CLBILS (including suspected fraud) as at 31st December 2024",
+          "row_label_cell": "A16",
+          "reported_row_label": "NatWest Group plc",
+          "column_header_cell": "D3",
+          "column_header": "Proportion of drawn CLBILS value (%)",
+          "original_display_unit": "percent (%)",
+          "original_display_value": "31.66%",
+          "original_office_value": "0.31664845714679285",
+          "original_office_value_type": "percentage",
+          "original_style": "ce126",
+          "denominator": "All lenders total drawn value in named scheme; official definition in R116-NWG-S-D24-DEF",
+          "reporting_date": "2024-12-31",
+          "canonical_scope": "UK Coronavirus Large Business Interruption Loan Scheme (CLBILS) lending portfolio; reported accredited lender NatWest Group plc",
+          "basis": "Scheme portal lender share of total drawn value, reported as-at snapshot at displayed precision; denominator: total drawn value of all lenders in CLBILS"
+        }
+      ],
+      "retained_context_exact_rows": [
+        {
+          "worksheet": "Table_1",
+          "table_title": "Table 1: Furthest life event values for BBLS lending as at 31st December 2024",
+          "reported_lender": "NatWest Group plc",
+          "row": 21,
+          "source_period": "2024-12-31",
+          "row_values": [
+            {
+              "cell": "A21",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce20"
+            },
+            {
+              "cell": "B21",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "2,137.17",
+              "original_office_value": "2137.1723515799999",
+              "original_office_value_type": "float",
+              "style": "ce21"
+            },
+            {
+              "cell": "C21",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "107.53",
+              "original_office_value": "107.52844637000001",
+              "original_office_value_type": "float",
+              "style": "ce22"
+            },
+            {
+              "cell": "D21",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "127.51",
+              "original_office_value": "127.50573048000001",
+              "original_office_value_type": "float",
+              "style": "ce22"
+            },
+            {
+              "cell": "E21",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "52.33",
+              "original_office_value": "52.331739820000003",
+              "original_office_value_type": "float",
+              "style": "ce23"
+            },
+            {
+              "cell": "F21",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "1,498.78",
+              "original_office_value": "1498.7791053699998",
+              "original_office_value_type": "float",
+              "style": "ce21"
+            },
+            {
+              "cell": "G21",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "1,432.65",
+              "original_office_value": "1432.647978",
+              "original_office_value_type": "float",
+              "style": "ce22"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_2",
+          "table_title": "Table 2: Furthest life event volumes (number of facilities) for BBLS lending as at 31st December 2024",
+          "reported_lender": "NatWest Group plc",
+          "row": 21,
+          "source_period": "2024-12-31",
+          "row_values": [
+            {
+              "cell": "A21",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce20"
+            },
+            {
+              "cell": "B21",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding volume On Schedule",
+              "original_as_displayed": "175,528",
+              "original_office_value": "175528",
+              "original_office_value_type": "float",
+              "style": "ce40"
+            },
+            {
+              "cell": "C21",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding volume Arrears",
+              "original_as_displayed": "6,420",
+              "original_office_value": "6420",
+              "original_office_value_type": "float",
+              "style": "ce41"
+            },
+            {
+              "cell": "D21",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding volume Defaulted",
+              "original_as_displayed": "5,971",
+              "original_office_value": "5971",
+              "original_office_value_type": "float",
+              "style": "ce41"
+            },
+            {
+              "cell": "E21",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding volume Claimed",
+              "original_as_displayed": "2,303",
+              "original_office_value": "2303",
+              "original_office_value_type": "float",
+              "style": "ce42"
+            },
+            {
+              "cell": "F21",
+              "column_heading_cell": "F3",
+              "column_heading": "Final volume Settled",
+              "original_as_displayed": "56,176",
+              "original_office_value": "56176",
+              "original_office_value_type": "float",
+              "style": "ce40"
+            },
+            {
+              "cell": "G21",
+              "column_heading_cell": "G3",
+              "column_heading": "Final volume Fully Repaid",
+              "original_as_displayed": "45,328",
+              "original_office_value": "45328",
+              "original_office_value_type": "float",
+              "style": "ce41"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_3",
+          "table_title": "Table 3: Detailed loan status by lender – BBLS (including suspected fraud) as at 31st December 2024",
+          "reported_lender": "NatWest Group plc",
+          "row": 21,
+          "source_period": "2024-12-31",
+          "row_values": [
+            {
+              "cell": "A21",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce57"
+            },
+            {
+              "cell": "B21",
+              "column_heading_cell": "B3",
+              "column_heading": "Number of facilities",
+              "original_as_displayed": "291,726",
+              "original_office_value": "291726",
+              "original_office_value_type": "float",
+              "style": "ce58"
+            },
+            {
+              "cell": "C21",
+              "column_heading_cell": "C3",
+              "column_heading": "Drawn value (£m)",
+              "original_as_displayed": "8,912.12",
+              "original_office_value": "8912.124323",
+              "original_office_value_type": "float",
+              "style": "ce168"
+            },
+            {
+              "cell": "D21",
+              "column_heading_cell": "D3",
+              "column_heading": "Proportion of drawn BBLS value (%)",
+              "original_as_displayed": "19.16%",
+              "original_office_value": "0.19158536617923899",
+              "original_office_value_type": "percentage",
+              "style": "ce126"
+            },
+            {
+              "cell": "E21",
+              "column_heading_cell": "E3",
+              "column_heading": "Suspected fraud value (£m) [Note 1]",
+              "original_as_displayed": "211.90",
+              "original_office_value": "211.89700199999999",
+              "original_office_value_type": "float",
+              "style": "ce55"
+            },
+            {
+              "cell": "F21",
+              "column_heading_cell": "F3",
+              "column_heading": "Suspected fraud as proportion of drawn BBLS value (%) [Note 2]",
+              "original_as_displayed": "2.38%",
+              "original_office_value": "2.3776261901233352E-2",
+              "original_office_value_type": "percentage",
+              "style": "ce126"
+            },
+            {
+              "cell": "G21",
+              "column_heading_cell": "G3",
+              "column_heading": "Claimed value (reason “fraud”) (£m) [Note 1]",
+              "original_as_displayed": "104.89",
+              "original_office_value": "104.88997407999999",
+              "original_office_value_type": "float",
+              "style": "ce56"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_4",
+          "table_title": "Table 4: BBLS outstanding amount/final amount at furthest life event for facilities with suspected fraud flags [Note 3] as at 31st December 2024",
+          "reported_lender": "NatWest Group plc",
+          "row": 21,
+          "source_period": "2024-12-31",
+          "row_values": [
+            {
+              "cell": "A21",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce81"
+            },
+            {
+              "cell": "B21",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "2.55",
+              "original_office_value": "2.55109048",
+              "original_office_value_type": "float",
+              "style": "ce77"
+            },
+            {
+              "cell": "C21",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "6.60",
+              "original_office_value": "6.5967534500000005",
+              "original_office_value_type": "float",
+              "style": "ce78"
+            },
+            {
+              "cell": "D21",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "8.80",
+              "original_office_value": "8.8037111400000008",
+              "original_office_value_type": "float",
+              "style": "ce78"
+            },
+            {
+              "cell": "E21",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "1.19",
+              "original_office_value": "1.1947405500000001",
+              "original_office_value_type": "float",
+              "style": "ce79"
+            },
+            {
+              "cell": "F21",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "144.43",
+              "original_office_value": "144.42976327000002",
+              "original_office_value_type": "float",
+              "style": "ce77"
+            },
+            {
+              "cell": "G21",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "21.67",
+              "original_office_value": "21.665353",
+              "original_office_value_type": "float",
+              "style": "ce80"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_6",
+          "table_title": "Table 6: Furthest life event values for CBILS lending as at 31st December 2024",
+          "reported_lender": "NatWest Group plc",
+          "row": 81,
+          "source_period": "2024-12-31",
+          "row_values": [
+            {
+              "cell": "A81",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce106"
+            },
+            {
+              "cell": "B81",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "696.28",
+              "original_office_value": "696.27600471000005",
+              "original_office_value_type": "float",
+              "style": "ce77"
+            },
+            {
+              "cell": "C81",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "11.86",
+              "original_office_value": "11.857131069999999",
+              "original_office_value_type": "float",
+              "style": "ce78"
+            },
+            {
+              "cell": "D81",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "7.39",
+              "original_office_value": "7.3947848399999998",
+              "original_office_value_type": "float",
+              "style": "ce78"
+            },
+            {
+              "cell": "E81",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "8.61",
+              "original_office_value": "8.6122863699999996",
+              "original_office_value_type": "float",
+              "style": "ce79"
+            },
+            {
+              "cell": "F81",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "129.44",
+              "original_office_value": "129.44145731",
+              "original_office_value_type": "float",
+              "style": "ce138"
+            },
+            {
+              "cell": "G81",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "2,021.21",
+              "original_office_value": "2021.207488",
+              "original_office_value_type": "float",
+              "style": "ce112"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_7",
+          "table_title": "Table 7: Furthest life event volumes (number of facilities) for CBILS lending as at 31st December 2024",
+          "reported_lender": "NatWest Group plc",
+          "row": 81,
+          "source_period": "2024-12-31",
+          "row_values": [
+            {
+              "cell": "A81",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce106"
+            },
+            {
+              "cell": "B81",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding volume On Schedule",
+              "original_as_displayed": "7,722",
+              "original_office_value": "7722",
+              "original_office_value_type": "float",
+              "style": "ce146"
+            },
+            {
+              "cell": "C81",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding volume Arrears",
+              "original_as_displayed": "154",
+              "original_office_value": "154",
+              "original_office_value_type": "float",
+              "style": "ce147"
+            },
+            {
+              "cell": "D81",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding volume Defaulted",
+              "original_as_displayed": "95",
+              "original_office_value": "95",
+              "original_office_value_type": "float",
+              "style": "ce147"
+            },
+            {
+              "cell": "E81",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding volume Claimed",
+              "original_as_displayed": "92",
+              "original_office_value": "92",
+              "original_office_value_type": "float",
+              "style": "ce148"
+            },
+            {
+              "cell": "F81",
+              "column_heading_cell": "F3",
+              "column_heading": "Final volume Settled",
+              "original_as_displayed": "1,009",
+              "original_office_value": "1009",
+              "original_office_value_type": "float",
+              "style": "ce149"
+            },
+            {
+              "cell": "G81",
+              "column_heading_cell": "G3",
+              "column_heading": "Final volume Fully Repaid",
+              "original_as_displayed": "7,518",
+              "original_office_value": "7518",
+              "original_office_value_type": "float",
+              "style": "ce150"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_8",
+          "table_title": "Table 8: Detailed loan status by lender – CBILS (including suspected fraud) as at 31st December 2024",
+          "reported_lender": "NatWest Group plc",
+          "row": 81,
+          "source_period": "2024-12-31",
+          "row_values": [
+            {
+              "cell": "A81",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce113"
+            },
+            {
+              "cell": "B81",
+              "column_heading_cell": "B3",
+              "column_heading": "Number of facilities",
+              "original_as_displayed": "16,590",
+              "original_office_value": "16590",
+              "original_office_value_type": "float",
+              "style": "ce147"
+            },
+            {
+              "cell": "C81",
+              "column_heading_cell": "C3",
+              "column_heading": "Drawn value (£m)",
+              "original_as_displayed": "4,508.03",
+              "original_office_value": "4508.0260369999996",
+              "original_office_value_type": "float",
+              "style": "ce78"
+            },
+            {
+              "cell": "D81",
+              "column_heading_cell": "D3",
+              "column_heading": "Proportion of drawn CBILS value (%)",
+              "original_as_displayed": "17.45%",
+              "original_office_value": "0.17449868363013291",
+              "original_office_value_type": "percentage",
+              "style": "ce132"
+            },
+            {
+              "cell": "E81",
+              "column_heading_cell": "E3",
+              "column_heading": "Suspected fraud value (£m) [Note 6]",
+              "original_as_displayed": "7.92",
+              "original_office_value": "7.9248190000000003",
+              "original_office_value_type": "float",
+              "style": "ce78"
+            },
+            {
+              "cell": "F81",
+              "column_heading_cell": "F3",
+              "column_heading": "Suspected fraud as proportion of drawn CBILS value (%) [Note 7]",
+              "original_as_displayed": "0.18%",
+              "original_office_value": "1.7579354988095427E-3",
+              "original_office_value_type": "percentage",
+              "style": "ce162"
+            },
+            {
+              "cell": "G81",
+              "column_heading_cell": "G3",
+              "column_heading": "Claimed value (reason “fraud”) (£m) [Note 6]",
+              "original_as_displayed": "2.94",
+              "original_office_value": "2.9431513900000006",
+              "original_office_value_type": "float",
+              "style": "ce112"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_9",
+          "table_title": "Table 9: CBILS outstanding amount/final amount at furthest life event for facilities with suspected fraud flags [Note 8] as at 31st December 2024",
+          "reported_lender": "NatWest Group plc",
+          "row": 81,
+          "source_period": "2024-12-31",
+          "row_values": [
+            {
+              "cell": "A81",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce106"
+            },
+            {
+              "cell": "B81",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "0.62",
+              "original_office_value": "0.62332177",
+              "original_office_value_type": "float",
+              "style": "ce77"
+            },
+            {
+              "cell": "C81",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "0.32",
+              "original_office_value": "0.32413473999999998",
+              "original_office_value_type": "float",
+              "style": "ce78"
+            },
+            {
+              "cell": "D81",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "0.34",
+              "original_office_value": "0.34313451",
+              "original_office_value_type": "float",
+              "style": "ce78"
+            },
+            {
+              "cell": "E81",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce79"
+            },
+            {
+              "cell": "F81",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "2.18",
+              "original_office_value": "2.1804702200000001",
+              "original_office_value_type": "float",
+              "style": "ce138"
+            },
+            {
+              "cell": "G81",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce112"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_10",
+          "table_title": "Table 10: Furthest life event values for CLBILS lending as at 31st December 2024",
+          "reported_lender": "NatWest Group plc",
+          "row": 16,
+          "source_period": "2024-12-31",
+          "row_values": [
+            {
+              "cell": "A16",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce117"
+            },
+            {
+              "cell": "B16",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "29.02",
+              "original_office_value": "29.017814659999999",
+              "original_office_value_type": "float",
+              "style": "ce21"
+            },
+            {
+              "cell": "C16",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce22"
+            },
+            {
+              "cell": "D16",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce22"
+            },
+            {
+              "cell": "E16",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce23"
+            },
+            {
+              "cell": "F16",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "5.96",
+              "original_office_value": "5.9576423399999996",
+              "original_office_value_type": "float",
+              "style": "ce21"
+            },
+            {
+              "cell": "G16",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "1,390.08",
+              "original_office_value": "1390.0784356600002",
+              "original_office_value_type": "float",
+              "style": "ce22"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_11",
+          "table_title": "Table 11: Furthest life event volumes (number of facilities) for CLBILS lending as at 31st December 2024",
+          "reported_lender": "NatWest Group plc",
+          "row": 16,
+          "source_period": "2024-12-31",
+          "row_values": [
+            {
+              "cell": "A16",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce117"
+            },
+            {
+              "cell": "B16",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding volume On Schedule",
+              "original_as_displayed": "5",
+              "original_office_value": "5",
+              "original_office_value_type": "float",
+              "style": "ce40"
+            },
+            {
+              "cell": "C16",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding volume Arrears",
+              "original_as_displayed": "0",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce41"
+            },
+            {
+              "cell": "D16",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding volume Defaulted",
+              "original_as_displayed": "0",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce41"
+            },
+            {
+              "cell": "E16",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding volume Claimed",
+              "original_as_displayed": "0",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce42"
+            },
+            {
+              "cell": "F16",
+              "column_heading_cell": "F3",
+              "column_heading": "Final volume Settled",
+              "original_as_displayed": "2",
+              "original_office_value": "2",
+              "original_office_value_type": "float",
+              "style": "ce40"
+            },
+            {
+              "cell": "G16",
+              "column_heading_cell": "G3",
+              "column_heading": "Final volume Fully Repaid",
+              "original_as_displayed": "237",
+              "original_office_value": "237",
+              "original_office_value_type": "float",
+              "style": "ce41"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_12",
+          "table_title": "Table 12: Detailed loan status by lender – CLBILS (including suspected fraud) as at 31st December 2024",
+          "reported_lender": "NatWest Group plc",
+          "row": 16,
+          "source_period": "2024-12-31",
+          "row_values": [
+            {
+              "cell": "A16",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce117"
+            },
+            {
+              "cell": "B16",
+              "column_heading_cell": "B3",
+              "column_heading": "Number of facilities",
+              "original_as_displayed": "244",
+              "original_office_value": "244",
+              "original_office_value_type": "float",
+              "style": "ce121"
+            },
+            {
+              "cell": "C16",
+              "column_heading_cell": "C3",
+              "column_heading": "Drawn value (£m)",
+              "original_as_displayed": "1,437.58",
+              "original_office_value": "1437.5784356599997",
+              "original_office_value_type": "float",
+              "style": "ce55"
+            },
+            {
+              "cell": "D16",
+              "column_heading_cell": "D3",
+              "column_heading": "Proportion of drawn CLBILS value (%)",
+              "original_as_displayed": "31.66%",
+              "original_office_value": "0.31664845714679285",
+              "original_office_value_type": "percentage",
+              "style": "ce126"
+            },
+            {
+              "cell": "E16",
+              "column_heading_cell": "E3",
+              "column_heading": "Suspected fraud value (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce55"
+            },
+            {
+              "cell": "F16",
+              "column_heading_cell": "F3",
+              "column_heading": "Suspected fraud as proportion of drawn CLBILS value (%)",
+              "original_as_displayed": "0.00%",
+              "original_office_value": "0",
+              "original_office_value_type": "percentage",
+              "style": "ce126"
+            },
+            {
+              "cell": "G16",
+              "column_heading_cell": "G3",
+              "column_heading": "Claimed value (reason “fraud”) (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce56"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "R116-NWG-S-D25-LAND",
+      "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2025",
+      "sha256": "9096bd3918dc9d20aca420d84fbbd9d201fdedc811b787bf06dd960c88fadeb7",
+      "bytes": 73299,
+      "publisher": "Department for Business and Trade and British Business Bank",
+      "title": "COVID-19 loan guarantee schemes repayment data: December 2025",
+      "document_date": "2026-02-27",
+      "document_date_basis": "Official GOV.UK release published date, date of companion/landing last update separately if displayed; workbook title is scheme performance as at stated snapshot date.",
+      "companion_last_update": "2026-05-12",
+      "reporting_period": "2025-12-31",
+      "data_extraction_date": "2026-01-16",
+      "scope": "Official release metadata and original ODS attachment link",
+      "locators": "Documents > direct ODS attachment; From, Published, Last updated; GOV.UK footer OGL v3.0",
+      "retrieval_date": "2027-01-02",
+      "revision_basis": "Two direct HTTP 200 captures at exact clean URL with matching SHA-256; no redirect, query or fragment, not an externally trusted historical checksum. Exact bytes parsed locally.",
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Official public statistical original for independent review under #841 comment 8284644052; exact Source owner category, rights, purpose, audience, operation and lifecycle decision remains independent. No LINK, STORE, EXTRACT or publication asserted.",
+      "rights_assessment": "GOV.UK release landing footer and companion publication copyright statement explicitly Open Government Licence v3.0 except otherwise stated; this ODS is the published official aggregate lender-level scheme dataset linked directly by landing page and companion. Exclude identified third-party copyrighted material and protected issuer content; only official table facts and paraphrases, no raw source copies. Research candidate, independent exact Source policy/applicability and operations pending.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Exact candidate revision only; currentness, supersession, withdrawal and source-operation review open. No external prior hash match, no drift within retrieval. Earlier reporting snapshots are historical, not current route certification.",
+      "limitations": "Scheme portal data from accredited lenders, not real-time or continuously verified against lender books; corrections and removals can revise cumulative scheme exposures. BBLS on-schedule balance is projected from available amortisation information, CBILS/CLBILS actual remaining principal basis. Arrears differences not comparable across lenders. Suspected fraud flagged is not proven fraud. Scheme-specific lender rows do not report a unique customer count, bank income, balance sheet, UK-wide GVA or group/subgroup accounts.",
+      "transport": [
+        {
+          "transport": "200 https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2025 73299",
+          "returncode": 0,
+          "sha256": "9096bd3918dc9d20aca420d84fbbd9d201fdedc811b787bf06dd960c88fadeb7",
+          "bytes": 73299
+        },
+        {
+          "transport": "200 https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2025 73299",
+          "returncode": 0,
+          "sha256": "9096bd3918dc9d20aca420d84fbbd9d201fdedc811b787bf06dd960c88fadeb7",
+          "bytes": 73299
+        }
+      ],
+      "prior_screen": {
+        "literal_url_or_sha256_matches": 0,
+        "scanned": "r116-screen/pairs.jsonl, cross.jsonl, holds.jsonl; exact historic/source and hold positions. 63 Banking historical artefacts. Independent actual novelty/binding remains open."
+      }
+    },
+    {
+      "source_id": "R116-NWG-S-D25-DEF",
+      "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2025/covid-19-loan-guarantee-schemes-repayment-data-december-2025",
+      "sha256": "aafad6ec225fa8a21d8e245769df74247a8aa490a8913232c53e282214e41ccb",
+      "bytes": 140633,
+      "publisher": "Department for Business and Trade and British Business Bank",
+      "title": "COVID-19 loan guarantee schemes repayment data: December 2025",
+      "document_date": "2026-02-27",
+      "document_date_basis": "Official GOV.UK release published date, date of companion/landing last update separately if displayed; workbook title is scheme performance as at stated snapshot date.",
+      "companion_last_update": "2026-05-12",
+      "reporting_period": "2025-12-31",
+      "data_extraction_date": "2026-01-16",
+      "scope": "Official data definitions, provenance and limitations; all lender schemes",
+      "locators": "Copyright/OGL paragraph; sections 2.1, 2.2 and 6; section 8 Definitions: % of drawn value, loan values, scheme portal, settlement, fully repaid; section 9 Limitations and further considerations",
+      "retrieval_date": "2027-01-02",
+      "revision_basis": "Two direct HTTP 200 captures at exact clean URL with matching SHA-256; no redirect, query or fragment, not an externally trusted historical checksum. Exact bytes parsed locally.",
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Official public statistical original for independent review under #841 comment 8284644052; exact Source owner category, rights, purpose, audience, operation and lifecycle decision remains independent. No LINK, STORE, EXTRACT or publication asserted.",
+      "rights_assessment": "GOV.UK release landing footer and companion publication copyright statement explicitly Open Government Licence v3.0 except otherwise stated; this ODS is the published official aggregate lender-level scheme dataset linked directly by landing page and companion. Exclude identified third-party copyrighted material and protected issuer content; only official table facts and paraphrases, no raw source copies. Research candidate, independent exact Source policy/applicability and operations pending.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Exact candidate revision only; currentness, supersession, withdrawal and source-operation review open. No external prior hash match, no drift within retrieval. Earlier reporting snapshots are historical, not current route certification.",
+      "limitations": "Scheme portal data from accredited lenders, not real-time or continuously verified against lender books; corrections and removals can revise cumulative scheme exposures. BBLS on-schedule balance is projected from available amortisation information, CBILS/CLBILS actual remaining principal basis. Arrears differences not comparable across lenders. Suspected fraud flagged is not proven fraud. Scheme-specific lender rows do not report a unique customer count, bank income, balance sheet, UK-wide GVA or group/subgroup accounts.",
+      "transport": [
+        {
+          "transport": "200 https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2025/covid-19-loan-guarantee-schemes-repayment-data-december-2025 140633",
+          "returncode": 0,
+          "sha256": "aafad6ec225fa8a21d8e245769df74247a8aa490a8913232c53e282214e41ccb",
+          "bytes": 140633
+        },
+        {
+          "transport": "200 https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2025/covid-19-loan-guarantee-schemes-repayment-data-december-2025 140633",
+          "returncode": 0,
+          "sha256": "aafad6ec225fa8a21d8e245769df74247a8aa490a8913232c53e282214e41ccb",
+          "bytes": 140633
+        }
+      ],
+      "prior_screen": {
+        "literal_url_or_sha256_matches": 0,
+        "scanned": "r116-screen/pairs.jsonl, cross.jsonl, holds.jsonl; exact historic/source and hold positions. 63 Banking historical artefacts. Independent actual novelty/binding remains open."
+      }
+    },
+    {
+      "source_id": "R116-NWG-S-D25-ODS",
+      "url": "https://assets.publishing.service.gov.uk/media/697780d24883520241b79725/COVID_Loans_Data_Dec_2025.ods",
+      "sha256": "3d54553248a8bd69329bbe75d4ab311a70c9d3de8e09f21f54258c38e248309d",
+      "bytes": 62826,
+      "publisher": "Department for Business and Trade and British Business Bank",
+      "title": "COVID-19 loan guarantee schemes performance data as at 2025-12-31",
+      "document_date": "2026-02-27",
+      "document_date_basis": "Official GOV.UK release published date, date of companion/landing last update separately if displayed; workbook title is scheme performance as at stated snapshot date.",
+      "companion_last_update": "2026-05-12",
+      "reporting_period": "2025-12-31",
+      "data_extraction_date": "2026-01-16",
+      "scope": "UK COVID-19 guarantee scheme lender portfolio snapshots, reported lender identity NatWest Group plc, individual programmes only",
+      "locators": "Sheet Contents A1/A2; Tables 1–4 NatWest Group plc row 21; Tables 6–9 row 81; Tables 10–12 row 16. Selected exact percentage cells and row displays below.",
+      "retrieval_date": "2027-01-02",
+      "revision_basis": "Two direct HTTP 200 captures at exact clean URL with matching SHA-256; no redirect, query or fragment, not an externally trusted historical checksum. Exact bytes parsed locally.",
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Official public statistical original for independent review under #841 comment 8284644052; exact Source owner category, rights, purpose, audience, operation and lifecycle decision remains independent. No LINK, STORE, EXTRACT or publication asserted.",
+      "rights_assessment": "GOV.UK release landing footer and companion publication copyright statement explicitly Open Government Licence v3.0 except otherwise stated; this ODS is the published official aggregate lender-level scheme dataset linked directly by landing page and companion. Exclude identified third-party copyrighted material and protected issuer content; only official table facts and paraphrases, no raw source copies. Research candidate, independent exact Source policy/applicability and operations pending.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Exact candidate revision only; currentness, supersession, withdrawal and source-operation review open. No external prior hash match, no drift within retrieval. Earlier reporting snapshots are historical, not current route certification.",
+      "limitations": "Scheme portal data from accredited lenders, not real-time or continuously verified against lender books; corrections and removals can revise cumulative scheme exposures. BBLS on-schedule balance is projected from available amortisation information, CBILS/CLBILS actual remaining principal basis. Arrears differences not comparable across lenders. Suspected fraud flagged is not proven fraud. Scheme-specific lender rows do not report a unique customer count, bank income, balance sheet, UK-wide GVA or group/subgroup accounts.",
+      "transport": [
+        {
+          "transport": "200 https://assets.publishing.service.gov.uk/media/697780d24883520241b79725/COVID_Loans_Data_Dec_2025.ods 62826",
+          "returncode": 0,
+          "sha256": "3d54553248a8bd69329bbe75d4ab311a70c9d3de8e09f21f54258c38e248309d",
+          "bytes": 62826
+        },
+        {
+          "transport": "200 https://assets.publishing.service.gov.uk/media/697780d24883520241b79725/COVID_Loans_Data_Dec_2025.ods 62826",
+          "returncode": 0,
+          "sha256": "3d54553248a8bd69329bbe75d4ab311a70c9d3de8e09f21f54258c38e248309d",
+          "bytes": 62826
+        }
+      ],
+      "prior_screen": {
+        "literal_url_or_sha256_matches": 0,
+        "scanned": "r116-screen/pairs.jsonl, cross.jsonl, holds.jsonl; exact historic/source and hold positions. 63 Banking historical artefacts. Independent actual novelty/binding remains open."
+      },
+      "licence_support": {
+        "landing_source_id": "R116-NWG-S-D25-LAND",
+        "companion_source_id": "R116-NWG-S-D25-DEF",
+        "qualification": "Third party copyright exclusion confirmed, no specific separate third-party copyright statement identified for government-authored data table; independent check of source category/authority pending."
+      },
+      "qualifying_exact_original_selectors": [
+        {
+          "group_id": "R116-NWG-D25-BBLS",
+          "metric": "market_share",
+          "selector": "Table_3!D21",
+          "table_title_cell": "A1",
+          "table_title": "Table 3: Detailed loan status by lender – BBLS (including suspected fraud) as at 31st December 2025",
+          "row_label_cell": "A21",
+          "reported_row_label": "NatWest Group plc",
+          "column_header_cell": "D3",
+          "column_header": "Proportion of drawn BBLS value (%)",
+          "original_display_unit": "percent (%)",
+          "original_display_value": "19.17%",
+          "original_office_value": "0.19168404",
+          "original_office_value_type": "percentage",
+          "original_style": "ce60",
+          "denominator": "All lenders total drawn value in named scheme; official definition in R116-NWG-S-D25-DEF",
+          "reporting_date": "2025-12-31",
+          "canonical_scope": "UK Bounce Back Loan Scheme (BBLS) lending portfolio; reported accredited lender NatWest Group plc",
+          "basis": "Scheme portal lender share of total drawn value, reported as-at snapshot at displayed precision; denominator: total drawn value of all lenders in BBLS"
+        },
+        {
+          "group_id": "R116-NWG-D25-CBILS",
+          "metric": "market_share",
+          "selector": "Table_8!D81",
+          "table_title_cell": "A1",
+          "table_title": "Table 8: Detailed loan status by lender – CBILS (including suspected fraud) as at 31st December 2025",
+          "row_label_cell": "A81",
+          "reported_row_label": "NatWest Group plc",
+          "column_header_cell": "D3",
+          "column_header": "Proportion of drawn CBILS value (%)",
+          "original_display_unit": "percent (%)",
+          "original_display_value": "17.45%",
+          "original_office_value": "0.17449341099999999",
+          "original_office_value_type": "percentage",
+          "original_style": "ce110",
+          "denominator": "All lenders total drawn value in named scheme; official definition in R116-NWG-S-D25-DEF",
+          "reporting_date": "2025-12-31",
+          "canonical_scope": "UK Coronavirus Business Interruption Loan Scheme (CBILS) lending portfolio; reported accredited lender NatWest Group plc",
+          "basis": "Scheme portal lender share of total drawn value, reported as-at snapshot at displayed precision; denominator: total drawn value of all lenders in CBILS"
+        },
+        {
+          "group_id": "R116-NWG-D25-CLBILS",
+          "metric": "market_share",
+          "selector": "Table_12!D16",
+          "table_title_cell": "A1",
+          "table_title": "Table 12: Detailed loan status by lender – CLBILS (including suspected fraud) as at 31st December 2025",
+          "row_label_cell": "A16",
+          "reported_row_label": "NatWest Group plc",
+          "column_header_cell": "D3",
+          "column_header": "Proportion of drawn CLBILS value (%)",
+          "original_display_unit": "percent (%)",
+          "original_display_value": "31.66%",
+          "original_office_value": "0.31664845699999999",
+          "original_office_value_type": "percentage",
+          "original_style": "ce60",
+          "denominator": "All lenders total drawn value in named scheme; official definition in R116-NWG-S-D25-DEF",
+          "reporting_date": "2025-12-31",
+          "canonical_scope": "UK Coronavirus Large Business Interruption Loan Scheme (CLBILS) lending portfolio; reported accredited lender NatWest Group plc",
+          "basis": "Scheme portal lender share of total drawn value, reported as-at snapshot at displayed precision; denominator: total drawn value of all lenders in CLBILS"
+        }
+      ],
+      "retained_context_exact_rows": [
+        {
+          "worksheet": "Table_1",
+          "table_title": "Table 1: Furthest life event values for BBLS lending as at 31st December 2025",
+          "reported_lender": "NatWest Group plc",
+          "row": 21,
+          "source_period": "2025-12-31",
+          "row_values": [
+            {
+              "cell": "A21",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce21"
+            },
+            {
+              "cell": "B21",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "1,078.33",
+              "original_office_value": "1078.32929276",
+              "original_office_value_type": "float",
+              "style": "ce22"
+            },
+            {
+              "cell": "C21",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "49.68",
+              "original_office_value": "49.678528010000001",
+              "original_office_value_type": "float",
+              "style": "ce23"
+            },
+            {
+              "cell": "D21",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "47.29",
+              "original_office_value": "47.291326949999998",
+              "original_office_value_type": "float",
+              "style": "ce23"
+            },
+            {
+              "cell": "E21",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "38.53",
+              "original_office_value": "38.532987290000001",
+              "original_office_value_type": "float",
+              "style": "ce24"
+            },
+            {
+              "cell": "F21",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "1,743.88",
+              "original_office_value": "1743.88123105",
+              "original_office_value_type": "float",
+              "style": "ce22"
+            },
+            {
+              "cell": "G21",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "1,737.65",
+              "original_office_value": "1737.645182",
+              "original_office_value_type": "float",
+              "style": "ce23"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_2",
+          "table_title": "Table 2: Furthest life event volumes (number of facilities) for BBLS lending as at 31st December 2025",
+          "reported_lender": "NatWest Group plc",
+          "row": 21,
+          "source_period": "2025-12-31",
+          "row_values": [
+            {
+              "cell": "A21",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce41"
+            },
+            {
+              "cell": "B21",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding volume On Schedule",
+              "original_as_displayed": "155,955",
+              "original_office_value": "155955",
+              "original_office_value_type": "float",
+              "style": "ce42"
+            },
+            {
+              "cell": "C21",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding volume Arrears",
+              "original_as_displayed": "4,653",
+              "original_office_value": "4653",
+              "original_office_value_type": "float",
+              "style": "ce43"
+            },
+            {
+              "cell": "D21",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding volume Defaulted",
+              "original_as_displayed": "3,538",
+              "original_office_value": "3538",
+              "original_office_value_type": "float",
+              "style": "ce43"
+            },
+            {
+              "cell": "E21",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding volume Claimed",
+              "original_as_displayed": "2,666",
+              "original_office_value": "2666",
+              "original_office_value_type": "float",
+              "style": "ce44"
+            },
+            {
+              "cell": "F21",
+              "column_heading_cell": "F3",
+              "column_heading": "Final volume Settled",
+              "original_as_displayed": "68,215",
+              "original_office_value": "68215",
+              "original_office_value_type": "float",
+              "style": "ce42"
+            },
+            {
+              "cell": "G21",
+              "column_heading_cell": "G3",
+              "column_heading": "Final volume Fully Repaid",
+              "original_as_displayed": "56,560",
+              "original_office_value": "56560",
+              "original_office_value_type": "float",
+              "style": "ce43"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_3",
+          "table_title": "Table 3: Detailed loan status by lender – BBLS (including suspected fraud) as at 31st December 2025",
+          "reported_lender": "NatWest Group plc",
+          "row": 21,
+          "source_period": "2025-12-31",
+          "row_values": [
+            {
+              "cell": "A21",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce62"
+            },
+            {
+              "cell": "B21",
+              "column_heading_cell": "B3",
+              "column_heading": "Number of facilities",
+              "original_as_displayed": "291,587",
+              "original_office_value": "291587",
+              "original_office_value_type": "float",
+              "style": "ce63"
+            },
+            {
+              "cell": "C21",
+              "column_heading_cell": "C3",
+              "column_heading": "Drawn value (£m)",
+              "original_as_displayed": "8,907.20",
+              "original_office_value": "8907.2016309999999",
+              "original_office_value_type": "float",
+              "style": "ce64"
+            },
+            {
+              "cell": "D21",
+              "column_heading_cell": "D3",
+              "column_heading": "Proportion of drawn BBLS value (%)",
+              "original_as_displayed": "19.17%",
+              "original_office_value": "0.19168404",
+              "original_office_value_type": "percentage",
+              "style": "ce60"
+            },
+            {
+              "cell": "E21",
+              "column_heading_cell": "E3",
+              "column_heading": "Suspected fraud value (£m) [Note 1]",
+              "original_as_displayed": "211.92",
+              "original_office_value": "211.91850199999999",
+              "original_office_value_type": "float",
+              "style": "ce59"
+            },
+            {
+              "cell": "F21",
+              "column_heading_cell": "F3",
+              "column_heading": "Suspected fraud as proportion of drawn BBLS value (%) [Note 2]",
+              "original_as_displayed": "2.38%",
+              "original_office_value": "2.3791941E-2",
+              "original_office_value_type": "percentage",
+              "style": "ce60"
+            },
+            {
+              "cell": "G21",
+              "column_heading_cell": "G3",
+              "column_heading": "Claimed value (reason “fraud”) (£m) [Note 1]",
+              "original_as_displayed": "119.94",
+              "original_office_value": "119.94365829",
+              "original_office_value_type": "float",
+              "style": "ce61"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_4",
+          "table_title": "Table 4: BBLS outstanding amount/final amount at furthest life event for facilities with suspected fraud flags [Note 3] as at 31st December 2025",
+          "reported_lender": "NatWest Group plc",
+          "row": 21,
+          "source_period": "2025-12-31",
+          "row_values": [
+            {
+              "cell": "A21",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce90"
+            },
+            {
+              "cell": "B21",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "1.35",
+              "original_office_value": "1.34579157",
+              "original_office_value_type": "float",
+              "style": "ce86"
+            },
+            {
+              "cell": "C21",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "0.29",
+              "original_office_value": "0.28639989999999999",
+              "original_office_value_type": "float",
+              "style": "ce87"
+            },
+            {
+              "cell": "D21",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "0.36",
+              "original_office_value": "0.35674277999999998",
+              "original_office_value_type": "float",
+              "style": "ce87"
+            },
+            {
+              "cell": "E21",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "0.95",
+              "original_office_value": "0.94855043999999999",
+              "original_office_value_type": "float",
+              "style": "ce88"
+            },
+            {
+              "cell": "F21",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "159.65",
+              "original_office_value": "159.65300771",
+              "original_office_value_type": "float",
+              "style": "ce86"
+            },
+            {
+              "cell": "G21",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "21.97",
+              "original_office_value": "21.966103",
+              "original_office_value_type": "float",
+              "style": "ce89"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_6",
+          "table_title": "Table 6: Furthest life event values for CBILS lending as at 31st December 2025",
+          "reported_lender": "NatWest Group plc",
+          "row": 81,
+          "source_period": "2025-12-31",
+          "row_values": [
+            {
+              "cell": "A81",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce128"
+            },
+            {
+              "cell": "B81",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "236.45",
+              "original_office_value": "236.44870420000001",
+              "original_office_value_type": "float",
+              "style": "ce86"
+            },
+            {
+              "cell": "C81",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "6.72",
+              "original_office_value": "6.7230120500000004",
+              "original_office_value_type": "float",
+              "style": "ce87"
+            },
+            {
+              "cell": "D81",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "2.77",
+              "original_office_value": "2.7744103",
+              "original_office_value_type": "float",
+              "style": "ce87"
+            },
+            {
+              "cell": "E81",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "3.13",
+              "original_office_value": "3.13212446",
+              "original_office_value_type": "float",
+              "style": "ce88"
+            },
+            {
+              "cell": "F81",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "151.96",
+              "original_office_value": "151.95794369999999",
+              "original_office_value_type": "float",
+              "style": "ce129"
+            },
+            {
+              "cell": "G81",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "2,488.60",
+              "original_office_value": "2488.598379",
+              "original_office_value_type": "float",
+              "style": "ce130"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_7",
+          "table_title": "Table 7: Furthest life event volumes (number of facilities) for CBILS lending as at 31st December 2025",
+          "reported_lender": "NatWest Group plc",
+          "row": 81,
+          "source_period": "2025-12-31",
+          "row_values": [
+            {
+              "cell": "A81",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce128"
+            },
+            {
+              "cell": "B81",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding volume On Schedule",
+              "original_as_displayed": "6,050",
+              "original_office_value": "6050",
+              "original_office_value_type": "float",
+              "style": "ce141"
+            },
+            {
+              "cell": "C81",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding volume Arrears",
+              "original_as_displayed": "96",
+              "original_office_value": "96",
+              "original_office_value_type": "float",
+              "style": "ce109"
+            },
+            {
+              "cell": "D81",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding volume Defaulted",
+              "original_as_displayed": "60",
+              "original_office_value": "60",
+              "original_office_value_type": "float",
+              "style": "ce109"
+            },
+            {
+              "cell": "E81",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding volume Claimed",
+              "original_as_displayed": "77",
+              "original_office_value": "77",
+              "original_office_value_type": "float",
+              "style": "ce142"
+            },
+            {
+              "cell": "F81",
+              "column_heading_cell": "F3",
+              "column_heading": "Final volume Settled",
+              "original_as_displayed": "1,342",
+              "original_office_value": "1342",
+              "original_office_value_type": "float",
+              "style": "ce143"
+            },
+            {
+              "cell": "G81",
+              "column_heading_cell": "G3",
+              "column_heading": "Final volume Fully Repaid",
+              "original_as_displayed": "8,963",
+              "original_office_value": "8963",
+              "original_office_value_type": "float",
+              "style": "ce144"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_8",
+          "table_title": "Table 8: Detailed loan status by lender – CBILS (including suspected fraud) as at 31st December 2025",
+          "reported_lender": "NatWest Group plc",
+          "row": 81,
+          "source_period": "2025-12-31",
+          "row_values": [
+            {
+              "cell": "A81",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce155"
+            },
+            {
+              "cell": "B81",
+              "column_heading_cell": "B3",
+              "column_heading": "Number of facilities",
+              "original_as_displayed": "16,588",
+              "original_office_value": "16588",
+              "original_office_value_type": "float",
+              "style": "ce109"
+            },
+            {
+              "cell": "C81",
+              "column_heading_cell": "C3",
+              "column_heading": "Drawn value (£m)",
+              "original_as_displayed": "4,507.86",
+              "original_office_value": "4507.8610369999997",
+              "original_office_value_type": "float",
+              "style": "ce87"
+            },
+            {
+              "cell": "D81",
+              "column_heading_cell": "D3",
+              "column_heading": "Proportion of drawn CBILS value (%)",
+              "original_as_displayed": "17.45%",
+              "original_office_value": "0.17449341099999999",
+              "original_office_value_type": "percentage",
+              "style": "ce110"
+            },
+            {
+              "cell": "E81",
+              "column_heading_cell": "E3",
+              "column_heading": "Suspected fraud value (£m) [Note 6]",
+              "original_as_displayed": "7.92",
+              "original_office_value": "7.9248190000000003",
+              "original_office_value_type": "float",
+              "style": "ce87"
+            },
+            {
+              "cell": "F81",
+              "column_heading_cell": "F3",
+              "column_heading": "Suspected fraud as proportion of drawn CBILS value (%) [Note 7]",
+              "original_as_displayed": "0.18%",
+              "original_office_value": "1.758E-3",
+              "original_office_value_type": "percentage",
+              "style": "ce154"
+            },
+            {
+              "cell": "G81",
+              "column_heading_cell": "G3",
+              "column_heading": "Claimed value (reason “fraud”) (£m) [Note 6]",
+              "original_as_displayed": "3.55",
+              "original_office_value": "3.5518272299999998",
+              "original_office_value_type": "float",
+              "style": "ce130"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_9",
+          "table_title": "Table 9: CBILS outstanding amount/final amount at furthest life event for facilities with suspected fraud flags [Note 8] as at 31st December 2025",
+          "reported_lender": "NatWest Group plc",
+          "row": 81,
+          "source_period": "2025-12-31",
+          "row_values": [
+            {
+              "cell": "A81",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce128"
+            },
+            {
+              "cell": "B81",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "0.23",
+              "original_office_value": "0.23379774",
+              "original_office_value_type": "float",
+              "style": "ce86"
+            },
+            {
+              "cell": "C81",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "0.09",
+              "original_office_value": "8.6686970000000002E-2",
+              "original_office_value_type": "float",
+              "style": "ce87"
+            },
+            {
+              "cell": "D81",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce87"
+            },
+            {
+              "cell": "E81",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "0.20",
+              "original_office_value": "0.19943494",
+              "original_office_value_type": "float",
+              "style": "ce88"
+            },
+            {
+              "cell": "F81",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "2.59",
+              "original_office_value": "2.58971112",
+              "original_office_value_type": "float",
+              "style": "ce129"
+            },
+            {
+              "cell": "G81",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "0.51",
+              "original_office_value": "0.50500100000000003",
+              "original_office_value_type": "float",
+              "style": "ce130"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_10",
+          "table_title": "Table 10: Furthest life event values for CLBILS lending as at 31st December 2025",
+          "reported_lender": "NatWest Group plc",
+          "row": 16,
+          "source_period": "2025-12-31",
+          "row_values": [
+            {
+              "cell": "A16",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce162"
+            },
+            {
+              "cell": "B16",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "20.56",
+              "original_office_value": "20.56067182",
+              "original_office_value_type": "float",
+              "style": "ce22"
+            },
+            {
+              "cell": "C16",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce23"
+            },
+            {
+              "cell": "D16",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce23"
+            },
+            {
+              "cell": "E16",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce24"
+            },
+            {
+              "cell": "F16",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "5.96",
+              "original_office_value": "5.9576423399999996",
+              "original_office_value_type": "float",
+              "style": "ce22"
+            },
+            {
+              "cell": "G16",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "1,390.08",
+              "original_office_value": "1390.078436",
+              "original_office_value_type": "float",
+              "style": "ce23"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_11",
+          "table_title": "Table 11: Furthest life event volumes (number of facilities) for CLBILS lending as at 31st December 2025",
+          "reported_lender": "NatWest Group plc",
+          "row": 16,
+          "source_period": "2025-12-31",
+          "row_values": [
+            {
+              "cell": "A16",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce162"
+            },
+            {
+              "cell": "B16",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding volume On Schedule",
+              "original_as_displayed": "5",
+              "original_office_value": "5",
+              "original_office_value_type": "float",
+              "style": "ce42"
+            },
+            {
+              "cell": "C16",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding volume Arrears",
+              "original_as_displayed": "0",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce43"
+            },
+            {
+              "cell": "D16",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding volume Defaulted",
+              "original_as_displayed": "0",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce43"
+            },
+            {
+              "cell": "E16",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding volume Claimed",
+              "original_as_displayed": "0",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce44"
+            },
+            {
+              "cell": "F16",
+              "column_heading_cell": "F3",
+              "column_heading": "Final volume Settled",
+              "original_as_displayed": "2",
+              "original_office_value": "2",
+              "original_office_value_type": "float",
+              "style": "ce42"
+            },
+            {
+              "cell": "G16",
+              "column_heading_cell": "G3",
+              "column_heading": "Final volume Fully Repaid",
+              "original_as_displayed": "237",
+              "original_office_value": "237",
+              "original_office_value_type": "float",
+              "style": "ce43"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_12",
+          "table_title": "Table 12: Detailed loan status by lender – CLBILS (including suspected fraud) as at 31st December 2025",
+          "reported_lender": "NatWest Group plc",
+          "row": 16,
+          "source_period": "2025-12-31",
+          "row_values": [
+            {
+              "cell": "A16",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce162"
+            },
+            {
+              "cell": "B16",
+              "column_heading_cell": "B3",
+              "column_heading": "Number of facilities",
+              "original_as_displayed": "244",
+              "original_office_value": "244",
+              "original_office_value_type": "float",
+              "style": "ce167"
+            },
+            {
+              "cell": "C16",
+              "column_heading_cell": "C3",
+              "column_heading": "Drawn value (£m)",
+              "original_as_displayed": "1,437.58",
+              "original_office_value": "1437.578436",
+              "original_office_value_type": "float",
+              "style": "ce59"
+            },
+            {
+              "cell": "D16",
+              "column_heading_cell": "D3",
+              "column_heading": "Proportion of drawn CLBILS value (%)",
+              "original_as_displayed": "31.66%",
+              "original_office_value": "0.31664845699999999",
+              "original_office_value_type": "percentage",
+              "style": "ce60"
+            },
+            {
+              "cell": "E16",
+              "column_heading_cell": "E3",
+              "column_heading": "Suspected fraud value (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce59"
+            },
+            {
+              "cell": "F16",
+              "column_heading_cell": "F3",
+              "column_heading": "Suspected fraud as proportion of drawn CLBILS value (%)",
+              "original_as_displayed": "0.00%",
+              "original_office_value": "0",
+              "original_office_value_type": "percentage",
+              "style": "ce60"
+            },
+            {
+              "cell": "G16",
+              "column_heading_cell": "G3",
+              "column_heading": "Claimed value (reason “fraud”) (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce166"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "R116-NWG-S-S26-LAND",
+      "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-september-2026",
+      "sha256": "fb491991837eaa721cd8124f340433e9ac7dc27175c445e4ba6e57b9fb636506",
+      "bytes": 71229,
+      "publisher": "Department for Business, Innovation, Science and Trade, Department for Business and Trade, and British Business Bank",
+      "title": "COVID-19 loan guarantee schemes repayment data: September 2026",
+      "document_date": "2026-11-27",
+      "document_date_basis": "Official GOV.UK release published date, date of companion/landing last update separately if displayed; workbook title is scheme performance as at stated snapshot date.",
+      "companion_last_update": null,
+      "reporting_period": "2026-09-30",
+      "data_extraction_date": "2026-10-15",
+      "scope": "Official release metadata and original ODS attachment link",
+      "locators": "Documents > direct ODS attachment; From, Published, Last updated; GOV.UK footer OGL v3.0",
+      "retrieval_date": "2027-01-02",
+      "revision_basis": "Two direct HTTP 200 captures at exact clean URL with matching SHA-256; no redirect, query or fragment, not an externally trusted historical checksum. Exact bytes parsed locally.",
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Official public statistical original for independent review under #841 comment 8284644052; exact Source owner category, rights, purpose, audience, operation and lifecycle decision remains independent. No LINK, STORE, EXTRACT or publication asserted.",
+      "rights_assessment": "GOV.UK release landing footer and companion publication copyright statement explicitly Open Government Licence v3.0 except otherwise stated; this ODS is the published official aggregate lender-level scheme dataset linked directly by landing page and companion. Exclude identified third-party copyrighted material and protected issuer content; only official table facts and paraphrases, no raw source copies. Research candidate, independent exact Source policy/applicability and operations pending.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Exact candidate revision only; currentness, supersession, withdrawal and source-operation review open. No external prior hash match, no drift within retrieval. Earlier reporting snapshots are historical, not current route certification.",
+      "limitations": "Scheme portal data from accredited lenders, not real-time or continuously verified against lender books; corrections and removals can revise cumulative scheme exposures. BBLS on-schedule balance is projected from available amortisation information, CBILS/CLBILS actual remaining principal basis. Arrears differences not comparable across lenders. Suspected fraud flagged is not proven fraud. Scheme-specific lender rows do not report a unique customer count, bank income, balance sheet, UK-wide GVA or group/subgroup accounts.",
+      "transport": [
+        {
+          "transport": "200 https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-september-2026 71229",
+          "returncode": 0,
+          "sha256": "fb491991837eaa721cd8124f340433e9ac7dc27175c445e4ba6e57b9fb636506",
+          "bytes": 71229
+        },
+        {
+          "transport": "200 https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-september-2026 71229",
+          "returncode": 0,
+          "sha256": "fb491991837eaa721cd8124f340433e9ac7dc27175c445e4ba6e57b9fb636506",
+          "bytes": 71229
+        }
+      ],
+      "prior_screen": {
+        "literal_url_or_sha256_matches": 0,
+        "scanned": "r116-screen/pairs.jsonl, cross.jsonl, holds.jsonl; exact historic/source and hold positions. 63 Banking historical artefacts. Independent actual novelty/binding remains open."
+      }
+    },
+    {
+      "source_id": "R116-NWG-S-S26-DEF",
+      "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-september-2026/covid-19-loan-guarantee-schemes-repayment-data-september-2026",
+      "sha256": "22513663c62aa46ab647d6b6be1dbfc45bfda917094ee6bd977eb0cabeed2975",
+      "bytes": 141592,
+      "publisher": "Department for Business, Innovation, Science and Trade, Department for Business and Trade, and British Business Bank",
+      "title": "COVID-19 loan guarantee schemes repayment data: September 2026",
+      "document_date": "2026-11-27",
+      "document_date_basis": "Official GOV.UK release published date, date of companion/landing last update separately if displayed; workbook title is scheme performance as at stated snapshot date.",
+      "companion_last_update": null,
+      "reporting_period": "2026-09-30",
+      "data_extraction_date": "2026-10-15",
+      "scope": "Official data definitions, provenance and limitations; all lender schemes",
+      "locators": "Copyright/OGL paragraph; sections 2.1, 2.2 and 6; section 8 Definitions: % of drawn value, loan values, scheme portal, settlement, fully repaid; section 9 Limitations and further considerations",
+      "retrieval_date": "2027-01-02",
+      "revision_basis": "Two direct HTTP 200 captures at exact clean URL with matching SHA-256; no redirect, query or fragment, not an externally trusted historical checksum. Exact bytes parsed locally.",
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Official public statistical original for independent review under #841 comment 8284644052; exact Source owner category, rights, purpose, audience, operation and lifecycle decision remains independent. No LINK, STORE, EXTRACT or publication asserted.",
+      "rights_assessment": "GOV.UK release landing footer and companion publication copyright statement explicitly Open Government Licence v3.0 except otherwise stated; this ODS is the published official aggregate lender-level scheme dataset linked directly by landing page and companion. Exclude identified third-party copyrighted material and protected issuer content; only official table facts and paraphrases, no raw source copies. Research candidate, independent exact Source policy/applicability and operations pending.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Exact candidate revision only; currentness, supersession, withdrawal and source-operation review open. No external prior hash match, no drift within retrieval. Earlier reporting snapshots are historical, not current route certification.",
+      "limitations": "Scheme portal data from accredited lenders, not real-time or continuously verified against lender books; corrections and removals can revise cumulative scheme exposures. BBLS on-schedule balance is projected from available amortisation information, CBILS/CLBILS actual remaining principal basis. Arrears differences not comparable across lenders. Suspected fraud flagged is not proven fraud. Scheme-specific lender rows do not report a unique customer count, bank income, balance sheet, UK-wide GVA or group/subgroup accounts.",
+      "transport": [
+        {
+          "transport": "200 https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-september-2026/covid-19-loan-guarantee-schemes-repayment-data-september-2026 141592",
+          "returncode": 0,
+          "sha256": "22513663c62aa46ab647d6b6be1dbfc45bfda917094ee6bd977eb0cabeed2975",
+          "bytes": 141592
+        },
+        {
+          "transport": "200 https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-september-2026/covid-19-loan-guarantee-schemes-repayment-data-september-2026 141592",
+          "returncode": 0,
+          "sha256": "22513663c62aa46ab647d6b6be1dbfc45bfda917094ee6bd977eb0cabeed2975",
+          "bytes": 141592
+        }
+      ],
+      "prior_screen": {
+        "literal_url_or_sha256_matches": 0,
+        "scanned": "r116-screen/pairs.jsonl, cross.jsonl, holds.jsonl; exact historic/source and hold positions. 63 Banking historical artefacts. Independent actual novelty/binding remains open."
+      }
+    },
+    {
+      "source_id": "R116-NWG-S-S26-ODS",
+      "url": "https://assets.publishing.service.gov.uk/media/6ae2037e39d29f3f9b9b3f49/covid_loans_data_sept_2026.ods",
+      "sha256": "e46336cef2f9f29037060912baa94e16cb8dccbe7885dbaacecf44a6dad84638",
+      "bytes": 62858,
+      "publisher": "Department for Business, Innovation, Science and Trade, Department for Business and Trade, and British Business Bank",
+      "title": "COVID-19 loan guarantee schemes performance data as at 2026-09-30",
+      "document_date": "2026-11-27",
+      "document_date_basis": "Official GOV.UK release published date, date of companion/landing last update separately if displayed; workbook title is scheme performance as at stated snapshot date.",
+      "companion_last_update": null,
+      "reporting_period": "2026-09-30",
+      "data_extraction_date": "2026-10-15",
+      "scope": "UK COVID-19 guarantee scheme lender portfolio snapshots, reported lender identity NatWest Group plc, individual programmes only",
+      "locators": "Sheet Contents A1/A2; Tables 1–4 NatWest Group plc row 21; Tables 6–9 row 81; Tables 10–12 row 16. Selected exact percentage cells and row displays below.",
+      "retrieval_date": "2027-01-02",
+      "revision_basis": "Two direct HTTP 200 captures at exact clean URL with matching SHA-256; no redirect, query or fragment, not an externally trusted historical checksum. Exact bytes parsed locally.",
+      "status": "candidate_not_admitted",
+      "requested_candidate_operation": "Official public statistical original for independent review under #841 comment 8284644052; exact Source owner category, rights, purpose, audience, operation and lifecycle decision remains independent. No LINK, STORE, EXTRACT or publication asserted.",
+      "rights_assessment": "GOV.UK release landing footer and companion publication copyright statement explicitly Open Government Licence v3.0 except otherwise stated; this ODS is the published official aggregate lender-level scheme dataset linked directly by landing page and companion. Exclude identified third-party copyrighted material and protected issuer content; only official table facts and paraphrases, no raw source copies. Research candidate, independent exact Source policy/applicability and operations pending.",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "lifecycle": "Exact candidate revision only; currentness, supersession, withdrawal and source-operation review open. No external prior hash match, no drift within retrieval. Earlier reporting snapshots are historical, not current route certification.",
+      "limitations": "Scheme portal data from accredited lenders, not real-time or continuously verified against lender books; corrections and removals can revise cumulative scheme exposures. BBLS on-schedule balance is projected from available amortisation information, CBILS/CLBILS actual remaining principal basis. Arrears differences not comparable across lenders. Suspected fraud flagged is not proven fraud. Scheme-specific lender rows do not report a unique customer count, bank income, balance sheet, UK-wide GVA or group/subgroup accounts.",
+      "transport": [
+        {
+          "transport": "200 https://assets.publishing.service.gov.uk/media/6ae2037e39d29f3f9b9b3f49/covid_loans_data_sept_2026.ods 62858",
+          "returncode": 0,
+          "sha256": "e46336cef2f9f29037060912baa94e16cb8dccbe7885dbaacecf44a6dad84638",
+          "bytes": 62858
+        },
+        {
+          "transport": "200 https://assets.publishing.service.gov.uk/media/6ae2037e39d29f3f9b9b3f49/covid_loans_data_sept_2026.ods 62858",
+          "returncode": 0,
+          "sha256": "e46336cef2f9f29037060912baa94e16cb8dccbe7885dbaacecf44a6dad84638",
+          "bytes": 62858
+        }
+      ],
+      "prior_screen": {
+        "literal_url_or_sha256_matches": 0,
+        "scanned": "r116-screen/pairs.jsonl, cross.jsonl, holds.jsonl; exact historic/source and hold positions. 63 Banking historical artefacts. Independent actual novelty/binding remains open."
+      },
+      "licence_support": {
+        "landing_source_id": "R116-NWG-S-S26-LAND",
+        "companion_source_id": "R116-NWG-S-S26-DEF",
+        "qualification": "Third party copyright exclusion confirmed, no specific separate third-party copyright statement identified for government-authored data table; independent check of source category/authority pending."
+      },
+      "qualifying_exact_original_selectors": [
+        {
+          "group_id": "R116-NWG-S26-BBLS",
+          "metric": "market_share",
+          "selector": "Table_3!D21",
+          "table_title_cell": "A1",
+          "table_title": "Table 3: Detailed loan status by lender – BBLS (including suspected fraud) as at 30th September 2026",
+          "row_label_cell": "A21",
+          "reported_row_label": "NatWest Group plc",
+          "column_header_cell": "D3",
+          "column_header": "Proportion of drawn BBLS value (%)",
+          "original_display_unit": "percent (%)",
+          "original_display_value": "19.17%",
+          "original_office_value": "0.191668426",
+          "original_office_value_type": "percentage",
+          "original_style": "ce64",
+          "denominator": "All lenders total drawn value in named scheme; official definition in R116-NWG-S-S26-DEF",
+          "reporting_date": "2026-09-30",
+          "canonical_scope": "UK Bounce Back Loan Scheme (BBLS) lending portfolio; reported accredited lender NatWest Group plc",
+          "basis": "Scheme portal lender share of total drawn value, reported as-at snapshot at displayed precision; denominator: total drawn value of all lenders in BBLS"
+        },
+        {
+          "group_id": "R116-NWG-S26-CBILS",
+          "metric": "market_share",
+          "selector": "Table_8!D81",
+          "table_title_cell": "A1",
+          "table_title": "Table 8: Detailed loan status by lender – CBILS (including suspected fraud) as at 30th September 2026",
+          "row_label_cell": "A81",
+          "reported_row_label": "NatWest Group plc",
+          "column_header_cell": "D3",
+          "column_header": "Proportion of drawn CBILS value (%)",
+          "original_display_unit": "percent (%)",
+          "original_display_value": "17.45%",
+          "original_office_value": "0.174537842",
+          "original_office_value_type": "percentage",
+          "original_style": "ce120",
+          "denominator": "All lenders total drawn value in named scheme; official definition in R116-NWG-S-S26-DEF",
+          "reporting_date": "2026-09-30",
+          "canonical_scope": "UK Coronavirus Business Interruption Loan Scheme (CBILS) lending portfolio; reported accredited lender NatWest Group plc",
+          "basis": "Scheme portal lender share of total drawn value, reported as-at snapshot at displayed precision; denominator: total drawn value of all lenders in CBILS"
+        },
+        {
+          "group_id": "R116-NWG-S26-CLBILS",
+          "metric": "market_share",
+          "selector": "Table_12!D16",
+          "table_title_cell": "A1",
+          "table_title": "Table 12: Detailed loan status by lender – CLBILS (including suspected fraud) as at 30th September 2026",
+          "row_label_cell": "A16",
+          "reported_row_label": "NatWest Group plc",
+          "column_header_cell": "D3",
+          "column_header": "Proportion of drawn CLBILS value (%)",
+          "original_display_unit": "percent (%)",
+          "original_display_value": "31.67%",
+          "original_office_value": "0.31665222599999998",
+          "original_office_value_type": "percentage",
+          "original_style": "ce64",
+          "denominator": "All lenders total drawn value in named scheme; official definition in R116-NWG-S-S26-DEF",
+          "reporting_date": "2026-09-30",
+          "canonical_scope": "UK Coronavirus Large Business Interruption Loan Scheme (CLBILS) lending portfolio; reported accredited lender NatWest Group plc",
+          "basis": "Scheme portal lender share of total drawn value, reported as-at snapshot at displayed precision; denominator: total drawn value of all lenders in CLBILS"
+        }
+      ],
+      "retained_context_exact_rows": [
+        {
+          "worksheet": "Table_1",
+          "table_title": "Table 1: Furthest life event values for BBLS lending as at 30th September 2026",
+          "reported_lender": "NatWest Group plc",
+          "row": 21,
+          "source_period": "2026-09-30",
+          "row_values": [
+            {
+              "cell": "A21",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce24"
+            },
+            {
+              "cell": "B21",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "536.20",
+              "original_office_value": "536.19580083000005",
+              "original_office_value_type": "float",
+              "style": "ce25"
+            },
+            {
+              "cell": "C21",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "40.82",
+              "original_office_value": "40.820712780000001",
+              "original_office_value_type": "float",
+              "style": "ce26"
+            },
+            {
+              "cell": "D21",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "31.17",
+              "original_office_value": "31.174827069999999",
+              "original_office_value_type": "float",
+              "style": "ce26"
+            },
+            {
+              "cell": "E21",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "18.49",
+              "original_office_value": "18.486643109999999",
+              "original_office_value_type": "float",
+              "style": "ce27"
+            },
+            {
+              "cell": "F21",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "1,829.92",
+              "original_office_value": "1829.9221745299999",
+              "original_office_value_type": "float",
+              "style": "ce25"
+            },
+            {
+              "cell": "G21",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "4,536.50",
+              "original_office_value": "4536.4967909999996",
+              "original_office_value_type": "float",
+              "style": "ce26"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_2",
+          "table_title": "Table 2: Furthest life event volumes (number of facilities) for BBLS lending as at 30th September 2026",
+          "reported_lender": "NatWest Group plc",
+          "row": 21,
+          "source_period": "2026-09-30",
+          "row_values": [
+            {
+              "cell": "A21",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce24"
+            },
+            {
+              "cell": "B21",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding volume On Schedule",
+              "original_as_displayed": "58,338",
+              "original_office_value": "58338",
+              "original_office_value_type": "float",
+              "style": "ce45"
+            },
+            {
+              "cell": "C21",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding volume Arrears",
+              "original_as_displayed": "3,543",
+              "original_office_value": "3543",
+              "original_office_value_type": "float",
+              "style": "ce46"
+            },
+            {
+              "cell": "D21",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding volume Defaulted",
+              "original_as_displayed": "2,753",
+              "original_office_value": "2753",
+              "original_office_value_type": "float",
+              "style": "ce46"
+            },
+            {
+              "cell": "E21",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding volume Claimed",
+              "original_as_displayed": "1,576",
+              "original_office_value": "1576",
+              "original_office_value_type": "float",
+              "style": "ce47"
+            },
+            {
+              "cell": "F21",
+              "column_heading_cell": "F3",
+              "column_heading": "Final volume Settled",
+              "original_as_displayed": "74,519",
+              "original_office_value": "74519",
+              "original_office_value_type": "float",
+              "style": "ce45"
+            },
+            {
+              "cell": "G21",
+              "column_heading_cell": "G3",
+              "column_heading": "Final volume Fully Repaid",
+              "original_as_displayed": "150,849",
+              "original_office_value": "150849",
+              "original_office_value_type": "float",
+              "style": "ce46"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_3",
+          "table_title": "Table 3: Detailed loan status by lender – BBLS (including suspected fraud) as at 30th September 2026",
+          "reported_lender": "NatWest Group plc",
+          "row": 21,
+          "source_period": "2026-09-30",
+          "row_values": [
+            {
+              "cell": "A21",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce66"
+            },
+            {
+              "cell": "B21",
+              "column_heading_cell": "B3",
+              "column_heading": "Number of facilities",
+              "original_as_displayed": "291,578",
+              "original_office_value": "291578",
+              "original_office_value_type": "float",
+              "style": "ce67"
+            },
+            {
+              "cell": "C21",
+              "column_heading_cell": "C3",
+              "column_heading": "Drawn value (£m)",
+              "original_as_displayed": "8,906.83",
+              "original_office_value": "8906.8301310000006",
+              "original_office_value_type": "float",
+              "style": "ce68"
+            },
+            {
+              "cell": "D21",
+              "column_heading_cell": "D3",
+              "column_heading": "Proportion of drawn BBLS value (%)",
+              "original_as_displayed": "19.17%",
+              "original_office_value": "0.191668426",
+              "original_office_value_type": "percentage",
+              "style": "ce64"
+            },
+            {
+              "cell": "E21",
+              "column_heading_cell": "E3",
+              "column_heading": "Suspected fraud value (£m) [Note 1]",
+              "original_as_displayed": "213.84",
+              "original_office_value": "213.84050199999999",
+              "original_office_value_type": "float",
+              "style": "ce63"
+            },
+            {
+              "cell": "F21",
+              "column_heading_cell": "F3",
+              "column_heading": "Suspected fraud as proportion of drawn BBLS value (%) [Note 2]",
+              "original_as_displayed": "2.40%",
+              "original_office_value": "2.4008732000000001E-2",
+              "original_office_value_type": "percentage",
+              "style": "ce64"
+            },
+            {
+              "cell": "G21",
+              "column_heading_cell": "G3",
+              "column_heading": "Claimed value (reason “fraud”) (£m) [Note 1]",
+              "original_as_displayed": "120.67",
+              "original_office_value": "120.6655311",
+              "original_office_value_type": "float",
+              "style": "ce65"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_4",
+          "table_title": "Table 4: BBLS outstanding amount/final amount at furthest life event for facilities with suspected fraud flags [Note 3] as at 30th September 2026",
+          "reported_lender": "NatWest Group plc",
+          "row": 21,
+          "source_period": "2026-09-30",
+          "row_values": [
+            {
+              "cell": "A21",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce99"
+            },
+            {
+              "cell": "B21",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "0.97",
+              "original_office_value": "0.96898972999999999",
+              "original_office_value_type": "float",
+              "style": "ce95"
+            },
+            {
+              "cell": "C21",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "0.21",
+              "original_office_value": "0.21246561999999999",
+              "original_office_value_type": "float",
+              "style": "ce96"
+            },
+            {
+              "cell": "D21",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "0.03",
+              "original_office_value": "2.6633839999999999E-2",
+              "original_office_value_type": "float",
+              "style": "ce96"
+            },
+            {
+              "cell": "E21",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "0.21",
+              "original_office_value": "0.21478593000000001",
+              "original_office_value_type": "float",
+              "style": "ce97"
+            },
+            {
+              "cell": "F21",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "162.11",
+              "original_office_value": "162.11099712999999",
+              "original_office_value_type": "float",
+              "style": "ce95"
+            },
+            {
+              "cell": "G21",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "23.99",
+              "original_office_value": "23.991658000000001",
+              "original_office_value_type": "float",
+              "style": "ce98"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_6",
+          "table_title": "Table 6: Furthest life event values for CBILS lending as at 30th September 2026",
+          "reported_lender": "NatWest Group plc",
+          "row": 81,
+          "source_period": "2026-09-30",
+          "row_values": [
+            {
+              "cell": "A81",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce140"
+            },
+            {
+              "cell": "B81",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "36.79",
+              "original_office_value": "36.785350440000002",
+              "original_office_value_type": "float",
+              "style": "ce95"
+            },
+            {
+              "cell": "C81",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "1.07",
+              "original_office_value": "1.0672092099999999",
+              "original_office_value_type": "float",
+              "style": "ce96"
+            },
+            {
+              "cell": "D81",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "0.88",
+              "original_office_value": "0.88289675999999995",
+              "original_office_value_type": "float",
+              "style": "ce96"
+            },
+            {
+              "cell": "E81",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "0.62",
+              "original_office_value": "0.62110043000000004",
+              "original_office_value_type": "float",
+              "style": "ce97"
+            },
+            {
+              "cell": "F81",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "158.92",
+              "original_office_value": "158.92147940000001",
+              "original_office_value_type": "float",
+              "style": "ce141"
+            },
+            {
+              "cell": "G81",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "3,719.78",
+              "original_office_value": "3719.7752500000001",
+              "original_office_value_type": "float",
+              "style": "ce84"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_7",
+          "table_title": "Table 7: Furthest life event volumes (number of facilities) for CBILS lending as at 30th September 2026",
+          "reported_lender": "NatWest Group plc",
+          "row": 81,
+          "source_period": "2026-09-30",
+          "row_values": [
+            {
+              "cell": "A81",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce140"
+            },
+            {
+              "cell": "B81",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding volume On Schedule",
+              "original_as_displayed": "1,414",
+              "original_office_value": "1414",
+              "original_office_value_type": "float",
+              "style": "ce155"
+            },
+            {
+              "cell": "C81",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding volume Arrears",
+              "original_as_displayed": "35",
+              "original_office_value": "35",
+              "original_office_value_type": "float",
+              "style": "ce119"
+            },
+            {
+              "cell": "D81",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding volume Defaulted",
+              "original_as_displayed": "32",
+              "original_office_value": "32",
+              "original_office_value_type": "float",
+              "style": "ce119"
+            },
+            {
+              "cell": "E81",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding volume Claimed",
+              "original_as_displayed": "39",
+              "original_office_value": "39",
+              "original_office_value_type": "float",
+              "style": "ce156"
+            },
+            {
+              "cell": "F81",
+              "column_heading_cell": "F3",
+              "column_heading": "Final volume Settled",
+              "original_as_displayed": "1,532",
+              "original_office_value": "1532",
+              "original_office_value_type": "float",
+              "style": "ce157"
+            },
+            {
+              "cell": "G81",
+              "column_heading_cell": "G3",
+              "column_heading": "Final volume Fully Repaid",
+              "original_as_displayed": "13,536",
+              "original_office_value": "13536",
+              "original_office_value_type": "float",
+              "style": "ce83"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_8",
+          "table_title": "Table 8: Detailed loan status by lender – CBILS (including suspected fraud) as at 30th September 2026",
+          "reported_lender": "NatWest Group plc",
+          "row": 81,
+          "source_period": "2026-09-30",
+          "row_values": [
+            {
+              "cell": "A81",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce168"
+            },
+            {
+              "cell": "B81",
+              "column_heading_cell": "B3",
+              "column_heading": "Number of facilities",
+              "original_as_displayed": "16,588",
+              "original_office_value": "16588",
+              "original_office_value_type": "float",
+              "style": "ce119"
+            },
+            {
+              "cell": "C81",
+              "column_heading_cell": "C3",
+              "column_heading": "Drawn value (£m)",
+              "original_as_displayed": "4,507.86",
+              "original_office_value": "4507.8610369999997",
+              "original_office_value_type": "float",
+              "style": "ce96"
+            },
+            {
+              "cell": "D81",
+              "column_heading_cell": "D3",
+              "column_heading": "Proportion of drawn CBILS value (%)",
+              "original_as_displayed": "17.45%",
+              "original_office_value": "0.174537842",
+              "original_office_value_type": "percentage",
+              "style": "ce120"
+            },
+            {
+              "cell": "E81",
+              "column_heading_cell": "E3",
+              "column_heading": "Suspected fraud value (£m) [Note 6]",
+              "original_as_displayed": "7.92",
+              "original_office_value": "7.9248190000000003",
+              "original_office_value_type": "float",
+              "style": "ce96"
+            },
+            {
+              "cell": "F81",
+              "column_heading_cell": "F3",
+              "column_heading": "Suspected fraud as proportion of drawn CBILS value (%) [Note 7]",
+              "original_as_displayed": "0.18%",
+              "original_office_value": "1.7581000000000001E-3",
+              "original_office_value_type": "percentage",
+              "style": "ce167"
+            },
+            {
+              "cell": "G81",
+              "column_heading_cell": "G3",
+              "column_heading": "Claimed value (reason “fraud”) (£m) [Note 6]",
+              "original_as_displayed": "3.57",
+              "original_office_value": "3.5664308299999998",
+              "original_office_value_type": "float",
+              "style": "ce84"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_9",
+          "table_title": "Table 9: CBILS outstanding amount/final amount at furthest life event for facilities with suspected fraud flags [Note 8] as at 30th September 2026",
+          "reported_lender": "NatWest Group plc",
+          "row": 81,
+          "source_period": "2026-09-30",
+          "row_values": [
+            {
+              "cell": "A81",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce140"
+            },
+            {
+              "cell": "B81",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "1.9070999999999999E-3",
+              "original_office_value_type": "float",
+              "style": "ce95"
+            },
+            {
+              "cell": "C81",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "0.07",
+              "original_office_value": "6.7787780000000006E-2",
+              "original_office_value_type": "float",
+              "style": "ce96"
+            },
+            {
+              "cell": "D81",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce96"
+            },
+            {
+              "cell": "E81",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "0.01",
+              "original_office_value": "1.46036E-2",
+              "original_office_value_type": "float",
+              "style": "ce97"
+            },
+            {
+              "cell": "F81",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "2.79",
+              "original_office_value": "2.7891460600000002",
+              "original_office_value_type": "float",
+              "style": "ce141"
+            },
+            {
+              "cell": "G81",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "1.69",
+              "original_office_value": "1.6935009999999999",
+              "original_office_value_type": "float",
+              "style": "ce84"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_10",
+          "table_title": "Table 10: Furthest life event values for CLBILS lending as at 30th September 2026",
+          "reported_lender": "NatWest Group plc",
+          "row": 16,
+          "source_period": "2026-09-30",
+          "row_values": [
+            {
+              "cell": "A16",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce176"
+            },
+            {
+              "cell": "B16",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding balance On Schedule (£m)",
+              "original_as_displayed": "4.25",
+              "original_office_value": "4.25",
+              "original_office_value_type": "float",
+              "style": "ce25"
+            },
+            {
+              "cell": "C16",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding balance Arrears (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce26"
+            },
+            {
+              "cell": "D16",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding balance Defaulted (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce26"
+            },
+            {
+              "cell": "E16",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding balance Claimed (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce27"
+            },
+            {
+              "cell": "F16",
+              "column_heading_cell": "F3",
+              "column_heading": "Final amount Settled (£m)",
+              "original_as_displayed": "16.04",
+              "original_office_value": "16.037642340000001",
+              "original_office_value_type": "float",
+              "style": "ce25"
+            },
+            {
+              "cell": "G16",
+              "column_heading_cell": "G3",
+              "column_heading": "Final amount Fully Repaid (£m)",
+              "original_as_displayed": "1,409.08",
+              "original_office_value": "1409.078436",
+              "original_office_value_type": "float",
+              "style": "ce26"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_11",
+          "table_title": "Table 11: Furthest life event volumes (number of facilities) for CLBILS lending as at 30th September 2026",
+          "reported_lender": "NatWest Group plc",
+          "row": 16,
+          "source_period": "2026-09-30",
+          "row_values": [
+            {
+              "cell": "A16",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce176"
+            },
+            {
+              "cell": "B16",
+              "column_heading_cell": "B3",
+              "column_heading": "Outstanding volume On Schedule",
+              "original_as_displayed": "1",
+              "original_office_value": "1",
+              "original_office_value_type": "float",
+              "style": "ce45"
+            },
+            {
+              "cell": "C16",
+              "column_heading_cell": "C3",
+              "column_heading": "Outstanding volume Arrears",
+              "original_as_displayed": "0",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce46"
+            },
+            {
+              "cell": "D16",
+              "column_heading_cell": "D3",
+              "column_heading": "Outstanding volume Defaulted",
+              "original_as_displayed": "0",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce46"
+            },
+            {
+              "cell": "E16",
+              "column_heading_cell": "E3",
+              "column_heading": "Outstanding volume Claimed",
+              "original_as_displayed": "0",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce47"
+            },
+            {
+              "cell": "F16",
+              "column_heading_cell": "F3",
+              "column_heading": "Final volume Settled",
+              "original_as_displayed": "3",
+              "original_office_value": "3",
+              "original_office_value_type": "float",
+              "style": "ce45"
+            },
+            {
+              "cell": "G16",
+              "column_heading_cell": "G3",
+              "column_heading": "Final volume Fully Repaid",
+              "original_as_displayed": "240",
+              "original_office_value": "240",
+              "original_office_value_type": "float",
+              "style": "ce46"
+            }
+          ]
+        },
+        {
+          "worksheet": "Table_12",
+          "table_title": "Table 12: Detailed loan status by lender – CLBILS (including suspected fraud) as at 30th September 2026",
+          "reported_lender": "NatWest Group plc",
+          "row": 16,
+          "source_period": "2026-09-30",
+          "row_values": [
+            {
+              "cell": "A16",
+              "column_heading_cell": "A3",
+              "column_heading": "Lender Name",
+              "original_as_displayed": "NatWest Group plc",
+              "original_office_value": null,
+              "original_office_value_type": "string",
+              "style": "ce176"
+            },
+            {
+              "cell": "B16",
+              "column_heading_cell": "B3",
+              "column_heading": "Number of facilities",
+              "original_as_displayed": "244",
+              "original_office_value": "244",
+              "original_office_value_type": "float",
+              "style": "ce182"
+            },
+            {
+              "cell": "C16",
+              "column_heading_cell": "C3",
+              "column_heading": "Drawn value (£m)",
+              "original_as_displayed": "1,437.58",
+              "original_office_value": "1437.578436",
+              "original_office_value_type": "float",
+              "style": "ce63"
+            },
+            {
+              "cell": "D16",
+              "column_heading_cell": "D3",
+              "column_heading": "Proportion of drawn CLBILS value (%)",
+              "original_as_displayed": "31.67%",
+              "original_office_value": "0.31665222599999998",
+              "original_office_value_type": "percentage",
+              "style": "ce64"
+            },
+            {
+              "cell": "E16",
+              "column_heading_cell": "E3",
+              "column_heading": "Suspected fraud value (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce63"
+            },
+            {
+              "cell": "F16",
+              "column_heading_cell": "F3",
+              "column_heading": "Suspected fraud as proportion of drawn CLBILS value (%)",
+              "original_as_displayed": "0.00%",
+              "original_office_value": "0",
+              "original_office_value_type": "percentage",
+              "style": "ce64"
+            },
+            {
+              "cell": "G16",
+              "column_heading_cell": "G3",
+              "column_heading": "Claimed value (reason “fraud”) (£m)",
+              "original_as_displayed": "0.00",
+              "original_office_value": "0",
+              "original_office_value_type": "float",
+              "style": "ce181"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_screen": {
+    "screen_position_counts_not_unique_claims": {
+      "pairs": 966,
+      "cross": 33386,
+      "holds": 37180
+    },
+    "literal_url_or_sha256_matches_for_indexed_sources": 0,
+    "stable_capture_count": 12,
+    "historical_metrics_examined": 4594,
+    "prior_NWG_scheme_market_share_keyword_hits": 0,
+    "novelty": "Exact new candidate snapshots; independently review semantic novelty, not assertion of canonical novelty."
+  },
+  "blocked_metadata": [
+    {
+      "status": "HOLD_WRONG_CLOSED_PERIOD_BASIS",
+      "reason": "Stock/cumulative portal monetary balances: exact from/to fiscal flow not established; BBLS on-schedule projected; retains all relevant displayed values in context; no money metric candidate."
+    },
+    {
+      "status": "HOLD_UNSUPPORTED_FACILITY_COUNT_PREDICATE",
+      "reason": "ODS exact counts are facility counts, not customers/contracts or accepted finite predicates. All relevant displayed integer positions retained context with exact selectors."
+    },
+    {
+      "status": "HOLD_SUSPECTED_FRAUD_QUALIFIED",
+      "reason": "Flags indicative, no claim of proven fraud or attribution; thresholds, timing, corrections and definitions retained as reported facts/context only."
+    },
+    {
+      "status": "HOLD_LEGAL_CONTRACT_AND_CURRENT_ASSESSMENT",
+      "reason": "NatWest Group plc label in dataset not evidence of the actual booked legal entity, contractual role or national market share; independent subject and certification assessment unresolved."
+    }
+  ],
+  "governance": "Owner direction open statistical/regulatory sources and #841 comment 8284644052 nominated for review; official OGL statements verified, exact original clean direct ODS and companion captured twice stable. No Source grants or effective operations, no raw copies. ONS query-bearing workbook hold, restricted issuer original and historical holds preserved."
+}

@@ -1,0 +1,142 @@
+{
+  "run_index": 116,
+  "wave": 7,
+  "scheduled_slot_local": "2027-01-02T00:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "0f19974efd5cc1a457f3f4a021ad9929f06d3398",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research candidate only; independent source, binding, model, served and certification gates open. No live mutation.",
+  "factual_groups": 5,
+  "new_candidate_groups": 5,
+  "revalidation_candidate_groups": 0,
+  "metric_positions": 10,
+  "measure_positions": 10,
+  "context_items": 16,
+  "source_pairs": 3,
+  "held_gaps": 4,
+  "other_route_facts": 3,
+  "industry_profiles_strengthened_partial_candidate": 1,
+  "enterprise_profiles_strengthened": 0,
+  "eligible_retained_reused": 0,
+  "retained_candidate_groups_cross_referenced": 9,
+  "held_latest_estimate_positions": 2,
+  "rounded_count_context_positions": 12,
+  "subject": "UK Banking",
+  "scope": "United Kingdom; aggregate liabilities of the Bank Levy and Bank Surcharge tax types",
+  "identity_scope": {
+    "exact_native_subject": "UK Banking",
+    "existing_route": "/mundara/uk/banking",
+    "existing_asset": "BK-IND-002",
+    "prior_native_exact": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-113-banking-native-identity-calibration-observations.json",
+      "blob": "6cfe7dadf06cb98b01f52851984a27689d6060a9",
+      "ref": "0f19974efd5cc1a457f3f4a021ad9929f06d3398",
+      "json_pointer": "$.records"
+    },
+    "legacy_wider_subject": {
+      "name": "UK Banking and wider Financial Services",
+      "historical_receipts_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+        "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+        "ref": "0f19974efd5cc1a457f3f4a021ad9929f06d3398",
+        "json_pointer": "$.records"
+      },
+      "qualification": "Preserve wider legacy scope and historical groups without reinterpretation or duplicate alias."
+    },
+    "candidate_scope": "Aggregate UK Bank Levy and Surcharge liabilities; not full SIC K, establishment GVA or company census."
+  },
+  "counts": {
+    "factual_groups": 5,
+    "new_candidate_groups": 5,
+    "revalidation_candidate_groups": 0,
+    "metric_positions": 10,
+    "measure_positions": 10,
+    "context_items": 16,
+    "source_pairs": 3,
+    "held_gaps": 4,
+    "other_route_facts": 3,
+    "industry_profiles_strengthened_partial_candidate": 1,
+    "enterprise_profiles_strengthened": 0,
+    "eligible_retained_reused": 0,
+    "retained_candidate_groups_cross_referenced": 9,
+    "held_latest_estimate_positions": 2,
+    "rounded_count_context_positions": 12
+  },
+  "context_kinds": {
+    "fact_requiring_other_route": 3,
+    "context": 3,
+    "exception": 4,
+    "analysis": 2,
+    "industry_aggregation": 1,
+    "hypothesis": 1,
+    "presentation": 1,
+    "recommendation": 1
+  },
+  "independent_stages": {
+    "original_verification": "Three exact double-fetched originals; ODS matches R110; historical axes screened; auxiliary HTML drift held; independent claim scope/source/currentness verification open.",
+    "source_admission": "open; source owner operation, rights, audience, purpose, lifecycle & withdrawal",
+    "canonical_binding": "open; exact subject/object/role/perimeter and duplicate/correction adjudication",
+    "model_acceptance": "open; separately approved analysis and counterevidence",
+    "served_coverage": "unchanged/unverified; independent native evidence QA and withdrawal",
+    "certification_review": "open; trusted accepted independent current assessment not accessible; no denominator/award"
+  },
+  "historical_screen": {
+    "records_reviewed": "Exact R116 historic obs/context read and axis screen by root; full history ledger in run aggregate. R110 receipts and R113 native receipts cross-referenced only; no matching liability axes in screened history; independent novelty open.",
+    "prior_R110_receipts": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-110-banking-certification-industry-observations.json",
+      "blob": "9d508014c889e5f11fb268cd1a26d9e1be2a2d0d",
+      "ref": "0f19974efd5cc1a457f3f4a021ad9929f06d3398",
+      "json_pointer": "$.records"
+    },
+    "prior_R113_native_receipts": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-113-banking-native-identity-calibration-observations.json",
+      "blob": "6cfe7dadf06cb98b01f52851984a27689d6060a9",
+      "ref": "0f19974efd5cc1a457f3f4a021ad9929f06d3398",
+      "json_pointer": "$.records"
+    },
+    "periods": [
+      "2019-04-01/2020-03-31",
+      "2020-04-01/2021-03-31",
+      "2021-04-01/2022-03-31",
+      "2022-04-01/2023-03-31",
+      "2023-04-01/2024-03-31"
+    ],
+    "latest_year_hold": "2024-04-01/2025-03-31 first estimate; 2025-26 liability absent; no interim verified.",
+    "qualification": "Five revised annual, not final, assessment/return-based historic periods from unchanged official revision; latest estimate outside closed groups."
+  },
+  "remaining_actions": [
+    "Verify geography and domestic/overseas CCP perimeter vs official establishment scope. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Preserve unresolved independent obligations; no closure from fiscal series or proposal.",
+    "Independent official SIC K and auxiliary mapping, non-additive roles, no GVA from margin or notional. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Preserve unresolved independent obligations; no closure from fiscal series or proposal.",
+    "Obtain actual audited UK revenue/output, cost/intermediate consumption and GVA-compatible measures. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Review distinct revised liabilities, not receipts/turnover/GVA.",
+    "Comparable real activity and quarter/year-end datasets, not stress windows. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Latest estimate held; seek revised history and distinct actual interim observations.",
+    "Validate actual fees, operational expenses, financial resources and margin mechanisms without balance-sheet/flow conflation. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Distinguish chargeable balance-sheet/profit tax bases and actual outcomes.",
+    "Three annual and latest applicable interim actual reported series; preserve 2022 service, 2024/25 methodology and date breaks. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Validate revised history and annual accounting-period vs cash basis.",
+    "Complete approved domestic/overseas participant and enabling role census; legal canonical binding. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Rounded counts not a census.",
+    "Core legal entity/service role profiles; actual outcomes and operating model. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Preserve unresolved independent obligations; no closure from fiscal series or proposal.",
+    "Regulator, member, CSD, custodian, payment, guarantee and other enabler identity; exact role/customer contract. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Preserve unresolved independent obligations; no closure from fiscal series or proposal.",
+    "Independent market structure, competitive alternatives and compatible share denominator; not modelled flow percentage. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Preserve unresolved independent obligations; no closure from fiscal series or proposal.",
+    "Verify end-to-end actual cleared transaction and collateral/default lifecycle; roles, timing, service contracts. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Preserve unresolved independent obligations; no closure from fiscal series or proposal.",
+    "Verify actual concentration, member payment/settlement, porting and liquidity controls; comparative operational measures. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Preserve unresolved independent obligations; no closure from fiscal series or proposal.",
+    "Actual named clients/member cohorts and market alternatives; no implied contracts or intent. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Preserve unresolved independent obligations; no closure from fiscal series or proposal.",
+    "Named supplier/custody/payment/guarantee relationship and current contract state; actual KPIs. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Preserve unresolved independent obligations; no closure from fiscal series or proposal.",
+    "Current final law, recognition, supervision and commencement readback; near-final text no operative inference. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Verify operative law and provisional collection authority.",
+    "Accepted model/counterevidence and actual measured macro/market force outcomes separate from scenarios. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Assess policy forecast and mechanism, not actual.",
+    "Actual adoption, cyber/technology, simulator or tokenisation outcomes; no proposed implementation assumption. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Validate actual system implementation and dependencies; no procurement or deployment claimed.",
+    "Independently validated sector synthesis and counterevidence; no unsupported PESTLE/SWOT/score. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Preserve unresolved independent obligations; no closure from fiscal series or proposal.",
+    "Verify proposed policy/technology programme progress, final decisions and measured outcomes. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Confirm implementation, not proposal.",
+    "Named disclosed contracting and economics with exact supplier/customer identity and actual state; no opportunity invention. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Preserve unresolved independent obligations; no closure from fiscal series or proposal.",
+    "Validate model scope, actual comparison, counterevidence and assumptions; no scenario probability/forecast or causal claim. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Preserve unresolved independent obligations; no closure from fiscal series or proposal.",
+    "Reconcile changing service scope, reporting dates and methods; currentness/withdrawal and contradictions. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Review unchanged ODS, independent lifecycle; hold drifted auxiliaries, latest estimate and forecasts.",
+    "Independently verify native Landscape/Inside/Forces and evidence drilldown accessibility/withdrawal. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Independent native QA fiscal series, policy timeline and evidence drilldowns.",
+    "Read trusted current certification assessment and independent proof after exact source, model, canonical, served gates; no changes now. Preserve exact R98 obligations and source/workbook controls. Review any linked R110 evidence at exact original and distinguish receipts from liability, turnover and GVA; no unsupported closure. R116: Trusted accepted current assessment unavailable."
+  ],
+  "held_and_missing": [
+    "R116-UKB-C-LATEST-ESTIMATE",
+    "R116-UKB-C-LEGAL-HOLD",
+    "R116-UKB-C-REMAINING-ROLE-CENSUS",
+    "R116-UKB-C-REVIEW"
+  ],
+  "results": "Five distinct revised historical FY liability groups; ten displayed integer positions; unchanged exact ODS and OGL rights; latest first estimate, rounded counts, temporary rate proposal and costing context/hold only; no receipts duplication or allocation to banks/GVA."
+}

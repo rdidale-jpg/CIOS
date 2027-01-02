@@ -1,0 +1,970 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R116-NWG-gap-closure",
+  "group_links": [
+    {
+      "group_id": "R116-NWG-D23-BBLS",
+      "requirement_ids": [
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F07",
+        "R74-NWG-F21",
+        "R74-NWG-F25",
+        "R74-NWG-M08",
+        "R74-NWG-M09",
+        "R74-NWG-P03",
+        "R74-NWG-P05"
+      ]
+    },
+    {
+      "group_id": "R116-NWG-D23-CBILS",
+      "requirement_ids": [
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F07",
+        "R74-NWG-F21",
+        "R74-NWG-F25",
+        "R74-NWG-M08",
+        "R74-NWG-M09",
+        "R74-NWG-P03",
+        "R74-NWG-P05"
+      ]
+    },
+    {
+      "group_id": "R116-NWG-D23-CLBILS",
+      "requirement_ids": [
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F07",
+        "R74-NWG-F21",
+        "R74-NWG-F25",
+        "R74-NWG-M08",
+        "R74-NWG-M09",
+        "R74-NWG-P03",
+        "R74-NWG-P05"
+      ]
+    },
+    {
+      "group_id": "R116-NWG-D24-BBLS",
+      "requirement_ids": [
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F07",
+        "R74-NWG-F21",
+        "R74-NWG-F25",
+        "R74-NWG-M08",
+        "R74-NWG-M09",
+        "R74-NWG-P03",
+        "R74-NWG-P05"
+      ]
+    },
+    {
+      "group_id": "R116-NWG-D24-CBILS",
+      "requirement_ids": [
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F07",
+        "R74-NWG-F21",
+        "R74-NWG-F25",
+        "R74-NWG-M08",
+        "R74-NWG-M09",
+        "R74-NWG-P03",
+        "R74-NWG-P05"
+      ]
+    },
+    {
+      "group_id": "R116-NWG-D24-CLBILS",
+      "requirement_ids": [
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F07",
+        "R74-NWG-F21",
+        "R74-NWG-F25",
+        "R74-NWG-M08",
+        "R74-NWG-M09",
+        "R74-NWG-P03",
+        "R74-NWG-P05"
+      ]
+    },
+    {
+      "group_id": "R116-NWG-D25-BBLS",
+      "requirement_ids": [
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F07",
+        "R74-NWG-F21",
+        "R74-NWG-F25",
+        "R74-NWG-M08",
+        "R74-NWG-M09",
+        "R74-NWG-P03",
+        "R74-NWG-P05"
+      ]
+    },
+    {
+      "group_id": "R116-NWG-D25-CBILS",
+      "requirement_ids": [
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F07",
+        "R74-NWG-F21",
+        "R74-NWG-F25",
+        "R74-NWG-M08",
+        "R74-NWG-M09",
+        "R74-NWG-P03",
+        "R74-NWG-P05"
+      ]
+    },
+    {
+      "group_id": "R116-NWG-D25-CLBILS",
+      "requirement_ids": [
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F07",
+        "R74-NWG-F21",
+        "R74-NWG-F25",
+        "R74-NWG-M08",
+        "R74-NWG-M09",
+        "R74-NWG-P03",
+        "R74-NWG-P05"
+      ]
+    },
+    {
+      "group_id": "R116-NWG-S26-BBLS",
+      "requirement_ids": [
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F07",
+        "R74-NWG-F21",
+        "R74-NWG-F25",
+        "R74-NWG-M08",
+        "R74-NWG-M09",
+        "R74-NWG-P03",
+        "R74-NWG-P05"
+      ]
+    },
+    {
+      "group_id": "R116-NWG-S26-CBILS",
+      "requirement_ids": [
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F07",
+        "R74-NWG-F21",
+        "R74-NWG-F25",
+        "R74-NWG-M08",
+        "R74-NWG-M09",
+        "R74-NWG-P03",
+        "R74-NWG-P05"
+      ]
+    },
+    {
+      "group_id": "R116-NWG-S26-CLBILS",
+      "requirement_ids": [
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F07",
+        "R74-NWG-F21",
+        "R74-NWG-F25",
+        "R74-NWG-M08",
+        "R74-NWG-M09",
+        "R74-NWG-P03",
+        "R74-NWG-P05"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R116-NWG-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-NWG-D23-BBLS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M05",
+        "R74-NWG-M09",
+        "R74-NWG-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-D23-ODS",
+          "location": "Table_1!A21:G21; Table_2!A21:G21; Table_3!A21:G21; Table_4!A21:G21; respective title A1/header A3:G3; named lender exact row"
+        },
+        {
+          "source_id": "R116-NWG-S-D23-DEF",
+          "location": "Sections 6, 8, 9: definitions, fraud and limitations"
+        }
+      ],
+      "text": "2023-12-31 Bounce Back Loan Scheme: source explicitly labels lender NatWest Group plc. Table_3 other columns: B21 Number of facilities = 291,890; C21 Drawn value (£m) = 8,918.14; E21 Suspected fraud value (£m) [Note 1] = 172.22; F21 Suspected fraud as proportion of drawn BBLS value (%) [Note 2] = 1.93%; G21 Claimed value (reason “fraud”) (£m) [Note 1] = 103.12. Table_1 life-event amounts at displayed £m (basis differs by life event): B21 Outstanding balance On Schedule (£m) = 3,418.04; C21 Outstanding balance Arrears (£m) = 183.60; D21 Outstanding balance Defaulted (£m) = 100.42; E21 Outstanding balance Claimed (£m) = 87.29; F21 Final amount Settled (£m) = 1,203.96; G21 Final amount Fully Repaid (£m) = 1,224.38. Table_2 life-event facility counts (not unique customers or contracts): B21 Outstanding volume On Schedule = 194,860; C21 Outstanding volume Arrears = 7,870; D21 Outstanding volume Defaulted = 4,367; E21 Outstanding volume Claimed = 3,523; F21 Final volume Settled = 43,420; G21 Final volume Fully Repaid = 37,850. Other life-event amounts flagged suspected fraud: B21 Outstanding balance On Schedule (£m) = 3.50; C21 Outstanding balance Arrears (£m) = 8.21; D21 Outstanding balance Defaulted (£m) = 1.91; E21 Outstanding balance Claimed (£m) = 5.49; F21 Final amount Settled (£m) = 108.83; G21 Final amount Fully Repaid (£m) = 20.63. These flags are lender assessments, not convictions or proven fraud. No monetary flow interval or supported facility-count/suspected-fraud predicate supplied; preserve exact values under other route. BBLS on-schedule value depends on estimated amortisation, not actual stock; claimed and settled amounts are guarantee amounts not borrower principal; closed includes lender disclaimer as well as repayment. No new lending, net defaults, UK GVA, revenues, losses or customer totals inferred."
+    },
+    {
+      "id": "R116-NWG-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-NWG-D23-CBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M05",
+        "R74-NWG-M09",
+        "R74-NWG-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-D23-ODS",
+          "location": "Table_6!A81:G81; Table_7!A81:G81; Table_8!A81:G81; Table_9!A81:G81; respective title A1/header A3:G3; named lender exact row"
+        },
+        {
+          "source_id": "R116-NWG-S-D23-DEF",
+          "location": "Sections 6, 8, 9: definitions, fraud and limitations"
+        }
+      ],
+      "text": "2023-12-31 Coronavirus Business Interruption Loan Scheme: source explicitly labels lender NatWest Group plc. Table_8 other columns: B81 Number of facilities = 16,591; C81 Drawn value (£m) = 4,508.13; E81 Suspected fraud value (£m) [Note 6] = 6.53; F81 Suspected fraud as proportion of drawn CBILS value (%) [Note 7] = 0.14%; G81 Claimed value (reason “fraud”) (£m) [Note 6] = 2.23. Table_6 life-event amounts at displayed £m (basis differs by life event): B81 Outstanding balance On Schedule (£m) = 1,325.68; C81 Outstanding balance Arrears (£m) = 24.11; D81 Outstanding balance Defaulted (£m) = 13.19; E81 Outstanding balance Claimed (£m) = 13.84; F81 Final amount Settled (£m) = 88.49; G81 Final amount Fully Repaid (£m) = 1,637.25. Table_7 life-event facility counts (not unique customers or contracts): B81 Outstanding volume On Schedule = 9,047; C81 Outstanding volume Arrears = 178; D81 Outstanding volume Defaulted = 102; E81 Outstanding volume Claimed = 104; F81 Final volume Settled = 659; G81 Final volume Fully Repaid = 6,501. Other life-event amounts flagged suspected fraud: B81 Outstanding balance On Schedule (£m) = 0.74; C81 Outstanding balance Arrears (£m) = 0.70; D81 Outstanding balance Defaulted (£m) = 0.54; E81 Outstanding balance Claimed (£m) = 0.06; F81 Final amount Settled (£m) = 2.21; G81 Final amount Fully Repaid (£m) = 0.00. These flags are lender assessments, not convictions or proven fraud. No monetary flow interval or supported facility-count/suspected-fraud predicate supplied; preserve exact values under other route. BBLS on-schedule value depends on estimated amortisation, not actual stock; claimed and settled amounts are guarantee amounts not borrower principal; closed includes lender disclaimer as well as repayment. No new lending, net defaults, UK GVA, revenues, losses or customer totals inferred."
+    },
+    {
+      "id": "R116-NWG-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-NWG-D23-CLBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M05",
+        "R74-NWG-M09",
+        "R74-NWG-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-D23-ODS",
+          "location": "Table_10!A16:G16; Table_11!A16:G16; Table_12!A16:G16; respective title A1/header A3:G3; named lender exact row"
+        },
+        {
+          "source_id": "R116-NWG-S-D23-DEF",
+          "location": "Sections 6, 8, 9: definitions, fraud and limitations"
+        }
+      ],
+      "text": "2023-12-31 Coronavirus Large Business Interruption Loan Scheme: source explicitly labels lender NatWest Group plc. Table_12 other columns: B16 Number of facilities = 244; C16 Drawn value (£m) = 1,437.58; E16 Suspected fraud value (£m) = 0.00; F16 Suspected fraud as proportion of drawn CLBILS value (%) = 0.00%; G16 Claimed value (reason “fraud”) (£m) = 0.00. Table_10 life-event amounts at displayed £m (basis differs by life event): B16 Outstanding balance On Schedule (£m) = 73.47; C16 Outstanding balance Arrears (£m) = 0.00; D16 Outstanding balance Defaulted (£m) = 0.00; E16 Outstanding balance Claimed (£m) = 5.73; F16 Final amount Settled (£m) = 0.23; G16 Final amount Fully Repaid (£m) = 1,341.08. Table_11 life-event facility counts (not unique customers or contracts): B16 Outstanding volume On Schedule = 19; C16 Outstanding volume Arrears = 0; D16 Outstanding volume Defaulted = 0; E16 Outstanding volume Claimed = 1; F16 Final volume Settled = 1; G16 Final volume Fully Repaid = 223. No monetary flow interval or supported facility-count/suspected-fraud predicate supplied; preserve exact values under other route. BBLS on-schedule value depends on estimated amortisation, not actual stock; claimed and settled amounts are guarantee amounts not borrower principal; closed includes lender disclaimer as well as repayment. No new lending, net defaults, UK GVA, revenues, losses or customer totals inferred."
+    },
+    {
+      "id": "R116-NWG-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-NWG-D23-BBLS",
+        "R116-NWG-D23-CBILS",
+        "R116-NWG-D23-CLBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F11",
+        "R74-NWG-F21",
+        "R74-NWG-F24",
+        "R74-NWG-P01",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-D23-LAND",
+          "location": "From, Published, original ODS attachment, OGL footer"
+        },
+        {
+          "source_id": "R116-NWG-S-D23-DEF",
+          "location": "Copyright, section 8 Definitions, section 9 Limitation; source as-at and extract dates"
+        }
+      ],
+      "text": "Official data release for 2023-12-31, published 2024-02-29, extracted from scheme portal 2024-01-16. All four report labels refer to lender NatWest Group plc rather than subsidiary/ring-fence detail. Accredited lenders report facility-level data; British Business Bank monitors HMG guarantee exposure under guarantee agreements. Source defines drawn value as loans drawn by borrowers and denominator for lender proportion as total drawn value in the scheme. BBLS is 100% guaranteed and both CBILS/CLBILS 80%, subject to repayments and recoveries; businesses remain liable. Official licence v3 footer/statement except otherwise stated. The series reflects portal snapshots and data corrections, not independently audited NatWest finance or operational accounts."
+    },
+    {
+      "id": "R116-NWG-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-NWG-D24-BBLS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M05",
+        "R74-NWG-M09",
+        "R74-NWG-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-D24-ODS",
+          "location": "Table_1!A21:G21; Table_2!A21:G21; Table_3!A21:G21; Table_4!A21:G21; respective title A1/header A3:G3; named lender exact row"
+        },
+        {
+          "source_id": "R116-NWG-S-D24-DEF",
+          "location": "Sections 6, 8, 9: definitions, fraud and limitations"
+        }
+      ],
+      "text": "2024-12-31 Bounce Back Loan Scheme: source explicitly labels lender NatWest Group plc. Table_3 other columns: B21 Number of facilities = 291,726; C21 Drawn value (£m) = 8,912.12; E21 Suspected fraud value (£m) [Note 1] = 211.90; F21 Suspected fraud as proportion of drawn BBLS value (%) [Note 2] = 2.38%; G21 Claimed value (reason “fraud”) (£m) [Note 1] = 104.89. Table_1 life-event amounts at displayed £m (basis differs by life event): B21 Outstanding balance On Schedule (£m) = 2,137.17; C21 Outstanding balance Arrears (£m) = 107.53; D21 Outstanding balance Defaulted (£m) = 127.51; E21 Outstanding balance Claimed (£m) = 52.33; F21 Final amount Settled (£m) = 1,498.78; G21 Final amount Fully Repaid (£m) = 1,432.65. Table_2 life-event facility counts (not unique customers or contracts): B21 Outstanding volume On Schedule = 175,528; C21 Outstanding volume Arrears = 6,420; D21 Outstanding volume Defaulted = 5,971; E21 Outstanding volume Claimed = 2,303; F21 Final volume Settled = 56,176; G21 Final volume Fully Repaid = 45,328. Other life-event amounts flagged suspected fraud: B21 Outstanding balance On Schedule (£m) = 2.55; C21 Outstanding balance Arrears (£m) = 6.60; D21 Outstanding balance Defaulted (£m) = 8.80; E21 Outstanding balance Claimed (£m) = 1.19; F21 Final amount Settled (£m) = 144.43; G21 Final amount Fully Repaid (£m) = 21.67. These flags are lender assessments, not convictions or proven fraud. No monetary flow interval or supported facility-count/suspected-fraud predicate supplied; preserve exact values under other route. BBLS on-schedule value depends on estimated amortisation, not actual stock; claimed and settled amounts are guarantee amounts not borrower principal; closed includes lender disclaimer as well as repayment. No new lending, net defaults, UK GVA, revenues, losses or customer totals inferred."
+    },
+    {
+      "id": "R116-NWG-C06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-NWG-D24-CBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M05",
+        "R74-NWG-M09",
+        "R74-NWG-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-D24-ODS",
+          "location": "Table_6!A81:G81; Table_7!A81:G81; Table_8!A81:G81; Table_9!A81:G81; respective title A1/header A3:G3; named lender exact row"
+        },
+        {
+          "source_id": "R116-NWG-S-D24-DEF",
+          "location": "Sections 6, 8, 9: definitions, fraud and limitations"
+        }
+      ],
+      "text": "2024-12-31 Coronavirus Business Interruption Loan Scheme: source explicitly labels lender NatWest Group plc. Table_8 other columns: B81 Number of facilities = 16,590; C81 Drawn value (£m) = 4,508.03; E81 Suspected fraud value (£m) [Note 6] = 7.92; F81 Suspected fraud as proportion of drawn CBILS value (%) [Note 7] = 0.18%; G81 Claimed value (reason “fraud”) (£m) [Note 6] = 2.94. Table_6 life-event amounts at displayed £m (basis differs by life event): B81 Outstanding balance On Schedule (£m) = 696.28; C81 Outstanding balance Arrears (£m) = 11.86; D81 Outstanding balance Defaulted (£m) = 7.39; E81 Outstanding balance Claimed (£m) = 8.61; F81 Final amount Settled (£m) = 129.44; G81 Final amount Fully Repaid (£m) = 2,021.21. Table_7 life-event facility counts (not unique customers or contracts): B81 Outstanding volume On Schedule = 7,722; C81 Outstanding volume Arrears = 154; D81 Outstanding volume Defaulted = 95; E81 Outstanding volume Claimed = 92; F81 Final volume Settled = 1,009; G81 Final volume Fully Repaid = 7,518. Other life-event amounts flagged suspected fraud: B81 Outstanding balance On Schedule (£m) = 0.62; C81 Outstanding balance Arrears (£m) = 0.32; D81 Outstanding balance Defaulted (£m) = 0.34; E81 Outstanding balance Claimed (£m) = 0.00; F81 Final amount Settled (£m) = 2.18; G81 Final amount Fully Repaid (£m) = 0.00. These flags are lender assessments, not convictions or proven fraud. No monetary flow interval or supported facility-count/suspected-fraud predicate supplied; preserve exact values under other route. BBLS on-schedule value depends on estimated amortisation, not actual stock; claimed and settled amounts are guarantee amounts not borrower principal; closed includes lender disclaimer as well as repayment. No new lending, net defaults, UK GVA, revenues, losses or customer totals inferred."
+    },
+    {
+      "id": "R116-NWG-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-NWG-D24-CLBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M05",
+        "R74-NWG-M09",
+        "R74-NWG-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-D24-ODS",
+          "location": "Table_10!A16:G16; Table_11!A16:G16; Table_12!A16:G16; respective title A1/header A3:G3; named lender exact row"
+        },
+        {
+          "source_id": "R116-NWG-S-D24-DEF",
+          "location": "Sections 6, 8, 9: definitions, fraud and limitations"
+        }
+      ],
+      "text": "2024-12-31 Coronavirus Large Business Interruption Loan Scheme: source explicitly labels lender NatWest Group plc. Table_12 other columns: B16 Number of facilities = 244; C16 Drawn value (£m) = 1,437.58; E16 Suspected fraud value (£m) = 0.00; F16 Suspected fraud as proportion of drawn CLBILS value (%) = 0.00%; G16 Claimed value (reason “fraud”) (£m) = 0.00. Table_10 life-event amounts at displayed £m (basis differs by life event): B16 Outstanding balance On Schedule (£m) = 29.02; C16 Outstanding balance Arrears (£m) = 0.00; D16 Outstanding balance Defaulted (£m) = 0.00; E16 Outstanding balance Claimed (£m) = 0.00; F16 Final amount Settled (£m) = 5.96; G16 Final amount Fully Repaid (£m) = 1,390.08. Table_11 life-event facility counts (not unique customers or contracts): B16 Outstanding volume On Schedule = 5; C16 Outstanding volume Arrears = 0; D16 Outstanding volume Defaulted = 0; E16 Outstanding volume Claimed = 0; F16 Final volume Settled = 2; G16 Final volume Fully Repaid = 237. No monetary flow interval or supported facility-count/suspected-fraud predicate supplied; preserve exact values under other route. BBLS on-schedule value depends on estimated amortisation, not actual stock; claimed and settled amounts are guarantee amounts not borrower principal; closed includes lender disclaimer as well as repayment. No new lending, net defaults, UK GVA, revenues, losses or customer totals inferred."
+    },
+    {
+      "id": "R116-NWG-C08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-NWG-D24-BBLS",
+        "R116-NWG-D24-CBILS",
+        "R116-NWG-D24-CLBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F11",
+        "R74-NWG-F21",
+        "R74-NWG-F24",
+        "R74-NWG-P01",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-D24-LAND",
+          "location": "From, Published, original ODS attachment, OGL footer"
+        },
+        {
+          "source_id": "R116-NWG-S-D24-DEF",
+          "location": "Copyright, section 8 Definitions, section 9 Limitation; source as-at and extract dates"
+        }
+      ],
+      "text": "Official data release for 2024-12-31, published 2025-02-28, extracted from scheme portal 2025-01-16. All four report labels refer to lender NatWest Group plc rather than subsidiary/ring-fence detail. Accredited lenders report facility-level data; British Business Bank monitors HMG guarantee exposure under guarantee agreements. Source defines drawn value as loans drawn by borrowers and denominator for lender proportion as total drawn value in the scheme. BBLS is 100% guaranteed and both CBILS/CLBILS 80%, subject to repayments and recoveries; businesses remain liable. Official licence v3 footer/statement except otherwise stated. The series reflects portal snapshots and data corrections, not independently audited NatWest finance or operational accounts."
+    },
+    {
+      "id": "R116-NWG-C09",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-NWG-D25-BBLS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M05",
+        "R74-NWG-M09",
+        "R74-NWG-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-D25-ODS",
+          "location": "Table_1!A21:G21; Table_2!A21:G21; Table_3!A21:G21; Table_4!A21:G21; respective title A1/header A3:G3; named lender exact row"
+        },
+        {
+          "source_id": "R116-NWG-S-D25-DEF",
+          "location": "Sections 6, 8, 9: definitions, fraud and limitations"
+        }
+      ],
+      "text": "2025-12-31 Bounce Back Loan Scheme: source explicitly labels lender NatWest Group plc. Table_3 other columns: B21 Number of facilities = 291,587; C21 Drawn value (£m) = 8,907.20; E21 Suspected fraud value (£m) [Note 1] = 211.92; F21 Suspected fraud as proportion of drawn BBLS value (%) [Note 2] = 2.38%; G21 Claimed value (reason “fraud”) (£m) [Note 1] = 119.94. Table_1 life-event amounts at displayed £m (basis differs by life event): B21 Outstanding balance On Schedule (£m) = 1,078.33; C21 Outstanding balance Arrears (£m) = 49.68; D21 Outstanding balance Defaulted (£m) = 47.29; E21 Outstanding balance Claimed (£m) = 38.53; F21 Final amount Settled (£m) = 1,743.88; G21 Final amount Fully Repaid (£m) = 1,737.65. Table_2 life-event facility counts (not unique customers or contracts): B21 Outstanding volume On Schedule = 155,955; C21 Outstanding volume Arrears = 4,653; D21 Outstanding volume Defaulted = 3,538; E21 Outstanding volume Claimed = 2,666; F21 Final volume Settled = 68,215; G21 Final volume Fully Repaid = 56,560. Other life-event amounts flagged suspected fraud: B21 Outstanding balance On Schedule (£m) = 1.35; C21 Outstanding balance Arrears (£m) = 0.29; D21 Outstanding balance Defaulted (£m) = 0.36; E21 Outstanding balance Claimed (£m) = 0.95; F21 Final amount Settled (£m) = 159.65; G21 Final amount Fully Repaid (£m) = 21.97. These flags are lender assessments, not convictions or proven fraud. No monetary flow interval or supported facility-count/suspected-fraud predicate supplied; preserve exact values under other route. BBLS on-schedule value depends on estimated amortisation, not actual stock; claimed and settled amounts are guarantee amounts not borrower principal; closed includes lender disclaimer as well as repayment. No new lending, net defaults, UK GVA, revenues, losses or customer totals inferred."
+    },
+    {
+      "id": "R116-NWG-C10",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-NWG-D25-CBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M05",
+        "R74-NWG-M09",
+        "R74-NWG-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-D25-ODS",
+          "location": "Table_6!A81:G81; Table_7!A81:G81; Table_8!A81:G81; Table_9!A81:G81; respective title A1/header A3:G3; named lender exact row"
+        },
+        {
+          "source_id": "R116-NWG-S-D25-DEF",
+          "location": "Sections 6, 8, 9: definitions, fraud and limitations"
+        }
+      ],
+      "text": "2025-12-31 Coronavirus Business Interruption Loan Scheme: source explicitly labels lender NatWest Group plc. Table_8 other columns: B81 Number of facilities = 16,588; C81 Drawn value (£m) = 4,507.86; E81 Suspected fraud value (£m) [Note 6] = 7.92; F81 Suspected fraud as proportion of drawn CBILS value (%) [Note 7] = 0.18%; G81 Claimed value (reason “fraud”) (£m) [Note 6] = 3.55. Table_6 life-event amounts at displayed £m (basis differs by life event): B81 Outstanding balance On Schedule (£m) = 236.45; C81 Outstanding balance Arrears (£m) = 6.72; D81 Outstanding balance Defaulted (£m) = 2.77; E81 Outstanding balance Claimed (£m) = 3.13; F81 Final amount Settled (£m) = 151.96; G81 Final amount Fully Repaid (£m) = 2,488.60. Table_7 life-event facility counts (not unique customers or contracts): B81 Outstanding volume On Schedule = 6,050; C81 Outstanding volume Arrears = 96; D81 Outstanding volume Defaulted = 60; E81 Outstanding volume Claimed = 77; F81 Final volume Settled = 1,342; G81 Final volume Fully Repaid = 8,963. Other life-event amounts flagged suspected fraud: B81 Outstanding balance On Schedule (£m) = 0.23; C81 Outstanding balance Arrears (£m) = 0.09; D81 Outstanding balance Defaulted (£m) = 0.00; E81 Outstanding balance Claimed (£m) = 0.20; F81 Final amount Settled (£m) = 2.59; G81 Final amount Fully Repaid (£m) = 0.51. These flags are lender assessments, not convictions or proven fraud. No monetary flow interval or supported facility-count/suspected-fraud predicate supplied; preserve exact values under other route. BBLS on-schedule value depends on estimated amortisation, not actual stock; claimed and settled amounts are guarantee amounts not borrower principal; closed includes lender disclaimer as well as repayment. No new lending, net defaults, UK GVA, revenues, losses or customer totals inferred."
+    },
+    {
+      "id": "R116-NWG-C11",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-NWG-D25-CLBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M05",
+        "R74-NWG-M09",
+        "R74-NWG-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-D25-ODS",
+          "location": "Table_10!A16:G16; Table_11!A16:G16; Table_12!A16:G16; respective title A1/header A3:G3; named lender exact row"
+        },
+        {
+          "source_id": "R116-NWG-S-D25-DEF",
+          "location": "Sections 6, 8, 9: definitions, fraud and limitations"
+        }
+      ],
+      "text": "2025-12-31 Coronavirus Large Business Interruption Loan Scheme: source explicitly labels lender NatWest Group plc. Table_12 other columns: B16 Number of facilities = 244; C16 Drawn value (£m) = 1,437.58; E16 Suspected fraud value (£m) = 0.00; F16 Suspected fraud as proportion of drawn CLBILS value (%) = 0.00%; G16 Claimed value (reason “fraud”) (£m) = 0.00. Table_10 life-event amounts at displayed £m (basis differs by life event): B16 Outstanding balance On Schedule (£m) = 20.56; C16 Outstanding balance Arrears (£m) = 0.00; D16 Outstanding balance Defaulted (£m) = 0.00; E16 Outstanding balance Claimed (£m) = 0.00; F16 Final amount Settled (£m) = 5.96; G16 Final amount Fully Repaid (£m) = 1,390.08. Table_11 life-event facility counts (not unique customers or contracts): B16 Outstanding volume On Schedule = 5; C16 Outstanding volume Arrears = 0; D16 Outstanding volume Defaulted = 0; E16 Outstanding volume Claimed = 0; F16 Final volume Settled = 2; G16 Final volume Fully Repaid = 237. No monetary flow interval or supported facility-count/suspected-fraud predicate supplied; preserve exact values under other route. BBLS on-schedule value depends on estimated amortisation, not actual stock; claimed and settled amounts are guarantee amounts not borrower principal; closed includes lender disclaimer as well as repayment. No new lending, net defaults, UK GVA, revenues, losses or customer totals inferred."
+    },
+    {
+      "id": "R116-NWG-C12",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-NWG-D25-BBLS",
+        "R116-NWG-D25-CBILS",
+        "R116-NWG-D25-CLBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F11",
+        "R74-NWG-F21",
+        "R74-NWG-F24",
+        "R74-NWG-P01",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-D25-LAND",
+          "location": "From, Published, original ODS attachment, OGL footer"
+        },
+        {
+          "source_id": "R116-NWG-S-D25-DEF",
+          "location": "Copyright, section 8 Definitions, section 9 Limitation; source as-at and extract dates"
+        }
+      ],
+      "text": "Official data release for 2025-12-31, published 2026-02-27, extracted from scheme portal 2026-01-16. All four report labels refer to lender NatWest Group plc rather than subsidiary/ring-fence detail. Accredited lenders report facility-level data; British Business Bank monitors HMG guarantee exposure under guarantee agreements. Source defines drawn value as loans drawn by borrowers and denominator for lender proportion as total drawn value in the scheme. BBLS is 100% guaranteed and both CBILS/CLBILS 80%, subject to repayments and recoveries; businesses remain liable. Official licence v3 footer/statement except otherwise stated. The series reflects portal snapshots and data corrections, not independently audited NatWest finance or operational accounts."
+    },
+    {
+      "id": "R116-NWG-C13",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-NWG-S26-BBLS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M05",
+        "R74-NWG-M09",
+        "R74-NWG-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-S26-ODS",
+          "location": "Table_1!A21:G21; Table_2!A21:G21; Table_3!A21:G21; Table_4!A21:G21; respective title A1/header A3:G3; named lender exact row"
+        },
+        {
+          "source_id": "R116-NWG-S-S26-DEF",
+          "location": "Sections 6, 8, 9: definitions, fraud and limitations"
+        }
+      ],
+      "text": "2026-09-30 Bounce Back Loan Scheme: source explicitly labels lender NatWest Group plc. Table_3 other columns: B21 Number of facilities = 291,578; C21 Drawn value (£m) = 8,906.83; E21 Suspected fraud value (£m) [Note 1] = 213.84; F21 Suspected fraud as proportion of drawn BBLS value (%) [Note 2] = 2.40%; G21 Claimed value (reason “fraud”) (£m) [Note 1] = 120.67. Table_1 life-event amounts at displayed £m (basis differs by life event): B21 Outstanding balance On Schedule (£m) = 536.20; C21 Outstanding balance Arrears (£m) = 40.82; D21 Outstanding balance Defaulted (£m) = 31.17; E21 Outstanding balance Claimed (£m) = 18.49; F21 Final amount Settled (£m) = 1,829.92; G21 Final amount Fully Repaid (£m) = 4,536.50. Table_2 life-event facility counts (not unique customers or contracts): B21 Outstanding volume On Schedule = 58,338; C21 Outstanding volume Arrears = 3,543; D21 Outstanding volume Defaulted = 2,753; E21 Outstanding volume Claimed = 1,576; F21 Final volume Settled = 74,519; G21 Final volume Fully Repaid = 150,849. Other life-event amounts flagged suspected fraud: B21 Outstanding balance On Schedule (£m) = 0.97; C21 Outstanding balance Arrears (£m) = 0.21; D21 Outstanding balance Defaulted (£m) = 0.03; E21 Outstanding balance Claimed (£m) = 0.21; F21 Final amount Settled (£m) = 162.11; G21 Final amount Fully Repaid (£m) = 23.99. These flags are lender assessments, not convictions or proven fraud. No monetary flow interval or supported facility-count/suspected-fraud predicate supplied; preserve exact values under other route. BBLS on-schedule value depends on estimated amortisation, not actual stock; claimed and settled amounts are guarantee amounts not borrower principal; closed includes lender disclaimer as well as repayment. No new lending, net defaults, UK GVA, revenues, losses or customer totals inferred."
+    },
+    {
+      "id": "R116-NWG-C14",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-NWG-S26-CBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M05",
+        "R74-NWG-M09",
+        "R74-NWG-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-S26-ODS",
+          "location": "Table_6!A81:G81; Table_7!A81:G81; Table_8!A81:G81; Table_9!A81:G81; respective title A1/header A3:G3; named lender exact row"
+        },
+        {
+          "source_id": "R116-NWG-S-S26-DEF",
+          "location": "Sections 6, 8, 9: definitions, fraud and limitations"
+        }
+      ],
+      "text": "2026-09-30 Coronavirus Business Interruption Loan Scheme: source explicitly labels lender NatWest Group plc. Table_8 other columns: B81 Number of facilities = 16,588; C81 Drawn value (£m) = 4,507.86; E81 Suspected fraud value (£m) [Note 6] = 7.92; F81 Suspected fraud as proportion of drawn CBILS value (%) [Note 7] = 0.18%; G81 Claimed value (reason “fraud”) (£m) [Note 6] = 3.57. Table_6 life-event amounts at displayed £m (basis differs by life event): B81 Outstanding balance On Schedule (£m) = 36.79; C81 Outstanding balance Arrears (£m) = 1.07; D81 Outstanding balance Defaulted (£m) = 0.88; E81 Outstanding balance Claimed (£m) = 0.62; F81 Final amount Settled (£m) = 158.92; G81 Final amount Fully Repaid (£m) = 3,719.78. Table_7 life-event facility counts (not unique customers or contracts): B81 Outstanding volume On Schedule = 1,414; C81 Outstanding volume Arrears = 35; D81 Outstanding volume Defaulted = 32; E81 Outstanding volume Claimed = 39; F81 Final volume Settled = 1,532; G81 Final volume Fully Repaid = 13,536. Other life-event amounts flagged suspected fraud: B81 Outstanding balance On Schedule (£m) = 0.00; C81 Outstanding balance Arrears (£m) = 0.07; D81 Outstanding balance Defaulted (£m) = 0.00; E81 Outstanding balance Claimed (£m) = 0.01; F81 Final amount Settled (£m) = 2.79; G81 Final amount Fully Repaid (£m) = 1.69. These flags are lender assessments, not convictions or proven fraud. No monetary flow interval or supported facility-count/suspected-fraud predicate supplied; preserve exact values under other route. BBLS on-schedule value depends on estimated amortisation, not actual stock; claimed and settled amounts are guarantee amounts not borrower principal; closed includes lender disclaimer as well as repayment. No new lending, net defaults, UK GVA, revenues, losses or customer totals inferred."
+    },
+    {
+      "id": "R116-NWG-C15",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-NWG-S26-CLBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F21",
+        "R74-NWG-F29",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M05",
+        "R74-NWG-M09",
+        "R74-NWG-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-S26-ODS",
+          "location": "Table_10!A16:G16; Table_11!A16:G16; Table_12!A16:G16; respective title A1/header A3:G3; named lender exact row"
+        },
+        {
+          "source_id": "R116-NWG-S-S26-DEF",
+          "location": "Sections 6, 8, 9: definitions, fraud and limitations"
+        }
+      ],
+      "text": "2026-09-30 Coronavirus Large Business Interruption Loan Scheme: source explicitly labels lender NatWest Group plc. Table_12 other columns: B16 Number of facilities = 244; C16 Drawn value (£m) = 1,437.58; E16 Suspected fraud value (£m) = 0.00; F16 Suspected fraud as proportion of drawn CLBILS value (%) = 0.00%; G16 Claimed value (reason “fraud”) (£m) = 0.00. Table_10 life-event amounts at displayed £m (basis differs by life event): B16 Outstanding balance On Schedule (£m) = 4.25; C16 Outstanding balance Arrears (£m) = 0.00; D16 Outstanding balance Defaulted (£m) = 0.00; E16 Outstanding balance Claimed (£m) = 0.00; F16 Final amount Settled (£m) = 16.04; G16 Final amount Fully Repaid (£m) = 1,409.08. Table_11 life-event facility counts (not unique customers or contracts): B16 Outstanding volume On Schedule = 1; C16 Outstanding volume Arrears = 0; D16 Outstanding volume Defaulted = 0; E16 Outstanding volume Claimed = 0; F16 Final volume Settled = 3; G16 Final volume Fully Repaid = 240. No monetary flow interval or supported facility-count/suspected-fraud predicate supplied; preserve exact values under other route. BBLS on-schedule value depends on estimated amortisation, not actual stock; claimed and settled amounts are guarantee amounts not borrower principal; closed includes lender disclaimer as well as repayment. No new lending, net defaults, UK GVA, revenues, losses or customer totals inferred."
+    },
+    {
+      "id": "R116-NWG-C16",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-NWG-S26-BBLS",
+        "R116-NWG-S26-CBILS",
+        "R116-NWG-S26-CLBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F11",
+        "R74-NWG-F21",
+        "R74-NWG-F24",
+        "R74-NWG-P01",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-S26-LAND",
+          "location": "From, Published, original ODS attachment, OGL footer"
+        },
+        {
+          "source_id": "R116-NWG-S-S26-DEF",
+          "location": "Copyright, section 8 Definitions, section 9 Limitation; source as-at and extract dates"
+        }
+      ],
+      "text": "Official data release for 2026-09-30, published 2026-11-27, extracted from scheme portal 2026-10-15. All four report labels refer to lender NatWest Group plc rather than subsidiary/ring-fence detail. Accredited lenders report facility-level data; British Business Bank monitors HMG guarantee exposure under guarantee agreements. Source defines drawn value as loans drawn by borrowers and denominator for lender proportion as total drawn value in the scheme. BBLS is 100% guaranteed and both CBILS/CLBILS 80%, subject to repayments and recoveries; businesses remain liable. Official licence v3 footer/statement except otherwise stated. The series reflects portal snapshots and data corrections, not independently audited NatWest finance or operational accounts."
+    },
+    {
+      "id": "R116-NWG-C17",
+      "kind": "analysis",
+      "group_ids": [
+        "R116-NWG-D23-BBLS",
+        "R116-NWG-D23-CBILS",
+        "R116-NWG-D23-CLBILS",
+        "R116-NWG-D24-BBLS",
+        "R116-NWG-D24-CBILS",
+        "R116-NWG-D24-CLBILS",
+        "R116-NWG-D25-BBLS",
+        "R116-NWG-D25-CBILS",
+        "R116-NWG-D25-CLBILS",
+        "R116-NWG-S26-BBLS",
+        "R116-NWG-S26-CBILS",
+        "R116-NWG-S26-CLBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F07",
+        "R74-NWG-F21",
+        "R74-NWG-F25",
+        "R74-NWG-F29",
+        "R74-NWG-M08",
+        "R74-NWG-M09",
+        "R74-NWG-M13",
+        "R74-NWG-P03",
+        "R74-NWG-P05"
+      ],
+      "source_refs": [],
+      "text": "Reported scheme-drawn-value shares are distinct, not total NatWest lending, volumes or market-wide market shares. BBLS: 19.14%, 19.16%, 19.17%, 19.17%; CBILS: 17.44%, 17.45%, 17.45%, 17.45%; CLBILS: 31.66%, 31.66%, 31.66%, 31.67% in chronological snapshot order. Earlier year-ends are reference stocks, not annual flows; latest September 2026 is not a group interim reporting period. Changes in denominator, retrospective corrections, guarantee removals and display rounding can move shares in the absence of fresh loan origination. No extrapolation, causality, growth, competitive leadership, profitability, or opportunity inferred."
+    },
+    {
+      "id": "R116-NWG-C18",
+      "kind": "analysis",
+      "group_ids": [
+        "R116-NWG-D23-BBLS",
+        "R116-NWG-D23-CBILS",
+        "R116-NWG-D23-CLBILS",
+        "R116-NWG-D24-BBLS",
+        "R116-NWG-D24-CBILS",
+        "R116-NWG-D24-CLBILS",
+        "R116-NWG-D25-BBLS",
+        "R116-NWG-D25-CBILS",
+        "R116-NWG-D25-CLBILS",
+        "R116-NWG-S26-BBLS",
+        "R116-NWG-S26-CBILS",
+        "R116-NWG-S26-CLBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F21",
+        "R74-NWG-F23",
+        "R74-NWG-F24",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-M02",
+        "R74-NWG-M05",
+        "R74-NWG-M06",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-S26-DEF",
+          "location": "Sections 8 Definitions: claimed, fully repaid, scheme portal, settled; scope of guarantee"
+        }
+      ],
+      "text": "Mechanism linkage: businesses apply to accredited lenders, lenders report facility status to the scheme portal, the British Business Bank tracks government exposure and processes guarantee claims, borrower liability survives settlement; loan and guarantee balances use different bases. The data provides a lender-specific scheme portfolio role and measurable service/lifecycle evidence, not evidence of NatWest legal contracting entity, named customer relationships, fees or profitability. A lender portal dependency is evidenced at scheme level only; no named vendor, platform architecture, cyber-control or NatWest accountability owner asserted."
+    },
+    {
+      "id": "R116-NWG-C19",
+      "kind": "exception",
+      "group_ids": [
+        "R116-NWG-D23-BBLS",
+        "R116-NWG-D23-CBILS",
+        "R116-NWG-D23-CLBILS",
+        "R116-NWG-D24-BBLS",
+        "R116-NWG-D24-CBILS",
+        "R116-NWG-D24-CLBILS",
+        "R116-NWG-D25-BBLS",
+        "R116-NWG-D25-CBILS",
+        "R116-NWG-D25-CLBILS",
+        "R116-NWG-S26-BBLS",
+        "R116-NWG-S26-CBILS",
+        "R116-NWG-S26-CLBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F21",
+        "R74-NWG-P02",
+        "R74-NWG-P03",
+        "R74-NWG-M05",
+        "R74-NWG-M09",
+        "R74-NWG-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-S26-DEF",
+          "location": "Section 8 Definitions: loan values, on schedule, settlement; section 9 limitations"
+        }
+      ],
+      "text": "HOLD on exact closed monetary lane: displayed scheme-level amounts are £m and often point-in-time cumulative life events/guarantee balances rather than a specified exact from/to flow. The pinned linter requires a dated interval for monetary metrics; inventing a start date or treating stocks as a full fiscal-year flow is forbidden. BBLS on-schedule balances are explicitly modelled, unresolved actuals remain contextual. No hidden precision from office:value used; round display retained. No independent accounting or legal-entity binding established."
+    },
+    {
+      "id": "R116-NWG-C20",
+      "kind": "exception",
+      "group_ids": [
+        "R116-NWG-D23-BBLS",
+        "R116-NWG-D23-CBILS",
+        "R116-NWG-D23-CLBILS",
+        "R116-NWG-D24-BBLS",
+        "R116-NWG-D24-CBILS",
+        "R116-NWG-D24-CLBILS",
+        "R116-NWG-D25-BBLS",
+        "R116-NWG-D25-CBILS",
+        "R116-NWG-D25-CLBILS",
+        "R116-NWG-S26-BBLS",
+        "R116-NWG-S26-CBILS",
+        "R116-NWG-S26-CLBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F21",
+        "R74-NWG-F24",
+        "R74-NWG-P03",
+        "R74-NWG-P04",
+        "R74-NWG-P05",
+        "R74-NWG-M03",
+        "R74-NWG-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-NWG-S-S26-DEF",
+          "location": "Sections 6, 8, 9: suspected fraud, lender-provided data and limitations"
+        }
+      ],
+      "text": "HOLD structured numerator and life-event counts: original ODS exact integers count loan facilities, not distinct customers, operational sites or contract awards. The pinned structured predicate vocabulary does not have facility count or scheme-specific loan lifecycle count; do not force a different predicate. Percent of loan value flagged as suspected fraud is indicative and thresholds differ; exclude it from closed factual group, preserve contextual values with qualifiers; no accusation against lender or borrowers."
+    },
+    {
+      "id": "R116-NWG-C21",
+      "kind": "presentation",
+      "group_ids": [
+        "R116-NWG-D23-BBLS",
+        "R116-NWG-D23-CBILS",
+        "R116-NWG-D23-CLBILS",
+        "R116-NWG-D24-BBLS",
+        "R116-NWG-D24-CBILS",
+        "R116-NWG-D24-CLBILS",
+        "R116-NWG-D25-BBLS",
+        "R116-NWG-D25-CBILS",
+        "R116-NWG-D25-CLBILS",
+        "R116-NWG-S26-BBLS",
+        "R116-NWG-S26-CBILS",
+        "R116-NWG-S26-CLBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F07",
+        "R74-NWG-F21",
+        "R74-NWG-F25",
+        "R74-NWG-M08",
+        "R74-NWG-M09",
+        "R74-NWG-M13",
+        "R74-NWG-P03",
+        "R74-NWG-P05"
+      ],
+      "source_refs": [],
+      "text": "Conditional native Landscape: three small-multiple line plots of published NatWest Group plc scheme-drawn-value share on four distinct snapshot dates; label each whole scheme denominator, 2-decimal displayed values, no combined share and no implied group or UK-market share. Inside: annotated borrower/lender/guarantor/service portal flow and per-scheme facility lifecycle table separated from £m guarantees/loan principal, no charts summing incompatible monetary bases. Use exact table/cell drilldown and as-at/extraction dates, contextual caveat on BBLS estimate and suspected-fraud flags; no served view changed."
+    },
+    {
+      "id": "R116-NWG-C22",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R116-NWG-D23-BBLS",
+        "R116-NWG-D23-CBILS",
+        "R116-NWG-D23-CLBILS",
+        "R116-NWG-D24-BBLS",
+        "R116-NWG-D24-CBILS",
+        "R116-NWG-D24-CLBILS",
+        "R116-NWG-D25-BBLS",
+        "R116-NWG-D25-CBILS",
+        "R116-NWG-D25-CLBILS",
+        "R116-NWG-S26-BBLS",
+        "R116-NWG-S26-CBILS",
+        "R116-NWG-S26-CLBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F03",
+        "R74-NWG-F07",
+        "R74-NWG-F08",
+        "R74-NWG-F25",
+        "R74-NWG-F29",
+        "R74-NWG-M08",
+        "R74-NWG-M09",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [],
+      "text": "P6.1 sector synthesis: this is provider participation in three government lending schemes, not SIC classes or UK GVA; no UK production contribution, loan flow, or portfolio market share estimated from guarantee totals. Link the government funding/guarantee interface as an ecosystem role only, with lender/guarantor distinct. No participant double count across schemes."
+    },
+    {
+      "id": "R116-NWG-C23",
+      "kind": "recommendation",
+      "group_ids": [
+        "R116-NWG-D23-BBLS",
+        "R116-NWG-D23-CBILS",
+        "R116-NWG-D23-CLBILS",
+        "R116-NWG-D24-BBLS",
+        "R116-NWG-D24-CBILS",
+        "R116-NWG-D24-CLBILS",
+        "R116-NWG-D25-BBLS",
+        "R116-NWG-D25-CBILS",
+        "R116-NWG-D25-CLBILS",
+        "R116-NWG-S26-BBLS",
+        "R116-NWG-S26-CBILS",
+        "R116-NWG-S26-CLBILS"
+      ],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F18",
+        "R74-NWG-F19",
+        "R74-NWG-F21",
+        "R74-NWG-F22",
+        "R74-NWG-F24",
+        "R74-NWG-F31",
+        "R74-NWG-P01",
+        "R74-NWG-P02",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-P06",
+        "R74-NWG-P07",
+        "R74-NWG-M02",
+        "R74-NWG-M05",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "source_refs": [],
+      "text": "Independent review should confirm source operation/category/rights under #841 comment 8284644052, issuer perimeter and exact legal lender binding, all ODS displayed percentages and correct scheme-specific market_share meaning (not general market share), prior semantic collision and latest lifecycle. Obtain actual group/subgroup audited and interim financials through an authorised route, account-level service economics and contracts, accountable leadership, material customer/supplier flows and control/outcome evidence. Trusted current assessment not exposed; no completion or publication inferred."
+    }
+  ]
+}

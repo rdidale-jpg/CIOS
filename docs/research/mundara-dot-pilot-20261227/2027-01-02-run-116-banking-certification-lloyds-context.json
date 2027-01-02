@@ -1,0 +1,553 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R116-LBG-dormant-assets-participation-and-reclaims",
+  "group_links": [
+    {
+      "group_id": "R116-LBG-LB-DormantAssets-FY2024",
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ]
+    },
+    {
+      "group_id": "R116-LBG-BOS-DormantAssets-FY2024",
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ]
+    },
+    {
+      "group_id": "R116-LBG-LB-DormantAssets-FY2025",
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ]
+    },
+    {
+      "group_id": "R116-LBG-BOS-DormantAssets-FY2025",
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ]
+    },
+    {
+      "group_id": "R116-LBG-LB-DormantAssets-FY2026",
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ]
+    },
+    {
+      "group_id": "R116-LBG-BOS-DormantAssets-FY2026",
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R116-LBG-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-LBG-LB-DormantAssets-FY2024",
+        "R116-LBG-BOS-DormantAssets-FY2024",
+        "R116-LBG-LB-DormantAssets-FY2025",
+        "R116-LBG-BOS-DormantAssets-FY2025",
+        "R116-LBG-LB-DormantAssets-FY2026",
+        "R116-LBG-BOS-DormantAssets-FY2026"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F04",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M01",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-LBG-S2026",
+          "location": "PDF p17 (printed p12), From Dormancy to Distribution; p95 (printed p90), participant table"
+        }
+      ],
+      "text": "Reclaim Fund Ltd (RFL) describes itself as an HM Treasury-owned non-departmental public body, FCA authorised/regulated. RFL manages eligible dormant assets transferred voluntarily under the Dormant Bank and Building Society Accounts Act 2008 and Dormant Assets Act 2022. Lloyds Bank plc and Bank of Scotland plc appear as distinct Main Scheme participants under Lloyds Banking Group in all three originals. RFL is the named scheme counterparty; the legal entities, statutory scheme, regulator and shareholder are distinct roles, not a merged group or new twin. RFL’s participation row independently refreshes this relationship evidence for three years, not proof of all group entities or current live status."
+    },
+    {
+      "id": "R116-LBG-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-LBG-LB-DormantAssets-FY2024",
+        "R116-LBG-BOS-DormantAssets-FY2024",
+        "R116-LBG-LB-DormantAssets-FY2025",
+        "R116-LBG-BOS-DormantAssets-FY2025",
+        "R116-LBG-LB-DormantAssets-FY2026",
+        "R116-LBG-BOS-DormantAssets-FY2026"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F16",
+        "R74-LBG-F17",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M01",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M04",
+        "R74-LBG-M20",
+        "R74-LBG-P04",
+        "R74-LBG-P05",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-LBG-S2026",
+          "location": "PDF p17 (printed p12), About RFL and the Dormant Assets Scheme; From Dormancy to Distribution graphic"
+        }
+      ],
+      "text": "RFL reports a Transfer and Agency Agreement (TAA) with each participant. The published general process: participant attempts reunification with owners, qualifying dormant amounts are transferred to RFL, the claim transfers to RFL by statute, and the participant acts for RFL to pay customers who later reclaim; participant retains customer relationship and RFL reports it holds no customer information. Main Scheme transfers entire eligible balance; the alternative scheme uses a proportion for qualifying smaller institutions. Named LBG participants and actual receipt/reclaim flows are evidenced, but exact signed TAAs, named LBG relationship owners, customer journey SLA, volumes, named customers, implementation or technology stack are not. No private customer data or terms inferred."
+    },
+    {
+      "id": "R116-LBG-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-LBG-LB-DormantAssets-FY2024",
+        "R116-LBG-BOS-DormantAssets-FY2024",
+        "R116-LBG-LB-DormantAssets-FY2025",
+        "R116-LBG-BOS-DormantAssets-FY2025",
+        "R116-LBG-LB-DormantAssets-FY2026",
+        "R116-LBG-BOS-DormantAssets-FY2026"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F02",
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-LBG-S2024",
+          "location": "PDF pp76,81,85; note 4/note 9/participating financial institutions, 2023/24"
+        },
+        {
+          "source_id": "R116-LBG-S2025",
+          "location": "PDF pp84,89,93; note 4/note 9/participating financial institutions, 2024/25"
+        },
+        {
+          "source_id": "R116-LBG-S2026",
+          "location": "PDF pp84,90,95; note 4/note 9/participating financial institutions, 2025/26"
+        }
+      ],
+      "text": "The originals show a three-period comparable RFL flow series at legal participant level. In GBP thousand reported values (received, paid): Lloyds Bank plc 2023/24 (16,038; 802), 2024/25 (18,202; 643), 2025/26 (13,292; 838). Bank of Scotland plc 2023/24 (32,224; 4,016), 2024/25 (12,118; 4,564), 2025/26 (72,094; 3,103). The next published year’s comparator in notes 4 and 9 agrees for FY2023/24 and FY2024/25; no same-period contradiction identified, no re-appending the comparator. Amounts are RFL receipts and RFL reclaim payments, not bank profit or expense or net assets."
+    },
+    {
+      "id": "R116-LBG-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R74-LBG-F04",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F22",
+        "R74-LBG-F23",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-F30",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M06",
+        "R74-LBG-M20",
+        "R74-LBG-P04",
+        "R74-LBG-P05",
+        "R74-LBG-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-LBG-S2026",
+          "location": "PDF p17 (printed p12), Where does the money go?; p18 (printed p13), distribution priorities"
+        }
+      ],
+      "text": "RFL says it maintains reserves to meet reclaims and regulatory needs, with board-assessed surplus potentially paid to The National Lottery Community Fund for public benefit. The shareholder HMT, FCA regulatory role, board reserving decision and distribution partner are separate from lender operations and bank customer reclaim channel. No social return, attribution of RFL distributions to Lloyds specifically, UK GVA or lending capacity claimed."
+    },
+    {
+      "id": "R116-LBG-C05",
+      "kind": "analysis",
+      "group_ids": [
+        "R116-LBG-LB-DormantAssets-FY2024",
+        "R116-LBG-BOS-DormantAssets-FY2024",
+        "R116-LBG-LB-DormantAssets-FY2025",
+        "R116-LBG-BOS-DormantAssets-FY2025",
+        "R116-LBG-LB-DormantAssets-FY2026",
+        "R116-LBG-BOS-DormantAssets-FY2026"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M13",
+        "R74-LBG-M20",
+        "R74-LBG-P04",
+        "R74-LBG-P05",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-LBG-S2026",
+          "location": "PDF p17 workflow; p95 current reporting rows"
+        },
+        {
+          "source_id": "R116-LBG-S2025",
+          "location": "PDF p93 preceding participant annual table"
+        },
+        {
+          "source_id": "R116-LBG-S2024",
+          "location": "PDF p85 preceding participant annual table"
+        }
+      ],
+      "text": "Research interpretation: the latest RFL receipts attributed to Bank of Scotland are materially above their FY2024/25 comparator, while Lloyds Bank receipts are below, and reclaim payment series differ in direction. The two series measure different populations/timings: reclaim payments can relate to transfers from previous years and need not match current-year receipts. No inference that a higher amount means service quality, failed reunification, higher account count, profit, deposit loss, compliance deficiency, strategy or intent. Investigate participant workflow, timing, population mix, reconciliation definitions and current control ownership independently."
+    },
+    {
+      "id": "R116-LBG-C06",
+      "kind": "exception",
+      "group_ids": [
+        "R116-LBG-LB-DormantAssets-FY2024",
+        "R116-LBG-BOS-DormantAssets-FY2024",
+        "R116-LBG-LB-DormantAssets-FY2025",
+        "R116-LBG-BOS-DormantAssets-FY2025",
+        "R116-LBG-LB-DormantAssets-FY2026",
+        "R116-LBG-BOS-DormantAssets-FY2026"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M09",
+        "R74-LBG-M13",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-LBG-S2026",
+          "location": "PDF pp83–84 note 4; pp89–90 note 9; p95 appendix with annual and since-inception columns"
+        }
+      ],
+      "text": "Accounting perimeter hold: measures are RFL actual reported receipts and reclaim payments, not the LBG group or subsidiary annual IFRS accounts, cash flow recognition, deposit book, losses, tax payments or UK GVA. Do not calculate net “Lloyds funding” or current reclaim rate from cross-cohort flows. Do not stack FY2023/24/25/26 comparisons or aggregate into the scheme totals without non-overlap and contribution mapping. Appendix since-inception columns have different temporal basis and are not appended as annual flow or cumulative metric; exact first date and independent denominator require separate evidence. Canonical protected metric bindings and same-axis novelty require independent check."
+    },
+    {
+      "id": "R116-LBG-C07",
+      "kind": "exception",
+      "group_ids": [
+        "R116-LBG-LB-DormantAssets-FY2024",
+        "R116-LBG-BOS-DormantAssets-FY2024",
+        "R116-LBG-LB-DormantAssets-FY2025",
+        "R116-LBG-BOS-DormantAssets-FY2025",
+        "R116-LBG-LB-DormantAssets-FY2026",
+        "R116-LBG-BOS-DormantAssets-FY2026"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F13",
+        "R74-LBG-F14",
+        "R74-LBG-F15",
+        "R74-LBG-F16",
+        "R74-LBG-F17",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F20",
+        "R74-LBG-F22",
+        "R74-LBG-F31",
+        "R74-LBG-M04",
+        "R74-LBG-M13",
+        "R74-LBG-M19",
+        "R74-LBG-P05",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-LBG-S2026",
+          "location": "PDF p17 TAA and customer relationship process; p95 named participant rows"
+        }
+      ],
+      "text": "Relationship completeness hold: RFL’s published TAA framework and actual named annual flows establish contractual relationship candidate and operational linkage; no exact signed document, contract date/term/price, change event, named negotiating staff, current owner, technology interface/hosting, vendor or outsource arrangement detail, supplier spend, individual customer identities, precise data-sharing controls, service volumes, SLA or business outcome verified. Do not infer purchasing intent or classify a statutory relationship as a technology supplier."
+    },
+    {
+      "id": "R116-LBG-C08",
+      "kind": "presentation",
+      "group_ids": [
+        "R116-LBG-LB-DormantAssets-FY2024",
+        "R116-LBG-BOS-DormantAssets-FY2024",
+        "R116-LBG-LB-DormantAssets-FY2025",
+        "R116-LBG-BOS-DormantAssets-FY2025",
+        "R116-LBG-LB-DormantAssets-FY2026",
+        "R116-LBG-BOS-DormantAssets-FY2026"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F04",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-F30",
+        "R74-LBG-M01",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M13",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P04",
+        "R74-LBG-P05"
+      ],
+      "source_refs": [],
+      "text": "Proposed native view after independent admission/model/served review: Landscape nested LBG, Lloyds Bank plc, Bank of Scotland plc; distinct RFL statutory counterparty, HMT ownership and FCA oversight. Inside annotated service flow with attempted reunification → eligible transfer to RFL → claimant contacts participant → participant pays customer as RFL agent; no customer identity or service-speed metric. Separate small multiples for each bank (annual amounts received by RFL and reclaims paid by RFL to participant), 3 fiscal years ended March, GBP million from displayed £ thousands; exact whole facts and period/counterparty drill-down. Non-additive with bank financial charts, no reclaim-rate graph. Forces contextual policy mechanism chronology only; no current pressure score or unsupported causal claim."
+    },
+    {
+      "id": "R116-LBG-C09",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R116-LBG-LB-DormantAssets-FY2024",
+        "R116-LBG-BOS-DormantAssets-FY2024",
+        "R116-LBG-LB-DormantAssets-FY2025",
+        "R116-LBG-BOS-DormantAssets-FY2025",
+        "R116-LBG-LB-DormantAssets-FY2026",
+        "R116-LBG-BOS-DormantAssets-FY2026"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F03",
+        "R74-LBG-F08",
+        "R74-LBG-F21",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-M02",
+        "R74-LBG-M05",
+        "R74-LBG-M09",
+        "R74-LBG-P01",
+        "R74-LBG-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-LBG-S2026",
+          "location": "PDF p17 relationship; p95 participating financial institutions"
+        }
+      ],
+      "text": "Industry role: RFL is a statutory public sector financial-service ecosystem enabler, not a commercial bank, a bank supplier contract value or SIC-derived contribution. Individual named participants belong to scheme-specific non-exhaustive population for the wider industry twin; avoid counting Lloyds Bank and Bank of Scotland alongside Lloyds consolidated group or the RFL total. No UK GVA, output, sector-wide service rate, labour value or aggregate customer denominator inferred; maintain P6.1 economics and P6.2 experience boundaries."
+    },
+    {
+      "id": "R116-LBG-C10",
+      "kind": "exception",
+      "group_ids": [
+        "R116-LBG-LB-DormantAssets-FY2024",
+        "R116-LBG-BOS-DormantAssets-FY2024",
+        "R116-LBG-LB-DormantAssets-FY2025",
+        "R116-LBG-BOS-DormantAssets-FY2025",
+        "R116-LBG-LB-DormantAssets-FY2026",
+        "R116-LBG-BOS-DormantAssets-FY2026"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F20",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-F30",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-M19",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [],
+      "text": "Current assessment and acceptance hold: no trusted independent current certification or live Source/served readback available to research. Carry all exact R110 regulatory/control, R104 LBGI, R98 MBNA and earlier reporting/canonical/issuer-source holds through prior pointers. Prior eligible source reuse not established. Do not treat official OGL or run shape lint as admission, current permissions, model acceptance, true gap closure or publication. No use of restricted issuer originals, unsupported XLSX, query-bearing ONS workbook or inherited source holds. TPC-004 remains unchanged."
+    },
+    {
+      "id": "R116-LBG-C11",
+      "kind": "recommendation",
+      "group_ids": [
+        "R116-LBG-LB-DormantAssets-FY2024",
+        "R116-LBG-BOS-DormantAssets-FY2024",
+        "R116-LBG-LB-DormantAssets-FY2025",
+        "R116-LBG-BOS-DormantAssets-FY2025",
+        "R116-LBG-LB-DormantAssets-FY2026",
+        "R116-LBG-BOS-DormantAssets-FY2026"
+      ],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F04",
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F13",
+        "R74-LBG-F14",
+        "R74-LBG-F15",
+        "R74-LBG-F16",
+        "R74-LBG-F17",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F20",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-F30",
+        "R74-LBG-F31",
+        "R74-LBG-M03",
+        "R74-LBG-M04",
+        "R74-LBG-M05",
+        "R74-LBG-M13",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05",
+        "R74-LBG-P06"
+      ],
+      "source_refs": [],
+      "text": "Independent next actions: rehash all three exact report originals, verify printed OGL and rights/standing operation, bind exact entity/counterparty and annual actual RFL accounting axes, re-evaluate novelty/conflict/currentness; review agency relationship and exact TAA lifecycle before any model/served use. Obtain current LBG named owners, service outcomes, reconciliation counts/data protections and actual governed TAA terms if available. Separately pursue latest applicable interim and three comparable annual group/subsidiary accounts through eligible retained/official evidence; RFL scheme numbers cannot close those economics gaps. Trusted current certification assessment required before changing research to reporting-cycle maintenance."
+    }
+  ]
+}

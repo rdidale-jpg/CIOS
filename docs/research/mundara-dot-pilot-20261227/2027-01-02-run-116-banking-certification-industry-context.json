@@ -1,0 +1,505 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R116-UKB-bank-liability-gap",
+  "group_links": [
+    {
+      "group_id": "R116-UKB-FY2020-BANK-TAX-LIAB",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R116-UKB-FY2021-BANK-TAX-LIAB",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R116-UKB-FY2022-BANK-TAX-LIAB",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R116-UKB-FY2023-BANK-TAX-LIAB",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    },
+    {
+      "group_id": "R116-UKB-FY2024-BANK-TAX-LIAB",
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R116-UKB-C-BOUNDARY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-UKB-FY2020-BANK-TAX-LIAB",
+        "R116-UKB-FY2021-BANK-TAX-LIAB",
+        "R116-UKB-FY2022-BANK-TAX-LIAB",
+        "R116-UKB-FY2023-BANK-TAX-LIAB",
+        "R116-UKB-FY2024-BANK-TAX-LIAB"
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-03",
+        "UKB-05",
+        "UKB-07",
+        "UKB-15"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-UKB-S-HMRC-CT-LIAB-ODS",
+          "location": "Tables_2A,B; A3, A5:G5, A9:G10; Table 2A corporate tax liabilities by tax type"
+        }
+      ],
+      "text": "Existing BK-IND-002 UK Banking subject, evidenced by immutable R113 native calibration and current main Banking-Industry-Twin. Table 2A reports UK aggregate liabilities of two tax types, not entity attribution, turnover, earnings or SIC Section K output. Preserve wider Financial Services legacy label distinctly; no duplicate Twin or taxpayer legal-name list."
+    },
+    {
+      "id": "R116-UKB-C-METHOD",
+      "kind": "context",
+      "group_ids": [
+        "R116-UKB-FY2020-BANK-TAX-LIAB",
+        "R116-UKB-FY2021-BANK-TAX-LIAB",
+        "R116-UKB-FY2022-BANK-TAX-LIAB",
+        "R116-UKB-FY2023-BANK-TAX-LIAB",
+        "R116-UKB-FY2024-BANK-TAX-LIAB"
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-UKB-S-HMRC-CT-LIAB-ODS",
+          "location": "Tables_2A,B; A3, A5:G5, A9:G10; Table 2A corporate tax liabilities by tax type"
+        }
+      ],
+      "text": "HMRC R110 retained methodology: CT600 assessments and returns in COTAX, year allocated by end of accounting period and amounts gross of company tax credits. Previous five years revised for new/amended returns and assessments. Never describe revised historical liabilities as final. A later cash receipt need not be the same financial-year liability. Fresh auxiliary HTML drift is recorded separately; underlying main text unchanged and exact ODS digest identical."
+    },
+    {
+      "id": "R116-UKB-C-LATEST-ESTIMATE",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-UKB-S-HMRC-CT-LIAB-ODS",
+          "location": "Tables_2A,B; A3, G5 2024-25, G9 Bank Levy (BL) 1,400, G10 Bank Surcharge (BS) 1,065; latest first estimate"
+        }
+      ],
+      "text": "For the year ending 2025-03-31, G9 £1,400 million Bank Levy and G10 £1,065 million Bank Surcharge are first published latest-year liability estimates in September 2026. Preserve contextual/held in exact displayed precision; not ordinary actual candidates. Await revised historical release and independent comparison; FY2025-26 liability absent from this table."
+    },
+    {
+      "id": "R116-UKB-C-ROUNDED-COUNTS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-UKB-FY2020-BANK-TAX-LIAB",
+        "R116-UKB-FY2021-BANK-TAX-LIAB",
+        "R116-UKB-FY2022-BANK-TAX-LIAB",
+        "R116-UKB-FY2023-BANK-TAX-LIAB",
+        "R116-UKB-FY2024-BANK-TAX-LIAB"
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-UKB-S-HMRC-CT-LIAB-ODS",
+          "location": "Tables_2A,B; A3, A15:G15, A19:G20; Table 2B rounded number of companies by tax type"
+        }
+      ],
+      "text": "Table 2B rounds company counts to nearest 5. FY2019-20 through FY2024-25 in order: levy 25,25,25,30,25,20; surcharge 135,110,140,155,145,100. Exact printed cells and basis preserved; not exact counts, distinct group/firm census or evidence these are different companies. Latest year carries estimate caveat. Do not add populations or compute average liability per exact firm."
+    },
+    {
+      "id": "R116-UKB-C-RECEIPTS-REUSE",
+      "kind": "context",
+      "group_ids": [
+        "R116-UKB-FY2020-BANK-TAX-LIAB",
+        "R116-UKB-FY2021-BANK-TAX-LIAB",
+        "R116-UKB-FY2022-BANK-TAX-LIAB",
+        "R116-UKB-FY2023-BANK-TAX-LIAB",
+        "R116-UKB-FY2024-BANK-TAX-LIAB"
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-UKB-S-HMRC-CT-LIAB-ODS",
+          "location": "Table_1A A3, B5:G5, B9:G10; Tables_2A,B A3, B5:F5, B9:F10"
+        }
+      ],
+      "text": "Retained R110 Table 1A cash receipt groups FY2020-21 through FY2025-26 (legacy wider subject); R113 native UK Banking calibration FY2023-24, FY2024-25, FY2025-26. Reference immutable rows, not re-emit or re-tag. Table 2A historical liability axes are distinct; no replacement of receipts or timing differences portrayed as arrears, compliance, correction or shortfall."
+    },
+    {
+      "id": "R116-UKB-C-MECHANISM",
+      "kind": "analysis",
+      "group_ids": [
+        "R116-UKB-FY2020-BANK-TAX-LIAB",
+        "R116-UKB-FY2021-BANK-TAX-LIAB",
+        "R116-UKB-FY2022-BANK-TAX-LIAB",
+        "R116-UKB-FY2023-BANK-TAX-LIAB",
+        "R116-UKB-FY2024-BANK-TAX-LIAB"
+      ],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-18",
+        "UKB-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-UKB-S-HMRC-CT-LIAB-ODS",
+          "location": "Tables_2A,B; A3, A5:G5, A9:G10; Table 2A corporate tax liabilities by tax type"
+        }
+      ],
+      "text": "Historical revised Bank Levy above Surcharge in FY2019-20 and FY2020-21; surcharge higher in FY2021-22, FY2022-23, FY2023-24. HMRC derives levy from chargeable balance-sheet equity/liabilities and surcharge from relevant banking profits. Rate/allowance, balance-sheet and profit effects plus timing are distinct hypotheses, no causal allocation from totals; effective legal and bank-specific data needed."
+    },
+    {
+      "id": "R116-UKB-C-MOSAIC",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R116-UKB-FY2020-BANK-TAX-LIAB",
+        "R116-UKB-FY2021-BANK-TAX-LIAB",
+        "R116-UKB-FY2022-BANK-TAX-LIAB",
+        "R116-UKB-FY2023-BANK-TAX-LIAB",
+        "R116-UKB-FY2024-BANK-TAX-LIAB"
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-03",
+        "UKB-05",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-UKB-S-HMRC-CT-LIAB-ODS",
+          "location": "Tables_2A,B; A3, A5:G5, A9:G10; Table 2A corporate tax liabilities by tax type"
+        }
+      ],
+      "text": "Fiscal obligations illustrate banking policy and interactions with government in existing Banking route. Tax-law perimeter includes building societies and UK-taxed foreign banking entities where applicable. Not UK establishment GVA, SIC K total, broader finance coverage, business-unit profit or enterprise contribution. Query-bearing ONS workbook HOLD; no economic partition asserted."
+    },
+    {
+      "id": "R116-UKB-C-RATE-PROPOSAL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R116-UKB-FY2020-BANK-TAX-LIAB",
+        "R116-UKB-FY2021-BANK-TAX-LIAB",
+        "R116-UKB-FY2022-BANK-TAX-LIAB",
+        "R116-UKB-FY2023-BANK-TAX-LIAB",
+        "R116-UKB-FY2024-BANK-TAX-LIAB"
+      ],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-15",
+        "UKB-16",
+        "UKB-18",
+        "UKB-19",
+        "UKB-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-UKB-S-HMRC-TIIN",
+          "location": "General description; Background; Detailed proposal: Operative date, Current law, Proposed revisions, Supplementary CFC charge"
+        }
+      ],
+      "text": "28 October 2026 HMRC TIIN describes Budget proposal increasing surcharge from 3% to 6% for Jan 2027–Mar 2028, reverting to 3% Apr 2028, with £100m allowance. Notional accounting-period splits at both boundary dates and corresponding Controlled Foreign Company charge changes described. Dated policy proposition, not current enacted or provisional authority, institution payment, profit or buyer intention."
+    },
+    {
+      "id": "R116-UKB-C-COSTING-FORECAST",
+      "kind": "analysis",
+      "group_ids": [
+        "R116-UKB-FY2020-BANK-TAX-LIAB",
+        "R116-UKB-FY2021-BANK-TAX-LIAB",
+        "R116-UKB-FY2022-BANK-TAX-LIAB",
+        "R116-UKB-FY2023-BANK-TAX-LIAB",
+        "R116-UKB-FY2024-BANK-TAX-LIAB"
+      ],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-16",
+        "UKB-18",
+        "UKB-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-UKB-S-HMT-BUDGET-COSTING",
+          "location": "PDF printed and physical page 66; Bank Surcharge; Measure description, The tax base, Costing, Exchequer impact (£m), Areas of uncertainty"
+        }
+      ],
+      "text": "HMT October 2026 policy costing p66 forecasts Exchequer effects: FY2026-27 +£305m, FY2027-28 +£950m, FY2028-29 +£220m, FY2029-30–2031-32 zero. Base uses receipts-derived liabilities grown using OBR financial-sector taxable-profit forecast, assumes possible profit relocation and uncertain behavioural response. Not reported actuals; no allocation to banks."
+    },
+    {
+      "id": "R116-UKB-C-COSTING-IMPLEMENTATION",
+      "kind": "hypothesis",
+      "group_ids": [
+        "R116-UKB-FY2020-BANK-TAX-LIAB",
+        "R116-UKB-FY2021-BANK-TAX-LIAB",
+        "R116-UKB-FY2022-BANK-TAX-LIAB",
+        "R116-UKB-FY2023-BANK-TAX-LIAB",
+        "R116-UKB-FY2024-BANK-TAX-LIAB"
+      ],
+      "requirement_ids": [
+        "UKB-16",
+        "UKB-17",
+        "UKB-19",
+        "UKB-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-UKB-S-HMRC-TIIN",
+          "location": "Summary of impacts; Administrative impact on business including civil society organisations; Monitoring and evaluation"
+        }
+      ],
+      "text": "HMRC impact note anticipates one-off operational familiarisation, tax calculation pro-rating and possible software updates involving around 65 groups (approximate assessment, not census). Hypothesis: affected banks may need tax-system changes around accounting-period boundaries. No actual technology deployment, procurement, contract, customer impact or expenditure evidenced."
+    },
+    {
+      "id": "R116-UKB-C-LEGAL-HOLD",
+      "kind": "exception",
+      "group_ids": [
+        "R116-UKB-FY2020-BANK-TAX-LIAB",
+        "R116-UKB-FY2021-BANK-TAX-LIAB",
+        "R116-UKB-FY2022-BANK-TAX-LIAB",
+        "R116-UKB-FY2023-BANK-TAX-LIAB",
+        "R116-UKB-FY2024-BANK-TAX-LIAB"
+      ],
+      "requirement_ids": [
+        "UKB-15",
+        "UKB-16",
+        "UKB-19",
+        "UKB-22",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-UKB-S-HMRC-TIIN",
+          "location": "General description; Background; Detailed proposal: Operative date, Current law, Proposed revisions, Supplementary CFC charge"
+        }
+      ],
+      "text": "TIIN and costing are proposal/costing documents, not proof of operative law at 2027-01-02 slot. Finance Bill 2026-27 Clause 7 and stages discovered at https://bills.parliament.uk/bills/4316; independently verify Royal Assent, effective legislation, provisional collection authority if applicable, accounting-period rules and currentness before displaying a current rate. No operative status asserted."
+    },
+    {
+      "id": "R116-UKB-C-VISUAL",
+      "kind": "presentation",
+      "group_ids": [
+        "R116-UKB-FY2020-BANK-TAX-LIAB",
+        "R116-UKB-FY2021-BANK-TAX-LIAB",
+        "R116-UKB-FY2022-BANK-TAX-LIAB",
+        "R116-UKB-FY2023-BANK-TAX-LIAB",
+        "R116-UKB-FY2024-BANK-TAX-LIAB"
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-UKB-S-HMRC-CT-LIAB-ODS",
+          "location": "Tables_2A,B; A3, A5:G5, A9:G10; Table 2A corporate tax liabilities by tax type"
+        },
+        {
+          "source_id": "R116-UKB-S-HMT-BUDGET-COSTING",
+          "location": "PDF printed and physical page 66; Bank Surcharge; Measure description, The tax base, Costing, Exchequer impact (£m), Areas of uncertainty"
+        }
+      ],
+      "text": "Landscape fiscal view: grouped bars for five revised historical liability years, UK Levy and Surcharge tax liabilities (GBP million); no blend with receipts. Separate shaded contextual 2024-25 estimate hold, receipt comparison only after independent retained-use review. Forces policy timeline can distinguish proposal, date bounds, forecast and legal HOLD; drilldowns to ODS cells and TIIN/costing p66. No unsupported entity/SIC GVA or causal chart."
+    },
+    {
+      "id": "R116-UKB-C-RIGHTS",
+      "kind": "context",
+      "group_ids": [
+        "R116-UKB-FY2020-BANK-TAX-LIAB",
+        "R116-UKB-FY2021-BANK-TAX-LIAB",
+        "R116-UKB-FY2022-BANK-TAX-LIAB",
+        "R116-UKB-FY2023-BANK-TAX-LIAB",
+        "R116-UKB-FY2024-BANK-TAX-LIAB"
+      ],
+      "requirement_ids": [
+        "UKB-22",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-UKB-S-HMRC-CT-LIAB-ODS",
+          "location": "Tables_2A,B; A3, A5:G5, A9:G10; Table 2A corporate tax liabilities by tax type"
+        },
+        {
+          "source_id": "R116-UKB-S-HMRC-TIIN",
+          "location": "General description; Background; Detailed proposal: Operative date, Current law, Proposed revisions, Supplementary CFC charge"
+        },
+        {
+          "source_id": "R116-UKB-S-HMT-BUDGET-COSTING",
+          "location": "PDF printed and physical page 66; Bank Surcharge; Measure description, The tax base, Costing, Exchequer impact (£m), Areas of uncertainty"
+        }
+      ],
+      "text": "Exact ODS clean URL twice acquired and matches R110 immutable revision. R110 retained landing/guidance and fresh normalised main text confirm Crown copyright OGL v3.0 except otherwise stated; no third-party claim identified for cells. Fresh auxiliary HTML raw hashes drifted, excluded as atomic sources. TIIN/costing double fetched and include own OGL notices. No operation/purpose/audience or Source grant. Prior R92 HMT costing URL-only HOLD had no original digest; current exact capture recovers missing research provenance, no historical revision-equivalence or Source clearance claimed."
+    },
+    {
+      "id": "R116-UKB-C-REMAINING-ROLE-CENSUS",
+      "kind": "exception",
+      "group_ids": [
+        "R116-UKB-FY2020-BANK-TAX-LIAB",
+        "R116-UKB-FY2021-BANK-TAX-LIAB",
+        "R116-UKB-FY2022-BANK-TAX-LIAB",
+        "R116-UKB-FY2023-BANK-TAX-LIAB",
+        "R116-UKB-FY2024-BANK-TAX-LIAB"
+      ],
+      "requirement_ids": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-10",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-17",
+        "UKB-20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-UKB-S-HMRC-CT-LIAB-ODS",
+          "location": "Tables_2A,B; A3, A5:G5, A9:G10; Table 2A corporate tax liabilities by tax type"
+        }
+      ],
+      "text": "Current material role, legal reporting object and taxpayer entity populations unresolved independently. No named payer, supplier/customer flow, service, contract, leadership accountability or technology deployment evidenced. Historical taxes and policy costing do not close productive-output or value-chain obligations."
+    },
+    {
+      "id": "R116-UKB-C-REVIEW",
+      "kind": "exception",
+      "group_ids": [
+        "R116-UKB-FY2020-BANK-TAX-LIAB",
+        "R116-UKB-FY2021-BANK-TAX-LIAB",
+        "R116-UKB-FY2022-BANK-TAX-LIAB",
+        "R116-UKB-FY2023-BANK-TAX-LIAB",
+        "R116-UKB-FY2024-BANK-TAX-LIAB"
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-18",
+        "UKB-21",
+        "UKB-22",
+        "UKB-23",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-UKB-S-HMRC-CT-LIAB-ODS",
+          "location": "Tables_2A,B; A3, A5:G5, A9:G10; Table 2A corporate tax liabilities by tax type"
+        },
+        {
+          "source_id": "R116-UKB-S-HMRC-TIIN",
+          "location": "General description; Background; Detailed proposal: Operative date, Current law, Proposed revisions, Supplementary CFC charge"
+        },
+        {
+          "source_id": "R116-UKB-S-HMT-BUDGET-COSTING",
+          "location": "PDF printed and physical page 66; Bank Surcharge; Measure description, The tax base, Costing, Exchequer impact (£m), Areas of uncertainty"
+        }
+      ],
+      "text": "Independent accepted current certification/readback unavailable, continue existing gap-led industry queue. Verify whole groups and subject/role, exact source/licence/lifecycle including drifted auxiliaries, qualified estimate and other-route counts, historical/legal revisions, model and native views. No admission, novelty, served coverage or certification asserted."
+    },
+    {
+      "id": "R116-UKB-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [
+        "R116-UKB-FY2020-BANK-TAX-LIAB",
+        "R116-UKB-FY2021-BANK-TAX-LIAB",
+        "R116-UKB-FY2022-BANK-TAX-LIAB",
+        "R116-UKB-FY2023-BANK-TAX-LIAB",
+        "R116-UKB-FY2024-BANK-TAX-LIAB"
+      ],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-15",
+        "UKB-16",
+        "UKB-22",
+        "UKB-23",
+        "UKB-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R116-UKB-S-HMRC-CT-LIAB-ODS",
+          "location": "Tables_2A,B; A3, A5:G5, A9:G10; Table 2A corporate tax liabilities by tax type"
+        },
+        {
+          "source_id": "R116-UKB-S-HMRC-TIIN",
+          "location": "General description; Background; Detailed proposal: Operative date, Current law, Proposed revisions, Supplementary CFC charge"
+        },
+        {
+          "source_id": "R116-UKB-S-HMT-BUDGET-COSTING",
+          "location": "PDF printed and physical page 66; Bank Surcharge; Measure description, The tax base, Costing, Exchequer impact (£m), Areas of uncertainty"
+        }
+      ],
+      "text": "Replay Table 2A A3, B5:F5 and B9:F10 in exact ODS, verify revised historic basis against retained methodology. Independent novelty and currentness screen; establish operative tax-law authority; seek actual reporting-cycle liabilities revision and comparable interim data. Reconcile separate cash receipts and independently approved SIC/output coverage. Preserve earlier groups/digests."
+    }
+  ]
+}

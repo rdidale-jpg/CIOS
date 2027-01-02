@@ -1,0 +1,152 @@
+{
+  "run_index": 116,
+  "wave": 7,
+  "slot_local": "2027-01-02T00:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "research_start_main": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "publication_main_verified": "fe4b7ee61b23e83d042ff60632f2ee2885990fbb",
+  "exact_expected_parent": "0f19974efd5cc1a457f3f4a021ad9929f06d3398",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "P6_1": {
+    "host": "UK SIC Section K statistical perimeter distinct from banking and wider financial-service roles. HMRC Table 2A Bank Levy and Bank Surcharge aggregate UK tax liabilities, distinct from Table 1A retained cash receipts and accounting periods. Reported liability is not cash tax or contributed output or GVA. Do not add to firm income or map to all finance/insurance. Government as tax recipient is a cross-sector role, not a second additive contribution. No enterprise-specific allocation.",
+    "linked_industry_matrix": "2027-01-02-run-116-banking-certification-industry-requirements-and-field-gap-matrix.json",
+    "enterprise_scope": {
+      "LBG": "Existing BK-ENT-001 Lloyds Banking Group reference route. Group, bank legal entities and separately incorporated insurance subsidiaries, brands, distribution and reinsurance roles; subsidiary accounts must not be attributed to consolidated group, bank or UK GVA.",
+      "NWG": "Existing BK-ENT-002 NatWest Group route. Group, regulated entities, legal subsidiaries and distinct financial service, technology, investment and contractual counterparty roles. Preserve legal and reporting layers.",
+      "UKB": "Existing UK Banking native bounded industry route, linked to historical UK Banking and wider Financial Services research coverage. HMRC UK aggregate bank levy and surcharge liabilities by financial years of accounting-period ends, separately scoped from cash receipts and wider SIC Section K. No new subject or scope, no allocation to individual bank, no UK GVA."
+    },
+    "held_ONS": "No change."
+  },
+  "P6_2": {
+    "existing_subjects": {
+      "LBG": "Lloyds Banking Group",
+      "NWG": "NatWest Group",
+      "UKB": "UK Banking"
+    },
+    "native_explanation_candidates": [
+      {
+        "strand": "LBG",
+        "id": "R116-LBG-C08",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Proposed native view after independent admission/model/served review: Landscape nested LBG, Lloyds Bank plc, Bank of Scotland plc; distinct RFL statutory counterparty, HMT ownership and FCA oversight. Inside annotated service flow with attempted reunification → eligible transfer to RFL → claimant contacts participant → participant pays customer as RFL agent; no customer identity or service-speed metric. Separate small multiples for each bank (annual amounts received by RFL and reclaims paid by RFL to participant), 3 fiscal years ended March, GBP million from displayed £ thousands; exact whole facts and period/counterparty drill-down. Non-additive with bank financial charts, no reclaim-rate graph. Forces contextual policy mechanism chronology only; no current pressure score or unsupported causal claim.",
+        "record": {
+          "artifact": "2027-01-02-run-116-banking-certification-lloyds-context.json",
+          "json_pointer": "$.context_items[7]"
+        },
+        "source_refs": [],
+        "requirement_ids": [
+          "R74-LBG-F01",
+          "R74-LBG-F02",
+          "R74-LBG-F04",
+          "R74-LBG-F06",
+          "R74-LBG-F08",
+          "R74-LBG-F10",
+          "R74-LBG-F11",
+          "R74-LBG-F12",
+          "R74-LBG-F21",
+          "R74-LBG-F22",
+          "R74-LBG-F24",
+          "R74-LBG-F29",
+          "R74-LBG-F30",
+          "R74-LBG-M01",
+          "R74-LBG-M02",
+          "R74-LBG-M03",
+          "R74-LBG-M13",
+          "R74-LBG-M20",
+          "R74-LBG-P01",
+          "R74-LBG-P04",
+          "R74-LBG-P05"
+        ],
+        "group_ids": [
+          "R116-LBG-LB-DormantAssets-FY2024",
+          "R116-LBG-BOS-DormantAssets-FY2024",
+          "R116-LBG-LB-DormantAssets-FY2025",
+          "R116-LBG-BOS-DormantAssets-FY2025",
+          "R116-LBG-LB-DormantAssets-FY2026",
+          "R116-LBG-BOS-DormantAssets-FY2026"
+        ]
+      },
+      {
+        "strand": "NWG",
+        "id": "R116-NWG-C21",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Conditional native Landscape: three small-multiple line plots of published NatWest Group plc scheme-drawn-value share on four distinct snapshot dates; label each whole scheme denominator, 2-decimal displayed values, no combined share and no implied group or UK-market share. Inside: annotated borrower/lender/guarantor/service portal flow and per-scheme facility lifecycle table separated from £m guarantees/loan principal, no charts summing incompatible monetary bases. Use exact table/cell drilldown and as-at/extraction dates, contextual caveat on BBLS estimate and suspected-fraud flags; no served view changed.",
+        "record": {
+          "artifact": "2027-01-02-run-116-banking-certification-natwest-context.json",
+          "json_pointer": "$.context_items[20]"
+        },
+        "source_refs": [],
+        "requirement_ids": [
+          "R74-NWG-F03",
+          "R74-NWG-F04",
+          "R74-NWG-F07",
+          "R74-NWG-F21",
+          "R74-NWG-F25",
+          "R74-NWG-M08",
+          "R74-NWG-M09",
+          "R74-NWG-M13",
+          "R74-NWG-P03",
+          "R74-NWG-P05"
+        ],
+        "group_ids": [
+          "R116-NWG-D23-BBLS",
+          "R116-NWG-D23-CBILS",
+          "R116-NWG-D23-CLBILS",
+          "R116-NWG-D24-BBLS",
+          "R116-NWG-D24-CBILS",
+          "R116-NWG-D24-CLBILS",
+          "R116-NWG-D25-BBLS",
+          "R116-NWG-D25-CBILS",
+          "R116-NWG-D25-CLBILS",
+          "R116-NWG-S26-BBLS",
+          "R116-NWG-S26-CBILS",
+          "R116-NWG-S26-CLBILS"
+        ]
+      },
+      {
+        "strand": "UKB",
+        "id": "R116-UKB-C-VISUAL",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Landscape fiscal view: grouped bars for five revised historical liability years, UK Levy and Surcharge tax liabilities (GBP million); no blend with receipts. Separate shaded contextual 2024-25 estimate hold, receipt comparison only after independent retained-use review. Forces policy timeline can distinguish proposal, date bounds, forecast and legal HOLD; drilldowns to ODS cells and TIIN/costing p66. No unsupported entity/SIC GVA or causal chart.",
+        "record": {
+          "artifact": "2027-01-02-run-116-banking-certification-industry-context.json",
+          "json_pointer": "$.context_items[11]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R116-UKB-S-HMRC-CT-LIAB-ODS",
+            "location": "Tables_2A,B; A3, A5:G5, A9:G10; Table 2A corporate tax liabilities by tax type"
+          },
+          {
+            "source_id": "R116-UKB-S-HMT-BUDGET-COSTING",
+            "location": "PDF printed and physical page 66; Bank Surcharge; Measure description, The tax base, Costing, Exchequer impact (£m), Areas of uncertainty"
+          }
+        ],
+        "requirement_ids": [
+          "UKB-03",
+          "UKB-05",
+          "UKB-06",
+          "UKB-15",
+          "UKB-16",
+          "UKB-23"
+        ],
+        "group_ids": [
+          "R116-UKB-FY2020-BANK-TAX-LIAB",
+          "R116-UKB-FY2021-BANK-TAX-LIAB",
+          "R116-UKB-FY2022-BANK-TAX-LIAB",
+          "R116-UKB-FY2023-BANK-TAX-LIAB",
+          "R116-UKB-FY2024-BANK-TAX-LIAB"
+        ]
+      }
+    ],
+    "field_matrix": "2027-01-02-run-116-banking-certification-requirements-and-field-gap-matrix.json",
+    "qualification": "Candidate wording/graphics only; Human Understanding Standard, precise original drilldown, scope and period distinction; no unsupported scores, ranking, commercial intent or firm allocation."
+  },
+  "handoff_only": true
+}
