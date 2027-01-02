@@ -1,0 +1,81 @@
+name: Groe exact public original acquisition diagnostic (read-only)
+on:
+  pull_request:
+    branches: [codex/groe-public-original-diag-base-20270102]
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+jobs:
+  exact-original-connectivity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - name: Fetch only immutable production reviewer
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init reviewer
+          cd reviewer
+          git remote add origin https://github.com/rdidale-jpg/CIOS.git
+          git fetch --depth=1 --filter=blob:none origin 24abf87cda1e6664c318ccd114d84a17528791f9
+          git sparse-checkout init --cone
+          git sparse-checkout set cios tools/research
+          git checkout --detach 24abf87cda1e6664c318ccd114d84a17528791f9
+          test "$(git rev-parse HEAD)" = 24abf87cda1e6664c318ccd114d84a17528791f9
+          python3 -c 'import sys,platform; assert sys.version_info[:2]==(3,12) and platform.machine()=="x86_64"'
+          python3 -m venv .venv
+          .venv/bin/python -m pip --isolated install --index-url https://pypi.org/simple --require-hashes --only-binary=:all: -r tools/research/groe_li7_requirements.txt
+      - name: Diagnose one approved public original; no credentials or production requests
+        working-directory: reviewer
+        shell: bash
+        run: |
+          .venv/bin/python -u - <<'PY'
+          import hashlib,http.client,ipaddress,json,socket,ssl,time
+          from tools.research import groe_factory_reviewer as review, groe_factory_verify as verify
+          u='https://www.ecologie.gouv.fr/sites/default/files/documents/observatoire_concurrence_2022_V-11-25.pdf'
+          h='23191f56c7d9186dd33039669aa56c2919dc465f6279668fdca900c4033d3bbc'
+          start=time.monotonic()
+          try:
+              b=review._original(u,h,{(u,h)})
+              print(json.dumps({'unchanged_production_acquisition':'pass','sha256':hashlib.sha256(b).hexdigest(),'seconds':round(time.monotonic()-start,2)}))
+          except Exception as e:
+              print(json.dumps({'unchanged_production_acquisition':'hold','exception':type(e).__name__,'seconds':round(time.monotonic()-start,2)}))
+          p=review._url(u)
+          try:
+              ips=sorted({a[4][0] for a in socket.getaddrinfo(p.hostname,443,type=socket.SOCK_STREAM)})
+          except Exception as e:
+              print(json.dumps({'dns_exception':type(e).__name__}));raise SystemExit(0)
+          print(json.dumps({'resolved':len(ips),'addresses':[{'address':ip,'version':ipaddress.ip_address(ip).version,'global':ipaddress.ip_address(ip).is_global} for ip in ips]}))
+          if not ips or not all(ipaddress.ip_address(ip).is_global and not ipaddress.ip_address(ip).is_multicast and not ipaddress.ip_address(ip).is_reserved for ip in ips):
+              print('DNS safety hold, no additional connections');raise SystemExit(0)
+          for ip in ips[:4]:
+              stage='connect';begin=time.monotonic();raw=None;conn=None
+              try:
+                  class Pinned(http.client.HTTPSConnection):
+                      def connect(self):
+                          global stage
+                          stage='tcp_connect'
+                          sock=socket.create_connection((ip,443),timeout=15)
+                          try:
+                              stage='tls_handshake'
+                              self.sock=self._context.wrap_socket(sock,server_hostname=self.host)
+                          except BaseException:
+                              sock.close();raise
+                  conn=Pinned(p.hostname,443,timeout=15,context=ssl.create_default_context())
+                  conn.connect()
+                  stage='request';conn.request('GET',p.path,headers={'Accept-Encoding':'identity'})
+                  stage='response_headers'
+                  with conn.getresponse() as r:
+                      status=r.status;encoding=r.getheader('Content-Encoding','identity')
+                      result={'ip':ip,'http_status':status,'encoding':encoding,'seconds':round(time.monotonic()-begin,2)}
+                      if status==200 and encoding=='identity':
+                          stage='response_body';prefix=r.read(4)
+                          limit=verify.MAX_PDF_ORIGINAL if prefix==b'%PDF' else verify.MAX_ORIGINAL
+                          data=prefix+r.read(limit-len(prefix)+1)
+                          result.update(sha256=hashlib.sha256(data).hexdigest(),bytes=len(data),exact=hashlib.sha256(data).hexdigest()==h)
+                      print(json.dumps(result))
+              except Exception as e:
+                  print(json.dumps({'ip':ip,'stage':stage,'exception':type(e).__name__,'seconds':round(time.monotonic()-begin,2)}))
+              finally:
+                  if conn is not None:conn.close()
+          PY
