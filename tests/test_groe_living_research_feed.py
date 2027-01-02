@@ -163,3 +163,50 @@ def test_scheduled_catalogue_dry_default_and_fair_window_rotation():
         assert report["outcomes"]=={"promoted":2,"deferred_cycle_capacity":4}
     assert captured[:6]==["factory-"+s for s in inv.SECTORS]
     assert captured[6:]==captured[:2]
+
+
+def test_object_batch_fetch_only_exact_validated_missing_ids(monkeypatch):
+    ids=[f'{i:040x}' for i in range(1,260)]
+    available=set(ids[:1]); calls=[]
+    def fake(*args, cwd=None, input=None, env=None):
+        if args[0]=='cat-file':
+            assert env['GIT_NO_LAZY_FETCH']=='1'
+            return ''.join(f'{x} blob 42\n' if x in available else f'{x} missing\n'
+                           for x in input.decode().splitlines()).encode()
+        if args[:2]==('remote','get-url'):return feed.REPOSITORY.encode()
+        if args[:2]==('config','--get'):return b'true'
+        assert args==('-c','fetch.negotiationAlgorithm=noop','-c','protocol.version=2',
+            'fetch','--no-tags','--no-recurse-submodules','--no-write-fetch-head',
+            '--no-auto-gc','--filter=blob:none','--stdin','origin')
+        batch=input.decode().splitlines()
+        assert len(batch)<=feed.FETCH_BATCH and set(batch)<=set(ids)-available
+        calls.append(batch); available.update(batch)
+        return b''
+    monkeypatch.setattr(feed,'git',fake)
+    feed._prefetch_blobs(ids+ids[:1],None)
+    assert [len(x) for x in calls]==[256,2] and available==set(ids)
+
+
+@pytest.mark.parametrize('fault',['wrong_oid','wrong_type','oversized','empty','missing_after','wrong_origin','not_promisor'])
+def test_object_batch_refuses_invalid_missing_or_untrusted_data(monkeypatch,fault):
+    oid='a'*40
+    def fake(*args,cwd=None,input=None,env=None):
+        if args[0]=='cat-file':
+            value={'wrong_oid':'b'*40+' blob 1','wrong_type':oid+' tree 1',
+                   'oversized':oid+' blob 8000001','empty':oid+' blob 0'}.get(fault,oid+' missing')
+            return (value+'\n').encode()
+        if args[:2]==('remote','get-url'):
+            return b'https://example.org/other.git' if fault=='wrong_origin' else feed.REPOSITORY.encode()
+        if args[:2]==('config','--get'):
+            return b'false' if fault=='not_promisor' else b'true'
+        assert fault=='missing_after'
+        return b''
+    monkeypatch.setattr(feed,'git',fake)
+    with pytest.raises(feed.FeedHold):feed._prefetch_blobs([oid],None)
+
+
+def test_invalid_history_never_fetches_blobs(repo,monkeypatch):
+    anchor=commit(repo,run_files(1,'aviation'))
+    head=commit(repo,{'tools/research/untrusted.py':'x'})
+    monkeypatch.setattr(feed,'_prefetch_blobs',lambda *_:pytest.fail('invalid history fetched'))
+    with pytest.raises(feed.FeedHold):feed.inspect(head,anchor=anchor,cwd=repo)

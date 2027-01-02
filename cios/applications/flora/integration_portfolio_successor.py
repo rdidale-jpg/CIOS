@@ -91,6 +91,36 @@ def _spec(row):
                 row_sha256=att.digest(row))
 
 
+def _unopened_prior_lane(db,op,control,old,s,pid,current,row,entry,cats):
+    """Carry an already armed, never-proposed new lane on reviewer-only repair.
+
+    Unlike a recurring policy, this row has no proposal, grant, cycle or
+    activation history to migrate. Exact previous successor receipt proves
+    it was newly introduced; negative or partial policy history is a HOLD.
+    No new permission or factual operation is established here.
+    """
+    prior_sha=old.get('successor_sha256')
+    require(att.hex_value(prior_sha,64))
+    history=op._stored(db,HISTORY+prior_sha)
+    require(history is not None and att.digest(history)==old['history_sha256']
+            and history['successor_sha256']==prior_sha
+            and sorted(history['records'])==old['continued']
+            and pid not in old['continued'] and pid not in history['predecessor']['specs']
+            and op._stored(db,op.PREFIX+history['predecessor']['manifest_sha256'])==history['predecessor']
+            and current['binding']['policy']==row['binding']['policy']
+            and s['previous_catalogue']==att.catalogue_binding(att.catalogue_pin())
+            and control.operator._tables(db)=='current'
+            and control._get(db,pid) is None
+            and not db.execute('SELECT 1 FROM integration_promotion_policies WHERE policy_id=?',(pid,)).fetchone()
+            and not db.execute('SELECT 1 FROM integration_promotion_receipts WHERE policy_id=?',(pid,)).fetchone()
+            and not db.execute("SELECT 1 FROM audit WHERE json_extract(payload,'$.policy_id')=? LIMIT 1",(pid,)).fetchone())
+    # The unopened lane may only retain the exact existing eligible category
+    # set (not select a new or overlapping authority). Scope is re-read.
+    require(cats==source.approved_categories(entry['policy']['lane']))
+    row['binding']['policy_id']=pid
+    op._validate_scope(db,row,entry)
+
+
 def _existing(db, op, control, old, anchor, s, rows, entries):
     require(old is not None and old['manifest_sha256']==s['previous_manifest_sha256']
             and old['anchor']==anchor and db.execute('SELECT 1 FROM audit WHERE digest=? AND event=?',
@@ -98,7 +128,7 @@ def _existing(db, op, control, old, anchor, s, rows, entries):
     old_by_key={v['key']:(pid,v) for pid,v in old['specs'].items()}
     require(len(old_by_key)==len(old['specs']) and set(old_by_key)<=set(entries)
             and {k for k,v in s['lanes'].items() if v['previous_policy_sha256'] is not None}==set(old_by_key))
-    proposals={}; old_records={}; newrows=[]
+    proposals={}; old_records={}; newrows=[]; unopened=set()
     for row in rows:
         k=row['key'];lane=s['lanes'][k];entry=entries[k];p=row['binding']['policy']
         cats=categories(entry,lane)
@@ -119,8 +149,13 @@ def _existing(db, op, control, old, anchor, s, rows, entries):
                 and current['binding']['scope']==row['binding']['scope']
                 and current['binding']['policy_id']==pid)
         _preserve(current['binding']['policy'],p)
-        rec=control._get(db,pid);grant=control._policy(db,pid)
-        require(rec is not None and rec['state']=='recurring' and rec['operator_commission']==s['previous_manifest_sha256']
+        rec=control._get(db,pid)
+        if rec is None:
+            _unopened_prior_lane(db,op,control,old,s,pid,current,row,entry,cats)
+            unopened.add(pid);newrows.append(row)
+            continue
+        grant=control._policy(db,pid)
+        require(rec['state']=='recurring' and rec['operator_commission']==s['previous_manifest_sha256']
                 and rec['promoted']>=1 and rec['replayed']>=1 and rec['mutations']>=2
                 and rec['cadence_hours']==control.PORTFOLIO_CADENCE
                 and rec['scope']==row['binding']['scope'] and grant['active']==1
@@ -155,7 +190,7 @@ def _existing(db, op, control, old, anchor, s, rows, entries):
     require(s['proof_anchor'] in old_by_key)
     anchor_rec=old_records[old_by_key[s['proof_anchor']][0]]
     require(anchor_rec['promoted']>=2 and anchor_rec['mutations']>=4)
-    return newrows,old_records,proposals
+    return newrows,old_records,proposals,unopened
 
 
 def apply(db, store, plan, pin, entries, rows, anchor):
@@ -175,13 +210,14 @@ def apply(db, store, plan, pin, entries, rows, anchor):
                 and op._stored(db,HISTORY+sha) is not None)
         return existing
     old=op._stored(db,op.PREFIX+s['previous_manifest_sha256'])
-    rows,prior,proposals=_existing(db,op,control,old,anchor,s,rows,entries)
+    rows,prior,proposals,unopened=_existing(db,op,control,old,anchor,s,rows,entries)
     require(op._stored(db,HISTORY+sha) is None)
     specs={r['binding']['policy_id']:_spec(r) for r in rows}
     require(len(specs)==len(rows))
     # Separate immutable historical record, containing old approval and
     # proposal/cycle/counters, not a destructive replacement of the audit.
     history={'predecessor':old,'records':prior,'successor_sha256':sha}
+    if unopened:history['unopened']=sorted(unopened)
     db.execute('INSERT INTO meta VALUES(?,?)',(HISTORY+sha,canonical(history)))
     audit=store.audit(db,'integration_release_commission_armed',manifest_sha256=pin,
                       predecessor_sha256=s['previous_manifest_sha256'],successor_sha256=sha,
@@ -195,6 +231,10 @@ def apply(db, store, plan, pin, entries, rows, anchor):
             rec=dict(prior[pid],proposal=p,operator_commission=pin,portfolio_approval=audit,
                      portfolio_categories=p['categories'])
             control._save(db,rec)
+            db.execute('UPDATE meta SET value=? WHERE key=?',(canonical(row),row['key']))
+        elif pid in unopened:
+            # Previously armed routing only: retain ID and scope, no grant,
+            # record, credential, counter, Source or canonical fact write.
             db.execute('UPDATE meta SET value=? WHERE key=?',(canonical(row),row['key']))
         else:
             db.execute('INSERT INTO meta VALUES(?,?)',(row['key'],canonical(row)))
