@@ -1,0 +1,428 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R127-UKA-trade-flows-environmental-perimeters",
+  "group_links": [
+    {
+      "group_id": "R127-UKA-G-BOP-2023",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-13",
+        "UKA-16",
+        "UKA-22"
+      ]
+    },
+    {
+      "group_id": "R127-UKA-G-BOP-2024",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-13",
+        "UKA-16",
+        "UKA-22"
+      ]
+    },
+    {
+      "group_id": "R127-UKA-G-BOP-2025",
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-13",
+        "UKA-16",
+        "UKA-22"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R127-UKA-C-TRADE-BASIS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R127-UKA-G-BOP-2023",
+        "R127-UKA-G-BOP-2024",
+        "R127-UKA-G-BOP-2025"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-13",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-PINK26",
+          "location": "PDF p1 date/remit; pp36–38 Table 3.2 Air transport headings, annual columns and £ million unit"
+        }
+      ],
+      "text": "ONS release 30 October 2026 gives UK-resident/nonresident cross-border air transport services in credits, debits and balances. Same-vintage HTML FJOI/FJQA/FJRU/FJOJ QA verifies twelve annual total and passenger-credit selectors and CPNSA basis. This is a product category, not UK industry SIC 51 turnover, GVA, ticket revenue, cash receipts or profit. No extra group for corroborating rows."
+    },
+    {
+      "id": "R127-UKA-C-TRADE-RECON",
+      "kind": "analysis",
+      "group_ids": [
+        "R127-UKA-G-BOP-2023",
+        "R127-UKA-G-BOP-2024",
+        "R127-UKA-G-BOP-2025"
+      ],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-13",
+        "UKA-16",
+        "UKA-18",
+        "UKA-21",
+        "UKA-22"
+      ],
+      "source_refs": [],
+      "text": "Each year 2023–25 the three reported credit rows and the three debit rows independently reconcile to reported totals; each balance equals the corresponding reported credit less debit, with components reconciling to total. 2025 passenger balance -£4,735m, freight +£1,903m, disbursements +£1,425m, net -£1,407m. Trade deficit is not industry operating loss or buyer intent. Never add totals to components, or infer carrier share."
+    },
+    {
+      "id": "R127-UKA-C-TRADE-HISTORY",
+      "kind": "exception",
+      "group_ids": [
+        "R127-UKA-G-BOP-2023",
+        "R127-UKA-G-BOP-2024",
+        "R127-UKA-G-BOP-2025"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-03",
+        "UKA-06",
+        "UKA-22",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "Three comparable annual historical product observations only. Current 2026 interim air transport product series and approved wider industry taxonomy/census denominator are still missing. Latest 2025 annual vintage is revisable; no overwrite or novelty assertion. If accepted same-period axis already exists, independent revalidation required. Aggregate quarterly transport is not substitute for air transport."
+    },
+    {
+      "id": "R127-UKA-C-TRADE-VISUAL",
+      "kind": "presentation",
+      "group_ids": [
+        "R127-UKA-G-BOP-2023",
+        "R127-UKA-G-BOP-2024",
+        "R127-UKA-G-BOP-2025"
+      ],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-05",
+        "UKA-11",
+        "UKA-13",
+        "UKA-23"
+      ],
+      "source_refs": [],
+      "text": "Landscape after independent review: three passenger, freight and disbursement credit/debit comparisons with signed net balances, annual current-price £m; separate whole-product total and direct labels. Drill-down to exact code, year, source and scope. Explain trade balance is cross-border product flow, not company or industry profit/GVA; no named dependency edge inferred."
+    },
+    {
+      "id": "R127-UKA-C-ENERGY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-14",
+        "UKA-16",
+        "UKA-19",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-ENV0102",
+          "location": "ENV0102a_energy_consumption!AE17:AG19; AE6:AG6, Notes 1–5,8; Mtoe"
+        }
+      ],
+      "text": "2022/23/24 DfT aviation energy consumption displayed Mtoe: petroleum 10.6/12.3/13.2, bioenergy/waste 0.0/0.1/0.3, total aviation 10.6/12.3/13.5. Energy content, not jet-fuel mass; petroleum includes international and military aviation. Retain total independently; rounded components do not always sum. Displayed 0.0 does not establish true zero. All-aviation fuel mix is pressure context, not exact UK Commercial Aviation census/perimeter."
+    },
+    {
+      "id": "R127-UKA-C-GHG-DIRECT",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-06",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-ENV0201",
+          "location": "ENV0201a_source!AM15:AO15, AM22:AO22; AM6:AO6; Notes 1–3,7–8"
+        }
+      ],
+      "text": "2022/23/24 direct source GHG inventory displayed MtCO2e domestic aviation 1.1/1.1/1.2, international aviation 28.4/33.3/36.2. Military aviation and support vehicles in separate Other category (note 7); international separate from national totals under UN agreements (note 8). Seven-gas GHG basket, not CO2 only, group/corporate/ETS scope or compliance. Inventory revised with methods."
+    },
+    {
+      "id": "R127-UKA-C-GHG-BOUNDARIES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-06",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-ENV0201",
+          "location": "ENV0201b_end_user!AM9:AO9, ENV0201c_industry!AM14:AO14; AM6:AO6; Notes 1–3,10"
+        }
+      ],
+      "text": "2022/23/24 end-user domestic aviation GHG 1.2/1.2/1.3 MtCO2e includes allocated domestic fuel production; residence ONS SIC 51 air transport services industry 32.0/36.0/40.1 MtCO2e. Different populations/bases from source geography; no addition or substitution for wider aviation industry. Material distinct requirement scope control."
+    },
+    {
+      "id": "R127-UKA-C-CO2",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-06",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-ENV0202",
+          "location": "ENV0202a_source!AM15:AO15, AM22:AO22; b_end_user!AM9:AO9; c_industry!AM14:AO14; row6 headers; Notes 1–3,7,8,10"
+        }
+      ],
+      "text": "2022/23/24 CO2-only MtCO2 direct domestic 1.1/1.1/1.2, international 28.2/33.0/35.9; domestic end-user 1.2/1.2/1.3, SIC 51 industry 31.7/35.7/39.8. CO2 is included within GHG basket, so no addition to GHG data; contextual methodological distinction only, not another closed candidate."
+    },
+    {
+      "id": "R127-UKA-C-NOX",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-06",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-ENV0301",
+          "location": "ENV0301c_NOx!AM14:AO14, AM24:AO24, AM6:AO6; Notes 4,8; ktNOx"
+        }
+      ],
+      "text": "2022/23/24 DfT aviation NOx inventory: landing/takeoff 10.3/11.5/12.7 ktNOx; cruise memo 133.6/161.4/180.3 ktNOx. Domestic and international combined, cruise separate from UNECE national total. Air pollutant inventory, not GHG, airport-specific measured concentration, health exposure or verified compliance."
+    },
+    {
+      "id": "R127-UKA-C-METHOD",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-05",
+        "UKA-06",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-METHOD",
+          "location": "Greenhouse gas emissions: By source, End user and Environmental Accounts; Aviation fuel consumption"
+        },
+        {
+          "source_id": "R127-UKA-S-COMPARE",
+          "location": "Coverage/methodology overview, Summary comparison table, emissions savings/SAF, conclusion"
+        }
+      ],
+      "text": "DfT notes distinguish ONS residence Environmental Accounts (UK resident people and companies; remove overseas resident UK fuel purchases and add UK resident foreign fuel purchases) from direct UK territorial source inventories; end-user includes allocated domestic fuel production. DfT aviation technical comparison distinguishes DESNZ fuel-sales calibration and activity-based OECD/Eurocontrol, Crown Dependencies and Overseas Territories treatments, and lifecycle SAF emissions savings versus tailpipe emissions. Do not blend different boundary totals or substitute historic methodology-comparison figures for latest annual statistics."
+    },
+    {
+      "id": "R127-UKA-C-PREDICATE-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-06",
+        "UKA-15",
+        "UKA-16",
+        "UKA-22",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-UKA-S-ENV0102",
+          "location": "ENV0102a row 6 original Mtoe header"
+        },
+        {
+          "source_id": "R127-UKA-S-ENV0201",
+          "location": "ENV0201a/b/c row 6 original MtCO2e headers"
+        },
+        {
+          "source_id": "R127-UKA-S-ENV0202",
+          "location": "ENV0202a/b/c row 6 original MtCO2 headers"
+        },
+        {
+          "source_id": "R127-UKA-S-ENV0301",
+          "location": "ENV0301c row 6 original ktNOx headers"
+        }
+      ],
+      "text": "Mtoe transport consumption, MtCO2e, MtCO2, and ktNOx are unsupported exact pinned structured predicates. Preserve original units/precision in contextual route with exact selector and source; never relabel as energy availability, incident counts, market share or monetary facts. Independent semantic route, Source permissions and upstream data rights required."
+    },
+    {
+      "id": "R127-UKA-C-ENV-VISUAL",
+      "kind": "presentation",
+      "group_ids": [
+        "R127-UKA-G-BOP-2023",
+        "R127-UKA-G-BOP-2024",
+        "R127-UKA-G-BOP-2025"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-05",
+        "UKA-11",
+        "UKA-12",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-21",
+        "UKA-23"
+      ],
+      "source_refs": [],
+      "text": "Forces after independent review: separate fuel mix Mtoe (international/military boundary), direct territorial domestic and international GHG and distinct residence SIC 51; CO2 component drill-down; separate landing/takeoff NOx and cruise memo. Clear source/period/unit labels, preserve rounding, no company assignment, correlations or causal claims. Inside conceptual fuel/service handoffs only until named typed edges established."
+    },
+    {
+      "id": "R127-UKA-C-SOURCE-HOLD",
+      "kind": "exception",
+      "group_ids": [
+        "R127-UKA-G-BOP-2023",
+        "R127-UKA-G-BOP-2024",
+        "R127-UKA-G-BOP-2025"
+      ],
+      "requirement_ids": [
+        "UKA-22",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "PDF exact prior SHA matched, but ONS landing HTML changed from historical comparator and excluded as fresh evidence. DfT GOV terms HTML bytes drifted; direct canonical OGL HTTP403; official OGL terms verified by web and exact DfT landing, ONS terms/series footers. Candidate Source only, independent legal operation/purpose/audience and semantic plan required. #862 proposed correction not accepted authority. ONS query-bearing workbook hold preserved."
+    },
+    {
+      "id": "R127-UKA-C-ASSESSMENT",
+      "kind": "exception",
+      "group_ids": [
+        "R127-UKA-G-BOP-2023",
+        "R127-UKA-G-BOP-2024",
+        "R127-UKA-G-BOP-2025"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "Proposed I01–I08 and UKA anchors are planning only. Independently authorised industry perimeter/materiality and role census, accepted atomic denominator, current Source/semantic decision, canonical/model readback, served evidence/access/withdrawal and independent assessment unavailable. No confirmed accepted requirement closure, certificate award or production state inference. Preserve R126 exact links and distinct stage holds."
+    },
+    {
+      "id": "R127-UKA-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [
+        "R127-UKA-G-BOP-2023",
+        "R127-UKA-G-BOP-2024",
+        "R127-UKA-G-BOP-2025"
+      ],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "Independent review next: ONS exact product semantics and source-use review; canonical novelty check whole group (revalidation if an accepted conflicting axis exists). Obtain compatible current interim, approved wider industry role-population boundaries, named and evidenced typed service/dependency edges, environmental semantic route and independent current assessment. Retain known financing/service context rather than reauthor."
+    },
+    {
+      "id": "R127-UKA-C-SCOTLAND-UNIT-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-03",
+        "UKA-05",
+        "UKA-06",
+        "UKA-11",
+        "UKA-16",
+        "UKA-22",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "FY2022/23 and FY2023/24 Transport Scotland section 70 returns reacquired twice at exact unchanged prior R123 candidate revision. R123 already captured the ADS/PSO totals and their context (R123-UKA-C-GRANTS-2022-23 and R123-UKA-C-GRANTS-2023-24); no explicit original currency symbol or unit yet established on PDF pages or other text. Retain exact historical pointers and suppress four potential duplicate positions. Do not convert to normalized GBP, infer missing original unit from later vintages, or transform previously authored contextual records into atomic groups. FY2022/23 EIR programme cost reconciliation remains separate prior hold. Need source-owner exact unit confirmation and independently acceptable new/revalidation route; never alter historical artifact."
+    }
+  ]
+}

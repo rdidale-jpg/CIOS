@@ -1,0 +1,901 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R127-EZY",
+  "group_links": [
+    {
+      "group_id": "R127-EZY-G-IT-ALL-2024",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ]
+    },
+    {
+      "group_id": "R127-EZY-G-IT-DOMESTIC-2024",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ]
+    },
+    {
+      "group_id": "R127-EZY-G-IT-INTERNATIONAL-2024",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ]
+    },
+    {
+      "group_id": "R127-EZY-G-IT-LOWCOST-2024",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ]
+    },
+    {
+      "group_id": "R127-EZY-G-IT-DOMESTIC-2025",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ]
+    },
+    {
+      "group_id": "R127-EZY-G-IT-INTERNATIONAL-2025",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ]
+    },
+    {
+      "group_id": "R127-EZY-G-IT-LOWCOST-2025",
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R127-EZY-C-01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-EUCELLARPDF",
+          "location": "Physical/printed PDF p1, paragraph 1, C/2026/6673; notice title, notification party/date, proposed whole-group control and 6 Aug bid announcement."
+        }
+      ],
+      "text": "Official Journal C/2026/6673 (22 December 2026), para1: European Commission received the proposed concentration notification on 10 December 2026. Named UK undertaking is easyJet plc; the notifying transaction concerns Apollo Capital Management, controlled by Apollo Global Management, and Sir Stelios Haji-Ioannou. As notified, their proposed joint control concerns the whole of easyJet, via the public bid announced 6 August 2026. This is dated proposed perimeter, not acquisition completion, approved shareholder register, current canonical legal scope, final control or new group membership. R51 held case URL now has separate exact official OJ original."
+    },
+    {
+      "id": "R127-EZY-C-02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F26",
+        "R75-EZJ-F31",
+        "R75-EZJ-M04",
+        "R75-EZJ-M20",
+        "R75-EZJ-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-EUCELLARPDF",
+          "location": "Physical/printed PDF p1 paragraph 2, notifying undertakings’ business activities, approximate holding and brand-owner/licensor relationship."
+        }
+      ],
+      "text": "Official Journal para2 describes easyJet plc as a low-cost airline and package-holiday provider principally in the EEA, and names easyGroup Ltd (UK) as owner/licensor of the easy brand under easyGroup Holdings Ltd (Cayman Islands). It also describes the founder plus certain family members as holding approximately 15% of easyJet share capital at the notification-publication context. Retain approximate number as dated qualitative context only, not exact ownership_stake, no present holding readback. Named licensing dependency is not proof of agreement terms, exclusivity, financial value, change-of-control consent or expiry. Exact contractual evidence requires independent route."
+    },
+    {
+      "id": "R127-EZY-C-03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-EUCELLARPDF",
+          "location": "Physical/printed PDF p1 paragraphs 3–4; p2 continuation of observations route."
+        }
+      ],
+      "text": "Official Journal para3 keeps final examination decision reserved; simplified procedure is candidacy, not approval. Para4 states a 10-day observations window following publication, not statutory breach deadline, closing condition or date of final decision. The 22 December notice is the latest exact original acquired in this strand, not proof of the 2 January 2027 live transaction status. Official competition case linked by prior R51 hold failed twice 503; search retrieval indicated an ongoing phase 1 record and provisional 25 January 2027 deadline, but no source bytes/readback so deadline/case status not atomic or asserted as current."
+    },
+    {
+      "id": "R127-EZY-C-04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R127-EZY-G-IT-ALL-2024",
+        "R127-EZY-G-IT-DOMESTIC-2024",
+        "R127-EZY-G-IT-INTERNATIONAL-2024",
+        "R127-EZY-G-IT-LOWCOST-2024",
+        "R127-EZY-G-IT-DOMESTIC-2025",
+        "R127-EZY-G-IT-INTERNATIONAL-2025",
+        "R127-EZY-G-IT-LOWCOST-2025"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "p117 Table VET2 row 3 EasyJet Europe Austria, 2024 13.727.225, 2023 12.655.877; p63 fn16."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "p115 Table VET2 row 4 EasyJet Europe Austria, 2025 14.730.982, 2024 13.727.225; p62 fn11."
+        }
+      ],
+      "text": "ENAC Table VET2: exact displayed EasyJet Europe (Austria) carrier-passenger count CY2023 12,655,877 and CY2024 13,727,225 in 2024 volume; CY2024 13,727,225 and CY2025 14,730,982 in 2025 volume. Distinct annual carrier scope, scheduled/charter; both departures and arrivals in international traffic at Italian airports; domestic departures once per ENAC footnote. Passenger journeys are not unique customers or employees; no matching pinned predicate for these counts, no forced customer_count. CY2024 repeated comparator not a second fact; separate volumes and narrative source conflict as recorded."
+    },
+    {
+      "id": "R127-EZY-C-05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "p117 Table VET2 Easyjet UK row 12 and EasyJet Switzerland row 27, 2024 vs 2023; p63 fn16."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "p115 Table VET2 Easyjet UK row 12 and EasyJet Switzerland row 30, 2025 vs 2024; p62 fn11."
+        }
+      ],
+      "text": "ENAC Table VET2 separately labels Easyjet UK (United Kingdom): CY2023 2,712,940, CY2024 2,714,932, CY2025 2,807,070. EasyJet Switzerland (Switzerland): CY2023 1,014,675, CY2024 1,106,621, CY2025 1,106,932. This resolves that the Italy regulator’s published carrier series distinguishes these operators rather than economic group aggregation. No parent-scope aggregate or market share calculated, no unique customers implied. 2024 comparator printed on both reports is one context value per carrier and period."
+    },
+    {
+      "id": "R127-EZY-C-06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R127-EZY-G-IT-ALL-2024",
+        "R127-EZY-G-IT-DOMESTIC-2024",
+        "R127-EZY-G-IT-INTERNATIONAL-2024",
+        "R127-EZY-G-IT-LOWCOST-2024",
+        "R127-EZY-G-IT-DOMESTIC-2025",
+        "R127-EZY-G-IT-INTERNATIONAL-2025",
+        "R127-EZY-G-IT-LOWCOST-2025"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "p118 Table VET3 EasyJet Europe row 3 national and row 3 international; p63 fn16 and p65 fn17."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "p116 Table VET3 EasyJet Europe row 4 national and row 3 international; p62 fn11 and p64 fn12."
+        }
+      ],
+      "text": "Italy regulator separately reports EasyJet Europe domestic carrier-passenger count CY2024 2,793,086 and CY2025 2,473,611, international 10,934,139 and 12,257,371 respectively. ENAC footnotes distinguish Italy origin/destination traffic and domestic departure counting once from airport throughout double-counted domestic journeys; do not use France grouped carrier denominator or consolidated financial year. Absolute market-share observations are separately reported figures, not recomputed from these table counts. This context is the role/capacity evidence for geographic exposure, not unique customer count."
+    },
+    {
+      "id": "R127-EZY-C-07",
+      "kind": "exception",
+      "group_ids": [
+        "R127-EZY-G-IT-ALL-2024",
+        "R127-EZY-G-IT-DOMESTIC-2024",
+        "R127-EZY-G-IT-INTERNATIONAL-2024",
+        "R127-EZY-G-IT-LOWCOST-2024",
+        "R127-EZY-G-IT-DOMESTIC-2025",
+        "R127-EZY-G-IT-INTERNATIONAL-2025",
+        "R127-EZY-G-IT-LOWCOST-2025"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M19",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "p63 Fig50 rows EasyJet Europe and Wizz Air Malta; p67 Fig54 named rows; p115 Table VET2 named rows."
+        }
+      ],
+      "text": "Material 2025 ENAC internal attribution conflict: Figure50 p63 labels EasyJet Europe 15,230,262 and 7.9% / rank 3 while Wizz Air Malta is 14,731,109 and 7.6% / rank 4, but p67 Figure54 lists Wizz Air Malta 15,230,262 and EasyJet Europe 14,731,109; p115 Table VET2 reports Wizz Air Malta 15,229,605 and EasyJet Europe 14,730,982, with ranks 3 and 4 respectively. No 2025 all-carrier share, rank, inferred corrected attribution, growth or change published as candidate. Independent source-owner clarification/revision and conflict disposition required. Keep exact contradictory selectors separately from domestic/international direct observations."
+    },
+    {
+      "id": "R127-EZY-C-08",
+      "kind": "exception",
+      "group_ids": [
+        "R127-EZY-G-IT-ALL-2024",
+        "R127-EZY-G-IT-DOMESTIC-2024",
+        "R127-EZY-G-IT-INTERNATIONAL-2024",
+        "R127-EZY-G-IT-LOWCOST-2024",
+        "R127-EZY-G-IT-DOMESTIC-2025",
+        "R127-EZY-G-IT-INTERNATIONAL-2025",
+        "R127-EZY-G-IT-LOWCOST-2025"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M19",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "p64 Fig56, p67 fn18, p68 Fig60, p117 VET2."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "p66 fn13, p67 narrative and Fig54, p115 VET2."
+        }
+      ],
+      "text": "ENAC 2025 low-cost direct share 12.1% is consistently printed in p67 narrative and Figure54, but accompanying prose +4.4 percentage-point comparison conflicts with the 2024 source p68 direct 12.0%; 2025 Figure54 numerator 14,731,109 is distinct from p115 Table VET2 14,730,982. 2024 Fig56 and Fig60 numerator 13,727,432 is distinct from VET2 13,727,225; Fig56 growth 5.2% vs VET2 8.5% also conflicting, growth excluded. Both editions note revisions to traditional/low-cost carrier classification (2024 p67 fn18, 2025 p66 fn13). No calculated changes, claim of identical classification population or harmonized trend. Independent review of each absolute share and original methodology needed; if incompatible, hold the group whole."
+    },
+    {
+      "id": "R127-EZY-C-09",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-F06",
+        "R75-EZJ-F30",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "p64 narrative adjacent Figure57, historical comparison text ambiguous; p117 VET2 exact counts only."
+        }
+      ],
+      "text": "CY2023 standalone ENAC publication landing raw bytes drifted and only links to query-bearing Google Drive viewer; no clean primary 2023 PDF source acquired and no reconstructed market share from rounded numerator/denominator or vague comparison. 2024 p64 refers to 8.9% domestic share in 2022 while comparing recent periods, ambiguous baseline; do not create comparator group. R123 prior original rights HOLD remains separate from statutory rights research; no third-year share invented."
+    },
+    {
+      "id": "R127-EZY-C-10",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-F30",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-CAD52",
+          "location": "Article 52(2) open-data default, explicit licence and personal-data exception."
+        },
+        {
+          "source_id": "R127-EZY-S-CAD1",
+          "location": "Article 1(1)(l-ter) open-data definition, including commercial use."
+        },
+        {
+          "source_id": "R127-EZY-S-CAD2",
+          "location": "Article 2(2) subject scope."
+        },
+        {
+          "source_id": "R127-EZY-S-AGIDLIC",
+          "location": "Physical/printed p86 §6.1; open-by-default guidance and licence recommendation."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "p2 credited ENAC statistics directorate."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "p2 credited ENAC statistics directorate."
+        }
+      ],
+      "text": "Official Italian statutory rights research: CAD Article 52(2) default open-data release when covered public bodies publish without express licence, with personal-data exception; Art1(1)(l-ter) defines open data including commercial re-use; Art2(2) subject scope. AgID guidance p86 affirms this default while urging explicit document licences and respecting third-party rights. ENAC credits its own regulator statistics directorate. This is a candidate legal basis for independent review of the R123 two exact PDF rights holds, not a named licence, Source admission, permission for unpublished airport records, or conclusion of independent legal applicability."
+    },
+    {
+      "id": "R127-EZY-C-11",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-EUDEC",
+          "location": "Articles 1,2,4,6 in Official Journal L330 14 Dec 2011; re-use scope, general principle, exclusions and conditions."
+        },
+        {
+          "source_id": "R127-EZY-S-EUCELLARPDF",
+          "location": "Official Journal C/2026/6673, p1 masthead, para1–4."
+        }
+      ],
+      "text": "Commission Decision 2011/833/EU defines conditions for public Commission documents held/published by Publications Office. Commercial and non-commercial reuse contemplated under Articles 4 and 6; exclusions include third-party IP, confidential and industrial-property materials in Article 2. Here OJ is the Commission’s procedural publication, not the parties’ filings; minimum attribution and non-distortion matter. This is exact legal rights evidence for the independent reviewer, not a rights grant by researcher or approval for downstream use."
+    },
+    {
+      "id": "R127-EZY-C-12",
+      "kind": "analysis",
+      "group_ids": [
+        "R127-EZY-G-IT-ALL-2024",
+        "R127-EZY-G-IT-DOMESTIC-2024",
+        "R127-EZY-G-IT-INTERNATIONAL-2024",
+        "R127-EZY-G-IT-LOWCOST-2024",
+        "R127-EZY-G-IT-DOMESTIC-2025",
+        "R127-EZY-G-IT-INTERNATIONAL-2025",
+        "R127-EZY-G-IT-LOWCOST-2025"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M09",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-M20",
+        "R75-EZJ-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-EUCELLARPDF",
+          "location": "Physical/printed pp1–2, numbered paragraphs 1–4; para2 activities and currently described approximate holding; para3 final decision reserved; para4 observations within 10 days."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "Physical/printed PDF §1.1.2 p13; §2.1.3 pp63–68 figs56–60; §5.1 pp115,117,118 Table VET1/VET2/VET3."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "Physical/printed PDF §1.2.2 p14; §2.1.3 pp62–67 figs50–54; §5.1 pp113,115,116 Table VET1/VET2/VET3."
+        }
+      ],
+      "text": "Material research gap implications: the exact published notification establishes a named proposed perimeter-change event and external licensor dependency for E01/E05/E07/E08/E09. Pending regulator action and ultimate ownership structure are uncertainties, not facts of current completion. Italy carrier-level market denominators show different domestic, international and low-cost exposures; these are bounded inputs for market structure and operational profile E03/E04, not proof of group performance, airport agreements, profitability, market power, or future intent. No market force or transformation outcome inferred from procedural notice alone."
+    },
+    {
+      "id": "R127-EZY-C-13",
+      "kind": "presentation",
+      "group_ids": [
+        "R127-EZY-G-IT-ALL-2024",
+        "R127-EZY-G-IT-DOMESTIC-2024",
+        "R127-EZY-G-IT-INTERNATIONAL-2024",
+        "R127-EZY-G-IT-LOWCOST-2024",
+        "R127-EZY-G-IT-DOMESTIC-2025",
+        "R127-EZY-G-IT-INTERNATIONAL-2025",
+        "R127-EZY-G-IT-LOWCOST-2025"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M09",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-M20",
+        "R75-EZJ-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-EUCELLARPDF",
+          "location": "Physical/printed pp1–2, numbered paragraphs 1–4; para2 activities and currently described approximate holding; para3 final decision reserved; para4 observations within 10 days."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "Physical/printed PDF §1.1.2 p13; §2.1.3 pp63–68 figs56–60; §5.1 pp115,117,118 Table VET1/VET2/VET3."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "Physical/printed PDF §1.2.2 p14; §2.1.3 pp62–67 figs50–54; §5.1 pp113,115,116 Table VET1/VET2/VET3."
+        }
+      ],
+      "text": "Proposed Landscape: discrete Italian carrier-scope market share columns with four clearly distinct denominator cards; show no 2025 total column because conflict; low-cost scope-change banner and no additive sum. Inside: separate easyJet plc present legal perimeter from notified contingent Apollo/SHI control and easyGroup brand licensor relationship with source drill-through; no completed transaction arrow. Forces: timeline with 6 Aug bid announced, 10 Dec notified, 22 Dec formal notice, final determination unverified. Do not present as a served experience or an independently assessed seal."
+    },
+    {
+      "id": "R127-EZY-C-14",
+      "kind": "recommendation",
+      "group_ids": [
+        "R127-EZY-G-IT-ALL-2024",
+        "R127-EZY-G-IT-DOMESTIC-2024",
+        "R127-EZY-G-IT-INTERNATIONAL-2024",
+        "R127-EZY-G-IT-LOWCOST-2024",
+        "R127-EZY-G-IT-DOMESTIC-2025",
+        "R127-EZY-G-IT-INTERNATIONAL-2025",
+        "R127-EZY-G-IT-LOWCOST-2025"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-P01",
+        "R75-EZJ-P06",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M09",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-M05",
+        "R75-EZJ-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-EUCELLARPDF",
+          "location": "Physical/printed pp1–2, numbered paragraphs 1–4; para2 activities and currently described approximate holding; para3 final decision reserved; para4 observations within 10 days."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "Physical/printed PDF §1.1.2 p13; §2.1.3 pp63–68 figs56–60; §5.1 pp115,117,118 Table VET1/VET2/VET3."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "Physical/printed PDF §1.2.2 p14; §2.1.3 pp62–67 figs50–54; §5.1 pp113,115,116 Table VET1/VET2/VET3."
+        }
+      ],
+      "text": "Critical path: separate independent acceptance of actual plc boundary, eligible exact OJ and ENAC sources/semantic plans and carrier object bindings; verify latest authoritative merger determination and closing rather than infer from search, resolve ENAC original conflict with source owner and exact current accepted semantic scope. Existing #829 FY26 73/84 comparative/12 nonfinancial pointers reconciled in R126 (25 FY24 prior links and 3 held cost-scope rows). No repeat as new facts; distinct scope/denominator, canonical model/readback and actually served experience proof remain open. Retrieve latest actual independently eligible FY26/FY25/FY24 economics and latest interim only on comparable basis. Independent assessment only; no research self-approval."
+    },
+    {
+      "id": "R127-EZY-C-15",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R127-EZY-G-IT-ALL-2024",
+        "R127-EZY-G-IT-DOMESTIC-2024",
+        "R127-EZY-G-IT-INTERNATIONAL-2024",
+        "R127-EZY-G-IT-LOWCOST-2024",
+        "R127-EZY-G-IT-DOMESTIC-2025",
+        "R127-EZY-G-IT-INTERNATIONAL-2025",
+        "R127-EZY-G-IT-LOWCOST-2025"
+      ],
+      "requirement_ids": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F07",
+        "R75-EZJ-F21",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M18",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F20",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M06",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M19",
+        "R75-EZJ-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R127-EZY-S-EUCELLARPDF",
+          "location": "Physical/printed pp1–2, numbered paragraphs 1–4; para2 activities and currently described approximate holding; para3 final decision reserved; para4 observations within 10 days."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "location": "Physical/printed PDF §1.1.2 p13; §2.1.3 pp63–68 figs56–60; §5.1 pp115,117,118 Table VET1/VET2/VET3."
+        },
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "location": "Physical/printed PDF §1.2.2 p14; §2.1.3 pp62–67 figs50–54; §5.1 pp113,115,116 Table VET1/VET2/VET3."
+        }
+      ],
+      "text": "Industry route is limited to foreign operating and regulatory dependencies of a UK listed company: Italian passenger market share is not UK output/GVA, airport throughput, revenue or UK operator population. OJ concentration concerns whole easyJet enterprise including package holidays; no automatic UK aviation boundary reduction or mapping to UK transport statistics. Separate UK Commercial Aviation twin remains a distinct requirement and role population."
+    }
+  ]
+}

@@ -1,0 +1,565 @@
+{
+  "run_index": 127,
+  "wave": 7,
+  "slot_local": "2027-01-02T11:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "allocated_sector": "Telecommunications",
+  "supplemental_critical_path_sector": "Commercial Aviation",
+  "research_start_main": "89006dcf2a2e302f10b9ba4165230b0d1343e1bb",
+  "main": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+  "publication_main_verified": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+  "exact_expected_parent": "821694f370286c5447913a2ff4bc903b802f0228",
+  "proposed_calibration_only": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only; no Source, canonical/model, served, certification, production, schedule, merge or deploy mutation. Temporary owner split: wave 1 allocated industry, wave 2 easyJet and UK Commercial Aviation critical path until both trusted current certifications; no additional scheduled opportunity or writer.",
+  "pinned_linter_sha256": "4f4731328d8c38888fa4d05e9ec2ecc0a949a2228e44495e77e775d0cfeb5cbd",
+  "pinned_dependencies": {
+    "3-tools__research__groe_factory_inventory.py": "2d57ae1fea24e67012cc7df299502bafb00d1569ae8309c3155a9a178a53e9e2",
+    "3-cios__applications__flora__memory__structured_facts.py": "2ae4bf46375b55f95f2baa957724ba0488292d8a127cff83a3392c699000fa0f"
+  },
+  "validation_reports": [
+    {
+      "strand": "TEL",
+      "candidate_factual_groups": 3,
+      "candidate_lanes": {
+        "monetary": 3
+      },
+      "candidate_measure_positions": 3,
+      "canonical_mutations": 0,
+      "context_kinds": {
+        "analysis": 2,
+        "context": 1,
+        "exception": 2,
+        "fact_requiring_other_route": 6,
+        "industry_aggregation": 1,
+        "presentation": 1,
+        "recommendation": 1
+      },
+      "exact_candidate_source_pairs": 11,
+      "linked_context_items": 14,
+      "mission_id": "R127-CF",
+      "mode": "gap_closure",
+      "planned_requirements_addressed_by_candidates": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F07",
+        "R55-CITY-F08",
+        "R55-CITY-F09",
+        "R55-CITY-F10",
+        "R55-CITY-F11",
+        "R55-CITY-F12",
+        "R55-CITY-F13",
+        "R55-CITY-F14",
+        "R55-CITY-F15",
+        "R55-CITY-F16",
+        "R55-CITY-F17",
+        "R55-CITY-F18",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F23",
+        "R55-CITY-F24",
+        "R55-CITY-F25",
+        "R55-CITY-F26",
+        "R55-CITY-F27",
+        "R55-CITY-F28",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M03",
+        "R55-CITY-M04",
+        "R55-CITY-M05",
+        "R55-CITY-M06",
+        "R55-CITY-M07",
+        "R55-CITY-M08",
+        "R55-CITY-M09",
+        "R55-CITY-M10",
+        "R55-CITY-M11",
+        "R55-CITY-M12",
+        "R55-CITY-M13",
+        "R55-CITY-M14",
+        "R55-CITY-M15",
+        "R55-CITY-M16",
+        "R55-CITY-M17",
+        "R55-CITY-M18",
+        "R55-CITY-M19",
+        "R55-CITY-M20",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P04",
+        "R55-CITY-P05",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "planned_requirements_without_candidate": [],
+      "production_authority": false,
+      "sector": "telecommunications",
+      "status": "candidate_handoff_shape_valid_not_reviewed",
+      "verified_gap_closure": false
+    },
+    {
+      "strand": "EZJ",
+      "candidate_factual_groups": 7,
+      "candidate_lanes": {
+        "structured": 7
+      },
+      "candidate_measure_positions": 7,
+      "canonical_mutations": 0,
+      "context_kinds": {
+        "analysis": 1,
+        "exception": 3,
+        "fact_requiring_other_route": 8,
+        "industry_aggregation": 1,
+        "presentation": 1,
+        "recommendation": 1
+      },
+      "exact_candidate_source_pairs": 8,
+      "linked_context_items": 15,
+      "mission_id": "R127-EZY",
+      "mode": "gap_closure",
+      "planned_requirements_addressed_by_candidates": [
+        "R75-EZJ-F01",
+        "R75-EZJ-F02",
+        "R75-EZJ-F03",
+        "R75-EZJ-F04",
+        "R75-EZJ-F05",
+        "R75-EZJ-F06",
+        "R75-EZJ-F07",
+        "R75-EZJ-F08",
+        "R75-EZJ-F09",
+        "R75-EZJ-F18",
+        "R75-EZJ-F19",
+        "R75-EZJ-F20",
+        "R75-EZJ-F21",
+        "R75-EZJ-F22",
+        "R75-EZJ-F23",
+        "R75-EZJ-F24",
+        "R75-EZJ-F25",
+        "R75-EZJ-F26",
+        "R75-EZJ-F27",
+        "R75-EZJ-F29",
+        "R75-EZJ-F30",
+        "R75-EZJ-F31",
+        "R75-EZJ-M01",
+        "R75-EZJ-M03",
+        "R75-EZJ-M04",
+        "R75-EZJ-M05",
+        "R75-EZJ-M06",
+        "R75-EZJ-M07",
+        "R75-EZJ-M08",
+        "R75-EZJ-M09",
+        "R75-EZJ-M13",
+        "R75-EZJ-M14",
+        "R75-EZJ-M15",
+        "R75-EZJ-M18",
+        "R75-EZJ-M19",
+        "R75-EZJ-M20",
+        "R75-EZJ-P01",
+        "R75-EZJ-P02",
+        "R75-EZJ-P04",
+        "R75-EZJ-P05",
+        "R75-EZJ-P06",
+        "R75-EZJ-P07"
+      ],
+      "planned_requirements_without_candidate": [
+        "R75-EZJ-F10",
+        "R75-EZJ-F11",
+        "R75-EZJ-F12",
+        "R75-EZJ-F13",
+        "R75-EZJ-F14",
+        "R75-EZJ-F15",
+        "R75-EZJ-F16",
+        "R75-EZJ-F17",
+        "R75-EZJ-F28",
+        "R75-EZJ-M02",
+        "R75-EZJ-M10",
+        "R75-EZJ-M11",
+        "R75-EZJ-M12",
+        "R75-EZJ-M16",
+        "R75-EZJ-M17",
+        "R75-EZJ-P03"
+      ],
+      "production_authority": false,
+      "sector": "aviation",
+      "status": "candidate_handoff_shape_valid_not_reviewed",
+      "verified_gap_closure": false
+    },
+    {
+      "strand": "UKA",
+      "candidate_factual_groups": 3,
+      "candidate_lanes": {
+        "monetary": 3
+      },
+      "candidate_measure_positions": 36,
+      "canonical_mutations": 0,
+      "context_kinds": {
+        "analysis": 1,
+        "exception": 5,
+        "fact_requiring_other_route": 7,
+        "presentation": 2,
+        "recommendation": 1
+      },
+      "exact_candidate_source_pairs": 7,
+      "linked_context_items": 16,
+      "mission_id": "R127-UKA-trade-flows-environmental-perimeters",
+      "mode": "gap_closure",
+      "planned_requirements_addressed_by_candidates": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-08",
+        "UKA-09",
+        "UKA-10",
+        "UKA-11",
+        "UKA-12",
+        "UKA-13",
+        "UKA-14",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-20",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "planned_requirements_without_candidate": [],
+      "production_authority": false,
+      "sector": "aviation",
+      "status": "candidate_handoff_shape_valid_not_reviewed",
+      "verified_gap_closure": false
+    }
+  ],
+  "raw_candidate_sources_rehashed": 26,
+  "candidate_group_sources_double_capture_verified": true,
+  "root_source_selector_checks": {
+    "qualification": "Root author cross-check, not independent semantic plan or Source proof. Agent exact detailed selectors and rights review retained separately.",
+    "checks": [
+      {
+        "subject": "CityFibre",
+        "sha256": "2c14cfba15d017c4001c407a096bdd6d21a24f218a9e84afc34c961330b737d7",
+        "locator": "displayed vendor line 12074634 in 202312 monthly PDF",
+        "original_display": "3,404.48 GBP net amount",
+        "decimal_gbp_million": "0.00340448",
+        "actual_match": true,
+        "scope_limit": "Published buyer-side line, not invoice, aggregate group revenue or executed contract"
+      },
+      {
+        "subject": "CityFibre",
+        "sha256": "7e83116b6cb1c5997ce88e9ec3714cd79b332693a625ba7e773612703512ea28",
+        "locator": "displayed vendor line 12076047 in 202412 monthly PDF",
+        "original_display": "3,404.48 GBP net amount",
+        "decimal_gbp_million": "0.00340448",
+        "actual_match": true,
+        "scope_limit": "Published buyer-side line, not invoice, aggregate group revenue or executed contract"
+      },
+      {
+        "subject": "CityFibre",
+        "sha256": "a784b366a13a022a45a704cf203d19dbf9b28cf6699e6ba2c8f9de5624097fcb",
+        "locator": "displayed vendor line 12077452 in 202512 monthly PDF",
+        "original_display": "3,404.48 GBP net amount",
+        "decimal_gbp_million": "0.00340448",
+        "actual_match": true,
+        "scope_limit": "Published buyer-side line, not invoice, aggregate group revenue or executed contract"
+      },
+      {
+        "subject": "easyJet plc",
+        "sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+        "locator": "ENAC 2024 all EasyJet Europe displayed share; exact physical pages in strand QA",
+        "original_display": "7,5%",
+        "original_displayed_numerator": "13.727.432",
+        "actual_match": true,
+        "scope_limit": "Reported carrier scope, not parent group/UK measure; actual denominator source-bound in strand; no raw traffic or growth claim. 2025 all-carrier contradiction held."
+      },
+      {
+        "subject": "easyJet plc",
+        "sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+        "locator": "ENAC 2024 domestic EasyJet Europe displayed share; exact physical pages in strand QA",
+        "original_display": "7,7%",
+        "original_displayed_numerator": "2,8 mln",
+        "actual_match": true,
+        "scope_limit": "Reported carrier scope, not parent group/UK measure; actual denominator source-bound in strand; no raw traffic or growth claim. 2025 all-carrier contradiction held."
+      },
+      {
+        "subject": "easyJet plc",
+        "sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+        "locator": "ENAC 2024 international EasyJet Europe displayed share; exact physical pages in strand QA",
+        "original_display": "7,5%",
+        "original_displayed_numerator": "10,9 mln",
+        "actual_match": true,
+        "scope_limit": "Reported carrier scope, not parent group/UK measure; actual denominator source-bound in strand; no raw traffic or growth claim. 2025 all-carrier contradiction held."
+      },
+      {
+        "subject": "easyJet plc",
+        "sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+        "locator": "ENAC 2024 low-cost EasyJet Europe displayed share; exact physical pages in strand QA",
+        "original_display": "12,0%",
+        "original_displayed_numerator": "13.727.432",
+        "actual_match": true,
+        "scope_limit": "Reported carrier scope, not parent group/UK measure; actual denominator source-bound in strand; no raw traffic or growth claim. 2025 all-carrier contradiction held."
+      },
+      {
+        "subject": "easyJet plc",
+        "sha256": "f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729",
+        "locator": "ENAC 2025 domestic EasyJet Europe displayed share; exact physical pages in strand QA",
+        "original_display": "6,8%",
+        "original_displayed_numerator": "2,5 mln",
+        "actual_match": true,
+        "scope_limit": "Reported carrier scope, not parent group/UK measure; actual denominator source-bound in strand; no raw traffic or growth claim. 2025 all-carrier contradiction held."
+      },
+      {
+        "subject": "easyJet plc",
+        "sha256": "f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729",
+        "locator": "ENAC 2025 international EasyJet Europe displayed share; exact physical pages in strand QA",
+        "original_display": "7,8%",
+        "original_displayed_numerator": "12,3 mln",
+        "actual_match": true,
+        "scope_limit": "Reported carrier scope, not parent group/UK measure; actual denominator source-bound in strand; no raw traffic or growth claim. 2025 all-carrier contradiction held."
+      },
+      {
+        "subject": "easyJet plc",
+        "sha256": "f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729",
+        "locator": "ENAC 2025 low-cost EasyJet Europe displayed share; exact physical pages in strand QA",
+        "original_display": "12,1%",
+        "original_displayed_numerator": "14.731.109",
+        "actual_match": true,
+        "scope_limit": "Reported carrier scope, not parent group/UK measure; actual denominator source-bound in strand; no raw traffic or growth claim. 2025 all-carrier contradiction held."
+      },
+      {
+        "subject": "UK Commercial Aviation",
+        "sha256": "38a1477a2e3b21b895cf1fdea3cc19213ca0a14ef98ac1067c0372f813b80d04",
+        "locator": "ONS Pink Book 2026 Table 3.2 series FJOJ, columns 2023–2025",
+        "original_unit": "GBP million",
+        "reported_values": {
+          "2023": "8 922",
+          "2024": "9 517",
+          "2025": "10 377"
+        },
+        "normalized_decimal_strings": {
+          "2023": "8922",
+          "2024": "9517",
+          "2025": "10377"
+        },
+        "actual_match": true,
+        "scope_limit": "UK balance of payments residency-based service flows; not GVA, seller revenue, cash or volume"
+      },
+      {
+        "subject": "UK Commercial Aviation",
+        "sha256": "38a1477a2e3b21b895cf1fdea3cc19213ca0a14ef98ac1067c0372f813b80d04",
+        "locator": "ONS Pink Book 2026 Table 3.2 series FJOK, columns 2023–2025",
+        "original_unit": "GBP million",
+        "reported_values": {
+          "2023": "2 895",
+          "2024": "3 224",
+          "2025": "2 514"
+        },
+        "normalized_decimal_strings": {
+          "2023": "2895",
+          "2024": "3224",
+          "2025": "2514"
+        },
+        "actual_match": true,
+        "scope_limit": "UK balance of payments residency-based service flows; not GVA, seller revenue, cash or volume"
+      },
+      {
+        "subject": "UK Commercial Aviation",
+        "sha256": "38a1477a2e3b21b895cf1fdea3cc19213ca0a14ef98ac1067c0372f813b80d04",
+        "locator": "ONS Pink Book 2026 Table 3.2 series FJOL, columns 2023–2025",
+        "original_unit": "GBP million",
+        "reported_values": {
+          "2023": "5 604",
+          "2024": "5 951",
+          "2025": "5 633"
+        },
+        "normalized_decimal_strings": {
+          "2023": "5604",
+          "2024": "5951",
+          "2025": "5633"
+        },
+        "actual_match": true,
+        "scope_limit": "UK balance of payments residency-based service flows; not GVA, seller revenue, cash or volume"
+      },
+      {
+        "subject": "UK Commercial Aviation",
+        "sha256": "38a1477a2e3b21b895cf1fdea3cc19213ca0a14ef98ac1067c0372f813b80d04",
+        "locator": "ONS Pink Book 2026 Table 3.2 series FJOI, columns 2023–2025",
+        "original_unit": "GBP million",
+        "reported_values": {
+          "2023": "17 421",
+          "2024": "18 692",
+          "2025": "18 524"
+        },
+        "normalized_decimal_strings": {
+          "2023": "17421",
+          "2024": "18692",
+          "2025": "18524"
+        },
+        "actual_match": true,
+        "scope_limit": "UK balance of payments residency-based service flows; not GVA, seller revenue, cash or volume"
+      },
+      {
+        "subject": "UK Commercial Aviation",
+        "sha256": "38a1477a2e3b21b895cf1fdea3cc19213ca0a14ef98ac1067c0372f813b80d04",
+        "locator": "ONS Pink Book 2026 Table 3.2 series FJQB, columns 2023–2025",
+        "original_unit": "GBP million",
+        "reported_values": {
+          "2023": "14 158",
+          "2024": "15 324",
+          "2025": "15 112"
+        },
+        "normalized_decimal_strings": {
+          "2023": "14158",
+          "2024": "15324",
+          "2025": "15112"
+        },
+        "actual_match": true,
+        "scope_limit": "UK balance of payments residency-based service flows; not GVA, seller revenue, cash or volume"
+      },
+      {
+        "subject": "UK Commercial Aviation",
+        "sha256": "38a1477a2e3b21b895cf1fdea3cc19213ca0a14ef98ac1067c0372f813b80d04",
+        "locator": "ONS Pink Book 2026 Table 3.2 series FJQC, columns 2023–2025",
+        "original_unit": "GBP million",
+        "reported_values": {
+          "2023": "659",
+          "2024": "573",
+          "2025": "611"
+        },
+        "normalized_decimal_strings": {
+          "2023": "659",
+          "2024": "573",
+          "2025": "611"
+        },
+        "actual_match": true,
+        "scope_limit": "UK balance of payments residency-based service flows; not GVA, seller revenue, cash or volume"
+      },
+      {
+        "subject": "UK Commercial Aviation",
+        "sha256": "38a1477a2e3b21b895cf1fdea3cc19213ca0a14ef98ac1067c0372f813b80d04",
+        "locator": "ONS Pink Book 2026 Table 3.2 series FJCA, columns 2023–2025",
+        "original_unit": "GBP million",
+        "reported_values": {
+          "2023": "4 058",
+          "2024": "4 401",
+          "2025": "4 208"
+        },
+        "normalized_decimal_strings": {
+          "2023": "4058",
+          "2024": "4401",
+          "2025": "4208"
+        },
+        "actual_match": true,
+        "scope_limit": "UK balance of payments residency-based service flows; not GVA, seller revenue, cash or volume"
+      },
+      {
+        "subject": "UK Commercial Aviation",
+        "sha256": "38a1477a2e3b21b895cf1fdea3cc19213ca0a14ef98ac1067c0372f813b80d04",
+        "locator": "ONS Pink Book 2026 Table 3.2 series FJQA, columns 2023–2025",
+        "original_unit": "GBP million",
+        "reported_values": {
+          "2023": "18 875",
+          "2024": "20 298",
+          "2025": "19 931"
+        },
+        "normalized_decimal_strings": {
+          "2023": "18875",
+          "2024": "20298",
+          "2025": "19931"
+        },
+        "actual_match": true,
+        "scope_limit": "UK balance of payments residency-based service flows; not GVA, seller revenue, cash or volume"
+      },
+      {
+        "subject": "UK Commercial Aviation",
+        "sha256": "38a1477a2e3b21b895cf1fdea3cc19213ca0a14ef98ac1067c0372f813b80d04",
+        "locator": "ONS Pink Book 2026 Table 3.2 series FJRV, columns 2023–2025",
+        "original_unit": "GBP million",
+        "reported_values": {
+          "2023": "−5 236",
+          "2024": "−5 807",
+          "2025": "−4 735"
+        },
+        "normalized_decimal_strings": {
+          "2023": "-5236",
+          "2024": "-5807",
+          "2025": "-4735"
+        },
+        "actual_match": true,
+        "scope_limit": "UK balance of payments residency-based service flows; not GVA, seller revenue, cash or volume"
+      },
+      {
+        "subject": "UK Commercial Aviation",
+        "sha256": "38a1477a2e3b21b895cf1fdea3cc19213ca0a14ef98ac1067c0372f813b80d04",
+        "locator": "ONS Pink Book 2026 Table 3.2 series FJRW, columns 2023–2025",
+        "original_unit": "GBP million",
+        "reported_values": {
+          "2023": "2 236",
+          "2024": "2 651",
+          "2025": "1 903"
+        },
+        "normalized_decimal_strings": {
+          "2023": "2236",
+          "2024": "2651",
+          "2025": "1903"
+        },
+        "actual_match": true,
+        "scope_limit": "UK balance of payments residency-based service flows; not GVA, seller revenue, cash or volume"
+      },
+      {
+        "subject": "UK Commercial Aviation",
+        "sha256": "38a1477a2e3b21b895cf1fdea3cc19213ca0a14ef98ac1067c0372f813b80d04",
+        "locator": "ONS Pink Book 2026 Table 3.2 series FJRX, columns 2023–2025",
+        "original_unit": "GBP million",
+        "reported_values": {
+          "2023": "1 546",
+          "2024": "1 550",
+          "2025": "1 425"
+        },
+        "normalized_decimal_strings": {
+          "2023": "1546",
+          "2024": "1550",
+          "2025": "1425"
+        },
+        "actual_match": true,
+        "scope_limit": "UK balance of payments residency-based service flows; not GVA, seller revenue, cash or volume"
+      },
+      {
+        "subject": "UK Commercial Aviation",
+        "sha256": "38a1477a2e3b21b895cf1fdea3cc19213ca0a14ef98ac1067c0372f813b80d04",
+        "locator": "ONS Pink Book 2026 Table 3.2 series FJRU, columns 2023–2025",
+        "original_unit": "GBP million",
+        "reported_values": {
+          "2023": "−1 454",
+          "2024": "−1 606",
+          "2025": "−1 407"
+        },
+        "normalized_decimal_strings": {
+          "2023": "-1454",
+          "2024": "-1606",
+          "2025": "-1407"
+        },
+        "actual_match": true,
+        "scope_limit": "UK balance of payments residency-based service flows; not GVA, seller revenue, cash or volume"
+      }
+    ]
+  },
+  "unique_ids": 58,
+  "unique_aliases": 26,
+  "unique_typed_axes": 46,
+  "historical_exact_axis_matches": 0,
+  "source_selector_qa": "Detailed strand source manifests, exact locators, original displayed values/scope. Author verification only; independent semantic plan, original eligibility and readback separate."
+}

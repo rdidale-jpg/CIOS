@@ -1,0 +1,1065 @@
+{
+  "run_index": 127,
+  "wave": 7,
+  "slot_local": "2027-01-02T11:00:00+00:00",
+  "retrieval_date": "2027-01-02",
+  "allocated_sector": "Telecommunications",
+  "supplemental_critical_path_sector": "Commercial Aviation",
+  "research_start_main": "89006dcf2a2e302f10b9ba4165230b0d1343e1bb",
+  "main": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+  "publication_main_verified": "5158034663d0ef9092a6ffdacb1ab373453022b3",
+  "exact_expected_parent": "821694f370286c5447913a2ff4bc903b802f0228",
+  "proposed_calibration_only": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only; no Source, canonical/model, served, certification, production, schedule, merge or deploy mutation. Temporary owner split: wave 1 allocated industry, wave 2 easyJet and UK Commercial Aviation critical path until both trusted current certifications; no additional scheduled opportunity or writer.",
+  "policy_input_pointer": {
+    "path": "docs/flora-runtime/groe-p8-tc2/groe-862-operational-inputs.json",
+    "ref": "1b4b8ae6b8acdcaf7d520a49bc4878ad22adb1c6",
+    "blob": "b02a7088fae903b9c2ffdec845ccd66ae7047ce0"
+  },
+  "observed_same_categories_as_861": true,
+  "finite_category_prefixes": [
+    {
+      "category_id": "groe-aviation-official-20270101",
+      "publisher": "HM Revenue & Customs",
+      "prefixes": [
+        "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/"
+      ],
+      "lanes": [
+        "monetary"
+      ]
+    },
+    {
+      "category_id": "groe-telecommunications-official-20270101",
+      "publisher": "Office of Rail and Road",
+      "prefixes": [
+        "https://www.orr.gov.uk/media/26170/"
+      ],
+      "lanes": [
+        "monetary"
+      ]
+    },
+    {
+      "category_id": "groe-energy-official-20270101",
+      "publisher": "HM Revenue & Customs",
+      "prefixes": [
+        "https://assets.publishing.service.gov.uk/media/69ca4948b66990e31f67e8e3/"
+      ],
+      "lanes": [
+        "monetary"
+      ]
+    },
+    {
+      "category_id": "groe-technology-official-20270101",
+      "publisher": "HM Revenue & Customs",
+      "prefixes": [
+        "https://assets.publishing.service.gov.uk/media/6a9fc6ca6beb520655555639/"
+      ],
+      "lanes": [
+        "monetary"
+      ]
+    },
+    {
+      "category_id": "groe-government-official-20270101",
+      "publisher": "Civil Service Commission",
+      "prefixes": [
+        "https://assets.publishing.service.gov.uk/media/655751d7d03a8d001207fb23/"
+      ],
+      "lanes": [
+        "monetary"
+      ]
+    },
+    {
+      "category_id": "groe-banking-official-20270101",
+      "publisher": "HM Revenue & Customs",
+      "prefixes": [
+        "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/"
+      ],
+      "lanes": [
+        "monetary"
+      ]
+    },
+    {
+      "category_id": "groe-transport-scotland-section70",
+      "publisher": "Transport Scotland",
+      "prefixes": [
+        "https://www.transport.gov.scot/media/"
+      ],
+      "lanes": [
+        "monetary"
+      ]
+    },
+    {
+      "category_id": "groe-dgac-market-share-statistics",
+      "publisher": "DGAC (French Ministry of Transport)",
+      "prefixes": [
+        "https://www.ecologie.gouv.fr/sites/default/files/documents/"
+      ],
+      "lanes": [
+        "structured"
+      ]
+    }
+  ],
+  "route_scope": "literal review routing only; operational plan proposed, separate Source transition previously reported; not independent semantic approval, eligibility, promotion, or certificate",
+  "group_routes": [
+    {
+      "group_id": "R127-CF-G-SOUTH-202312-12074634",
+      "subject": "CityFibre",
+      "subject_present_in_proposed_operational_plan": false,
+      "planned_public_identity": null,
+      "sources": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202312-PDF",
+          "url": "https://www.southend.gov.uk/downloads/file/8164/our-spending-over-500-december-2023",
+          "sha256": "2c14cfba15d017c4001c407a096bdd6d21a24f218a9e84afc34c961330b737d7",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-observations.json",
+            "pointer": "$.records[0].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R127-CF-G-SOUTH-202412-12076047",
+      "subject": "CityFibre",
+      "subject_present_in_proposed_operational_plan": false,
+      "planned_public_identity": null,
+      "sources": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202412-PDF",
+          "url": "https://www.southend.gov.uk/downloads/file/8642/our-spending-over-500-december-2024",
+          "sha256": "7e83116b6cb1c5997ce88e9ec3714cd79b332693a625ba7e773612703512ea28",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-observations.json",
+            "pointer": "$.records[1].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R127-CF-G-SOUTH-202512-12077452",
+      "subject": "CityFibre",
+      "subject_present_in_proposed_operational_plan": false,
+      "planned_public_identity": null,
+      "sources": [
+        {
+          "source_id": "R127-CF-S-SOUTH-202512-PDF",
+          "url": "https://www.southend.gov.uk/downloads/file/9288/our-spending-over-500-december-2025",
+          "sha256": "a784b366a13a022a45a704cf203d19dbf9b28cf6699e6ba2c8f9de5624097fcb",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-telecommunications-certification-cityfibre-observations.json",
+            "pointer": "$.records[2].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R127-EZY-G-IT-ALL-2024",
+      "subject": "easyJet plc",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "easyJet plc",
+        "scope": "Consolidated listed easyJet plc group; separately scoped airline and holidays operating roles, UK-facing and international operations; geographic and reporting perimeters remain explicit.",
+        "type": "enterprise",
+        "public_subject_id": "groe-enterprise-gb-easyjet-plc"
+      },
+      "sources": [
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "url": "https://www.enac.gov.it/app/uploads/2025/07/Dati-di-traffico-2024-v.0.7_cover_c.pdf",
+          "sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+            "pointer": "$.records[0].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R127-EZY-G-IT-DOMESTIC-2024",
+      "subject": "easyJet plc",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "easyJet plc",
+        "scope": "Consolidated listed easyJet plc group; separately scoped airline and holidays operating roles, UK-facing and international operations; geographic and reporting perimeters remain explicit.",
+        "type": "enterprise",
+        "public_subject_id": "groe-enterprise-gb-easyjet-plc"
+      },
+      "sources": [
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "url": "https://www.enac.gov.it/app/uploads/2025/07/Dati-di-traffico-2024-v.0.7_cover_c.pdf",
+          "sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+            "pointer": "$.records[1].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R127-EZY-G-IT-INTERNATIONAL-2024",
+      "subject": "easyJet plc",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "easyJet plc",
+        "scope": "Consolidated listed easyJet plc group; separately scoped airline and holidays operating roles, UK-facing and international operations; geographic and reporting perimeters remain explicit.",
+        "type": "enterprise",
+        "public_subject_id": "groe-enterprise-gb-easyjet-plc"
+      },
+      "sources": [
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "url": "https://www.enac.gov.it/app/uploads/2025/07/Dati-di-traffico-2024-v.0.7_cover_c.pdf",
+          "sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+            "pointer": "$.records[2].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R127-EZY-G-IT-LOWCOST-2024",
+      "subject": "easyJet plc",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "easyJet plc",
+        "scope": "Consolidated listed easyJet plc group; separately scoped airline and holidays operating roles, UK-facing and international operations; geographic and reporting perimeters remain explicit.",
+        "type": "enterprise",
+        "public_subject_id": "groe-enterprise-gb-easyjet-plc"
+      },
+      "sources": [
+        {
+          "source_id": "R127-EZY-S-ENAC24",
+          "url": "https://www.enac.gov.it/app/uploads/2025/07/Dati-di-traffico-2024-v.0.7_cover_c.pdf",
+          "sha256": "1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+            "pointer": "$.records[3].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R127-EZY-G-IT-DOMESTIC-2025",
+      "subject": "easyJet plc",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "easyJet plc",
+        "scope": "Consolidated listed easyJet plc group; separately scoped airline and holidays operating roles, UK-facing and international operations; geographic and reporting perimeters remain explicit.",
+        "type": "enterprise",
+        "public_subject_id": "groe-enterprise-gb-easyjet-plc"
+      },
+      "sources": [
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "url": "https://www.enac.gov.it/app/uploads/2026/05/Dati-di-traffico-2025-v.0.7.pdf",
+          "sha256": "f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+            "pointer": "$.records[4].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R127-EZY-G-IT-INTERNATIONAL-2025",
+      "subject": "easyJet plc",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "easyJet plc",
+        "scope": "Consolidated listed easyJet plc group; separately scoped airline and holidays operating roles, UK-facing and international operations; geographic and reporting perimeters remain explicit.",
+        "type": "enterprise",
+        "public_subject_id": "groe-enterprise-gb-easyjet-plc"
+      },
+      "sources": [
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "url": "https://www.enac.gov.it/app/uploads/2026/05/Dati-di-traffico-2025-v.0.7.pdf",
+          "sha256": "f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+            "pointer": "$.records[5].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R127-EZY-G-IT-LOWCOST-2025",
+      "subject": "easyJet plc",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "easyJet plc",
+        "scope": "Consolidated listed easyJet plc group; separately scoped airline and holidays operating roles, UK-facing and international operations; geographic and reporting perimeters remain explicit.",
+        "type": "enterprise",
+        "public_subject_id": "groe-enterprise-gb-easyjet-plc"
+      },
+      "sources": [
+        {
+          "source_id": "R127-EZY-S-ENAC25",
+          "url": "https://www.enac.gov.it/app/uploads/2026/05/Dati-di-traffico-2025-v.0.7.pdf",
+          "sha256": "f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-easyjet-observations.json",
+            "pointer": "$.records[6].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R127-UKA-G-BOP-2023",
+      "subject": "UK Commercial Aviation",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "UK Commercial Aviation",
+        "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+        "type": "industry",
+        "public_subject_id": "groe-industry-gb-aviation"
+      },
+      "sources": [
+        {
+          "source_id": "R127-UKA-S-PINK26",
+          "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/unitedkingdombalanceofpaymentsthepinkbook/2026/pdf",
+          "sha256": "38a1477a2e3b21b895cf1fdea3cc19213ca0a14ef98ac1067c0372f813b80d04",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[1]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[2]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[3]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[4]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[5]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[6]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[7]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[8]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[9]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[10]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[0].metrics[11]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R127-UKA-G-BOP-2024",
+      "subject": "UK Commercial Aviation",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "UK Commercial Aviation",
+        "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+        "type": "industry",
+        "public_subject_id": "groe-industry-gb-aviation"
+      },
+      "sources": [
+        {
+          "source_id": "R127-UKA-S-PINK26",
+          "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/unitedkingdombalanceofpaymentsthepinkbook/2026/pdf",
+          "sha256": "38a1477a2e3b21b895cf1fdea3cc19213ca0a14ef98ac1067c0372f813b80d04",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[1]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[2]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[3]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[4]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[5]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[6]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[7]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[8]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[9]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[10]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[1].metrics[11]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    },
+    {
+      "group_id": "R127-UKA-G-BOP-2025",
+      "subject": "UK Commercial Aviation",
+      "subject_present_in_proposed_operational_plan": true,
+      "planned_public_identity": {
+        "name": "UK Commercial Aviation",
+        "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+        "type": "industry",
+        "public_subject_id": "groe-industry-gb-aviation"
+      },
+      "sources": [
+        {
+          "source_id": "R127-UKA-S-PINK26",
+          "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/unitedkingdombalanceofpaymentsthepinkbook/2026/pdf",
+          "sha256": "38a1477a2e3b21b895cf1fdea3cc19213ca0a14ef98ac1067c0372f813b80d04",
+          "literal_category_prefixes": []
+        }
+      ],
+      "positions": [
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[0]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[1]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[2]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[3]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[4]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[5]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[6]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[7]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[8]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[9]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[10]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        },
+        {
+          "candidate_position": {
+            "artifact": "2027-01-02-run-127-aviation-certification-industry-observations.json",
+            "pointer": "$.records[2].metrics[11]"
+          },
+          "literal_planned_axis_match": false,
+          "literal_catalogue_selector_indices": [],
+          "qualification": "no semantic equivalence inferred; independent reviewer may map predicates"
+        }
+      ],
+      "whole_group_prefix_fit": false,
+      "whole_group_literal_plan_axes_fit": false,
+      "whole_group_literal_catalogue_fit": false,
+      "current_eligibility": "HOLD independent current Source decision and semantic plan; no new author-generated review rule or canonical acceptance"
+    }
+  ],
+  "retained_R123_route_comparison": [
+    {
+      "group_id": "R123-EZY-G-FR-METRO-DIRECT-2022",
+      "subject": "easyJet plc",
+      "prior_R126_review_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+        "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+        "ref": "821694f370286c5447913a2ff4bc903b802f0228",
+        "json_pointer": "$.retained_R123_review_navigation[0]"
+      },
+      "exact_source_revision_reacquisition_matched_in_prior_review": true,
+      "literal_plan_category_prefixes": [
+        "groe-dgac-market-share-statistics"
+      ],
+      "current_main_reviewed_unsigned_selector_proposals": [
+        {
+          "catalogue_pointer": {
+            "path": "tools/research/groe_public_review_catalogue.json",
+            "ref": "89006dcf2a2e302f10b9ba4165230b0d1343e1bb",
+            "blob": "c28e14b7819be4fe68930761ee51360cd735bf5c",
+            "json_pointer": "$.bindings[34]"
+          },
+          "literal_proposed_operational_axis_match": true
+        }
+      ],
+      "current_actual_scope_inventory_or_canonical_receipt": "not observed; no promotion or seal inferred"
+    },
+    {
+      "group_id": "R123-EZY-G-FR-METRO-DIRECT-2023",
+      "subject": "easyJet plc",
+      "prior_R126_review_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+        "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+        "ref": "821694f370286c5447913a2ff4bc903b802f0228",
+        "json_pointer": "$.retained_R123_review_navigation[1]"
+      },
+      "exact_source_revision_reacquisition_matched_in_prior_review": true,
+      "literal_plan_category_prefixes": [
+        "groe-dgac-market-share-statistics"
+      ],
+      "current_main_reviewed_unsigned_selector_proposals": [
+        {
+          "catalogue_pointer": {
+            "path": "tools/research/groe_public_review_catalogue.json",
+            "ref": "89006dcf2a2e302f10b9ba4165230b0d1343e1bb",
+            "blob": "c28e14b7819be4fe68930761ee51360cd735bf5c",
+            "json_pointer": "$.bindings[35]"
+          },
+          "literal_proposed_operational_axis_match": true
+        }
+      ],
+      "current_actual_scope_inventory_or_canonical_receipt": "not observed; no promotion or seal inferred"
+    },
+    {
+      "group_id": "R123-EZY-G-FR-METRO-DIRECT-2024",
+      "subject": "easyJet plc",
+      "prior_R126_review_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+        "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+        "ref": "821694f370286c5447913a2ff4bc903b802f0228",
+        "json_pointer": "$.retained_R123_review_navigation[2]"
+      },
+      "exact_source_revision_reacquisition_matched_in_prior_review": true,
+      "literal_plan_category_prefixes": [
+        "groe-dgac-market-share-statistics"
+      ],
+      "current_main_reviewed_unsigned_selector_proposals": [
+        {
+          "catalogue_pointer": {
+            "path": "tools/research/groe_public_review_catalogue.json",
+            "ref": "89006dcf2a2e302f10b9ba4165230b0d1343e1bb",
+            "blob": "c28e14b7819be4fe68930761ee51360cd735bf5c",
+            "json_pointer": "$.bindings[36]"
+          },
+          "literal_proposed_operational_axis_match": true
+        }
+      ],
+      "current_actual_scope_inventory_or_canonical_receipt": "not observed; no promotion or seal inferred"
+    },
+    {
+      "group_id": "R123-EZY-G-FR-LOWCOST-2024",
+      "subject": "easyJet plc",
+      "prior_R126_review_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+        "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+        "ref": "821694f370286c5447913a2ff4bc903b802f0228",
+        "json_pointer": "$.retained_R123_review_navigation[3]"
+      },
+      "exact_source_revision_reacquisition_matched_in_prior_review": true,
+      "literal_plan_category_prefixes": [
+        "groe-dgac-market-share-statistics"
+      ],
+      "current_main_reviewed_unsigned_selector_proposals": [
+        {
+          "catalogue_pointer": {
+            "path": "tools/research/groe_public_review_catalogue.json",
+            "ref": "89006dcf2a2e302f10b9ba4165230b0d1343e1bb",
+            "blob": "c28e14b7819be4fe68930761ee51360cd735bf5c",
+            "json_pointer": "$.bindings[37]"
+          },
+          "literal_proposed_operational_axis_match": true
+        }
+      ],
+      "current_actual_scope_inventory_or_canonical_receipt": "not observed; no promotion or seal inferred"
+    },
+    {
+      "group_id": "R123-UKA-G-ADS-202425",
+      "subject": "UK Commercial Aviation",
+      "prior_R126_review_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+        "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+        "ref": "821694f370286c5447913a2ff4bc903b802f0228",
+        "json_pointer": "$.retained_R123_review_navigation[4]"
+      },
+      "exact_source_revision_reacquisition_matched_in_prior_review": true,
+      "literal_plan_category_prefixes": [
+        "groe-transport-scotland-section70"
+      ],
+      "current_main_reviewed_unsigned_selector_proposals": [],
+      "current_actual_scope_inventory_or_canonical_receipt": "not observed; no promotion or seal inferred"
+    },
+    {
+      "group_id": "R123-UKA-G-PSO-202425",
+      "subject": "UK Commercial Aviation",
+      "prior_R126_review_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+        "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+        "ref": "821694f370286c5447913a2ff4bc903b802f0228",
+        "json_pointer": "$.retained_R123_review_navigation[5]"
+      },
+      "exact_source_revision_reacquisition_matched_in_prior_review": true,
+      "literal_plan_category_prefixes": [
+        "groe-transport-scotland-section70"
+      ],
+      "current_main_reviewed_unsigned_selector_proposals": [
+        {
+          "catalogue_pointer": {
+            "path": "tools/research/groe_public_review_catalogue.json",
+            "ref": "89006dcf2a2e302f10b9ba4165230b0d1343e1bb",
+            "blob": "c28e14b7819be4fe68930761ee51360cd735bf5c",
+            "json_pointer": "$.bindings[38]"
+          },
+          "literal_proposed_operational_axis_match": true
+        }
+      ],
+      "current_actual_scope_inventory_or_canonical_receipt": "not observed; no promotion or seal inferred"
+    },
+    {
+      "group_id": "R123-UKA-G-ADS-202526",
+      "subject": "UK Commercial Aviation",
+      "prior_R126_review_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+        "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+        "ref": "821694f370286c5447913a2ff4bc903b802f0228",
+        "json_pointer": "$.retained_R123_review_navigation[6]"
+      },
+      "exact_source_revision_reacquisition_matched_in_prior_review": true,
+      "literal_plan_category_prefixes": [
+        "groe-transport-scotland-section70"
+      ],
+      "current_main_reviewed_unsigned_selector_proposals": [
+        {
+          "catalogue_pointer": {
+            "path": "tools/research/groe_public_review_catalogue.json",
+            "ref": "89006dcf2a2e302f10b9ba4165230b0d1343e1bb",
+            "blob": "c28e14b7819be4fe68930761ee51360cd735bf5c",
+            "json_pointer": "$.bindings[39]"
+          },
+          "literal_proposed_operational_axis_match": true
+        }
+      ],
+      "current_actual_scope_inventory_or_canonical_receipt": "not observed; no promotion or seal inferred"
+    },
+    {
+      "group_id": "R123-UKA-G-PSO-202526",
+      "subject": "UK Commercial Aviation",
+      "prior_R126_review_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+        "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+        "ref": "821694f370286c5447913a2ff4bc903b802f0228",
+        "json_pointer": "$.retained_R123_review_navigation[7]"
+      },
+      "exact_source_revision_reacquisition_matched_in_prior_review": true,
+      "literal_plan_category_prefixes": [
+        "groe-transport-scotland-section70"
+      ],
+      "current_main_reviewed_unsigned_selector_proposals": [
+        {
+          "catalogue_pointer": {
+            "path": "tools/research/groe_public_review_catalogue.json",
+            "ref": "89006dcf2a2e302f10b9ba4165230b0d1343e1bb",
+            "blob": "c28e14b7819be4fe68930761ee51360cd735bf5c",
+            "json_pointer": "$.bindings[40]"
+          },
+          "literal_proposed_operational_axis_match": true
+        }
+      ],
+      "current_actual_scope_inventory_or_canonical_receipt": "not observed; no promotion or seal inferred"
+    },
+    {
+      "group_id": "R123-UKA-G-EIR-COST-202324",
+      "subject": "UK Commercial Aviation",
+      "prior_R126_review_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+        "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+        "ref": "821694f370286c5447913a2ff4bc903b802f0228",
+        "json_pointer": "$.retained_R123_review_navigation[8]"
+      },
+      "exact_source_revision_reacquisition_matched_in_prior_review": false,
+      "literal_plan_category_prefixes": [],
+      "current_main_reviewed_unsigned_selector_proposals": [],
+      "current_actual_scope_inventory_or_canonical_receipt": "not observed; no promotion or seal inferred"
+    },
+    {
+      "group_id": "R123-UKA-G-EIR-COST-202425",
+      "subject": "UK Commercial Aviation",
+      "prior_R126_review_pointer": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-02-run-126-aviation-certification-critical-path-worklist.json",
+        "blob": "299c3b4e835e87cb33f0db8960d119c137ff888b",
+        "ref": "821694f370286c5447913a2ff4bc903b802f0228",
+        "json_pointer": "$.retained_R123_review_navigation[9]"
+      },
+      "exact_source_revision_reacquisition_matched_in_prior_review": false,
+      "literal_plan_category_prefixes": [],
+      "current_main_reviewed_unsigned_selector_proposals": [],
+      "current_actual_scope_inventory_or_canonical_receipt": "not observed; no promotion or seal inferred"
+    }
+  ],
+  "stage_blockers": {
+    "independent_scoped_inventory": "no trusted exact target scope/assessment or inventory receipt exposed to this Dot; new main's encrypted receipt path deliberately reveals no plaintext",
+    "approved_scope_and_denominator": "not observed",
+    "separate_current_source_semantic_and_canonical_model": "not observed for new packets",
+    "served_experience": "not observed",
+    "current_assessment": "not observed"
+  }
+}
