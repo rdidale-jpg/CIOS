@@ -1,0 +1,54 @@
+name: Groe exact public original acquisition diagnostic (read-only)
+on:
+  pull_request:
+    branches: [codex/groe-public-original-diag-base-20270102]
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+jobs:
+  exact-original-connectivity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - name: Fetch only immutable production reviewer
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init reviewer
+          cd reviewer
+          git remote add origin https://github.com/rdidale-jpg/CIOS.git
+          git fetch --depth=1 --filter=blob:none origin 24abf87cda1e6664c318ccd114d84a17528791f9
+          git sparse-checkout init --cone
+          git sparse-checkout set cios tools/research
+          git checkout --detach 24abf87cda1e6664c318ccd114d84a17528791f9
+          test "$(git rev-parse HEAD)" = 24abf87cda1e6664c318ccd114d84a17528791f9
+          python3 -c 'import sys,platform; assert sys.version_info[:2]==(3,12) and platform.machine()=="x86_64"'
+          python3 -m venv .venv
+          .venv/bin/python -m pip --isolated install --index-url https://pypi.org/simple --require-hashes --only-binary=:all: -r tools/research/groe_li7_requirements.txt
+      - name: Exact candidate original reachability (no production operation)
+        working-directory: reviewer
+        shell: bash
+        run: |
+          .venv/bin/python -u - <<'PY'
+          from concurrent.futures import ThreadPoolExecutor
+          import hashlib,json,time
+          from tools.research import groe_factory_reviewer as review
+          candidates = [
+              ('ENAC24','https://www.enac.gov.it/app/uploads/2025/07/Dati-di-traffico-2024-v.0.7_cover_c.pdf','1200efbf1b4c554ac978585d8693c66f70ada1df9880da799a32ad330bff51b6'),
+              ('ENAC25','https://www.enac.gov.it/app/uploads/2026/05/Dati-di-traffico-2025-v.0.7.pdf','f86868665a5a4208db343c55425ab3306d1179aef49ae39392e043ad6a414729'),
+              ('AESA22','https://www.seguridadaerea.gob.es/sites/default/files/Informe%20Publico%20anual%202022.pdf','fc917fbea0d224b2f0929d3dc353ad14dcb417582a0585a08e1f61d5dc5cfc9b'),
+              ('AESA24','https://www.seguridadaerea.gob.es/sites/default/files/Informe%20P%C3%BAblico%20anual%202023-2024%20actividad%20de%20AESA%20en%20Derechos%20de%20los%20pasajeros.pdf','9198738780f7cff15649f77ce93ffc05b62d43ba42db08845845b03cc31b7387'),
+              ('EZYFY26','https://s203.q4cdn.com/522538739/files/content_files/FY26-RNS-FINAL.pdf','2327f4937ddabdd21dfce2b3cce20a4075b93194d74b5e86b013ff7622d54b31'),
+          ]
+          def check(candidate):
+              label,u,h=candidate
+              start=time.monotonic()
+              try:
+                  b=review._original(u,h,{(u,h)})
+                  return dict(candidate=label,status='exact',sha256=hashlib.sha256(b).hexdigest(),bytes=len(b),seconds=round(time.monotonic()-start,2))
+              except Exception as e:
+                  return dict(candidate=label,status='hold',exception=type(e).__name__,seconds=round(time.monotonic()-start,2))
+          with ThreadPoolExecutor(max_workers=5) as pool:
+              for result in pool.map(check,candidates):
+                  print(json.dumps(result),flush=True)
+          PY
